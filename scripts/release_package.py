@@ -63,7 +63,7 @@ def source_snapshot(base, temporary, destination):
     # a nightly's Linux and Windows jobs, zip the same snapshot.
     committed = int(subprocess.check_output(["git", "log", "-1", "--format=%ct"], cwd=ROOT, timeout=30))
     for path in source.rglob("*"):
-        os.utime(path, (committed, committed), follow_symlinks=False)
+        os.utime(path, (committed, committed), follow_symlinks=os.utime not in os.supports_follow_symlinks)
     zip_directory(source, destination, modes)
 
 
