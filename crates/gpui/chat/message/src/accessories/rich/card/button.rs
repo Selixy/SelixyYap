@@ -1,6 +1,9 @@
 use gpui::{AnyElement, App, IntoElement, ParentElement, SharedString, Styled, div};
 use selixyyap_chat_core::{ChatContext, ChatEvent, Surface};
-use selixyyap_core::chat::{ButtonStyle, CardButton};
+use selixyyap_core::{
+    chat::{ButtonStyle, CardButton},
+    links::leave,
+};
 use selixyyap_gpui_kit::{Button, ButtonKind, ButtonSize, Icon, color, theme};
 
 pub(super) fn button(ctx: &ChatContext, key: String, found: &CardButton, cx: &App) -> AnyElement {
@@ -22,7 +25,7 @@ pub(super) fn button(ctx: &ChatContext, key: String, found: &CardButton, cx: &Ap
     if let Some(url) = &found.url {
         shown = shown.trailing_icon(Icon::ExternalLink);
         if ctx.surface != Surface::Preview {
-            let (ctx, event) = (ctx.clone(), ChatEvent::Url(url.clone()));
+            let (ctx, event) = (ctx.clone(), ChatEvent::Url(leave(&found.label, url).into_owned()));
             shown = shown.on_click(move |_, window, cx| {
                 cx.stop_propagation();
                 ctx.emit(&event, window, cx);

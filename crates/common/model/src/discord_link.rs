@@ -15,7 +15,7 @@ pub enum Progress {
     Failed(String),
 }
 
-#[derive(Clone, Debug, PartialEq, Eq)]
+#[derive(Clone, PartialEq, Eq)]
 pub struct Mfa {
     pub ticket: String,
     pub instance: Option<String>,
@@ -23,6 +23,18 @@ pub struct Mfa {
     pub sms: bool,
     pub backup: bool,
     pub webauthn: bool,
+}
+
+impl std::fmt::Debug for Mfa {
+    fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
+        f.debug_struct("Mfa")
+            .field("instance", &self.instance)
+            .field("totp", &self.totp)
+            .field("sms", &self.sms)
+            .field("backup", &self.backup)
+            .field("webauthn", &self.webauthn)
+            .finish_non_exhaustive()
+    }
 }
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]

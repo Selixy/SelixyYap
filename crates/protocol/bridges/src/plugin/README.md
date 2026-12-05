@@ -10,7 +10,7 @@ The folder a plugin keeps its data in.
 
 ### `files.rs`
 
-Writing a plugin's small list files, with a warning when it fails.
+Writing a plugin's small list files, `0600` in a `0700` folder, with a warning when it fails.
 
 ### `ids.rs`
 

@@ -2,7 +2,10 @@ use gpui::{
     AnyElement, App, FontWeight, IntoElement, ParentElement, SharedString, Styled, div, px,
 };
 use selixyyap_chat_core::{ChatContext, ChatEvent};
-use selixyyap_core::chat::{ChatMessage, Embed};
+use selixyyap_core::{
+    chat::{ChatMessage, Embed},
+    links::leave,
+};
 use selixyyap_gpui_kit::{color, metrics, theme};
 
 use crate::{accessories::rich::markdown::markdown, common::*};
@@ -16,7 +19,7 @@ fn title(ctx: &ChatContext, place: usize, embed: &Embed, cx: &App) -> Option<Any
     if embed.url.is_empty() {
         return Some(title.into_any_element());
     }
-    let event = ChatEvent::Url(embed.url.clone());
+    let event = ChatEvent::Url(leave(&embed.title, &embed.url).into_owned());
     let link = pressable(("embed-title", place), ctx, event)
         .text_color(color(theme(cx).link))
         .child(title);

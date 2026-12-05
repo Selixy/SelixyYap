@@ -6,20 +6,21 @@ person presses Update and restart in Settings' About page.
 Only two installs replace themselves, because only they own their files:
 
 - **A Linux AppImage** is one file the person can write to. The release's
-  AppImage is downloaded next to it, checked against the release's
+  AppImage is downloaded next to it, into a folder of its own made for
+  this download alone, checked against the release's
   `SHA256SUMS.txt` once that file's signature is ([`super::signature`]),
-  started once with `--smoke-test` to see that it runs on
-  this computer, and renamed over the old file, which is atomic on one
-  filesystem. The running copy keeps working from the file it has open.
+  hashed again as it lies on disk, started once with `--smoke-test` to see
+  that it runs on this computer, and renamed over the old file, which is
+  atomic on one filesystem. The running copy keeps working from the file it has open.
 - **Windows' installer** put the program in a folder with its uninstaller
-  beside it. The release's installer is downloaded to the temporary folder
-  and checked; after SelixyYap has quit, a hidden `cmd` runs it silently,
+  beside it. The release's installer is downloaded to a folder of its own
+  in the temporary folder and checked; after SelixyYap has quit, a hidden `cmd` runs it silently,
   waits, and starts the program again, as a silent Inno Setup run starts
   nothing itself.
 
 Every other copy (a package manager's, Flatpak, a portable ZIP, a build from
 source) is left alone, with the reason. A release file is streamed to disk in
-chunks, hashed as it arrives, and used only when its SHA-256 matches the sum
+chunks, no larger than the release says it is, hashed as it arrives, and used only when its SHA-256 matches the sum
 the release published and signed; a failure at any step leaves the old program
 running and the downloaded file removed.
 
@@ -35,10 +36,37 @@ The AppImage at this path.
 
 The installed program at this path.
 
-## `Target::part`
+## `Target::folder`
 
-Where the download goes until it is checked: beside the AppImage, so the
-rename stays on one filesystem; in the temporary folder for the installer.
+Where the download's own folder is made: beside the AppImage, so the
+rename stays on one filesystem; the temporary folder for the installer.
+
+## `Target::workspace`
+
+The download's own folder in [`Target::folder`], named after
+[`WORKSPACE`], the process and the time, so another program can't guess
+it ahead.
+
+## `WORKSPACE`
+
+How a download's own folder is named before what makes it unique.
+
+## `MOST`
+
+The most an update downloads, whatever the release says: 1 GiB.
+
+## `bound`
+
+How many bytes a release file the release says is `size` bytes may be: an
+eighth more and 1 MiB, up to [`MOST`]; [`MOST`] when the release gives no
+size.
+
+## `create_private`
+
+Makes the download's folder and the file in it, both new and only for the
+person (`0700` on Unix); either already there is an error, so nothing
+another program put there is written to or run. A file name that is a path
+isn't used.
 
 ## `FLAVOUR`
 
@@ -102,6 +130,11 @@ loop call comes from the download.
 The stage now, and how much of the download is done (0 to 1), or
 nothing when it isn't known.
 
+## `read_limited`
+
+Reads a response whole, stopping with `too_large` once it is over `limit`
+bytes, as soon as its length says so or as its chunks arrive.
+
 ## `fetch_small`
 
 Reads a small file of the release's, the sums or their signature, whole;
@@ -109,8 +142,14 @@ one over `limit` bytes isn't the release's.
 
 ## `download`
 
-Downloads `url` to `to` a chunk at a time, hashing as it goes; returns the
-SHA-256 as lower-case hex.
+Downloads `url` into the new `file` a chunk at a time, hashing as it goes,
+and stops once it is over [`bound`] of the size the release gave; returns
+the SHA-256 as lower-case hex.
+
+## `hash_file`
+
+The SHA-256 of a file as it lies on disk, as lower-case hex: the AppImage
+is hashed again just before it runs.
 
 ## `hex`
 
@@ -136,8 +175,9 @@ The installer is checked and waiting; running it replaces the program.
 ## `prepare`
 
 Downloads `target`'s file, checks it against the release's sums, and gets
-it ready: an AppImage is tested and put in place, an installer waits. On a
-failure the downloaded file is removed.
+it ready: an AppImage is tested, made `0755` and put in place, an installer
+waits in its folder. On a failure, and once an AppImage is in place, the
+download's folder is removed.
 
 ## `windows_command`
 

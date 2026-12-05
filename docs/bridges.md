@@ -32,7 +32,7 @@ The `bridges` Cargo feature (on by default) builds the client side.
   its messenger's sessions in `<data dir>/plugins/<plugin id>/<prefix>/`:
   `selixy-whatsapp/wa/`, `selixy-messenger/ms/`, and so on. Its `linked.json`
   names its messenger when it is linked, and `trusted.json` and
-  `media_choices.json` keep its conversations. The program encrypts the
+  `media_choices.json` keep its conversations; each is 0600. The program encrypts the
   sessions with a key made once and kept in the OS credential store
   (`dev.selixy.SelixyYap`, `bridges-key`), which `hello` hands over; it
   is never an argument. Unlinking deletes the messenger's folder, and the last

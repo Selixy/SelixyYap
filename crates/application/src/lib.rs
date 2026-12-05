@@ -50,6 +50,7 @@ mod link_prompts;
 mod members;
 mod messages;
 mod mfa;
+mod mfa_debug;
 mod event_submit;
 mod new_event;
 mod new_post;

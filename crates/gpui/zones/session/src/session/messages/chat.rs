@@ -2,7 +2,7 @@ use std::{collections::HashMap, rc::Rc};
 
 use gpui::{App, Context, Entity, EventEmitter};
 use selixyyap_chat::{ChatContext, ChatEvent, Places, ReactionHover, Surface};
-use selixyyap_core::{application::Action, emoji as names, links::openable};
+use selixyyap_core::{application::Action, emoji as names, links::{masked, openable}};
 use selixyyap_desktop_policy::route_link;
 use selixyyap_layout::Animate;
 
@@ -71,6 +71,8 @@ impl Session {
     fn follow_link(&mut self, link: &str, cx: &mut Context<'_, Self>) {
         if route_link(self.state(), link).is_some() {
             self.open_link(link, cx);
+        } else if let Some(dest) = masked(link) {
+            self.confirm_leave(dest.to_owned(), cx);
         } else if openable(link) {
             cx.open_url(link);
         }

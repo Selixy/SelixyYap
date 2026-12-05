@@ -10,6 +10,8 @@ pub mod signature;
 
 const RELEASES: &str = "https://api.github.com/repos/Selixy/SelixyYap/releases?per_page=30";
 
+const RELEASES_LIMIT: u64 = 8 << 20;
+
 const PAGES: &str = "https://github.com/Selixy/SelixyYap/releases/";
 
 #[derive(Clone, Debug, PartialEq, Eq)]
@@ -395,7 +397,8 @@ pub async fn check() -> Result<Vec<Release>, String> {
         .await
         .and_then(|response| response.error_for_status())
         .map_err(|error| error.without_url().to_string())?;
-    let body = response.bytes().await.map_err(|error| error.to_string())?;
+    let too_large = later("The list of releases is too large to be right.");
+    let body = install::read_limited(response, RELEASES_LIMIT, too_large).await?;
     parse_releases(&body).map_err(|error| error.to_string())
 }
 

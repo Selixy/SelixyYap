@@ -61,10 +61,10 @@ pub fn claim_only(root: &Path) -> Result<Instance, Refused> {
 }
 
 fn lock_file(root: &Path) -> io::Result<File> {
-    std::fs::create_dir_all(root)?;
-    File::options()
-        .create(true)
-        .truncate(false)
-        .write(true)
-        .open(root.join(LOCK))
+    selixyyap_core::private::folder(root)?;
+    let mut options = File::options();
+    options.create(true).truncate(false).write(true);
+    #[cfg(unix)]
+    std::os::unix::fs::OpenOptionsExt::mode(&mut options, 0o600);
+    options.open(root.join(LOCK))
 }

@@ -1,5 +1,7 @@
 use std::{io::Read, os::unix::net::UnixListener, path::Path, time::Duration};
 
+use selixyyap_core::private::only_mine;
+
 use super::line::{SOCKET, launch_from_line};
 use crate::claim::Launch;
 
@@ -9,7 +11,9 @@ impl Listener {
     pub(crate) fn bind(root: &Path) -> Option<Self> {
         let path = root.join(SOCKET);
         let _ = std::fs::remove_file(&path);
-        match UnixListener::bind(&path) {
+        let bound = UnixListener::bind(&path)
+            .and_then(|listener| only_mine(&path, 0o600).map(|()| listener));
+        match bound {
             Ok(listener) => Some(Self(Some(listener))),
             Err(error) => {
                 tracing::warn!(%error, "starting SelixyYap again can't show this window");

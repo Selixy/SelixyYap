@@ -3,9 +3,9 @@ use std::{io, path::Path};
 pub const LAYOUT: &str = "layout.json";
 
 pub fn write(root: &Path, bytes: &[u8]) -> io::Result<()> {
-    std::fs::create_dir_all(root)?;
+    crate::private::folder(root)?;
     let beside = root.join("layout.json.tmp");
-    std::fs::write(&beside, bytes)?;
+    crate::private::write(&beside, bytes)?;
     std::fs::rename(&beside, root.join(LAYOUT))
 }
 

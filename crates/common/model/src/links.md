@@ -45,6 +45,12 @@ address instead, so a click asks before going there.
 Whether a link's text is its address, with or without the scheme or a
 trailing slash.
 
+## `leave`
+
+Where a link given apart from its text goes, as a bot's link button or an
+embed's title: [`LEAVE`] and the address when the text shows another
+place, as [`mark_masked`] does in Markdown.
+
 ## `masked`
 
 The address a masked link from [`mark_masked`] goes to, when it's one

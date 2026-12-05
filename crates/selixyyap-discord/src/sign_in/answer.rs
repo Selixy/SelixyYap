@@ -7,7 +7,7 @@ const ACCOUNT_DISABLED: u64 = 20013;
 const ACCOUNT_SCHEDULED_FOR_DELETION: u64 = 20011;
 const NEW_LOCATION: &str = "ACCOUNT_LOGIN_VERIFICATION_EMAIL";
 
-#[derive(Clone, Debug, PartialEq, Eq)]
+#[derive(Clone, PartialEq, Eq)]
 pub struct Mfa {
     pub ticket: String,
     pub instance: Option<String>,
@@ -24,7 +24,7 @@ pub struct FieldError {
     pub message: String,
 }
 
-#[derive(Clone, Debug, PartialEq, Eq)]
+#[derive(Clone, PartialEq, Eq)]
 pub enum Answer {
     Token(String),
     Mfa(Mfa),
@@ -33,6 +33,35 @@ pub enum Answer {
     Disabled { deleting: bool },
     Fields(Vec<FieldError>),
     Refused(String),
+}
+
+impl std::fmt::Debug for Mfa {
+    fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
+        f.debug_struct("Mfa")
+            .field("instance", &self.instance)
+            .field("totp", &self.totp)
+            .field("sms", &self.sms)
+            .field("backup", &self.backup)
+            .field("webauthn", &self.webauthn)
+            .finish_non_exhaustive()
+    }
+}
+
+impl std::fmt::Debug for Answer {
+    fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
+        match self {
+            Self::Token(_) => f.debug_tuple("Token").finish_non_exhaustive(),
+            Self::Mfa(mfa) => f.debug_tuple("Mfa").field(mfa).finish(),
+            Self::Captcha(captcha) => f.debug_tuple("Captcha").field(captcha).finish(),
+            Self::NewLocation(email) => f.debug_tuple("NewLocation").field(email).finish(),
+            Self::Disabled { deleting } => f
+                .debug_struct("Disabled")
+                .field("deleting", deleting)
+                .finish(),
+            Self::Fields(fields) => f.debug_tuple("Fields").field(fields).finish(),
+            Self::Refused(why) => f.debug_tuple("Refused").field(why).finish(),
+        }
+    }
 }
 
 impl Answer {

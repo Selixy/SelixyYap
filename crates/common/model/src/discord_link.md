@@ -29,7 +29,8 @@ The code expired before anyone confirmed it.
 ## `Progress::Mfa`
 
 The password was right and the account asks for a second factor: the
-ticket to send the code with, and the methods the account has.
+ticket to send the code with, and the methods the account has. `Mfa`'s
+`Debug` leaves the ticket out.
 
 ## `Progress::SmsSent`
 

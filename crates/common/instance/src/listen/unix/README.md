@@ -1,6 +1,6 @@
 # unix
 
-L'écoute par une socket Unix, `instance.socket` dans le dossier de données.
+L'écoute par une socket Unix, `instance.socket` dans le dossier de données, en `0600` dès sa création.
 
 ## Qui fait quoi
 

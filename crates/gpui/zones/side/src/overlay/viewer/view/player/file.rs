@@ -2,6 +2,7 @@ use gpui::{AnyElement, Context, FontWeight, IntoElement, ParentElement, Styled, 
 use selixyyap_core::{
     chat::{ChatMessage, file_size},
     i18n::tr,
+    links::openable,
 };
 use selixyyap_gpui_kit::{Button, ButtonKind, Glyph, Icon, color, metrics, theme};
 
@@ -42,7 +43,7 @@ impl Viewer {
                 .icon(Icon::Download)
                 .on_click(cx.listener(|viewer, _, _, cx| viewer.save(cx)))
         });
-        let open = attachment.url.clone().map(|url| {
+        let open = attachment.url.clone().filter(|url| openable(url)).map(|url| {
             Button::new("viewer-file-open", tr("common.open_link"))
                 .kind(ButtonKind::Secondary)
                 .icon(Icon::ExternalLink)
