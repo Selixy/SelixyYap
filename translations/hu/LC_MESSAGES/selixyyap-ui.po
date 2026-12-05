@@ -1,0 +1,211 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: hu\n"
+
+msgid "account.settings"
+msgstr "Beállítások"
+
+msgid "bot_modal.choose_files"
+msgstr "Fájlok kiválasztása"
+
+msgid "call.layout.live"
+msgstr "ÉLŐ"
+
+msgid "call.layout.muted"
+msgstr "Némítva"
+
+msgid "call.share.switch"
+msgstr "váltás"
+
+msgid "common.advanced"
+msgstr "Speciális"
+
+msgid "common.block"
+msgstr "Letiltás"
+
+msgid "common.cancel"
+msgstr "Mégse"
+
+msgid "common.close"
+msgstr "Bezárás"
+
+msgid "common.copy"
+msgstr "Másolás"
+
+msgid "common.dark"
+msgstr "Sötét"
+
+msgid "common.default"
+msgstr "Alapértelmezett"
+
+msgid "common.delete"
+msgstr "Törlés"
+
+msgid "common.edit"
+msgstr "Szerkesztés"
+
+msgid "common.emoji"
+msgstr "Hangulatjel"
+
+msgid "common.exit_full_screen"
+msgstr "kilépés a teljes képernyős nézetből"
+
+msgid "common.light"
+msgstr "Világos"
+
+msgid "common.link"
+msgstr "link"
+
+msgid "common.medium"
+msgstr "Közepes"
+
+msgid "common.mute"
+msgstr "némítás"
+
+msgid "common.name"
+msgstr "Név"
+
+msgid "common.name_2"
+msgstr "Név"
+
+msgid "common.never"
+msgstr "Soha"
+
+msgid "common.new"
+msgstr "ÚJ"
+
+msgid "common.none"
+msgstr "Nincs"
+
+msgid "common.off"
+msgstr "Ki"
+
+msgid "common.open"
+msgstr "megnyitás"
+
+msgid "common.preview"
+msgstr "ELŐNÉZET"
+
+msgid "common.search"
+msgstr "search"
+
+msgid "common.send"
+msgstr "Küldés"
+
+msgid "common.show_more"
+msgstr "Több"
+
+msgid "common.turn_off_camera"
+msgstr "Kamera kikapcsolása"
+
+msgid "common.turn_on_camera"
+msgstr "Kamera bekapcsolása"
+
+msgid "common.unknown"
+msgstr "Ismeretlen"
+
+msgid "common.unmute"
+msgstr "némítás feloldása"
+
+msgid "composer.cut"
+msgstr "Kivágás"
+
+msgid "composer.more_options"
+msgstr "további beállítások"
+
+msgid "composer.paste"
+msgstr "Beillesztés"
+
+msgid "composer.select_all"
+msgstr "Összes kiválasztása"
+
+msgid "contacts.requests.new"
+msgstr "ÚJ"
+
+msgid "dialogs.go_back"
+msgstr "Visszalépés"
+
+msgid "edit.cancel"
+msgstr "Mégse"
+
+msgid "emoji.food_drink"
+msgstr "Étel-ital"
+
+msgid "found.jump"
+msgstr "Mehet"
+
+msgid "gradient.sepia"
+msgstr "Szépia"
+
+msgid "message.attachments.download"
+msgstr "Letöltés"
+
+msgid "message.show_less"
+msgstr "Kevesebb"
+
+msgid "mfa.confirm"
+msgstr "Megerősítés"
+
+msgid "person_menu.note"
+msgstr "jegyzet"
+
+msgid "playback.pause"
+msgstr "szüneteltetés"
+
+msgid "playback.play"
+msgstr "lejátszás"
+
+msgid "profile.body.more_actions"
+msgstr "További műveletek"
+
+msgid "profile.full.application"
+msgstr "alkalmazás"
+
+msgid "profile.name_style.font"
+msgstr "Betűtípus"
+
+msgid "server_settings.expressions.upload"
+msgstr "Feltöltés"
+
+msgid "server_settings.people.more_options"
+msgstr "további beállítások"
+
+msgid "settings.account"
+msgstr "Account"
+
+msgid "settings.camera.camera"
+msgstr "Kamera"
+
+msgid "settings.default_keybinds.navigation"
+msgstr "navigáció"
+
+msgid "settings.devices.microphone"
+msgstr "Mikrofon"
+
+msgid "settings.editor.reset"
+msgstr "Visszaállítás"
+
+msgid "settings.messages.zoom_level"
+msgstr "Nagyítás/kicsinyítés szintje"
+
+msgid "settings.messaging.no"
+msgstr "Nem"
+
+msgid "settings.messaging.yes"
+msgstr "Igen"
+
+msgid "settings.messengers.code"
+msgstr "kód"
+
+msgid "settings.notifications"
+msgstr "értesítések"
+
+msgid "settings.system"
+msgstr "Rendszer"
+
+msgid "status.today"
+msgstr "Ma"
+
+msgid "uploads.got_it"
+msgstr "Értem"

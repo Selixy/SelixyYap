@@ -1,0 +1,194 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ja\n"
+
+msgid "account.settings"
+msgstr "設定"
+
+msgid "bot_modal.choose_files"
+msgstr "ファイル選択"
+
+msgid "call.layout.live"
+msgstr "ライブ"
+
+msgid "call.layout.muted"
+msgstr "ミュート中"
+
+msgid "call.share.switch"
+msgstr "切り替え"
+
+msgid "common.advanced"
+msgstr "詳細設定"
+
+msgid "common.block"
+msgstr "ブロック"
+
+msgid "common.cancel"
+msgstr "キャンセル"
+
+msgid "common.close"
+msgstr "閉じる"
+
+msgid "common.copy"
+msgstr "コピー(C)"
+
+msgid "common.dark"
+msgstr "ダーク"
+
+msgid "common.default"
+msgstr "既定"
+
+msgid "common.delete"
+msgstr "削除(D)"
+
+msgid "common.edit"
+msgstr "編集(E)"
+
+msgid "common.emoji"
+msgstr "絵文字"
+
+msgid "common.light"
+msgstr "ライト"
+
+msgid "common.link"
+msgstr "リンク"
+
+msgid "common.medium"
+msgstr "中"
+
+msgid "common.name"
+msgstr "名前"
+
+msgid "common.name_2"
+msgstr "名前"
+
+msgid "common.never"
+msgstr "使用しない"
+
+msgid "common.new"
+msgstr "新規"
+
+msgid "common.next"
+msgstr "次へ"
+
+msgid "common.none"
+msgstr "なし"
+
+msgid "common.off"
+msgstr "オフ"
+
+msgid "common.preview"
+msgstr "プレビュー"
+
+msgid "common.search"
+msgstr "検索"
+
+msgid "common.send"
+msgstr "送信"
+
+msgid "common.show_more"
+msgstr "もっと見る"
+
+msgid "common.turn_off_camera"
+msgstr "カメラをオフにする"
+
+msgid "common.turn_on_camera"
+msgstr "カメラをオンにする"
+
+msgid "common.unknown"
+msgstr "不明"
+
+msgid "composer.cut"
+msgstr "切り取り(T)"
+
+msgid "composer.more_options"
+msgstr "その他のオプション"
+
+msgid "composer.paste"
+msgstr "貼り付け(P)"
+
+msgid "composer.select_all"
+msgstr "すべて選択(A)"
+
+msgid "contacts.requests.new"
+msgstr "新規"
+
+msgid "dialogs.go_back"
+msgstr "戻る"
+
+msgid "edit.cancel"
+msgstr "キャンセル"
+
+msgid "emoji.food_drink"
+msgstr "食品、飲料"
+
+msgid "found.jump"
+msgstr "ジャンプ"
+
+msgid "gradient.sepia"
+msgstr "セピア"
+
+msgid "message.show_less"
+msgstr "折りたたむ"
+
+msgid "mfa.confirm"
+msgstr "確認"
+
+msgid "profile.body.more_actions"
+msgstr "その他の操作"
+
+msgid "profile.full.application"
+msgstr "アプリケーション"
+
+msgid "profile.name_style.font"
+msgstr "フォント"
+
+msgid "server_settings.expressions.upload"
+msgstr "アップロード"
+
+msgid "server_settings.people.more_options"
+msgstr "その他のオプション"
+
+msgid "settings.account"
+msgstr "Account"
+
+msgid "settings.default_keybinds.navigation"
+msgstr "ナビゲーション"
+
+msgid "settings.editor.reset"
+msgstr "リセット"
+
+msgid "settings.messages.zoom_level"
+msgstr "ズームレベル"
+
+msgid "settings.messaging.no"
+msgstr "いいえ"
+
+msgid "settings.messaging.yes"
+msgstr "はい"
+
+msgid "settings.messengers.code"
+msgstr "コード"
+
+msgid "settings.system"
+msgstr "システム"
+
+msgid "status.today"
+msgstr "今日"
+
+msgid "uploads.got_it"
+msgstr "理解しました"
+
+
+msgid "typing.one"
+msgstr "{}が入力中..."
+
+msgid "typing.two"
+msgstr "{0}と{1}が入力中..."
+
+msgid "typing.three"
+msgstr "{0}、{1}、{2}が入力中..."
+
+msgid "typing.several"
+msgstr "複数人が入力中..."

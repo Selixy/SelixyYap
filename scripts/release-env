@@ -1,0 +1,44 @@
+# Sourced before building a binary people download: `source scripts/release-env
+# TARGET`, then plain `cargo build --target TARGET`. Rust embeds source paths for panic messages, and C's __FILE__ ends
+# up in error messages too; they'd name the folders of the machine that built
+# it, its owner's home folder among them. These flags name none.
+# CARGO_ENCODED_RUSTFLAGS replaces .cargo/config.toml's rustflags, so a
+# target's own come along here.
+selixyyap_release_target=${1:?usage: source scripts/release-env TARGET}
+selixyyap_root=$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)
+# Widest first: rustc and Clang take the last mapping that matches.
+selixyyap_maps=("$HOME=/home" "${CARGO_HOME:-$HOME/.cargo}=/cargo" "$selixyyap_root=/selixyyap")
+selixyyap_rust=()
+selixyyap_c=()
+for map in "${selixyyap_maps[@]}"; do
+  selixyyap_rust+=("--remap-path-prefix=$map")
+  selixyyap_c+=("-ffile-prefix-map=$map")
+done
+case "$selixyyap_release_target" in
+  x86_64-pc-windows-msvc)
+    # Match LiveKit's Windows runtime linkage, as .cargo/config.toml does.
+    selixyyap_rust=(-Ctarget-feature=+crt-static "${selixyyap_rust[@]}")
+    # cargo-xwin compiles C with clang-cl, which takes Clang's flags this way.
+    selixyyap_c=("${selixyyap_c[@]/#//clang:}") ;;
+  x86_64-unknown-linux-gnu) ;;
+  *) echo "scripts/release-env: no flags known for $selixyyap_release_target" >&2; return 2 ;;
+esac
+CARGO_ENCODED_RUSTFLAGS=$(IFS=$'\x1f'; printf '%s' "${selixyyap_rust[*]}")
+export CARGO_ENCODED_RUSTFLAGS
+# The cc crate reads only the first of CFLAGS_<target> and its fallbacks, and
+# `cargo xwin build` sets that one, so take its environment, which adds to
+# these rustflags, and add the C flags to what it sets.
+selixyyap_target_flags=${selixyyap_release_target//-/_}
+if [[ "$selixyyap_release_target" == *-windows-msvc ]]; then
+  eval "$(cargo xwin env --target "$selixyyap_release_target")"
+  # thorvg-sys tells bindgen's libclang `--target=x86_64-none-elf` on every
+  # cross build, which can't read the MSVC headers. bindgen adds these
+  # arguments after a build script's, and Clang takes the last target.
+  selixyyap_bindgen="BINDGEN_EXTRA_CLANG_ARGS_$selixyyap_target_flags"
+  export "$selixyyap_bindgen=${!selixyyap_bindgen:-} --target=$selixyyap_release_target"
+fi
+selixyyap_cflags="CFLAGS_$selixyyap_target_flags" selixyyap_cxxflags="CXXFLAGS_$selixyyap_target_flags"
+export "$selixyyap_cflags=${!selixyyap_cflags:-} ${selixyyap_c[*]}"
+export "$selixyyap_cxxflags=${!selixyyap_cxxflags:-} ${selixyyap_c[*]}"
+unset selixyyap_release_target selixyyap_root selixyyap_maps selixyyap_rust selixyyap_c map \
+  selixyyap_target_flags selixyyap_cflags selixyyap_cxxflags selixyyap_bindgen

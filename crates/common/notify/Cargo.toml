@@ -1,0 +1,17 @@
+[package]
+name = "selixyyap-notify"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.97"
+publish = false
+license = "GPL-3.0-or-later"
+
+[lints]
+workspace = true
+
+[lib]
+doctest = false
+
+[dependencies]
+selixyyap-i18n = { path = "../i18n" }
+selixyyap-model = { path = "../model" }

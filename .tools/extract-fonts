@@ -1,0 +1,77 @@
+#!/usr/bin/env python3
+"""Copies gg sans from the official Discord app's cache into SelixyYap's fonts folder.
+
+  .tools/extract-fonts [CACHE] [FOLDER]
+"""
+import os
+import re
+import struct
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+FACES = {
+    "66d715454104d24e": "ggsans-400",
+    "dd24010f3cf7def7": "ggsans-400-italic",
+    "b272b33815319bae": "ggsans-500",
+    "6a1346ad3821ff3c": "ggsans-500-italic",
+    "2df2c3ff74408972": "ggsans-600",
+    "d5d789aeb6282532": "ggsans-600-italic",
+    "189422196a4f8b53": "ggsans-700",
+    "ce3b8055f5114434": "ggsans-700-italic",
+    "b2fdbe507d6ce9ef": "ggsans-800",
+    "03dcf979852e8b8e": "ggsans-800-italic",
+}
+
+
+def default_cache():
+    return Path.home() / ".config" / "discord" / "Cache" / "Cache_Data"
+
+
+def default_folder():
+    data = os.environ.get("XDG_DATA_HOME") or str(Path.home() / ".local" / "share")
+    return Path(data) / "selixyyap" / "fonts"
+
+
+def find_font(cache, name):
+    needle = f"/assets/{name}.woff2".encode()
+    for entry in cache.glob("*_0"):
+        raw = entry.read_bytes()
+        at = raw.find(needle)
+        if at < 0:
+            continue
+        start = raw.find(b"wOF2", at)
+        if start < 0:
+            continue
+        length = struct.unpack(">I", raw[start + 8 : start + 12])[0]
+        return raw[start : start + length]
+    return None
+
+
+def convert(woff2, target):
+    with tempfile.TemporaryDirectory() as work:
+        source = Path(work) / "face.woff2"
+        source.write_bytes(woff2)
+        subprocess.run(["woff2_decompress", str(source)], check=True, capture_output=True)
+        produced = next(Path(work).glob("face.[to]tf"))
+        target.write_bytes(produced.read_bytes())
+        return produced.suffix
+
+
+def main():
+    cache = Path(sys.argv[1]) if len(sys.argv) > 1 else default_cache()
+    folder = Path(sys.argv[2]) if len(sys.argv) > 2 else default_folder()
+    folder.mkdir(parents=True, exist_ok=True)
+    for name, label in FACES.items():
+        woff2 = find_font(cache, name)
+        if woff2 is None:
+            print(f"missing {label}")
+            continue
+        temp = folder / label
+        suffix = convert(woff2, temp)
+        temp.rename(folder / f"{label}{suffix}")
+        print(f"{label}{suffix}")
+
+
+main()

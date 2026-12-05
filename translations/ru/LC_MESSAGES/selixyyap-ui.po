@@ -1,0 +1,218 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ru\n"
+
+msgid "account.settings"
+msgstr "Настройки"
+
+msgid "bot_modal.choose_files"
+msgstr "Выбрать файлы"
+
+msgid "call.layout.live"
+msgstr "ПРЯМОЙ ЭФИР"
+
+msgid "call.layout.muted"
+msgstr "Сайты с отключенным звуком"
+
+msgid "call.share.switch"
+msgstr "переключить"
+
+msgid "common.advanced"
+msgstr "Дополнительные настройки"
+
+msgid "common.block"
+msgstr "Блокировать"
+
+msgid "common.cancel"
+msgstr "Отмена"
+
+msgid "common.close"
+msgstr "Закрыть"
+
+msgid "common.copy"
+msgstr "Копировать"
+
+msgid "common.dark"
+msgstr "Тёмная"
+
+msgid "common.default"
+msgstr "По умолчанию"
+
+msgid "common.delete"
+msgstr "Удалить"
+
+msgid "common.edit"
+msgstr "Изменить"
+
+msgid "common.emoji"
+msgstr "Эмодзи"
+
+msgid "common.exit_full_screen"
+msgstr "выход из полноэкранного режима"
+
+msgid "common.light"
+msgstr "Светлая"
+
+msgid "common.link"
+msgstr "ссылка"
+
+msgid "common.medium"
+msgstr "Средний"
+
+msgid "common.mute"
+msgstr "отключить звук"
+
+msgid "common.name"
+msgstr "Название"
+
+msgid "common.name_2"
+msgstr "Название"
+
+msgid "common.never"
+msgstr "Никогда"
+
+msgid "common.new"
+msgstr "НОВИНКА"
+
+msgid "common.next"
+msgstr "Далее"
+
+msgid "common.none"
+msgstr "Нет"
+
+msgid "common.off"
+msgstr "ВЫКЛ"
+
+msgid "common.open"
+msgstr "открыть"
+
+msgid "common.preview"
+msgstr "ПРЕДВАРИТЕЛЬНАЯ ВЕРСИЯ"
+
+msgid "common.search"
+msgstr "поиск"
+
+msgid "common.send"
+msgstr "Отправить"
+
+msgid "common.show_more"
+msgstr "Развернуть"
+
+msgid "common.turn_off_camera"
+msgstr "Отключить камеру"
+
+msgid "common.turn_on_camera"
+msgstr "Включить камеру"
+
+msgid "common.unknown"
+msgstr "Неизвестно"
+
+msgid "common.unmute"
+msgstr "включение звука"
+
+msgid "composer.cut"
+msgstr "Вырезать"
+
+msgid "composer.more_options"
+msgstr "дополнительные параметры"
+
+msgid "composer.paste"
+msgstr "Вставить"
+
+msgid "composer.select_all"
+msgstr "Выделить все"
+
+msgid "contacts.requests.new"
+msgstr "НОВИНКА"
+
+msgid "dialogs.go_back"
+msgstr "Назад"
+
+msgid "edit.cancel"
+msgstr "Отмена"
+
+msgid "emoji.food_drink"
+msgstr "Еда и напитки"
+
+msgid "found.jump"
+msgstr "перейти"
+
+msgid "gradient.sepia"
+msgstr "Сепия"
+
+msgid "message.attachments.download"
+msgstr "Скачать"
+
+msgid "mfa.confirm"
+msgstr "Подтвердить"
+
+msgid "person_menu.note"
+msgstr "note"
+
+msgid "playback.play"
+msgstr "воспроизведение"
+
+msgid "profile.body.more_actions"
+msgstr "Другие действия"
+
+msgid "profile.full.application"
+msgstr "приложение"
+
+msgid "profile.name_style.font"
+msgstr "Шрифт"
+
+msgid "server_settings.expressions.upload"
+msgstr "Загрузить"
+
+msgid "server_settings.people.more_options"
+msgstr "дополнительные параметры"
+
+msgid "settings.account"
+msgstr "Account"
+
+msgid "settings.camera.camera"
+msgstr "Камера"
+
+msgid "settings.default_keybinds.navigation"
+msgstr "навигация"
+
+msgid "settings.devices.microphone"
+msgstr "Микрофон"
+
+msgid "settings.editor.reset"
+msgstr "Сбросить"
+
+msgid "settings.messages.zoom_level"
+msgstr "Масштаб"
+
+msgid "settings.messaging.yes"
+msgstr "Да"
+
+msgid "settings.messengers.code"
+msgstr "код"
+
+msgid "settings.notifications"
+msgstr "уведомления"
+
+msgid "settings.system"
+msgstr "Система"
+
+msgid "status.today"
+msgstr "Сегодня"
+
+msgid "uploads.got_it"
+msgstr "OK"
+
+
+msgid "typing.one"
+msgstr "{} печатает..."
+
+msgid "typing.two"
+msgstr "{0} и {1} печатают..."
+
+msgid "typing.three"
+msgstr "{0}, {1} и {2} печатают..."
+
+msgid "typing.several"
+msgstr "Несколько человек печатают..."

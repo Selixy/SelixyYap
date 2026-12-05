@@ -1,0 +1,138 @@
+[package]
+name = "selixyyap"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.97"
+publish = false
+license = "GPL-3.0-or-later"
+
+[workspace]
+members = ["crates/selixyyap-core", "crates/selixyyap-discord", "crates/common/i18n", "crates/common/notify", "crates/common/theme", "crates/common/media", "crates/common/model", "crates/common/runtime", "crates/common/instance", "crates/common/playback", "crates/protocol/bridges", "crates/protocol/discord", "crates/application", "crates/common/client", "crates/common/markdown", "crates/common/look", "crates/common/nav", "crates/common/layout", "crates/common/spell", "crates/common/settings", "crates/common/call", "crates/common/side", "crates/common/profile", "crates/gpui/app", "crates/gpui/kit", "crates/gpui/chat/core", "crates/gpui/chat/text", "crates/gpui/chat/people", "crates/gpui/chat/message", "crates/gpui/zones/session", "crates/gpui/zones/signin", "crates/gpui/zones/nav", "crates/gpui/zones/conversation", "crates/gpui/zones/side", "crates/gpui/screens/call", "testing/hosts", "crates/common/expressions", "crates/common/suggest", "crates/common/dialogs", "crates/gpui/screens/common", "crates/gpui/screens/dialogs", "crates/gpui/screens/profile", "crates/gpui/screens/settings", "crates/gpui/screens/server_settings", "crates/common/server_settings", "crates/common/desktop/window", "crates/common/desktop/policy", "crates/common/desktop/register", "crates/common/desktop/signals/notify", "crates/common/desktop/signals/tray", "crates/common/desktop/input/keybinds", "crates/common/desktop/input/transfer", "crates/common/desktop/input/launch", "crates/common/desktop/update", "crates/gpui/constants"]
+default-members = ["."]
+exclude = ["vendor/webrtc-sys", "vendor/davey", "vendor/deep_filter", "vendor/x264-src", "vendor/ffmpeg-src", "vendor/gpui"]
+resolver = "3"
+
+# Lints beyond Clippy's defaults, for every crate in the workspace. scripts/check
+# denies warnings, so each of these fails the check.
+[workspace.lints.rust]
+rust_2018_idioms = { level = "warn", priority = -1 }
+
+[workspace.lints.clippy]
+# Copies and allocations the code doesn't need.
+assigning_clones = "warn"
+format_collect = "warn"
+format_push_string = "warn"
+implicit_clone = "warn"
+needless_collect = "warn"
+needless_pass_by_ref_mut = "warn"
+redundant_clone = "warn"
+# Leftovers and mistakes, none in the code now.
+dbg_macro = "warn"
+empty_drop = "warn"
+get_unwrap = "warn"
+mem_forget = "warn"
+rc_mutex = "warn"
+rest_pat_in_fully_bound_structs = "warn"
+todo = "warn"
+unimplemented = "warn"
+verbose_file_reads = "warn"
+# An allowed lint says why, with `reason = "..."`. Why unsafe code is sound is
+# written in its folder's notes, as the code takes no comments.
+allow_attributes_without_reason = "warn"
+semicolon_if_nothing_returned = "warn"
+
+[lints]
+workspace = true
+
+[features]
+# The release's features: Discord, and the messengers through the sidecar.
+default = ["discord", "bridges"]
+# selixyyap-core/default too, though it adds only discord: --workspace selects
+# selixyyap-core with its default features, and without them here a plain
+# cargo build would have a feature set of its own and compile selixyyap-core,
+# the window and the binary again beside scripts/check's build.
+discord = ["selixyyap-core/discord", "selixyyap-core/default"]
+# WhatsApp, Messenger, Instagram and LinkedIn through the selixyyap-sidecar process.
+bridges = ["selixyyap-core/bridges"]
+
+[dependencies]
+anyhow.workspace = true
+selixyyap-core = { path = "crates/selixyyap-core", default-features = false }
+# The window, which is the whole program besides its few commands.
+selixyyap-gpui = { path = "crates/gpui/app" }
+# The log, memory, the streaming process and one SelixyYap for each data folder.
+selixyyap-instance = { path = "crates/common/instance", features = ["discord", "window"] }
+selixyyap-desktop-register = { path = "crates/common/desktop/register" }
+selixyyap-desktop-update = { path = "crates/common/desktop/update" }
+
+[workspace.dependencies]
+anyhow = "1"
+# Message times in the local time zone.
+chrono = { version = "0.4.45", default-features = false, features = ["clock", "std"] }
+directories = "6"
+futures-util = "0.3"
+# The GPUI window. naga: `termcolor` is what codespan-reporting turns on.
+gpui = "=0.2.2"
+naga = { version = "=27.0.3", default-features = false, features = ["termcolor"] }
+keyring = "=4.2.0"
+livekit = { version = "=0.7.48", features = ["rustls-tls-native-roots", "rustls-tls-webpki-roots"] }
+rustls = { version = "0.23", features = ["aws_lc_rs"] }
+serde = { version = "1", features = ["derive", "rc"] }
+serde_json = "1"
+tempfile = "3"
+tokio = { version = "1", features = ["rt-multi-thread", "sync", "time", "net"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+uuid = { version = "1", features = ["v4", "serde"] }
+url = "2"
+
+# Cargo does not inherit the SDK's patches through a git dependency.
+[patch.crates-io]
+webrtc-sys = { path = "vendor/webrtc-sys" }
+davey = { path = "vendor/davey" }
+tungstenite = { path = "vendor/tungstenite" }
+# GPUI 0.2.2, the new window's toolkit, with SelixyYap's idle sleep; see
+# vendor/gpui/README.selixyyap.md.
+gpui = { path = "vendor/gpui" }
+
+[profile.dev]
+debug = "line-tables-only"
+
+[profile.dev.package."*"]
+debug = false
+
+# DeepFilterNet, the Discord microphone's noise suppression, runs on tract.
+# Unoptimized it can't keep up with the microphone, and tract-core's debug
+# assertions reject the model's graph ("duplicate name /convt3/Conv.bias").
+[profile.dev.package.tract-core]
+opt-level = 3
+debug-assertions = false
+[profile.dev.package.tract-linalg]
+opt-level = 3
+[profile.dev.package.tract-data]
+opt-level = 3
+[profile.dev.package.deep_filter]
+opt-level = 3
+[profile.dev.package.ndarray]
+opt-level = 3
+[profile.dev.package.rustfft]
+opt-level = 3
+
+# No LTO: on one source, thin LTO grew the Linux binary from 216.5 MiB to
+# 226.6 (zstd 60.8 to 63.1) and the Windows installer from 57.0 MiB to 60.8,
+# by inlining more, for CPU and memory that measured the same. "off", as
+# false still runs LTO within each crate.
+[profile.release]
+lto = "off"
+strip = true
+
+# Optimized like release, with symbols and incremental builds: for
+# measurements and profiling. Builds people use stay release.
+[profile.measure]
+inherits = "release"
+strip = false
+incremental = true
+
+# The profile for tests, local runs and checks.
+[profile.fast]
+inherits = "measure"

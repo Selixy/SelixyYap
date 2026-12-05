@@ -1,0 +1,76 @@
+#!/usr/bin/env bash
+# Formatting, doc links, Clippy, tests and a smoke run of the default build,
+# the window with Discord.
+# Usage: scripts/check [--fast]
+# --fast builds with the `fast` profile, which local work uses. Each step
+# prints `=== step` and `rc=N` when it ends; its full output is in
+# target/check/. The script exits non-zero when any step failed, after running
+# them all.
+set -uo pipefail
+cd "$(dirname "${BASH_SOURCE[0]}")/.."
+
+# Without Nix, it uses the tools already installed.
+if [[ -z "${IN_NIX_SHELL:-}" ]] && command -v nix >/dev/null; then
+  exec nix develop path:./nix --command "$0" "$@"
+fi
+
+profile=()
+profile_dir=debug
+for argument in "$@"; do
+  case $argument in
+    --fast) profile=(--profile fast) profile_dir=fast ;;
+    *) echo "usage: scripts/check [--fast]" >&2; exit 2 ;;
+  esac
+done
+
+logs=target/check
+mkdir -p "$logs"
+rm -f "$logs"/*.log "$logs"/*.rc
+
+# Runs a step and prints its report.
+run() {
+  local name=$1
+  shift
+  local start=$SECONDS
+  "$@" >"$logs/$name.log" 2>&1
+  local rc=$?
+  echo "$rc" >"$logs/$name.rc"
+  local report
+  report="=== $name: $*"$'\n'"rc=$rc ($((SECONDS - start)) s)"
+  if [[ $rc -ne 0 ]]; then
+    # Rust's own diagnostics, without the C compilers' warnings around them,
+    # or the end of the output when there are none.
+    report+=$'\n'$(grep -E -A12 '^(error|warning)(\[|:)|^test .* FAILED|panicked at' "$logs/$name.log" | head -80 ||
+      tail -20 "$logs/$name.log")
+    report+=$'\n'"(full output: $logs/$name.log)"
+  fi
+  printf '%s\n' "$report"
+}
+
+clippy=(cargo clippy --locked "${profile[@]}" --all-targets)
+steps=(fmt doc-links i18n clippy test build smoke)
+
+run fmt cargo fmt --all -- --check
+run doc-links scripts/check-doc-links
+run i18n scripts/i18n check
+run clippy "${clippy[@]}" --workspace -- -D warnings
+run test cargo test --locked "${profile[@]}" --workspace
+run build cargo build --locked "${profile[@]}" --workspace
+# The binary the build step made: `cargo run` would resolve the dependencies'
+# features for selixyyap alone, not the workspace, and compile it again.
+if [[ "$(cat "$logs/build.rc")" == 0 ]]; then
+  run smoke "target/$profile_dir/selixyyap" --smoke-test
+else
+  echo "=== smoke: skipped, as the build failed"
+fi
+
+failed=()
+for name in "${steps[@]}"; do
+  # A step without a result was skipped.
+  [[ ! -e "$logs/$name.rc" || "$(cat "$logs/$name.rc")" == 0 ]] || failed+=("$name")
+done
+if [[ ${#failed[@]} -gt 0 ]]; then
+  echo "FAILED: ${failed[*]}"
+  exit 1
+fi
+echo "All checks passed."

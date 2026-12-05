@@ -1,0 +1,30 @@
+[package]
+name = "selixyyap-i18n"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.97"
+publish = false
+license = "GPL-3.0-or-later"
+
+[lints]
+workspace = true
+
+[lib]
+# No documentation examples run as tests: rustdoc would read the whole
+# crate on every `cargo test` for none.
+doctest = false
+
+[features]
+# Discord's message timestamps, through selixyyap-discord; the same feature as selixyyap-core's.
+discord = ["dep:selixyyap-discord"]
+
+[dependencies]
+chrono.workspace = true
+serde.workspace = true
+# The system's language, to start in it.
+sys-locale = "0.3"
+selixyyap-discord = { path = "../../selixyyap-discord", optional = true }
+
+[dev-dependencies]
+serde_json.workspace = true
+tempfile.workspace = true

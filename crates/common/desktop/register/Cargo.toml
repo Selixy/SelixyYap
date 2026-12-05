@@ -1,0 +1,28 @@
+[package]
+name = "selixyyap-desktop-register"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.97"
+publish = false
+license = "GPL-3.0-or-later"
+
+[lints]
+workspace = true
+
+[lib]
+doctest = false
+
+[dependencies]
+selixyyap-core = { path = "../../../selixyyap-core", default-features = false, features = ["discord"] }
+selixyyap-instance = { path = "../../instance" }
+selixyyap-desktop-launch = { path = "../input/launch" }
+tracing.workspace = true
+
+[target.'cfg(target_os = "linux")'.dependencies]
+tempfile.workspace = true
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.61", features = ["Win32_Foundation", "Win32_System_Registry"] }
+
+[dev-dependencies]
+tempfile.workspace = true

@@ -1,0 +1,211 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: cs\n"
+
+msgid "account.settings"
+msgstr "Nastavení"
+
+msgid "bot_modal.choose_files"
+msgstr "Zvolit soubory"
+
+msgid "call.layout.live"
+msgstr "ŽIVĚ"
+
+msgid "call.layout.muted"
+msgstr "Ztlumeno"
+
+msgid "common.advanced"
+msgstr "Rozšířená nastavení"
+
+msgid "common.block"
+msgstr "Blokovat"
+
+msgid "common.cancel"
+msgstr "Zrušit"
+
+msgid "common.close"
+msgstr "Zavřít"
+
+msgid "common.copy"
+msgstr "Kopírovat"
+
+msgid "common.dark"
+msgstr "Tmavá"
+
+msgid "common.default"
+msgstr "Výchozí"
+
+msgid "common.delete"
+msgstr "Smazat"
+
+msgid "common.edit"
+msgstr "Upravit"
+
+msgid "common.emoji"
+msgstr "Emodži"
+
+msgid "common.exit_full_screen"
+msgstr "ukončit režim celé obrazovky"
+
+msgid "common.light"
+msgstr "Světlé"
+
+msgid "common.link"
+msgstr "odkaz"
+
+msgid "common.medium"
+msgstr "Střední"
+
+msgid "common.mute"
+msgstr "ztlumit"
+
+msgid "common.name"
+msgstr "Název"
+
+msgid "common.name_2"
+msgstr "Název"
+
+msgid "common.never"
+msgstr "Nikdy"
+
+msgid "common.new"
+msgstr "NOVÉ"
+
+msgid "common.next"
+msgstr "Další"
+
+msgid "common.none"
+msgstr "Žádné"
+
+msgid "common.off"
+msgstr "Vypnuto"
+
+msgid "common.open"
+msgstr "otevřít"
+
+msgid "common.preview"
+msgstr "NÁHLED"
+
+msgid "common.search"
+msgstr "search"
+
+msgid "common.send"
+msgstr "Odeslat"
+
+msgid "common.show_more"
+msgstr "Zobrazit více"
+
+msgid "common.turn_off_camera"
+msgstr "Vypnout kameru"
+
+msgid "common.turn_on_camera"
+msgstr "Zapnout kameru"
+
+msgid "common.unknown"
+msgstr "Neznámé"
+
+msgid "common.unmute"
+msgstr "zapnout zvuk"
+
+msgid "composer.cut"
+msgstr "Vyjmout"
+
+msgid "composer.more_options"
+msgstr "další možnosti"
+
+msgid "composer.paste"
+msgstr "Vložit"
+
+msgid "composer.select_all"
+msgstr "Vybrat vše"
+
+msgid "contacts.requests.new"
+msgstr "NOVÉ"
+
+msgid "dialogs.go_back"
+msgstr "Zpět"
+
+msgid "edit.cancel"
+msgstr "Zrušit"
+
+msgid "emoji.food_drink"
+msgstr "Jídlo a pití"
+
+msgid "found.jump"
+msgstr "přejít"
+
+msgid "gradient.sepia"
+msgstr "Sépie"
+
+msgid "message.attachments.download"
+msgstr "Stáhnout"
+
+msgid "message.show_less"
+msgstr "Zobrazit méně"
+
+msgid "mfa.confirm"
+msgstr "Potvrdit"
+
+msgid "person_menu.note"
+msgstr "pozn"
+
+msgid "playback.pause"
+msgstr "pozastavit"
+
+msgid "playback.play"
+msgstr "přehrát"
+
+msgid "profile.body.more_actions"
+msgstr "Další akce"
+
+msgid "profile.full.application"
+msgstr "aplikace"
+
+msgid "profile.name_style.font"
+msgstr "Písmo"
+
+msgid "server_settings.expressions.upload"
+msgstr "Nahrát"
+
+msgid "server_settings.people.more_options"
+msgstr "další možnosti"
+
+msgid "settings.account"
+msgstr "Account"
+
+msgid "settings.camera.camera"
+msgstr "Kamera"
+
+msgid "settings.default_keybinds.navigation"
+msgstr "navigace"
+
+msgid "settings.devices.microphone"
+msgstr "Mikrofon"
+
+msgid "settings.editor.reset"
+msgstr "Resetovat"
+
+msgid "settings.messages.zoom_level"
+msgstr "Úroveň přiblížení"
+
+msgid "settings.messaging.no"
+msgstr "Ne"
+
+msgid "settings.messaging.yes"
+msgstr "Ano"
+
+msgid "settings.messengers.code"
+msgstr "kód"
+
+msgid "settings.notifications"
+msgstr "oznámení"
+
+msgid "settings.system"
+msgstr "Systém"
+
+msgid "status.today"
+msgstr "Dnes"
+
+msgid "uploads.got_it"
+msgstr "Hotovo"

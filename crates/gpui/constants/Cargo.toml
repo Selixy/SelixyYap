@@ -1,0 +1,18 @@
+[package]
+name = "selixyyap-gpui-constants"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.97"
+publish = false
+license = "GPL-3.0-or-later"
+build = "build.rs"
+
+[lints]
+workspace = true
+
+[lib]
+doctest = false
+
+[dependencies]
+gpui.workspace = true
+image = { version = "0.25", default-features = false, features = ["png"] }

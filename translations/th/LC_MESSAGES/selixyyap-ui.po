@@ -1,0 +1,172 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: th\n"
+
+msgid "account.settings"
+msgstr "การตั้งค่า"
+
+msgid "call.layout.live"
+msgstr "สด"
+
+msgid "call.share.switch"
+msgstr "สวิตช์"
+
+msgid "common.advanced"
+msgstr "ขั้นสูง"
+
+msgid "common.block"
+msgstr "บล็อก"
+
+msgid "common.cancel"
+msgstr "ยกเลิก"
+
+msgid "common.close"
+msgstr "ปิด"
+
+msgid "common.copy"
+msgstr "คัดลอก"
+
+msgid "common.dark"
+msgstr "มืด"
+
+msgid "common.default"
+msgstr "ค่าเริ่มต้น"
+
+msgid "common.delete"
+msgstr "ลบ"
+
+msgid "common.edit"
+msgstr "แก้ไข"
+
+msgid "common.emoji"
+msgstr "อีโมจิ"
+
+msgid "common.exit_full_screen"
+msgstr "ออกจากการแสดงแบบเต็มหน้าจอ"
+
+msgid "common.light"
+msgstr "สว่าง"
+
+msgid "common.link"
+msgstr "ลิงก์"
+
+msgid "common.medium"
+msgstr "ปานกลาง"
+
+msgid "common.name"
+msgstr "ชื่อ"
+
+msgid "common.name_2"
+msgstr "ชื่อ"
+
+msgid "common.never"
+msgstr "ไม่ต้องเลย"
+
+msgid "common.new"
+msgstr "ใหม่"
+
+msgid "common.next"
+msgstr "ถัดไป"
+
+msgid "common.none"
+msgstr "ไม่มี"
+
+msgid "common.search"
+msgstr "ค้นหา"
+
+msgid "common.send"
+msgstr "ส่ง"
+
+msgid "common.show_more"
+msgstr "แสดงเพิ่มเติม"
+
+msgid "common.turn_off_camera"
+msgstr "ปิดกล้อง"
+
+msgid "common.turn_on_camera"
+msgstr "เปิดกล้อง"
+
+msgid "common.unknown"
+msgstr "ไม่รู้จัก"
+
+msgid "composer.cut"
+msgstr "ตัด"
+
+msgid "composer.more_options"
+msgstr "ตัวเลือกเพิ่มเติม"
+
+msgid "composer.paste"
+msgstr "วาง"
+
+msgid "composer.select_all"
+msgstr "เลือกทั้งหมด"
+
+msgid "contacts.requests.new"
+msgstr "ใหม่"
+
+msgid "dialogs.go_back"
+msgstr "ย้อนกลับ"
+
+msgid "edit.cancel"
+msgstr "ยกเลิก"
+
+msgid "emoji.food_drink"
+msgstr "อาหารและเครื่องดื่ม"
+
+msgid "gradient.sepia"
+msgstr "ซีเปีย"
+
+msgid "message.show_less"
+msgstr "แสดงน้อยลง"
+
+msgid "mfa.confirm"
+msgstr "ยืนยัน"
+
+msgid "profile.body.more_actions"
+msgstr "การทำงานเพิ่มเติม"
+
+msgid "profile.full.application"
+msgstr "แอปพลิเคชัน"
+
+msgid "profile.name_style.font"
+msgstr "แบบอักษร"
+
+msgid "server_settings.expressions.upload"
+msgstr "อัปโหลด"
+
+msgid "server_settings.people.more_options"
+msgstr "ตัวเลือกเพิ่มเติม"
+
+msgid "settings.account"
+msgstr "Account"
+
+msgid "settings.camera.camera"
+msgstr "กล้องถ่ายรูป"
+
+msgid "settings.default_keybinds.navigation"
+msgstr "การนำทาง"
+
+msgid "settings.editor.reset"
+msgstr "รีเซ็ต"
+
+msgid "settings.messages.zoom_level"
+msgstr "ระดับการซูม"
+
+msgid "settings.messaging.no"
+msgstr "ไม่"
+
+msgid "settings.messaging.yes"
+msgstr "ใช่"
+
+msgid "settings.messengers.code"
+msgstr "โค้ด"
+
+msgid "settings.system"
+msgstr "ระบบ"
+
+msgid "status.today"
+msgstr "วันนี้"
+
+msgid "uploads.got_it"
+msgstr "รับทราบ"

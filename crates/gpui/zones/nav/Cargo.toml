@@ -1,0 +1,26 @@
+[package]
+name = "selixyyap-gpui-nav"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.97"
+publish = false
+license = "GPL-3.0-or-later"
+
+[lints]
+workspace = true
+
+[lib]
+doctest = false
+
+[dependencies]
+gpui.workspace = true
+selixyyap-call = { path = "../../../common/call" }
+selixyyap-chat = { path = "../../chat/message" }
+selixyyap-core = { path = "../../../selixyyap-core", default-features = false, features = ["discord"] }
+selixyyap-gpui-call = { path = "../../screens/call" }
+selixyyap-gpui-kit = { path = "../../kit" }
+selixyyap-gpui-session = { path = "../session" }
+selixyyap-layout = { path = "../../../common/layout" }
+selixyyap-look = { path = "../../../common/look" }
+selixyyap-nav = { path = "../../../common/nav" }
+selixyyap-notify = { path = "../../../common/notify" }

@@ -1,0 +1,3 @@
+// SelixyYap's icon, which Explorer shows for selixyyap.exe and its shortcuts, and the
+// window loads by its number (crates/common/desktop/window). scripts/make-windows-icon draws it.
+1 ICON "selixyyap.ico"

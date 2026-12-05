@@ -1,0 +1,218 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: it\n"
+
+msgid "account.settings"
+msgstr "Impostazioni"
+
+msgid "call.layout.live"
+msgstr "IN DIRETTA"
+
+msgid "call.layout.muted"
+msgstr "Con audio disattivato"
+
+msgid "call.share.switch"
+msgstr "strumento per il passaggio ad altri elementi"
+
+msgid "common.advanced"
+msgstr "Avanzate"
+
+msgid "common.block"
+msgstr "Blocca"
+
+msgid "common.cancel"
+msgstr "Annulla"
+
+msgid "common.copy"
+msgstr "Copia"
+
+msgid "common.dark"
+msgstr "Scuro"
+
+msgid "common.default"
+msgstr "Predefinito"
+
+msgid "common.delete"
+msgstr "Elimina"
+
+msgid "common.edit"
+msgstr "Modifica"
+
+msgid "common.emoji"
+msgstr "Emoji"
+
+msgid "common.exit_full_screen"
+msgstr "esci da schermo intero"
+
+msgid "common.light"
+msgstr "Chiaro"
+
+msgid "common.link"
+msgstr "link"
+
+msgid "common.medium"
+msgstr "Medio"
+
+msgid "common.mute"
+msgstr "disattiva audio"
+
+msgid "common.name"
+msgstr "Nome"
+
+msgid "common.name_2"
+msgstr "Nome"
+
+msgid "common.never"
+msgstr "Mai"
+
+msgid "common.new"
+msgstr "NOVITÀ"
+
+msgid "common.next"
+msgstr "Avanti"
+
+msgid "common.none"
+msgstr "Nessun dato"
+
+msgid "common.off"
+msgstr "Off"
+
+msgid "common.open"
+msgstr "apri"
+
+msgid "common.preview"
+msgstr "ANTEPRIMA"
+
+msgid "common.search"
+msgstr "ricerca"
+
+msgid "common.send"
+msgstr "Invia"
+
+msgid "common.show_more"
+msgstr "Espandi"
+
+msgid "common.turn_off_camera"
+msgstr "Disattiva videocamera"
+
+msgid "common.turn_on_camera"
+msgstr "Attiva videocamera"
+
+msgid "common.unknown"
+msgstr "Sconosciuto"
+
+msgid "common.unmute"
+msgstr "riattiva audio"
+
+msgid "composer.cut"
+msgstr "Taglia"
+
+msgid "composer.more_options"
+msgstr "altre opzioni"
+
+msgid "composer.paste"
+msgstr "Incolla"
+
+msgid "composer.select_all"
+msgstr "Seleziona tutto"
+
+msgid "contacts.requests.new"
+msgstr "NOVITÀ"
+
+msgid "dialogs.go_back"
+msgstr "Indietro"
+
+msgid "edit.cancel"
+msgstr "Annulla"
+
+msgid "emoji.food_drink"
+msgstr "Cibi e bevande"
+
+msgid "found.jump"
+msgstr "vai"
+
+msgid "gradient.sepia"
+msgstr "Seppia"
+
+msgid "message.attachments.download"
+msgstr "Scarica"
+
+msgid "message.show_less"
+msgstr "Comprimi"
+
+msgid "mfa.confirm"
+msgstr "Conferma"
+
+msgid "person_menu.note"
+msgstr "nota"
+
+msgid "playback.pause"
+msgstr "pausa"
+
+msgid "playback.play"
+msgstr "riproduci"
+
+msgid "profile.body.more_actions"
+msgstr "Altre azioni"
+
+msgid "profile.full.application"
+msgstr "applicazione"
+
+msgid "profile.name_style.font"
+msgstr "Carattere"
+
+msgid "server_settings.expressions.upload"
+msgstr "Carica"
+
+msgid "server_settings.people.more_options"
+msgstr "altre opzioni"
+
+msgid "settings.account"
+msgstr "Account"
+
+msgid "settings.camera.camera"
+msgstr "Videocamera"
+
+msgid "settings.default_keybinds.navigation"
+msgstr "navigazione"
+
+msgid "settings.devices.microphone"
+msgstr "Microfono"
+
+msgid "settings.editor.reset"
+msgstr "Reimposta"
+
+msgid "settings.messages.zoom_level"
+msgstr "Livello di zoom"
+
+msgid "settings.messaging.no"
+msgstr "No"
+
+msgid "settings.messaging.yes"
+msgstr "Sì"
+
+msgid "settings.messengers.code"
+msgstr "codice"
+
+msgid "settings.system"
+msgstr "Sistema"
+
+msgid "status.today"
+msgstr "Oggi"
+
+msgid "uploads.got_it"
+msgstr "Ok"
+
+
+msgid "typing.one"
+msgstr "{} sta scrivendo..."
+
+msgid "typing.two"
+msgstr "{0} e {1} stanno scrivendo..."
+
+msgid "typing.three"
+msgstr "{0}, {1} e {2} stanno scrivendo..."
+
+msgid "typing.several"
+msgstr "Diverse persone stanno scrivendo..."

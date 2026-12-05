@@ -1,0 +1,35 @@
+[package]
+name = "selixyyap-instance"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.97"
+publish = false
+license = "GPL-3.0-or-later"
+
+[lints]
+workspace = true
+
+[lib]
+doctest = false
+
+[features]
+discord = ["selixyyap-core/discord"]
+window = ["dep:raw-window-handle", "dep:wayland-backend", "dep:wayland-client", "dep:wayland-protocols", "dep:windows-sys"]
+
+[dependencies]
+selixyyap-core = { path = "../../selixyyap-core", default-features = false }
+anyhow.workspace = true
+tracing.workspace = true
+
+[target.'cfg(target_os = "linux")'.dependencies]
+raw-window-handle = { version = "0.6.2", optional = true }
+wayland-client = { version = "0.31.15", optional = true }
+wayland-backend = { version = "0.3.17", features = ["client_system"], optional = true }
+wayland-protocols = { version = "0.32.13", features = ["client", "staging"], optional = true }
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.61", features = ["Win32_Foundation", "Win32_Security", "Win32_System_Console", "Win32_System_Threading", "Win32_UI_WindowsAndMessaging"], optional = true }
+
+[dev-dependencies]
+selixyyap-core = { path = "../../selixyyap-core", default-features = false, features = ["discord"] }
+tempfile.workspace = true

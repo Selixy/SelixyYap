@@ -1,0 +1,227 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: nl\n"
+
+msgid "account.settings"
+msgstr "Instellingen"
+
+msgid "bot_modal.choose_files"
+msgstr "Bestanden kiezen"
+
+msgid "call.layout.live"
+msgstr "LIVE"
+
+msgid "call.layout.muted"
+msgstr "Geluid uit"
+
+msgid "call.share.switch"
+msgstr "schakelaar"
+
+msgid "common.advanced"
+msgstr "Geavanceerd"
+
+msgid "common.block"
+msgstr "Blokkeren"
+
+msgid "common.cancel"
+msgstr "Annuleren"
+
+msgid "common.close"
+msgstr "Sluiten"
+
+msgid "common.copy"
+msgstr "Kopiëren"
+
+msgid "common.dark"
+msgstr "Donker"
+
+msgid "common.default"
+msgstr "Standaard"
+
+msgid "common.delete"
+msgstr "Verwijderen"
+
+msgid "common.edit"
+msgstr "Bewerken"
+
+msgid "common.emoji"
+msgstr "Emoji's"
+
+msgid "common.exit_full_screen"
+msgstr "volledig scherm sluiten"
+
+msgid "common.light"
+msgstr "Licht"
+
+msgid "common.link"
+msgstr "link"
+
+msgid "common.medium"
+msgstr "Gemiddeld"
+
+msgid "common.mute"
+msgstr "geluid uitzetten"
+
+msgid "common.name"
+msgstr "Naam"
+
+msgid "common.name_2"
+msgstr "Naam"
+
+msgid "common.never"
+msgstr "Nooit"
+
+msgid "common.new"
+msgstr "NIEUW"
+
+msgid "common.next"
+msgstr "Volgende"
+
+msgid "common.none"
+msgstr "Geen"
+
+msgid "common.off"
+msgstr "Uit"
+
+msgid "common.open"
+msgstr "openen"
+
+msgid "common.preview"
+msgstr "VOORBEELD"
+
+msgid "common.search"
+msgstr "zoeken"
+
+msgid "common.send"
+msgstr "Verzenden"
+
+msgid "common.show_more"
+msgstr "Meer bekijken"
+
+msgid "common.turn_off_camera"
+msgstr "Camera uitzetten"
+
+msgid "common.turn_on_camera"
+msgstr "Camera aanzetten"
+
+msgid "common.unknown"
+msgstr "Onbekend"
+
+msgid "common.unmute"
+msgstr "geluid aanzetten"
+
+msgid "composer.cut"
+msgstr "Knippen"
+
+msgid "composer.more_options"
+msgstr "meer opties"
+
+msgid "composer.paste"
+msgstr "Plakken"
+
+msgid "composer.select_all"
+msgstr "Alles selecteren"
+
+msgid "contacts.requests.new"
+msgstr "NIEUW"
+
+msgid "dialogs.go_back"
+msgstr "Terug"
+
+msgid "edit.cancel"
+msgstr "Annuleren"
+
+msgid "emoji.food_drink"
+msgstr "Eten en drinken"
+
+msgid "found.jump"
+msgstr "Gaan naar"
+
+msgid "gradient.sepia"
+msgstr "Sepia"
+
+msgid "message.attachments.download"
+msgstr "Downloaden"
+
+msgid "message.show_less"
+msgstr "Minder bekijken"
+
+msgid "mfa.confirm"
+msgstr "Bevestigen"
+
+msgid "person_menu.note"
+msgstr "opmerking"
+
+msgid "playback.pause"
+msgstr "onderbreken"
+
+msgid "playback.play"
+msgstr "afspelen"
+
+msgid "profile.body.more_actions"
+msgstr "Meer acties"
+
+msgid "profile.full.application"
+msgstr "app"
+
+msgid "profile.name_style.font"
+msgstr "Lettertype"
+
+msgid "server_settings.expressions.upload"
+msgstr "Uploaden"
+
+msgid "server_settings.people.more_options"
+msgstr "meer opties"
+
+msgid "settings.account"
+msgstr "Account"
+
+msgid "settings.camera.camera"
+msgstr "Camera"
+
+msgid "settings.default_keybinds.navigation"
+msgstr "navigatie"
+
+msgid "settings.devices.microphone"
+msgstr "Microfoon"
+
+msgid "settings.editor.reset"
+msgstr "Resetten"
+
+msgid "settings.messages.zoom_level"
+msgstr "Zoomniveau"
+
+msgid "settings.messaging.no"
+msgstr "Nee"
+
+msgid "settings.messaging.yes"
+msgstr "Ja"
+
+msgid "settings.messengers.code"
+msgstr "code"
+
+msgid "settings.notifications"
+msgstr "meldingen"
+
+msgid "settings.system"
+msgstr "Systeem"
+
+msgid "status.today"
+msgstr "Vandaag"
+
+msgid "uploads.got_it"
+msgstr "Begrepen"
+
+
+msgid "typing.one"
+msgstr "{} is aan het typen..."
+
+msgid "typing.two"
+msgstr "{0} en {1} zijn aan het typen..."
+
+msgid "typing.three"
+msgstr "{0}, {1} en {2} zijn aan het typen..."
+
+msgid "typing.several"
+msgstr "Meerdere mensen zijn aan het typen..."

@@ -1,0 +1,227 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: sv-SE\n"
+
+msgid "account.settings"
+msgstr "Inställningar"
+
+msgid "bot_modal.choose_files"
+msgstr "Välj filer"
+
+msgid "call.layout.live"
+msgstr "LIVE"
+
+msgid "call.layout.muted"
+msgstr "Ljudet avstängt"
+
+msgid "call.share.switch"
+msgstr "växel"
+
+msgid "common.advanced"
+msgstr "Avancerat"
+
+msgid "common.block"
+msgstr "Blockera"
+
+msgid "common.cancel"
+msgstr "Avbryt"
+
+msgid "common.close"
+msgstr "Stäng"
+
+msgid "common.copy"
+msgstr "Kopiera"
+
+msgid "common.dark"
+msgstr "Mörk"
+
+msgid "common.default"
+msgstr "Standard"
+
+msgid "common.delete"
+msgstr "Ta bort"
+
+msgid "common.edit"
+msgstr "Redigera"
+
+msgid "common.emoji"
+msgstr "Emoji"
+
+msgid "common.exit_full_screen"
+msgstr "avsluta helskärmsläge"
+
+msgid "common.light"
+msgstr "Ljust"
+
+msgid "common.link"
+msgstr "länk"
+
+msgid "common.medium"
+msgstr "Medelstark"
+
+msgid "common.mute"
+msgstr "ljud av"
+
+msgid "common.name"
+msgstr "Namn"
+
+msgid "common.name_2"
+msgstr "Namn"
+
+msgid "common.never"
+msgstr "Aldrig"
+
+msgid "common.new"
+msgstr "NYTT"
+
+msgid "common.next"
+msgstr "Nästa"
+
+msgid "common.none"
+msgstr "Inga"
+
+msgid "common.off"
+msgstr "Av"
+
+msgid "common.open"
+msgstr "öppna"
+
+msgid "common.preview"
+msgstr "FÖRHANDSVERSION"
+
+msgid "common.search"
+msgstr "sök"
+
+msgid "common.send"
+msgstr "Skicka"
+
+msgid "common.show_more"
+msgstr "Visa fler"
+
+msgid "common.turn_off_camera"
+msgstr "Stäng av kameran"
+
+msgid "common.turn_on_camera"
+msgstr "Slå på kameran"
+
+msgid "common.unknown"
+msgstr "Okänd"
+
+msgid "common.unmute"
+msgstr "slå på ljudet"
+
+msgid "composer.cut"
+msgstr "Klipp ut"
+
+msgid "composer.more_options"
+msgstr "fler alternativ"
+
+msgid "composer.paste"
+msgstr "Klistra in"
+
+msgid "composer.select_all"
+msgstr "Välj alla"
+
+msgid "contacts.requests.new"
+msgstr "NYTT"
+
+msgid "dialogs.go_back"
+msgstr "Föregående"
+
+msgid "edit.cancel"
+msgstr "Avbryt"
+
+msgid "emoji.food_drink"
+msgstr "Mat och dryck"
+
+msgid "found.jump"
+msgstr "fortsätta"
+
+msgid "gradient.sepia"
+msgstr "Sepia"
+
+msgid "message.attachments.download"
+msgstr "Ladda ned"
+
+msgid "message.show_less"
+msgstr "Visa färre"
+
+msgid "mfa.confirm"
+msgstr "Bekräfta"
+
+msgid "person_menu.note"
+msgstr "anm"
+
+msgid "playback.pause"
+msgstr "paus"
+
+msgid "playback.play"
+msgstr "spela upp"
+
+msgid "profile.body.more_actions"
+msgstr "Fler åtgärder"
+
+msgid "profile.full.application"
+msgstr "program"
+
+msgid "profile.name_style.font"
+msgstr "Font"
+
+msgid "server_settings.expressions.upload"
+msgstr "Ladda upp"
+
+msgid "server_settings.people.more_options"
+msgstr "fler alternativ"
+
+msgid "settings.account"
+msgstr "Account"
+
+msgid "settings.camera.camera"
+msgstr "Kamera"
+
+msgid "settings.default_keybinds.navigation"
+msgstr "navigering"
+
+msgid "settings.devices.microphone"
+msgstr "Mikrofon"
+
+msgid "settings.editor.reset"
+msgstr "Återställ"
+
+msgid "settings.messages.zoom_level"
+msgstr "Zoomnivå"
+
+msgid "settings.messaging.no"
+msgstr "Nej"
+
+msgid "settings.messaging.yes"
+msgstr "Ja"
+
+msgid "settings.messengers.code"
+msgstr "kod"
+
+msgid "settings.notifications"
+msgstr "aviseringar"
+
+msgid "settings.system"
+msgstr "System"
+
+msgid "status.today"
+msgstr "I dag"
+
+msgid "uploads.got_it"
+msgstr "Uppfattat"
+
+
+msgid "typing.one"
+msgstr "{} skriver..."
+
+msgid "typing.two"
+msgstr "{0} och {1} skriver..."
+
+msgid "typing.three"
+msgstr "{0}, {1} och {2} skriver..."
+
+msgid "typing.several"
+msgstr "Flera personer skriver..."

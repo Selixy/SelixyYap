@@ -1,0 +1,20 @@
+[package]
+name = "selixyyap-chat-core"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.97"
+publish = false
+license = "GPL-3.0-or-later"
+
+[lints]
+workspace = true
+
+[lib]
+doctest = false
+
+[dependencies]
+gpui.workspace = true
+image = { version = "0.25", default-features = false }
+selixyyap-layout = { path = "../../../common/layout" }
+selixyyap-core = { path = "../../../selixyyap-core", default-features = false, features = ["discord"] }
+selixyyap-markdown = { path = "../../../common/markdown" }

@@ -1,0 +1,38 @@
+[package]
+name = "selixyyap-media"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.97"
+publish = false
+license = "GPL-3.0-or-later"
+build = "build.rs"
+
+[lints]
+workspace = true
+
+[lib]
+doctest = false
+
+[features]
+discord = ["dep:selixyyap-discord", "dep:x264-src", "dep:ffmpeg-src"]
+
+[dependencies]
+anyhow.workspace = true
+futures-util.workspace = true
+livekit.workspace = true
+memmap2 = "0.9"
+serde.workspace = true
+selixyyap-discord = { path = "../../selixyyap-discord", optional = true }
+tempfile.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+webrtc-sys = "=0.3.35"
+x264-src = { path = "../../../vendor/x264-src", optional = true }
+ffmpeg-src = { path = "../../../vendor/ffmpeg-src", optional = true }
+
+[build-dependencies]
+cc = "1"
+webrtc-sys-build = "0.3.18"
+
+[dev-dependencies]
+tokio = { workspace = true, features = ["macros", "rt", "rt-multi-thread"] }

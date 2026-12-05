@@ -1,0 +1,22 @@
+[package]
+name = "selixyyap-gpui-kit"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.97"
+publish = false
+license = "GPL-3.0-or-later"
+
+[lints]
+workspace = true
+
+[lib]
+doctest = false
+
+[dependencies]
+gpui.workspace = true
+selixyyap-spell = { path = "../../common/spell" }
+selixyyap-theme = { path = "../../common/theme" }
+selixyyap-look = { path = "../../common/look" }
+tracing.workspace = true
+selixyyap-gpui-constants = { path = "../constants" }
+unicode-segmentation = "1"

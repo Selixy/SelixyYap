@@ -1,0 +1,191 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: zh-TW\n"
+
+msgid "account.settings"
+msgstr "設定"
+
+msgid "bot_modal.submit"
+msgstr "提交"
+
+msgid "call.layout.live"
+msgstr "直播"
+
+msgid "call.layout.muted"
+msgstr "已設為靜音"
+
+msgid "call.share.switch"
+msgstr "切換"
+
+msgid "common.advanced"
+msgstr "進階"
+
+msgid "common.block"
+msgstr "封鎖"
+
+msgid "common.cancel"
+msgstr "取消"
+
+msgid "common.close"
+msgstr "關閉"
+
+msgid "common.copy"
+msgstr "複製(C)"
+
+msgid "common.dark"
+msgstr "深色"
+
+msgid "common.default"
+msgstr "預設"
+
+msgid "common.delete"
+msgstr "刪除(D)"
+
+msgid "common.edit"
+msgstr "編輯(E)"
+
+msgid "common.emoji"
+msgstr "表情符號"
+
+msgid "common.exit_full_screen"
+msgstr "退出全螢幕"
+
+msgid "common.light"
+msgstr "淺色"
+
+msgid "common.link"
+msgstr "連結"
+
+msgid "common.medium"
+msgstr "中"
+
+msgid "common.name"
+msgstr "名稱"
+
+msgid "common.name_2"
+msgstr "名稱"
+
+msgid "common.never"
+msgstr "一律不要"
+
+msgid "common.new"
+msgstr "新功能"
+
+msgid "common.none"
+msgstr "無"
+
+msgid "common.preview"
+msgstr "預先發布版"
+
+msgid "common.search"
+msgstr "search"
+
+msgid "common.send"
+msgstr "傳送"
+
+msgid "common.show_more"
+msgstr "顯示完整清單"
+
+msgid "common.turn_off_camera"
+msgstr "關閉攝影機"
+
+msgid "common.turn_on_camera"
+msgstr "開啟攝影機"
+
+msgid "common.unknown"
+msgstr "未知"
+
+msgid "composer.cut"
+msgstr "剪下(T)"
+
+msgid "composer.more_options"
+msgstr "更多選項"
+
+msgid "composer.paste"
+msgstr "貼上(P)"
+
+msgid "composer.select_all"
+msgstr "選取全部(A)"
+
+msgid "contacts.requests.new"
+msgstr "新功能"
+
+msgid "dialogs.go_back"
+msgstr "返回"
+
+msgid "edit.cancel"
+msgstr "取消"
+
+msgid "emoji.food_drink"
+msgstr "餐飲"
+
+msgid "found.jump"
+msgstr "跳至另一頁"
+
+msgid "gradient.sepia"
+msgstr "深褐色調"
+
+msgid "message.show_less"
+msgstr "顯示較少"
+
+msgid "mfa.confirm"
+msgstr "確認"
+
+msgid "profile.body.more_actions"
+msgstr "更多動作"
+
+msgid "profile.full.application"
+msgstr "應用程式"
+
+msgid "profile.name_style.font"
+msgstr "字型"
+
+msgid "server_settings.expressions.upload"
+msgstr "上傳"
+
+msgid "server_settings.people.more_options"
+msgstr "更多選項"
+
+msgid "settings.account"
+msgstr "Account"
+
+msgid "settings.default_keybinds.navigation"
+msgstr "導覽"
+
+msgid "settings.editor.reset"
+msgstr "重設"
+
+msgid "settings.messages.zoom_level"
+msgstr "縮放比例"
+
+msgid "settings.messaging.no"
+msgstr "否"
+
+msgid "settings.messaging.yes"
+msgstr "是"
+
+msgid "settings.messengers.code"
+msgstr "程式碼"
+
+msgid "settings.system"
+msgstr "系統"
+
+msgid "status.today"
+msgstr "今天"
+
+msgid "uploads.got_it"
+msgstr "知道了"
+
+
+msgid "typing.one"
+msgstr "{}正在輸入..."
+
+msgid "typing.two"
+msgstr "{0}和{1}正在輸入..."
+
+msgid "typing.three"
+msgstr "{0}、{1}和{2}正在輸入..."
+
+msgid "typing.several"
+msgstr "多人正在輸入..."

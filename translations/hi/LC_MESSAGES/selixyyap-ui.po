@@ -1,0 +1,187 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: hi\n"
+
+msgid "account.settings"
+msgstr "सेटिंग"
+
+msgid "bot_modal.choose_files"
+msgstr "फ़ाइलें चुनें"
+
+msgid "bot_modal.submit"
+msgstr "सबमिट करें"
+
+msgid "call.layout.live"
+msgstr "लाइव"
+
+msgid "call.layout.muted"
+msgstr "आवाज़ बंद की गई"
+
+msgid "call.share.switch"
+msgstr "स्विच करें"
+
+msgid "common.advanced"
+msgstr "ऐडवांस सेटिंग"
+
+msgid "common.block"
+msgstr "ब्लॉक करें"
+
+msgid "common.cancel"
+msgstr "अभी नहीं"
+
+msgid "common.close"
+msgstr "बंद करें"
+
+msgid "common.copy"
+msgstr "प्रतिलिपि बनाएं"
+
+msgid "common.dark"
+msgstr "गहरा"
+
+msgid "common.default"
+msgstr "डिफ़ॉल्ट"
+
+msgid "common.delete"
+msgstr "हटाएं"
+
+msgid "common.edit"
+msgstr "संपादित करें"
+
+msgid "common.emoji"
+msgstr "इमोजी"
+
+msgid "common.exit_full_screen"
+msgstr "फ़ुल स्क्रीन से बाहर निकलें"
+
+msgid "common.light"
+msgstr "हल्का"
+
+msgid "common.link"
+msgstr "लिंक"
+
+msgid "common.medium"
+msgstr "मीडियम"
+
+msgid "common.name"
+msgstr "नाम"
+
+msgid "common.name_2"
+msgstr "नाम"
+
+msgid "common.never"
+msgstr "कभी नहीं"
+
+msgid "common.new"
+msgstr "नया"
+
+msgid "common.next"
+msgstr "अगला"
+
+msgid "common.none"
+msgstr "कुछ भी नहीं"
+
+msgid "common.off"
+msgstr "बंद है"
+
+msgid "common.preview"
+msgstr "झलक"
+
+msgid "common.search"
+msgstr "search"
+
+msgid "common.send"
+msgstr "भेजें"
+
+msgid "common.show_more"
+msgstr "और दिखाएं"
+
+msgid "common.turn_off_camera"
+msgstr "कैमरा बंद करें"
+
+msgid "common.turn_on_camera"
+msgstr "कैमरा चालू करें"
+
+msgid "common.unknown"
+msgstr "अज्ञात"
+
+msgid "composer.cut"
+msgstr "काटें"
+
+msgid "composer.more_options"
+msgstr "ज़्यादा विकल्प"
+
+msgid "composer.paste"
+msgstr "चिपकाएं"
+
+msgid "composer.select_all"
+msgstr "सभी को चुनें"
+
+msgid "contacts.requests.new"
+msgstr "नया"
+
+msgid "dialogs.go_back"
+msgstr "वापस जाएं"
+
+msgid "edit.cancel"
+msgstr "अभी नहीं"
+
+msgid "emoji.food_drink"
+msgstr "खाने-पीने की चीज़ें"
+
+msgid "found.jump"
+msgstr "जाएं"
+
+msgid "gradient.sepia"
+msgstr "Sepia"
+
+msgid "message.show_less"
+msgstr "कम दिखाएं"
+
+msgid "mfa.confirm"
+msgstr "पुष्टि करें"
+
+msgid "profile.body.more_actions"
+msgstr "और क्रियाएं"
+
+msgid "profile.full.application"
+msgstr "ऐप्लिकेशन"
+
+msgid "profile.name_style.font"
+msgstr "फ़ॉन्ट"
+
+msgid "server_settings.expressions.upload"
+msgstr "अपलोड करें"
+
+msgid "server_settings.people.more_options"
+msgstr "ज़्यादा विकल्प"
+
+msgid "settings.account"
+msgstr "Account"
+
+msgid "settings.default_keybinds.navigation"
+msgstr "मार्गदर्शक"
+
+msgid "settings.editor.reset"
+msgstr "रीसेट करें"
+
+msgid "settings.messages.zoom_level"
+msgstr "ज़ूम लेवल"
+
+msgid "settings.messaging.no"
+msgstr "नहीं"
+
+msgid "settings.messaging.yes"
+msgstr "हां"
+
+msgid "settings.messengers.code"
+msgstr "कोड"
+
+msgid "settings.system"
+msgstr "सिस्टम"
+
+msgid "status.today"
+msgstr "आज"
+
+msgid "uploads.got_it"
+msgstr "समझ लिया"

@@ -1,0 +1,208 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: bg\n"
+
+msgid "account.settings"
+msgstr "Настройки"
+
+msgid "bot_modal.choose_files"
+msgstr "Избор на файлове"
+
+msgid "call.layout.live"
+msgstr "НА ЖИВО"
+
+msgid "call.layout.muted"
+msgstr "Заглушени"
+
+msgid "call.share.switch"
+msgstr "превключвател"
+
+msgid "common.advanced"
+msgstr "Разширени"
+
+msgid "common.block"
+msgstr "Блокиране"
+
+msgid "common.cancel"
+msgstr "Отказ"
+
+msgid "common.copy"
+msgstr "Копиране"
+
+msgid "common.dark"
+msgstr "Тъмно"
+
+msgid "common.default"
+msgstr "По подразбиране"
+
+msgid "common.delete"
+msgstr "Изтриване"
+
+msgid "common.edit"
+msgstr "Редактиране"
+
+msgid "common.emoji"
+msgstr "Емоджи"
+
+msgid "common.exit_full_screen"
+msgstr "изход от цял екран"
+
+msgid "common.light"
+msgstr "Светло"
+
+msgid "common.link"
+msgstr "връзка"
+
+msgid "common.medium"
+msgstr "Среден"
+
+msgid "common.mute"
+msgstr "заглушаване"
+
+msgid "common.name"
+msgstr "Име"
+
+msgid "common.name_2"
+msgstr "Име"
+
+msgid "common.never"
+msgstr "Никога"
+
+msgid "common.new"
+msgstr "НОВО"
+
+msgid "common.none"
+msgstr "Няма"
+
+msgid "common.off"
+msgstr "Изключване"
+
+msgid "common.open"
+msgstr "отварям"
+
+msgid "common.preview"
+msgstr "ВИЗУАЛИЗАЦИЯ"
+
+msgid "common.search"
+msgstr "search"
+
+msgid "common.send"
+msgstr "Изпращане"
+
+msgid "common.show_more"
+msgstr "Показване на още"
+
+msgid "common.turn_off_camera"
+msgstr "Изключване на камерата"
+
+msgid "common.turn_on_camera"
+msgstr "Включване на камерата"
+
+msgid "common.unknown"
+msgstr "Неизвестно"
+
+msgid "common.unmute"
+msgstr "пускане на звука"
+
+msgid "composer.cut"
+msgstr "Изрязване"
+
+msgid "composer.more_options"
+msgstr "още опции"
+
+msgid "composer.paste"
+msgstr "Поставяне"
+
+msgid "composer.select_all"
+msgstr "Избиране на всички"
+
+msgid "contacts.requests.new"
+msgstr "НОВО"
+
+msgid "dialogs.go_back"
+msgstr "Назад"
+
+msgid "edit.cancel"
+msgstr "Отказ"
+
+msgid "emoji.food_drink"
+msgstr "Храна и напитки"
+
+msgid "found.jump"
+msgstr "преминаване"
+
+msgid "gradient.sepia"
+msgstr "Сепия"
+
+msgid "message.attachments.download"
+msgstr "Изтегляне"
+
+msgid "message.show_less"
+msgstr "Показване на по-малко"
+
+msgid "mfa.confirm"
+msgstr "Потвърждаване"
+
+msgid "person_menu.note"
+msgstr "забележка"
+
+msgid "playback.pause"
+msgstr "поставяне на пауза"
+
+msgid "playback.play"
+msgstr "пускане"
+
+msgid "profile.body.more_actions"
+msgstr "Още действия"
+
+msgid "profile.full.application"
+msgstr "приложение"
+
+msgid "profile.name_style.font"
+msgstr "Шрифт"
+
+msgid "server_settings.expressions.upload"
+msgstr "Качване"
+
+msgid "server_settings.people.more_options"
+msgstr "още опции"
+
+msgid "settings.account"
+msgstr "Account"
+
+msgid "settings.camera.camera"
+msgstr "Камера"
+
+msgid "settings.default_keybinds.navigation"
+msgstr "навигация"
+
+msgid "settings.devices.microphone"
+msgstr "Микрофон"
+
+msgid "settings.editor.reset"
+msgstr "Нулиране"
+
+msgid "settings.messages.zoom_level"
+msgstr "Увеличение"
+
+msgid "settings.messaging.no"
+msgstr "Не"
+
+msgid "settings.messaging.yes"
+msgstr "Да"
+
+msgid "settings.messengers.code"
+msgstr "код"
+
+msgid "settings.notifications"
+msgstr "известия"
+
+msgid "settings.system"
+msgstr "Система"
+
+msgid "status.today"
+msgstr "днес"
+
+msgid "uploads.got_it"
+msgstr "Разбрах"

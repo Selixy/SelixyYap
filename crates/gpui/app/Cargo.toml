@@ -1,0 +1,50 @@
+[package]
+name = "selixyyap-gpui"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.97"
+publish = false
+license = "GPL-3.0-or-later"
+
+[lints]
+workspace = true
+
+[lib]
+doctest = false
+
+[[bin]]
+name = "selixyyap-gpui"
+path = "src/main.rs"
+
+[dependencies]
+gpui.workspace = true
+naga.workspace = true
+selixyyap-client = { path = "../../common/client" }
+selixyyap-desktop-keybinds = { path = "../../common/desktop/input/keybinds" }
+selixyyap-desktop-launch = { path = "../../common/desktop/input/launch" }
+selixyyap-desktop-notify = { path = "../../common/desktop/signals/notify" }
+selixyyap-desktop-register = { path = "../../common/desktop/register" }
+selixyyap-desktop-policy = { path = "../../common/desktop/policy" }
+selixyyap-desktop-transfer = { path = "../../common/desktop/input/transfer" }
+selixyyap-desktop-tray = { path = "../../common/desktop/signals/tray" }
+selixyyap-desktop-window = { path = "../../common/desktop/window" }
+selixyyap-gpui-call = { path = "../screens/call" }
+selixyyap-chat = { path = "../chat/message" }
+selixyyap-gpui-conversation = { path = "../zones/conversation" }
+selixyyap-gpui-dialogs = { path = "../screens/dialogs" }
+selixyyap-gpui-kit = { path = "../kit" }
+selixyyap-gpui-nav = { path = "../zones/nav" }
+selixyyap-gpui-server-settings = { path = "../screens/server_settings" }
+selixyyap-gpui-session = { path = "../zones/session" }
+selixyyap-gpui-settings = { path = "../screens/settings" }
+selixyyap-gpui-side = { path = "../zones/side" }
+selixyyap-gpui-signin = { path = "../zones/signin" }
+selixyyap-instance = { path = "../../common/instance", features = ["discord", "window"] }
+selixyyap-core = { path = "../../selixyyap-core", default-features = false, features = ["discord"] }
+selixyyap-dialogs = { path = "../../common/dialogs" }
+anyhow.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+
+[target.'cfg(windows)'.dependencies]
+raw-window-handle = "0.6.2"

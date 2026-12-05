@@ -1,0 +1,20 @@
+[package]
+name = "selixyyap-gpui-signin"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.97"
+publish = false
+license = "GPL-3.0-or-later"
+
+[lints]
+workspace = true
+
+[lib]
+doctest = false
+
+[dependencies]
+gpui.workspace = true
+selixyyap-core = { path = "../../../selixyyap-core", default-features = false, features = ["discord"] }
+selixyyap-gpui-kit = { path = "../../kit" }
+selixyyap-gpui-session = { path = "../session" }
+qrcode = { version = "0.14", default-features = false }

@@ -1,0 +1,28 @@
+[package]
+name = "selixyyap-gpui-conversation"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.97"
+publish = false
+license = "GPL-3.0-or-later"
+
+[lints]
+workspace = true
+
+[lib]
+doctest = false
+
+[dependencies]
+selixyyap-gpui-call = { path = "../../screens/call" }
+gpui.workspace = true
+selixyyap-chat = { path = "../../chat/message" }
+selixyyap-core = { path = "../../../selixyyap-core", default-features = false, features = ["discord"] }
+selixyyap-expressions = { path = "../../../common/expressions" }
+selixyyap-gpui-kit = { path = "../../kit" }
+selixyyap-gpui-nav = { path = "../nav" }
+selixyyap-gpui-session = { path = "../session" }
+selixyyap-markdown = { path = "../../../common/markdown" }
+selixyyap-suggest = { path = "../../../common/suggest" }
+
+[dev-dependencies]
+gpui = { workspace = true, features = ["test-support"] }

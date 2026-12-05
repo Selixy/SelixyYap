@@ -1,0 +1,14 @@
+pub(crate) const ROW_PADDING: f32 = 2.0;
+pub(crate) const BAR_WIDTH: f32 = 2.0;
+pub(crate) const SMALL_AVATAR: f32 = 16.0;
+pub(crate) const TINY_TEXT_SIZE: f32 = 11.0;
+pub(crate) const EDITED_TEXT_SIZE: f32 = 10.0;
+pub(crate) const BLOCK_WIDTH: f32 = 432.0;
+pub(crate) const MEDIA_WIDTH: f32 = 550.0;
+pub(crate) const MEDIA_HEIGHT: f32 = 350.0;
+pub(crate) const THUMBNAIL: f32 = 80.0;
+pub(crate) const EMBED_MEDIA_WIDTH: f32 = 400.0;
+pub(crate) const EMBED_MEDIA_HEIGHT: f32 = 300.0;
+pub(crate) const EMBED_TALL_MEDIA_HEIGHT: f32 = 450.0;
+pub(crate) const UNKNOWN_MEDIA: f32 = 350.0;
+pub(crate) const FADED: f32 = 0.5;

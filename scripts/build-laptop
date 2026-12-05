@@ -1,0 +1,19 @@
+#!/bin/sh
+# scripts/build-laptop: compiles SelixyYap locally on the laptop with fast profile
+# and precompiled WebRTC, minimizing CPU usage and compilation time.
+set -e
+
+DIR="$(cd "$(dirname "$0")/.." && pwd)"
+cd "$DIR"
+
+WEBRTC_DIR="$DIR/target/fast/build/scratch-d5e175b8b5ca0c79/out/livekit_webrtc/livekit/linux-x64-release-webrtc-51ef663/linux-x64-release"
+
+if [ ! -d "$WEBRTC_DIR" ]; then
+    echo "WebRTC directory not found at $WEBRTC_DIR"
+    exit 1
+fi
+
+echo "Building SelixyYap with fast profile on laptop..."
+LK_CUSTOM_WEBRTC="$WEBRTC_DIR" cargo build --profile fast --bin selixyyap "$@"
+
+echo "Build complete: target/fast/selixyyap"

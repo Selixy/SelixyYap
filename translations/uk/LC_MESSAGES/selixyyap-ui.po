@@ -1,0 +1,215 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: uk\n"
+
+msgid "account.settings"
+msgstr "Налаштування"
+
+msgid "bot_modal.choose_files"
+msgstr "Вибрати файли"
+
+msgid "call.layout.live"
+msgstr "ВІДТВОРЮЄТЬСЯ"
+
+msgid "call.layout.muted"
+msgstr "Звук вимкнено"
+
+msgid "common.advanced"
+msgstr "Розширені"
+
+msgid "common.block"
+msgstr "Блокувати"
+
+msgid "common.cancel"
+msgstr "Скасувати"
+
+msgid "common.copy"
+msgstr "Копіювати"
+
+msgid "common.dark"
+msgstr "Темна"
+
+msgid "common.default"
+msgstr "За умовчанням"
+
+msgid "common.delete"
+msgstr "Видалити"
+
+msgid "common.edit"
+msgstr "Редагувати"
+
+msgid "common.emoji"
+msgstr "Смайли"
+
+msgid "common.exit_full_screen"
+msgstr "вийти з повноекранного режиму"
+
+msgid "common.light"
+msgstr "Світла"
+
+msgid "common.link"
+msgstr "посилання"
+
+msgid "common.medium"
+msgstr "Середній"
+
+msgid "common.mute"
+msgstr "вимкнути звук"
+
+msgid "common.name"
+msgstr "Назва"
+
+msgid "common.name_2"
+msgstr "Назва"
+
+msgid "common.never"
+msgstr "Ніколи"
+
+msgid "common.new"
+msgstr "НОВЕ"
+
+msgid "common.next"
+msgstr "Далі"
+
+msgid "common.none"
+msgstr "Немає"
+
+msgid "common.off"
+msgstr "Вимкнено"
+
+msgid "common.open"
+msgstr "відкрити"
+
+msgid "common.preview"
+msgstr "ПІДГОТОВЧА ВЕРСІЯ"
+
+msgid "common.search"
+msgstr "пошук"
+
+msgid "common.send"
+msgstr "Надіслати"
+
+msgid "common.show_more"
+msgstr "Показати більше"
+
+msgid "common.turn_off_camera"
+msgstr "Вимкнути камеру"
+
+msgid "common.turn_on_camera"
+msgstr "Увімкнути камеру"
+
+msgid "common.unknown"
+msgstr "Невідомий"
+
+msgid "common.unmute"
+msgstr "увімкнути звук"
+
+msgid "composer.cut"
+msgstr "Вирізати"
+
+msgid "composer.more_options"
+msgstr "більше опцій"
+
+msgid "composer.paste"
+msgstr "Вставити"
+
+msgid "composer.select_all"
+msgstr "Вибрати всі"
+
+msgid "contacts.requests.new"
+msgstr "НОВЕ"
+
+msgid "dialogs.go_back"
+msgstr "Назад"
+
+msgid "edit.cancel"
+msgstr "Скасувати"
+
+msgid "emoji.food_drink"
+msgstr "Їжа й напої"
+
+msgid "found.jump"
+msgstr "перейти"
+
+msgid "gradient.sepia"
+msgstr "Сепія"
+
+msgid "message.attachments.download"
+msgstr "Завантажити"
+
+msgid "message.show_less"
+msgstr "Показати менше"
+
+msgid "mfa.confirm"
+msgstr "Підтвердити"
+
+msgid "playback.pause"
+msgstr "призупинити"
+
+msgid "playback.play"
+msgstr "відтворити"
+
+msgid "profile.body.more_actions"
+msgstr "Додаткові дії"
+
+msgid "profile.full.application"
+msgstr "додаток"
+
+msgid "profile.name_style.font"
+msgstr "Шрифт"
+
+msgid "server_settings.people.more_options"
+msgstr "більше опцій"
+
+msgid "settings.account"
+msgstr "Account"
+
+msgid "settings.camera.camera"
+msgstr "Камера"
+
+msgid "settings.default_keybinds.navigation"
+msgstr "навігація"
+
+msgid "settings.devices.microphone"
+msgstr "Мікрофон"
+
+msgid "settings.editor.reset"
+msgstr "Скинути"
+
+msgid "settings.messages.zoom_level"
+msgstr "Рівень масштабування"
+
+msgid "settings.messaging.no"
+msgstr "Ні"
+
+msgid "settings.messaging.yes"
+msgstr "Так"
+
+msgid "settings.messengers.code"
+msgstr "код"
+
+msgid "settings.notifications"
+msgstr "сповіщення"
+
+msgid "settings.system"
+msgstr "Система"
+
+msgid "status.today"
+msgstr "Сьогодні"
+
+msgid "uploads.got_it"
+msgstr "OK"
+
+
+msgid "typing.one"
+msgstr "{} пише..."
+
+msgid "typing.two"
+msgstr "{0} і {1} пишуть..."
+
+msgid "typing.three"
+msgstr "{0}, {1} і {2} пишуть..."
+
+msgid "typing.several"
+msgstr "Кілька людей пишуть..."

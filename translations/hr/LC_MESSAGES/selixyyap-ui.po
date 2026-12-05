@@ -1,0 +1,214 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: hr\n"
+
+msgid "account.settings"
+msgstr "Postavke"
+
+msgid "bot_modal.choose_files"
+msgstr "Odabir datoteka"
+
+msgid "call.layout.live"
+msgstr "UŽIVO"
+
+msgid "call.layout.muted"
+msgstr "Bez zvuka"
+
+msgid "call.share.switch"
+msgstr "prebaci"
+
+msgid "common.advanced"
+msgstr "Napredno"
+
+msgid "common.block"
+msgstr "Blokiraj"
+
+msgid "common.cancel"
+msgstr "Odustani"
+
+msgid "common.close"
+msgstr "Zatvori"
+
+msgid "common.copy"
+msgstr "Kopiraj"
+
+msgid "common.dark"
+msgstr "Tamno"
+
+msgid "common.default"
+msgstr "Zadano"
+
+msgid "common.delete"
+msgstr "Obriši"
+
+msgid "common.edit"
+msgstr "Uredi"
+
+msgid "common.emoji"
+msgstr "Emoji"
+
+msgid "common.exit_full_screen"
+msgstr "izlazak iz cijelog zaslona"
+
+msgid "common.light"
+msgstr "Svijetlo"
+
+msgid "common.link"
+msgstr "veza"
+
+msgid "common.medium"
+msgstr "Srednje"
+
+msgid "common.mute"
+msgstr "isključi ton"
+
+msgid "common.name"
+msgstr "Naziv"
+
+msgid "common.name_2"
+msgstr "Naziv"
+
+msgid "common.never"
+msgstr "Nikad"
+
+msgid "common.new"
+msgstr "NOVO"
+
+msgid "common.next"
+msgstr "Dalje"
+
+msgid "common.none"
+msgstr "Nema ih"
+
+msgid "common.off"
+msgstr "Isključeno"
+
+msgid "common.open"
+msgstr "otvaranje"
+
+msgid "common.preview"
+msgstr "PREGLED"
+
+msgid "common.search"
+msgstr "search"
+
+msgid "common.send"
+msgstr "Pošalji"
+
+msgid "common.show_more"
+msgstr "Više"
+
+msgid "common.turn_off_camera"
+msgstr "Isključi kameru"
+
+msgid "common.turn_on_camera"
+msgstr "Uključi fotoaparat"
+
+msgid "common.unknown"
+msgstr "Nepoznato"
+
+msgid "common.unmute"
+msgstr "uključivanje zvuka"
+
+msgid "composer.cut"
+msgstr "Izreži"
+
+msgid "composer.more_options"
+msgstr "više opcija"
+
+msgid "composer.paste"
+msgstr "Zalijepi"
+
+msgid "composer.select_all"
+msgstr "Odaberi sve"
+
+msgid "contacts.requests.new"
+msgstr "NOVO"
+
+msgid "dialogs.go_back"
+msgstr "Natrag"
+
+msgid "edit.cancel"
+msgstr "Odustani"
+
+msgid "emoji.food_drink"
+msgstr "Hrana i piće"
+
+msgid "found.jump"
+msgstr "skoči"
+
+msgid "gradient.sepia"
+msgstr "Sepija"
+
+msgid "message.attachments.download"
+msgstr "Preuzmi"
+
+msgid "message.show_less"
+msgstr "Manje"
+
+msgid "mfa.confirm"
+msgstr "Potvrdi"
+
+msgid "person_menu.note"
+msgstr "napom"
+
+msgid "playback.pause"
+msgstr "pauziraj"
+
+msgid "playback.play"
+msgstr "reprodukcija"
+
+msgid "profile.body.more_actions"
+msgstr "Druge radnje"
+
+msgid "profile.full.application"
+msgstr "aplikacija"
+
+msgid "profile.name_style.font"
+msgstr "Font"
+
+msgid "server_settings.expressions.upload"
+msgstr "Prenesi"
+
+msgid "server_settings.people.more_options"
+msgstr "više opcija"
+
+msgid "settings.account"
+msgstr "Account"
+
+msgid "settings.camera.camera"
+msgstr "Fotoaparat"
+
+msgid "settings.default_keybinds.navigation"
+msgstr "navigacija"
+
+msgid "settings.devices.microphone"
+msgstr "Mikrofon"
+
+msgid "settings.editor.reset"
+msgstr "Ponovno postavi"
+
+msgid "settings.messages.zoom_level"
+msgstr "Razina zumiranja"
+
+msgid "settings.messaging.no"
+msgstr "Ne"
+
+msgid "settings.messaging.yes"
+msgstr "Da"
+
+msgid "settings.messengers.code"
+msgstr "kôd"
+
+msgid "settings.notifications"
+msgstr "obavijesti"
+
+msgid "settings.system"
+msgstr "Sustav"
+
+msgid "status.today"
+msgstr "Danas"
+
+msgid "uploads.got_it"
+msgstr "Shvaćam"

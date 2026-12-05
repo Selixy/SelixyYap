@@ -1,0 +1,36 @@
+[package]
+name = "selixyyap-application"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.97"
+publish = false
+license = "GPL-3.0-or-later"
+
+[lints]
+workspace = true
+
+[lib]
+doctest = false
+
+[features]
+default = ["discord"]
+discord = ["dep:selixyyap-discord", "selixyyap-protocol-discord/discord", "dep:rand", "selixyyap-model/discord", "selixyyap-media/discord", "selixyyap-i18n/discord", "selixyyap-theme/discord"]
+bridges = ["selixyyap-model/bridges"]
+test-fixtures = []
+
+[dependencies]
+selixyyap-discord = { path = "../selixyyap-discord", optional = true }
+selixyyap-i18n = { path = "../common/i18n" }
+selixyyap-media = { path = "../common/media" }
+selixyyap-model = { path = "../common/model", default-features = false }
+selixyyap-theme = { path = "../common/theme" }
+selixyyap-protocol-discord = { path = "../protocol/discord", default-features = false }
+chrono.workspace = true
+rand = { version = "0.9", optional = true }
+serde.workspace = true
+serde_json.workspace = true
+tracing.workspace = true
+uuid.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true

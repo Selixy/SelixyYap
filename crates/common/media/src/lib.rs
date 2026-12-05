@@ -1,0 +1,10 @@
+pub mod camera;
+pub mod colour_palette;
+#[cfg(feature = "discord")]
+pub mod decode;
+pub mod device;
+pub mod dominant_colour;
+#[cfg(feature = "discord")]
+pub mod encode;
+pub mod frames;
+pub mod picture;

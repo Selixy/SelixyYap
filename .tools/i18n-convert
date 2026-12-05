@@ -1,0 +1,184 @@
+#!/usr/bin/env python3
+"""Passe les textes traduits du code aux identifiants (settings.plugins.search).
+
+Usage : i18n-convert [--apply]
+Sans --apply : rapport seulement. Avec --apply : réécrit les sources, les fichiers
+translations/fr et de (msgid), crée translations/en et translations/selixyyap-ui.pot.
+Traite tr, later et fill(tr(...)) ; laisse trn et tr_ctx (signalés) pour une passe à part.
+Un texte réutilisé garde le même identifiant partout ; si le texte apparaît dans plusieurs
+écrans, l'identifiant est common.<mot>. Les noms de fichiers ne changent pas.
+"""
+import json
+import re
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+CRATES = ROOT / "crates"
+TRANS = ROOT / "translations"
+LIT = r'"((?:[^"\\]|\\.)*)"'
+CALL = re.compile(r'\b(tr|later)\(\s*' + LIT, re.S)
+TRN = re.compile(r'\b(trn|trn_in|tr_ctx|tr_ctx_in|tr_in)\(', re.S)
+SKIP_DIRS = ("tests",)
+
+
+def unescape(lit):
+    return lit.replace(r'\"', '"').replace(r"\\", "\\")
+
+
+def escape(text):
+    return text.replace("\\", "\\\\").replace('"', '\\"')
+
+
+def slug(text):
+    words = re.findall(r"[a-z0-9]+", text.lower())
+    name = "_".join(words)[:40].strip("_")
+    return name or "text"
+
+
+def sources():
+    for path in sorted(CRATES.rglob("*.rs")):
+        if any(part in SKIP_DIRS for part in path.parts) or path.name.endswith("tests.rs"):
+            continue
+        yield path
+
+
+def area_of(path):
+    parts = list(path.relative_to(CRATES).parts)
+    # selixyyap-iced/src/settings/pages/plugins.rs -> settings.plugins
+    # selixyyap-iced/src/settings/mod.rs -> settings
+    inside = parts[parts.index("src") + 1:] if "src" in parts else parts[2:]
+    if not inside:
+        return "app"
+    top = inside[0]
+    last = inside[-1]
+    stem = last[:-3] if last.endswith(".rs") else last
+    if stem == "mod" or len(inside) == 1:
+        return top[:-3] if top.endswith(".rs") else top
+    return f"{top}.{stem}"
+
+
+def collect():
+    uses = {}
+    for path in sources():
+        text = path.read_text(encoding="utf-8")
+        for m in CALL.finditer(text):
+            uses.setdefault(unescape(m.group(2)), set()).add(area_of(path))
+    return uses
+
+
+def ids_for(uses):
+    ids, taken = {}, set()
+    for text in sorted(uses):
+        areas = uses[text]
+        base = (f"common.{slug(text)}" if len(areas) > 1
+                else f"{next(iter(areas))}.{slug(text)}")
+        name, n = base, 2
+        while name in taken:
+            name, n = f"{base}_{n}", n + 1
+        taken.add(name)
+        ids[text] = name
+    return ids
+
+
+def rewrite(ids, apply):
+    changed = leftover = 0
+    for path in sources():
+        text = path.read_text(encoding="utf-8")
+
+        def swap(m):
+            nonlocal changed
+            literal = unescape(m.group(2))
+            if literal not in ids:
+                return m.group(0)
+            changed += 1
+            head = m.group(0)[: m.start(2) - m.start(0)]
+            return head + ids[literal] + m.group(0)[m.end(2) - m.start(0):]
+
+        new = CALL.sub(swap, text)
+        leftover += len(TRN.findall(new))
+        if apply and new != text:
+            path.write_text(new, encoding="utf-8")
+    return changed, leftover
+
+
+def po_entries(path):
+    """Renvoie les (msgid, msgstr) d'un .po, sans l'en-tête."""
+    if not path.exists():
+        return []
+    entries, msgid, msgstr, mode = [], None, None, None
+    for line in path.read_text(encoding="utf-8").splitlines() + [""]:
+        if line.startswith("msgid "):
+            if msgid is not None and msgid != "":
+                entries.append((msgid, msgstr))
+            msgid, msgstr, mode = unescape(line[7:-1]), "", "id"
+        elif line.startswith("msgstr "):
+            msgstr, mode = unescape(line[8:-1]), "str"
+        elif line.startswith('"') and mode:
+            body = unescape(line[1:-1])
+            if mode == "id":
+                msgid += body
+            else:
+                msgstr += body
+        elif not line.strip():
+            mode = None
+    return entries
+
+
+def write_po(path, header, entries, english=False):
+    lines = [header.rstrip(), ""]
+    for msgid, msgstr in entries:
+        lines += [f'msgid "{escape(msgid)}"', f'msgstr "{escape(msgstr)}"', ""]
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text("\n".join(lines), encoding="utf-8")
+
+
+def migrate_translations(ids, apply):
+    """Réécrit seulement les lignes msgid "texte" connues ; le reste du fichier
+    (plurie ls, commentaires, en-tête, entrées inconnues) reste tel quel."""
+    for lang in ("fr", "de"):
+        po = TRANS / lang / "LC_MESSAGES" / "selixyyap-ui.po"
+        if not po.exists():
+            continue
+        lines = po.read_text(encoding="utf-8").split("\n")
+        done = orphan = 0
+        for i, line in enumerate(lines):
+            if not line.startswith('msgid "') or line.startswith("msgid_"):
+                continue
+            text = unescape(line[len('msgid "'):-1])
+            if text in ids:
+                lines[i] = f'msgid "{escape(ids[text])}"'
+                done += 1
+            elif text:
+                orphan += 1
+        print(f"  {lang}: {done} msgid réécrits, {orphan} sans texte dans le code")
+        if apply:
+            po.write_text("\n".join(lines), encoding="utf-8")
+
+
+def write_english_and_template(ids, apply):
+    entries = sorted(ids.items(), key=lambda kv: kv[1])
+    header = 'msgid ""\nmsgstr ""\n"Content-Type: text/plain; charset=UTF-8\\n"'
+    if apply:
+        write_po(TRANS / "en" / "LC_MESSAGES" / "selixyyap-ui.po", header,
+                 [(i, t) for t, i in entries])
+        pot = [f'#. {t}\nmsgid "{escape(i)}"\nmsgstr ""\n' for t, i in entries]
+        (TRANS / "selixyyap-ui.pot").write_text(
+            header + "\n\n" + "\n".join(pot), encoding="utf-8")
+
+
+def main():
+    apply = "--apply" in sys.argv
+    uses = collect()
+    ids = ids_for(uses)
+    print(f"{len(ids)} textes -> identifiants")
+    changed, leftover = rewrite(ids, apply)
+    print(f"{changed} appels réécrits, {leftover} trn/tr_ctx laissés pour une passe à part")
+    migrate_translations(ids, apply)
+    write_english_and_template(ids, apply)
+    if not apply:
+        print("(essai : rien d'écrit ; relancer avec --apply)")
+
+
+if __name__ == "__main__":
+    main()

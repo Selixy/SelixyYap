@@ -1,0 +1,194 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ko\n"
+
+msgid "account.settings"
+msgstr "설정"
+
+msgid "bot_modal.submit"
+msgstr "제출"
+
+msgid "call.layout.live"
+msgstr "라이브"
+
+msgid "call.layout.muted"
+msgstr "음소거됨"
+
+msgid "call.share.switch"
+msgstr "전환"
+
+msgid "common.advanced"
+msgstr "고급"
+
+msgid "common.block"
+msgstr "차단"
+
+msgid "common.cancel"
+msgstr "취소"
+
+msgid "common.close"
+msgstr "닫기"
+
+msgid "common.copy"
+msgstr "복사(C)"
+
+msgid "common.dark"
+msgstr "어둡게"
+
+msgid "common.default"
+msgstr "기본값"
+
+msgid "common.delete"
+msgstr "삭제(D)"
+
+msgid "common.edit"
+msgstr "편집(E)"
+
+msgid "common.emoji"
+msgstr "그림 이모티콘"
+
+msgid "common.exit_full_screen"
+msgstr "전체화면 닫기"
+
+msgid "common.light"
+msgstr "밝게"
+
+msgid "common.link"
+msgstr "링크"
+
+msgid "common.medium"
+msgstr "보통"
+
+msgid "common.name"
+msgstr "이름"
+
+msgid "common.name_2"
+msgstr "이름"
+
+msgid "common.never"
+msgstr "사용하지 않음"
+
+msgid "common.new"
+msgstr "NEW"
+
+msgid "common.next"
+msgstr "다음"
+
+msgid "common.none"
+msgstr "없음"
+
+msgid "common.off"
+msgstr "꺼짐"
+
+msgid "common.preview"
+msgstr "프리뷰"
+
+msgid "common.search"
+msgstr "검색"
+
+msgid "common.send"
+msgstr "보내기"
+
+msgid "common.show_more"
+msgstr "더보기"
+
+msgid "common.turn_off_camera"
+msgstr "카메라 끄기"
+
+msgid "common.turn_on_camera"
+msgstr "카메라 켜기"
+
+msgid "common.unknown"
+msgstr "알 수 없음"
+
+msgid "composer.cut"
+msgstr "잘라내기(T)"
+
+msgid "composer.more_options"
+msgstr "옵션 더보기"
+
+msgid "composer.paste"
+msgstr "붙여넣기(P)"
+
+msgid "composer.select_all"
+msgstr "전체 선택(A)"
+
+msgid "contacts.requests.new"
+msgstr "NEW"
+
+msgid "dialogs.go_back"
+msgstr "뒤로 이동"
+
+msgid "edit.cancel"
+msgstr "취소"
+
+msgid "emoji.food_drink"
+msgstr "식음료"
+
+msgid "gradient.sepia"
+msgstr "세피아"
+
+msgid "message.show_less"
+msgstr "간략히 보기"
+
+msgid "mfa.confirm"
+msgstr "확인"
+
+msgid "person_menu.note"
+msgstr "note"
+
+msgid "profile.body.more_actions"
+msgstr "추가 작업"
+
+msgid "profile.full.application"
+msgstr "애플리케이션"
+
+msgid "profile.name_style.font"
+msgstr "글꼴"
+
+msgid "server_settings.expressions.upload"
+msgstr "업로드"
+
+msgid "server_settings.people.more_options"
+msgstr "옵션 더보기"
+
+msgid "settings.account"
+msgstr "Account"
+
+msgid "settings.default_keybinds.navigation"
+msgstr "탐색"
+
+msgid "settings.editor.reset"
+msgstr "초기화"
+
+msgid "settings.messages.zoom_level"
+msgstr "확대/축소 수준"
+
+msgid "settings.messaging.no"
+msgstr "아니요"
+
+msgid "settings.messaging.yes"
+msgstr "예"
+
+msgid "settings.messengers.code"
+msgstr "코드"
+
+msgid "settings.system"
+msgstr "시스템"
+
+msgid "status.today"
+msgstr "오늘"
+
+
+msgid "typing.one"
+msgstr "{} 님이 입력 중..."
+
+msgid "typing.two"
+msgstr "{0} 님과 {1} 님이 입력 중..."
+
+msgid "typing.three"
+msgstr "{0}, {1}, {2} 님이 입력 중..."
+
+msgid "typing.several"
+msgstr "여러 명이 입력 중..."

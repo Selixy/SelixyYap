@@ -1,0 +1,28 @@
+[package]
+name = "selixyyap-desktop-keybinds"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.97"
+publish = false
+license = "GPL-3.0-or-later"
+
+[lints]
+workspace = true
+
+[lib]
+doctest = false
+
+[dependencies]
+selixyyap-core = { path = "../../../../selixyyap-core", default-features = false, features = ["discord"] }
+tracing.workspace = true
+
+[target.'cfg(target_os = "linux")'.dependencies]
+selixyyap-instance = { path = "../../../instance" }
+anyhow.workspace = true
+futures-util.workspace = true
+x11rb = { version = "0.13.2", default-features = false, features = ["xinput"] }
+zbus = { version = "5.19", default-features = false, features = ["async-io", "blocking-api"] }
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.61", features = ["Win32_Foundation", "Win32_System_LibraryLoader", "Win32_System_Threading", "Win32_UI_Input_KeyboardAndMouse", "Win32_UI_WindowsAndMessaging"] }
+winit = { version = "0.30.13", default-features = false }

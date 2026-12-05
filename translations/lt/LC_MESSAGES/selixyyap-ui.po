@@ -1,0 +1,214 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: lt\n"
+
+msgid "account.settings"
+msgstr "Nustatymai"
+
+msgid "bot_modal.choose_files"
+msgstr "Pasirinkti failus"
+
+msgid "bot_modal.submit"
+msgstr "Pateikti"
+
+msgid "call.layout.live"
+msgstr "TIESIOGIAI"
+
+msgid "call.layout.muted"
+msgstr "Išjungta"
+
+msgid "call.share.switch"
+msgstr "jungiklis"
+
+msgid "common.advanced"
+msgstr "Išplėstiniai"
+
+msgid "common.block"
+msgstr "Blokuoti"
+
+msgid "common.cancel"
+msgstr "Atšaukti"
+
+msgid "common.close"
+msgstr "Uždaryti"
+
+msgid "common.copy"
+msgstr "Kopijuoti"
+
+msgid "common.dark"
+msgstr "Tamsi"
+
+msgid "common.default"
+msgstr "Numatytasis"
+
+msgid "common.delete"
+msgstr "Pašalinti"
+
+msgid "common.edit"
+msgstr "Redaguoti"
+
+msgid "common.emoji"
+msgstr "Jaustukai"
+
+msgid "common.exit_full_screen"
+msgstr "išeiti iš viso ekrano režimo"
+
+msgid "common.light"
+msgstr "Šviesi"
+
+msgid "common.link"
+msgstr "nuoroda"
+
+msgid "common.medium"
+msgstr "Vidutinis"
+
+msgid "common.mute"
+msgstr "nutildyti"
+
+msgid "common.name"
+msgstr "Pavadinimas"
+
+msgid "common.name_2"
+msgstr "Pavadinimas"
+
+msgid "common.never"
+msgstr "Niekada"
+
+msgid "common.new"
+msgstr "NAUJ."
+
+msgid "common.next"
+msgstr "Kitas"
+
+msgid "common.none"
+msgstr "Nėra"
+
+msgid "common.open"
+msgstr "atidaryti"
+
+msgid "common.preview"
+msgstr "PERŽIŪRA"
+
+msgid "common.search"
+msgstr "ieškoti"
+
+msgid "common.send"
+msgstr "Siųsti"
+
+msgid "common.show_more"
+msgstr "Rodyti daugiau"
+
+msgid "common.turn_off_camera"
+msgstr "Išjungti fotoaparatą"
+
+msgid "common.turn_on_camera"
+msgstr "Įjungti fotoaparatą"
+
+msgid "common.unknown"
+msgstr "Nežinoma"
+
+msgid "common.unmute"
+msgstr "įjungti garsą"
+
+msgid "composer.cut"
+msgstr "Iškirpti"
+
+msgid "composer.more_options"
+msgstr "daugiau parinkčių"
+
+msgid "composer.paste"
+msgstr "Įklijuoti"
+
+msgid "composer.select_all"
+msgstr "Pasirinkti viską"
+
+msgid "contacts.requests.new"
+msgstr "NAUJ."
+
+msgid "dialogs.go_back"
+msgstr "Grįžti"
+
+msgid "edit.cancel"
+msgstr "Atšaukti"
+
+msgid "emoji.food_drink"
+msgstr "Maistas ir gėrimai"
+
+msgid "found.jump"
+msgstr "peršokti"
+
+msgid "gradient.sepia"
+msgstr "Sepija"
+
+msgid "message.attachments.download"
+msgstr "Atsisiųsti"
+
+msgid "message.show_less"
+msgstr "Rodyti mažiau"
+
+msgid "mfa.confirm"
+msgstr "Patvirtinti"
+
+msgid "person_menu.note"
+msgstr "pastaba"
+
+msgid "playback.pause"
+msgstr "pristabdyti"
+
+msgid "playback.play"
+msgstr "paleisti"
+
+msgid "profile.body.more_actions"
+msgstr "Daugiau veiksmų"
+
+msgid "profile.full.application"
+msgstr "programa"
+
+msgid "profile.name_style.font"
+msgstr "Šriftas"
+
+msgid "server_settings.expressions.upload"
+msgstr "Įkelti"
+
+msgid "server_settings.people.more_options"
+msgstr "daugiau parinkčių"
+
+msgid "settings.account"
+msgstr "Account"
+
+msgid "settings.camera.camera"
+msgstr "Kamera"
+
+msgid "settings.default_keybinds.navigation"
+msgstr "naršymas"
+
+msgid "settings.devices.microphone"
+msgstr "Mikrofonas"
+
+msgid "settings.editor.reset"
+msgstr "Nustatyti iš naujo"
+
+msgid "settings.messages.zoom_level"
+msgstr "Mastelio keitimo lygis"
+
+msgid "settings.messaging.no"
+msgstr "Ne"
+
+msgid "settings.messaging.yes"
+msgstr "Taip"
+
+msgid "settings.messengers.code"
+msgstr "kodas"
+
+msgid "settings.notifications"
+msgstr "pranešimai"
+
+msgid "settings.system"
+msgstr "Sistema"
+
+msgid "status.today"
+msgstr "Šiandien"
+
+msgid "uploads.got_it"
+msgstr "Supratau"

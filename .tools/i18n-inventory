@@ -1,0 +1,49 @@
+#!/usr/bin/env python3
+"""Inventaire des textes traduits du code : chaque appel tr, tr_ctx, trn, later, tr_in, tr_ctx_in
+avec son fichier, sa ligne et son texte anglais. Sortie : translations/strings.tsv.
+Ne modifie pas le code : c'est la base de la migration vers des identifiants."""
+import re
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+LIT = r'"((?:[^"\\]|\\.)*)"'
+CALL = re.compile(
+    r'\b(tr|tr_in|tr_ctx|tr_ctx_in|trn|trn_in|later)\(\s*(?:[a-zA-Z_:]+,\s*)?' + LIT
+)
+DUAL = re.compile(r'\btrn(?:_in)?\(\s*(?:[a-zA-Z_:]+,\s*)?' + LIT + r'\s*,\s*' + LIT)
+
+
+def scan():
+    rows = []
+    for path in sorted((ROOT / "crates").rglob("*.rs")):
+        if "/tests" in str(path) or path.name.endswith("tests.rs"):
+            continue
+        for number, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
+            for match in CALL.finditer(line):
+                kind = match.group(1)
+                if kind.startswith("trn"):
+                    dual = DUAL.search(line, match.start())
+                    text = dual.group(1) + " / " + dual.group(2) if dual else match.group(2)
+                else:
+                    text = match.group(2)
+                rows.append((str(path.relative_to(ROOT)), number, kind, text))
+    return rows
+
+
+def main():
+    rows = scan()
+    out = ROOT / "translations" / "strings.tsv"
+    out.write_text("".join(f"{f}\t{n}\t{k}\t{t}\n" for f, n, k, t in rows), encoding="utf-8")
+    texts = {t for _, _, _, t in rows}
+    print(f"{len(rows)} appels, {len(texts)} textes distincts, écrits dans {out.relative_to(ROOT)}")
+    if "--dupes" in sys.argv:
+        by_text = {}
+        for f, n, k, t in rows:
+            by_text.setdefault(t, []).append(f"{f}:{n}")
+        for t, places in sorted(by_text.items(), key=lambda kv: -len(kv[1]))[:15]:
+            print(f"{len(places):4d}  {t[:70]}")
+
+
+if __name__ == "__main__":
+    main()

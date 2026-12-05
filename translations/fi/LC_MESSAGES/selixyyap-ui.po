@@ -1,0 +1,208 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: fi\n"
+
+msgid "account.settings"
+msgstr "Asetukset"
+
+msgid "bot_modal.choose_files"
+msgstr "Valitse tiedostot"
+
+msgid "call.layout.live"
+msgstr "LIVE"
+
+msgid "call.layout.muted"
+msgstr "Mykistetty"
+
+msgid "call.share.switch"
+msgstr "vaihto"
+
+msgid "common.advanced"
+msgstr "Lisäasetukset"
+
+msgid "common.block"
+msgstr "Estä"
+
+msgid "common.cancel"
+msgstr "Peru"
+
+msgid "common.close"
+msgstr "Sulje"
+
+msgid "common.copy"
+msgstr "Kopioi"
+
+msgid "common.dark"
+msgstr "Tumma"
+
+msgid "common.default"
+msgstr "Oletus"
+
+msgid "common.delete"
+msgstr "Poista"
+
+msgid "common.edit"
+msgstr "Muokkaa"
+
+msgid "common.emoji"
+msgstr "Emoji"
+
+msgid "common.exit_full_screen"
+msgstr "poistu koko näytön tilasta"
+
+msgid "common.light"
+msgstr "Vaalea"
+
+msgid "common.link"
+msgstr "linkki"
+
+msgid "common.medium"
+msgstr "Keskivahva"
+
+msgid "common.mute"
+msgstr "äänetön"
+
+msgid "common.name"
+msgstr "Nimi"
+
+msgid "common.name_2"
+msgstr "Nimi"
+
+msgid "common.never"
+msgstr "Ei koskaan"
+
+msgid "common.new"
+msgstr "UUSI"
+
+msgid "common.next"
+msgstr "Seuraava"
+
+msgid "common.none"
+msgstr "Ei mitään"
+
+msgid "common.off"
+msgstr "Pois päältä"
+
+msgid "common.open"
+msgstr "avata"
+
+msgid "common.preview"
+msgstr "ESIKATSELU"
+
+msgid "common.search"
+msgstr "haku"
+
+msgid "common.send"
+msgstr "Lähetä"
+
+msgid "common.show_more"
+msgstr "Näytä lisää"
+
+msgid "common.turn_off_camera"
+msgstr "Sammuta kamera"
+
+msgid "common.turn_on_camera"
+msgstr "Käynnistä kamera"
+
+msgid "common.unknown"
+msgstr "Tuntematon"
+
+msgid "common.unmute"
+msgstr "peru mykistys"
+
+msgid "composer.cut"
+msgstr "Leikkaa"
+
+msgid "composer.more_options"
+msgstr "lisäasetukset"
+
+msgid "composer.paste"
+msgstr "Liitä"
+
+msgid "composer.select_all"
+msgstr "Valitse kaikki"
+
+msgid "contacts.requests.new"
+msgstr "UUSI"
+
+msgid "dialogs.go_back"
+msgstr "Takaisin"
+
+msgid "edit.cancel"
+msgstr "Peru"
+
+msgid "emoji.food_drink"
+msgstr "Ruoka ja juoma"
+
+msgid "found.jump"
+msgstr "siirry"
+
+msgid "gradient.sepia"
+msgstr "Seepia"
+
+msgid "message.attachments.download"
+msgstr "Lataa"
+
+msgid "message.show_less"
+msgstr "Näytä vähemmän"
+
+msgid "mfa.confirm"
+msgstr "Vahvista"
+
+msgid "person_menu.note"
+msgstr "huom."
+
+msgid "playback.pause"
+msgstr "tauko"
+
+msgid "playback.play"
+msgstr "toista"
+
+msgid "profile.body.more_actions"
+msgstr "Lisää toimintoja"
+
+msgid "profile.full.application"
+msgstr "sovellus"
+
+msgid "profile.name_style.font"
+msgstr "Fontti"
+
+msgid "server_settings.people.more_options"
+msgstr "lisäasetukset"
+
+msgid "settings.account"
+msgstr "Account"
+
+msgid "settings.camera.camera"
+msgstr "Kamera"
+
+msgid "settings.default_keybinds.navigation"
+msgstr "navigointi"
+
+msgid "settings.devices.microphone"
+msgstr "Mikrofoni"
+
+msgid "settings.messages.zoom_level"
+msgstr "Zoomauksen taso"
+
+msgid "settings.messaging.no"
+msgstr "Ei"
+
+msgid "settings.messaging.yes"
+msgstr "Kyllä"
+
+msgid "settings.messengers.code"
+msgstr "koodi"
+
+msgid "settings.notifications"
+msgstr "ilmoitukset"
+
+msgid "settings.system"
+msgstr "Järjestelmä"
+
+msgid "status.today"
+msgstr "Tänään"
+
+msgid "uploads.got_it"
+msgstr "Ymmärretty"

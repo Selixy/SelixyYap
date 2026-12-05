@@ -1,0 +1,91 @@
+use gpui::{
+    AnyElement, App, Entity, Hsla, InteractiveElement, IntoElement, ParentElement,
+    StatefulInteractiveElement, Styled, div, prelude::FluentBuilder, px,
+};
+use selixyyap_core::{application::Action, i18n::tr};
+use selixyyap_gpui_kit::{
+    Button, ButtonKind, ButtonSize, Glyph, HeaderBar, Icon, IconButton, Level, RichText, color,
+    metrics, theme,
+};
+use selixyyap_gpui_session::Session;
+
+use crate::{common::dispatch, sidebar::Sidebar};
+
+const HEADER_ID: &str = "sidebar-header";
+
+fn search(session: &Entity<Session>, outline: Hsla) -> impl IntoElement + use<> {
+    let session = session.clone();
+    div()
+        .id(HEADER_ID)
+        .flex()
+        .flex_none()
+        .items_center()
+        .w_full()
+        .h(px(metrics::HEADER_HEIGHT))
+        .px(px(metrics::SPACE_XS))
+        .border_b_1()
+        .border_color(outline)
+        .child(
+            Button::new("dm-search", tr("sidebar.top.find_a_conversation"))
+                .kind(ButtonKind::Secondary)
+                .size(ButtonSize::Sm)
+                .w_full()
+                .pt(px(metrics::SMALL_TEXT_DROP))
+                .on_click(move |_, _, cx| dispatch(&session, Action::ToggleSwitcher, cx)),
+        )
+}
+
+pub(crate) fn header(
+    session: &Entity<Session>,
+    server: Option<&str>,
+    view: &Entity<Sidebar>,
+    cx: &App,
+) -> AnyElement {
+    let colors = theme(cx);
+    let (hover, outline) = (color(colors.row_hover), color(colors.outline));
+    let corner = px(metrics::RADIUS_MD - metrics::BORDER);
+    let state = session.read(cx).state();
+    let found = server.and_then(|id| state.servers.iter().find(|known| known.id == id));
+    let Some(server) = found else {
+        return search(session, outline).into_any_element();
+    };
+    let chevron = Glyph::new(Icon::ChevronDown)
+        .size(metrics::ICON_SMALL)
+        .color(color(colors.text));
+    let (session, invited) = (session.clone(), server.id.clone());
+    let invite = IconButton::new("sidebar-invite", Icon::UserPlus)
+        .size(ButtonSize::Sm)
+        .plain()
+        .tooltip(tr("place_menus.invite_to_server"))
+        .on_click(move |_, _, cx| {
+            cx.stop_propagation();
+            dispatch(&session, Action::OpenInvite(invited.clone()), cx);
+        });
+    let name = div()
+        .flex()
+        .items_center()
+        .gap(px(metrics::SPACE_XXS))
+        .child(div().truncate().child(RichText::new(server.name.clone())))
+        .child(chevron);
+    let bar = HeaderBar::new()
+        .level(Level::High)
+        .title(name)
+        .when(server.verified, |bar| bar.icon(Icon::Verified))
+        .tool(invite)
+        .pr(px(metrics::SPACE_XS))
+        .border_color(outline);
+    let (view, place) = (view.clone(), server.id.clone());
+    div()
+        .id(HEADER_ID)
+        .flex_none()
+        .cursor_pointer()
+        .rounded_tl(corner)
+        .hover(move |style| style.bg(hover))
+        .child(bar)
+        .on_click(move |event, _, cx| {
+            view.update(cx, |sidebar, cx| {
+                sidebar.open_header_menu(&place, event.position(), cx);
+            });
+        })
+        .into_any_element()
+}

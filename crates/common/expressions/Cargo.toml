@@ -1,0 +1,18 @@
+[package]
+name = "selixyyap-expressions"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.97"
+publish = false
+license = "GPL-3.0-or-later"
+
+[lints]
+workspace = true
+
+[lib]
+doctest = false
+
+[dependencies]
+selixyyap-core = { path = "../../selixyyap-core", default-features = false, features = ["discord"] }
+# The emoji picker's categories and names.
+emojis = "0.9"

@@ -1,0 +1,72 @@
+# crates/selixyyap-discord/src
+
+## Notes des fichiers
+
+Les commentaires de documentation du code, repris tels quels (en anglais).
+
+- `activity.rs` : [`activity.md`](activity.md).
+- `activity_feed.rs` : [`activity_feed.md`](activity_feed.md).
+- `afk.rs` : [`afk.md`](afk.md).
+- `api.rs` : [`api.md`](api.md), [`api-2.md`](api-2.md), [`api-3.md`](api-3.md), [`api-4.md`](api-4.md), [`api-5.md`](api-5.md), [`api-6.md`](api-6.md).
+- `cache.rs` : [`cache.md`](cache.md), [`cache-2.md`](cache-2.md), [`cache-3.md`](cache-3.md).
+- `call_connection.rs` : [`call_connection.md`](call_connection.md), [`call_connection-2.md`](call_connection-2.md), [`call_connection-3.md`](call_connection-3.md).
+- `call_stats.rs` : [`call_stats.md`](call_stats.md).
+- `call_video.rs` : [`call_video.md`](call_video.md).
+- `captcha.rs` : [`captcha.md`](captcha.md).
+- `client.rs` : [`client.md`](client.md).
+- `client_theme.rs` : [`client_theme.md`](client_theme.md).
+- `collectibles.rs` : [`collectibles.md`](collectibles.md).
+- `commands.rs` : [`commands.md`](commands.md), [`commands-2.md`](commands-2.md).
+- `components.rs` : [`components.md`](components.md).
+- `congestion.rs` : [`congestion.md`](congestion.md), [`congestion-2.md`](congestion-2.md).
+- `connections.rs` : [`connections.md`](connections.md).
+- `cookies.rs` : [`cookies.md`](cookies.md).
+- `dave.rs` : [`dave.md`](dave.md).
+- `developer_mode.rs` : [`developer_mode.md`](developer_mode.md).
+- `display_settings.rs` : [`display_settings.md`](display_settings.md).
+- `embed.rs` : [`embed.md`](embed.md).
+- `event.rs` : [`event.md`](event.md).
+- `forum.rs` : [`forum.md`](forum.md).
+- `frecency.rs` : [`frecency.md`](frecency.md).
+- `game_detection.rs` : [`game_detection.md`](game_detection.md).
+- `gateway.rs` : [`gateway.md`](gateway.md), [`gateway-2.md`](gateway-2.md).
+- `gifs.rs` : [`gifs.md`](gifs.md).
+- `gift.rs` : [`gift.md`](gift.md).
+- `guild.rs` : [`guild.md`](guild.md).
+- `interactions.rs` : [`interactions.md`](interactions.md).
+- `invite.rs` : [`invite.md`](invite.md).
+- `lib.rs` : [`lib.md`](lib.md).
+- `limits.rs` : [`limits.md`](limits.md).
+- `link.rs` : [`link.md`](link.md).
+- `marked.rs` : [`marked.md`](marked.md).
+- `member_list.rs` : [`member_list.md`](member_list.md).
+- `message.rs` : [`message.md`](message.md), [`message-2.md`](message-2.md), [`message-3.md`](message-3.md), [`message-4.md`](message-4.md), [`message-5.md`](message-5.md), [`message-6.md`](message-6.md).
+- `mfa.rs` : [`mfa.md`](mfa.md).
+- `notifications.rs` : [`notifications.md`](notifications.md), [`notifications-2.md`](notifications-2.md).
+- `oauth.rs` : [`oauth.md`](oauth.md).
+- `opus.rs` : [`opus.md`](opus.md).
+- `own_activity.rs` : [`own_activity.md`](own_activity.md).
+- `privacy.rs` : [`privacy.md`](privacy.md).
+- `profile.rs` : [`profile.md`](profile.md), [`profile-2.md`](profile-2.md).
+- `profile_effect.rs` : [`profile_effect.md`](profile_effect.md).
+- `ready.rs` : [`ready.md`](ready.md), [`ready-2.md`](ready-2.md), [`ready-3.md`](ready-3.md), [`ready-4.md`](ready-4.md), [`ready-5.md`](ready-5.md).
+- `remote_auth.rs` : [`remote_auth.md`](remote_auth.md).
+- `rpc.rs` : [`rpc.md`](rpc.md).
+- `rtp.rs` : [`rtp.md`](rtp.md), [`rtp-2.md`](rtp-2.md), [`rtp-3.md`](rtp-3.md).
+- `scheduled_event.rs` : [`scheduled_event.md`](scheduled_event.md).
+- `search.rs` : [`search.md`](search.md).
+- `server_settings.rs` : [`server_settings.md`](server_settings.md), [`server_settings-2.md`](server_settings-2.md).
+- `service.rs` : [`service.md`](service.md), [`service-2.md`](service-2.md), [`service-3.md`](service-3.md), [`service-4.md`](service-4.md), [`service-5.md`](service-5.md), [`service-6.md`](service-6.md), [`service-7.md`](service-7.md), [`service-8.md`](service-8.md), [`service-9.md`](service-9.md), [`service-10.md`](service-10.md), [`service-11.md`](service-11.md).
+- `settings.rs` : [`settings.md`](settings.md), [`settings-2.md`](settings-2.md).
+- `soundboard.rs` : [`soundboard.md`](soundboard.md).
+- `spotify.rs` : [`spotify.md`](spotify.md), [`spotify-2.md`](spotify-2.md).
+- `stickers.rs` : [`stickers.md`](stickers.md).
+- `stream.rs` : [`stream.md`](stream.md).
+- `stream_connection.rs` : [`stream_connection.md`](stream_connection.md), [`stream_connection-2.md`](stream_connection-2.md).
+- `token.rs` : [`token.md`](token.md).
+- `unread.rs` : [`unread.md`](unread.md).
+- `voice.rs` : [`voice.md`](voice.md).
+- `voice_connection.rs` : [`voice_connection.md`](voice_connection.md).
+- `websocket.rs` : [`websocket.md`](websocket.md).
+- `widgets.rs` : [`widgets.md`](widgets.md).
+- `wishlist.rs` : [`wishlist.md`](wishlist.md).

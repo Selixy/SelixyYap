@@ -1,0 +1,221 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: tr\n"
+
+msgid "account.settings"
+msgstr "Ayarlar"
+
+msgid "bot_modal.choose_files"
+msgstr "Dosyaları Seç"
+
+msgid "call.layout.live"
+msgstr "CANLI"
+
+msgid "call.layout.muted"
+msgstr "Ses kapatıldı"
+
+msgid "call.share.switch"
+msgstr "anahtar"
+
+msgid "common.advanced"
+msgstr "Gelişmiş"
+
+msgid "common.block"
+msgstr "Engelle"
+
+msgid "common.cancel"
+msgstr "İptal"
+
+msgid "common.copy"
+msgstr "Kopyala"
+
+msgid "common.dark"
+msgstr "Koyu"
+
+msgid "common.default"
+msgstr "Varsayılan"
+
+msgid "common.delete"
+msgstr "Sil"
+
+msgid "common.edit"
+msgstr "Düzenle"
+
+msgid "common.emoji"
+msgstr "Emoji"
+
+msgid "common.exit_full_screen"
+msgstr "tam ekrandan çık"
+
+msgid "common.light"
+msgstr "Açık"
+
+msgid "common.link"
+msgstr "bağlantı"
+
+msgid "common.medium"
+msgstr "Orta"
+
+msgid "common.mute"
+msgstr "sesi kapat"
+
+msgid "common.name"
+msgstr "Ad"
+
+msgid "common.name_2"
+msgstr "Ad"
+
+msgid "common.never"
+msgstr "Hiçbir zaman"
+
+msgid "common.new"
+msgstr "YENİ"
+
+msgid "common.next"
+msgstr "İleri"
+
+msgid "common.none"
+msgstr "Yok"
+
+msgid "common.off"
+msgstr "Kapalı"
+
+msgid "common.open"
+msgstr "açma"
+
+msgid "common.preview"
+msgstr "ÖNİZLE"
+
+msgid "common.search"
+msgstr "ara"
+
+msgid "common.send"
+msgstr "Gönder"
+
+msgid "common.show_more"
+msgstr "Daha Fazla Göster"
+
+msgid "common.turn_off_camera"
+msgstr "Kamerayı kapat"
+
+msgid "common.turn_on_camera"
+msgstr "Kamerayı aç"
+
+msgid "common.unknown"
+msgstr "Bilinmiyor"
+
+msgid "common.unmute"
+msgstr "sesi aç"
+
+msgid "composer.cut"
+msgstr "Kes"
+
+msgid "composer.more_options"
+msgstr "diğer seçenekler"
+
+msgid "composer.paste"
+msgstr "Yapıştır"
+
+msgid "composer.select_all"
+msgstr "Tümünü seç"
+
+msgid "contacts.requests.new"
+msgstr "YENİ"
+
+msgid "dialogs.go_back"
+msgstr "Geri dön"
+
+msgid "edit.cancel"
+msgstr "İptal"
+
+msgid "emoji.food_drink"
+msgstr "Yiyecek ve İçecek"
+
+msgid "found.jump"
+msgstr "git"
+
+msgid "gradient.sepia"
+msgstr "Sepya Tonu"
+
+msgid "message.attachments.download"
+msgstr "İndir"
+
+msgid "message.show_less"
+msgstr "Daha Az Göster"
+
+msgid "mfa.confirm"
+msgstr "Onayla"
+
+msgid "person_menu.note"
+msgstr "note"
+
+msgid "playback.pause"
+msgstr "duraklat"
+
+msgid "playback.play"
+msgstr "oynat"
+
+msgid "profile.body.more_actions"
+msgstr "Diğer işlemler"
+
+msgid "profile.full.application"
+msgstr "uygulama"
+
+msgid "profile.name_style.font"
+msgstr "Yazı tipi"
+
+msgid "server_settings.people.more_options"
+msgstr "diğer seçenekler"
+
+msgid "settings.account"
+msgstr "Account"
+
+msgid "settings.camera.camera"
+msgstr "Kamera"
+
+msgid "settings.default_keybinds.navigation"
+msgstr "gezinme"
+
+msgid "settings.devices.microphone"
+msgstr "Mikrofon"
+
+msgid "settings.editor.reset"
+msgstr "Sıfırla"
+
+msgid "settings.messages.zoom_level"
+msgstr "Yakınlaştırma düzeyi"
+
+msgid "settings.messaging.no"
+msgstr "Hayır"
+
+msgid "settings.messaging.yes"
+msgstr "Evet"
+
+msgid "settings.messengers.code"
+msgstr "kod"
+
+msgid "settings.notifications"
+msgstr "bildirimler"
+
+msgid "settings.system"
+msgstr "Sistem"
+
+msgid "status.today"
+msgstr "Bugün"
+
+msgid "uploads.got_it"
+msgstr "Anladım"
+
+
+msgid "typing.one"
+msgstr "{} yazıyor..."
+
+msgid "typing.two"
+msgstr "{0} ve {1} yazıyor..."
+
+msgid "typing.three"
+msgstr "{0}, {1} ve {2} yazıyor..."
+
+msgid "typing.several"
+msgstr "Birden fazla kişi yazıyor..."

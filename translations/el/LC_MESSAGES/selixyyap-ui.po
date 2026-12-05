@@ -1,0 +1,217 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: el\n"
+
+msgid "account.settings"
+msgstr "Ρυθμίσεις"
+
+msgid "bot_modal.choose_files"
+msgstr "Επιλογή αρχείων"
+
+msgid "bot_modal.submit"
+msgstr "Υποβολή"
+
+msgid "call.layout.live"
+msgstr "ΖΩΝΤΑΝΑ"
+
+msgid "call.layout.muted"
+msgstr "Σε σίγαση"
+
+msgid "call.share.switch"
+msgstr "εναλλαγή"
+
+msgid "common.advanced"
+msgstr "Σύνθετες"
+
+msgid "common.block"
+msgstr "Αποκλεισμός"
+
+msgid "common.cancel"
+msgstr "Ακύρωση"
+
+msgid "common.close"
+msgstr "Κλείσιμο"
+
+msgid "common.copy"
+msgstr "Αντιγραφή"
+
+msgid "common.dark"
+msgstr "Σκοτεινή"
+
+msgid "common.default"
+msgstr "Προεπιλογή"
+
+msgid "common.delete"
+msgstr "Διαγραφή"
+
+msgid "common.edit"
+msgstr "Επεξεργασία"
+
+msgid "common.emoji"
+msgstr "Emoji"
+
+msgid "common.exit_full_screen"
+msgstr "έξοδος από πλήρη οθόνη"
+
+msgid "common.light"
+msgstr "Ανοιχτόχρωμο"
+
+msgid "common.link"
+msgstr "σύνδεσμος"
+
+msgid "common.medium"
+msgstr "Μέτριο"
+
+msgid "common.mute"
+msgstr "σίγαση"
+
+msgid "common.name"
+msgstr "Όνομα"
+
+msgid "common.name_2"
+msgstr "Όνομα"
+
+msgid "common.never"
+msgstr "Ποτέ"
+
+msgid "common.new"
+msgstr "ΝΕΟ"
+
+msgid "common.next"
+msgstr "Επόμενο"
+
+msgid "common.none"
+msgstr "Καμία"
+
+msgid "common.off"
+msgstr "Απενεργοποιημένο"
+
+msgid "common.open"
+msgstr "ανοίγω"
+
+msgid "common.preview"
+msgstr "ΠΡΟΕΠΙΣΚΟΠΗΣΗ"
+
+msgid "common.search"
+msgstr "search"
+
+msgid "common.send"
+msgstr "Αποστολή"
+
+msgid "common.show_more"
+msgstr "Εμφάνιση περισσότερων"
+
+msgid "common.turn_off_camera"
+msgstr "Απενεργοποίηση κάμερας"
+
+msgid "common.turn_on_camera"
+msgstr "Ενεργοποίηση κάμερας"
+
+msgid "common.unknown"
+msgstr "Άγνωστο"
+
+msgid "common.unmute"
+msgstr "κατάργηση σίγασης"
+
+msgid "composer.cut"
+msgstr "Αποκοπή"
+
+msgid "composer.more_options"
+msgstr "περισσότερες επιλογές"
+
+msgid "composer.paste"
+msgstr "Επικόλληση"
+
+msgid "composer.select_all"
+msgstr "Επιλογή όλων"
+
+msgid "contacts.requests.new"
+msgstr "ΝΕΟ"
+
+msgid "dialogs.go_back"
+msgstr "Επιστροφή"
+
+msgid "edit.cancel"
+msgstr "Ακύρωση"
+
+msgid "emoji.food_drink"
+msgstr "Τρόφιμα και ποτά"
+
+msgid "found.jump"
+msgstr "μεταπήδηση"
+
+msgid "gradient.sepia"
+msgstr "Σέπια"
+
+msgid "message.attachments.download"
+msgstr "Λήψη"
+
+msgid "message.show_less"
+msgstr "Εμφάνιση λιγότερων"
+
+msgid "mfa.confirm"
+msgstr "Επιβεβαίωση"
+
+msgid "person_menu.note"
+msgstr "σημείωση"
+
+msgid "playback.pause"
+msgstr "παύση"
+
+msgid "playback.play"
+msgstr "αναπαραγωγή"
+
+msgid "profile.body.more_actions"
+msgstr "Περισσότερες ενέργειες"
+
+msgid "profile.full.application"
+msgstr "εφαρμογή"
+
+msgid "profile.name_style.font"
+msgstr "Γραμματοσειρά"
+
+msgid "server_settings.expressions.upload"
+msgstr "Μεταφόρτωση"
+
+msgid "server_settings.people.more_options"
+msgstr "περισσότερες επιλογές"
+
+msgid "settings.account"
+msgstr "Account"
+
+msgid "settings.camera.camera"
+msgstr "Κάμερα"
+
+msgid "settings.default_keybinds.navigation"
+msgstr "πλοήγηση"
+
+msgid "settings.devices.microphone"
+msgstr "Μικρόφωνο"
+
+msgid "settings.editor.reset"
+msgstr "Επαναφορά"
+
+msgid "settings.messages.zoom_level"
+msgstr "Επίπεδο εστίασης"
+
+msgid "settings.messaging.no"
+msgstr "Όχι"
+
+msgid "settings.messaging.yes"
+msgstr "Ναι"
+
+msgid "settings.messengers.code"
+msgstr "κώδικας"
+
+msgid "settings.notifications"
+msgstr "ειδοποιήσεις"
+
+msgid "settings.system"
+msgstr "Σύστημα"
+
+msgid "status.today"
+msgstr "Σήμερα"
+
+msgid "uploads.got_it"
+msgstr "Κατάλαβα!"

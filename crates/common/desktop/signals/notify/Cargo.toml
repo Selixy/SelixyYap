@@ -1,0 +1,28 @@
+[package]
+name = "selixyyap-desktop-notify"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.97"
+publish = false
+license = "GPL-3.0-or-later"
+
+[lints]
+workspace = true
+
+[lib]
+doctest = false
+
+[dependencies]
+selixyyap-core = { path = "../../../../selixyyap-core", default-features = false, features = ["discord"] }
+tracing.workspace = true
+
+[target.'cfg(target_os = "linux")'.dependencies]
+zbus = { version = "5.19", default-features = false, features = ["async-io", "blocking-api"] }
+selixyyap-instance = { path = "../../../instance" }
+
+[target.'cfg(windows)'.dependencies]
+selixyyap-instance = { path = "../../../instance" }
+selixyyap-desktop-register = { path = "../../register" }
+anyhow.workspace = true
+image = { version = "0.25", default-features = false, features = ["png"] }
+windows = { version = "0.62", features = ["Data_Xml_Dom", "UI_Notifications"] }

@@ -1,0 +1,21 @@
+[package]
+name = "selixyyap-settings"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.97"
+publish = false
+license = "GPL-3.0-or-later"
+
+[lints]
+workspace = true
+
+[lib]
+doctest = false
+
+[dependencies]
+selixyyap-core = { path = "../../selixyyap-core", default-features = false, features = ["discord"] }
+selixyyap-client = { path = "../client" }
+selixyyap-layout = { path = "../layout" }
+serde.workspace = true
+tracing.workspace = true
+xkeysym = "0.2.1"

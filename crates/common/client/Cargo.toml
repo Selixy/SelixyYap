@@ -1,0 +1,22 @@
+[package]
+name = "selixyyap-client"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.97"
+publish = false
+license = "GPL-3.0-or-later"
+
+[lints]
+workspace = true
+
+[lib]
+doctest = false
+
+[dependencies]
+selixyyap-core = { path = "../../selixyyap-core", default-features = false, features = ["discord"] }
+tokio.workspace = true
+tracing.workspace = true
+webbrowser = "1"
+
+[features]
+test-fixtures = []

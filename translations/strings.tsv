@@ -1,0 +1,2128 @@
+crates/selixyyap-core/src/bridges/actor.rs	280	tr	Its plugin is off.
+crates/selixyyap-core/src/bridges/actor.rs	346	tr	Its plugin is off.
+crates/selixyyap-core/src/bridges/directory.rs	26	tr	The messenger service isn't running.
+crates/selixyyap-core/src/bridges/directory.rs	85	tr	The messenger service stopped.
+crates/selixyyap-core/src/bridges/directory.rs	96	tr	The messenger service stopped.
+crates/selixyyap-core/src/bridges/members.rs	39	tr	CREATOR
+crates/selixyyap-core/src/bridges/members.rs	40	tr	ADMINS
+crates/selixyyap-core/src/bridges/members.rs	41	tr	MEMBERS
+crates/selixyyap-core/src/bridges/members.rs	92	tr	The messenger's answer wasn't understood.
+crates/selixyyap-core/src/bridges/members.rs	93	tr	The messenger gave nothing.
+crates/selixyyap-core/src/bridges/members.rs	94	tr	The messenger couldn't say.
+crates/selixyyap-core/src/chat.rs	31	later	The Discord token is stored in the OS credential store.
+crates/selixyyap-core/src/clock.rs	282	tr_ctx_in	12-hour time
+crates/selixyyap-core/src/emoji.rs	276	later	Smileys & emotion
+crates/selixyyap-core/src/emoji.rs	277	later	People & body
+crates/selixyyap-core/src/emoji.rs	278	later	Animals & nature
+crates/selixyyap-core/src/emoji.rs	279	later	Food & drink
+crates/selixyyap-core/src/emoji.rs	280	later	Travel & places
+crates/selixyyap-core/src/emoji.rs	281	later	Activities
+crates/selixyyap-core/src/emoji.rs	282	later	Objects
+crates/selixyyap-core/src/emoji.rs	283	later	Symbols
+crates/selixyyap-core/src/emoji.rs	284	later	Flags
+crates/selixyyap-core/src/gradient.rs	297	later	Mint Apple
+crates/selixyyap-core/src/gradient.rs	308	later	Citrus Sherbert
+crates/selixyyap-core/src/gradient.rs	318	later	Retro Raincloud
+crates/selixyyap-core/src/gradient.rs	330	later	Hanami
+crates/selixyyap-core/src/gradient.rs	341	later	Sunrise
+crates/selixyyap-core/src/gradient.rs	352	later	Cotton Candy
+crates/selixyyap-core/src/gradient.rs	362	later	LoFi Vibes
+crates/selixyyap-core/src/gradient.rs	374	later	Desert Khaki
+crates/selixyyap-core/src/gradient.rs	385	later	Sunset
+crates/selixyyap-core/src/gradient.rs	395	later	Chroma Glow
+crates/selixyyap-core/src/gradient.rs	408	later	Forest
+crates/selixyyap-core/src/gradient.rs	421	later	Crimson Moon
+crates/selixyyap-core/src/gradient.rs	431	later	Midnight Blurple
+crates/selixyyap-core/src/gradient.rs	441	later	Mars
+crates/selixyyap-core/src/gradient.rs	451	later	Dusk
+crates/selixyyap-core/src/gradient.rs	461	later	Under the Sea
+crates/selixyyap-core/src/gradient.rs	472	later	Memory Lane
+crates/selixyyap-core/src/gradient.rs	482	later	Retro Storm
+crates/selixyyap-core/src/gradient.rs	494	later	Neon Nights
+crates/selixyyap-core/src/gradient.rs	505	later	Sepia
+crates/selixyyap-core/src/gradient.rs	515	later	Strawberry Lemonade
+crates/selixyyap-core/src/gradient.rs	526	later	Aurora
+crates/selixyyap-core/src/gradient.rs	539	later	Blurple Twilight
+crates/selixyyap-core/src/gradient.rs	549	later	Vice City Theme
+crates/selixyyap-core/src/i18n.rs	413	later	Day
+crates/selixyyap-core/src/i18n.rs	413	later	Month
+crates/selixyyap-core/src/i18n.rs	745	tr_in	Activity
+crates/selixyyap-core/src/i18n.rs	775	tr	Activity
+crates/selixyyap-core/src/i18n.rs	775	tr_in	Activity
+crates/selixyyap-core/src/i18n.rs	785	tr	Message @{}
+crates/selixyyap-core/src/i18n.rs	786	tr	Message #{}
+crates/selixyyap-core/src/i18n.rs	787	tr	{0} and {1}
+crates/selixyyap-core/src/keybinds.rs	194	later	Unassigned
+crates/selixyyap-core/src/keybinds.rs	195	later	Push to Talk (Normal)
+crates/selixyyap-core/src/keybinds.rs	196	later	Push to Mute
+crates/selixyyap-core/src/keybinds.rs	197	later	Toggle Mute
+crates/selixyyap-core/src/keybinds.rs	198	later	Toggle Deafen
+crates/selixyyap-core/src/keybinds.rs	199	later	Toggle VAD
+crates/selixyyap-core/src/keybinds.rs	207	later	This action doesn't do anything! Please choose one from the drop down.
+crates/selixyyap-core/src/keybinds.rs	210	later	Hold to temporarily enable your microphone while in Push to Talk mode.
+crates/selixyyap-core/src/keybinds.rs	213	later	Hold to temporarily disable your microphone while in Voice Activity mode.
+crates/selixyyap-core/src/keybinds.rs	215	later	Toggle your microphone's transmission on and off.
+crates/selixyyap-core/src/keybinds.rs	220	later	Toggle to switch between Push To Talk and Voice Activity mode.
+crates/selixyyap-core/src/session/store.rs	27	later	Credentials are stored in the OS credential store.
+crates/selixyyap-core/src/standard_theme.rs	144	later	Ash
+crates/selixyyap-core/src/standard_theme.rs	149	later	Dark
+crates/selixyyap-core/src/standard_theme.rs	154	later	Onyx
+crates/selixyyap-core/src/standard_theme.rs	159	later	Light
+crates/selixyyap-iced/src/account.rs	101	tr	Preview
+crates/selixyyap-iced/src/account.rs	120	tr	Local only
+crates/selixyyap-iced/src/account.rs	128	tr	Online
+crates/selixyyap-iced/src/account.rs	130	tr	Offline, sync paused
+crates/selixyyap-iced/src/account.rs	298	tr	Unmute
+crates/selixyyap-iced/src/account.rs	300	tr	Join calls unmuted
+crates/selixyyap-iced/src/account.rs	307	tr	Mute
+crates/selixyyap-iced/src/account.rs	309	tr	Join calls muted
+crates/selixyyap-iced/src/account.rs	317	tr	Undeafen
+crates/selixyyap-iced/src/account.rs	319	tr	Join calls undeafened
+crates/selixyyap-iced/src/account.rs	326	tr	Deafen
+crates/selixyyap-iced/src/account.rs	328	tr	Join calls deafened
+crates/selixyyap-iced/src/account.rs	385	tr	Input options
+crates/selixyyap-iced/src/account.rs	400	tr	Output options
+crates/selixyyap-iced/src/account.rs	413	tr	Reconnect
+crates/selixyyap-iced/src/account.rs	424	tr	Settings
+crates/selixyyap-iced/src/active_now.rs	139	tr	{0}:{1}:{2} elapsed
+crates/selixyyap-iced/src/active_now.rs	153	tr	{0} and {1}
+crates/selixyyap-iced/src/active_now.rs	155	trn	{n} other / {n} others
+crates/selixyyap-iced/src/active_now.rs	156	tr	{0}, {1}, and {2}
+crates/selixyyap-iced/src/active_now.rs	361	tr	In a Voice Channel
+crates/selixyyap-iced/src/active_now.rs	393	tr	{} People
+crates/selixyyap-iced/src/active_now.rs	452	tr	with {}
+crates/selixyyap-iced/src/active_now.rs	489	tr	Active Now
+crates/selixyyap-iced/src/active_now.rs	501	tr	It's quiet for now...
+crates/selixyyap-iced/src/app/screens.rs	202	tr	View All Activity
+crates/selixyyap-iced/src/app/screens.rs	208	tr	Manage Privacy
+crates/selixyyap-iced/src/banners.rs	96	tr	Dismiss
+crates/selixyyap-iced/src/bot_modal.rs	93	tr	Choose files
+crates/selixyyap-iced/src/bot_modal.rs	187	tr	Close
+crates/selixyyap-iced/src/bot_modal.rs	201	tr	This form has a part SelixyYap can't fill yet. Use it in Discord.
+crates/selixyyap-iced/src/bot_modal.rs	216	tr	Submitting…
+crates/selixyyap-iced/src/bot_modal.rs	218	tr	Submit
+crates/selixyyap-iced/src/bot_modal.rs	223	tr	Cancel
+crates/selixyyap-iced/src/bot_modal.rs	285	tr	SelixyYap can't fill this part yet.
+crates/selixyyap-iced/src/bot_modal.rs	308	tr	Make a selection
+crates/selixyyap-iced/src/bot_modal.rs	426	tr	Remove
+crates/selixyyap-iced/src/bot_modal.rs	453	tr	Choose files
+crates/selixyyap-iced/src/bot_modal.rs	457	tr	Up to {}
+crates/selixyyap-iced/src/bot_select.rs	142	tr	Search
+crates/selixyyap-iced/src/bot_select.rs	151	tr	No matching options.
+crates/selixyyap-iced/src/browse_channels.rs	30	later	You must unfollow this category to add or remove specific channels.
+crates/selixyyap-iced/src/browse_channels.rs	57	tr	Browse Channels
+crates/selixyyap-iced/src/browse_channels.rs	72	tr	Search channels
+crates/selixyyap-iced/src/browse_channels.rs	107	tr	There are no channels to browse.
+crates/selixyyap-iced/src/browse_channels.rs	109	tr	No channel's name matches that.
+crates/selixyyap-iced/src/browse_channels.rs	139	tr	Follow category
+crates/selixyyap-iced/src/browse_channels.rs	186	tr	Join
+crates/selixyyap-iced/src/browse_channels.rs	187	tr	Open
+crates/selixyyap-iced/src/browse_channels.rs	188	tr	View
+crates/selixyyap-iced/src/call/corner.rs	70	tr	{}'s screen
+crates/selixyyap-iced/src/call/corner.rs	74	tr	Stop watching
+crates/selixyyap-iced/src/call/corner.rs	81	tr	Your screen
+crates/selixyyap-iced/src/call/corner.rs	85	tr	Stop sharing
+crates/selixyyap-iced/src/call/corner.rs	249	tr	Loading...
+crates/selixyyap-iced/src/call/corner.rs	280	tr	Save {}
+crates/selixyyap-iced/src/call/corner.rs	295	tr	Exit full screen
+crates/selixyyap-iced/src/call/details.rs	115	tr	 You may sound robotic if your packet loss rate is over 10%.
+crates/selixyyap-iced/src/call/details.rs	301	tr	Connection
+crates/selixyyap-iced/src/call/details.rs	303	tr	Privacy
+crates/selixyyap-iced/src/call/details.rs	306	tr	Stream
+crates/selixyyap-iced/src/call/details.rs	316	tr	End-to-end encrypted
+crates/selixyyap-iced/src/call/details.rs	318	tr	Secure connection
+crates/selixyyap-iced/src/call/details.rs	381	tr	Average ping:
+crates/selixyyap-iced/src/call/details.rs	382	tr	Unknown
+crates/selixyyap-iced/src/call/details.rs	387	tr	Last ping:
+crates/selixyyap-iced/src/call/details.rs	392	tr	Outbound packet loss rate:
+crates/selixyyap-iced/src/call/details.rs	403	tr	Encoder:
+crates/selixyyap-iced/src/call/details.rs	404	tr	Codec:
+crates/selixyyap-iced/src/call/details.rs	405	tr	Resolution:
+crates/selixyyap-iced/src/call/details.rs	406	tr	Sending:
+crates/selixyyap-iced/src/call/details.rs	407	tr	Aiming for:
+crates/selixyyap-iced/src/call/details.rs	410	tr	Keyframes viewers asked for:
+crates/selixyyap-iced/src/call/details.rs	413	tr	Packets resent:
+crates/selixyyap-iced/src/call/details.rs	437	tr	Copied
+crates/selixyyap-iced/src/call/details.rs	437	tr	Copy
+crates/selixyyap-iced/src/call/details.rs	444	tr	Voice Privacy Code
+crates/selixyyap-iced/src/call/dm.rs	122	tr	Incoming call.
+crates/selixyyap-iced/src/call/dm.rs	123	tr	{} calling you.
+crates/selixyyap-iced/src/call/dm.rs	124	tr	{} in the call.
+crates/selixyyap-iced/src/call/dm.rs	131	tr	Decline
+crates/selixyyap-iced/src/call/dm.rs	140	tr	Accept
+crates/selixyyap-iced/src/call/dm.rs	142	tr	Join the call
+crates/selixyyap-iced/src/call/dm.rs	173	tr	Incoming call
+crates/selixyyap-iced/src/call/dm.rs	175	tr	{} calling
+crates/selixyyap-iced/src/call/dm.rs	206	tr	Decline
+crates/selixyyap-iced/src/call/dm.rs	213	tr	Accept
+crates/selixyyap-iced/src/call/dm.rs	255	tr	the other channel
+crates/selixyyap-iced/src/call/dm.rs	257	tr	 You'll join muted.
+crates/selixyyap-iced/src/call/dm.rs	267	tr	someone
+crates/selixyyap-iced/src/call/dm.rs	271	tr	Join {0} to watch {1}'s stream?
+crates/selixyyap-iced/src/call/dm.rs	276	tr	You're already in {0}. Leave it and join {1} to watch {2}'s stream?{3}
+crates/selixyyap-iced/src/call/dm.rs	283	tr	You're already in {0}. Leave it and join {1}?{2}
+crates/selixyyap-iced/src/call/dm.rs	304	tr	Watch stream?
+crates/selixyyap-iced/src/call/dm.rs	306	tr	Switch voice channel?
+crates/selixyyap-iced/src/call/dm.rs	321	tr	Cancel
+crates/selixyyap-iced/src/call/dm.rs	328	tr	Join
+crates/selixyyap-iced/src/call/dm.rs	330	tr	Switch channel
+crates/selixyyap-iced/src/call/dock.rs	72	tr	Voice disconnected
+crates/selixyyap-iced/src/call/dock.rs	73	tr	Joining voice...
+crates/selixyyap-iced/src/call/dock.rs	74	tr	Preview voice
+crates/selixyyap-iced/src/call/dock.rs	75	tr	Voice connected
+crates/selixyyap-iced/src/call/dock.rs	76	tr	Reconnecting voice...
+crates/selixyyap-iced/src/call/dock.rs	77	tr	Leaving voice...
+crates/selixyyap-iced/src/call/dock.rs	144	tr	Turn off noise suppression
+crates/selixyyap-iced/src/call/dock.rs	146	tr	Turn on noise suppression
+crates/selixyyap-iced/src/call/dock.rs	157	tr	Leave voice
+crates/selixyyap-iced/src/call/dock.rs	184	tr	Open Soundboard
+crates/selixyyap-iced/src/call/dock.rs	193	tr	Starting camera...
+crates/selixyyap-iced/src/call/dock.rs	195	tr	Turn off camera
+crates/selixyyap-iced/src/call/dock.rs	197	tr	Turn on camera
+crates/selixyyap-iced/src/call/dock.rs	217	tr	Switch screen or window
+crates/selixyyap-iced/src/call/dock.rs	219	tr	Share your screen
+crates/selixyyap-iced/src/call/dock.rs	248	tr	Dismiss
+crates/selixyyap-iced/src/call/dock.rs	276	tr	{} · Sample
+crates/selixyyap-iced/src/call/dock.rs	278	tr	{} · End-to-end encrypted
+crates/selixyyap-iced/src/call/dock.rs	280	tr	{} · Secure connection
+crates/selixyyap-iced/src/call/dock.rs	339	tr	Streaming to {0} · {1} watching
+crates/selixyyap-iced/src/call/dock.rs	343	tr	Streaming to {}
+crates/selixyyap-iced/src/call/dock.rs	348	tr	Your screen
+crates/selixyyap-iced/src/call/dock.rs	362	tr	Stop sharing
+crates/selixyyap-iced/src/call/mod.rs	537	tr	{} is
+crates/selixyyap-iced/src/call/mod.rs	538	tr	{0} and {1} are
+crates/selixyyap-iced/src/call/mod.rs	540	tr	{0}, {1} and {2} are
+crates/selixyyap-iced/src/call/mod.rs	543	tr	{0}, {1} and {2} others are
+crates/selixyyap-iced/src/call/popups/device.rs	93	tr	Chosen device
+crates/selixyyap-iced/src/call/popups/device.rs	94	tr	{} (not connected)
+crates/selixyyap-iced/src/call/popups/device.rs	106	tr	Default ({})
+crates/selixyyap-iced/src/call/popups/device.rs	140	tr	Input
+crates/selixyyap-iced/src/call/popups/device.rs	140	tr	Output
+crates/selixyyap-iced/src/call/popups/device.rs	142	tr	None found
+crates/selixyyap-iced/src/call/popups/device.rs	146	tr	System default
+crates/selixyyap-iced/src/call/popups/device.rs	152	tr	{} Device
+crates/selixyyap-iced/src/call/popups/device.rs	171	tr	No microphones found. Connect one, then reopen this menu.
+crates/selixyyap-iced/src/call/popups/device.rs	173	tr	No speakers found. Connect one, then reopen this menu.
+crates/selixyyap-iced/src/call/popups/device.rs	204	tr	{} Volume
+crates/selixyyap-iced/src/call/popups/device.rs	224	tr	NOISE SUPPRESSION
+crates/selixyyap-iced/src/call/popups/device.rs	227	tr	DeepFilterNet
+crates/selixyyap-iced/src/call/popups/device.rs	227	tr	RNNoise
+crates/selixyyap-iced/src/call/popups/device.rs	227	tr	Off
+crates/selixyyap-iced/src/call/popups/device.rs	249	tr	Voice Settings
+crates/selixyyap-iced/src/call/popups/device.rs	279	tr	The level meter isn't available on this system yet.
+crates/selixyyap-iced/src/call/popups/device.rs	285	tr	Muted. Nothing you say is sent.
+crates/selixyyap-iced/src/call/popups/device.rs	290	tr	INPUT LEVEL
+crates/selixyyap-iced/src/call/popups/person.rs	239	tr	User volume
+crates/selixyyap-iced/src/call/popups/person.rs	244	tr	Stream volume
+crates/selixyyap-iced/src/call/popups/share.rs	279	tr	SCREENS
+crates/selixyyap-iced/src/call/popups/share.rs	306	tr	WINDOWS
+crates/selixyyap-iced/src/call/popups/share.rs	325	tr	SCREEN
+crates/selixyyap-iced/src/call/popups/share.rs	328	tr	Screen or window
+crates/selixyyap-iced/src/call/popups/share.rs	329	tr	Picked in the system's dialog
+crates/selixyyap-iced/src/call/popups/share.rs	341	tr	CAMERAS
+crates/selixyyap-iced/src/call/popups/share.rs	360	tr	RESOLUTION
+crates/selixyyap-iced/src/call/popups/share.rs	366	tr	Source
+crates/selixyyap-iced/src/call/popups/share.rs	384	tr	FRAME RATE
+crates/selixyyap-iced/src/call/popups/share.rs	393	tr	{} fps
+crates/selixyyap-iced/src/call/popups/share.rs	402	tr	ENCODING
+crates/selixyyap-iced/src/call/popups/share.rs	405	tr	Higher quality
+crates/selixyyap-iced/src/call/popups/share.rs	406	tr	Sharper, at twice the CPU
+crates/selixyyap-iced/src/call/popups/share.rs	413	tr	Switch
+crates/selixyyap-iced/src/call/popups/share.rs	415	tr	Go Live
+crates/selixyyap-iced/src/call/popups/soundboard.rs	56	tr	Loading sounds...
+crates/selixyyap-iced/src/call/popups/soundboard.rs	188	tr	Remove from Favorites
+crates/selixyyap-iced/src/call/popups/soundboard.rs	191	tr	Add to Favorites
+crates/selixyyap-iced/src/call/popups/soundboard.rs	222	tr	Preview {}
+crates/selixyyap-iced/src/call/popups/soundboard.rs	246	tr	Soundboard disabled when deafened
+crates/selixyyap-iced/src/call/popups/soundboard.rs	248	tr	Soundboard disabled when server muted
+crates/selixyyap-iced/src/call/popups/soundboard.rs	253	tr	Soundboard
+crates/selixyyap-iced/src/call/stage/layout.rs	325	tr	Connection lost
+crates/selixyyap-iced/src/call/stage/layout.rs	327	tr	Deafened
+crates/selixyyap-iced/src/call/stage/layout.rs	329	tr	Muted
+crates/selixyyap-iced/src/call/stage/layout.rs	331	tr	Speaking
+crates/selixyyap-iced/src/call/stage/layout.rs	333	tr	Listening
+crates/selixyyap-iced/src/call/stage/layout.rs	345	tr	Choose what to share
+crates/selixyyap-iced/src/call/stage/layout.rs	346	tr	Starting your stream...
+crates/selixyyap-iced/src/call/stage/layout.rs	347	tr	Live
+crates/selixyyap-iced/src/call/stage/mod.rs	322	tr	Your roles on this Discord server don't let you join this channel.
+crates/selixyyap-iced/src/call/stage/mod.rs	331	tr	Calling {}...
+crates/selixyyap-iced/src/call/stage/mod.rs	333	tr	Nobody else is in the call yet.
+crates/selixyyap-iced/src/call/stage/mod.rs	335	tr	The call stays connected while you browse other conversations.
+crates/selixyyap-iced/src/call/stage/mod.rs	340	tr	You're here alone. Stay as long as you like; others can join later.
+crates/selixyyap-iced/src/call/stage/mod.rs	342	tr	Voice stays connected while you browse other conversations.
+crates/selixyyap-iced/src/call/stage/mod.rs	346	tr	Join muted and hang out.
+crates/selixyyap-iced/src/call/stage/mod.rs	348	tr	Join and hang out.
+crates/selixyyap-iced/src/call/stage/mod.rs	351	tr	{} The channel stays here when empty.
+crates/selixyyap-iced/src/call/stage/mod.rs	353	tr	{0} here. {1}
+crates/selixyyap-iced/src/call/stage/mod.rs	400	tr	Switch voice channel
+crates/selixyyap-iced/src/call/stage/mod.rs	402	tr	Join voice
+crates/selixyyap-iced/src/call/stage/mod.rs	496	tr	Your screen
+crates/selixyyap-iced/src/call/stage/mod.rs	507	tr	Stop watching
+crates/selixyyap-iced/src/call/stage/mod.rs	514	tr	Watch stream
+crates/selixyyap-iced/src/call/stage/mod.rs	544	tr	Stop watching
+crates/selixyyap-iced/src/call/stage/mod.rs	587	tr	Starting camera...
+crates/selixyyap-iced/src/call/stage/mod.rs	591	tr	Watch stream
+crates/selixyyap-iced/src/call/stage/mod.rs	619	tr	Exit full screen
+crates/selixyyap-iced/src/call/stage/mod.rs	621	tr	Full screen
+crates/selixyyap-iced/src/call/stage/mod.rs	652	tr	Connecting to {}'s stream...
+crates/selixyyap-iced/src/call/stage/mod.rs	654	tr	Waiting for {}'s picture...
+crates/selixyyap-iced/src/call/stage/mod.rs	673	tr	Watching: {}
+crates/selixyyap-iced/src/call/stage/mod.rs	690	tr	Unmute
+crates/selixyyap-iced/src/call/stage/mod.rs	692	tr	Mute
+crates/selixyyap-iced/src/call/stage/mod.rs	705	tr	Undeafen
+crates/selixyyap-iced/src/call/stage/mod.rs	707	tr	Deafen
+crates/selixyyap-iced/src/call/stage/mod.rs	719	tr	Open Soundboard
+crates/selixyyap-iced/src/call/stage/mod.rs	731	tr	Starting camera...
+crates/selixyyap-iced/src/call/stage/mod.rs	733	tr	Turn off camera
+crates/selixyyap-iced/src/call/stage/mod.rs	735	tr	Turn on camera
+crates/selixyyap-iced/src/call/stage/mod.rs	755	tr	Stop sharing
+crates/selixyyap-iced/src/call/stage/mod.rs	757	tr	Share your screen
+crates/selixyyap-iced/src/call/stage/mod.rs	792	tr	Leave voice
+crates/selixyyap-iced/src/channel_settings.rs	49	later	Off
+crates/selixyyap-iced/src/channel_settings.rs	66	later	You cannot modify this permission because none of your roles have it.
+crates/selixyyap-iced/src/channel_settings.rs	279	tr	Overview
+crates/selixyyap-iced/src/channel_settings.rs	280	tr	Permissions
+crates/selixyyap-iced/src/channel_settings.rs	295	tr	Delete Category
+crates/selixyyap-iced/src/channel_settings.rs	297	tr	Delete Channel
+crates/selixyyap-iced/src/channel_settings.rs	312	tr	Loading...
+crates/selixyyap-iced/src/channel_settings.rs	343	tr	Channel settings
+crates/selixyyap-iced/src/channel_settings.rs	368	tr	Overview
+crates/selixyyap-iced/src/channel_settings.rs	373	tr	CATEGORY NAME
+crates/selixyyap-iced/src/channel_settings.rs	375	tr	CHANNEL NAME
+crates/selixyyap-iced/src/channel_settings.rs	391	tr	CHANNEL TOPIC
+crates/selixyyap-iced/src/channel_settings.rs	395	tr	Let everyone know how to use this channel!
+crates/selixyyap-iced/src/channel_settings.rs	402	tr	SLOWMODE
+crates/selixyyap-iced/src/channel_settings.rs	404	tr	Shorter slowmode
+crates/selixyyap-iced/src/channel_settings.rs	411	tr	Longer slowmode
+crates/selixyyap-iced/src/channel_settings.rs	418	tr	Members will be restricted to sending one message and creating one thread per this interval, unless they have Bypass Slowmode, Manage Channel or Manage Messages permissions.
+crates/selixyyap-iced/src/channel_settings.rs	422	tr	Age-Restricted Channel
+crates/selixyyap-iced/src/channel_settings.rs	427	tr	Users will need to confirm they are of over legal age to view the content in this channel. Age-restricted channels are exempt from the explicit content filter.
+crates/selixyyap-iced/src/channel_settings.rs	456	tr	Category Settings
+crates/selixyyap-iced/src/channel_settings.rs	458	tr	Channel Permissions
+crates/selixyyap-iced/src/channel_settings.rs	464	tr	Use permissions to customize who can do what in this category.
+crates/selixyyap-iced/src/channel_settings.rs	466	tr	Use permissions to customize who can do what in this channel.
+crates/selixyyap-iced/src/channel_settings.rs	478	tr	Permissions synced with category: 
+crates/selixyyap-iced/src/channel_settings.rs	480	tr	Permissions not synced with category: 
+crates/selixyyap-iced/src/channel_settings.rs	492	tr	Sync Now
+crates/selixyyap-iced/src/channel_settings.rs	520	tr	Private Category
+crates/selixyyap-iced/src/channel_settings.rs	522	tr	Private Channel
+crates/selixyyap-iced/src/channel_settings.rs	528	tr	By making a category private, only select members and roles will be able to view this category. Linked channels in this category will automatically match to this setting.
+crates/selixyyap-iced/src/channel_settings.rs	530	tr	By making a channel private, only select members and roles will have access to view or connect to this channel.
+crates/selixyyap-iced/src/channel_settings.rs	532	tr	By making a channel private, only select members and roles will be able to view this channel.
+crates/selixyyap-iced/src/channel_settings.rs	545	tr	ADVANCED PERMISSIONS
+crates/selixyyap-iced/src/channel_settings.rs	589	tr	Remove {}
+crates/selixyyap-iced/src/channel_settings.rs	615	tr	ROLES/MEMBERS
+crates/selixyyap-iced/src/channel_settings.rs	624	tr	Add a role or member
+crates/selixyyap-iced/src/channel_settings.rs	723	tr	Delete Permission Settings
+crates/selixyyap-iced/src/channel_settings.rs	733	tr	Sync permissions?
+crates/selixyyap-iced/src/channel_settings.rs	735	tr	Would you like to sync {0} permissions with {1}?
+crates/selixyyap-iced/src/channel_settings.rs	740	tr	Pretty sure you don't want to do this
+crates/selixyyap-iced/src/channel_settings.rs	755	tr	Okay
+crates/selixyyap-iced/src/channel_settings.rs	764	tr	Cancel
+crates/selixyyap-iced/src/channel_settings.rs	770	tr	Delete
+crates/selixyyap-iced/src/channel_settings.rs	779	tr	Keep Current Permissions
+crates/selixyyap-iced/src/channel_settings.rs	785	tr	Sync Permissions
+crates/selixyyap-iced/src/channel_settings.rs	825	tr	ROLES
+crates/selixyyap-iced/src/channel_settings.rs	850	tr	MEMBERS
+crates/selixyyap-iced/src/channel_settings.rs	896	tr	Add:
+crates/selixyyap-iced/src/channel_settings.rs	900	tr	Role/Member
+crates/selixyyap-iced/src/channel_settings.rs	913	tr	Cancel
+crates/selixyyap-iced/src/commands.rs	78	tr	Choose a file
+crates/selixyyap-iced/src/commands.rs	377	tr	Press Enter to run /{}
+crates/selixyyap-iced/src/commands.rs	379	tr	Press Enter to choose a file for {}
+crates/selixyyap-iced/src/components.rs	254	tr	SelixyYap can't show this part of the message yet.
+crates/selixyyap-iced/src/components.rs	338	tr	Open in Discord
+crates/selixyyap-iced/src/composer.rs	138	tr	Replying to {0}: {1}
+crates/selixyyap-iced/src/composer.rs	445	tr	Cut
+crates/selixyyap-iced/src/composer.rs	450	tr	Copy
+crates/selixyyap-iced/src/composer.rs	456	tr	Paste
+crates/selixyyap-iced/src/composer.rs	461	tr	Select All
+crates/selixyyap-iced/src/composer.rs	542	tr	Upload a File
+crates/selixyyap-iced/src/composer.rs	549	tr	Create Thread
+crates/selixyyap-iced/src/composer.rs	557	tr	Create Poll
+crates/selixyyap-iced/src/composer.rs	705	tr	You're timed out in this server until {}.
+crates/selixyyap-iced/src/composer.rs	714	tr	Discord thinks {} may be spam
+crates/selixyyap-iced/src/composer.rs	716	tr	{} wants to message you
+crates/selixyyap-iced/src/composer.rs	727	tr	Choose a DM or server channel to write a message.
+crates/selixyyap-iced/src/composer.rs	734	tr	Discord · not end-to-end encrypted.
+crates/selixyyap-iced/src/composer.rs	741	tr	Discord is disconnected. SelixyYap is reconnecting.
+crates/selixyyap-iced/src/composer.rs	745	tr	Discord · not end-to-end encrypted. Enter to send, Shift+Enter for a new line.
+crates/selixyyap-iced/src/composer.rs	747	tr	Sending is locked until this device is verified.
+crates/selixyyap-iced/src/composer.rs	749	tr	End-to-end encrypted. Enter to send, Shift+Enter for a new line.
+crates/selixyyap-iced/src/composer.rs	751	tr	Unencrypted room. Reading only in this build.
+crates/selixyyap-iced/src/composer.rs	839	tr	Write a reply
+crates/selixyyap-iced/src/composer.rs	842	tr	Message @{}
+crates/selixyyap-iced/src/composer.rs	843	tr	Message #{}
+crates/selixyyap-iced/src/composer.rs	844	tr	Message {}
+crates/selixyyap-iced/src/composer.rs	897	tr	More options
+crates/selixyyap-iced/src/composer.rs	899	tr	Attach files
+crates/selixyyap-iced/src/composer.rs	917	tr	Open GIF picker
+crates/selixyyap-iced/src/composer.rs	927	tr	Open sticker picker
+crates/selixyyap-iced/src/composer.rs	936	tr	Add an emoji
+crates/selixyyap-iced/src/composer.rs	997	tr	@ On
+crates/selixyyap-iced/src/composer.rs	997	tr	@ Off
+crates/selixyyap-iced/src/composer.rs	1008	tr	Mention the person you reply to
+crates/selixyyap-iced/src/composer.rs	1022	tr	Cancel reply
+crates/selixyyap-iced/src/composer.rs	1083	tr	Ignore
+crates/selixyyap-iced/src/composer.rs	1089	tr	Accept
+crates/selixyyap-iced/src/contacts/discord/archives.rs	32	tr	Nothing archived
+crates/selixyyap-iced/src/contacts/discord/archives.rs	33	tr	Servers, channels and conversations you archive show up here.
+crates/selixyyap-iced/src/contacts/discord/archives.rs	48	tr	SERVERS
+crates/selixyyap-iced/src/contacts/discord/archives.rs	49	tr	CHANNELS
+crates/selixyyap-iced/src/contacts/discord/archives.rs	50	tr	DIRECT MESSAGES
+crates/selixyyap-iced/src/contacts/discord/archives.rs	86	tr	Unarchive
+crates/selixyyap-iced/src/contacts/discord/requests.rs	149	tr	No requests
+crates/selixyyap-iced/src/contacts/discord/requests.rs	150	tr	Friend requests and messages from people you don't know show up here.
+crates/selixyyap-iced/src/contacts/discord/requests.rs	162	tr	REQUESTS — {}
+crates/selixyyap-iced/src/contacts/discord/requests.rs	168	tr	SENT — {}
+crates/selixyyap-iced/src/contacts/discord/requests.rs	185	tr	SPAM — {}
+crates/selixyyap-iced/src/contacts/discord/requests.rs	228	tr	Maybe spam
+crates/selixyyap-iced/src/contacts/discord/requests.rs	229	tr	Sent you a friend request and a message
+crates/selixyyap-iced/src/contacts/discord/requests.rs	230	tr	Sent you a friend request
+crates/selixyyap-iced/src/contacts/discord/requests.rs	231	tr	You sent a friend request
+crates/selixyyap-iced/src/contacts/discord/requests.rs	232	tr	Wants to message you
+crates/selixyyap-iced/src/contacts/discord/requests.rs	255	tr	Accept
+crates/selixyyap-iced/src/contacts/discord/requests.rs	268	tr	Ignore
+crates/selixyyap-iced/src/contacts/discord/requests.rs	268	tr	Cancel
+crates/selixyyap-iced/src/contacts/discord/requests.rs	322	tr	Open to read their message
+crates/selixyyap-iced/src/contacts/discord/requests.rs	328	tr	New
+crates/selixyyap-iced/src/contacts/page/common/header.rs	59	tr	Search
+crates/selixyyap-iced/src/contacts/page/common/header.rs	89	tr	Contacts
+crates/selixyyap-iced/src/contacts/page/common/header.rs	90	tr	Requests
+crates/selixyyap-iced/src/contacts/page/common/header.rs	91	tr	Archives
+crates/selixyyap-iced/src/contacts/page/common/header.rs	109	tr	Contacts
+crates/selixyyap-iced/src/contacts/page/common/header.rs	110	tr	Pending
+crates/selixyyap-iced/src/contacts/page/common/header.rs	111	tr	Blocked
+crates/selixyyap-iced/src/contacts/page/common/header.rs	115	tr	Friend request
+crates/selixyyap-iced/src/contacts/page/common/menu/build.rs	24	tr	Block on {}
+crates/selixyyap-iced/src/contacts/page/common/menu/build.rs	43	tr	Open
+crates/selixyyap-iced/src/contacts/page/common/menu/build.rs	46	tr	Delete contact
+crates/selixyyap-iced/src/contacts/page/common/menu/build.rs	59	tr	Remove from the contact
+crates/selixyyap-iced/src/contacts/page/common/menu/build.rs	66	tr	Add to a contact
+crates/selixyyap-iced/src/contacts/page/common/menu/build.rs	70	tr	New contact
+crates/selixyyap-iced/src/contacts/page/common/menu/build.rs	92	tr	Message
+crates/selixyyap-iced/src/contacts/page/dialogs/attach.rs	28	tr	Search
+crates/selixyyap-iced/src/contacts/page/dialogs/attach.rs	38	tr	No contact yet.
+crates/selixyyap-iced/src/contacts/page/dialogs/attach.rs	60	tr	Add to a contact
+crates/selixyyap-iced/src/contacts/page/dialogs/request.rs	39	tr	This messenger doesn't support it.
+crates/selixyyap-iced/src/contacts/page/dialogs/request.rs	55	tr	Sending...
+crates/selixyyap-iced/src/contacts/page/dialogs/request.rs	60	tr	Sent {} a friend request.
+crates/selixyyap-iced/src/contacts/page/dialogs/request.rs	83	tr	Username or identifier
+crates/selixyyap-iced/src/contacts/page/dialogs/request.rs	96	tr	Send request
+crates/selixyyap-iced/src/contacts/page/dialogs/request.rs	102	tr	Friend request
+crates/selixyyap-iced/src/contacts/page/tabs/contacts/banner.rs	21	tr	Certain
+crates/selixyyap-iced/src/contacts/page/tabs/contacts/banner.rs	22	tr	Probable
+crates/selixyyap-iced/src/contacts/page/tabs/contacts/banner.rs	23	tr	Uncertain
+crates/selixyyap-iced/src/contacts/page/tabs/contacts/banner.rs	29	tr	same number
+crates/selixyyap-iced/src/contacts/page/tabs/contacts/banner.rs	30	tr	same name
+crates/selixyyap-iced/src/contacts/page/tabs/contacts/banner.rs	31	tr	similar name
+crates/selixyyap-iced/src/contacts/page/tabs/contacts/banner.rs	42	tr	Score {} out of 100: {}.
+crates/selixyyap-iced/src/contacts/page/tabs/contacts/banner.rs	61	tr	Merge {} with the card {}?
+crates/selixyyap-iced/src/contacts/page/tabs/contacts/banner.rs	74	tr	Merge
+crates/selixyyap-iced/src/contacts/page/tabs/contacts/banner.rs	81	tr	Not the same person
+crates/selixyyap-iced/src/contacts/page/tabs/contacts/card/details.rs	22	tr	Default
+crates/selixyyap-iced/src/contacts/page/tabs/contacts/card/details.rs	39	tr	MAIN ACCOUNT
+crates/selixyyap-iced/src/contacts/page/tabs/contacts/card/details.rs	46	tr	CONVERSATIONS
+crates/selixyyap-iced/src/contacts/page/tabs/contacts/card/details.rs	48	tr	Open {}
+crates/selixyyap-iced/src/contacts/page/tabs/contacts/card/link.rs	31	tr	Search
+crates/selixyyap-iced/src/contacts/page/tabs/contacts/card/view.rs	73	tr	LINKED ACCOUNTS — {}
+crates/selixyyap-iced/src/contacts/page/tabs/contacts/card/view.rs	82	tr	Unlink
+crates/selixyyap-iced/src/contacts/page/tabs/contacts/card/view.rs	101	tr	Done
+crates/selixyyap-iced/src/contacts/page/tabs/contacts/card/view.rs	103	tr	+ Link an account
+crates/selixyyap-iced/src/contacts/page/tabs/contacts/card/view.rs	134	tr	Contacts
+crates/selixyyap-iced/src/contacts/page/tabs/contacts/card/view.rs	144	tr	Name
+crates/selixyyap-iced/src/contacts/page/tabs/contacts/view.rs	55	tr	More
+crates/selixyyap-iced/src/contacts/page/tabs/contacts/view.rs	77	tr	More
+crates/selixyyap-iced/src/contacts/page/tabs/contacts/view.rs	103	tr	CONTACTS — {}
+crates/selixyyap-iced/src/contacts/page/tabs/contacts/view.rs	105	tr	No contact yet.
+crates/selixyyap-iced/src/contacts/page/tabs/contacts/view.rs	116	tr	FRIENDS — {}
+crates/selixyyap-iced/src/contacts/page/tabs/lists/blocked.rs	47	tr	No blocked contacts
+crates/selixyyap-iced/src/contacts/page/tabs/lists/blocked.rs	48	tr	People you block show up here.
+crates/selixyyap-iced/src/contacts/page/tabs/lists/blocked.rs	53	tr	BLOCKED — {}
+crates/selixyyap-iced/src/contacts/page/tabs/lists/blocked.rs	75	tr	Unblock
+crates/selixyyap-iced/src/contacts/page/tabs/lists/blocked.rs	77	tr	This messenger doesn't support it.
+crates/selixyyap-iced/src/contacts/page/tabs/lists/pending.rs	81	tr	No requests
+crates/selixyyap-iced/src/contacts/page/tabs/lists/pending.rs	82	tr	Friend requests, received and sent, show up here.
+crates/selixyyap-iced/src/contacts/page/tabs/lists/pending.rs	86	tr	This messenger doesn't support it.
+crates/selixyyap-iced/src/contacts/page/tabs/lists/pending.rs	87	tr	PENDING — {}
+crates/selixyyap-iced/src/contacts/page/tabs/lists/pending.rs	105	tr	Accept
+crates/selixyyap-iced/src/contacts/page/tabs/lists/pending.rs	110	tr	Ignore
+crates/selixyyap-iced/src/contacts/page/tabs/lists/pending.rs	112	tr	Cancel
+crates/selixyyap-iced/src/contacts/page/tabs/lists/pending.rs	116	tr	Sent you a friend request
+crates/selixyyap-iced/src/contacts/page/tabs/lists/pending.rs	118	tr	You sent a friend request
+crates/selixyyap-iced/src/dialogs.rs	77	tr	Delete Message
+crates/selixyyap-iced/src/dialogs.rs	81	tr	Are you sure you want to delete this message?
+crates/selixyyap-iced/src/dialogs.rs	113	tr	Cancel
+crates/selixyyap-iced/src/dialogs.rs	120	tr	Delete
+crates/selixyyap-iced/src/dialogs.rs	144	tr	Leaving SelixyYap
+crates/selixyyap-iced/src/dialogs.rs	148	tr	This link goes to
+crates/selixyyap-iced/src/dialogs.rs	168	tr	Go back
+crates/selixyyap-iced/src/dialogs.rs	174	tr	Visit site
+crates/selixyyap-iced/src/edit.rs	151	tr	Add an emoji
+crates/selixyyap-iced/src/edit.rs	182	tr	escape to
+crates/selixyyap-iced/src/edit.rs	183	tr	cancel
+crates/selixyyap-iced/src/edit.rs	184	tr	\u{2022} enter to
+crates/selixyyap-iced/src/edit.rs	185	tr	save
+crates/selixyyap-iced/src/forum.rs	287	tr	Searching...
+crates/selixyyap-iced/src/forum.rs	290	tr	Loading posts...
+crates/selixyyap-iced/src/forum.rs	318	tr	OLDER POSTS
+crates/selixyyap-iced/src/forum.rs	395	tr	React to post
+crates/selixyyap-iced/src/forum.rs	405	tr	Following
+crates/selixyyap-iced/src/forum.rs	407	tr	Follow
+crates/selixyyap-iced/src/forum.rs	457	tr	Original message was deleted
+crates/selixyyap-iced/src/forum.rs	512	tr	Search posts
+crates/selixyyap-iced/src/forum.rs	528	tr	New Post
+crates/selixyyap-iced/src/forum.rs	547	tr	No results found
+crates/selixyyap-iced/src/forum.rs	549	tr	There are no posts yet.
+crates/selixyyap-iced/src/forum.rs	579	tr	Loading...
+crates/selixyyap-iced/src/forum.rs	667	tr	NEW
+crates/selixyyap-iced/src/forum.rs	737	tr	SPOILER
+crates/selixyyap-iced/src/forum.rs	784	tr	New Post
+crates/selixyyap-iced/src/forum.rs	787	tr	Close
+crates/selixyyap-iced/src/forum.rs	792	tr	Title
+crates/selixyyap-iced/src/forum.rs	800	tr	POST TITLE
+crates/selixyyap-iced/src/forum.rs	815	tr	Add tags
+crates/selixyyap-iced/src/forum.rs	832	tr	TAGS (REQUIRED)
+crates/selixyyap-iced/src/forum.rs	834	tr	TAGS
+crates/selixyyap-iced/src/forum.rs	841	tr	Enter a message...
+crates/selixyyap-iced/src/forum.rs	852	tr	Posting...
+crates/selixyyap-iced/src/forum.rs	854	tr	Post
+crates/selixyyap-iced/src/forum.rs	894	tr	Hide post guidelines
+crates/selixyyap-iced/src/forum.rs	896	tr	Show post guidelines
+crates/selixyyap-iced/src/forum.rs	901	tr	Post Guidelines
+crates/selixyyap-iced/src/forum.rs	974	tr	Select up to 5 tags
+crates/selixyyap-iced/src/forward.rs	147	tr	Forward To
+crates/selixyyap-iced/src/forward.rs	149	tr	Select where you want to share this message.
+crates/selixyyap-iced/src/forward.rs	151	tr	Maximum {} places at once.
+crates/selixyyap-iced/src/forward.rs	162	tr	Search
+crates/selixyyap-iced/src/forward.rs	172	tr	We searched far and wide. Unfortunately, no results were found.
+crates/selixyyap-iced/src/forward.rs	174	tr	No conversations match.
+crates/selixyyap-iced/src/forward.rs	200	tr	Add an optional message...
+crates/selixyyap-iced/src/forward.rs	222	tr	The message you added will not be sent to slowmode channel: {}.
+crates/selixyyap-iced/src/forward.rs	226	tr	The message you added will not be sent to slowmode channels: {}.
+crates/selixyyap-iced/src/forward.rs	237	tr	Send
+crates/selixyyap-iced/src/forward.rs	238	tr	Send ({})
+crates/selixyyap-iced/src/forward.rs	285	tr	Direct message
+crates/selixyyap-iced/src/forward.rs	287	tr	Channel
+crates/selixyyap-iced/src/found.rs	183	tr	Jump
+crates/selixyyap-iced/src/graphics.rs	24	later	GPU rendering failed to start, so SelixyYap is using software rendering.
+crates/selixyyap-iced/src/header.rs	170	tr	Members
+crates/selixyyap-iced/src/header.rs	171	trn	{n} member / {n} members
+crates/selixyyap-iced/src/header.rs	180	tr	Search {}
+crates/selixyyap-iced/src/header.rs	366	tr	Hide member list
+crates/selixyyap-iced/src/header.rs	368	tr	Show member list
+crates/selixyyap-iced/src/header.rs	374	tr	Show voice channel
+crates/selixyyap-iced/src/header.rs	376	tr	Open chat
+crates/selixyyap-iced/src/header.rs	392	tr	Join Voice Call
+crates/selixyyap-iced/src/header.rs	394	tr	Start Voice Call
+crates/selixyyap-iced/src/header.rs	412	tr	Start Video Call
+crates/selixyyap-iced/src/header.rs	425	tr	Threads
+crates/selixyyap-iced/src/header.rs	434	tr	Notification settings, muted
+crates/selixyyap-iced/src/header.rs	441	tr	Notification settings
+crates/selixyyap-iced/src/header.rs	450	tr	Pinned messages
+crates/selixyyap-iced/src/header.rs	457	tr	Add friends to DM
+crates/selixyyap-iced/src/header.rs	459	tr	Add friends to the group
+crates/selixyyap-iced/src/header.rs	488	tr	More
+crates/selixyyap-iced/src/header.rs	496	tr	Hide profile
+crates/selixyyap-iced/src/header.rs	498	tr	Show profile
+crates/selixyyap-iced/src/header_popovers.rs	271	tr	OLDER THREADS
+crates/selixyyap-iced/src/header_popovers.rs	567	tr	Close
+crates/selixyyap-iced/src/header_popovers.rs	677	tr	Loading pinned messages...
+crates/selixyyap-iced/src/header_popovers.rs	681	tr	This conversation doesn't have any pinned messages yet.
+crates/selixyyap-iced/src/header_popovers.rs	683	tr	This channel doesn't have any pinned messages yet.
+crates/selixyyap-iced/src/header_popovers.rs	709	tr	Pinned Messages
+crates/selixyyap-iced/src/header_popovers.rs	766	tr	Threads
+crates/selixyyap-iced/src/header_popovers.rs	775	tr	Search for Thread Name
+crates/selixyyap-iced/src/header_popovers.rs	785	tr	Create
+crates/selixyyap-iced/src/header_popovers.rs	795	tr	Searching...
+crates/selixyyap-iced/src/header_popovers.rs	798	tr	Loading threads...
+crates/selixyyap-iced/src/header_popovers.rs	807	tr	There are no threads.
+crates/selixyyap-iced/src/header_popovers.rs	824	tr	Create Thread
+crates/selixyyap-iced/src/header_popovers.rs	855	tr	Loading...
+crates/selixyyap-iced/src/header_popovers.rs	1005	tr	This group has no room for more.
+crates/selixyyap-iced/src/header_popovers.rs	1015	tr	Type the name of a friend
+crates/selixyyap-iced/src/header_popovers.rs	1035	tr	All your friends are here already.
+crates/selixyyap-iced/src/header_popovers.rs	1037	tr	No friends match.
+crates/selixyyap-iced/src/header_popovers.rs	1053	tr	Adding...
+crates/selixyyap-iced/src/header_popovers.rs	1055	tr	Create Group DM
+crates/selixyyap-iced/src/header_popovers.rs	1057	tr	Add to Group
+crates/selixyyap-iced/src/header_popovers.rs	1071	tr	Select Friends
+crates/selixyyap-iced/src/header_popovers.rs	1133	tr	No recent messages
+crates/selixyyap-iced/src/header_popovers.rs	1136	tr	Started by 
+crates/selixyyap-iced/src/header_popovers.rs	1138	tr	Last active {}
+crates/selixyyap-iced/src/header_popovers.rs	1140	tr	Last active {}
+crates/selixyyap-iced/src/header_popovers.rs	1161	tr	{}s ago
+crates/selixyyap-iced/src/header_popovers.rs	1162	tr	{}m ago
+crates/selixyyap-iced/src/header_popovers.rs	1163	tr	{}h ago
+crates/selixyyap-iced/src/header_popovers.rs	1164	tr	{}d ago
+crates/selixyyap-iced/src/header_popovers.rs	1165	tr	>30d ago
+crates/selixyyap-iced/src/header_popovers.rs	1166	tr	>1y ago
+crates/selixyyap-iced/src/image_viewer.rs	194	tr	Save attachment
+crates/selixyyap-iced/src/image_viewer.rs	234	tr	Loading the full image...
+crates/selixyyap-iced/src/image_viewer.rs	282	tr	Save
+crates/selixyyap-iced/src/image_viewer.rs	295	tr	Close
+crates/selixyyap-iced/src/image_viewer.rs	449	tr	Copy Image
+crates/selixyyap-iced/src/image_viewer.rs	455	tr	Save Video
+crates/selixyyap-iced/src/image_viewer.rs	457	tr	Save Image
+crates/selixyyap-iced/src/image_viewer.rs	463	tr	Copy Link
+crates/selixyyap-iced/src/image_viewer.rs	464	tr	Open Link
+crates/selixyyap-iced/src/info_cards.rs	463	tr	Loading...
+crates/selixyyap-iced/src/info_cards.rs	465	tr	SelixyYap hasn't seen anyone with this role yet.
+crates/selixyyap-iced/src/info_cards.rs	600	tr	THEIR NICKNAME
+crates/selixyyap-iced/src/info_cards.rs	612	tr	Go to server
+crates/selixyyap-iced/src/link_dialogs.rs	208	tr	Close
+crates/selixyyap-iced/src/link_dialogs.rs	210	tr	Cancel
+crates/selixyyap-iced/src/link_dialogs.rs	345	tr	ADD TO SERVER
+crates/selixyyap-iced/src/link_dialogs.rs	394	tr	Copied
+crates/selixyyap-iced/src/link_dialogs.rs	394	tr	Copy
+crates/selixyyap-iced/src/looks.rs	224	tr	ADMINS
+crates/selixyyap-iced/src/looks.rs	225	tr	MODERATORS
+crates/selixyyap-iced/src/looks.rs	226	tr	MEMBERS
+crates/selixyyap-iced/src/looks.rs	279	tr	Server boosting since {}
+crates/selixyyap-iced/src/looks.rs	642	tr	APP
+crates/selixyyap-iced/src/markdown.rs	484	tr	 pinned {} to this channel. See all {}.
+crates/selixyyap-iced/src/markdown.rs	486	tr	a message
+crates/selixyyap-iced/src/markdown.rs	487	tr	pinned messages
+crates/selixyyap-iced/src/media.rs	327	tr	SPOILER
+crates/selixyyap-iced/src/members.rs	391	tr	Most played: {}h
+crates/selixyyap-iced/src/members.rs	394	tr	{} tracks this week
+crates/selixyyap-iced/src/members.rs	434	tr	just started
+crates/selixyyap-iced/src/members.rs	435	tr	for {} min
+crates/selixyyap-iced/src/members.rs	436	tr	for {} hr
+crates/selixyyap-iced/src/members.rs	437	tr	for {} d
+crates/selixyyap-iced/src/members.rs	449	tr	{}s ago
+crates/selixyyap-iced/src/members.rs	450	tr	{}m ago
+crates/selixyyap-iced/src/members.rs	451	tr	{}h ago
+crates/selixyyap-iced/src/members.rs	452	tr	{}d ago
+crates/selixyyap-iced/src/members.rs	453	tr	{}w ago
+crates/selixyyap-iced/src/members.rs	454	tr	{}mo ago
+crates/selixyyap-iced/src/members.rs	575	tr	Loading members...
+crates/selixyyap-iced/src/members.rs	577	tr	No one else has joined yet.
+crates/selixyyap-iced/src/members.rs	817	tr	Activity \u{2014} {}
+crates/selixyyap-iced/src/members.rs	828	tr	Show Activity Cards
+crates/selixyyap-iced/src/members.rs	830	tr	Hide Activity Cards
+crates/selixyyap-iced/src/menus.rs	371	tr	Add reaction
+crates/selixyyap-iced/src/menus.rs	378	tr	View Reactions
+crates/selixyyap-iced/src/menus.rs	383	tr	Edit message
+crates/selixyyap-iced/src/menus.rs	386	tr	Reply
+crates/selixyyap-iced/src/menus.rs	389	tr	Forward
+crates/selixyyap-iced/src/menus.rs	398	tr	Create Thread
+crates/selixyyap-iced/src/menus.rs	401	tr	View Thread
+crates/selixyyap-iced/src/menus.rs	404	tr	Copy text
+crates/selixyyap-iced/src/menus.rs	409	tr	Copy selection
+crates/selixyyap-iced/src/menus.rs	414	tr	End Poll Now
+crates/selixyyap-iced/src/menus.rs	418	tr	Unpin message
+crates/selixyyap-iced/src/menus.rs	420	tr	Pin message
+crates/selixyyap-iced/src/menus.rs	436	tr	Mark Unread
+crates/selixyyap-iced/src/menus.rs	442	tr	Copy Message Link
+crates/selixyyap-iced/src/menus.rs	448	tr	Delete message
+crates/selixyyap-iced/src/menus.rs	455	tr	Copy Message ID
+crates/selixyyap-iced/src/menus.rs	492	tr	Apps
+crates/selixyyap-iced/src/menus.rs	717	tr	Copy Link
+crates/selixyyap-iced/src/menus.rs	719	tr	Open Link
+crates/selixyyap-iced/src/message/attachments.rs	132	tr	Save {}
+crates/selixyyap-iced/src/message/attachments.rs	186	tr	Download
+crates/selixyyap-iced/src/message/attachments.rs	194	tr	Always for this conversation
+crates/selixyyap-iced/src/message/attachments.rs	244	tr	Remove from Favorites
+crates/selixyyap-iced/src/message/attachments.rs	247	tr	Add to Favorites
+crates/selixyyap-iced/src/message/attachments.rs	384	tr	{} · Preview unavailable
+crates/selixyyap-iced/src/message/attachments.rs	385	tr	Preview unavailable
+crates/selixyyap-iced/src/message/attachments.rs	404	tr	Save
+crates/selixyyap-iced/src/message/embed.rs	37	tr	A card, hidden while link previews are off.
+crates/selixyyap-iced/src/message/embed.rs	40	tr	A card, \"{}\", hidden while link previews are off.
+crates/selixyyap-iced/src/message/hover_bar.rs	79	tr	Unpin
+crates/selixyyap-iced/src/message/hover_bar.rs	81	tr	Pin
+crates/selixyyap-iced/src/message/hover_bar.rs	93	tr	Create Thread
+crates/selixyyap-iced/src/message/hover_bar.rs	98	tr	Reply
+crates/selixyyap-iced/src/message/hover_bar.rs	120	tr	Add reaction
+crates/selixyyap-iced/src/message/hover_bar.rs	125	tr	Edit
+crates/selixyyap-iced/src/message/hover_bar.rs	127	tr	Reply
+crates/selixyyap-iced/src/message/hover_bar.rs	131	tr	Forward
+crates/selixyyap-iced/src/message/hover_bar.rs	137	tr	Delete
+crates/selixyyap-iced/src/message/hover_bar.rs	143	tr	More
+crates/selixyyap-iced/src/message/mod.rs	151	tr	Forwarded
+crates/selixyyap-iced/src/message/mod.rs	334	tr	(edited)
+crates/selixyyap-iced/src/message/mod.rs	366	tr	Blocked user
+crates/selixyyap-iced/src/message/mod.rs	382	tr	Blocked message.
+crates/selixyyap-iced/src/message/mod.rs	386	tr	Show it
+crates/selixyyap-iced/src/message/mod.rs	415	tr	The application did not respond
+crates/selixyyap-iced/src/message/mod.rs	420	tr	{} is thinking…
+crates/selixyyap-iced/src/message/mod.rs	640	tr	used
+crates/selixyyap-iced/src/message/mod.rs	647	tr	on @{}
+crates/selixyyap-iced/src/message/mod.rs	787	tr	OP
+crates/selixyyap-iced/src/message/mod.rs	821	tr	Show less
+crates/selixyyap-iced/src/message/mod.rs	823	tr	Show more
+crates/selixyyap-iced/src/message/mod.rs	846	tr	No messages yet
+crates/selixyyap-iced/src/message/mod.rs	847	trn	{n} message / {n} messages
+crates/selixyyap-iced/src/message/mod.rs	850	tr	{}, archived
+crates/selixyyap-iced/src/message/mod.rs	852	tr	Archived
+crates/selixyyap-iced/src/message/mod.rs	899	tr	Sending...
+crates/selixyyap-iced/src/message/mod.rs	901	tr	Not sent yet. SelixyYap sends it when the connection returns.
+crates/selixyyap-iced/src/message/mod.rs	906	tr	Not sent.
+crates/selixyyap-iced/src/message/mod.rs	907	tr	Not sent. The server refused this message.
+crates/selixyyap-iced/src/message/mod.rs	923	tr	Retry
+crates/selixyyap-iced/src/message/mod.rs	934	tr	Cancel
+crates/selixyyap-iced/src/message/mod.rs	948	tr	Dismiss message
+crates/selixyyap-iced/src/message/mod.rs	960	tr	Only you can see this ·
+crates/selixyyap-iced/src/message/reaction_chips.rs	32	trn	{n} other / {n} others
+crates/selixyyap-iced/src/message/reaction_chips.rs	35	tr	{0} and {1}
+crates/selixyyap-iced/src/message/reaction_chips.rs	36	tr	{0} and {1}
+crates/selixyyap-iced/src/message/reaction_chips.rs	37	tr	{0}, {1}, and {2}
+crates/selixyyap-iced/src/message/reaction_chips.rs	38	tr	{0}, {1}, and {2}
+crates/selixyyap-iced/src/message/reaction_chips.rs	40	tr	{0}, {1}, {2}, and {3}
+crates/selixyyap-iced/src/message/reaction_chips.rs	42	tr	{} people
+crates/selixyyap-iced/src/message/reaction_chips.rs	44	tr	{0} reacted by {1}
+crates/selixyyap-iced/src/mfa.rs	132	tr	Enter the 6-digit code from your authenticator app.
+crates/selixyyap-iced/src/mfa.rs	133	tr	6-digit code
+crates/selixyyap-iced/src/mfa.rs	138	tr	Enter the 6-digit code Discord sent to {}.
+crates/selixyyap-iced/src/mfa.rs	140	tr	Discord is sending a code to your phone.
+crates/selixyyap-iced/src/mfa.rs	142	tr	6-digit code
+crates/selixyyap-iced/src/mfa.rs	144	tr	Enter your password.
+crates/selixyyap-iced/src/mfa.rs	144	tr	Password
+crates/selixyyap-iced/src/mfa.rs	146	tr	Enter one of your 8-digit backup codes. Each works only once.
+crates/selixyyap-iced/src/mfa.rs	147	tr	Backup code
+crates/selixyyap-iced/src/mfa.rs	161	tr	Cancel
+crates/selixyyap-iced/src/mfa.rs	164	tr	Multi-Factor Authentication
+crates/selixyyap-iced/src/mfa.rs	176	tr	Choose how to confirm it's you.
+crates/selixyyap-iced/src/mfa.rs	179	tr	Use your authenticator app
+crates/selixyyap-iced/src/mfa.rs	180	tr	Use a code sent to your phone
+crates/selixyyap-iced/src/mfa.rs	181	tr	Use your password
+crates/selixyyap-iced/src/mfa.rs	182	tr	Use a backup code
+crates/selixyyap-iced/src/mfa.rs	183	tr	Use a passkey or security key
+crates/selixyyap-iced/src/mfa.rs	203	tr	Slow down! Are you sure?
+crates/selixyyap-iced/src/mfa.rs	243	tr	I’m sure, use a backup code
+crates/selixyyap-iced/src/mfa.rs	281	tr	Verify with something else
+crates/selixyyap-iced/src/mfa.rs	289	tr	Resend Code
+crates/selixyyap-iced/src/mfa.rs	297	tr	Cancel
+crates/selixyyap-iced/src/mfa.rs	305	tr	Confirming...
+crates/selixyyap-iced/src/mfa.rs	307	tr	Confirm
+crates/selixyyap-iced/src/person_menu.rs	95	tr	Time out {}
+crates/selixyyap-iced/src/person_menu.rs	96	tr	Kick {}
+crates/selixyyap-iced/src/person_menu.rs	97	tr	Ban {}
+crates/selixyyap-iced/src/person_menu.rs	98	tr	Join call
+crates/selixyyap-iced/src/person_menu.rs	109	tr	Only visible to you
+crates/selixyyap-iced/src/person_menu.rs	437	tr	Loading...
+crates/selixyyap-iced/src/person_menu.rs	461	tr	Don't ask again
+crates/selixyyap-iced/src/person_menu.rs	489	tr	Cancel
+crates/selixyyap-iced/src/person_menu.rs	539	tr	Note on {}
+crates/selixyyap-iced/src/person_menu.rs	540	tr	Only you see your note, in Discord too.
+crates/selixyyap-iced/src/person_menu.rs	541	tr	Note
+crates/selixyyap-iced/src/person_menu.rs	542	tr	Save
+crates/selixyyap-iced/src/person_menu.rs	546	tr	Ready to start a call?
+crates/selixyyap-iced/src/person_menu.rs	547	tr	Enjoy this moment. Then jump in when you're ready.
+crates/selixyyap-iced/src/person_menu.rs	549	tr	Start Call
+crates/selixyyap-iced/src/person_menu.rs	553	tr	Nickname for {}
+crates/selixyyap-iced/src/person_menu.rs	554	tr	Only you see the nickname you give a friend. Leave it empty to remove it.
+crates/selixyyap-iced/src/person_menu.rs	556	tr	Nickname
+crates/selixyyap-iced/src/person_menu.rs	557	tr	Save
+crates/selixyyap-iced/src/person_menu.rs	561	tr	Remove {} as a friend?
+crates/selixyyap-iced/src/person_menu.rs	563	tr	You'll need to send {} a friend request to be friends again.
+crates/selixyyap-iced/src/person_menu.rs	567	tr	Remove friend
+crates/selixyyap-iced/src/person_menu.rs	571	tr	Block {}?
+crates/selixyyap-iced/src/person_menu.rs	579	tr	Block
+crates/selixyyap-iced/src/person_menu.rs	583	tr	Change your nickname
+crates/selixyyap-iced/src/person_menu.rs	584	tr	Everyone in this server sees it. Leave it empty to go by your name.
+crates/selixyyap-iced/src/person_menu.rs	585	tr	Nickname
+crates/selixyyap-iced/src/person_menu.rs	586	tr	Save
+crates/selixyyap-iced/src/person_menu.rs	590	tr	Change {}'s nickname
+crates/selixyyap-iced/src/person_menu.rs	591	tr	Everyone in this server sees it. Leave it empty to reset it to their name.
+crates/selixyyap-iced/src/person_menu.rs	593	tr	Nickname
+crates/selixyyap-iced/src/person_menu.rs	594	tr	Save
+crates/selixyyap-iced/src/person_menu.rs	598	tr	Time out {}
+crates/selixyyap-iced/src/person_menu.rs	605	tr	Reason (optional)
+crates/selixyyap-iced/src/person_menu.rs	606	tr	Time out
+crates/selixyyap-iced/src/person_menu.rs	610	tr	Kick {}?
+crates/selixyyap-iced/src/person_menu.rs	617	tr	Reason (optional)
+crates/selixyyap-iced/src/person_menu.rs	618	tr	Kick
+crates/selixyyap-iced/src/person_menu.rs	622	tr	Ban {}?
+crates/selixyyap-iced/src/person_menu.rs	629	tr	Reason (optional)
+crates/selixyyap-iced/src/person_menu.rs	630	tr	Ban
+crates/selixyyap-iced/src/person_menu.rs	635	tr	DURATION
+crates/selixyyap-iced/src/person_menu.rs	637	tr	DELETE THEIR MESSAGES FROM
+crates/selixyyap-iced/src/person_menu.rs	641	tr	Don't delete any
+crates/selixyyap-iced/src/person_menu.rs	642	tr	The last hour
+crates/selixyyap-iced/src/person_menu.rs	643	tr	The last {} hours
+crates/selixyyap-iced/src/person_menu.rs	644	tr	The last {} days
+crates/selixyyap-iced/src/person_menu.rs	666	trn	{n} week / {n} weeks
+crates/selixyyap-iced/src/person_menu.rs	668	trn	{n} day / {n} days
+crates/selixyyap-iced/src/person_menu.rs	669	trn	{n} hour / {n} hours
+crates/selixyyap-iced/src/person_menu.rs	671	trn	{n} minute / {n} minutes
+crates/selixyyap-iced/src/person_menu.rs	673	trn	{n} second / {n} seconds
+crates/selixyyap-iced/src/picker/emoji.rs	375	tr	Favorites
+crates/selixyyap-iced/src/picker/emoji.rs	380	tr	Frequently Used
+crates/selixyyap-iced/src/picker/emoji.rs	585	tr	Find an emoji
+crates/selixyyap-iced/src/picker/emoji.rs	665	tr	No emoji match \"{}\".
+crates/selixyyap-iced/src/picker/emoji.rs	699	tr	Pick an emoji for your message.
+crates/selixyyap-iced/src/picker/emoji.rs	700	tr	Pick an emoji to react with.
+crates/selixyyap-iced/src/picker/emoji.rs	701	tr	Pick an emoji for your status.
+crates/selixyyap-iced/src/picker/emoji.rs	702	tr	Pick an emoji for your message.
+crates/selixyyap-iced/src/picker/gifs.rs	175	tr	No GIFs match your search.
+crates/selixyyap-iced/src/picker/gifs.rs	197	tr	No favorite GIFs match your search.
+crates/selixyyap-iced/src/picker/gifs.rs	368	tr	Back
+crates/selixyyap-iced/src/picker/gifs.rs	373	tr	Search Favorites
+crates/selixyyap-iced/src/picker/gifs.rs	375	tr	Search Klipy
+crates/selixyyap-iced/src/picker/gifs.rs	381	tr	Trending GIFs
+crates/selixyyap-iced/src/picker/gifs.rs	447	tr	Favorites
+crates/selixyyap-iced/src/picker/gifs.rs	448	tr	Trending GIFs
+crates/selixyyap-iced/src/picker/gifs.rs	493	tr	Remove from Favorites
+crates/selixyyap-iced/src/picker/gifs.rs	495	tr	Add to Favorites
+crates/selixyyap-iced/src/picker/kit.rs	148	tr	GIFs
+crates/selixyyap-iced/src/picker/kit.rs	149	tr	Emoji
+crates/selixyyap-iced/src/picker/kit.rs	150	tr	Stickers
+crates/selixyyap-iced/src/picker/stickers.rs	288	tr	Find the perfect sticker
+crates/selixyyap-iced/src/picker/stickers.rs	376	tr	No stickers match your search.
+crates/selixyyap-iced/src/picker/stickers.rs	396	tr	Click a sticker to send it.
+crates/selixyyap-iced/src/place_menus.rs	99	tr	Invite to server
+crates/selixyyap-iced/src/place_menus.rs	100	tr	Create channel
+crates/selixyyap-iced/src/place_menus.rs	101	tr	Create voice channel
+crates/selixyyap-iced/src/place_menus.rs	102	tr	Edit category
+crates/selixyyap-iced/src/place_menus.rs	103	tr	Delete category
+crates/selixyyap-iced/src/place_menus.rs	104	tr	Join call
+crates/selixyyap-iced/src/place_menus.rs	227	tr	Happening now
+crates/selixyyap-iced/src/place_menus.rs	245	tr	No upcoming events
+crates/selixyyap-iced/src/place_menus.rs	320	tr	Context Menu
+crates/selixyyap-iced/src/place_menus.rs	460	tr	Mute channel
+crates/selixyyap-iced/src/place_menus.rs	461	tr	Mute category
+crates/selixyyap-iced/src/place_menus.rs	462	tr	Unmute channel
+crates/selixyyap-iced/src/place_menus.rs	463	tr	Unmute category
+crates/selixyyap-iced/src/place_menus.rs	503	tr	Use category default
+crates/selixyyap-iced/src/place_menus.rs	504	tr	Use server default
+crates/selixyyap-iced/src/place_menus.rs	555	tr	Suppress @everyone and @here
+crates/selixyyap-iced/src/place_menus.rs	562	tr	Suppress all role @mentions
+crates/selixyyap-iced/src/place_menus.rs	571	tr	All messages
+crates/selixyyap-iced/src/place_menus.rs	572	tr	Only @mentions
+crates/selixyyap-iced/src/place_menus.rs	573	tr	Nothing
+crates/selixyyap-iced/src/place_menus.rs	584	tr	For 15 minutes
+crates/selixyyap-iced/src/place_menus.rs	585	tr	For 1 hour
+crates/selixyyap-iced/src/place_menus.rs	587	tr	For {} hours
+crates/selixyyap-iced/src/place_menus.rs	589	tr	For {} minutes
+crates/selixyyap-iced/src/place_menus.rs	590	tr	Until I turn it back on
+crates/selixyyap-iced/src/place_menus.rs	599	tr	Muted until {}
+crates/selixyyap-iced/src/place_menus.rs	733	tr	Mark as read
+crates/selixyyap-iced/src/place_menus.rs	734	tr	Join voice
+crates/selixyyap-iced/src/place_menus.rs	735	tr	Open chat
+crates/selixyyap-iced/src/place_menus.rs	736	tr	Profile
+crates/selixyyap-iced/src/place_menus.rs	737	tr	Message
+crates/selixyyap-iced/src/place_menus.rs	738	tr	Add friend
+crates/selixyyap-iced/src/place_menus.rs	739	tr	Accept friend request
+crates/selixyyap-iced/src/place_menus.rs	740	tr	Cancel friend request
+crates/selixyyap-iced/src/place_menus.rs	741	tr	Pin
+crates/selixyyap-iced/src/place_menus.rs	742	tr	Unpin
+crates/selixyyap-iced/src/place_menus.rs	743	tr	Archive
+crates/selixyyap-iced/src/place_menus.rs	744	tr	Unarchive
+crates/selixyyap-iced/src/place_menus.rs	745	tr	Always download media here
+crates/selixyyap-iced/src/place_menus.rs	746	tr	Stop downloading media automatically
+crates/selixyyap-iced/src/place_menus.rs	747	tr	Start call
+crates/selixyyap-iced/src/place_menus.rs	748	tr	Add note
+crates/selixyyap-iced/src/place_menus.rs	749	tr	Add friend nickname
+crates/selixyyap-iced/src/place_menus.rs	750	tr	Change friend nickname
+crates/selixyyap-iced/src/place_menus.rs	751	tr	Close DM
+crates/selixyyap-iced/src/place_menus.rs	752	tr	Leave group
+crates/selixyyap-iced/src/place_menus.rs	753	tr	Leave community
+crates/selixyyap-iced/src/place_menus.rs	754	tr	Invite to server
+crates/selixyyap-iced/src/place_menus.rs	755	tr	Apps
+crates/selixyyap-iced/src/place_menus.rs	756	tr	Remove friend
+crates/selixyyap-iced/src/place_menus.rs	757	tr	Ignore
+crates/selixyyap-iced/src/place_menus.rs	758	tr	Stop ignoring
+crates/selixyyap-iced/src/place_menus.rs	759	tr	Block
+crates/selixyyap-iced/src/place_menus.rs	760	tr	Unblock
+crates/selixyyap-iced/src/place_menus.rs	761	tr	Mute
+crates/selixyyap-iced/src/place_menus.rs	762	tr	Unmute
+crates/selixyyap-iced/src/place_menus.rs	763	tr	Copy link
+crates/selixyyap-iced/src/place_menus.rs	764	tr	Copy ID
+crates/selixyyap-iced/src/place_menus.rs	765	tr	Mention
+crates/selixyyap-iced/src/place_menus.rs	766	tr	Change nickname
+crates/selixyyap-iced/src/place_menus.rs	767	tr	Roles
+crates/selixyyap-iced/src/place_menus.rs	768	tr	Remove timeout
+crates/selixyyap-iced/src/place_menus.rs	769	tr	Time out
+crates/selixyyap-iced/src/place_menus.rs	770	tr	Kick
+crates/selixyyap-iced/src/place_menus.rs	771	tr	Ban
+crates/selixyyap-iced/src/place_menus.rs	772	tr	Transfer Ownership
+crates/selixyyap-iced/src/place_menus.rs	773	tr	Mute
+crates/selixyyap-iced/src/place_menus.rs	774	tr	Mute Soundboard
+crates/selixyyap-iced/src/place_menus.rs	775	tr	Deafen
+crates/selixyyap-iced/src/place_menus.rs	776	tr	Move to
+crates/selixyyap-iced/src/place_menus.rs	777	tr	Server mute
+crates/selixyyap-iced/src/place_menus.rs	778	tr	Server deafen
+crates/selixyyap-iced/src/place_menus.rs	779	tr	Disconnect
+crates/selixyyap-iced/src/place_menus.rs	780	tr	Mute
+crates/selixyyap-iced/src/place_menus.rs	781	tr	Notification settings
+crates/selixyyap-iced/src/place_menus.rs	782	tr	Mute server
+crates/selixyyap-iced/src/place_menus.rs	783	tr	Unmute server
+crates/selixyyap-iced/src/place_menus.rs	784	tr	Notification settings
+crates/selixyyap-iced/src/place_menus.rs	785	tr	Show all channels
+crates/selixyyap-iced/src/place_menus.rs	786	tr	Hide muted channels
+crates/selixyyap-iced/src/place_menus.rs	787	tr	Invite to channel
+crates/selixyyap-iced/src/place_menus.rs	788	tr	Pin channel to top
+crates/selixyyap-iced/src/place_menus.rs	789	tr	Unpin channel
+crates/selixyyap-iced/src/place_menus.rs	790	tr	Add to channel list
+crates/selixyyap-iced/src/place_menus.rs	791	tr	Remove from channel list
+crates/selixyyap-iced/src/place_menus.rs	792	tr	Unfollow channel category
+crates/selixyyap-iced/src/place_menus.rs	793	tr	Create text channel
+crates/selixyyap-iced/src/place_menus.rs	794	tr	Create category
+crates/selixyyap-iced/src/place_menus.rs	795	tr	Edit channel
+crates/selixyyap-iced/src/place_menus.rs	796	tr	Duplicate channel
+crates/selixyyap-iced/src/place_menus.rs	797	tr	Delete channel
+crates/selixyyap-iced/src/place_menus.rs	798	tr	Leave server
+crates/selixyyap-iced/src/place_menus.rs	799	tr	Join thread
+crates/selixyyap-iced/src/place_menus.rs	800	tr	Leave thread
+crates/selixyyap-iced/src/place_menus.rs	801	tr	Edit server profile
+crates/selixyyap-iced/src/place_menus.rs	802	tr	Server settings
+crates/selixyyap-iced/src/playback.rs	535	tr	Unmute
+crates/selixyyap-iced/src/playback.rs	536	tr	Mute
+crates/selixyyap-iced/src/playback.rs	677	tr	Loading...
+crates/selixyyap-iced/src/playback.rs	742	tr	Pause
+crates/selixyyap-iced/src/playback.rs	744	tr	Play
+crates/selixyyap-iced/src/playback.rs	785	tr	Unmute
+crates/selixyyap-iced/src/playback.rs	791	tr	Mute
+crates/selixyyap-iced/src/playback.rs	812	tr	Exit full screen
+crates/selixyyap-iced/src/playback.rs	814	tr	Full screen
+crates/selixyyap-iced/src/plugins/import.rs	26	tr	Choose a plugin
+crates/selixyyap-iced/src/plugins/import.rs	44	tr	This file isn't a ZIP.
+crates/selixyyap-iced/src/plugins/import.rs	64	tr	This ZIP doesn't hold a known plugin's program.
+crates/selixyyap-iced/src/plugins/import.rs	73	tr	This program is too large for a plugin.
+crates/selixyyap-iced/src/plugins/mod.rs	55	later	Word suggestions while you type, offline.
+crates/selixyyap-iced/src/plugins/mod.rs	72	later	Conversations in your DM list.
+crates/selixyyap-iced/src/polls.rs	68	trn	{n} vote / {n} votes
+crates/selixyyap-iced/src/polls.rs	74	tr	{}d left
+crates/selixyyap-iced/src/polls.rs	75	tr	{}h left
+crates/selixyyap-iced/src/polls.rs	76	tr	{}m left
+crates/selixyyap-iced/src/polls.rs	77	tr	< 1m left
+crates/selixyyap-iced/src/polls.rs	218	tr	Select one or more answers
+crates/selixyyap-iced/src/polls.rs	219	tr	Select one answer
+crates/selixyyap-iced/src/polls.rs	354	tr	Poll closed
+crates/selixyyap-iced/src/polls.rs	381	tr	Show results
+crates/selixyyap-iced/src/polls.rs	406	tr	Vote
+crates/selixyyap-iced/src/polls.rs	408	tr	Remove Vote
+crates/selixyyap-iced/src/polls.rs	413	tr	Go back to vote
+crates/selixyyap-iced/src/polls.rs	437	tr	Cancel
+crates/selixyyap-iced/src/polls.rs	444	tr	End Poll Now
+crates/selixyyap-iced/src/polls.rs	469	tr	\u{00b7}  Poll closed
+crates/selixyyap-iced/src/polls.rs	475	tr	View original message to interact
+crates/selixyyap-iced/src/profile/activity.rs	90	tr	More
+crates/selixyyap-iced/src/profile/activity.rs	167	tr	{} elapsed
+crates/selixyyap-iced/src/profile/activity.rs	178	tr	{} left
+crates/selixyyap-iced/src/profile/activity.rs	192	tr	Watch stream
+crates/selixyyap-iced/src/profile/body.rs	189	tr	Last Seen
+crates/selixyyap-iced/src/profile/body.rs	201	tr	Member Since
+crates/selixyyap-iced/src/profile/body.rs	210	tr	Friends Since
+crates/selixyyap-iced/src/profile/body.rs	219	tr	Roles
+crates/selixyyap-iced/src/profile/body.rs	237	tr	Edit Profile
+crates/selixyyap-iced/src/profile/body.rs	587	tr	More actions
+crates/selixyyap-iced/src/profile/body.rs	752	tr	Edit Profile
+crates/selixyyap-iced/src/profile/body.rs	1056	tr	View full bio
+crates/selixyyap-iced/src/profile/body.rs	1162	tr	Connections
+crates/selixyyap-iced/src/profile/body.rs	1182	tr	Member since {}
+crates/selixyyap-iced/src/profile/body.rs	1207	tr	Click to add a note
+crates/selixyyap-iced/src/profile/body.rs	1225	tr	Note (only visible to you)
+crates/selixyyap-iced/src/profile/editor/card.rs	69	tr	Member Since
+crates/selixyyap-iced/src/profile/editor/card.rs	78	tr	Connections
+crates/selixyyap-iced/src/profile/editor/card.rs	80	tr	+  Add Connection
+crates/selixyyap-iced/src/profile/editor/card.rs	89	tr	Note (only visible to you)
+crates/selixyyap-iced/src/profile/editor/card.rs	91	tr	Click to add a note
+crates/selixyyap-iced/src/profile/editor/card.rs	134	tr	Don't forget to save your changes!
+crates/selixyyap-iced/src/profile/editor/card.rs	135	tr	Save
+crates/selixyyap-iced/src/profile/editor/card.rs	197	tr	Reading...
+crates/selixyyap-iced/src/profile/editor/card.rs	262	tr	Your profile in {}
+crates/selixyyap-iced/src/profile/editor/card.rs	346	tr	Reading...
+crates/selixyyap-iced/src/profile/editor/card.rs	405	tr	Set a custom status
+crates/selixyyap-iced/src/profile/editor/card.rs	448	tr	Loading...
+crates/selixyyap-iced/src/profile/editor/card.rs	480	tr	Add your pronouns
+crates/selixyyap-iced/src/profile/editor/card.rs	498	tr	Add pronouns
+crates/selixyyap-iced/src/profile/editor/card.rs	521	tr	A display name can be up to {} characters.
+crates/selixyyap-iced/src/profile/editor/card.rs	525	tr	A nickname can be up to {} characters.
+crates/selixyyap-iced/src/profile/editor/card.rs	529	tr	Pronouns can be up to {} characters.
+crates/selixyyap-iced/src/profile/editor/card.rs	560	tr	Copy User ID
+crates/selixyyap-iced/src/profile/editor/card.rs	574	tr	Message
+crates/selixyyap-iced/src/profile/editor/card.rs	593	tr	Make unique profiles for each server
+crates/selixyyap-iced/src/profile/editor/card.rs	599	tr	Customize your profile for every server, from avatar decorations to bios. Only with Nitro.
+crates/selixyyap-iced/src/profile/editor/card.rs	607	tr	Upgrade Nitro
+crates/selixyyap-iced/src/profile/editor/card.rs	609	tr	Unlock with Nitro
+crates/selixyyap-iced/src/profile/editor/card.rs	637	tr	Tell everyone a bit about yourself
+crates/selixyyap-iced/src/profile/editor/card.rs	639	tr	Tell this server a bit about yourself
+crates/selixyyap-iced/src/profile/editor/card.rs	643	tr	Bio
+crates/selixyyap-iced/src/profile/editor/card.rs	643	tr	ABOUT ME
+crates/selixyyap-iced/src/profile/editor/card.rs	653	tr	Too long by {}
+crates/selixyyap-iced/src/profile/editor/card.rs	657	tr	{} left
+crates/selixyyap-iced/src/profile/editor/card.rs	691	tr	You can use markdown and links if you'd like.
+crates/selixyyap-iced/src/profile/editor/colour.rs	47	tr	Default
+crates/selixyyap-iced/src/profile/editor/colour.rs	69	tr	Banner color
+crates/selixyyap-iced/src/profile/editor/colour.rs	79	tr	Not a colour
+crates/selixyyap-iced/src/profile/editor/colour.rs	86	tr	Default
+crates/selixyyap-iced/src/profile/editor/menus.rs	53	tr	Change Avatar
+crates/selixyyap-iced/src/profile/editor/menus.rs	53	tr	Remove Avatar
+crates/selixyyap-iced/src/profile/editor/menus.rs	54	tr	Change Avatar
+crates/selixyyap-iced/src/profile/editor/menus.rs	54	tr	Reset Avatar
+crates/selixyyap-iced/src/profile/editor/menus.rs	55	tr	Change Banner
+crates/selixyyap-iced/src/profile/editor/menus.rs	55	tr	Remove Banner
+crates/selixyyap-iced/src/profile/editor/menus.rs	56	tr	Change Banner
+crates/selixyyap-iced/src/profile/editor/menus.rs	56	tr	Reset Banner
+crates/selixyyap-iced/src/profile/editor/menus.rs	145	tr	Server Tag
+crates/selixyyap-iced/src/profile/editor/menus.rs	190	tr	No Server Tag
+crates/selixyyap-iced/src/profile/editor/menus.rs	219	tr	Search
+crates/selixyyap-iced/src/profile/editor/mod.rs	390	tr	Change Avatar
+crates/selixyyap-iced/src/profile/editor/mod.rs	391	tr	Change Banner
+crates/selixyyap-iced/src/profile/editor/mod.rs	397	tr	Pictures
+crates/selixyyap-iced/src/profile/editor/mod.rs	695	tr	Close
+crates/selixyyap-iced/src/profile/editor/mod.rs	731	tr	Loading the board...
+crates/selixyyap-iced/src/profile/editor/mod.rs	733	tr	Couldn't load the board.
+crates/selixyyap-iced/src/profile/editor/mod.rs	754	tr	Board
+crates/selixyyap-iced/src/profile/editor/mod.rs	755	tr	Activity
+crates/selixyyap-iced/src/profile/editor/mod.rs	756	tr	Wishlist
+crates/selixyyap-iced/src/profile/editor/styles.rs	159	tr	No banner
+crates/selixyyap-iced/src/profile/editor/styles.rs	174	tr	Effect on
+crates/selixyyap-iced/src/profile/editor/styles.rs	185	tr	Main Profile
+crates/selixyyap-iced/src/profile/editor/styles.rs	193	tr	Hide Styles
+crates/selixyyap-iced/src/profile/editor/styles.rs	207	tr	Nameplate
+crates/selixyyap-iced/src/profile/editor/styles.rs	209	tr	Avatar & Decoration
+crates/selixyyap-iced/src/profile/editor/styles.rs	212	tr	Display Name Style
+crates/selixyyap-iced/src/profile/editor/styles.rs	214	tr	Theme & Banner
+crates/selixyyap-iced/src/profile/editor/styles.rs	218	tr	Profile Effect & Frame
+crates/selixyyap-iced/src/profile/editor/styles.rs	296	tr	Show Styles
+crates/selixyyap-iced/src/profile/full.rs	106	tr	Board
+crates/selixyyap-iced/src/profile/full.rs	107	tr	Activity
+crates/selixyyap-iced/src/profile/full.rs	108	tr	Wishlist
+crates/selixyyap-iced/src/profile/full.rs	282	tr	You don't have any activity here
+crates/selixyyap-iced/src/profile/full.rs	289	tr	{} doesn't have any activity to share here
+crates/selixyyap-iced/src/profile/full.rs	297	tr	You don't have any friends in common
+crates/selixyyap-iced/src/profile/full.rs	298	tr	No mutual friends yet - perfect time to make a new connection
+crates/selixyyap-iced/src/profile/full.rs	300	tr	No servers in common
+crates/selixyyap-iced/src/profile/full.rs	302	tr	You don't have any servers in common
+crates/selixyyap-iced/src/profile/full.rs	332	tr	Message
+crates/selixyyap-iced/src/profile/full.rs	370	tr	Recent activity
+crates/selixyyap-iced/src/profile/full.rs	434	tr	Loading the board...
+crates/selixyyap-iced/src/profile/full.rs	437	tr	Nothing on the board yet.
+crates/selixyyap-iced/src/profile/full.rs	491	tr	This one only shows in Discord for now.
+crates/selixyyap-iced/src/profile/full.rs	510	tr	Favorite Game
+crates/selixyyap-iced/src/profile/full.rs	511	tr	Games in Rotation
+crates/selixyyap-iced/src/profile/full.rs	512	tr	Want to Play
+crates/selixyyap-iced/src/profile/full.rs	513	tr	Games I Like
+crates/selixyyap-iced/src/profile/full.rs	514	tr	Application
+crates/selixyyap-iced/src/profile/full.rs	515	tr	Personal
+crates/selixyyap-iced/src/profile/full.rs	516	tr	Clips Gallery
+crates/selixyyap-iced/src/profile/full.rs	524	tr	Unknown game
+crates/selixyyap-iced/src/profile/full.rs	547	tr	Nothing on your wishlist yet.
+crates/selixyyap-iced/src/profile/full.rs	549	tr	Nothing on their wishlist.
+crates/selixyyap-iced/src/profile/full.rs	617	tr	Adding more from SelixyYap is coming soon.
+crates/selixyyap-iced/src/profile/full.rs	623	tr	Current activity
+crates/selixyyap-iced/src/profile/full.rs	625	tr	Nothing going on right now.
+crates/selixyyap-iced/src/profile/full.rs	640	tr	Nothing on your board yet.
+crates/selixyyap-iced/src/profile/full.rs	642	tr	Your Widgets
+crates/selixyyap-iced/src/profile/full.rs	657	trn	{n} Item / {n} Items
+crates/selixyyap-iced/src/profile/full.rs	662	tr	Nothing on your wishlist yet.
+crates/selixyyap-iced/src/profile/look.rs	48	tr	Friends
+crates/selixyyap-iced/src/profile/look.rs	51	tr	Friend Request Sent
+crates/selixyyap-iced/src/profile/look.rs	52	tr	Accept Friend Request
+crates/selixyyap-iced/src/profile/look.rs	53	tr	Add Friend
+crates/selixyyap-iced/src/profile/look.rs	208	tr	Message @{}
+crates/selixyyap-iced/src/profile/look.rs	231	tr	Loading the profile...
+crates/selixyyap-iced/src/profile/look.rs	328	tr	{} ({} of {})
+crates/selixyyap-iced/src/profile/look.rs	330	tr	{0} of {1}
+crates/selixyyap-iced/src/profile/look.rs	342	later	by {}
+crates/selixyyap-iced/src/profile/look.rs	343	later	on {}
+crates/selixyyap-iced/src/profile/look.rs	371	trn	{n} Mutual Friend / {n} Mutual Friends
+crates/selixyyap-iced/src/profile/look.rs	373	trn	{n} Mutual Server / {n} Mutual Servers
+crates/selixyyap-iced/src/profile/look.rs	381	tr	Mutual Friends
+crates/selixyyap-iced/src/profile/look.rs	382	tr	Mutual Servers
+crates/selixyyap-iced/src/profile/look.rs	383	tr	No Mutual Friends
+crates/selixyyap-iced/src/profile/look.rs	384	tr	No Mutual Servers
+crates/selixyyap-iced/src/profile/look.rs	396	tr	Loading the wishlist...
+crates/selixyyap-iced/src/profile/look.rs	397	tr	This wishlist is private.
+crates/selixyyap-iced/src/profile/look.rs	398	tr	Couldn't load the wishlist.
+crates/selixyyap-iced/src/profile/look.rs	400	tr	Your wishlist is private: only you can see it.
+crates/selixyyap-iced/src/profile/look.rs	410	tr	Just now
+crates/selixyyap-iced/src/profile/look.rs	411	tr	{}m ago
+crates/selixyyap-iced/src/profile/look.rs	412	tr	{}h ago
+crates/selixyyap-iced/src/profile/look.rs	413	tr	{}d ago
+crates/selixyyap-iced/src/profile/mod.rs	643	tr	View Full Profile
+crates/selixyyap-iced/src/profile/name_style.rs	67	later	Default
+crates/selixyyap-iced/src/profile/name_style.rs	68	later	Tempo
+crates/selixyyap-iced/src/profile/name_style.rs	69	later	Sakura
+crates/selixyyap-iced/src/profile/name_style.rs	70	later	Jellybean
+crates/selixyyap-iced/src/profile/name_style.rs	71	later	Modern
+crates/selixyyap-iced/src/profile/name_style.rs	72	later	Medieval
+crates/selixyyap-iced/src/profile/name_style.rs	73	later	8Bit
+crates/selixyyap-iced/src/profile/name_style.rs	74	later	Vampyre
+crates/selixyyap-iced/src/profile/name_style.rs	75	later	Monkey Bars
+crates/selixyyap-iced/src/profile/name_style.rs	76	later	Mainframe
+crates/selixyyap-iced/src/profile/name_style.rs	77	later	Headbang
+crates/selixyyap-iced/src/profile/name_style.rs	78	later	Journal
+crates/selixyyap-iced/src/profile/name_style.rs	82	later	Solid
+crates/selixyyap-iced/src/profile/name_style.rs	83	later	Gradient
+crates/selixyyap-iced/src/profile/name_style.rs	84	later	Neon
+crates/selixyyap-iced/src/profile/name_style.rs	85	later	Toon
+crates/selixyyap-iced/src/profile/name_style.rs	86	later	Pop
+crates/selixyyap-iced/src/profile/name_style.rs	87	later	Gummy
+crates/selixyyap-iced/src/profile/name_style.rs	88	later	Prism
+crates/selixyyap-iced/src/profile/name_style.rs	540	tr	Surprise Me
+crates/selixyyap-iced/src/profile/name_style.rs	546	tr	Apply
+crates/selixyyap-iced/src/profile/name_style.rs	565	tr	Close
+crates/selixyyap-iced/src/profile/name_style.rs	591	tr	Gg
+crates/selixyyap-iced/src/profile/name_style.rs	627	tr	Change Display Name Style
+crates/selixyyap-iced/src/profile/name_style.rs	631	tr	Font
+crates/selixyyap-iced/src/profile/name_style.rs	633	tr	Effect
+crates/selixyyap-iced/src/profile/name_style.rs	635	tr	Colour
+crates/selixyyap-iced/src/rail.rs	545	tr	Archives
+crates/selixyyap-iced/src/rail.rs	744	tr	Direct messages
+crates/selixyyap-iced/src/rail.rs	975	tr	{} (unavailable in a Discord outage)
+crates/selixyyap-iced/src/reactions.rs	114	tr	Votes
+crates/selixyyap-iced/src/reactions.rs	116	tr	Reactions
+crates/selixyyap-iced/src/reactions.rs	207	tr	Remove Reaction
+crates/selixyyap-iced/src/reactions.rs	221	tr	Loading...
+crates/selixyyap-iced/src/search.rs	291	tr	Searching...
+crates/selixyyap-iced/src/search.rs	292	tr	Search
+crates/selixyyap-iced/src/search.rs	293	trn	{n} Result / {n} Results
+crates/selixyyap-iced/src/search.rs	298	tr	Nothing in this server matches. Try other words.
+crates/selixyyap-iced/src/search.rs	300	tr	Nothing in this conversation matches. Try other words.
+crates/selixyyap-iced/src/search.rs	309	tr	Close search
+crates/selixyyap-iced/src/search.rs	346	tr	Loading...
+crates/selixyyap-iced/src/search.rs	348	tr	Show more
+crates/selixyyap-iced/src/search.rs	413	tr	Clear search
+crates/selixyyap-iced/src/server_dialogs.rs	45	later	30 min
+crates/selixyyap-iced/src/server_dialogs.rs	46	later	1 hr
+crates/selixyyap-iced/src/server_dialogs.rs	47	later	6 hr
+crates/selixyyap-iced/src/server_dialogs.rs	48	later	12 hr
+crates/selixyyap-iced/src/server_dialogs.rs	49	later	1 day
+crates/selixyyap-iced/src/server_dialogs.rs	50	later	7 days
+crates/selixyyap-iced/src/server_dialogs.rs	51	later	Never
+crates/selixyyap-iced/src/server_dialogs.rs	53	later	No limit
+crates/selixyyap-iced/src/server_dialogs.rs	366	tr	Making a link...
+crates/selixyyap-iced/src/server_dialogs.rs	373	tr	Copied
+crates/selixyyap-iced/src/server_dialogs.rs	373	tr	Copy
+crates/selixyyap-iced/src/server_dialogs.rs	397	tr	Invite friends to {}
+crates/selixyyap-iced/src/server_dialogs.rs	400	tr	They'll land in {}.
+crates/selixyyap-iced/src/server_dialogs.rs	401	tr	INVITE LINK
+crates/selixyyap-iced/src/server_dialogs.rs	408	tr	This link {0}{1}.
+crates/selixyyap-iced/src/server_dialogs.rs	417	tr	EXPIRE AFTER
+crates/selixyyap-iced/src/server_dialogs.rs	421	tr	MAX NUMBER OF USES
+crates/selixyyap-iced/src/server_dialogs.rs	428	tr	Done
+crates/selixyyap-iced/src/server_dialogs.rs	435	tr	Generate a new link
+crates/selixyyap-iced/src/server_dialogs.rs	455	tr	You've been invited to join a server
+crates/selixyyap-iced/src/server_dialogs.rs	457	tr	Join a Server
+crates/selixyyap-iced/src/server_dialogs.rs	468	tr	Paste an invite link or code to join a server you were invited to.
+crates/selixyyap-iced/src/server_dialogs.rs	470	tr	INVITE LINK
+crates/selixyyap-iced/src/server_dialogs.rs	481	tr	{0} online, {1} members
+crates/selixyyap-iced/src/server_dialogs.rs	502	tr	Discord asks for a captcha first. Solve it in your browser.
+crates/selixyyap-iced/src/server_dialogs.rs	504	tr	Joining...
+crates/selixyyap-iced/src/server_dialogs.rs	506	tr	Looking up the invite...
+crates/selixyyap-iced/src/server_dialogs.rs	508	tr	You're already in this server.
+crates/selixyyap-iced/src/server_dialogs.rs	519	tr	Open in browser
+crates/selixyyap-iced/src/server_dialogs.rs	521	tr	Open Server
+crates/selixyyap-iced/src/server_dialogs.rs	523	tr	Join Server
+crates/selixyyap-iced/src/server_dialogs.rs	527	tr	Find Invite
+crates/selixyyap-iced/src/server_dialogs.rs	533	tr	Close
+crates/selixyyap-iced/src/server_dialogs.rs	535	tr	Cancel
+crates/selixyyap-iced/src/server_dialogs.rs	546	tr	Open the captcha again
+crates/selixyyap-iced/src/server_dialogs.rs	576	tr	category
+crates/selixyyap-iced/src/server_dialogs.rs	578	tr	channel
+crates/selixyyap-iced/src/server_dialogs.rs	589	tr	Create {}
+crates/selixyyap-iced/src/server_dialogs.rs	591	tr	In {}
+crates/selixyyap-iced/src/server_dialogs.rs	593	tr	In {}
+crates/selixyyap-iced/src/server_dialogs.rs	595	tr	Create {}
+crates/selixyyap-iced/src/server_dialogs.rs	598	tr	Duplicate channel
+crates/selixyyap-iced/src/server_dialogs.rs	600	tr	A copy of {}, with its settings and permissions, in the same category.
+crates/selixyyap-iced/src/server_dialogs.rs	603	tr	Create channel
+crates/selixyyap-iced/src/server_dialogs.rs	606	tr	Delete {}
+crates/selixyyap-iced/src/server_dialogs.rs	608	tr	Are you sure you want to delete {}? This cannot be undone.
+crates/selixyyap-iced/src/server_dialogs.rs	611	tr	Delete {}
+crates/selixyyap-iced/src/server_dialogs.rs	624	tr	CHANNEL TYPE
+crates/selixyyap-iced/src/server_dialogs.rs	627	tr	Text
+crates/selixyyap-iced/src/server_dialogs.rs	627	tr	Voice
+crates/selixyyap-iced/src/server_dialogs.rs	635	tr	CATEGORY NAME
+crates/selixyyap-iced/src/server_dialogs.rs	635	tr	New Category
+crates/selixyyap-iced/src/server_dialogs.rs	637	tr	CHANNEL NAME
+crates/selixyyap-iced/src/server_dialogs.rs	654	tr	Cancel
+crates/selixyyap-iced/src/server_dialogs.rs	684	tr	community
+crates/selixyyap-iced/src/server_dialogs.rs	686	tr	group
+crates/selixyyap-iced/src/server_dialogs.rs	688	tr	server
+crates/selixyyap-iced/src/server_dialogs.rs	693	tr	Leave '{}'
+crates/selixyyap-iced/src/server_dialogs.rs	728	tr	Leave without notifying other members
+crates/selixyyap-iced/src/server_dialogs.rs	748	tr	Cancel
+crates/selixyyap-iced/src/server_dialogs.rs	755	tr	Leave {}
+crates/selixyyap-iced/src/server_dialogs.rs	775	tr	Sync permissions?
+crates/selixyyap-iced/src/server_dialogs.rs	781	tr	Would you like to sync {0} permissions with {1}?
+crates/selixyyap-iced/src/server_dialogs.rs	788	tr	Keep Current Permissions
+crates/selixyyap-iced/src/server_dialogs.rs	795	tr	Sync Permissions
+crates/selixyyap-iced/src/server_dialogs.rs	813	tr	never expires
+crates/selixyyap-iced/src/server_dialogs.rs	814	tr	expires in 30 minutes
+crates/selixyyap-iced/src/server_dialogs.rs	815	tr	expires in an hour
+crates/selixyyap-iced/src/server_dialogs.rs	816	tr	expires in a day
+crates/selixyyap-iced/src/server_dialogs.rs	834	tr	 and works once
+crates/selixyyap-iced/src/server_dialogs.rs	835	trn	 and works {n} time /  and works {n} times
+crates/selixyyap-iced/src/server_settings/expressions.rs	118	tr	Emoji
+crates/selixyyap-iced/src/server_settings/expressions.rs	118	tr	Animated Emoji
+crates/selixyyap-iced/src/server_settings/expressions.rs	194	tr	no slots available
+crates/selixyyap-iced/src/server_settings/expressions.rs	195	trn	{n} slot available / {n} slots available
+crates/selixyyap-iced/src/server_settings/expressions.rs	214	tr	Cancel
+crates/selixyyap-iced/src/server_settings/expressions.rs	281	tr	Emoji
+crates/selixyyap-iced/src/server_settings/expressions.rs	284	tr	Add up to {} custom emojis that anyone can use in this server. Animated GIF emojis may be used by members with Discord Nitro. Emoji names must be at least 2 characters long and can only contain alphanumeric characters and underscores. Emoji must be under 256 KB in size.
+crates/selixyyap-iced/src/server_settings/expressions.rs	292	tr	Upload Emoji
+crates/selixyyap-iced/src/server_settings/expressions.rs	304	tr	No Emoji
+crates/selixyyap-iced/src/server_settings/expressions.rs	305	tr	Get the party started by uploading an emoji
+crates/selixyyap-iced/src/server_settings/expressions.rs	359	tr	IMAGE
+crates/selixyyap-iced/src/server_settings/expressions.rs	360	tr	NAME
+crates/selixyyap-iced/src/server_settings/expressions.rs	366	tr	UPLOADED BY
+crates/selixyyap-iced/src/server_settings/expressions.rs	471	tr	Delete
+crates/selixyyap-iced/src/server_settings/expressions.rs	522	tr	Upload Emoji
+crates/selixyyap-iced/src/server_settings/expressions.rs	527	tr	NAME
+crates/selixyyap-iced/src/server_settings/expressions.rs	538	tr	Uploading...
+crates/selixyyap-iced/src/server_settings/expressions.rs	540	tr	Upload
+crates/selixyyap-iced/src/server_settings/expressions.rs	569	tr	Stickers
+crates/selixyyap-iced/src/server_settings/expressions.rs	598	tr	Free Slots
+crates/selixyyap-iced/src/server_settings/expressions.rs	599	tr	Level {}
+crates/selixyyap-iced/src/server_settings/expressions.rs	605	tr	{0} of {1} slot available
+crates/selixyyap-iced/src/server_settings/expressions.rs	607	tr	{0} of {1} slots available
+crates/selixyyap-iced/src/server_settings/expressions.rs	612	tr	{} Boosts
+crates/selixyyap-iced/src/server_settings/expressions.rs	717	tr	Edit
+crates/selixyyap-iced/src/server_settings/expressions.rs	728	tr	Delete
+crates/selixyyap-iced/src/server_settings/expressions.rs	755	tr	Upload Sticker
+crates/selixyyap-iced/src/server_settings/expressions.rs	806	tr	Preview
+crates/selixyyap-iced/src/server_settings/expressions.rs	811	tr	Edit Sticker
+crates/selixyyap-iced/src/server_settings/expressions.rs	813	tr	Upload Sticker
+crates/selixyyap-iced/src/server_settings/expressions.rs	829	tr	FILE
+crates/selixyyap-iced/src/server_settings/expressions.rs	835	tr	File should be APNG, JPG, PNG or GIF (512 KB max)
+crates/selixyyap-iced/src/server_settings/expressions.rs	849	tr	Browse
+crates/selixyyap-iced/src/server_settings/expressions.rs	876	tr	RELATED EMOJI
+crates/selixyyap-iced/src/server_settings/expressions.rs	878	tr	Type or paste an emoji
+crates/selixyyap-iced/src/server_settings/expressions.rs	883	tr	STICKER NAME
+crates/selixyyap-iced/src/server_settings/expressions.rs	885	tr	e.g.: cat hug
+crates/selixyyap-iced/src/server_settings/expressions.rs	891	tr	DESCRIPTION
+crates/selixyyap-iced/src/server_settings/expressions.rs	912	tr	Saving...
+crates/selixyyap-iced/src/server_settings/expressions.rs	914	tr	Update
+crates/selixyyap-iced/src/server_settings/expressions.rs	916	tr	Upload
+crates/selixyyap-iced/src/server_settings/mod.rs	363	tr	Loading...
+crates/selixyyap-iced/src/server_settings/mod.rs	409	tr	Server settings
+crates/selixyyap-iced/src/server_settings/mod.rs	460	tr	EXPRESSION
+crates/selixyyap-iced/src/server_settings/mod.rs	462	tr	PEOPLE
+crates/selixyyap-iced/src/server_settings/mod.rs	465	tr	MODERATION
+crates/selixyyap-iced/src/server_settings/mod.rs	485	tr	Delete Server
+crates/selixyyap-iced/src/server_settings/mod.rs	517	tr	Server Profile
+crates/selixyyap-iced/src/server_settings/mod.rs	518	tr	Engagement
+crates/selixyyap-iced/src/server_settings/mod.rs	519	tr	Boost Perks
+crates/selixyyap-iced/src/server_settings/mod.rs	520	tr	Members
+crates/selixyyap-iced/src/server_settings/mod.rs	521	tr	Roles
+crates/selixyyap-iced/src/server_settings/mod.rs	522	tr	Invites
+crates/selixyyap-iced/src/server_settings/mod.rs	523	tr	Safety Setup
+crates/selixyyap-iced/src/server_settings/mod.rs	524	tr	Audit Log
+crates/selixyyap-iced/src/server_settings/mod.rs	525	tr	Bans
+crates/selixyyap-iced/src/server_settings/mod.rs	526	tr	Emoji
+crates/selixyyap-iced/src/server_settings/mod.rs	527	tr	Stickers
+crates/selixyyap-iced/src/server_settings/mod.rs	537	tr	Change Server Icon
+crates/selixyyap-iced/src/server_settings/mod.rs	538	tr	Upload Server Banner
+crates/selixyyap-iced/src/server_settings/mod.rs	539	tr	Upload Invite Background
+crates/selixyyap-iced/src/server_settings/mod.rs	540	tr	Choose Role Icon
+crates/selixyyap-iced/src/server_settings/mod.rs	541	tr	Upload Emoji
+crates/selixyyap-iced/src/server_settings/mod.rs	542	tr	Upload Sticker
+crates/selixyyap-iced/src/server_settings/mod.rs	545	tr	Pictures
+crates/selixyyap-iced/src/server_settings/moderation.rs	44	later	This option is not available for Community Servers.
+crates/selixyyap-iced/src/server_settings/moderation.rs	51	later	None
+crates/selixyyap-iced/src/server_settings/moderation.rs	51	later	Unrestricted
+crates/selixyyap-iced/src/server_settings/moderation.rs	54	later	Low
+crates/selixyyap-iced/src/server_settings/moderation.rs	55	later	Must have a verified email on their Discord account.
+crates/selixyyap-iced/src/server_settings/moderation.rs	60	later	Medium
+crates/selixyyap-iced/src/server_settings/moderation.rs	61	later	Must also be registered on Discord for longer than 5 minutes.
+crates/selixyyap-iced/src/server_settings/moderation.rs	66	later	High
+crates/selixyyap-iced/src/server_settings/moderation.rs	67	later	Must also be a member of this server for longer than 10 minutes.
+crates/selixyyap-iced/src/server_settings/moderation.rs	72	later	Highest
+crates/selixyyap-iced/src/server_settings/moderation.rs	73	later	Must have a verified phone on their Discord account.
+crates/selixyyap-iced/src/server_settings/moderation.rs	82	later	Filter messages from all members
+crates/selixyyap-iced/src/server_settings/moderation.rs	83	later	All messages will be filtered for sensitive image-based media.
+crates/selixyyap-iced/src/server_settings/moderation.rs	88	later	Filter messages from server members without roles
+crates/selixyyap-iced/src/server_settings/moderation.rs	96	later	Do not filter
+crates/selixyyap-iced/src/server_settings/moderation.rs	97	later	Messages will not be filtered for sensitive image-based media.
+crates/selixyyap-iced/src/server_settings/moderation.rs	210	tr	{} Only the server owner can change this setting if they have 2FA enabled.
+crates/selixyyap-iced/src/server_settings/moderation.rs	216	tr	In order to change this setting, you must have 2FA enabled on your account.
+crates/selixyyap-iced/src/server_settings/moderation.rs	221	tr	{} To change this setting, first enable 2FA on your account.
+crates/selixyyap-iced/src/server_settings/moderation.rs	231	tr	Require 2FA for moderator actions
+crates/selixyyap-iced/src/server_settings/moderation.rs	251	tr	Safety Setup
+crates/selixyyap-iced/src/server_settings/moderation.rs	253	tr	VERIFICATION LEVEL
+crates/selixyyap-iced/src/server_settings/moderation.rs	270	tr	SENSITIVE CONTENT FILTERS
+crates/selixyyap-iced/src/server_settings/moderation.rs	293	tr	Search Bans by User Id or Username
+crates/selixyyap-iced/src/server_settings/moderation.rs	306	tr	Search
+crates/selixyyap-iced/src/server_settings/moderation.rs	315	tr	Loading...
+crates/selixyyap-iced/src/server_settings/moderation.rs	321	tr	No Bans
+crates/selixyyap-iced/src/server_settings/moderation.rs	322	tr	You haven't banned anybody...\nbut if and when you must, do not hesitate!
+crates/selixyyap-iced/src/server_settings/moderation.rs	335	tr	Server Ban List
+crates/selixyyap-iced/src/server_settings/moderation.rs	338	tr	Bans by default are by account and IP.\nA user can circumvent an IP ban by using a proxy.\nBan circumvention can be made very hard by enabling phone verification in Safety Setup.
+crates/selixyyap-iced/src/server_settings/moderation.rs	416	tr	Ban Reason
+crates/selixyyap-iced/src/server_settings/moderation.rs	420	tr	No reason provided
+crates/selixyyap-iced/src/server_settings/moderation.rs	438	tr	Revoking...
+crates/selixyyap-iced/src/server_settings/moderation.rs	440	tr	Revoke Ban
+crates/selixyyap-iced/src/server_settings/moderation.rs	445	tr	Done
+crates/selixyyap-iced/src/server_settings/moderation.rs	470	tr	All Users
+crates/selixyyap-iced/src/server_settings/moderation.rs	492	tr	All Actions
+crates/selixyyap-iced/src/server_settings/moderation.rs	529	tr	Audit Log
+crates/selixyyap-iced/src/server_settings/moderation.rs	530	tr	Filter by User
+crates/selixyyap-iced/src/server_settings/moderation.rs	531	tr	Filter by Action
+crates/selixyyap-iced/src/server_settings/moderation.rs	536	tr	Loading...
+crates/selixyyap-iced/src/server_settings/moderation.rs	542	tr	This is Awkward
+crates/selixyyap-iced/src/server_settings/moderation.rs	543	tr	We broke something. Come back later.
+crates/selixyyap-iced/src/server_settings/moderation.rs	548	tr	No Logs Yet
+crates/selixyyap-iced/src/server_settings/moderation.rs	549	tr	Once moderators begin moderating, you can moderate the moderation here.
+crates/selixyyap-iced/src/server_settings/moderation.rs	561	tr	Loading...
+crates/selixyyap-iced/src/server_settings/moderation.rs	563	tr	Load More
+crates/selixyyap-iced/src/server_settings/moderation.rs	760	tr	{0} of {1}
+crates/selixyyap-iced/src/server_settings/moderation.rs	762	tr	Page {0} of {1}
+crates/selixyyap-iced/src/server_settings/moderation.rs	767	tr	Previous
+crates/selixyyap-iced/src/server_settings/moderation.rs	774	tr	Next
+crates/selixyyap-iced/src/server_settings/ownership.rs	104	tr	Delete '{}'
+crates/selixyyap-iced/src/server_settings/ownership.rs	109	tr	Transfer Ownership
+crates/selixyyap-iced/src/server_settings/ownership.rs	135	later	Are you sure you want to delete {}? This action cannot be undone.
+crates/selixyyap-iced/src/server_settings/ownership.rs	147	tr	ENTER SERVER NAME
+crates/selixyyap-iced/src/server_settings/ownership.rs	150	tr	You didn't enter the server name correctly
+crates/selixyyap-iced/src/server_settings/ownership.rs	164	tr	Deleting...
+crates/selixyyap-iced/src/server_settings/ownership.rs	166	tr	Delete Server
+crates/selixyyap-iced/src/server_settings/ownership.rs	185	tr	Check your email: we sent you a verification code. Enter it here to verify you’re really you.
+crates/selixyyap-iced/src/server_settings/ownership.rs	196	tr	VERIFICATION CODE
+crates/selixyyap-iced/src/server_settings/ownership.rs	201	tr	Verification code sent.
+crates/selixyyap-iced/src/server_settings/ownership.rs	206	tr	Didn’t receive a code or it expired? Resend it.
+crates/selixyyap-iced/src/server_settings/ownership.rs	223	later	This will transfer ownership of {0} to {1}. This cannot be undone!
+crates/selixyyap-iced/src/server_settings/ownership.rs	247	tr	Partnered or Verified servers must reach out to the Community team for ownership transfer requests. However, our Partner and Verified Server Programs are currently paused and not able to handle any requests.
+crates/selixyyap-iced/src/server_settings/ownership.rs	297	tr	Transferring...
+crates/selixyyap-iced/src/server_settings/ownership.rs	299	tr	Transfer Ownership
+crates/selixyyap-iced/src/server_settings/people.rs	67	later	NAME
+crates/selixyyap-iced/src/server_settings/people.rs	68	later	MEMBER SINCE
+crates/selixyyap-iced/src/server_settings/people.rs	69	later	JOINED DISCORD
+crates/selixyyap-iced/src/server_settings/people.rs	70	later	JOIN METHOD
+crates/selixyyap-iced/src/server_settings/people.rs	71	later	ROLES
+crates/selixyyap-iced/src/server_settings/people.rs	72	later	SIGNALS
+crates/selixyyap-iced/src/server_settings/people.rs	77	later	INVITER
+crates/selixyyap-iced/src/server_settings/people.rs	78	later	INVITE CODE
+crates/selixyyap-iced/src/server_settings/people.rs	79	later	USES
+crates/selixyyap-iced/src/server_settings/people.rs	80	later	EXPIRES
+crates/selixyyap-iced/src/server_settings/people.rs	81	later	ROLES
+crates/selixyyap-iced/src/server_settings/people.rs	86	later	1 hour
+crates/selixyyap-iced/src/server_settings/people.rs	87	later	2 hours
+crates/selixyyap-iced/src/server_settings/people.rs	88	later	4 hours
+crates/selixyyap-iced/src/server_settings/people.rs	89	later	6 hours
+crates/selixyyap-iced/src/server_settings/people.rs	90	later	12 hours
+crates/selixyyap-iced/src/server_settings/people.rs	91	later	24 hours
+crates/selixyyap-iced/src/server_settings/people.rs	249	tr	<1 day ago
+crates/selixyyap-iced/src/server_settings/people.rs	250	tr	just now
+crates/selixyyap-iced/src/server_settings/people.rs	251	trn	{n} min ago / {n} mins ago
+crates/selixyyap-iced/src/server_settings/people.rs	252	trn	{n} hr ago / {n} hrs ago
+crates/selixyyap-iced/src/server_settings/people.rs	254	trn	{n} day ago / {n} days ago
+crates/selixyyap-iced/src/server_settings/people.rs	304	tr	Unknown
+crates/selixyyap-iced/src/server_settings/people.rs	305	tr	Bot Invite
+crates/selixyyap-iced/src/server_settings/people.rs	307	tr	Twitch (Integration)
+crates/selixyyap-iced/src/server_settings/people.rs	308	tr	YouTube (Integration)
+crates/selixyyap-iced/src/server_settings/people.rs	309	tr	Integration
+crates/selixyyap-iced/src/server_settings/people.rs	311	tr	Server Discovery
+crates/selixyyap-iced/src/server_settings/people.rs	312	tr	Student Hub
+crates/selixyyap-iced/src/server_settings/people.rs	314	tr	Manual Verification ({})
+crates/selixyyap-iced/src/server_settings/people.rs	315	tr	Manual Verification
+crates/selixyyap-iced/src/server_settings/people.rs	316	tr	Linked Channel
+crates/selixyyap-iced/src/server_settings/people.rs	374	tr	Search by username or id
+crates/selixyyap-iced/src/server_settings/people.rs	397	tr	Search Results
+crates/selixyyap-iced/src/server_settings/people.rs	399	tr	Recent Members
+crates/selixyyap-iced/src/server_settings/people.rs	420	tr	Server Members
+crates/selixyyap-iced/src/server_settings/people.rs	426	tr	Before searching, we need to index this server. Give us a bit.
+crates/selixyyap-iced/src/server_settings/people.rs	434	tr	Loading...
+crates/selixyyap-iced/src/server_settings/people.rs	440	tr	No members match these search results.
+crates/selixyyap-iced/src/server_settings/people.rs	554	tr	Sent excessive DMs to non-friend server members in last 24 hrs
+crates/selixyyap-iced/src/server_settings/people.rs	562	tr	Timed out for {}
+crates/selixyyap-iced/src/server_settings/people.rs	569	tr	Engaged in suspected spam activity
+crates/selixyyap-iced/src/server_settings/people.rs	576	tr	User can't talk in server until they change their member name
+crates/selixyyap-iced/src/server_settings/people.rs	589	tr	More Options
+crates/selixyyap-iced/src/server_settings/people.rs	629	tr	Showing
+crates/selixyyap-iced/src/server_settings/people.rs	631	tr	members of {}
+crates/selixyyap-iced/src/server_settings/people.rs	635	tr	Showing {} member
+crates/selixyyap-iced/src/server_settings/people.rs	637	tr	Showing {} members
+crates/selixyyap-iced/src/server_settings/people.rs	674	tr	NO ACTIVE INVITE LINKS
+crates/selixyyap-iced/src/server_settings/people.rs	676	tr	ACTIVE INVITE LINKS
+crates/selixyyap-iced/src/server_settings/people.rs	683	tr	Enable Invites
+crates/selixyyap-iced/src/server_settings/people.rs	685	tr	Pause Invites
+crates/selixyyap-iced/src/server_settings/people.rs	696	tr	Create Invite Link
+crates/selixyyap-iced/src/server_settings/people.rs	702	tr	Invites
+crates/selixyyap-iced/src/server_settings/people.rs	705	tr	Create an invite link anyone can use to join, or invite friends directly.
+crates/selixyyap-iced/src/server_settings/people.rs	820	tr	Remove
+crates/selixyyap-iced/src/server_settings/people.rs	857	tr	Security Actions
+crates/selixyyap-iced/src/server_settings/people.rs	863	tr	Pause Invites
+crates/selixyyap-iced/src/server_settings/people.rs	868	tr	Temporarily stop new members from joining this server via invite or vanity links.
+crates/selixyyap-iced/src/server_settings/people.rs	872	tr	Pause DMs
+crates/selixyyap-iced/src/server_settings/people.rs	877	tr	Temporarily stop new direct messages from being sent between members in your server. Friends can still DM each other, moderators can still DM members, and your Apps can still DM members.
+crates/selixyyap-iced/src/server_settings/people.rs	891	tr	Cancel
+crates/selixyyap-iced/src/server_settings/people.rs	898	tr	Saving...
+crates/selixyyap-iced/src/server_settings/people.rs	900	tr	Save
+crates/selixyyap-iced/src/server_settings/profile.rs	32	later	1 minute
+crates/selixyyap-iced/src/server_settings/profile.rs	33	later	5 minutes
+crates/selixyyap-iced/src/server_settings/profile.rs	34	later	15 minutes
+crates/selixyyap-iced/src/server_settings/profile.rs	35	later	30 minutes
+crates/selixyyap-iced/src/server_settings/profile.rs	36	later	1 hour
+crates/selixyyap-iced/src/server_settings/profile.rs	43	later	Send a random welcome message when someone joins this server.
+crates/selixyyap-iced/src/server_settings/profile.rs	47	later	Prompt members to reply to welcome messages with a sticker.
+crates/selixyyap-iced/src/server_settings/profile.rs	51	later	Send a message when someone boosts this server.
+crates/selixyyap-iced/src/server_settings/profile.rs	53	later	Send helpful tips for server setup.
+crates/selixyyap-iced/src/server_settings/profile.rs	84	tr	Change Server Icon
+crates/selixyyap-iced/src/server_settings/profile.rs	94	tr	Remove Icon
+crates/selixyyap-iced/src/server_settings/profile.rs	103	tr	Server Profile
+crates/selixyyap-iced/src/server_settings/profile.rs	111	tr	NAME
+crates/selixyyap-iced/src/server_settings/profile.rs	119	tr	ICON
+crates/selixyyap-iced/src/server_settings/profile.rs	126	tr	Reading the picture...
+crates/selixyyap-iced/src/server_settings/profile.rs	128	tr	We recommend an image of at least 512x512.
+crates/selixyyap-iced/src/server_settings/profile.rs	140	tr	DESCRIPTION
+crates/selixyyap-iced/src/server_settings/profile.rs	145	tr	Tell people what your server is about.
+crates/selixyyap-iced/src/server_settings/profile.rs	169	tr	No System Messages
+crates/selixyyap-iced/src/server_settings/profile.rs	174	tr	No Inactive Channel
+crates/selixyyap-iced/src/server_settings/profile.rs	196	tr	Engagement
+crates/selixyyap-iced/src/server_settings/profile.rs	198	tr	SYSTEM MESSAGES CHANNEL
+crates/selixyyap-iced/src/server_settings/profile.rs	256	tr	DEFAULT NOTIFICATION SETTINGS
+crates/selixyyap-iced/src/server_settings/profile.rs	259	tr	This will determine whether members who have not explicitly set their notification settings receive a notification for every message sent in this server or not.
+crates/selixyyap-iced/src/server_settings/profile.rs	263	tr	All Messages
+crates/selixyyap-iced/src/server_settings/profile.rs	263	tr	Only @mentions
+crates/selixyyap-iced/src/server_settings/profile.rs	269	tr	INACTIVE CHANNEL
+crates/selixyyap-iced/src/server_settings/profile.rs	272	tr	Automatically move members to this channel and mute them when they have been idle for longer than the inactive timeout. This does not affect browsers.
+crates/selixyyap-iced/src/server_settings/profile.rs	296	tr	No Level
+crates/selixyyap-iced/src/server_settings/profile.rs	297	tr	Level {}
+crates/selixyyap-iced/src/server_settings/profile.rs	301	tr	Boost Perks
+crates/selixyyap-iced/src/server_settings/profile.rs	307	tr	Show Boost progress bar
+crates/selixyyap-iced/src/server_settings/profile.rs	312	tr	This progress bar will display in your channel list, attached to your server name (or server banner if you have one set).
+crates/selixyyap-iced/src/server_settings/profile.rs	319	tr	SERVER BANNER BACKGROUND
+crates/selixyyap-iced/src/server_settings/profile.rs	320	tr	The recommended minimum size is 960x540 and recommended aspect ratio is 16:9.
+crates/selixyyap-iced/src/server_settings/profile.rs	327	tr	SERVER INVITE BACKGROUND
+crates/selixyyap-iced/src/server_settings/profile.rs	328	tr	Servers who reach Boosting Level 1 and above get unique invite embeds with custom Server Invite Backgrounds. The recommended minimum size is 1920x1080 and recommended aspect ratio is 16:9.
+crates/selixyyap-iced/src/server_settings/profile.rs	349	tr	No image
+crates/selixyyap-iced/src/server_settings/profile.rs	351	tr	Unlocks at Level {}
+crates/selixyyap-iced/src/server_settings/profile.rs	358	tr	Upload Background
+crates/selixyyap-iced/src/server_settings/profile.rs	366	tr	Remove Background
+crates/selixyyap-iced/src/server_settings/roles/editor.rs	68	tr	Back
+crates/selixyyap-iced/src/server_settings/roles/editor.rs	81	tr	Default Permissions
+crates/selixyyap-iced/src/server_settings/roles/editor.rs	83	tr	Edit Role — {}
+crates/selixyyap-iced/src/server_settings/roles/editor.rs	90	tr	This role is automatically managed by an integration.
+crates/selixyyap-iced/src/server_settings/roles/editor.rs	113	tr	Display
+crates/selixyyap-iced/src/server_settings/roles/editor.rs	114	tr	Permissions
+crates/selixyyap-iced/src/server_settings/roles/editor.rs	116	tr	Manage Members ({})
+crates/selixyyap-iced/src/server_settings/roles/editor.rs	206	tr	ROLE NAME
+crates/selixyyap-iced/src/server_settings/roles/editor.rs	208	tr	ROLE COLOR
+crates/selixyyap-iced/src/server_settings/roles/editor.rs	211	tr	Members use the color of the highest role they have on the roles list.
+crates/selixyyap-iced/src/server_settings/roles/editor.rs	217	tr	Display role members separately from online members
+crates/selixyyap-iced/src/server_settings/roles/editor.rs	223	tr	Allow anyone to @mention this role
+crates/selixyyap-iced/src/server_settings/roles/editor.rs	228	tr	Note: Members with the \"Mention @everyone, @here, and All Roles\" permission will always be able to ping this role.
+crates/selixyyap-iced/src/server_settings/roles/editor.rs	369	tr	Unlocks at Level 2
+crates/selixyyap-iced/src/server_settings/roles/editor.rs	372	tr	Reading the picture...
+crates/selixyyap-iced/src/server_settings/roles/editor.rs	377	tr	Choose Image
+crates/selixyyap-iced/src/server_settings/roles/editor.rs	387	tr	Remove Icon
+crates/selixyyap-iced/src/server_settings/roles/editor.rs	396	tr	Emoji
+crates/selixyyap-iced/src/server_settings/roles/editor.rs	412	tr	Use Emoji
+crates/selixyyap-iced/src/server_settings/roles/editor.rs	419	tr	ROLE ICON
+crates/selixyyap-iced/src/server_settings/roles/editor.rs	460	tr	Clear permissions
+crates/selixyyap-iced/src/server_settings/roles/editor.rs	472	tr	You cannot clear permissions because it would remove one or more permissions from you.
+crates/selixyyap-iced/src/server_settings/roles/editor.rs	511	tr	You cannot modify this permission because none of your roles have it.
+crates/selixyyap-iced/src/server_settings/roles/editor.rs	543	tr	No permissions found
+crates/selixyyap-iced/src/server_settings/roles/editor.rs	550	tr	Search permissions
+crates/selixyyap-iced/src/server_settings/roles/list.rs	54	tr	ROLES – {}
+crates/selixyyap-iced/src/server_settings/roles/list.rs	57	tr	MEMBERS
+crates/selixyyap-iced/src/server_settings/roles/list.rs	68	tr	No roles
+crates/selixyyap-iced/src/server_settings/roles/list.rs	92	tr	Roles
+crates/selixyyap-iced/src/server_settings/roles/list.rs	95	tr	Use roles to group your server members and assign permissions.
+crates/selixyyap-iced/src/server_settings/roles/list.rs	102	tr	Search Roles
+crates/selixyyap-iced/src/server_settings/roles/list.rs	108	tr	Create Role
+crates/selixyyap-iced/src/server_settings/roles/list.rs	140	tr	Default Permissions
+crates/selixyyap-iced/src/server_settings/roles/list.rs	145	tr	{} • applies to all server members
+crates/selixyyap-iced/src/server_settings/roles/list.rs	202	tr	BOT
+crates/selixyyap-iced/src/server_settings/roles/list.rs	203	tr	BOOSTER
+crates/selixyyap-iced/src/server_settings/roles/list.rs	204	tr	INTEGRATION
+crates/selixyyap-iced/src/server_settings/roles/list.rs	229	tr	View
+crates/selixyyap-iced/src/server_settings/roles/list.rs	231	tr	Edit
+crates/selixyyap-iced/src/server_settings/roles/list.rs	243	tr	More
+crates/selixyyap-iced/src/server_settings/roles/list.rs	364	tr	Move Up
+crates/selixyyap-iced/src/server_settings/roles/list.rs	369	tr	Move Down
+crates/selixyyap-iced/src/server_settings/roles/list.rs	374	tr	Duplicate Role
+crates/selixyyap-iced/src/server_settings/roles/list.rs	379	tr	Delete
+crates/selixyyap-iced/src/server_settings/roles/members.rs	54	tr	Search Members
+crates/selixyyap-iced/src/server_settings/roles/members.rs	60	tr	Add Members
+crates/selixyyap-iced/src/server_settings/roles/members.rs	74	tr	Not all members are shown, use Search to find specific members
+crates/selixyyap-iced/src/server_settings/roles/members.rs	79	tr	Loading...
+crates/selixyyap-iced/src/server_settings/roles/members.rs	84	tr	No members were found.
+crates/selixyyap-iced/src/server_settings/roles/members.rs	116	tr	Remove member
+crates/selixyyap-iced/src/server_settings/roles/members.rs	118	tr	Members cannot be manually added or removed from this role
+crates/selixyyap-iced/src/server_settings/roles/members.rs	181	tr	Add members
+crates/selixyyap-iced/src/server_settings/roles/members.rs	186	tr	Select up to 30 members to add to role {}
+crates/selixyyap-iced/src/server_settings/roles/members.rs	194	tr	Search members
+crates/selixyyap-iced/src/server_settings/roles/members.rs	205	tr	Cancel
+crates/selixyyap-iced/src/server_settings/roles/members.rs	211	tr	Add
+crates/selixyyap-iced/src/server_settings/roles/mod.rs	158	tr	Role is locked because it is a higher rank than your highest role.
+crates/selixyyap-iced/src/server_settings/roles/mod.rs	282	tr	Delete Role
+crates/selixyyap-iced/src/server_settings/roles/mod.rs	289	tr	Delete
+crates/selixyyap-iced/src/server_settings/roles/mod.rs	295	tr	Remove member
+crates/selixyyap-iced/src/server_settings/roles/mod.rs	296	tr	Remove {0} from role {1}?
+crates/selixyyap-iced/src/server_settings/roles/mod.rs	297	tr	Remove
+crates/selixyyap-iced/src/server_settings/roles/mod.rs	308	tr	Cancel
+crates/selixyyap-iced/src/settings/appearance.rs	271	tr	My theme
+crates/selixyyap-iced/src/settings/appearance.rs	382	tr	App themes
+crates/selixyyap-iced/src/settings/appearance.rs	385	tr	THEME
+crates/selixyyap-iced/src/settings/appearance.rs	386	tr	New theme
+crates/selixyyap-iced/src/settings/appearance.rs	399	tr	DIRECT MESSAGES
+crates/selixyyap-iced/src/settings/appearance.rs	401	tr	Show the messenger instead of the status
+crates/selixyyap-iced/src/settings/appearance.rs	412	tr	Open a contact on its main account
+crates/selixyyap-iced/src/settings/appearance.rs	423	tr	Show the source on servers
+crates/selixyyap-iced/src/settings/appearance.rs	437	tr	PROFILES
+crates/selixyyap-iced/src/settings/appearance.rs	439	tr	Play profile effects
+crates/selixyyap-iced/src/settings/appearance.rs	440	tr	The animations some people put over their profile cards.
+crates/selixyyap-iced/src/settings/appearance.rs	445	tr	Show avatar decorations
+crates/selixyyap-iced/src/settings/appearance.rs	446	tr	The pictures around people's avatars.
+crates/selixyyap-iced/src/settings/appearance.rs	451	tr	Show nameplates
+crates/selixyyap-iced/src/settings/appearance.rs	452	tr	The pictures Discord members equip behind their rows in the member list and on your account card.
+crates/selixyyap-iced/src/settings/appearance.rs	457	tr	Animate decorations and nameplates
+crates/selixyyap-iced/src/settings/appearance.rs	458	tr	They play when pointed at, as in Discord. Off, they hold still.
+crates/selixyyap-iced/src/settings/appearance.rs	463	tr	Show name styles
+crates/selixyyap-iced/src/settings/appearance.rs	464	tr	The fonts and colours people give their display names.
+crates/selixyyap-iced/src/settings/appearance.rs	469	tr	Show server tags
+crates/selixyyap-iced/src/settings/appearance.rs	470	tr	The tag and its badge beside people's names.
+crates/selixyyap-iced/src/settings/appearance.rs	475	tr	Show profile frames
+crates/selixyyap-iced/src/settings/appearance.rs	476	tr	The frames some people put around their profile cards.
+crates/selixyyap-iced/src/settings/appearance.rs	492	tr	Select a Language
+crates/selixyyap-iced/src/settings/appearance.rs	562	tr	Edit
+crates/selixyyap-iced/src/settings/appearance.rs	637	tr	Appearance
+crates/selixyyap-iced/src/settings/appearance.rs	642	tr	EDIT THEME
+crates/selixyyap-iced/src/settings/appearance.rs	644	tr	NEW THEME
+crates/selixyyap-iced/src/settings/appearance.rs	648	tr	Name
+crates/selixyyap-iced/src/settings/appearance.rs	653	tr	Save
+crates/selixyyap-iced/src/settings/appearance.rs	659	tr	Cancel
+crates/selixyyap-iced/src/settings/appearance.rs	674	tr	START FROM
+crates/selixyyap-iced/src/settings/appearance.rs	687	tr	Dark
+crates/selixyyap-iced/src/settings/appearance.rs	691	tr	Drop-down lists and scroll bars draw dark to match.
+crates/selixyyap-iced/src/settings/appearance.rs	719	tr	COLOURS
+crates/selixyyap-iced/src/settings/appearance.rs	722	tr	Each as #rgb, #rrggbb or #rrggbbaa. The window shows a change as you type it.
+crates/selixyyap-iced/src/settings/appearance.rs	730	tr	Delete it for good
+crates/selixyyap-iced/src/settings/appearance.rs	732	tr	Delete theme
+crates/selixyyap-iced/src/settings/appearance.rs	751	tr	{} copy
+crates/selixyyap-iced/src/settings/appearance.rs	853	tr	Use the system title bar
+crates/selixyyap-iced/src/settings/appearance.rs	857	tr	Your desktop draws the window's title bar and buttons, as on its other windows. Off, SelixyYap draws its own.
+crates/selixyyap-iced/src/settings/colour_themes/editor.rs	51	tr	Custom Theme
+crates/selixyyap-iced/src/settings/colour_themes/editor.rs	56	tr	Gradient Direction
+crates/selixyyap-iced/src/settings/colour_themes/editor.rs	66	tr	Color Intensity
+crates/selixyyap-iced/src/settings/colour_themes/editor.rs	76	tr	Dark Mode
+crates/selixyyap-iced/src/settings/colour_themes/editor.rs	78	tr	Light Mode
+crates/selixyyap-iced/src/settings/colour_themes/editor.rs	88	tr	Get Nitro
+crates/selixyyap-iced/src/settings/colour_themes/editor.rs	95	tr	Apply
+crates/selixyyap-iced/src/settings/colour_themes/editor.rs	103	tr	Reset
+crates/selixyyap-iced/src/settings/colour_themes/editor.rs	106	tr	Back to Settings
+crates/selixyyap-iced/src/settings/colour_themes/view.rs	69	tr	Theme
+crates/selixyyap-iced/src/settings/colour_themes/view.rs	96	tr	DEFAULT THEMES
+crates/selixyyap-iced/src/settings/colour_themes/view.rs	107	tr	Preview Theme
+crates/selixyyap-iced/src/settings/colour_themes/view.rs	115	tr	Unlock with Nitro
+crates/selixyyap-iced/src/settings/colour_themes/view.rs	145	tr	Unlock more themes with Nitro.
+crates/selixyyap-iced/src/settings/colour_themes/view.rs	147	tr	Make Discord yours. Only with Nitro.
+crates/selixyyap-iced/src/settings/colour_themes/view.rs	150	tr	COLOR THEMES
+crates/selixyyap-iced/src/settings/colour_themes/view.rs	186	tr	Custom Theme
+crates/selixyyap-iced/src/settings/keybinds.rs	183	tr	Custom Keybinds
+crates/selixyyap-iced/src/settings/keybinds.rs	186	tr	Add a Keybind
+crates/selixyyap-iced/src/settings/keybinds.rs	204	tr	You haven't added any custom keybinds yet.
+crates/selixyyap-iced/src/settings/keybinds.rs	227	tr	Keybind Action
+crates/selixyyap-iced/src/settings/keybinds.rs	249	tr	Keybind
+crates/selixyyap-iced/src/settings/keybinds.rs	262	tr	Remove Keybind
+crates/selixyyap-iced/src/settings/keybinds.rs	276	tr	Disable keybind
+crates/selixyyap-iced/src/settings/keybinds.rs	278	tr	Enable keybind
+crates/selixyyap-iced/src/settings/keybinds.rs	313	tr	Stop recording
+crates/selixyyap-iced/src/settings/keybinds.rs	315	tr	Record keybind
+crates/selixyyap-iced/src/settings/keybinds.rs	317	tr	Edit keybind
+crates/selixyyap-iced/src/settings/keybinds.rs	433	tr	Unknown key
+crates/selixyyap-iced/src/settings/keybinds.rs	466	tr	Next
+crates/selixyyap-iced/src/settings/mod.rs	104	tr	Account
+crates/selixyyap-iced/src/settings/mod.rs	105	tr	Notifications
+crates/selixyyap-iced/src/settings/mod.rs	106	tr	Voice & Video
+crates/selixyyap-iced/src/settings/mod.rs	107	tr	Appearance
+crates/selixyyap-iced/src/settings/mod.rs	108	tr	Accessibility
+crates/selixyyap-iced/src/settings/mod.rs	109	tr	System
+crates/selixyyap-iced/src/settings/mod.rs	110	tr	Language & Time
+crates/selixyyap-iced/src/settings/mod.rs	111	tr	Registered Games
+crates/selixyyap-iced/src/settings/mod.rs	112	tr	Messaging Permissions
+crates/selixyyap-iced/src/settings/mod.rs	113	tr	Activity Privacy
+crates/selixyyap-iced/src/settings/mod.rs	114	tr	Plugins
+crates/selixyyap-iced/src/settings/mod.rs	116	tr	About
+crates/selixyyap-iced/src/settings/mod.rs	117	tr	Developer
+crates/selixyyap-iced/src/settings/mod.rs	147	later	General
+crates/selixyyap-iced/src/settings/mod.rs	155	later	Experience
+crates/selixyyap-iced/src/settings/mod.rs	165	later	Games & Apps
+crates/selixyyap-iced/src/settings/mod.rs	169	later	Other
+crates/selixyyap-iced/src/settings/mod.rs	527	tr	Close Settings
+crates/selixyyap-iced/src/settings/mod.rs	597	tr	Edit Profiles
+crates/selixyyap-iced/src/settings/mod.rs	626	tr	Search settings
+crates/selixyyap-iced/src/settings/mod.rs	669	tr	Developer
+crates/selixyyap-iced/src/settings/mod.rs	674	tr	Log Out
+crates/selixyyap-iced/src/settings/mod.rs	744	tr	Copied
+crates/selixyyap-iced/src/settings/mod.rs	776	tr	Click to copy
+crates/selixyyap-iced/src/settings/pages/about.rs	61	tr	Copied
+crates/selixyyap-iced/src/settings/pages/about.rs	63	tr	Copy version
+crates/selixyyap-iced/src/settings/pages/about.rs	70	tr	About
+crates/selixyyap-iced/src/settings/pages/about.rs	74	tr	Check for updates
+crates/selixyyap-iced/src/settings/pages/about.rs	78	tr	Checks for new versions every 6 hours.
+crates/selixyyap-iced/src/settings/pages/about.rs	84	tr	Include nightly builds
+crates/selixyyap-iced/src/settings/pages/about.rs	97	tr	Install updates automatically
+crates/selixyyap-iced/src/settings/pages/about.rs	98	tr	Not available yet.
+crates/selixyyap-iced/src/settings/pages/about.rs	101	tr	LINKS
+crates/selixyyap-iced/src/settings/pages/about.rs	114	tr	Website
+crates/selixyyap-iced/src/settings/pages/about.rs	117	tr	Based on Yapfast
+crates/selixyyap-iced/src/settings/pages/account.rs	92	tr	Account Info
+crates/selixyyap-iced/src/settings/pages/account.rs	102	tr	Reconnect
+crates/selixyyap-iced/src/settings/pages/account.rs	114	tr	Edit Profile
+crates/selixyyap-iced/src/settings/pages/account.rs	125	tr	Change custom status
+crates/selixyyap-iced/src/settings/pages/account.rs	127	tr	Set a custom status
+crates/selixyyap-iced/src/settings/pages/account.rs	139	tr	Back to sign in
+crates/selixyyap-iced/src/settings/pages/account.rs	147	tr	Log Out
+crates/selixyyap-iced/src/settings/pages/activity.rs	35	tr	Share in all servers
+crates/selixyyap-iced/src/settings/pages/activity.rs	36	tr	Share in servers with 200 or fewer members
+crates/selixyyap-iced/src/settings/pages/activity.rs	37	tr	Do not share in any servers
+crates/selixyyap-iced/src/settings/pages/activity.rs	45	tr	Link a Discord account first.
+crates/selixyyap-iced/src/settings/pages/activity.rs	52	tr	What Activity I Share
+crates/selixyyap-iced/src/settings/pages/activity.rs	54	tr	Share my activity
+crates/selixyyap-iced/src/settings/pages/activity.rs	58	tr	Share activity information from games and connected apps I use, including when and how I engage.
+crates/selixyyap-iced/src/settings/pages/activity.rs	61	tr	Share when I come online
+crates/selixyyap-iced/src/settings/pages/activity.rs	65	tr	Allow friends to receive a push notification when you come online.
+crates/selixyyap-iced/src/settings/pages/activity.rs	68	tr	Share when I start streaming
+crates/selixyyap-iced/src/settings/pages/activity.rs	72	tr	Allow members that you interact with the most to get a notification when you start streaming in small servers.
+crates/selixyyap-iced/src/settings/pages/activity.rs	74	tr	Where I Share Activity
+crates/selixyyap-iced/src/settings/pages/activity.rs	75	tr	Automatically share my activity when joining a server
+crates/selixyyap-iced/src/settings/pages/activity.rs	80	tr	Your activity is always shared with your friends.
+crates/selixyyap-iced/src/settings/pages/activity.rs	100	tr	Server settings ignored when not sharing
+crates/selixyyap-iced/src/settings/pages/activity.rs	122	tr	Servers
+crates/selixyyap-iced/src/settings/pages/activity.rs	130	tr	Toggle All On
+crates/selixyyap-iced/src/settings/pages/activity.rs	132	tr	Toggle All Off
+crates/selixyyap-iced/src/settings/pages/activity.rs	141	trn	{n} server / {n} servers
+crates/selixyyap-iced/src/settings/pages/activity.rs	172	tr	Show fewer servers
+crates/selixyyap-iced/src/settings/pages/advanced.rs	15	tr	Advanced
+crates/selixyyap-iced/src/settings/pages/advanced.rs	19	tr	Open Discord links in SelixyYap
+crates/selixyyap-iced/src/settings/pages/advanced.rs	20	tr	discord:// links from other apps and shortcuts open here instead of Discord. Turning it off gives them back to the app that had them.
+crates/selixyyap-iced/src/settings/pages/advanced.rs	27	tr	Allow multiple windows
+crates/selixyyap-iced/src/settings/pages/advanced.rs	28	tr	Starting SelixyYap while it runs opens another SelixyYap, with its own window and tray icon. Off, it brings the open window forward.
+crates/selixyyap-iced/src/settings/pages/advanced.rs	33	tr	Encode streams with the GPU
+crates/selixyyap-iced/src/settings/pages/advanced.rs	34	tr	Screen sharing uses the graphics card's video encoder, which takes almost no processor time and looks better at low bitrates. Off, or without one, SelixyYap encodes on the processor.
+crates/selixyyap-iced/src/settings/pages/advanced.rs	38	tr	Icons from Solar by 480 Design (CC BY 4.0), many of them adapted, and from Lucide (ISC).
+crates/selixyyap-iced/src/settings/pages/blocked.rs	76	tr	Ignore & Block
+crates/selixyyap-iced/src/settings/pages/blocked.rs	80	tr	Blocked accounts
+crates/selixyyap-iced/src/settings/pages/blocked.rs	83	tr	Unblock
+crates/selixyyap-iced/src/settings/pages/blocked.rs	89	tr	Ignored accounts
+crates/selixyyap-iced/src/settings/pages/blocked.rs	92	tr	Unignore
+crates/selixyyap-iced/src/settings/pages/blocked.rs	123	trn	{n} account / {n} accounts
+crates/selixyyap-iced/src/settings/pages/blocked.rs	175	tr	See {} more
+crates/selixyyap-iced/src/settings/pages/default_keybinds.rs	29	later	Messages
+crates/selixyyap-iced/src/settings/pages/default_keybinds.rs	30	later	These shortcuts work when focused on a message.
+crates/selixyyap-iced/src/settings/pages/default_keybinds.rs	33	later	Edit Message
+crates/selixyyap-iced/src/settings/pages/default_keybinds.rs	37	later	Delete Message
+crates/selixyyap-iced/src/settings/pages/default_keybinds.rs	41	later	Add Reaction
+crates/selixyyap-iced/src/settings/pages/default_keybinds.rs	45	later	Reply
+crates/selixyyap-iced/src/settings/pages/default_keybinds.rs	49	later	Forward Message
+crates/selixyyap-iced/src/settings/pages/default_keybinds.rs	53	later	Mark Unread
+crates/selixyyap-iced/src/settings/pages/default_keybinds.rs	59	later	Navigation
+crates/selixyyap-iced/src/settings/pages/default_keybinds.rs	63	later	Navigate forward and backward in page history
+crates/selixyyap-iced/src/settings/pages/default_keybinds.rs	67	later	Toggle QuickSwitcher
+crates/selixyyap-iced/src/settings/pages/default_keybinds.rs	73	later	Chat
+crates/selixyyap-iced/src/settings/pages/default_keybinds.rs	77	later	Toggle emoji picker
+crates/selixyyap-iced/src/settings/pages/default_keybinds.rs	81	later	Toggle GIF picker
+crates/selixyyap-iced/src/settings/pages/default_keybinds.rs	87	later	Miscellaneous
+crates/selixyyap-iced/src/settings/pages/default_keybinds.rs	91	later	Search
+crates/selixyyap-iced/src/settings/pages/default_keybinds.rs	95	later	Open context menu
+crates/selixyyap-iced/src/settings/pages/default_keybinds.rs	105	tr	Default Keybinds
+crates/selixyyap-iced/src/settings/pages/developer.rs	14	tr	Developer
+crates/selixyyap-iced/src/settings/pages/developer.rs	16	tr	Developer Mode
+crates/selixyyap-iced/src/settings/pages/developer.rs	17	tr	Developer Mode exposes context menu items helpful for people writing apps using the Discord API.
+crates/selixyyap-iced/src/settings/pages/discord.rs	36	tr	Unlinking signs SelixyYap out of Discord on this computer.
+crates/selixyyap-iced/src/settings/pages/discord.rs	40	tr	Unlink Discord
+crates/selixyyap-iced/src/settings/pages/discord.rs	52	tr	Show channels you can't access
+crates/selixyyap-iced/src/settings/pages/discord.rs	53	tr	They appear locked. Server admins hid them on purpose.
+crates/selixyyap-iced/src/settings/pages/discord.rs	58	tr	Mark messages read on Discord
+crates/selixyyap-iced/src/settings/pages/discord.rs	59	tr	Channels you read in SelixyYap show as read in the Discord apps too.
+crates/selixyyap-iced/src/settings/pages/discord.rs	64	tr	Show me as idle when I'm away
+crates/selixyyap-iced/src/settings/pages/discord.rs	65	tr	After 10 minutes without using SelixyYap, as in Discord. Either way, your phone gets notifications while you're away.
+crates/selixyyap-iced/src/settings/pages/discord.rs	70	tr	Hide messages from people you blocked
+crates/selixyyap-iced/src/settings/pages/discord.rs	71	tr	Leaves them out entirely, rather than showing a line you can open.
+crates/selixyyap-iced/src/settings/pages/games.rs	128	tr	Current Game
+crates/selixyyap-iced/src/settings/pages/games.rs	135	tr	Now playing!
+crates/selixyyap-iced/src/settings/pages/games.rs	139	tr	No game detected
+crates/selixyyap-iced/src/settings/pages/games.rs	141	tr	Added Games
+crates/selixyyap-iced/src/settings/pages/games.rs	150	tr	No games added
+crates/selixyyap-iced/src/settings/pages/games.rs	164	tr	Edit
+crates/selixyyap-iced/src/settings/pages/games.rs	171	tr	Remove
+crates/selixyyap-iced/src/settings/pages/games.rs	189	tr	Executable name or full path
+crates/selixyyap-iced/src/settings/pages/games.rs	199	tr	Text after Playing (up to 128 characters)
+crates/selixyyap-iced/src/settings/pages/games.rs	208	tr	Enter an executable and a name of up to 128 characters, without line breaks.
+crates/selixyyap-iced/src/settings/pages/games.rs	216	tr	Save game
+crates/selixyyap-iced/src/settings/pages/games.rs	218	tr	Add game
+crates/selixyyap-iced/src/settings/pages/games.rs	229	tr	Cancel
+crates/selixyyap-iced/src/settings/pages/general.rs	20	tr	General
+crates/selixyyap-iced/src/settings/pages/general.rs	23	tr	Automatically open SelixyYap when your computer starts up
+crates/selixyyap-iced/src/settings/pages/general.rs	30	tr	Minimize SelixyYap to System Tray
+crates/selixyyap-iced/src/settings/pages/general.rs	32	tr	Clicking X minimizes SelixyYap instead of closing it completely.
+crates/selixyyap-iced/src/settings/pages/general.rs	34	tr	No system tray is running, so closing the window quits SelixyYap.
+crates/selixyyap-iced/src/settings/pages/general.rs	40	tr	Enable Hardware Acceleration
+crates/selixyyap-iced/src/settings/pages/general.rs	41	tr	Uses your GPU to make SelixyYap run more smoothly. Turn this off if you're experiencing visual glitches like frame drops in games or performance problems.
+crates/selixyyap-iced/src/settings/pages/general.rs	48	tr	Hardware acceleration is disabled, which degrades system performance and visual quality.
+crates/selixyyap-iced/src/settings/pages/general.rs	65	tr	SelixyYap switches to the GPU when it restarts. Restarting leaves any call.
+crates/selixyyap-iced/src/settings/pages/general.rs	67	tr	SelixyYap switches to the processor when it restarts. Restarting leaves any call.
+crates/selixyyap-iced/src/settings/pages/general.rs	72	tr	Restart SelixyYap
+crates/selixyyap-iced/src/settings/pages/messages.rs	23	later	Day/Month/Year
+crates/selixyyap-iced/src/settings/pages/messages.rs	24	later	Month/Day/Year
+crates/selixyyap-iced/src/settings/pages/messages.rs	25	later	Year-Month-Day
+crates/selixyyap-iced/src/settings/pages/messages.rs	44	tr	Sam
+crates/selixyyap-iced/src/settings/pages/messages.rs	48	tr	Sam
+crates/selixyyap-iced/src/settings/pages/messages.rs	53	tr	Thinking co-op after nine, if people are up for it.
+crates/selixyyap-iced/src/settings/pages/messages.rs	103	tr	Default
+crates/selixyyap-iced/src/settings/pages/messages.rs	113	tr	Text Readability
+crates/selixyyap-iced/src/settings/pages/messages.rs	116	tr	Text size in chat
+crates/selixyyap-iced/src/settings/pages/messages.rs	122	tr	Adjust the size of the chat font.
+crates/selixyyap-iced/src/settings/pages/messages.rs	124	tr	Always underline links
+crates/selixyyap-iced/src/settings/pages/messages.rs	125	tr	Make links stand out more.
+crates/selixyyap-iced/src/settings/pages/messages.rs	129	tr	Visual Density
+crates/selixyyap-iced/src/settings/pages/messages.rs	131	tr	Space Between Message Groups
+crates/selixyyap-iced/src/settings/pages/messages.rs	137	tr	Adjust the spacing between message groups.
+crates/selixyyap-iced/src/settings/pages/messages.rs	139	tr	Zoom level
+crates/selixyyap-iced/src/settings/pages/messages.rs	147	tr	Adjust the size of the interface. You can also change this with Ctrl +/-.
+crates/selixyyap-iced/src/settings/pages/messages.rs	149	tr	Reduced Motion
+crates/selixyyap-iced/src/settings/pages/messages.rs	151	tr	Enable Reduced Motion
+crates/selixyyap-iced/src/settings/pages/messages.rs	152	tr	Reduce the amount and intensity of animations, hover effects, and other moving effects.
+crates/selixyyap-iced/src/settings/pages/messages.rs	170	tr	Play GIFs when SelixyYap is focused
+crates/selixyyap-iced/src/settings/pages/messages.rs	176	tr	Play animated emoji
+crates/selixyyap-iced/src/settings/pages/messages.rs	182	tr	Play sticker animations
+crates/selixyyap-iced/src/settings/pages/messages.rs	186	tr	Always animate
+crates/selixyyap-iced/src/settings/pages/messages.rs	187	tr	Animate on interaction
+crates/selixyyap-iced/src/settings/pages/messages.rs	188	tr	Never animate
+crates/selixyyap-iced/src/settings/pages/messages.rs	208	tr	Time format
+crates/selixyyap-iced/src/settings/pages/messages.rs	211	tr	Auto
+crates/selixyyap-iced/src/settings/pages/messages.rs	211	tr	12-hour
+crates/selixyyap-iced/src/settings/pages/messages.rs	211	tr	24-hour
+crates/selixyyap-iced/src/settings/pages/messages.rs	219	tr	Show seconds
+crates/selixyyap-iced/src/settings/pages/messages.rs	223	tr	Message times show them, as 21:41:05.
+crates/selixyyap-iced/src/settings/pages/messages.rs	225	tr	DATE FORMAT
+crates/selixyyap-iced/src/settings/pages/messages.rs	238	tr	Discord and Matrix show
+crates/selixyyap-iced/src/settings/pages/messages.rs	240	tr	Matrix shows
+crates/selixyyap-iced/src/settings/pages/messages.rs	242	tr	Discord shows
+crates/selixyyap-iced/src/settings/pages/messages.rs	245	tr	Messages
+crates/selixyyap-iced/src/settings/pages/messages.rs	247	tr	Show embeds and link previews
+crates/selixyyap-iced/src/settings/pages/messages.rs	248	tr	Cards for links, videos and bots under messages. Linked pictures still show.
+crates/selixyyap-iced/src/settings/pages/messages.rs	253	tr	Show emoji reactions
+crates/selixyyap-iced/src/settings/pages/messages.rs	259	tr	Collapse long messages
+crates/selixyyap-iced/src/settings/pages/messages.rs	260	tr	Long messages and code show their first lines, with Show more to see the rest.
+crates/selixyyap-iced/src/settings/pages/messages.rs	265	tr	Show boost gems
+crates/selixyyap-iced/src/settings/pages/messages.rs	266	tr	A gem by the name of each member boosting their Discord server, in the member list.
+crates/selixyyap-iced/src/settings/pages/messages.rs	271	tr	Let others see when you're typing
+crates/selixyyap-iced/src/settings/pages/messages.rs	275	tr	{} \"typing...\" while you write. Others still show here when they type.
+crates/selixyyap-iced/src/settings/pages/messages.rs	278	tr	Mention people you reply to
+crates/selixyyap-iced/src/settings/pages/messages.rs	279	tr	They get notified of your reply. Switch it for one reply with @ On on the reply bar.
+crates/selixyyap-iced/src/settings/pages/messages.rs	284	tr	Remove tracking from links you send
+crates/selixyyap-iced/src/settings/pages/messages.rs	285	tr	Takes out tags like utm_source and fbclid, and share ids from YouTube, Spotify and X. The links still go to the same page.
+crates/selixyyap-iced/src/settings/pages/messages.rs	290	tr	Protect against media from unknown conversations
+crates/selixyyap-iced/src/settings/pages/messages.rs	291	tr	Pictures and files of WhatsApp, Messenger, Instagram and LinkedIn conversations with people who aren't your contacts wait for their Download button. Switched off, every file that shows downloads by itself, as in a conversation you trust.
+crates/selixyyap-iced/src/settings/pages/messages.rs	296	tr	Check spelling
+crates/selixyyap-iced/src/settings/pages/messages.rs	297	tr	Underlines misspelled words in the message box, with right click to correct, add or ignore them.
+crates/selixyyap-iced/src/settings/pages/messages.rs	315	tr	No dictionary found. Install hunspell dictionaries, such as hunspell-fr and hunspell-en_us.
+crates/selixyyap-iced/src/settings/pages/messaging.rs	33	tr	Filter all spam
+crates/selixyyap-iced/src/settings/pages/messaging.rs	34	tr	Filter messages from non-friends (Recommended)
+crates/selixyyap-iced/src/settings/pages/messaging.rs	35	tr	Don't filter spam
+crates/selixyyap-iced/src/settings/pages/messaging.rs	49	tr	Link a Discord account first.
+crates/selixyyap-iced/src/settings/pages/messaging.rs	53	tr	Spam Filters
+crates/selixyyap-iced/src/settings/pages/messaging.rs	60	tr	Automatically filter suspected spam messages
+crates/selixyyap-iced/src/settings/pages/messaging.rs	82	tr	Direct Message (DM) Permissions
+crates/selixyyap-iced/src/settings/pages/messaging.rs	85	tr	Friend Request Permissions
+crates/selixyyap-iced/src/settings/pages/messaging.rs	88	tr	Control who can send you friend requests and how they appear.
+crates/selixyyap-iced/src/settings/pages/messaging.rs	104	tr	All servers
+crates/selixyyap-iced/src/settings/pages/messaging.rs	110	tr	Direct Messages and Friend Requests
+crates/selixyyap-iced/src/settings/pages/messaging.rs	111	tr	Allow DMs and friend requests from other server members
+crates/selixyyap-iced/src/settings/pages/messaging.rs	114	tr	Direct Messages
+crates/selixyyap-iced/src/settings/pages/messaging.rs	115	tr	Allow DMs from other server members
+crates/selixyyap-iced/src/settings/pages/messaging.rs	118	tr	Direct Messages and Friend Requests
+crates/selixyyap-iced/src/settings/pages/messaging.rs	119	tr	Allow DMs and friend requests from other members in this server
+crates/selixyyap-iced/src/settings/pages/messaging.rs	122	tr	Direct Messages
+crates/selixyyap-iced/src/settings/pages/messaging.rs	123	tr	Allow DMs from other members in this server
+crates/selixyyap-iced/src/settings/pages/messaging.rs	147	tr	Server Privacy
+crates/selixyyap-iced/src/settings/pages/messaging.rs	148	tr	Do you want to also apply this change to all your existing servers? You can also disable direct messages on individual servers by visiting that server's settings page.
+crates/selixyyap-iced/src/settings/pages/messaging.rs	153	tr	Message requests
+crates/selixyyap-iced/src/settings/pages/messaging.rs	157	tr	Filter messages from server members you may not know.
+crates/selixyyap-iced/src/settings/pages/messaging.rs	162	tr	Message Requests
+crates/selixyyap-iced/src/settings/pages/messaging.rs	163	tr	Do you want to also apply this change to all your existing servers? You can also disable messages requests on individual servers by visiting that servers setting's page.
+crates/selixyyap-iced/src/settings/pages/messaging.rs	186	tr	Yes
+crates/selixyyap-iced/src/settings/pages/messaging.rs	186	tr	No
+crates/selixyyap-iced/src/settings/pages/messaging.rs	206	tr	Allow Friend Requests from...
+crates/selixyyap-iced/src/settings/pages/messaging.rs	211	tr	Everyone
+crates/selixyyap-iced/src/settings/pages/messaging.rs	213	tr	Friend of friends
+crates/selixyyap-iced/src/settings/pages/messaging.rs	219	tr	Server members
+crates/selixyyap-iced/src/settings/pages/messaging.rs	223	tr	Server members can only send you friend requests from servers where you also allow Direct Messages.
+crates/selixyyap-iced/src/settings/pages/messengers.rs	91	tr	Other messengers
+crates/selixyyap-iced/src/settings/pages/messengers.rs	100	tr	This build of SelixyYap has no other messengers.
+crates/selixyyap-iced/src/settings/pages/messengers.rs	123	tr	Not linked
+crates/selixyyap-iced/src/settings/pages/messengers.rs	126	tr	Link
+crates/selixyyap-iced/src/settings/pages/messengers.rs	133	tr	Linking...
+crates/selixyyap-iced/src/settings/pages/messengers.rs	136	tr	Cancel
+crates/selixyyap-iced/src/settings/pages/messengers.rs	144	tr	Connected
+crates/selixyyap-iced/src/settings/pages/messengers.rs	145	tr	Connecting...
+crates/selixyyap-iced/src/settings/pages/messengers.rs	147	tr	Disconnected
+crates/selixyyap-iced/src/settings/pages/messengers.rs	153	tr	Unlink
+crates/selixyyap-iced/src/settings/pages/messengers.rs	193	tr	Reloading...
+crates/selixyyap-iced/src/settings/pages/messengers.rs	195	tr	Reload conversations
+crates/selixyyap-iced/src/settings/pages/messengers.rs	212	tr	{} doesn't allow apps like SelixyYap on personal accounts. Linking puts your account at some risk of being suspended.
+crates/selixyyap-iced/src/settings/pages/messengers.rs	223	tr	I understand, link
+crates/selixyyap-iced/src/settings/pages/messengers.rs	229	tr	Cancel
+crates/selixyyap-iced/src/settings/pages/messengers.rs	255	tr	Getting a code...
+crates/selixyyap-iced/src/settings/pages/messengers.rs	263	tr	Open the messenger on your phone, go to linked devices and scan this code.
+crates/selixyyap-iced/src/settings/pages/messengers.rs	286	tr	Use cookies instead
+crates/selixyyap-iced/src/settings/pages/messengers.rs	288	tr	Use a name and password instead
+crates/selixyyap-iced/src/settings/pages/messengers.rs	306	tr	Continue without restoring
+crates/selixyyap-iced/src/settings/pages/messengers.rs	313	tr	Password
+crates/selixyyap-iced/src/settings/pages/messengers.rs	319	tr	Send
+crates/selixyyap-iced/src/settings/pages/messengers.rs	326	tr	Name
+crates/selixyyap-iced/src/settings/pages/messengers.rs	327	tr	Cookies
+crates/selixyyap-iced/src/settings/pages/messengers.rs	328	tr	PIN
+crates/selixyyap-iced/src/settings/pages/messengers.rs	329	tr	Code
+crates/selixyyap-iced/src/settings/pages/notifications.rs	28	tr	Your Matrix notification rules decide
+crates/selixyyap-iced/src/settings/pages/notifications.rs	30	tr	Each Discord server's notification settings decide
+crates/selixyyap-iced/src/settings/pages/notifications.rs	34	tr	Overview
+crates/selixyyap-iced/src/settings/pages/notifications.rs	36	tr	Enable Desktop Notifications
+crates/selixyyap-iced/src/settings/pages/notifications.rs	40	tr	For new messages while SelixyYap isn't in front. {} which: usually DMs and mentions. Clicking one opens the conversation.
+crates/selixyyap-iced/src/settings/pages/notifications.rs	43	tr	Show what messages say
+crates/selixyyap-iced/src/settings/pages/notifications.rs	47	tr	Off shows only who wrote and where, for a screen others can see.
+crates/selixyyap-iced/src/settings/pages/notifications.rs	50	tr	Enable Taskbar Flashing
+crates/selixyyap-iced/src/settings/pages/notifications.rs	51	tr	For a message that notifies while SelixyYap isn't in front. The window's title counts mentions and DMs waiting either way.
+crates/selixyyap-iced/src/settings/pages/notifications.rs	55	tr	Sounds
+crates/selixyyap-iced/src/settings/pages/notifications.rs	59	tr	Badges
+crates/selixyyap-iced/src/settings/pages/notifications.rs	61	tr	Enable Unread Message Badge
+crates/selixyyap-iced/src/settings/pages/notifications.rs	62	tr	Shows a red badge on the app icon when you have unread messages.
+crates/selixyyap-iced/src/settings/pages/notifications.rs	68	tr	Advanced
+crates/selixyyap-iced/src/settings/pages/notifications.rs	82	tr	Hide Advanced Notification Settings
+crates/selixyyap-iced/src/settings/pages/notifications.rs	84	tr	Show Advanced Notification Settings
+crates/selixyyap-iced/src/settings/pages/notifications.rs	91	tr	Mobile Notification Delay
+crates/selixyyap-iced/src/settings/pages/notifications.rs	100	trn	{n} minute / {n} minutes
+crates/selixyyap-iced/src/settings/pages/notifications.rs	111	tr	Mobile Notification Delay
+crates/selixyyap-iced/src/settings/pages/notifications.rs	117	tr	Discord won't send push notifications to your mobile device while you're active on your computer. Use this setting to choose how long you need to be inactive on desktop before mobile notifications start again.
+crates/selixyyap-iced/src/settings/pages/plugins.rs	62	tr	Imported, off.
+crates/selixyyap-iced/src/settings/pages/plugins.rs	93	tr	Not added
+crates/selixyyap-iced/src/settings/pages/plugins.rs	94	tr	File missing
+crates/selixyyap-iced/src/settings/pages/plugins.rs	95	tr	Off
+crates/selixyyap-iced/src/settings/pages/plugins.rs	96	tr	On
+crates/selixyyap-iced/src/settings/pages/plugins.rs	127	tr	Installed
+crates/selixyyap-iced/src/settings/pages/plugins.rs	131	tr	Available
+crates/selixyyap-iced/src/settings/pages/plugins.rs	135	tr	No plugin matches.
+crates/selixyyap-iced/src/settings/pages/plugins.rs	145	tr	Add
+crates/selixyyap-iced/src/settings/pages/plugins.rs	150	tr	Plugins
+crates/selixyyap-iced/src/settings/pages/plugins.rs	160	tr	Import a ZIP…
+crates/selixyyap-iced/src/settings/pages/plugins.rs	175	tr	Search plugins
+crates/selixyyap-iced/src/settings/pages/plugins.rs	200	tr	Enable
+crates/selixyyap-iced/src/settings/pages/plugins.rs	206	tr	Add
+crates/selixyyap-iced/src/settings/pages/sounds.rs	23	tr	Volume
+crates/selixyyap-iced/src/settings/pages/sounds.rs	45	tr	Preview Sound
+crates/selixyyap-iced/src/settings/pages/sounds.rs	50	tr	New Message
+crates/selixyyap-iced/src/settings/pages/sounds.rs	62	tr	New Message in the channel I'm currently reading
+crates/selixyyap-iced/src/settings/pages/sounds.rs	68	tr	Incoming Ring
+crates/selixyyap-iced/src/settings/pages/sounds.rs	75	tr	Disable All Notification Sounds
+crates/selixyyap-iced/src/settings/pages/sounds.rs	76	tr	Disables all notification sounds, including voice & video sound effects. Your individual sound preferences will be saved and restored if you turn this on.
+crates/selixyyap-iced/src/settings/updates.rs	41	tr	Update available · {}
+crates/selixyyap-iced/src/settings/updates.rs	66	tr	UPDATES
+crates/selixyyap-iced/src/settings/updates.rs	71	tr	You installed SelixyYap with {}, so update it there.
+crates/selixyyap-iced/src/settings/updates.rs	77	tr	Checking for updates…
+crates/selixyyap-iced/src/settings/updates.rs	78	tr	You're up to date.
+crates/selixyyap-iced/src/settings/updates.rs	79	tr	SelixyYap {} is available.
+crates/selixyyap-iced/src/settings/updates.rs	81	tr	You skipped {}. We'll tell you about the next one.
+crates/selixyyap-iced/src/settings/updates.rs	85	tr	Couldn't check for updates: {}
+crates/selixyyap-iced/src/settings/updates.rs	88	tr	You're running a build from source, so there's nothing to update.
+crates/selixyyap-iced/src/settings/updates.rs	91	tr	Update checks are turned off.
+crates/selixyyap-iced/src/settings/updates.rs	126	tr	Cancel
+crates/selixyyap-iced/src/settings/updates.rs	136	tr	Couldn't update: {}
+crates/selixyyap-iced/src/settings/updates.rs	158	tr	WHAT'S NEW IN {}
+crates/selixyyap-iced/src/settings/updates.rs	184	tr	Update and restart
+crates/selixyyap-iced/src/settings/updates.rs	197	tr	View release
+crates/selixyyap-iced/src/settings/updates.rs	213	tr	Skip this version
+crates/selixyyap-iced/src/settings/updates.rs	223	tr	Check now
+crates/selixyyap-iced/src/settings/voice/camera.rs	28	tr	Camera
+crates/selixyyap-iced/src/settings/voice/camera.rs	34	tr	Stop video
+crates/selixyyap-iced/src/settings/voice/camera.rs	36	tr	Test Video
+crates/selixyyap-iced/src/settings/voice/camera.rs	45	tr	Camera
+crates/selixyyap-iced/src/settings/voice/camera.rs	59	tr	No camera found. Connect one, then refresh.
+crates/selixyyap-iced/src/settings/voice/camera.rs	65	tr	Refresh devices
+crates/selixyyap-iced/src/settings/voice/camera.rs	95	tr	Starting your camera...
+crates/selixyyap-iced/src/settings/voice/camera.rs	97	tr	Your camera is off.
+crates/selixyyap-iced/src/settings/voice/devices.rs	45	tr	Voice
+crates/selixyyap-iced/src/settings/voice/devices.rs	48	tr	Microphone
+crates/selixyyap-iced/src/settings/voice/devices.rs	50	tr	Microphone Volume
+crates/selixyyap-iced/src/settings/voice/devices.rs	57	tr	Speaker
+crates/selixyyap-iced/src/settings/voice/devices.rs	59	tr	Speaker Volume
+crates/selixyyap-iced/src/settings/voice/devices.rs	70	tr	No audio devices found. Connect one, then refresh.
+crates/selixyyap-iced/src/settings/voice/devices.rs	79	tr	Turn on your microphone when you join a call
+crates/selixyyap-iced/src/settings/voice/devices.rs	112	tr	SelixyYap can't read this microphone.
+crates/selixyyap-iced/src/settings/voice/devices.rs	113	tr	Check that it's connected, or choose another.
+crates/selixyyap-iced/src/settings/voice/devices.rs	116	tr	SelixyYap can't play your voice back.
+crates/selixyyap-iced/src/settings/voice/devices.rs	117	tr	Check your speakers, or choose others.
+crates/selixyyap-iced/src/settings/voice/devices.rs	120	tr	SelixyYap isn't detecting any input from your mic.
+crates/selixyyap-iced/src/settings/voice/devices.rs	121	tr	Please check that you've selected the right input device.
+crates/selixyyap-iced/src/settings/voice/devices.rs	123	tr	Playing back your beautiful voice
+crates/selixyyap-iced/src/settings/voice/devices.rs	139	tr	Stop Testing
+crates/selixyyap-iced/src/settings/voice/devices.rs	141	tr	Mic Test
+crates/selixyyap-iced/src/settings/voice/devices.rs	148	tr	Mic Test
+crates/selixyyap-iced/src/settings/voice/devices.rs	169	tr	You'll be muted and deafened in your call while you test.
+crates/selixyyap-iced/src/settings/voice/profile.rs	31	tr	Input Profile
+crates/selixyyap-iced/src/settings/voice/profile.rs	69	tr	Voice Isolation
+crates/selixyyap-iced/src/settings/voice/profile.rs	70	tr	Just your beautiful voice: let SelixyYap cut through the noise
+crates/selixyyap-iced/src/settings/voice/profile.rs	72	tr	Studio
+crates/selixyyap-iced/src/settings/voice/profile.rs	72	tr	Pure audio: open mic with no processing
+crates/selixyyap-iced/src/settings/voice/profile.rs	74	tr	Custom
+crates/selixyyap-iced/src/settings/voice/profile.rs	75	tr	Advanced mode: give me all the buttons and dials!
+crates/selixyyap-iced/src/settings/voice/profile.rs	88	tr	Push to Talk
+crates/selixyyap-iced/src/settings/voice/profile.rs	104	tr	Noise Suppression
+crates/selixyyap-iced/src/settings/voice/profile.rs	107	tr	DeepFilterNet
+crates/selixyyap-iced/src/settings/voice/profile.rs	107	tr	RNNoise
+crates/selixyyap-iced/src/settings/voice/profile.rs	107	tr	None
+crates/selixyyap-iced/src/settings/voice/profile.rs	124	tr	Noise Suppression Strength
+crates/selixyyap-iced/src/settings/voice/profile.rs	125	tr	Full
+crates/selixyyap-iced/src/settings/voice/profile.rs	125	tr	Medium
+crates/selixyyap-iced/src/settings/voice/profile.rs	125	tr	Light
+crates/selixyyap-iced/src/settings/voice/profile.rs	130	tr	Full takes out the most noise, but can cut off giggles and breathy laughs. Medium and Light leave a little of the room's sound in, which can sound more natural, and let a little more noise through.
+crates/selixyyap-iced/src/settings/voice/profile.rs	141	tr	Take out your room's echo in Discord calls
+crates/selixyyap-iced/src/settings/voice/profile.rs	145	tr	For a bare or echoey room that makes your voice sound far away. Uses a little more processing, and your voice goes out 10 ms later.
+crates/selixyyap-iced/src/settings/voice/profile.rs	158	tr	Hide Advanced Voice Settings
+crates/selixyyap-iced/src/settings/voice/profile.rs	160	tr	Show Advanced Voice Settings
+crates/selixyyap-iced/src/settings/voice/profile.rs	173	tr	Automatic Gain Control
+crates/selixyyap-iced/src/settings/voice/profile.rs	186	tr	Bypass System Audio Input Processing
+crates/selixyyap-iced/src/settings/voice/profile.rs	211	tr	Press the keys to hold while you talk, together. Escape stops without changing it.
+crates/selixyyap-iced/src/settings/voice/profile.rs	214	tr	Push to talk is on, but no keybind is set, so your microphone sends nothing.
+crates/selixyyap-iced/src/settings/voice/profile.rs	237	tr	Push to Talk Keybind
+crates/selixyyap-iced/src/settings/voice/profile.rs	242	tr	Push to Talk Release Delay
+crates/selixyyap-iced/src/settings/voice/profile.rs	244	tr	Push to Talk Release Delay
+crates/selixyyap-iced/src/settings/voice/profile.rs	292	tr	Sending
+crates/selixyyap-iced/src/settings/voice/profile.rs	294	tr	Not sending
+crates/selixyyap-iced/src/settings/voice/profile.rs	324	tr	Discord voice and its level aren't available on this system yet.
+crates/selixyyap-iced/src/settings/voice/profile.rs	340	tr	Input Sensitivity
+crates/selixyyap-iced/src/settings/voice/profile.rs	343	tr	Input Sensitivity
+crates/selixyyap-iced/src/settings/voice/soundboard.rs	33	tr	Soundboard
+crates/selixyyap-iced/src/settings/voice/soundboard.rs	35	tr	Soundboard Volume
+crates/selixyyap-iced/src/settings/voice/soundboard.rs	41	tr	Control how loud sounds are for you personally.
+crates/selixyyap-iced/src/settings/voice/soundboard.rs	56	tr	All Servers
+crates/selixyyap-iced/src/settings/voice/soundboard.rs	76	tr	Loading...
+crates/selixyyap-iced/src/settings/voice/soundboard.rs	102	tr	None
+crates/selixyyap-iced/src/settings/voice/soundboard.rs	112	tr	Choose an entrance sound
+crates/selixyyap-iced/src/settings/voice/soundboard.rs	130	tr	Choose a sound
+crates/selixyyap-iced/src/settings/voice/soundboard.rs	155	tr	Remove
+crates/selixyyap-iced/src/settings/voice/soundboard.rs	163	tr	Entrance Sounds
+crates/selixyyap-iced/src/settings/voice/soundboard.rs	175	tr	The sound used has been removed from the server it came from. Choose another sound.
+crates/selixyyap-iced/src/settings/voice/soundboard.rs	181	tr	Entrance sounds need Nitro. What you choose here is only a preview and isn't kept.
+crates/selixyyap-iced/src/settings/voice/soundboard.rs	185	tr	Get Nitro
+crates/selixyyap-iced/src/settings/voice/sounds.rs	26	later	Deafen
+crates/selixyyap-iced/src/settings/voice/sounds.rs	27	later	Undeafen
+crates/selixyyap-iced/src/settings/voice/sounds.rs	28	later	Mute
+crates/selixyyap-iced/src/settings/voice/sounds.rs	29	later	Unmute
+crates/selixyyap-iced/src/settings/voice/sounds.rs	30	later	User Join
+crates/selixyyap-iced/src/settings/voice/sounds.rs	31	later	User Leave
+crates/selixyyap-iced/src/settings/voice/sounds.rs	32	later	Stream Started
+crates/selixyyap-iced/src/settings/voice/sounds.rs	33	later	Stream Stopped
+crates/selixyyap-iced/src/settings/voice/sounds.rs	34	later	Viewer Join
+crates/selixyyap-iced/src/settings/voice/sounds.rs	35	later	Viewer Leave
+crates/selixyyap-iced/src/settings/voice/sounds.rs	59	tr	Sounds
+crates/selixyyap-iced/src/settings/voice/sounds.rs	77	tr	Preview Sound
+crates/selixyyap-iced/src/settings/voice/sounds.rs	91	trn	Hide {n} sound / Hide {n} sounds
+crates/selixyyap-iced/src/settings/voice/sounds.rs	93	trn	Show {n} more sound / Show {n} more sounds
+crates/selixyyap-iced/src/settings/voice/sounds.rs	102	tr	Enable/disable sounds for new messages and incoming calls.
+crates/selixyyap-iced/src/settings/voice/streaming.rs	20	tr	Streaming
+crates/selixyyap-iced/src/settings/voice/streaming.rs	22	tr	Show Stream Previews
+crates/selixyyap-iced/src/sidebar/channels.rs	34	tr	Contacts
+crates/selixyyap-iced/src/sidebar/channels.rs	41	tr	Requests
+crates/selixyyap-iced/src/sidebar/channels.rs	56	tr	Direct Messages
+crates/selixyyap-iced/src/sidebar/channels.rs	65	tr	New message
+crates/selixyyap-iced/src/sidebar/channels.rs	80	tr	Browse channels
+crates/selixyyap-iced/src/sidebar/channels.rs	89	tr	PINNED CHANNELS
+crates/selixyyap-iced/src/sidebar/channels.rs	279	tr	Create Channel
+crates/selixyyap-iced/src/sidebar/channels.rs	569	tr	Open chat
+crates/selixyyap-iced/src/sidebar/dms.rs	107	tr	Official Discord Message
+crates/selixyyap-iced/src/sidebar/dms.rs	192	tr	OFFICIAL
+crates/selixyyap-iced/src/sidebar/dms.rs	216	tr	Wave
+crates/selixyyap-iced/src/sidebar/rows.rs	373	tr	VOICE CHANNELS
+crates/selixyyap-iced/src/sidebar/rows.rs	374	tr	VOICE CHANNELS
+crates/selixyyap-iced/src/sidebar/rows.rs	379	tr	TEXT CHANNELS
+crates/selixyyap-iced/src/sidebar/rows.rs	380	tr	TEXT CHANNELS
+crates/selixyyap-iced/src/sidebar/rows.rs	425	tr	{} members
+crates/selixyyap-iced/src/sidebar/rows.rs	553	tr	No matching conversations.
+crates/selixyyap-iced/src/sidebar/rows.rs	555	tr	No direct messages yet. Existing DMs appear here after syncing.
+crates/selixyyap-iced/src/sidebar/rows.rs	557	tr	No channels in this server that you can see.
+crates/selixyyap-iced/src/sidebar/top.rs	39	tr	Find a conversation
+crates/selixyyap-iced/src/sidebar/top.rs	62	tr	Invite people
+crates/selixyyap-iced/src/sidebar/top.rs	159	tr	Boost Goal
+crates/selixyyap-iced/src/sidebar/top.rs	165	tr	{0}/{1} Boosts
+crates/selixyyap-iced/src/sidebar/top.rs	206	tr	Events
+crates/selixyyap-iced/src/sidebar/top.rs	207	tr	1 Event
+crates/selixyyap-iced/src/sidebar/top.rs	208	tr	{} Events
+crates/selixyyap-iced/src/sidebar/voice.rs	63	tr	and {} more
+crates/selixyyap-iced/src/sidebar/voice.rs	213	tr	Connected on another client
+crates/selixyyap-iced/src/signin.rs	128	tr	Login
+crates/selixyyap-iced/src/signin.rs	129	tr	Restore
+crates/selixyyap-iced/src/signin.rs	130	tr	Preview
+crates/selixyyap-iced/src/signin.rs	137	tr	Recover
+crates/selixyyap-iced/src/signin.rs	294	tr	Just looking?
+crates/selixyyap-iced/src/signin.rs	308	tr	Explore local preview
+crates/selixyyap-iced/src/signin.rs	373	tr	Sign in to SelixyYap
+crates/selixyyap-iced/src/signin.rs	374	tr	Link your Discord account with your phone.
+crates/selixyyap-iced/src/signin.rs	444	tr	Try again
+crates/selixyyap-iced/src/signin.rs	446	tr	Show the code
+crates/selixyyap-iced/src/signin.rs	459	tr	Use a token
+crates/selixyyap-iced/src/signin.rs	468	tr	TOKEN
+crates/selixyyap-iced/src/signin.rs	470	tr	Discord token
+crates/selixyyap-iced/src/signin.rs	475	tr	Link
+crates/selixyyap-iced/src/signin.rs	496	tr	Checking the token...
+crates/selixyyap-iced/src/signin.rs	501	tr	Solve the captcha in your browser
+crates/selixyyap-iced/src/signin.rs	515	tr	Open it again
+crates/selixyyap-iced/src/signin.rs	536	tr	Scanned
+crates/selixyyap-iced/src/signin.rs	541	tr	Getting a code...
+crates/selixyyap-iced/src/signin.rs	556	tr	Confirm on your phone
+crates/selixyyap-iced/src/signin.rs	558	tr	Linking {}. Tap Log in on your phone to finish.
+crates/selixyyap-iced/src/signin.rs	563	tr	Scan it with the Discord app
+crates/selixyyap-iced/src/signin.rs	599	tr	@you:matrix.org
+crates/selixyyap-iced/src/signin.rs	609	tr	Sign in to SelixyYap
+crates/selixyyap-iced/src/signin.rs	610	tr	Use your existing Matrix account.
+crates/selixyyap-iced/src/signin.rs	615	tr	HOMESERVER
+crates/selixyyap-iced/src/signin.rs	618	tr	MATRIX ID
+crates/selixyyap-iced/src/signin.rs	621	tr	PASSWORD
+crates/selixyyap-iced/src/signin.rs	627	tr	Connecting...
+crates/selixyyap-iced/src/signin.rs	629	tr	Sign in
+crates/selixyyap-iced/src/signin.rs	650	tr	Retry saved session
+crates/selixyyap-iced/src/signin.rs	681	tr	Recovery key
+crates/selixyyap-iced/src/signin.rs	705	tr	Verify this device to send messages
+crates/selixyyap-iced/src/signin.rs	718	tr	Recover
+crates/selixyyap-iced/src/signin.rs	724	tr	Check again
+crates/selixyyap-iced/src/spelling.rs	45	tr	No Suggestions
+crates/selixyyap-iced/src/spelling.rs	52	tr	Add to Dictionary
+crates/selixyyap-iced/src/spelling.rs	57	tr	Ignore
+crates/selixyyap-iced/src/status.rs	43	later	Never
+crates/selixyyap-iced/src/status.rs	44	later	30 min
+crates/selixyyap-iced/src/status.rs	45	later	1 hour
+crates/selixyyap-iced/src/status.rs	46	later	4 hours
+crates/selixyyap-iced/src/status.rs	47	later	Today
+crates/selixyyap-iced/src/status.rs	51	later	Online
+crates/selixyyap-iced/src/status.rs	52	later	Idle
+crates/selixyyap-iced/src/status.rs	55	later	Do Not Disturb
+crates/selixyyap-iced/src/status.rs	56	later	You won't get message notifications.
+crates/selixyyap-iced/src/status.rs	60	later	Invisible
+crates/selixyyap-iced/src/status.rs	61	later	You'll appear offline.
+crates/selixyyap-iced/src/status.rs	278	tr	Edit Profile
+crates/selixyyap-iced/src/status.rs	300	tr	Change custom status
+crates/selixyyap-iced/src/status.rs	302	tr	Set a custom status
+crates/selixyyap-iced/src/status.rs	310	tr	Copy User ID
+crates/selixyyap-iced/src/status.rs	316	tr	User Settings
+crates/selixyyap-iced/src/status.rs	497	tr	Playing
+crates/selixyyap-iced/src/status.rs	545	tr	Online
+crates/selixyyap-iced/src/status.rs	651	tr	Set a custom status
+crates/selixyyap-iced/src/status.rs	658	tr	What's happening?
+crates/selixyyap-iced/src/status.rs	665	tr	CLEAR AFTER
+crates/selixyyap-iced/src/status.rs	682	tr	Clear status
+crates/selixyyap-iced/src/status.rs	691	tr	Cancel
+crates/selixyyap-iced/src/status.rs	698	tr	Saving...
+crates/selixyyap-iced/src/status.rs	700	tr	Save
+crates/selixyyap-iced/src/status.rs	737	tr	less than a minute
+crates/selixyyap-iced/src/status.rs	738	tr	{} min
+crates/selixyyap-iced/src/status.rs	739	tr	{} hr
+crates/selixyyap-iced/src/status.rs	740	tr	{0} hr {1} min
+crates/selixyyap-iced/src/suggest.rs	548	tr	MEMBERS
+crates/selixyyap-iced/src/suggest.rs	549	tr	ROLES
+crates/selixyyap-iced/src/suggest.rs	550	tr	CHANNELS
+crates/selixyyap-iced/src/suggest.rs	567	tr	EMOJI MATCHING :{}
+crates/selixyyap-iced/src/suggest.rs	749	tr	Everyone in this channel
+crates/selixyyap-iced/src/suggest.rs	750	tr	Everyone online here
+crates/selixyyap-iced/src/switcher.rs	38	later	1 hour
+crates/selixyyap-iced/src/switcher.rs	39	later	4 hours
+crates/selixyyap-iced/src/switcher.rs	40	later	8 hours
+crates/selixyyap-iced/src/switcher.rs	41	later	1 day
+crates/selixyyap-iced/src/switcher.rs	42	later	3 days
+crates/selixyyap-iced/src/switcher.rs	43	later	1 week
+crates/selixyyap-iced/src/switcher.rs	44	later	2 weeks
+crates/selixyyap-iced/src/switcher.rs	254	tr	Direct message
+crates/selixyyap-iced/src/switcher.rs	258	tr	Channel
+crates/selixyyap-iced/src/switcher.rs	271	tr	Server
+crates/selixyyap-iced/src/switcher.rs	343	tr	Where would you like to go?
+crates/selixyyap-iced/src/switcher.rs	351	tr	PREVIOUS CHANNELS
+crates/selixyyap-iced/src/switcher.rs	364	tr	Nothing goes by that name.
+crates/selixyyap-iced/src/switcher.rs	379	tr	Start a search with @ for people, # for text channels, ! for voice channels or * for servers.
+crates/selixyyap-iced/src/switcher.rs	459	tr	New message
+crates/selixyyap-iced/src/switcher.rs	461	tr	Find a friend, or type a Matrix id
+crates/selixyyap-iced/src/switcher.rs	463	tr	Find a friend
+crates/selixyyap-iced/src/switcher.rs	477	tr	Starting the conversation...
+crates/selixyyap-iced/src/switcher.rs	484	tr	Type a name to find people you know on Discord.
+crates/selixyyap-iced/src/switcher.rs	488	tr	No one found. For Matrix, type a full id such as @name:example.org.
+crates/selixyyap-iced/src/switcher.rs	490	tr	No one found.
+crates/selixyyap-iced/src/switcher.rs	557	tr	Message
+crates/selixyyap-iced/src/switcher.rs	582	tr	Create a Poll
+crates/selixyyap-iced/src/switcher.rs	585	tr	QUESTION
+crates/selixyyap-iced/src/switcher.rs	596	tr	What question do you want to ask?
+crates/selixyyap-iced/src/switcher.rs	601	tr	ANSWERS
+crates/selixyyap-iced/src/switcher.rs	612	tr	Add another answer
+crates/selixyyap-iced/src/switcher.rs	625	tr	DURATION
+crates/selixyyap-iced/src/switcher.rs	654	tr	Allow Multiple Answers
+crates/selixyyap-iced/src/switcher.rs	680	tr	Cancel
+crates/selixyyap-iced/src/switcher.rs	687	tr	Posting...
+crates/selixyyap-iced/src/switcher.rs	689	tr	Post
+crates/selixyyap-iced/src/switcher.rs	733	tr	Type your answer
+crates/selixyyap-iced/src/switcher.rs	749	tr	Remove answer
+crates/selixyyap-iced/src/tag_card.rs	110	tr	Private Server
+crates/selixyyap-iced/src/tag_card.rs	111	tr	Unknown Server
+crates/selixyyap-iced/src/tag_card.rs	138	tr	Online
+crates/selixyyap-iced/src/tag_card.rs	139	tr	Online
+crates/selixyyap-iced/src/tag_card.rs	143	tr	Member
+crates/selixyyap-iced/src/tag_card.rs	144	tr	Members
+crates/selixyyap-iced/src/tag_card.rs	149	tr	Est. {}
+crates/selixyyap-iced/src/tag_card.rs	152	tr	The server has limited who can see this profile.
+crates/selixyyap-iced/src/tag_card.rs	153	tr	Unable to load server profile
+crates/selixyyap-iced/src/tag_card.rs	376	tr	Go to Server
+crates/selixyyap-iced/src/thread.rs	692	tr	Attach files
+crates/selixyyap-iced/src/thread.rs	813	tr	More
+crates/selixyyap-iced/src/thread.rs	818	tr	Open in full view
+crates/selixyyap-iced/src/thread.rs	823	tr	Close thread
+crates/selixyyap-iced/src/thread.rs	882	tr	This is the start of the {} thread.
+crates/selixyyap-iced/src/thread.rs	934	tr	Write a reply
+crates/selixyyap-iced/src/thread.rs	936	tr	Message {}
+crates/selixyyap-iced/src/thread.rs	944	tr	Sending...
+crates/selixyyap-iced/src/thread.rs	946	tr	Send
+crates/selixyyap-iced/src/thread.rs	972	tr	New Thread
+crates/selixyyap-iced/src/thread.rs	979	tr	Close
+crates/selixyyap-iced/src/thread.rs	991	tr	New Thread
+crates/selixyyap-iced/src/thread.rs	1006	tr	THREAD NAME (OPTIONAL)
+crates/selixyyap-iced/src/thread.rs	1008	tr	THREAD NAME
+crates/selixyyap-iced/src/thread.rs	1021	tr	Only people you invite and moderators can see
+crates/selixyyap-iced/src/thread.rs	1025	tr	Private Thread
+crates/selixyyap-iced/src/thread.rs	1039	tr	Enter a message to start the conversation!
+crates/selixyyap-iced/src/thread.rs	1044	tr	Creating...
+crates/selixyyap-iced/src/thread.rs	1046	tr	Create Thread
+crates/selixyyap-iced/src/thread.rs	1087	tr	Are you sure you want to go?
+crates/selixyyap-iced/src/thread.rs	1091	tr	Any changes you made will be lost if you exit now.
+crates/selixyyap-iced/src/thread.rs	1096	tr	Back to editing
+crates/selixyyap-iced/src/thread.rs	1097	tr	Exit
+crates/selixyyap-iced/src/timeline/view.rs	40	tr	{} new message
+crates/selixyyap-iced/src/timeline/view.rs	42	tr	{} new messages
+crates/selixyyap-iced/src/timeline/view.rs	49	tr	{0} since {1}
+crates/selixyyap-iced/src/timeline/view.rs	51	tr	{0} since {1} on {2}
+crates/selixyyap-iced/src/timeline/view.rs	328	tr	NEW
+crates/selixyyap-iced/src/timeline/view.rs	370	tr	{}: earlier history unavailable on this device
+crates/selixyyap-iced/src/timeline/view.rs	382	tr	This is the beginning of your messages with {}.
+crates/selixyyap-iced/src/timeline/view.rs	386	tr	This is the start of the {} thread.
+crates/selixyyap-iced/src/timeline/view.rs	388	tr	This is the start of #{}.
+crates/selixyyap-iced/src/timeline/view.rs	419	tr	Loading newer messages...
+crates/selixyyap-iced/src/timeline/view.rs	420	tr	Couldn't load newer messages. Retry
+crates/selixyyap-iced/src/timeline/view.rs	424	tr	Loading earlier messages...
+crates/selixyyap-iced/src/timeline/view.rs	425	tr	Couldn't load earlier messages. Retry
+crates/selixyyap-iced/src/timeline/view.rs	436	tr	Newer messages
+crates/selixyyap-iced/src/timeline/view.rs	442	tr	Earlier messages
+crates/selixyyap-iced/src/timeline/view.rs	496	tr	Welcome to
+crates/selixyyap-iced/src/timeline/view.rs	498	tr	This is the beginning of this server.
+crates/selixyyap-iced/src/timeline/view.rs	510	tr	Welcome to #{}!
+crates/selixyyap-iced/src/timeline/view.rs	514	tr	This is the start of the #{} channel.
+crates/selixyyap-iced/src/timeline/view.rs	732	tr	Loading conversation...
+crates/selixyyap-iced/src/timeline/view.rs	736	tr	Welcome to #{}
+crates/selixyyap-iced/src/timeline/view.rs	741	tr	History not available: only new messages will appear.
+crates/selixyyap-iced/src/timeline/view.rs	747	tr	This is the beginning of your messages with {}.
+crates/selixyyap-iced/src/timeline/view.rs	752	tr	This is the start of the {} thread. No messages here yet.
+crates/selixyyap-iced/src/timeline/view.rs	757	tr	This is the start of #{}. No messages here yet.
+crates/selixyyap-iced/src/timeline/view.rs	840	tr	Jump to present
+crates/selixyyap-iced/src/timeline/view.rs	851	tr	You're viewing older messages
+crates/selixyyap-iced/src/updates.rs	105	tr	SelixyYap {} is available
+crates/selixyyap-iced/src/updates.rs	106	tr	Click to see what's new.
+crates/selixyyap-iced/src/uploads.rs	91	tr	Following
+crates/selixyyap-iced/src/uploads.rs	136	tr	Attach files
+crates/selixyyap-iced/src/uploads.rs	511	tr	Stop covering {}
+crates/selixyyap-iced/src/uploads.rs	513	tr	Mark {} as a spoiler
+crates/selixyyap-iced/src/uploads.rs	525	tr	Remove {}
+crates/selixyyap-iced/src/uploads.rs	595	tr	Upload to 
+crates/selixyyap-iced/src/uploads.rs	612	tr	You can add comments before uploading.
+crates/selixyyap-iced/src/uploads.rs	635	tr	Got It
+crates/selixyyap-iced/src/window_bar.rs	391	tr	Direct Messages
+crates/selixyyap-iced/src/window_bar.rs	405	tr	Contacts
+crates/selixyyap-iced/src/window_bar.rs	424	tr	Back
+crates/selixyyap-iced/src/window_bar.rs	432	tr	Forward
+crates/selixyyap-iced/src/window_bar.rs	450	tr	Inbox
+crates/selixyyap-iced/src/window_bar.rs	458	tr	Help
+crates/selixyyap-iced/src/window_bar.rs	742	tr	Inbox
+crates/selixyyap-iced/src/window_bar.rs	744	tr	Unreads
+crates/selixyyap-iced/src/window_bar.rs	745	tr	Mentions
+crates/selixyyap-iced/src/window_bar.rs	754	tr	Unread messages from your unmuted channels show up here.
+crates/selixyyap-iced/src/window_bar.rs	755	tr	Nothing mentions you right now.

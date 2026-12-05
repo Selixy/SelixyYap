@@ -1,0 +1,34 @@
+pub mod auth_box {
+    pub const ARTWORK_FROM: u32 = 0x18004d;
+    pub const ARTWORK_MIDDLE: u32 = 0x2935b5;
+    pub const ARTWORK_TO: u32 = 0x009cff;
+    pub const ARTWORK_ANGLE: f32 = 115.0;
+    pub const CARD: u32 = 0x242429;
+    pub const TITLE: u32 = 0xfbfbfb;
+    pub const BODY: u32 = 0xefeff1;
+    pub const MUTED: u32 = 0x96979e;
+    pub const CRITICAL: u32 = 0xf87e7a;
+    pub const LINK: u32 = 0x798df9;
+    pub const FIELD: u32 = 0x000000;
+    pub const FIELD_ALPHA: f32 = 0.12;
+    pub const FIELD_BORDER: u32 = 0x97979f;
+    pub const FIELD_BORDER_ALPHA: f32 = 0.2;
+    pub const CARD_WIDTH: f32 = 784.0;
+    pub const CARD_PADDING: f32 = 32.0;
+    pub const COLUMN_GAP: f32 = 64.0;
+    pub const SIDE_COLUMN: f32 = 240.0;
+    pub const WORDMARK_INSET: f32 = 48.0;
+    pub const WORDMARK_HEIGHT: f32 = 24.0;
+    pub const BODY_LINE: f32 = 20.0;
+    pub const LOGIN_FIELD_HEIGHT: f32 = 44.0;
+    pub const SUBTITLE_GAP: f32 = 8.0;
+    pub const LINK_GAP: f32 = 4.0;
+    pub const NEED_ACCOUNT_GAP: f32 = 10.0;
+    pub const FIELD_HEIGHT: f32 = 40.0;
+    pub const FIELD_LABEL_GAP: f32 = 8.0;
+    pub const FIELD_GAP: f32 = 20.0;
+    pub const QR_BOX: f32 = 176.0;
+    pub const QR_INSET: f32 = 8.0;
+    pub const QR_LOGO: f32 = 50.0;
+    pub const QR_TEXT_GAP: f32 = 32.0;
+}

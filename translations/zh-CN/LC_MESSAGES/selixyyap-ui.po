@@ -1,0 +1,194 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: zh-CN\n"
+
+msgid "account.settings"
+msgstr "设置"
+
+msgid "bot_modal.submit"
+msgstr "提交"
+
+msgid "call.layout.live"
+msgstr "实时"
+
+msgid "call.layout.muted"
+msgstr "已静音"
+
+msgid "call.share.switch"
+msgstr "切换"
+
+msgid "common.advanced"
+msgstr "高级"
+
+msgid "common.block"
+msgstr "屏蔽"
+
+msgid "common.cancel"
+msgstr "取消"
+
+msgid "common.close"
+msgstr "关闭"
+
+msgid "common.copy"
+msgstr "复制(C)"
+
+msgid "common.dark"
+msgstr "深色调"
+
+msgid "common.default"
+msgstr "默认"
+
+msgid "common.delete"
+msgstr "删除(D)"
+
+msgid "common.edit"
+msgstr "修改(E)"
+
+msgid "common.emoji"
+msgstr "表情符号"
+
+msgid "common.light"
+msgstr "浅色调"
+
+msgid "common.link"
+msgstr "链接"
+
+msgid "common.medium"
+msgstr "中等"
+
+msgid "common.name"
+msgstr "名称"
+
+msgid "common.name_2"
+msgstr "名称"
+
+msgid "common.never"
+msgstr "一律不"
+
+msgid "common.new"
+msgstr "新"
+
+msgid "common.next"
+msgstr "下一步"
+
+msgid "common.none"
+msgstr "无"
+
+msgid "common.off"
+msgstr "已关闭"
+
+msgid "common.preview"
+msgstr "预览版"
+
+msgid "common.search"
+msgstr "搜索"
+
+msgid "common.send"
+msgstr "发送"
+
+msgid "common.show_more"
+msgstr "展开"
+
+msgid "common.turn_off_camera"
+msgstr "关闭摄像头"
+
+msgid "common.turn_on_camera"
+msgstr "开启摄像头"
+
+msgid "common.unknown"
+msgstr "未知"
+
+msgid "composer.cut"
+msgstr "剪切(T)"
+
+msgid "composer.more_options"
+msgstr "更多选项"
+
+msgid "composer.paste"
+msgstr "粘贴(P)"
+
+msgid "composer.select_all"
+msgstr "全选(A)"
+
+msgid "contacts.requests.new"
+msgstr "新"
+
+msgid "dialogs.go_back"
+msgstr "返回"
+
+msgid "edit.cancel"
+msgstr "取消"
+
+msgid "emoji.food_drink"
+msgstr "餐饮"
+
+msgid "found.jump"
+msgstr "略过"
+
+msgid "gradient.sepia"
+msgstr "棕褐色调"
+
+msgid "message.show_less"
+msgstr "收起"
+
+msgid "mfa.confirm"
+msgstr "确认"
+
+msgid "profile.body.more_actions"
+msgstr "更多操作"
+
+msgid "profile.full.application"
+msgstr "应用"
+
+msgid "profile.name_style.font"
+msgstr "字体"
+
+msgid "server_settings.expressions.upload"
+msgstr "上传"
+
+msgid "server_settings.people.more_options"
+msgstr "更多选项"
+
+msgid "settings.account"
+msgstr "Account"
+
+msgid "settings.default_keybinds.navigation"
+msgstr "导航"
+
+msgid "settings.editor.reset"
+msgstr "重置"
+
+msgid "settings.messages.zoom_level"
+msgstr "缩放级别"
+
+msgid "settings.messaging.no"
+msgstr "否"
+
+msgid "settings.messaging.yes"
+msgstr "是"
+
+msgid "settings.messengers.code"
+msgstr "代码"
+
+msgid "settings.system"
+msgstr "系统"
+
+msgid "status.today"
+msgstr "今天"
+
+msgid "uploads.got_it"
+msgstr "知道了"
+
+
+msgid "typing.one"
+msgstr "{}正在输入..."
+
+msgid "typing.two"
+msgstr "{0}和{1}正在输入..."
+
+msgid "typing.three"
+msgstr "{0}、{1}和{2}正在输入..."
+
+msgid "typing.several"
+msgstr "多人正在输入..."

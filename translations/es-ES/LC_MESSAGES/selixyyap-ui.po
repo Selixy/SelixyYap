@@ -1,0 +1,227 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: es-ES\n"
+
+msgid "account.settings"
+msgstr "Configuración"
+
+msgid "bot_modal.choose_files"
+msgstr "Elegir archivos"
+
+msgid "call.layout.live"
+msgstr "EN DIRECTO"
+
+msgid "call.layout.muted"
+msgstr "Silenciado"
+
+msgid "call.share.switch"
+msgstr "interruptor"
+
+msgid "common.advanced"
+msgstr "Avanzado"
+
+msgid "common.block"
+msgstr "Bloquear"
+
+msgid "common.cancel"
+msgstr "Cancelar"
+
+msgid "common.close"
+msgstr "Cerrar"
+
+msgid "common.copy"
+msgstr "Copiar"
+
+msgid "common.dark"
+msgstr "Oscuro"
+
+msgid "common.default"
+msgstr "Predeterminado"
+
+msgid "common.delete"
+msgstr "Suprimir"
+
+msgid "common.edit"
+msgstr "Edición"
+
+msgid "common.emoji"
+msgstr "Emoji"
+
+msgid "common.exit_full_screen"
+msgstr "salir de pantalla completa"
+
+msgid "common.light"
+msgstr "Claro"
+
+msgid "common.link"
+msgstr "enlace"
+
+msgid "common.medium"
+msgstr "Media"
+
+msgid "common.mute"
+msgstr "silenciar"
+
+msgid "common.name"
+msgstr "Nombre"
+
+msgid "common.name_2"
+msgstr "Nombre"
+
+msgid "common.never"
+msgstr "Nunca"
+
+msgid "common.new"
+msgstr "NUEVO"
+
+msgid "common.next"
+msgstr "Siguiente"
+
+msgid "common.none"
+msgstr "No hay"
+
+msgid "common.off"
+msgstr "Desactivado"
+
+msgid "common.open"
+msgstr "abrir"
+
+msgid "common.preview"
+msgstr "VERSIÓN PRELIMINAR"
+
+msgid "common.search"
+msgstr "buscar"
+
+msgid "common.send"
+msgstr "Enviar"
+
+msgid "common.show_more"
+msgstr "Mostrar más"
+
+msgid "common.turn_off_camera"
+msgstr "Desactivar cámara"
+
+msgid "common.turn_on_camera"
+msgstr "Activar cámara"
+
+msgid "common.unknown"
+msgstr "Desconocido"
+
+msgid "common.unmute"
+msgstr "activar sonido"
+
+msgid "composer.cut"
+msgstr "Cortar"
+
+msgid "composer.more_options"
+msgstr "más opciones"
+
+msgid "composer.paste"
+msgstr "Pegar"
+
+msgid "composer.select_all"
+msgstr "Seleccionar todo"
+
+msgid "contacts.requests.new"
+msgstr "NUEVO"
+
+msgid "dialogs.go_back"
+msgstr "Volver"
+
+msgid "edit.cancel"
+msgstr "Cancelar"
+
+msgid "emoji.food_drink"
+msgstr "Comida y bebida"
+
+msgid "found.jump"
+msgstr "saltar"
+
+msgid "gradient.sepia"
+msgstr "Sepia"
+
+msgid "message.attachments.download"
+msgstr "Descargar"
+
+msgid "message.show_less"
+msgstr "Mostrar menos"
+
+msgid "mfa.confirm"
+msgstr "Confirmar"
+
+msgid "person_menu.note"
+msgstr "nota"
+
+msgid "playback.pause"
+msgstr "pausar"
+
+msgid "playback.play"
+msgstr "reproducir"
+
+msgid "profile.body.more_actions"
+msgstr "Más acciones"
+
+msgid "profile.full.application"
+msgstr "aplicación"
+
+msgid "profile.name_style.font"
+msgstr "Fuente"
+
+msgid "server_settings.expressions.upload"
+msgstr "Subir"
+
+msgid "server_settings.people.more_options"
+msgstr "más opciones"
+
+msgid "settings.account"
+msgstr "Account"
+
+msgid "settings.camera.camera"
+msgstr "Cámara"
+
+msgid "settings.default_keybinds.navigation"
+msgstr "navegación"
+
+msgid "settings.devices.microphone"
+msgstr "Micrófono"
+
+msgid "settings.editor.reset"
+msgstr "Restablecer"
+
+msgid "settings.messages.zoom_level"
+msgstr "Nivel de zoom"
+
+msgid "settings.messaging.no"
+msgstr "No"
+
+msgid "settings.messaging.yes"
+msgstr "Sí"
+
+msgid "settings.messengers.code"
+msgstr "código"
+
+msgid "settings.notifications"
+msgstr "notificaciones"
+
+msgid "settings.system"
+msgstr "Sistema"
+
+msgid "status.today"
+msgstr "Hoy"
+
+msgid "uploads.got_it"
+msgstr "Entendido"
+
+
+msgid "typing.one"
+msgstr "{} está escribiendo..."
+
+msgid "typing.two"
+msgstr "{0} y {1} están escribiendo..."
+
+msgid "typing.three"
+msgstr "{0}, {1} y {2} están escribiendo..."
+
+msgid "typing.several"
+msgstr "Varias personas están escribiendo..."

@@ -1,0 +1,208 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+
+msgid "account.settings"
+msgstr "Cài đặt"
+
+msgid "call.layout.live"
+msgstr "TRỰC TIẾP"
+
+msgid "call.layout.muted"
+msgstr "Đã ẩn"
+
+msgid "common.advanced"
+msgstr "Nâng cao"
+
+msgid "common.block"
+msgstr "Chặn"
+
+msgid "common.cancel"
+msgstr "Huỷ"
+
+msgid "common.close"
+msgstr "Đóng"
+
+msgid "common.copy"
+msgstr "Sao chép"
+
+msgid "common.dark"
+msgstr "Tối"
+
+msgid "common.default"
+msgstr "Mặc định"
+
+msgid "common.delete"
+msgstr "Xoá"
+
+msgid "common.edit"
+msgstr "Chỉnh sửa"
+
+msgid "common.emoji"
+msgstr "Biểu tượng cảm xúc"
+
+msgid "common.exit_full_screen"
+msgstr "thoát khỏi chế độ toàn màn hình"
+
+msgid "common.light"
+msgstr "Sáng"
+
+msgid "common.link"
+msgstr "liên kết"
+
+msgid "common.medium"
+msgstr "Trung bình"
+
+msgid "common.mute"
+msgstr "tắt tiếng"
+
+msgid "common.name"
+msgstr "Tên"
+
+msgid "common.name_2"
+msgstr "Tên"
+
+msgid "common.never"
+msgstr "Không bao giờ"
+
+msgid "common.new"
+msgstr "MỚI"
+
+msgid "common.next"
+msgstr "Tiếp theo"
+
+msgid "common.none"
+msgstr "Không có"
+
+msgid "common.off"
+msgstr "Tắt"
+
+msgid "common.open"
+msgstr "mở"
+
+msgid "common.preview"
+msgstr "XEM TRƯỚC"
+
+msgid "common.search"
+msgstr "search"
+
+msgid "common.send"
+msgstr "Gửi"
+
+msgid "common.show_more"
+msgstr "Xem thêm"
+
+msgid "common.turn_off_camera"
+msgstr "Tắt máy ảnh"
+
+msgid "common.turn_on_camera"
+msgstr "Bật máy ảnh"
+
+msgid "common.unknown"
+msgstr "Không xác định"
+
+msgid "common.unmute"
+msgstr "bật tiếng"
+
+msgid "composer.cut"
+msgstr "Cắt"
+
+msgid "composer.more_options"
+msgstr "tùy chọn khác"
+
+msgid "composer.paste"
+msgstr "Dán"
+
+msgid "composer.select_all"
+msgstr "Chọn tất cả"
+
+msgid "contacts.requests.new"
+msgstr "MỚI"
+
+msgid "dialogs.go_back"
+msgstr "Quay lại"
+
+msgid "edit.cancel"
+msgstr "Huỷ"
+
+msgid "emoji.food_drink"
+msgstr "Thực phẩm và đồ uống"
+
+msgid "found.jump"
+msgstr "chuyển"
+
+msgid "gradient.sepia"
+msgstr "Màu nâu đỏ"
+
+msgid "message.attachments.download"
+msgstr "Tải xuống"
+
+msgid "message.show_less"
+msgstr "Ẩn bớt"
+
+msgid "mfa.confirm"
+msgstr "Xác nhận"
+
+msgid "person_menu.note"
+msgstr "ghi chú"
+
+msgid "playback.pause"
+msgstr "tạm dừng"
+
+msgid "playback.play"
+msgstr "phát"
+
+msgid "profile.body.more_actions"
+msgstr "Thao tác khác"
+
+msgid "profile.full.application"
+msgstr "ứng dụng"
+
+msgid "profile.name_style.font"
+msgstr "Phông chữ"
+
+msgid "server_settings.expressions.upload"
+msgstr "Tải lên"
+
+msgid "server_settings.people.more_options"
+msgstr "tùy chọn khác"
+
+msgid "settings.account"
+msgstr "Account"
+
+msgid "settings.camera.camera"
+msgstr "Camera"
+
+msgid "settings.default_keybinds.navigation"
+msgstr "điều hướng"
+
+msgid "settings.devices.microphone"
+msgstr "Micrô"
+
+msgid "settings.editor.reset"
+msgstr "Đặt lại"
+
+msgid "settings.messages.zoom_level"
+msgstr "Mức thu phóng"
+
+msgid "settings.messaging.no"
+msgstr "Không"
+
+msgid "settings.messaging.yes"
+msgstr "Có"
+
+msgid "settings.messengers.code"
+msgstr "mã"
+
+msgid "settings.notifications"
+msgstr "thông báo"
+
+msgid "settings.system"
+msgstr "Hệ thống"
+
+msgid "status.today"
+msgstr "Hôm nay"
+
+msgid "uploads.got_it"
+msgstr "Tôi hiểu"

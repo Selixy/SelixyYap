@@ -1,0 +1,205 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ro\n"
+
+msgid "account.settings"
+msgstr "Setări"
+
+msgid "bot_modal.choose_files"
+msgstr "Alege fișierele"
+
+msgid "call.layout.live"
+msgstr "LIVE"
+
+msgid "call.layout.muted"
+msgstr "Cu sunetul dezactivat"
+
+msgid "call.share.switch"
+msgstr "comutator"
+
+msgid "common.advanced"
+msgstr "Avansate"
+
+msgid "common.block"
+msgstr "Blochează"
+
+msgid "common.cancel"
+msgstr "Anulează"
+
+msgid "common.close"
+msgstr "Închide"
+
+msgid "common.copy"
+msgstr "Copiază"
+
+msgid "common.dark"
+msgstr "Întunecat"
+
+msgid "common.default"
+msgstr "Prestabilit"
+
+msgid "common.delete"
+msgstr "Șterge"
+
+msgid "common.edit"
+msgstr "Editează"
+
+msgid "common.emoji"
+msgstr "Emoji"
+
+msgid "common.exit_full_screen"
+msgstr "ieșiți din ecranul complet"
+
+msgid "common.light"
+msgstr "Luminos"
+
+msgid "common.link"
+msgstr "link"
+
+msgid "common.medium"
+msgstr "Mediu"
+
+msgid "common.mute"
+msgstr "dezactivați sunetul"
+
+msgid "common.name"
+msgstr "Nume"
+
+msgid "common.name_2"
+msgstr "Nume"
+
+msgid "common.never"
+msgstr "Niciodată"
+
+msgid "common.new"
+msgstr "NOU"
+
+msgid "common.next"
+msgstr "Înainte"
+
+msgid "common.none"
+msgstr "Niciuna"
+
+msgid "common.off"
+msgstr "Dezactivat"
+
+msgid "common.open"
+msgstr "deschide"
+
+msgid "common.preview"
+msgstr "PREVIZUALIZEAZĂ"
+
+msgid "common.search"
+msgstr "căutați"
+
+msgid "common.send"
+msgstr "Trimite"
+
+msgid "common.show_more"
+msgstr "Afișează mai multe"
+
+msgid "common.turn_off_camera"
+msgstr "Dezactivează camera foto"
+
+msgid "common.turn_on_camera"
+msgstr "Activează camera foto"
+
+msgid "common.unknown"
+msgstr "Necunoscut"
+
+msgid "common.unmute"
+msgstr "activați sunetul"
+
+msgid "composer.cut"
+msgstr "Taie"
+
+msgid "composer.more_options"
+msgstr "mai multe opțiuni"
+
+msgid "composer.paste"
+msgstr "Inserează"
+
+msgid "composer.select_all"
+msgstr "Selectează tot"
+
+msgid "contacts.requests.new"
+msgstr "NOU"
+
+msgid "dialogs.go_back"
+msgstr "Înapoi"
+
+msgid "edit.cancel"
+msgstr "Anulează"
+
+msgid "emoji.food_drink"
+msgstr "Mâncare și băutură"
+
+msgid "found.jump"
+msgstr "accesează"
+
+msgid "gradient.sepia"
+msgstr "Sepia"
+
+msgid "message.attachments.download"
+msgstr "Descarcă"
+
+msgid "message.show_less"
+msgstr "Afișează mai puține"
+
+msgid "mfa.confirm"
+msgstr "Confirmați"
+
+msgid "person_menu.note"
+msgstr "notă"
+
+msgid "playback.pause"
+msgstr "întrerupe"
+
+msgid "playback.play"
+msgstr "redați"
+
+msgid "profile.body.more_actions"
+msgstr "Mai multe acțiuni"
+
+msgid "profile.full.application"
+msgstr "aplicație"
+
+msgid "profile.name_style.font"
+msgstr "Font"
+
+msgid "server_settings.expressions.upload"
+msgstr "Încărcați"
+
+msgid "server_settings.people.more_options"
+msgstr "mai multe opțiuni"
+
+msgid "settings.account"
+msgstr "Account"
+
+msgid "settings.default_keybinds.navigation"
+msgstr "navigare"
+
+msgid "settings.editor.reset"
+msgstr "Resetează"
+
+msgid "settings.messages.zoom_level"
+msgstr "Nivel de zoom"
+
+msgid "settings.messaging.no"
+msgstr "Nu"
+
+msgid "settings.messaging.yes"
+msgstr "Da"
+
+msgid "settings.messengers.code"
+msgstr "cod"
+
+msgid "settings.system"
+msgstr "Sistem"
+
+msgid "status.today"
+msgstr "Astăzi"
+
+msgid "uploads.got_it"
+msgstr "Am înțeles"

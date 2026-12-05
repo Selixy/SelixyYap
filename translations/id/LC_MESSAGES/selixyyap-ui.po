@@ -1,0 +1,208 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: id\n"
+
+msgid "account.settings"
+msgstr "Setelan"
+
+msgid "call.layout.live"
+msgstr "LIVE"
+
+msgid "call.layout.muted"
+msgstr "Dinonaktifkan"
+
+msgid "call.share.switch"
+msgstr "saklar"
+
+msgid "common.advanced"
+msgstr "Lanjutan"
+
+msgid "common.block"
+msgstr "Blokir"
+
+msgid "common.cancel"
+msgstr "Batal"
+
+msgid "common.close"
+msgstr "Tutup"
+
+msgid "common.copy"
+msgstr "Salin"
+
+msgid "common.dark"
+msgstr "Gelap"
+
+msgid "common.default"
+msgstr "Default"
+
+msgid "common.delete"
+msgstr "Hapus"
+
+msgid "common.edit"
+msgstr "Edit"
+
+msgid "common.emoji"
+msgstr "Emoji"
+
+msgid "common.exit_full_screen"
+msgstr "keluar dari tampilan layar penuh"
+
+msgid "common.light"
+msgstr "Terang"
+
+msgid "common.link"
+msgstr "link"
+
+msgid "common.medium"
+msgstr "Sedang"
+
+msgid "common.mute"
+msgstr "bisukan"
+
+msgid "common.name"
+msgstr "Nama"
+
+msgid "common.name_2"
+msgstr "Nama"
+
+msgid "common.never"
+msgstr "Jangan pernah"
+
+msgid "common.new"
+msgstr "BARU"
+
+msgid "common.next"
+msgstr "Berikutnya"
+
+msgid "common.none"
+msgstr "Tidak ada"
+
+msgid "common.off"
+msgstr "Nonaktif"
+
+msgid "common.open"
+msgstr "buka"
+
+msgid "common.preview"
+msgstr "PRATINJAU"
+
+msgid "common.search"
+msgstr "search"
+
+msgid "common.send"
+msgstr "Kirim"
+
+msgid "common.show_more"
+msgstr "Tampilkan Lebih Banyak"
+
+msgid "common.turn_off_camera"
+msgstr "Nonaktifkan kamera"
+
+msgid "common.turn_on_camera"
+msgstr "Aktifkan kamera"
+
+msgid "common.unknown"
+msgstr "Tidak dikenal"
+
+msgid "common.unmute"
+msgstr "suarakan"
+
+msgid "composer.cut"
+msgstr "Potong"
+
+msgid "composer.more_options"
+msgstr "opsi lainnya"
+
+msgid "composer.paste"
+msgstr "Tempel"
+
+msgid "composer.select_all"
+msgstr "Pilih semua"
+
+msgid "contacts.requests.new"
+msgstr "BARU"
+
+msgid "dialogs.go_back"
+msgstr "Kembali"
+
+msgid "edit.cancel"
+msgstr "Batal"
+
+msgid "emoji.food_drink"
+msgstr "Makanan  Minuman"
+
+msgid "found.jump"
+msgstr "lompati"
+
+msgid "gradient.sepia"
+msgstr "Sepia"
+
+msgid "message.attachments.download"
+msgstr "Download"
+
+msgid "message.show_less"
+msgstr "Tampilkan Lebih Sedikit"
+
+msgid "mfa.confirm"
+msgstr "Konfirmasi"
+
+msgid "person_menu.note"
+msgstr "note"
+
+msgid "playback.pause"
+msgstr "jeda"
+
+msgid "profile.body.more_actions"
+msgstr "Tindakan lainnya"
+
+msgid "profile.full.application"
+msgstr "aplikasi"
+
+msgid "profile.name_style.font"
+msgstr "Font"
+
+msgid "server_settings.expressions.upload"
+msgstr "Upload"
+
+msgid "server_settings.people.more_options"
+msgstr "opsi lainnya"
+
+msgid "settings.account"
+msgstr "Account"
+
+msgid "settings.camera.camera"
+msgstr "Kamera"
+
+msgid "settings.default_keybinds.navigation"
+msgstr "navigasi"
+
+msgid "settings.devices.microphone"
+msgstr "Mikrofon"
+
+msgid "settings.editor.reset"
+msgstr "Reset"
+
+msgid "settings.messages.zoom_level"
+msgstr "Tingkat zoom"
+
+msgid "settings.messaging.no"
+msgstr "Tidak"
+
+msgid "settings.messaging.yes"
+msgstr "Ya"
+
+msgid "settings.messengers.code"
+msgstr "kode"
+
+msgid "settings.notifications"
+msgstr "notifikasi"
+
+msgid "settings.system"
+msgstr "Sistem"
+
+msgid "status.today"
+msgstr "Hari ini"
+
+msgid "uploads.got_it"
+msgstr "Mengerti"

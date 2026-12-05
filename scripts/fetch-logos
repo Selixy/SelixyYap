@@ -1,0 +1,57 @@
+#!/usr/bin/env python3
+"""Fetches the messengers' logos from Simple Icons into SelixyYap's logos folder.
+
+  scripts/fetch-logos [FOLDER]
+
+FOLDER defaults to `<data dir>/logos` as Linux has it (`$XDG_DATA_HOME/selixyyap`,
+else `~/.local/share/selixyyap`); pass the folder of `--data-dir` or of another
+platform's data directory. It writes `<network>.svg` for discord, whatsapp,
+messenger, instagram and linkedin, each in its brand colour. SelixyYap reads them
+at run time and draws a plain stand-in for one that is missing. The logos are
+not in the repository: they are their owners' trademarks (see docs/bridges.md).
+Simple Icons' version is pinned to the last one that still has LinkedIn.
+"""
+import json
+import os
+import re
+import sys
+import urllib.request
+from pathlib import Path
+
+VERSION = "13.21.0"
+BASE = f"https://cdn.jsdelivr.net/npm/simple-icons@{VERSION}"
+NETWORKS = {
+    "discord": "Discord",
+    "whatsapp": "WhatsApp",
+    "messenger": "Messenger",
+    "instagram": "Instagram",
+    "linkedin": "LinkedIn",
+}
+
+
+def fetch(url):
+    with urllib.request.urlopen(url, timeout=30) as reply:
+        return reply.read().decode()
+
+
+def default_folder():
+    data = os.environ.get("XDG_DATA_HOME") or str(Path.home() / ".local" / "share")
+    return Path(data) / "selixyyap" / "logos"
+
+
+def coloured(svg, hex_colour):
+    return re.sub(r"<svg ", f'<svg fill="#{hex_colour}" ', svg, count=1)
+
+
+def main():
+    folder = Path(sys.argv[1]) if len(sys.argv) > 1 else default_folder()
+    folder.mkdir(parents=True, exist_ok=True)
+    colours = {icon["title"]: icon["hex"] for icon in json.loads(fetch(f"{BASE}/_data/simple-icons.json"))["icons"]}
+    for slug, title in NETWORKS.items():
+        svg = coloured(fetch(f"{BASE}/icons/{slug}.svg"), colours[title])
+        (folder / f"{slug}.svg").write_text(svg)
+        print(f"{folder / slug}.svg  #{colours[title]}")
+
+
+if __name__ == "__main__":
+    main()

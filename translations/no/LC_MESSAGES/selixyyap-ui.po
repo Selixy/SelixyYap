@@ -1,0 +1,230 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: no\n"
+
+msgid "account.settings"
+msgstr "Innstillinger"
+
+msgid "bot_modal.choose_files"
+msgstr "Velg filer"
+
+msgid "bot_modal.submit"
+msgstr "Send inn"
+
+msgid "call.layout.live"
+msgstr "DIREKTE"
+
+msgid "call.layout.muted"
+msgstr "Kuttet lyd"
+
+msgid "call.share.switch"
+msgstr "bryter"
+
+msgid "common.advanced"
+msgstr "Avanserte"
+
+msgid "common.block"
+msgstr "Blokkér"
+
+msgid "common.cancel"
+msgstr "Avbryt"
+
+msgid "common.close"
+msgstr "Lukk"
+
+msgid "common.copy"
+msgstr "Kopier"
+
+msgid "common.dark"
+msgstr "Mørk"
+
+msgid "common.default"
+msgstr "Standard"
+
+msgid "common.delete"
+msgstr "Slett"
+
+msgid "common.edit"
+msgstr "Rediger"
+
+msgid "common.emoji"
+msgstr "Emoji"
+
+msgid "common.exit_full_screen"
+msgstr "avslutt fullskjerm"
+
+msgid "common.light"
+msgstr "Lys"
+
+msgid "common.link"
+msgstr "link"
+
+msgid "common.medium"
+msgstr "Medium"
+
+msgid "common.mute"
+msgstr "kutt lyd"
+
+msgid "common.name"
+msgstr "Navn"
+
+msgid "common.name_2"
+msgstr "Navn"
+
+msgid "common.never"
+msgstr "Aldri"
+
+msgid "common.new"
+msgstr "NYHET"
+
+msgid "common.next"
+msgstr "Neste"
+
+msgid "common.none"
+msgstr "Ingen"
+
+msgid "common.off"
+msgstr "Av"
+
+msgid "common.open"
+msgstr "åpne"
+
+msgid "common.preview"
+msgstr "FORHÅNDSVISNING"
+
+msgid "common.search"
+msgstr "søk"
+
+msgid "common.send"
+msgstr "Send"
+
+msgid "common.show_more"
+msgstr "Vis mer"
+
+msgid "common.turn_off_camera"
+msgstr "Slå av kameraet"
+
+msgid "common.turn_on_camera"
+msgstr "Slå på kameraet"
+
+msgid "common.unknown"
+msgstr "Ukjent"
+
+msgid "common.unmute"
+msgstr "slå på lyden"
+
+msgid "composer.cut"
+msgstr "Klipp ut"
+
+msgid "composer.more_options"
+msgstr "flere alternativer"
+
+msgid "composer.paste"
+msgstr "Lim inn"
+
+msgid "composer.select_all"
+msgstr "Marker alt"
+
+msgid "contacts.requests.new"
+msgstr "NYHET"
+
+msgid "dialogs.go_back"
+msgstr "Gå tilbake"
+
+msgid "edit.cancel"
+msgstr "Avbryt"
+
+msgid "emoji.food_drink"
+msgstr "Mat og drikke"
+
+msgid "found.jump"
+msgstr "hopp"
+
+msgid "gradient.sepia"
+msgstr "Sepia"
+
+msgid "message.attachments.download"
+msgstr "Last ned"
+
+msgid "message.show_less"
+msgstr "Vis mindre"
+
+msgid "mfa.confirm"
+msgstr "Bekreft"
+
+msgid "person_menu.note"
+msgstr "note"
+
+msgid "playback.pause"
+msgstr "stans midlertidig"
+
+msgid "playback.play"
+msgstr "spill av"
+
+msgid "profile.body.more_actions"
+msgstr "Flere handlinger"
+
+msgid "profile.full.application"
+msgstr "program"
+
+msgid "profile.name_style.font"
+msgstr "Skrift"
+
+msgid "server_settings.expressions.upload"
+msgstr "Last opp"
+
+msgid "server_settings.people.more_options"
+msgstr "flere alternativer"
+
+msgid "settings.account"
+msgstr "Account"
+
+msgid "settings.camera.camera"
+msgstr "Kamera"
+
+msgid "settings.default_keybinds.navigation"
+msgstr "navigasjon"
+
+msgid "settings.devices.microphone"
+msgstr "Mikrofon"
+
+msgid "settings.editor.reset"
+msgstr "Tilbakestill"
+
+msgid "settings.messages.zoom_level"
+msgstr "Zoomnivå"
+
+msgid "settings.messaging.no"
+msgstr "Nei"
+
+msgid "settings.messaging.yes"
+msgstr "Ja"
+
+msgid "settings.messengers.code"
+msgstr "kode"
+
+msgid "settings.notifications"
+msgstr "varsler"
+
+msgid "settings.system"
+msgstr "System"
+
+msgid "status.today"
+msgstr "I dag"
+
+msgid "uploads.got_it"
+msgstr "Skjønner"
+
+
+msgid "typing.one"
+msgstr "{} skriver..."
+
+msgid "typing.two"
+msgstr "{0} og {1} skriver..."
+
+msgid "typing.three"
+msgstr "{0}, {1} og {2} skriver..."
+
+msgid "typing.several"
+msgstr "Flere personer skriver..."
