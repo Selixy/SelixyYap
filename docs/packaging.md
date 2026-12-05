@@ -45,6 +45,12 @@ The runtime is static: it mounts the image with FUSE 3's `fusermount3` and
 needs no libfuse, and `--appimage-extract-and-run` runs it without FUSE at all.
 The flake sees only the files Git tracks, so add a new file under `nix/` or
 `packaging/` before building.
+The Nix build's source (`nix/package.nix`) lists the folders it copies; the
+workspace's members outside `crates/`, such as `testing/hosts` and the two files
+its binaries name, are in that list because Cargo reads every member's manifest.
+`Cargo.lock` must hold every package the workspace's features and dev-dependencies
+resolve to (GPUI's `backtrace`, `git2` for the tests' `test-support`), or the
+offline vendor set can't resolve them: commit the lock after a local build changes it.
 
 Screen sharing hasn't been tried from the AppImage.
 
@@ -284,6 +290,27 @@ mark its row in Settings' page with `self.fresh("<key>")`; a test
 (`every_tagged_setting_has_its_tag`) fails if a listed setting has no tag on
 a page. Remove an entry once its release is old.
 
+## Release workflow
+
+A push to the `release` branch runs `.github/workflows/release.yml`, which
+builds at the version in `Cargo.toml` (it doesn't run `scripts/set-version`)
+and publishes the release `v<version>` as the latest one, titled `SelixyYap
+Bêta <major.minor>`, with short notes in French and English: the AppImage, its
+`.zsync` file, the Windows installer and ZIP, the source snapshot,
+`SHA256SUMS.txt` and its signature by the stable key. The first job fails when
+the tag or release already exists, before anything builds, so raise the
+version first. Linux builds as Nightly's does. GPUI compiles its HLSL shaders
+with `fxc.exe` only on a Windows host, so Windows builds on `windows-latest`:
+`scripts/build-windows` in Git Bash, with the toolchain of
+`rust-toolchain.toml`, the runner's LLVM, NASM, the flake's libwebrtc and the
+pinned Inno Setup, whose `ISCC.exe` (`INNO_SETUP_COMPILER`) makes the
+installer natively. `CARGO_HOME` stays out of the home folder, which the
+executable mustn't name. Both jobs zip the same source snapshot: Git keeps LF
+endings and the zip takes each file's mode from Git. The last job signs the
+sums with the `SELIXYYAP_STABLE_KEY` secret, the stable key without password,
+and fails if the repository has none. Run by hand (Run workflow), the workflow
+builds both and publishes nothing.
+
 ## Signing releases
 
 Every release publishes `SHA256SUMS.txt.minisig`, a
@@ -294,7 +321,8 @@ kinds of key sign, and the app takes each only for its own releases:
 
 - **Stable**, `stable.pub`, for every version that isn't a nightly. Its secret
   key is in `~/.minisign/selixyyap-stable.key` on the maintainer's machine,
-  behind a password, and never on GitHub. `stable-backup.pub` is a second key,
+  behind a password, and, without one, in the repository's
+  `SELIXYYAP_STABLE_KEY` secret for the Release workflow. `stable-backup.pub` is a second key,
   kept offline apart from the first, for when that one is lost or has to be
   retired: without it, installs would have to be updated by hand.
 - **Nightly**, `nightly.pub`, for nightlies only. Its secret key, without a
@@ -306,7 +334,7 @@ The trusted comment, which the signature covers, is `selixyyap TAG
 SHA256SUMS.txt`, and the app requires the tag of the release it is
 installing, so one release's signed sums can't stand in for another's.
 
-The Nightly workflow signs its own sums. A stable release is signed on the
+The Nightly and Release workflows sign their own sums. A stable release built elsewhere is signed on the
 maintainer's machine once its sums are final, with `scripts/sign-release DIR
 TAG`, which asks for the key's password and checks the signature against the
 keys in `packaging/keys`. Built elsewhere, say by a workflow that leaves a

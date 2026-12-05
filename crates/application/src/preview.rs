@@ -1,4 +1,10 @@
-use super::*;
+use selixyyap_i18n::i18n::tr;
+use selixyyap_model::chat::{Reaction, Reply};
+
+use super::{
+    preview_scene::{YOU, in_voice, name_color, presence, scene, shown_name},
+    *,
+};
 
 impl Application {
     pub(super) fn start_preview(&mut self) -> Vec<Effect> {
@@ -9,7 +15,7 @@ impl Application {
         self.state.servers = [
             ChatServer {
                 id: "friends".into(),
-                name: "Friends".into(),
+                name: tr("preview.server.friends").into(),
                 channels: vec![
                     "general".into(),
                     "games".into(),
@@ -28,7 +34,7 @@ impl Application {
             },
             ChatServer {
                 id: "coop".into(),
-                name: "Co-op crew".into(),
+                name: tr("preview.server.coop").into(),
                 channels: vec![
                     "announcements".into(),
                     "looking-for-group".into(),
@@ -50,101 +56,57 @@ impl Application {
         .collect();
         self.state.navigation = Navigation::Server("friends".into());
         self.state.rooms = [
-            preview_room("general", "general", false, 4),
-            preview_room("games", "games", false, 4),
-            preview_room("weekend", "weekend plans", false, 4),
-            preview_room("announcements", "announcements", false, 3),
-            preview_room("looking-for-group", "looking-for-group", false, 3),
+            preview_room("general", tr("preview.channel.general"), false, 4),
+            ChatRoom {
+                unread: 2,
+                ..preview_room("games", tr("preview.channel.games"), false, 4)
+            },
+            ChatRoom {
+                unread: 1,
+                mentions: 1,
+                ..preview_room("weekend", tr("preview.channel.weekend"), false, 4)
+            },
+            preview_room(
+                "announcements",
+                tr("preview.channel.announcements"),
+                false,
+                3,
+            ),
+            preview_room(
+                "looking-for-group",
+                tr("preview.channel.looking_for_group"),
+                false,
+                3,
+            ),
             ChatRoom {
                 thread_owner: None,
                 voice: true,
-                ..preview_room("lounge", "Lounge", false, 4)
+                people: in_voice(&["Sam", "Riley"]),
+                ..preview_room("lounge", tr("preview.channel.lounge"), false, 4)
             },
             ChatRoom {
                 thread_owner: None,
                 voice: true,
-                ..preview_room("party-voice", "Party", false, 3)
+                ..preview_room("party-voice", tr("preview.channel.party"), false, 3)
             },
-            preview_room("sam", "Sam", true, 2),
-            preview_room("riley", "Riley", true, 2),
-            preview_room("party", "Friday crew", true, 3),
+            ChatRoom {
+                presence: Some(presence("Sam")),
+                ..preview_room("sam", "Sam", true, 2)
+            },
+            ChatRoom {
+                presence: Some(presence("Riley")),
+                unread: 1,
+                ..preview_room("riley", "Riley", true, 2)
+            },
+            preview_room("party", tr("preview.group.friday"), true, 3),
         ]
         .into_iter()
         .map(Arc::new)
         .collect();
         self.state.list_changes = self.state.list_changes.wrapping_add(1);
-        for (room, lines) in [
-            (
-                "announcements",
-                vec![(
-                    "Riley",
-                    "Welcome to Co-op crew. This server has its own channels.",
-                )],
-            ),
-            (
-                "looking-for-group",
-                vec![("Sam", "Looking for one more for co-op tonight.")],
-            ),
-            (
-                "general",
-                vec![
-                    ("Sam", "Anyone around tonight?"),
-                    (
-                        "Sam",
-                        "Thinking **co-op** after nine, if people are up for it.",
-                    ),
-                    ("Riley", "Yep. I should be free after dinner."),
-                    ("You", "Nice, let's get a game going."),
-                    (
-                        "Sam",
-                        "This is the local preview. Pick a conversation on the left, or send a message below to try it out.",
-                    ),
-                ],
-            ),
-            (
-                "games",
-                vec![
-                    ("Riley", "What are we playing next?"),
-                    ("Sam", "Something co-op. I'm open to suggestions."),
-                ],
-            ),
-            (
-                "sam",
-                vec![(
-                    "Sam",
-                    "Hey! This is a sample DM. Your preview messages stay on this computer.",
-                )],
-            ),
-            (
-                "party",
-                vec![
-                    ("Riley", "Who's joining on Friday?"),
-                    ("Sam", "Count me in."),
-                ],
-            ),
-        ] {
-            self.samples.insert(
-                room.into(),
-                lines
-                    .into_iter()
-                    .enumerate()
-                    .map(|(i, (author, body))| {
-                        Arc::new(ChatMessage {
-                            id: format!("{room}-{i}"),
-                            item: format!("{room}-{i}"),
-                            author: author.into(),
-                            sender: author.into(),
-                            formatted: has_markdown(body),
-                            body: body.into(),
-                            time: format!("19:{:02}", 20 + i),
-                            own: author == "You",
-                            can_edit: author == "You",
-                            can_delete: author == "You",
-                            ..sample_actions()
-                        })
-                    })
-                    .collect(),
-            );
+        for (room, lines) in scene() {
+            let messages = sample_messages(room, &lines);
+            self.samples.insert(room.into(), messages);
         }
         self.select("general".into())
     }
@@ -175,6 +137,54 @@ impl Application {
             ..Default::default()
         }
     }
+}
+
+fn sample_messages(room: &str, lines: &[preview_scene::Line]) -> Vec<Arc<ChatMessage>> {
+    lines
+        .iter()
+        .enumerate()
+        .map(|(i, line)| {
+            let own = line.author == YOU;
+            let reply = line.reply.map(|at| Reply {
+                author: shown_name(lines[at].author).into(),
+                avatar: None,
+                body: lines[at].body.into(),
+                item: Some(format!("{room}-{at}")),
+                color: name_color(lines[at].author),
+                tag: None,
+            });
+            Arc::new(ChatMessage {
+                id: format!("{room}-{i}"),
+                item: format!("{room}-{i}"),
+                author: shown_name(line.author).into(),
+                sender: shown_name(line.author).into(),
+                color: name_color(line.author),
+                attachments: line
+                    .picture
+                    .then(preview_picture::landscape)
+                    .into_iter()
+                    .collect(),
+                formatted: has_markdown(line.body),
+                body: line.body.into(),
+                time: format!("19:{:02}", 20 + i),
+                own,
+                can_edit: own,
+                can_delete: own,
+                reply,
+                reactions: line
+                    .reactions
+                    .iter()
+                    .map(|&(key, count, mine)| Reaction {
+                        key: key.into(),
+                        count,
+                        mine,
+                    })
+                    .collect(),
+                poll: line.poll.clone(),
+                ..sample_actions()
+            })
+        })
+        .collect()
 }
 
 pub(super) fn preview_room(id: &str, name: &str, direct: bool, members: u64) -> ChatRoom {
@@ -229,15 +239,15 @@ pub(super) fn preview_room(id: &str, name: &str, direct: bool, members: u64) -> 
 
 pub(super) fn preview_members(room: &str) -> Vec<ChatMember> {
     use Role::{Admin, Member, Moderator};
-    let people: &[(&str, Role)] = match room {
+    let people: &[(&'static str, Role)] = match room {
         "announcements" | "looking-for-group" => {
-            &[("Riley", Admin), ("Sam", Member), ("You", Member)]
+            &[("Riley", Admin), ("Sam", Member), (YOU, Member)]
         }
-        "party" => &[("Riley", Member), ("Sam", Member), ("You", Member)],
-        "sam" => &[("Sam", Member), ("You", Member)],
-        "riley" => &[("Riley", Member), ("You", Member)],
+        "party" => &[("Riley", Member), ("Sam", Member), (YOU, Member)],
+        "sam" => &[("Sam", Member), (YOU, Member)],
+        "riley" => &[("Riley", Member), (YOU, Member)],
         _ => &[
-            ("You", Admin),
+            (YOU, Admin),
             ("Sam", Moderator),
             ("Riley", Member),
             ("Morgan", Member),
@@ -248,7 +258,7 @@ pub(super) fn preview_members(room: &str) -> Vec<ChatMember> {
         .map(|&(name, role)| ChatMember {
             bot: false,
             id: format!("@{}:preview.local", name.to_lowercase()),
-            name: name.into(),
+            name: shown_name(name).into(),
             username: None,
             role,
             avatar: None,
@@ -256,8 +266,8 @@ pub(super) fn preview_members(room: &str) -> Vec<ChatMember> {
             nameplate: None,
             style: None,
             group: None,
-            presence: None,
-            color: None,
+            presence: Some(presence(name)),
+            color: name_color(name),
             activity: None,
             activities: Default::default(),
             roles: Default::default(),

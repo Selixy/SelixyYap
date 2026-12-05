@@ -123,16 +123,28 @@ the tab lets go of them all the same way (the window going, with
 `Action::UnloadEmojiPictures`, as no settle follows), and opening it starts
 `Action::CacheEmojiPictures`.
 
-Who else is typing shows just above the composer (`typing.rs`): three
-dots under the avatars that rise in turn, drawn in their own widget at
-twenty frames a second while they show, and "Sam is typing..." where the
-messages' text starts, breathing between half and full
-brightness under a veil of the chat's ground, drawn the same way. While
-moving pictures don't play (`pictures::plays`) the dots stand level, the
-words hold still, and neither asks for frames. Under a message of one's own that didn't go:
-"Sending..." with Cancel while its files upload, "Not sent yet" while
+Who else is typing shows in the 24 px strip under the composer, as on
+Discord (`composer/view/notice.rs`): the typing dots, then the line, its
+names in semibold in the text colour ("**Sam** is typing...", "**Several
+people** are typing..."), 16 px from the composer's edge. Under a message of one's own that didn't go:
+Discord's upload card while its files upload (`body/upload.rs`): a 432 px
+panel with the file icon, the file's name, or "Uploading 3 Files" for
+several, and their size in the muted colour, then a 4 px bar in the accent
+colour over the hover colour and an X, "Cancel upload", that cancels the
+send; "Not sent yet" while
 the connection is down, "Not sent" with Retry; under an answer only this
 account sees, "Only you can see this · Dismiss message".
+
+A message being sent shows its pictures (PNG, JPEG, WebP, GIF) and videos
+(MP4, MOV, WebM) as Discord does, in the place and at the size the sent
+message gives them, rather than as file cards: the service reads a
+picture's size from its header as the message is queued, then decodes the
+picture, or a video's first picture, from the file at preview size
+(`discord_text/local_media.rs`, `selixyyap-playback`'s `still`). Until
+Discord confirms it, a picture does nothing on a click. Once confirmed,
+the message keeps its row and its local pictures until Discord's previews
+have arrived, then lets them go, so it neither jumps nor blinks. Other
+files keep their card.
 
 Rows are built only near the view at heights worked out ahead; once built,
 `Rows` measures them and the rows keep their real heights. While earlier

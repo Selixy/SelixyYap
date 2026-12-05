@@ -2194,6 +2194,9 @@ msgstr "{} réfléchit…"
 msgid "message.no_messages_yet"
 msgstr "Pas encore de messages"
 
+msgid "message.cancel_upload"
+msgstr "Annuler l'upload"
+
 msgid "message.not_sent"
 msgstr "Non envoyé."
 
@@ -2709,6 +2712,102 @@ msgstr "Voir le message d'origine pour interagir"
 
 msgid "polls.vote"
 msgstr "Voter"
+
+msgid "preview.channel.announcements"
+msgstr "annonces"
+
+msgid "preview.channel.games"
+msgstr "jeux"
+
+msgid "preview.channel.general"
+msgstr "général"
+
+msgid "preview.channel.looking_for_group"
+msgstr "recherche-de-groupe"
+
+msgid "preview.channel.lounge"
+msgstr "Salon"
+
+msgid "preview.channel.party"
+msgstr "Partie"
+
+msgid "preview.channel.weekend"
+msgstr "projets du week-end"
+
+msgid "preview.group.friday"
+msgstr "L’équipe du vendredi"
+
+msgid "preview.message.after_nine"
+msgstr "Je pensais à de la **coop** après 21 h, si ça vous dit."
+
+msgid "preview.message.anyone_around"
+msgstr "Il y a du monde ce soir ?"
+
+msgid "preview.message.count_me_in"
+msgstr "Je viens."
+
+msgid "preview.message.free_after_dinner"
+msgstr "Oui. Je devrais être libre après le dîner."
+
+msgid "preview.message.friday"
+msgstr "Qui vient vendredi ?"
+
+msgid "preview.message.game_going"
+msgstr "Super, on lance une partie."
+
+msgid "preview.message.got_it"
+msgstr "Compris, merci !"
+
+msgid "preview.message.local_preview"
+msgstr "Ceci est l’aperçu local. Choisis une conversation à gauche, ou envoie un message ci-dessous pour essayer."
+
+msgid "preview.message.one_more"
+msgstr "Il nous manque quelqu’un pour la coop de ce soir."
+
+msgid "preview.message.playing_next"
+msgstr "On joue à quoi ensuite ?"
+
+msgid "preview.message.sample_dm"
+msgstr "Salut ! Ceci est un message privé d’exemple. Tes messages d’aperçu restent sur cet ordinateur."
+
+msgid "preview.message.see_you"
+msgstr "À ce soir !"
+
+msgid "preview.message.snacks"
+msgstr "Je viens, j’apporte de quoi grignoter."
+
+msgid "preview.message.suggestions"
+msgstr "Un jeu en coop. Je prends toutes les idées."
+
+msgid "preview.message.view"
+msgstr "Au passage, la vue du week-end dernier."
+
+msgid "preview.message.voice_open"
+msgstr "Le vocal est ouvert dans Salon, quand vous voulez."
+
+msgid "preview.message.welcome"
+msgstr "Bienvenue dans l’Équipe coop. Ce serveur a ses propres salons."
+
+msgid "preview.poll.campaign"
+msgstr "Campagne en coop"
+
+msgid "preview.poll.question"
+msgstr "On joue à quoi ce soir ?"
+
+msgid "preview.poll.racing"
+msgstr "Course"
+
+msgid "preview.poll.something_new"
+msgstr "Une nouveauté"
+
+msgid "preview.server.coop"
+msgstr "Équipe coop"
+
+msgid "preview.server.friends"
+msgstr "Les amis"
+
+msgid "preview.you"
+msgstr "Toi"
 
 msgid "profile.activity.elapsed"
 msgstr "{} écoulé"
@@ -5905,16 +6004,19 @@ msgid "window_bar.you_re_all_caught_up"
 msgstr "Tu as tout lu !"
 
 msgid "typing.one"
-msgstr "{} est en train d’écrire…"
+msgstr "{} est en train d'écrire..."
 
 msgid "typing.two"
-msgstr "{0} et {1} sont en train d’écrire…"
+msgstr "{0} et {1} sont en train d'écrire..."
+
+msgid "typing.several_people"
+msgstr "Plusieurs personnes"
 
 msgid "typing.three"
-msgstr "{0}, {1} et {2} sont en train d’écrire…"
+msgstr "{0}, {1}, et {2} sont en train d'écrire..."
 
 msgid "typing.several"
-msgstr "Plusieurs personnes sont en train d’écrire…"
+msgstr "{} sont en train d'écrire..."
 
 msgid "switcher.start_a_search_with_for_people_for_text"
 msgstr "Conseil de pro: Commencer les recherches avec @ # ! * $ pour affiner les résultats. En savoir plus"
@@ -5942,6 +6044,11 @@ msgid "{n} Result"
 msgid_plural "{n} Results"
 msgstr[0] "{n} résultat"
 msgstr[1] "{n} résultats"
+
+msgid "Uploading {n} File"
+msgid_plural "Uploading {n} Files"
+msgstr[0] "Upload d'un fichier"
+msgstr[1] "Upload de {n} fichiers"
 
 msgid "{n} message"
 msgid_plural "{n} messages"

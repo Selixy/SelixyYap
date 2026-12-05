@@ -2959,6 +2959,10 @@ msgstr ""
 msgid "message.no_messages_yet"
 msgstr ""
 
+#. Cancel upload
+msgid "message.cancel_upload"
+msgstr ""
+
 #. Not sent.
 msgid "message.not_sent"
 msgstr ""
@@ -3732,6 +3736,134 @@ msgstr ""
 
 #. Vote
 msgid "polls.vote"
+msgstr ""
+
+#. announcements
+msgid "preview.channel.announcements"
+msgstr ""
+
+#. games
+msgid "preview.channel.games"
+msgstr ""
+
+#. general
+msgid "preview.channel.general"
+msgstr ""
+
+#. looking-for-group
+msgid "preview.channel.looking_for_group"
+msgstr ""
+
+#. Lounge
+msgid "preview.channel.lounge"
+msgstr ""
+
+#. Party
+msgid "preview.channel.party"
+msgstr ""
+
+#. weekend plans
+msgid "preview.channel.weekend"
+msgstr ""
+
+#. Friday crew
+msgid "preview.group.friday"
+msgstr ""
+
+#. Thinking **co-op** after nine, if people are up for it.
+msgid "preview.message.after_nine"
+msgstr ""
+
+#. Anyone around tonight?
+msgid "preview.message.anyone_around"
+msgstr ""
+
+#. Count me in.
+msgid "preview.message.count_me_in"
+msgstr ""
+
+#. Yep. I should be free after dinner.
+msgid "preview.message.free_after_dinner"
+msgstr ""
+
+#. Who's joining on Friday?
+msgid "preview.message.friday"
+msgstr ""
+
+#. Nice, let's get a game going.
+msgid "preview.message.game_going"
+msgstr ""
+
+#. Got it, thanks!
+msgid "preview.message.got_it"
+msgstr ""
+
+#. This is the local preview. Pick a conversation on the left, or send a message below to try it out.
+msgid "preview.message.local_preview"
+msgstr ""
+
+#. Looking for one more for co-op tonight.
+msgid "preview.message.one_more"
+msgstr ""
+
+#. What are we playing next?
+msgid "preview.message.playing_next"
+msgstr ""
+
+#. Hey! This is a sample DM. Your preview messages stay on this computer.
+msgid "preview.message.sample_dm"
+msgstr ""
+
+#. See you tonight!
+msgid "preview.message.see_you"
+msgstr ""
+
+#. Count me in, I'll bring the snacks.
+msgid "preview.message.snacks"
+msgstr ""
+
+#. Something co-op. I'm open to suggestions.
+msgid "preview.message.suggestions"
+msgstr ""
+
+#. The view from last weekend, by the way.
+msgid "preview.message.view"
+msgstr ""
+
+#. Voice is open in Lounge whenever you're ready.
+msgid "preview.message.voice_open"
+msgstr ""
+
+#. Welcome to Co-op crew. This server has its own channels.
+msgid "preview.message.welcome"
+msgstr ""
+
+#. Co-op campaign
+msgid "preview.poll.campaign"
+msgstr ""
+
+#. What are we playing tonight?
+msgid "preview.poll.question"
+msgstr ""
+
+#. Racing
+msgid "preview.poll.racing"
+msgstr ""
+
+#. Something new
+msgid "preview.poll.something_new"
+msgstr ""
+
+#. Co-op crew
+msgid "preview.server.coop"
+msgstr ""
+
+#. Friends
+msgid "preview.server.friends"
+msgstr ""
+
+#. You
+msgid "preview.you"
 msgstr ""
 
 #. {} elapsed
@@ -8200,6 +8332,9 @@ msgid "typing.two"
 msgstr ""
 
 #. {0}, {1} and {2} are typing...
+msgid "typing.several_people"
+msgstr ""
+
 msgid "typing.three"
 msgstr ""
 
@@ -8232,6 +8367,11 @@ msgstr ""
 #. {n} Result
 msgid "{n} Result"
 msgid_plural "{n} Results"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "Uploading {n} File"
+msgid_plural "Uploading {n} Files"
 msgstr[0] ""
 msgstr[1] ""
 

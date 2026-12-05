@@ -135,7 +135,7 @@ fn live_events_echoes_and_failed_sends() {
             reply: None,
             options: Default::default(),
             files: vec![],
-            failed: false,
+            ..Default::default()
         });
     }
     assert!(!open.cancel("n:100"), "still sending");

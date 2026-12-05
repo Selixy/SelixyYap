@@ -38,6 +38,7 @@ fn preview(runtime: Arc<BackgroundRuntime>, folder: Option<PathBuf>) -> anyhow::
         Some(folder) => folder,
         None => preview_folder()?,
     };
+    selixyyap_gpui_session::apply_language(&root);
     let mut client = Client::new(runtime, root);
     client.dispatch(Action::Preview);
     Ok(Launched {

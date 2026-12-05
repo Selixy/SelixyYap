@@ -31,13 +31,15 @@ Adds `users` to a group DM, one at a time, as Discord's client does.
 ## `Discord::send`
 
 Sends a message, or a reply in the same channel as `options` says,
-with files given as their names and contents.
+with files given as their names and contents. `progress`, when given,
+hears how many of the files' bytes have gone, all files together.
 
 ## `Discord::upload`
 
 Uploads files for a message in `channel`, given as their names and
 contents, all at once as Discord's client does; if one fails, the
-others are thrown away.
+others are thrown away. Each file goes up in pieces that `progress`
+counts.
 
 ## `Discord::discard`
 

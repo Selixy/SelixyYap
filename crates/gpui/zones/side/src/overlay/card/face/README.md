@@ -15,5 +15,6 @@ serveurs en commun, la bio, les rôles et le bas de fiche.
 
 - Sur son propre profil, le bas de fiche est le bouton « Modifier le profil » et les amis et serveurs en commun sont absents.
 - La carte ouverte par le panneau de compte (`ProfileView::account`) se pose au-dessus du panneau ; son bas de fiche (`Foot::Account`) est fait des blocs d'entrées du compte.
+- Le style du pseudonyme joue en boucle tant que la fiche est ouverte, sans survol, comme le client web.
 - Le champ de message ouvre la conversation privée ; il n'envoie rien.
 - Un clic sur la bannière ou l'avatar ouvre la fiche complète depuis le popout.

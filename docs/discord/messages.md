@@ -254,7 +254,14 @@ SelixyYap is back, rather than showing an error.
   storage first and then named in the message. As in Discord's client,
   each file asks `POST /channels/{id}/attachments` for its upload URL and
   then `PUT`s itself there, all files at once; if one fails, the others
-  are deleted. Each file is limited as
+  are deleted. The `PUT` streams the file in 64 KiB pieces with its
+  `Content-Length`, and the pieces sent, all files together, reach the
+  window as `Done::Uploading` when they moved by a whole percent and a
+  quarter of a second passed, and once at the end
+  (`selixyyap-discord`'s `upload_progress.rs`). Cancel while the files go
+  aborts the send's task, which drops the requests and cuts the upload,
+  and takes the message away; once every byte has gone, the message
+  itself is on its way and Cancel no longer applies. Each file is limited as
   Discord limits it: 20 MB without Nitro, 50 MB with
   Nitro Basic or the old Nitro Classic, and 500 MB with Nitro, by the
   account's `premium_type`. A server boosted to level 2 allows 50 MB and one

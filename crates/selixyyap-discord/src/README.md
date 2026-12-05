@@ -65,6 +65,7 @@ Les commentaires de documentation du code, repris tels quels (en anglais).
 - `stream_connection.rs` : [`stream_connection.md`](stream_connection.md), [`stream_connection-2.md`](stream_connection-2.md).
 - `token.rs` : [`token.md`](token.md).
 - `unread.rs` : [`unread.md`](unread.md).
+- `upload_progress.rs` : [`upload_progress.md`](upload_progress.md).
 - `voice.rs` : [`voice.md`](voice.md).
 - `voice_connection.rs` : [`voice_connection.md`](voice_connection.md).
 - `websocket.rs` : [`websocket.md`](websocket.md).

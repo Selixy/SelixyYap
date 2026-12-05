@@ -81,6 +81,6 @@ impl Render for Composer {
             Mode::Closed(words) => area.child(closed(words.clone(), cx)),
             Mode::Request(title) => area.child(request(&self.session, title.clone(), cx)),
         };
-        area.child(typing(self.facts.typing.clone(), cx))
+        area.child(typing(&self.facts.typing, &self.facts.typing_marks, cx))
     }
 }

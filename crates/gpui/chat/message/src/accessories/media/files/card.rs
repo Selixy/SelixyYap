@@ -9,8 +9,6 @@ use selixyyap_gpui_kit::{Glyph, Icon, color, metrics, theme};
 use super::voice::voice;
 use crate::{accessories::media::is_picture, common::*};
 
-const FILE_ICON: f32 = 30.0;
-
 fn card(
     message: &ChatMessage,
     ctx: &ChatContext,

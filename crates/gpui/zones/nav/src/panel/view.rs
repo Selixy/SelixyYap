@@ -110,6 +110,7 @@ impl Render for AccountPanel {
         let state = self.session.read(cx).state();
         let calling = dock_height(state) > 0.0;
         let shown = account(state);
+        let active = self.hovered || state.profile.as_ref().is_some_and(|view| view.account);
         let style = state
             .cosmetics
             .style(
@@ -179,7 +180,7 @@ impl Render for AccountPanel {
                     }))
                     .on_click(open)
                     .child(avatar)
-                    .child(names(shown, style, (&chat, &colors, self.hovered))),
+                    .child(names(shown, style, (&chat, &colors, active))),
             )
             .child(controls);
         framed_ground(

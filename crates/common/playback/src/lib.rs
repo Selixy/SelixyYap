@@ -12,6 +12,8 @@ pub mod stream_audio;
 #[cfg(feature = "discord")]
 pub mod stream_worker;
 #[cfg(feature = "discord")]
+pub mod still;
+#[cfg(feature = "discord")]
 pub mod video;
 #[cfg(feature = "discord")]
 pub mod video_player;

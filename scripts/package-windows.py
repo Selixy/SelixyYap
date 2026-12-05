@@ -58,7 +58,14 @@ def inno_setup():
 
 
 def compile_installer(package, version, flavour, output):
-    """Compiles packaging/windows/selixyyap.iss over the ZIP's files."""
+    """Compiles packaging/windows/selixyyap.iss over the ZIP's files, under Wine
+    or, on Windows, with the ISCC.exe INNO_SETUP_COMPILER names."""
+    if os.name == "nt":
+        definitions = [f"/DAppVersion={version}", f"/DVersionNumber={version.split('-')[0]}",
+                       f"/DSourceDir={package}", f"/DLicenseFile={ROOT / 'LICENSE'}"]
+        subprocess.run([os.environ["INNO_SETUP_COMPILER"], "/Q", *definitions, f"/O{output}",
+                        str(ROOT / "packaging/windows/selixyyap.iss")], check=True, timeout=1800)
+        return output / f"SelixyYap-{version}{FLAVOURS[flavour]['suffix']}-windows-x64-setup.exe"
     prefix = inno_setup()
     environment = wine_environment(prefix)
 
@@ -181,7 +188,8 @@ def main():
             "version": version, "flavour": args.flavour, "target": TARGET,
             "cargo_features": " ".join(flavour["features"]) or "default",
             "rustc": subprocess.check_output(["rustc", "--version"], text=True, timeout=10).strip(),
-            "cargo_xwin": subprocess.check_output(["cargo", "xwin", "--version"], text=True, timeout=10).strip(),
+            "cargo_xwin": None if os.name == "nt" else
+            subprocess.check_output(["cargo", "xwin", "--version"], text=True, timeout=10).strip(),
             "ui_framework": "GPUI 0.2.2, with the patches in vendor/gpui",
             "renderer": "GPUI's Direct3D 11 renderer, DirectWrite text",
             "cargo_lock_sha256": digest(ROOT / "Cargo.lock"),

@@ -88,6 +88,7 @@ impl Session {
                 self.dispatch(Action::HoverReaction(hovered), cx);
             }
             ChatEvent::Reply(item) => self.dispatch(Action::Reply(item), cx),
+            ChatEvent::CancelSend(item) => self.dispatch(Action::CancelSend(item), cx),
             ChatEvent::Jump(item) => self.dispatch(Action::Jump(item), cx),
             ChatEvent::Thread(room) => self.dispatch(Action::OpenAside(room), cx),
             ChatEvent::Channel(room) => self.dispatch(Action::Open(room), cx),

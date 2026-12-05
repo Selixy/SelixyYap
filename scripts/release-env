@@ -6,8 +6,15 @@
 # target's own come along here.
 selixyyap_release_target=${1:?usage: source scripts/release-env TARGET}
 selixyyap_root=$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)
+selixyyap_home=$HOME selixyyap_cargo=${CARGO_HOME:-$HOME/.cargo}
+# On Windows itself (Git Bash), rustc sees the paths as Windows writes them.
+if [[ $OSTYPE == msys || $OSTYPE == cygwin ]]; then
+  selixyyap_native_windows=1
+  selixyyap_home=$(cygpath -w "$selixyyap_home") selixyyap_cargo=$(cygpath -w "$selixyyap_cargo")
+  selixyyap_root=$(cygpath -w "$selixyyap_root")
+fi
 # Widest first: rustc and Clang take the last mapping that matches.
-selixyyap_maps=("$HOME=/home" "${CARGO_HOME:-$HOME/.cargo}=/cargo" "$selixyyap_root=/selixyyap")
+selixyyap_maps=("$selixyyap_home=/home" "$selixyyap_cargo=/cargo" "$selixyyap_root=/selixyyap")
 selixyyap_rust=()
 selixyyap_c=()
 for map in "${selixyyap_maps[@]}"; do
@@ -19,7 +26,10 @@ case "$selixyyap_release_target" in
     # Match LiveKit's Windows runtime linkage, as .cargo/config.toml does.
     selixyyap_rust=(-Ctarget-feature=+crt-static "${selixyyap_rust[@]}")
     # cargo-xwin compiles C with clang-cl, which takes Clang's flags this way.
-    selixyyap_c=("${selixyyap_c[@]/#//clang:}") ;;
+    # On Windows, the cc crate's cl.exe takes none: the Release workflow keeps
+    # CARGO_HOME out of the home folder, and package-windows.py checks the rest.
+    if [[ -n ${selixyyap_native_windows:-} ]]; then selixyyap_c=()
+    else selixyyap_c=("${selixyyap_c[@]/#//clang:}"); fi ;;
   x86_64-unknown-linux-gnu) ;;
   *) echo "scripts/release-env: no flags known for $selixyyap_release_target" >&2; return 2 ;;
 esac
@@ -29,7 +39,7 @@ export CARGO_ENCODED_RUSTFLAGS
 # `cargo xwin build` sets that one, so take its environment, which adds to
 # these rustflags, and add the C flags to what it sets.
 selixyyap_target_flags=${selixyyap_release_target//-/_}
-if [[ "$selixyyap_release_target" == *-windows-msvc ]]; then
+if [[ "$selixyyap_release_target" == *-windows-msvc && -z ${selixyyap_native_windows:-} ]]; then
   eval "$(cargo xwin env --target "$selixyyap_release_target")"
   # thorvg-sys tells bindgen's libclang `--target=x86_64-none-elf` on every
   # cross build, which can't read the MSVC headers. bindgen adds these
@@ -38,7 +48,9 @@ if [[ "$selixyyap_release_target" == *-windows-msvc ]]; then
   export "$selixyyap_bindgen=${!selixyyap_bindgen:-} --target=$selixyyap_release_target"
 fi
 selixyyap_cflags="CFLAGS_$selixyyap_target_flags" selixyyap_cxxflags="CXXFLAGS_$selixyyap_target_flags"
-export "$selixyyap_cflags=${!selixyyap_cflags:-} ${selixyyap_c[*]}"
-export "$selixyyap_cxxflags=${!selixyyap_cxxflags:-} ${selixyyap_c[*]}"
-unset selixyyap_release_target selixyyap_root selixyyap_maps selixyyap_rust selixyyap_c map \
+if (( ${#selixyyap_c[@]} )); then
+  export "$selixyyap_cflags=${!selixyyap_cflags:-} ${selixyyap_c[*]}"
+  export "$selixyyap_cxxflags=${!selixyyap_cxxflags:-} ${selixyyap_c[*]}"
+fi
+unset selixyyap_release_target selixyyap_root selixyyap_home selixyyap_cargo selixyyap_native_windows selixyyap_maps selixyyap_rust selixyyap_c map \
   selixyyap_target_flags selixyyap_cflags selixyyap_cxxflags selixyyap_bindgen

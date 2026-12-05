@@ -6,6 +6,11 @@ use selixyyap_core::{application::Action, discord::set_custom_games};
 use selixyyap_gpui_kit::set_theme;
 use selixyyap_layout::{Animate, Layout, Themes, load_translations};
 
+pub fn apply_language(root: &Path) {
+    load_translations(root);
+    read(root).prefs.apply_language();
+}
+
 pub fn apply_preferences(cx: &mut App, root: &Path) {
     load_translations(root);
     let layout = read(root);

@@ -12,7 +12,9 @@ pub(super) fn delivery(message: &ChatMessage, cx: &App) -> Option<Div> {
     let theme = theme(cx);
     let (words, ink) = match message.delivery {
         Delivery::Sent => return None,
-        Delivery::Sending if message.attachments.is_empty() => return None,
+        Delivery::Sending if message.attachments.is_empty() || message.upload.is_some() => {
+            return None;
+        }
         Delivery::Sending => (tr("common.sending"), theme.muted),
         Delivery::Waiting => (
             tr("message.not_sent_yet_selixyyap_sends_it_when_the"),

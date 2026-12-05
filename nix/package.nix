@@ -20,6 +20,7 @@ rustPlatform.buildRustPackage {
     root = ../.;
     fileset = lib.fileset.unions [
       ../Cargo.toml ../Cargo.lock ../build.rs ../src ../crates ../translations ../vendor ../packaging
+      ../testing/hosts ../testing/tray_host.rs ../testing/record_host.rs
     ];
   };
   cargoLock.lockFile = ../Cargo.lock;

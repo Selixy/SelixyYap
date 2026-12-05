@@ -42,6 +42,7 @@ pub enum ChatEvent {
         key: String,
     },
     Reply(String),
+    CancelSend(String),
     Vote {
         item: String,
         answer: u64,

@@ -44,6 +44,7 @@ mod history_prefetch;
 mod gifs;
 mod mentions;
 mod interactions;
+mod local_media;
 mod open_channel;
 mod overwrites;
 mod own_profile;
@@ -106,6 +107,17 @@ pub enum Done {
         room: String,
         url: String,
         picture: Option<Arc<Picture>>,
+    },
+    Uploading {
+        room: String,
+        nonce: String,
+        sent: u64,
+    },
+    LocalPicture {
+        room: String,
+        nonce: String,
+        index: usize,
+        shown: Option<((u32, u32), Picture)>,
     },
     Image {
         room: String,
@@ -568,5 +580,7 @@ pub fn without(command: Command, why: &str, events: &UnboundedSender<Event>) {
     self::command(command, Err(why), &mut Channels::default(), &done, events);
 }
 
+#[cfg(test)]
+mod local_media_tests;
 #[cfg(test)]
 mod tests;

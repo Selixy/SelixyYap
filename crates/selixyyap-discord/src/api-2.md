@@ -185,7 +185,9 @@ sender isn't told.
 Uploads a file to Discord's storage, as the official client does
 before sending a message with it.
 
-The upload URL is signed, so it takes no login.
+The upload URL is signed, so it takes no login. The file goes in
+64 KiB pieces, with its length said up front, and `progress` counts each
+piece as it leaves; dropping the call cuts the upload.
 
 ## `Api::discard`
 

@@ -98,6 +98,7 @@ pub fn identity(
             .color(profile.color)
             .style(look.cosmetics.style(profile.style.as_deref()).copied())
             .effect(true)
+            .hovered(true)
             .looped(true)
             .size(metrics::TITLE_TEXT_SIZE)
             .weight(FontWeight::SEMIBOLD)

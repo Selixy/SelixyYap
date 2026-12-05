@@ -671,7 +671,13 @@ impl Api {
         self.empty(self.request(Method::DELETE, &path)).await
     }
 
-    pub async fn upload(&self, channel: &str, filename: &str, data: Vec<u8>) -> Result<Upload> {
+    pub async fn upload(
+        &self,
+        channel: &str,
+        filename: &str,
+        data: Vec<u8>,
+        progress: Option<std::sync::Arc<crate::upload_progress::UploadProgress>>,
+    ) -> Result<Upload> {
         let path = format!("/channels/{channel}/attachments");
         let body = json!({"files": [{
             "id": "0",
@@ -692,7 +698,10 @@ impl Api {
         let response = self
             .http
             .put(url)
-            .body(data)
+            .header(header::CONTENT_LENGTH, data.len())
+            .body(reqwest::Body::wrap_stream(crate::upload_progress::chunks(
+                data, progress,
+            )))
             .send()
             .await
             .context("Can't reach Discord's file storage.")?;

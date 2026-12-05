@@ -13,6 +13,8 @@ Les commentaires de documentation du code, repris tels quels (en anglais).
 - `gifs.rs` : [`gifs.md`](gifs.md).
 - `history_prefetch.rs` : [`history_prefetch.md`](history_prefetch.md).
 - `interactions.rs` : [`interactions.md`](interactions.md).
+- `local_media.rs` : [`local_media.md`](local_media.md).
+- `local_media_tests.rs` : les essais de `local_media.rs` et du passage à la version de Discord.
 - `open_channel.rs` : [`open_channel.md`](open_channel.md), [`open_channel-2.md`](open_channel-2.md), [`open_channel-3.md`](open_channel-3.md).
 - `overwrites.rs` : [`overwrites.md`](overwrites.md).
 - `own_profile.rs` : [`own_profile.md`](own_profile.md).

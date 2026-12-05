@@ -6,10 +6,12 @@ use selixyyap_discord::{
 
 use std::sync::Mutex;
 
-use selixyyap_model::chat::SendOptions;
+use selixyyap_discord::upload_progress::UploadProgress;
+use selixyyap_model::chat::{SendOptions, Uploading};
 
 use super::{
     channels::SharedPreviews,
+    local_media::{self, Handover, Media},
     render::{
         chat_card, chat_embed, chat_notice, chat_poll, chat_voice, custom_emoji, rendered, sent_id,
         system_body, used_command,
@@ -19,6 +21,7 @@ use super::{
 
 const NEW_MEMBER_MS: u64 = 7 * 24 * 60 * 60 * 1000;
 
+#[derive(Default)]
 pub(super) struct Pending {
     pub(super) nonce: String,
     pub(super) body: String,
@@ -26,13 +29,35 @@ pub(super) struct Pending {
     pub(super) options: SendOptions,
     pub(super) files: Vec<PendingFile>,
     pub(super) failed: bool,
+    pub(super) sent: u64,
+    pub(super) sending: Option<tokio::task::AbortHandle>,
 }
 
 pub(super) struct PendingFile {
-    path: PathBuf,
-    name: String,
-    size: u64,
-    spoiler: bool,
+    pub(super) path: PathBuf,
+    pub(super) name: String,
+    pub(super) size: u64,
+    pub(super) spoiler: bool,
+    pub(super) media: Option<Media>,
+    pub(super) dimensions: Option<(u32, u32)>,
+    pub(super) picture: Option<Arc<Picture>>,
+}
+
+impl Pending {
+    fn total(&self) -> u64 {
+        self.files.iter().map(|file| file.size).sum()
+    }
+
+    fn cancellable(&self) -> bool {
+        self.failed || (!self.files.is_empty() && self.sent < self.total())
+    }
+
+    pub(super) fn upload(&self) -> Option<Uploading> {
+        (!self.failed && !self.files.is_empty()).then(|| Uploading {
+            sent: self.sent,
+            total: self.total(),
+        })
+    }
 }
 
 #[derive(Default)]
@@ -132,6 +157,7 @@ pub struct OpenChannel {
     visible: HashSet<u64>,
     originals: HashMap<String, bool>,
     pub(super) previews: SharedPreviews,
+    pub(super) handover: Handover,
     pub(super) rendered: HashMap<u64, Arc<ChatMessage>>,
     rendered_with: Rendering,
     pub(super) topic_sent: Option<(Option<Arc<str>>, u64)>,
@@ -198,6 +224,7 @@ impl OpenChannel {
             visible: HashSet::new(),
             originals: HashMap::new(),
             previews: SharedPreviews::default(),
+            handover: Handover::new(),
             rendered: HashMap::new(),
             rendered_with: Rendering::default(),
             topic_sent: None,
@@ -427,6 +454,7 @@ impl OpenChannel {
         self.trim();
         self.pictures.clear();
         self.requested.clear();
+        self.handover.clear();
         self.visible.clear();
         self.originals.clear();
         self.rendered = HashMap::new();
@@ -476,7 +504,7 @@ impl OpenChannel {
         }
         self.dirty = true;
         if let Some(nonce) = &message.nonce {
-            self.pending.retain(|pending| &pending.nonce != nonce);
+            self.confirm(nonce);
         }
         self.rendered.remove(&message.order());
         self.shown.messages.insert(message.order(), message);
@@ -487,7 +515,7 @@ impl OpenChannel {
             return;
         }
         if let Some(nonce) = &message.nonce {
-            self.pending.retain(|pending| &pending.nonce != nonce);
+            self.confirm(nonce);
         }
         if let Some(latest) = &mut self.latest {
             self.dirty = true;
@@ -593,11 +621,15 @@ impl OpenChannel {
                     .map(|name| name.to_string_lossy().into_owned())
                     .filter(|_| metadata.is_file())
                     .ok_or("Choose a file to send.")?;
+                let media = local_media::media(&name);
                 Ok(PendingFile {
+                    dimensions: local_media::dimensions(&path, media),
                     path,
                     name,
                     size: metadata.len(),
                     spoiler,
+                    media,
+                    picture: None,
                 })
             })
             .collect::<Result<Vec<_>, &'static str>>()?;
@@ -624,13 +656,14 @@ impl OpenChannel {
     ) {
         let nonce = selixyyap_discord::message::nonce();
         self.sent.insert(nonce.clone());
+        self.read_local(done, &nonce, &files);
         self.pending.push(Pending {
             nonce: nonce.clone(),
             body,
             reply,
             options,
             files,
-            failed: false,
+            ..Default::default()
         });
         self.start_send(discord, done, &nonce);
     }
@@ -644,6 +677,7 @@ impl OpenChannel {
             return;
         };
         pending.failed = false;
+        pending.sent = 0;
         let (discord, done) = (discord.clone(), done.clone());
         let (room, guild, channel) = (self.room.clone(), self.guild.clone(), self.channel.clone());
         let (nonce, body, reply, options) = (
@@ -657,7 +691,7 @@ impl OpenChannel {
             .iter()
             .map(|file| (file.path.clone(), file.name.clone(), file.spoiler))
             .collect();
-        tokio::spawn(async move {
+        let task = tokio::spawn(async move {
             let result = async {
                 let mut read = Vec::with_capacity(files.len());
                 for (path, name, spoiler) in files {
@@ -666,6 +700,17 @@ impl OpenChannel {
                         .map_err(|_| format!("SelixyYap could not read {name}."))?;
                     read.push((upload_name(&name, spoiler), data));
                 }
+                let progress = (!read.is_empty()).then(|| {
+                    let total = read.iter().map(|(_, data)| data.len() as u64).sum();
+                    let (done, room, nonce) = (done.clone(), room.clone(), nonce.clone());
+                    Arc::new(UploadProgress::new(total, move |sent| {
+                        let _ = done.send(Done::Uploading {
+                            room: room.clone(),
+                            nonce: nonce.clone(),
+                            sent,
+                        });
+                    }))
+                });
                 let sending = selixyyap_discord::api::Sending {
                     nonce: &nonce,
                     reply: reply.as_deref(),
@@ -673,7 +718,7 @@ impl OpenChannel {
                     silent: options.silent,
                 };
                 discord
-                    .send(&guild, &channel, &body, sending, read)
+                    .send(&guild, &channel, &body, sending, read, progress)
                     .await
                     .map_err(|error| error.to_string())
             }
@@ -684,12 +729,13 @@ impl OpenChannel {
                 result,
             });
         });
+        pending.sending = Some(task.abort_handle());
     }
 
     pub fn sent(&mut self, nonce: &str, result: Result<Message, String>) -> Option<String> {
         match result {
             Ok(message) => {
-                self.pending.retain(|pending| pending.nonce != nonce);
+                self.confirm(nonce);
                 self.insert(message);
                 None
             }
@@ -697,6 +743,7 @@ impl OpenChannel {
                 for pending in &mut self.pending {
                     if pending.nonce == nonce {
                         pending.failed = true;
+                        pending.sending = None;
                     }
                 }
                 Some(error)
@@ -716,11 +763,110 @@ impl OpenChannel {
     }
 
     pub fn cancel(&mut self, item: &str) -> bool {
-        let count = self.pending.len();
-        self.pending.retain(|pending| {
-            !(Some(pending.nonce.as_str()) == item.strip_prefix("n:") && pending.failed)
-        });
-        self.pending.len() != count
+        let Some(index) = self.pending.iter().position(|pending| {
+            Some(pending.nonce.as_str()) == item.strip_prefix("n:") && pending.cancellable()
+        }) else {
+            return false;
+        };
+        let pending = self.pending.remove(index);
+        if let Some(sending) = pending.sending {
+            sending.abort();
+        }
+        true
+    }
+
+    pub(super) fn uploading(&mut self, nonce: &str, sent: u64) -> bool {
+        let Some(pending) = self
+            .pending
+            .iter_mut()
+            .find(|pending| pending.nonce == nonce && !pending.failed)
+        else {
+            return false;
+        };
+        pending.sent = sent;
+        true
+    }
+
+    fn read_local(&mut self, done: &UnboundedSender<Done>, nonce: &str, files: &[PendingFile]) {
+        for (index, file) in files.iter().enumerate() {
+            let Some(media) = file.media else {
+                continue;
+            };
+            let (done, room, nonce, path) =
+                (done.clone(), self.room.clone(), nonce.to_owned(), file.path.clone());
+            self.tasks.spawn(async move {
+                let shown = tokio::task::spawn_blocking(move || local_media::preview(&path, media))
+                    .await
+                    .ok()
+                    .flatten();
+                let _ = done.send(Done::LocalPicture {
+                    room,
+                    nonce,
+                    index,
+                    shown,
+                });
+            });
+        }
+    }
+
+    pub(super) fn local_picture(
+        &mut self,
+        nonce: &str,
+        index: usize,
+        shown: local_media::Shown,
+    ) -> bool {
+        let Some(file) = self
+            .pending
+            .iter_mut()
+            .find(|pending| pending.nonce == nonce)
+            .and_then(|pending| pending.files.get_mut(index))
+        else {
+            return false;
+        };
+        let Some((side, picture)) = shown else {
+            return false;
+        };
+        file.dimensions = Some(side);
+        file.picture = Some(Arc::new(picture));
+        true
+    }
+
+    fn confirm(&mut self, nonce: &str) {
+        let Some(at) = self.pending.iter().position(|pending| pending.nonce == nonce) else {
+            return;
+        };
+        let pending = self.pending.remove(at);
+        if pending.files.iter().any(|file| file.picture.is_some()) {
+            let pictures = pending.files.into_iter().map(|file| file.picture).collect();
+            self.handover.insert(nonce.to_owned(), pictures);
+        }
+    }
+
+    fn handed(&self, message: &Message, index: usize) -> Option<Arc<Picture>> {
+        let pictures = self.handover.get(message.nonce.as_ref()?)?;
+        pictures.get(index)?.clone()
+    }
+
+    fn release_handover(&mut self) {
+        let pictures = &self.pictures;
+        let loaded = |message: &Message| {
+            message.attachments.iter().all(|attachment| {
+                attachment
+                    .preview_url
+                    .iter()
+                    .chain(&attachment.still_url)
+                    .any(|url| pictures.get(url).is_some_and(Option::is_some))
+                    || attachment.preview_url.is_none()
+            })
+        };
+        let confirmed: HashSet<&String> = self
+            .shown
+            .messages
+            .values()
+            .filter(|message| loaded(message))
+            .filter_map(|message| message.nonce.as_ref())
+            .collect();
+        self.handover.retain(|nonce, _| !confirmed.contains(nonce));
     }
 
     pub fn edit(
@@ -1085,6 +1231,7 @@ impl OpenChannel {
             }
         }
         self.pictures.insert(url, picture);
+        self.release_handover();
     }
 
     pub(super) fn visible(&mut self, items: Vec<String>) -> bool {
@@ -1463,19 +1610,20 @@ impl OpenChannel {
                     .map(|file| Attachment {
                         name: file.name.clone(),
                         size: Some(file.size),
-                        image: false,
-                        dimensions: None,
-                        preview: None,
+                        image: file.media == Some(Media::Image),
+                        dimensions: file.dimensions,
+                        preview: file.picture.clone(),
                         preview_failed: false,
                         fetch: Default::default(),
                         placement: Placement::Message,
                         gif: None,
                         url: None,
                         spoiler: file.spoiler,
-                        video: false,
+                        video: file.media == Some(Media::Video),
                         description: None,
                     })
                     .collect(),
+                upload: pending.upload(),
                 ..Default::default()
             }));
         }
@@ -1512,7 +1660,8 @@ impl OpenChannel {
         let attachments = message
             .attachments
             .iter()
-            .map(|attachment| {
+            .enumerate()
+            .map(|(index, attachment)| {
                 let mut preview_of = |url: &String| match self.pictures.get(url) {
                     Some(picture) => Some(picture.clone()),
                     None => {
@@ -1544,7 +1693,7 @@ impl OpenChannel {
                     dimensions: attachment.dimensions,
                     preview_failed: matches!(preview, Some(None)),
                     fetch: Default::default(),
-                    preview: preview.flatten(),
+                    preview: preview.flatten().or_else(|| self.handed(message, index)),
                     placement: match attachment.shown {
                         Shown::Message => Placement::Message,
                         Shown::Embed(index) | Shown::Poster(index) => Placement::Embed(index),
@@ -1682,6 +1831,7 @@ impl OpenChannel {
             poll: message.poll.as_ref().map(|poll| chat_poll(poll, own)),
             voice: chat_voice(message),
             notice: chat_notice(message),
+            upload: None,
         }
     }
 

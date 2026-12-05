@@ -93,9 +93,9 @@ pub(super) fn actions(view: &Message, group: SharedString, cx: &App) -> Option<A
         return None;
     }
     let lift = if starts(view) {
-        metrics::GROUP_SPACING + metrics::SPACE_XS
+        metrics::ACTION_BAR_LIFT_GROUP_START
     } else {
-        metrics::SPACE_XS
+        metrics::ACTION_BAR_LIFT
     };
     let bar = panel(cx)
         .absolute()
@@ -105,6 +105,7 @@ pub(super) fn actions(view: &Message, group: SharedString, cx: &App) -> Option<A
         .p(px(ROW_PADDING))
         .invisible()
         .group_hover(group, |style| style.visible())
+        .hover(|style| style.visible())
         .children(buttons);
     Some(bar.into_any_element())
 }

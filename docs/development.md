@@ -36,7 +36,10 @@ nix develop path:./nix --command cargo run --locked -- --preview
 Use the upper-left DM button for direct messages. Server buttons sit below it;
 the sidebar shows only the selected server's channels. Filter that list, and
 send local preview messages with Enter or the Send button. Preview messages
-disappear when you leave the preview. Normal launch restores your saved session.
+disappear when you leave the preview. Its sample servers, channels and messages
+are translated texts (`preview.*`), read in the interface language when the
+preview starts. The sample server shows a reply, reactions, a poll, a picture
+drawn by the program, unread channels, presences and people in a voice channel. Normal launch restores your saved session.
 Use `--data-dir PATH` for a separate test session.
 
 Closing the window leaves SelixyYap running in the system tray, with any call,

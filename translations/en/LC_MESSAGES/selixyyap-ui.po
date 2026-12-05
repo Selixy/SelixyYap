@@ -2266,6 +2266,9 @@ msgstr "{} is thinking…"
 msgid "message.no_messages_yet"
 msgstr "No messages yet"
 
+msgid "message.cancel_upload"
+msgstr "Cancel upload"
+
 msgid "message.not_sent"
 msgstr "Not sent."
 
@@ -2853,6 +2856,102 @@ msgstr "View original message to interact"
 
 msgid "polls.vote"
 msgstr "Vote"
+
+msgid "preview.channel.announcements"
+msgstr "announcements"
+
+msgid "preview.channel.games"
+msgstr "games"
+
+msgid "preview.channel.general"
+msgstr "general"
+
+msgid "preview.channel.looking_for_group"
+msgstr "looking-for-group"
+
+msgid "preview.channel.lounge"
+msgstr "Lounge"
+
+msgid "preview.channel.party"
+msgstr "Party"
+
+msgid "preview.channel.weekend"
+msgstr "weekend plans"
+
+msgid "preview.group.friday"
+msgstr "Friday crew"
+
+msgid "preview.message.after_nine"
+msgstr "Thinking **co-op** after nine, if people are up for it."
+
+msgid "preview.message.anyone_around"
+msgstr "Anyone around tonight?"
+
+msgid "preview.message.count_me_in"
+msgstr "Count me in."
+
+msgid "preview.message.free_after_dinner"
+msgstr "Yep. I should be free after dinner."
+
+msgid "preview.message.friday"
+msgstr "Who's joining on Friday?"
+
+msgid "preview.message.game_going"
+msgstr "Nice, let's get a game going."
+
+msgid "preview.message.got_it"
+msgstr "Got it, thanks!"
+
+msgid "preview.message.local_preview"
+msgstr "This is the local preview. Pick a conversation on the left, or send a message below to try it out."
+
+msgid "preview.message.one_more"
+msgstr "Looking for one more for co-op tonight."
+
+msgid "preview.message.playing_next"
+msgstr "What are we playing next?"
+
+msgid "preview.message.sample_dm"
+msgstr "Hey! This is a sample DM. Your preview messages stay on this computer."
+
+msgid "preview.message.see_you"
+msgstr "See you tonight!"
+
+msgid "preview.message.snacks"
+msgstr "Count me in, I'll bring the snacks."
+
+msgid "preview.message.suggestions"
+msgstr "Something co-op. I'm open to suggestions."
+
+msgid "preview.message.view"
+msgstr "The view from last weekend, by the way."
+
+msgid "preview.message.voice_open"
+msgstr "Voice is open in Lounge whenever you're ready."
+
+msgid "preview.message.welcome"
+msgstr "Welcome to Co-op crew. This server has its own channels."
+
+msgid "preview.poll.campaign"
+msgstr "Co-op campaign"
+
+msgid "preview.poll.question"
+msgstr "What are we playing tonight?"
+
+msgid "preview.poll.racing"
+msgstr "Racing"
+
+msgid "preview.poll.something_new"
+msgstr "Something new"
+
+msgid "preview.server.coop"
+msgstr "Co-op crew"
+
+msgid "preview.server.friends"
+msgstr "Friends"
+
+msgid "preview.you"
+msgstr "You"
 
 msgid "profile.activity.elapsed"
 msgstr "{} elapsed"
@@ -6270,11 +6369,14 @@ msgstr "{} is typing..."
 msgid "typing.two"
 msgstr "{0} and {1} are typing..."
 
+msgid "typing.several_people"
+msgstr "Several people"
+
 msgid "typing.three"
 msgstr "{0}, {1} and {2} are typing..."
 
 msgid "typing.several"
-msgstr "Several people are typing..."
+msgstr "{} are typing..."
 
 msgid "Yesterday at {time}"
 msgstr "Yesterday at {time}"
@@ -6302,6 +6404,11 @@ msgid "{n} Result"
 msgid_plural "{n} Results"
 msgstr[0] "{n} Result"
 msgstr[1] "{n} Results"
+
+msgid "Uploading {n} File"
+msgid_plural "Uploading {n} Files"
+msgstr[0] "Uploading {n} File"
+msgstr[1] "Uploading {n} Files"
 
 msgid "{n} message"
 msgid_plural "{n} messages"

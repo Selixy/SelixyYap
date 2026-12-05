@@ -12,3 +12,4 @@ pub(crate) const EMBED_MEDIA_HEIGHT: f32 = 300.0;
 pub(crate) const EMBED_TALL_MEDIA_HEIGHT: f32 = 450.0;
 pub(crate) const UNKNOWN_MEDIA: f32 = 350.0;
 pub(crate) const FADED: f32 = 0.5;
+pub(crate) const FILE_ICON: f32 = 30.0;

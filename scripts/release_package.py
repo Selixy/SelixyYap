@@ -18,12 +18,21 @@ def digest(path):
         return hashlib.file_digest(stream, "sha256").hexdigest()
 
 
-def zip_directory(source, destination):
+def zip_directory(source, destination, modes=None):
+    """Zips source; modes, by relative path, replaces the files' own, which
+    Windows doesn't keep, so the source snapshot is the same zipped anywhere."""
     # Nix inputs use an epoch timestamp, which predates ZIP's 1980 minimum.
     with zipfile.ZipFile(destination, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=6, strict_timestamps=False) as archive:
         for path in sorted(source.rglob("*")):
             if path.is_file():
-                archive.write(path, source.name + "/" + path.relative_to(source).as_posix())
+                relative = path.relative_to(source).as_posix()
+                info = zipfile.ZipInfo.from_file(path, source.name + "/" + relative, strict_timestamps=False)
+                if modes is not None:
+                    info.create_system = 3
+                    info.external_attr = modes[relative] << 16
+                info.compress_type = zipfile.ZIP_DEFLATED
+                with path.open("rb") as stream:
+                    archive.writestr(info, stream.read(), compresslevel=6)
 
 
 def license_file(path):
@@ -44,9 +53,10 @@ def source_snapshot(base, temporary, destination):
     source.mkdir()
     # Only what the repository tracks: the folders also hold private,
     # ignored material.
-    tracked = subprocess.check_output(["git", "ls-files", "-z", "--", *SOURCE_FILES, *SOURCE_DIRECTORIES],
+    listing = subprocess.check_output(["git", "ls-files", "-s", "-z", "--", *SOURCE_FILES, *SOURCE_DIRECTORIES],
                                       cwd=ROOT, timeout=30).decode().split("\0")
-    for name in filter(None, tracked):
+    modes = {line.split("\t", 1)[1]: int(line.split()[0], 8) for line in listing if line}
+    for name in modes:
         (source / name).parent.mkdir(parents=True, exist_ok=True)
         shutil.copy2(ROOT / name, source / name)
     # Every file takes the commit's time, so two builds of one commit, such as
@@ -54,7 +64,7 @@ def source_snapshot(base, temporary, destination):
     committed = int(subprocess.check_output(["git", "log", "-1", "--format=%ct"], cwd=ROOT, timeout=30))
     for path in source.rglob("*"):
         os.utime(path, (committed, committed), follow_symlinks=False)
-    zip_directory(source, destination)
+    zip_directory(source, destination, modes)
 
 
 def dependency_notices(metadata, package, licenses, webrtc):

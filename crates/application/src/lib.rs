@@ -60,6 +60,8 @@ mod places;
 mod polls;
 mod prefetch;
 mod preview;
+mod preview_picture;
+mod preview_scene;
 mod privacy;
 mod profile_editor;
 mod profiles;
@@ -885,7 +887,23 @@ impl AppState {
             [one] => selixyyap_i18n::i18n::fill(selixyyap_i18n::i18n::tr("typing.one"), &[one]),
             [one, two] => selixyyap_i18n::i18n::fill(selixyyap_i18n::i18n::tr("typing.two"), &[one, two]),
             [one, two, three] => selixyyap_i18n::i18n::fill(selixyyap_i18n::i18n::tr("typing.three"), &[one, two, three]),
-            _ => selixyyap_i18n::i18n::tr("typing.several").to_string(),
+            _ => {
+                let people = selixyyap_i18n::i18n::tr("typing.several_people").to_string();
+                selixyyap_i18n::i18n::fill(selixyyap_i18n::i18n::tr("typing.several"), &[&people])
+            }
+        }
+    }
+
+    pub fn typing_marks(&self) -> Vec<String> {
+        let names = self
+            .selected
+            .as_ref()
+            .and_then(|room| self.typing.get(room))
+            .map(Vec::as_slice)
+            .unwrap_or_default();
+        match names.len() {
+            0..=3 => names.to_vec(),
+            _ => vec![selixyyap_i18n::i18n::tr("typing.several_people").to_string()],
         }
     }
 

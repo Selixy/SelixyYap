@@ -27,6 +27,7 @@ use crate::{
     settings::{self, CustomStatus},
     soundboard,
     stream::StreamServer,
+    upload_progress::UploadProgress,
 };
 
 mod live;
@@ -1039,7 +1040,7 @@ impl Discord {
         files: Vec<(String, Vec<u8>)>,
     ) -> Result<bool> {
         let session = self.session().await?;
-        let uploads = self.upload(interaction.channel(), files).await?;
+        let uploads = self.upload(interaction.channel(), files, None).await?;
         let mut live = self.live.subscribe();
         let body = interaction.body(&session, &uploads);
         let sent = self
@@ -1259,8 +1260,9 @@ impl Discord {
         content: &str,
         options: crate::api::Sending<'_>,
         files: Vec<(String, Vec<u8>)>,
+        progress: Option<Arc<UploadProgress>>,
     ) -> Result<Message> {
-        let uploads = self.upload(channel, files).await?;
+        let uploads = self.upload(channel, files, progress).await?;
         let sent = self
             .api
             .send(server(guild), channel, content, options, &uploads)
@@ -1277,12 +1279,12 @@ impl Discord {
         &self,
         channel: &str,
         files: Vec<(String, Vec<u8>)>,
+        progress: Option<Arc<UploadProgress>>,
     ) -> Result<Vec<crate::api::Upload>> {
-        let results = futures_util::future::join_all(
-            files
-                .into_iter()
-                .map(|(name, data)| async move { self.api.upload(channel, &name, data).await }),
-        )
+        let results = futures_util::future::join_all(files.into_iter().map(|(name, data)| {
+            let progress = progress.clone();
+            async move { self.api.upload(channel, &name, data, progress).await }
+        }))
         .await;
         let mut uploads = Vec::with_capacity(results.len());
         let mut failed = None;
@@ -1327,7 +1329,7 @@ impl Discord {
                 minutes => minutes,
             }
         };
-        let uploads = self.upload(forum, files).await?;
+        let uploads = self.upload(forum, files, None).await?;
         let posted = self
             .api
             .create_post(forum, title, archive_after, tags, content, &uploads)

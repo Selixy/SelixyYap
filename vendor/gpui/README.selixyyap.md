@@ -97,3 +97,11 @@ sleep pour afficher le contenu puis retour au sleep » (Selixy). La batterie est
   (`.group(…)`) en cours de dessin. Un élément personnalisé qui n'a pas la main sur son parent
   s'en sert, dans son dessin, pour savoir si la souris est dans la zone du parent
   (`HitboxId::is_hovered`), comme le fait `group_hover` pour un style.
+
+## Glyphe transformé
+
+- `Window::paint_glyph_transformed` (`src/window.rs`) dessine un glyphe comme `paint_glyph`,
+  déplacé par une `TransformationMatrix` en pixels de l'écran, comme `paint_svg`. Le nuanceur
+  appliquait déjà la matrice des sprites monochromes ; `paint_glyph` passe la matrice unité.
+- Sert au gummy des styles de pseudo : chaque lettre s'étire en largeur et en hauteur autour de
+  son centre sans déplacer les autres, comme un `transform: scaleX() scaleY()` du web.

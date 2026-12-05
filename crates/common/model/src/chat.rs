@@ -1592,6 +1592,13 @@ pub struct ChatMessage {
     pub poll: Option<Poll>,
     pub voice: Option<VoiceMessage>,
     pub notice: Option<Notice>,
+    pub upload: Option<Uploading>,
+}
+
+#[derive(Clone, Copy, Debug, Default, PartialEq, Eq)]
+pub struct Uploading {
+    pub sent: u64,
+    pub total: u64,
 }
 
 #[derive(Clone, Debug, PartialEq, Eq)]

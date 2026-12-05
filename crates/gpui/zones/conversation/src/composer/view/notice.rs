@@ -1,4 +1,9 @@
-use gpui::{App, Entity, FontWeight, IntoElement, ParentElement, Styled, div, px};
+use std::ops::Range;
+
+use gpui::{
+    App, Entity, FontWeight, HighlightStyle, IntoElement, ParentElement, Styled, StyledText, div,
+    px,
+};
 use selixyyap_core::{application::Action, i18n::tr};
 use selixyyap_gpui_kit::{Button, ButtonKind, ButtonSize, Spinner, color, metrics, theme};
 use selixyyap_gpui_session::Session;
@@ -6,7 +11,6 @@ use selixyyap_gpui_session::Session;
 use super::frame::{BOX_PADDING, boxed};
 use crate::conversation::common::sends;
 
-const TYPING_HEIGHT: f32 = 8.0;
 
 pub(super) fn closed(words: String, cx: &App) -> impl IntoElement {
     boxed(cx)
@@ -59,20 +63,43 @@ pub(super) fn request(session: &Entity<Session>, title: String, cx: &App) -> imp
         .child(answer(session, true))
 }
 
-pub(super) fn typing(words: String, cx: &App) -> impl IntoElement {
+fn marked(words: &str, names: &[String]) -> Vec<Range<usize>> {
+    let mut from = 0;
+    names
+        .iter()
+        .filter_map(|name| {
+            let start = from + words[from..].find(name.as_str())?;
+            from = start + name.len();
+            Some(start..from)
+        })
+        .collect()
+}
+
+pub(super) fn typing(words: &str, names: &[String], cx: &App) -> impl IntoElement {
+    let theme = theme(cx);
     let line = div()
         .flex()
         .items_center()
         .w_full()
-        .h(px(TYPING_HEIGHT))
-        .gap(px(metrics::SPACE_XS))
+        .h(px(metrics::TYPING_HEIGHT))
+        .pl(px(metrics::SPACE_XS))
+        .gap(px(metrics::SPACE_XXS))
         .text_size(px(metrics::TIME_TEXT_SIZE))
         .line_height(px(metrics::TINY_LINE_HEIGHT))
         .font_weight(FontWeight::MEDIUM)
-        .text_color(color(theme(cx).secondary));
+        .text_color(color(theme.secondary));
     if words.is_empty() {
         return line;
     }
-    line.child(Spinner::typing("typing").color(color(theme(cx).text)))
-        .child(div().min_w_0().truncate().child(words))
+    let strong = HighlightStyle {
+        color: Some(color(theme.text)),
+        font_weight: Some(FontWeight::SEMIBOLD),
+        ..Default::default()
+    };
+    let marks = marked(words, names)
+        .into_iter()
+        .map(|range| (range, strong));
+    let text = StyledText::new(words.to_owned()).with_highlights(marks);
+    line.child(Spinner::typing("typing").color(color(theme.text)))
+        .child(div().min_w_0().truncate().child(text))
 }

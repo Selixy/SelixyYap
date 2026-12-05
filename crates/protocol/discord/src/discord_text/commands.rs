@@ -448,6 +448,8 @@ pub fn finished(
         | Done::Deleted { room, .. }
         | Done::Pinned { room, .. }
         | Done::Picture { room, .. }
+        | Done::LocalPicture { room, .. }
+        | Done::Uploading { room, .. }
         | Done::Image { room, .. }
         | Done::Saved { room, .. }
         | Done::Copied { room, .. }
@@ -603,6 +605,17 @@ pub fn finished(
         (Done::Picture { url, picture, .. }, Some(channel)) => {
             channel.picture(url, picture);
             changed = true;
+        }
+        (
+            Done::LocalPicture {
+                nonce, index, shown, ..
+            },
+            Some(channel),
+        ) => {
+            changed = channel.local_picture(&nonce, index, shown);
+        }
+        (Done::Uploading { nonce, sent, .. }, Some(channel)) => {
+            changed = channel.uploading(&nonce, sent);
         }
         (
             Done::ReactionRefused {

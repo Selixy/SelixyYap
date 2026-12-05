@@ -1,7 +1,7 @@
-use gpui::{App, Corners, Div, ParentElement, Stateful, Styled, div, px};
+use gpui::{App, Corners, Div, InteractiveElement, ParentElement, Stateful, Styled, div, px};
 use selixyyap_chat_core::{ChatContext, ChatEvent};
 use selixyyap_core::{
-    chat::{ChatMessage, Fetch, Placement},
+    chat::{ChatMessage, Delivery, Fetch, Placement},
     i18n::tr,
 };
 use selixyyap_gpui_kit::{Glyph, Icon, Level, color, metrics, rounded_ground, theme};
@@ -56,7 +56,11 @@ fn play(cx: &App) -> Div {
 
 fn face(message: &ChatMessage, ctx: &ChatContext, index: usize, cx: &App) -> Stateful<Div> {
     let attachment = &message.attachments[index];
-    let face = pressable(("picture", index), ctx, event(message, ctx, index)).size_full();
+    let face = match message.delivery {
+        Delivery::Sent => pressable(("picture", index), ctx, event(message, ctx, index)),
+        _ => div().id(("picture", index)),
+    }
+    .size_full();
     if covered(message, ctx, index) {
         return face.child(notice(tr("common.spoiler"), cx));
     }

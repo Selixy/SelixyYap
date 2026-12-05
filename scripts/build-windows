@@ -18,4 +18,5 @@ source scripts/release-env x86_64-pc-windows-msvc
 # a nightly, by its version, and not a development build (src/build_info.rs).
 export SELIXYYAP_RELEASE=1
 cargo build --locked --release --target x86_64-pc-windows-msvc "${features[@]}"
-python3 scripts/package-windows.py --flavour "$flavour" "$@"
+# Git Bash on Windows has python, not python3.
+"$(type -P python3 || type -P python)" scripts/package-windows.py --flavour "$flavour" "$@"
