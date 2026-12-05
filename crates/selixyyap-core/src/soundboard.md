@@ -113,4 +113,5 @@ The files this call downloaded, the latest last.
 
 ## `decode`
 
-A sound's file, MP3 or Ogg, as 48 kHz interleaved stereo.
+A sound's file, MP3 or Ogg, as 48 kHz interleaved stereo, decoded by the
+decoding worker (`sandbox`).

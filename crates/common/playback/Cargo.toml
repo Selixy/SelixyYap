@@ -43,6 +43,9 @@ libc = "0.2"
 # server WebRTC already uses on Linux, without involving a call.
 libpulse-binding = { version = "2", default-features = false }
 libpulse-simple-binding = { version = "2", default-features = false }
+# The decoding worker shuts itself out of files and the network.
+landlock = "0.4"
+seccompiler = "0.5"
 
 [target.'cfg(windows)'.dependencies]
 # SelixyYap's own sound goes through WASAPI. sysinfo already builds this

@@ -3,6 +3,10 @@ fn main() -> anyhow::Result<()> {
     if let Some(ran) = selixyyap_instance::run_stream_worker() {
         return ran;
     }
+    if let Some(ran) = selixyyap_instance::run_decode_worker() {
+        return ran;
+    }
+    selixyyap_core::sandbox::isolate();
     let arguments: Vec<String> = std::env::args().skip(1).collect();
     selixyyap_gpui::run(&arguments)
 }

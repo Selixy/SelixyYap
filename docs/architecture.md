@@ -67,7 +67,11 @@ sidecar process; see [bridges](bridges.md).
 Media in `crates/selixyyap-core/src/`: `playback.rs` is the video playing in
 the conversation view, which `video_player.rs` plays in the stream worker.
 `stream_worker.rs` runs Go Live and video playback in a child process,
-`selixyyap --stream-worker`, so their memory goes when they stop. `video.rs`
+`selixyyap --stream-worker`, so their memory goes when they stop. Videos,
+GIFs turned into videos and soundboard sounds that others send are decoded
+in a second child, `selixyyap --decode-worker` (`playback/src/sandbox/`), with
+no environment, files, network or new privileges (landlock and seccomp on
+Linux), so a decoder's memory bug doesn't reach the keyring or the token. `video.rs`
 reads video files, `encode.rs` encodes Go Live and the camera, and
 `decode.rs` decodes a watched stream, each through C in `native/*.c`.
 `audio_io.rs` and `audio_io/` are SelixyYap's own sound devices.

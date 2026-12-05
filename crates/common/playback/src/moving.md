@@ -1,6 +1,7 @@
 # `moving.rs`
 
-How the model reads Lottie stickers and videos, which this crate decodes.
+How the model reads Lottie stickers and videos, which this crate decodes;
+videos go through the decoding worker (`sandbox`).
 
 ## `register_moving_pictures`
 

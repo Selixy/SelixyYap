@@ -1,0 +1,11 @@
+# sandbox
+
+- Qui : le travailleur de décodage, `selixyyap --decode-worker`. Il décode les médias venus d'autres personnes, que lisent des décodeurs en C (FFmpeg, libvpx, dav1d) : la première image et le rythme d'une vidéo animée (GIF converti, `gifv`, vignettes GIF), toutes ses images, et les sons de la soundboard.
+- Comment :
+  - `worker/` est le côté de l'appli. `isolate` (appelé par `main`) branche le travailleur ; `animation`, `frames` et `sound` lui envoient les octets par son entrée standard et lisent sa réponse. Un seul travailleur, lancé à la première demande puis réutilisé ; les demandes passent l'une après l'autre. S'il meurt ou répond de travers, il est tué, la demande rend « rien » (le média s'affiche en erreur) et la suivante en relance un. Sans `isolate` (tests, autres binaires), le décodage se fait dans le processus.
+  - `serve.rs` est le côté du travailleur : `run` le confine, puis lit les demandes l'une après l'autre jusqu'à la fin de son entrée.
+  - Le tube porte, par demande, un en-tête de 17 octets (genre, deux nombres, taille) puis les octets du média ; la réponse donne un octet « trouvé », puis les tailles, les délais et les pixels RGBA (ou les échantillons). Une demande dépasse 256 Mio : refusée.
+  - Le travailleur est lancé sans environnement (seuls `SELIXYYAP_LOG` et `LD_LIBRARY_PATH` passent), depuis `/`, et n'hérite que de ses trois flux : ni D-Bus, ni trousseau, ni écran.
+  - `confine.rs`, sous Linux : `PR_SET_PDEATHSIG` (il meurt avec l'appli), `PR_SET_NO_NEW_PRIVS`, puis landlock (ABI 6 au mieux : aucun accès aux fichiers, aucun port TCP, ni sockets abstraites ni signaux hors de lui), puis seccomp : une liste blanche (lecture et écriture des tubes, mémoire, fils, horloges, `prctl(PR_SET_NAME)`, `clone` de fils seulement). Tout autre appel système rend `ENOSYS` : ouvrir un fichier, créer une socket ou un processus échoue. Un noyau sans landlock, ou qui n'en a qu'une partie, l'écrit au journal et le travailleur continue avec seccomp.
+  - Windows et macOS : le décodage passe aussi par le travailleur, processus séparé sans environnement, sans confinement de plus pour l'instant.
+- Pourquoi : une faille mémoire d'un décodeur ne donne pas les droits de l'appli (trousseau, jeton Discord, dossier de données, réseau).

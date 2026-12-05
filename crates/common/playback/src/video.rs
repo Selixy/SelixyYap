@@ -57,7 +57,7 @@ const SEEK_SIZE: c_int = 0x10000;
 const SOUND_ONLY: c_int = 2;
 
 const ANIMATION_MS: u64 = 60_000;
-const ANIMATION_FRAMES: usize = 3600;
+pub(crate) const ANIMATION_FRAMES: usize = 3600;
 
 pub fn is_video(data: &[u8]) -> bool {
     data.get(4..8) == Some(b"ftyp") || data.starts_with(&[0x1a, 0x45, 0xdf, 0xa3])
@@ -253,16 +253,30 @@ impl Drop for Video<'_> {
     }
 }
 
-pub fn decode_animation(data: &[u8], width: u32, height: u32) -> Option<Picture> {
-    decode_kept_animation(data, width, height, None)
+pub struct Shown {
+    pub width: u32,
+    pub height: u32,
+    pub rgba: Vec<u8>,
+    pub delays: Vec<u32>,
 }
 
-pub fn decode_kept_animation(
-    data: &[u8],
-    width: u32,
-    height: u32,
-    kept: Option<&std::path::Path>,
-) -> Option<Picture> {
+impl Shown {
+    pub fn picture(self, data: &[u8], kept: Option<&std::path::Path>) -> Picture {
+        let animation = (self.delays.len() > 1).then(|| Animation::video(data, kept, self.delays));
+        Picture {
+            width: self.width,
+            height: self.height,
+            rgba: Pixels::new(self.width, self.height, self.rgba),
+            animation,
+        }
+    }
+}
+
+pub fn decode_animation(data: &[u8], width: u32, height: u32) -> Option<Picture> {
+    first_picture(data, width, height).map(|shown| shown.picture(data, None))
+}
+
+pub fn first_picture(data: &[u8], width: u32, height: u32) -> Option<Shown> {
     let mut video = Video::open(std::io::Cursor::new(data), false)?;
     let (width, height) = fit(video.width, video.height, width, height);
     let mut first = None;
@@ -308,18 +322,16 @@ pub fn decode_kept_animation(
         Some(end) if ended && end > last => (end - last).min(10_000) as u32,
         _ => delay,
     });
-    let rgba = first?;
-    let animation = (delays.len() > 1).then(|| Animation::video(data, kept, delays));
-    Some(Picture {
+    Some(Shown {
         width,
         height,
-        rgba: Pixels::new(width, height, rgba),
-        animation,
+        rgba: first?,
+        delays,
     })
 }
 
 pub fn frames(
-    file: AnimationReader,
+    file: impl Source + 'static,
     width: u32,
     height: u32,
 ) -> Box<dyn Iterator<Item = Vec<u8>>> {
@@ -338,7 +350,33 @@ pub fn frames(
                 Next::End => return None,
             }
         }
-    }))
+    }).take(ANIMATION_FRAMES))
+}
+
+pub fn decode_sound(data: &[u8], longest_seconds: usize) -> Result<Vec<i16>> {
+    use anyhow::Context;
+    let mut file = Video::open_sound(std::io::Cursor::new(data))
+        .context("not a sound SelixyYap can play")?;
+    let (rate, channels) = file.sound.context("the file has no sound")?;
+    let mut resampler = crate::video_player::Resampler::new(rate, channels);
+    let longest = longest_seconds * crate::audio_io::RATE as usize * 2;
+    let mut samples = Vec::new();
+    while samples.len() < longest && file.decode_sound()?.is_some() {
+        let sound = file.sound();
+        resampler.follow(sound.rate, sound.channels);
+        samples.extend(
+            resampler
+                .run(sound.samples)
+                .into_iter()
+                .map(|sample| (sample.clamp(-1.0, 1.0) * f32::from(i16::MAX)) as i16),
+        );
+    }
+    if samples.is_empty() {
+        bail!("the sound is empty");
+    }
+    samples.truncate(longest);
+    samples.shrink_to_fit();
+    Ok(samples)
 }
 
 #[cfg(test)]

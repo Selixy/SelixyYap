@@ -118,15 +118,28 @@ next one's time, and the last until the video's end, as a GIF's often
 lingers; any without a time, and a last the file gives no end, as long as
 the one before. A video that fails partway shows what came before.
 
-## `decode_kept_animation`
+## `Shown`
 
-[`decode_animation`], reading the frames from `kept` when it's `data`'s
-file, rather than from a copy of `data`.
+A video animation's first picture, its size and each picture's delay, as
+the decoding worker sends them back.
+
+## `Shown::picture`
+
+The animation as a picture, reading the frames from `kept` when it's
+`data`'s file, rather than from a copy of `data`.
+
+## `first_picture`
+
+What [`decode_animation`] decodes, before it becomes a picture.
+
+## `decode_sound`
+
+A sound file as 48 kHz stereo samples, `longest_seconds` at most.
 
 ## `frames`
 
 A video animation's pictures from the first, at `width` by `height`, each
-decoded as it's taken. One thread decodes them: they're small, and come
+decoded as it's taken, 3600 at most. One thread decodes them: they're small, and come
 one at a time.
 
 ## `tests::timeline`

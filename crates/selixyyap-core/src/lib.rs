@@ -79,6 +79,8 @@ pub use selixyyap_theme::standard_theme;
 #[cfg(feature = "discord")]
 pub use selixyyap_playback::stream_audio;
 #[cfg(feature = "discord")]
+pub use selixyyap_playback::sandbox;
+#[cfg(feature = "discord")]
 pub use selixyyap_playback::stream_worker;
 pub use selixyyap_theme::theme;
 #[cfg(feature = "discord")]

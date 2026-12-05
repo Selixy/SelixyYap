@@ -13,7 +13,7 @@ fn moving_frames(
     height: u32,
 ) -> Box<dyn Iterator<Item = Vec<u8>>> {
     match format {
-        AnimationFormat::Video => crate::video::frames(file, width, height),
+        AnimationFormat::Video => crate::sandbox::frames(file, width, height),
         _ => {
             let frames = match file {
                 AnimationReader::Memory(data) => {
@@ -43,7 +43,9 @@ fn video_pictures(
     height: u32,
     kept: Option<&std::path::Path>,
 ) -> Option<Option<Picture>> {
-    crate::video::is_video(data).then(|| crate::video::decode_kept_animation(data, width, height, kept))
+    crate::video::is_video(data).then(|| {
+        crate::sandbox::animation(data, width, height).map(|shown| shown.picture(data, kept))
+    })
 }
 
 #[cfg(feature = "discord")]
