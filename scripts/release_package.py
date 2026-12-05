@@ -23,7 +23,7 @@ def zip_directory(source, destination, modes=None):
     Windows doesn't keep, so the source snapshot is the same zipped anywhere."""
     # Nix inputs use an epoch timestamp, which predates ZIP's 1980 minimum.
     with zipfile.ZipFile(destination, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=6, strict_timestamps=False) as archive:
-        for path in sorted(source.rglob("*")):
+        for path in sorted(source.rglob("*"), key=lambda path: path.relative_to(source).as_posix()):
             if path.is_file():
                 relative = path.relative_to(source).as_posix()
                 info = zipfile.ZipInfo.from_file(path, source.name + "/" + relative, strict_timestamps=False)
