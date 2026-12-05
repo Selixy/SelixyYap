@@ -397,10 +397,10 @@ fn the_preview_lists_and_chooses_real_devices_across_calls() {
 fn preview_and_voice_switching_need_no_backend_and_voice_survives_navigation() {
     let mut app = Application::default();
     assert!(app.dispatch(Action::Preview).is_empty());
-    assert_eq!(app.state.messages.len(), 5);
+    assert_eq!(app.state.messages.len(), 8);
     app.dispatch(Action::SetDraft("Local message".into()));
     assert!(app.dispatch(Action::Send).is_empty());
-    assert_eq!(app.state.messages.len(), 6);
+    assert_eq!(app.state.messages.len(), 9);
     assert_eq!(app.state.messages.last().unwrap().body, "Local message");
     assert!(app.state.draft().is_empty());
     assert_eq!(

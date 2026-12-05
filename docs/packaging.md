@@ -23,7 +23,7 @@ one built on a distribution would. That's what lets the host's GPU driver,
 Mesa or NVIDIA's, load into it: a driver needs the glibc it was built for, and
 NVIDIA's must match the kernel module, so neither can come in the AppImage.
 Nothing else is bundled either. Besides the C and C++ runtimes, the binary
-links only GLib and PulseAudio's client, which every desktop has, and it
+links only GLib, PulseAudio's client, libxcb and libxkbcommon, which every desktop has, and it
 loads EGL, Vulkan, Wayland, X11 and PipeWire at runtime.
 
 The derivation fails if the binary links anything else, or asks for a glibc
@@ -302,13 +302,18 @@ the tag or release already exists, before anything builds, so raise the
 version first. Linux builds as Nightly's does. GPUI compiles its HLSL shaders
 with `fxc.exe` only on a Windows host, so Windows builds on `windows-latest`:
 `scripts/build-windows` in Git Bash, with the toolchain of
-`rust-toolchain.toml`, the runner's LLVM, NASM, the flake's libwebrtc and the
+`rust-toolchain.toml`, the runner's LLVM (allowed an older clang-cl than its MSVC STL asks for), a pinned NASM checked by its SHA-256, the flake's libwebrtc and the
 pinned Inno Setup, whose `ISCC.exe` (`INNO_SETUP_COMPILER`) makes the
 installer natively. `CARGO_HOME` stays out of the home folder, which the
 executable mustn't name. Both jobs zip the same source snapshot: Git keeps LF
 endings and the zip takes each file's mode from Git. The last job signs the
 sums with the `SELIXYYAP_STABLE_KEY` secret, the stable key without password,
-and fails if the repository has none. Run by hand (Run workflow), the workflow
+and fails if it is missing. The secret belongs to the repository's `release`
+environment, which only that job declares: it deploys from the `release`
+branch only and waits for the owner's approval in the Actions tab. Rulesets
+keep `main` and `release` from being deleted or force-pushed, and protect the
+`v*` tags. Both workflows pin every action to a full commit SHA, its version
+in a comment. Run by hand (Run workflow), the workflow
 builds both and publishes nothing.
 
 ## Signing releases
@@ -322,7 +327,8 @@ kinds of key sign, and the app takes each only for its own releases:
 - **Stable**, `stable.pub`, for every version that isn't a nightly. Its secret
   key is in `~/.minisign/selixyyap-stable.key` on the maintainer's machine,
   behind a password, and, without one, in the repository's
-  `SELIXYYAP_STABLE_KEY` secret for the Release workflow. `stable-backup.pub` is a second key,
+  `SELIXYYAP_STABLE_KEY` secret of the repository's `release` environment
+  for the Release workflow. `stable-backup.pub` is a second key,
   kept offline apart from the first, for when that one is lost or has to be
   retired: without it, installs would have to be updated by hand.
 - **Nightly**, `nightly.pub`, for nightlies only. Its secret key, without a

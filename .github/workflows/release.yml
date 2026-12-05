@@ -20,7 +20,7 @@ jobs:
     outputs:
       version: ${{ steps.version.outputs.version }}
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
       - id: version
         env:
           GH_TOKEN: ${{ github.token }}
@@ -40,17 +40,17 @@ jobs:
     steps:
       - name: Free disk space
         run: sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
         with:
           # Nix refuses a shallow Git repository as a flake.
           fetch-depth: 0
-      - uses: cachix/install-nix-action@v31
+      - uses: cachix/install-nix-action@3dc140bfc76c49fbd4dd958429132e3746bcb086 # v31.11.5
         with:
           github_access_token: ${{ github.token }}
       - name: Fetch the toolchain and crates
         run: nix develop path:./nix --command cargo fetch --locked
       - run: scripts/build-appimage
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
           name: linux
           path: target/dist/linux/SelixyYap-*
@@ -72,23 +72,28 @@ jobs:
       LK_CUSTOM_WEBRTC: D:\webrtc\win-x64-release
       LIBCLANG_PATH: C:\Program Files\LLVM\bin
       INNO_SETUP_COMPILER: D:\innosetup\ISCC.exe
+      # The runner's clang-cl is older than its MSVC STL asks for.
+      CXXFLAGS_x86_64_pc_windows_msvc: -D_ALLOW_COMPILER_AND_STL_VERSION_MISMATCH
       # Git Bash would turn the installers' /OPTIONS into paths.
       MSYS2_ARG_CONV_EXCL: "*"
     steps:
       # The source snapshot must match the Linux job's byte for byte.
       - run: git config --global core.autocrlf false
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
       - name: Install Rust
         run: |
           mkdir -p "$(cygpath -u "$CARGO_HOME")"
           rustup show active-toolchain || rustup toolchain install
-      - uses: Swatinem/rust-cache@v2
+      - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
         with:
           cache-on-failure: true
       - name: Install NASM
         run: |
-          choco install nasm --yes --no-progress
-          echo 'C:\Program Files\NASM' >> "$GITHUB_PATH"
+          curl --fail --location --silent --show-error --output "$RUNNER_TEMP/nasm.zip" \
+            https://www.nasm.us/pub/nasm/releasebuilds/2.16.03/win64/nasm-2.16.03-win64.zip
+          echo "3ee4782247bcb874378d02f7eab4e294a84d3d15f3f6ee2de2f47a46aa7226e6  $RUNNER_TEMP/nasm.zip" | sha256sum -c
+          unzip -q "$RUNNER_TEMP/nasm.zip" -d /d/nasm
+          echo 'D:\nasm\nasm-2.16.03' >> "$GITHUB_PATH"
       # The libwebrtc the flake's Windows shell pins.
       - name: Fetch LiveKit's libwebrtc
         run: |
@@ -105,7 +110,7 @@ jobs:
           "$RUNNER_TEMP/innosetup.exe" /VERYSILENT /SUPPRESSMSGBOXES /CURRENTUSER /NORESTART '/DIR=D:\innosetup' /NOICONS
           test -f /d/innosetup/ISCC.exe
       - run: scripts/build-windows discord
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
           name: windows
           path: target/dist/discord/SelixyYap-*
@@ -116,6 +121,9 @@ jobs:
     needs: [version, linux, windows]
     if: github.event_name == 'push'
     runs-on: ubuntu-latest
+    # Holds the stable signing key; the owner approves each run, from the
+    # release branch only.
+    environment: release
     permissions:
       contents: write
     env:
@@ -124,11 +132,11 @@ jobs:
       VERSION: ${{ needs.version.outputs.version }}
     steps:
       # Only for the public keys.
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
         with:
           sparse-checkout: packaging/keys
       - run: sudo apt-get install -y --no-install-recommends minisign
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
         with:
           path: dist
       - name: Sign

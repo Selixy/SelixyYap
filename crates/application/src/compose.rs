@@ -299,8 +299,8 @@ impl Application {
             messages.push(Arc::new(ChatMessage {
                 id: item.clone(),
                 item,
-                author: "You".into(),
-                sender: "You".into(),
+                author: selixyyap_i18n::i18n::tr("preview.you").into(),
+                sender: selixyyap_i18n::i18n::tr("preview.you").into(),
                 formatted: has_markdown(&body),
                 body,
                 time: "Local preview".into(),
