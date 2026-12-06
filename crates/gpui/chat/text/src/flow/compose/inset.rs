@@ -1,6 +1,7 @@
 use std::{ops::Range, sync::Arc};
 
 use gpui::{Hsla, RenderImage, SharedString, Window, px};
+use selixyyap_markdown::PlaceIcon;
 
 use super::Composed;
 use crate::inline::Pen;
@@ -20,6 +21,11 @@ pub(crate) enum Content {
         text: SharedString,
         ink: Hsla,
     },
+    Place {
+        icon: PlaceIcon,
+        size: f32,
+        ink: Hsla,
+    },
 }
 
 pub(crate) struct Inset {
@@ -32,6 +38,7 @@ impl Inset {
         match &self.content {
             Content::Picture { alt, .. } => alt,
             Content::Words { text, .. } => text,
+            Content::Place { icon, .. } => icon.copy(),
         }
     }
 }
@@ -43,7 +50,7 @@ fn fills(target: f32, base: f32, fill: f32) -> usize {
     ((target - base) / fill).ceil().max(0.0) as usize
 }
 
-fn width_of(text: &'static str, pen: &Pen, window: &Window) -> f32 {
+pub(crate) fn width_of(text: &'static str, pen: &Pen, window: &Window) -> f32 {
     let run = pen.blank(text.len());
     let line = window
         .text_system()

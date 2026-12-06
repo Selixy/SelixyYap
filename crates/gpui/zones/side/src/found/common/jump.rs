@@ -14,7 +14,7 @@ pub fn jumping(
     let forward = context.handler.clone();
     let target = session.clone();
     context.handler = Rc::new(move |event, window, cx| match event {
-        ChatEvent::Jump(item) => {
+        ChatEvent::Jump(item) | ChatEvent::ReplyJump { item, .. } => {
             target.update(cx, |session, cx| jump(session, item.clone(), cx));
         }
         ChatEvent::Menu { .. } if surface == Surface::Pins => {}

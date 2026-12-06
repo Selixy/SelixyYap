@@ -704,7 +704,7 @@ impl Application {
             .map(|choice| choice.value.clone())
             .collect();
         if values.len() < menu.min || values.len() > menu.max {
-            self.state.notice = Some("Choose the required number of options.".into());
+            self.state.notice = Some(crate::notice::said("notice.choose_the_required_number_of_options", &[]));
             return vec![];
         }
         let menu = self.state.select_menu.take().unwrap();
@@ -856,7 +856,7 @@ impl Application {
             self.command_answered(nonce, None, false);
         }
         let Some(mut modal) = InteractionModal::parse(raw) else {
-            self.state.notice = Some("SelixyYap couldn't show this app's form.".into());
+            self.state.notice = Some(crate::notice::said("notice.couldn_t_show_this_app_s_form", &[]));
             return;
         };
         if modal.guild_id.is_none() {
@@ -978,10 +978,9 @@ impl Application {
             .saturating_sub(field.files.len())
             .min(MOST_FILES.saturating_sub(carried));
         if files.len() > room {
-            let notice = format!(
-                "{} takes up to {} files.",
-                field.label,
-                field.max_values.min(MOST_FILES)
+            let notice = crate::notice::said(
+                "notice.takes_up_to_files",
+                &[&field.label, &field.max_values.min(MOST_FILES)],
             );
             field.files.extend(files.into_iter().take(room));
             self.state.notice = Some(notice);
@@ -1795,7 +1794,7 @@ mod tests {
         });
         assert_eq!(
             app.state.notice.as_deref(),
-            Some("Screenshots takes up to 2 files.")
+            Some(crate::notice::said("notice.takes_up_to_files", &[&"Screenshots", &2]).as_str())
         );
         app.dispatch(Action::RemoveModalFile { index: 4, file: 0 });
         app.dispatch(Action::AddModalFiles {

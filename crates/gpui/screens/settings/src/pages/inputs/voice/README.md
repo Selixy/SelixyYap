@@ -1,8 +1,11 @@
 # Page Voix & Vidéo
 
-Micro et haut-parleur, volumes, profil d'entrée audio, suppression du bruit, et les sons des appels.
+Toutes les sections de la page, dans l'ordre du client web : Voix, Caméra, Streaming, Sons, Soundboard, Avancé.
 
-- `page.rs` : les sections Voix et Sons.
-- `devices/` : choix du micro et du haut-parleur, curseurs de volume d'entrée et de sortie.
-- `profile.rs` : profil d'entrée (Isolement de la voix, Studio, Personnalisés), suppression du bruit, appuyer pour parler, contrôle automatique de gain et réduction de l'écho.
-- `sounds.rs` : activation et aperçu des sons d'appels ; les quatre premiers sont affichés, la rangée « Afficher N sons de plus » déplie les autres.
+- `mod.rs` : assemble les sections de la page.
+- `input/` : la section Voix (micro, haut-parleur, test, profil d'entrée audio, suppression du bruit, réglages avancés).
+- `video/` : les sections Caméra et Streaming.
+- `sounds/` : la section Sons (activation et aperçu des sons d'appels) et la section Soundboard.
+- `advanced.rs` : la section Avancé (paramètres de diagnostic, réinitialisation).
+
+Les contrôles qui n'ont pas de réglage dans le modèle de réglages (aperçus caméra et stream, test du micro, Soundboard hors volume) sont affichés désactivés.

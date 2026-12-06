@@ -6,13 +6,17 @@ use selixyyap_gpui_signin::{Notices, SignIn};
 use super::{account::Screen, theme::Followed};
 use crate::{
     system::{closing, follow_bounds},
-    window::frame::{TitleBar, resize_edges},
+    window::{
+        connecting::Connecting,
+        frame::{TitleBar, resize_edges},
+    },
 };
 
 pub struct Shell {
     pub(super) session: Entity<Session>,
     title: Entity<TitleBar>,
     notices: Entity<Notices>,
+    connecting: Entity<Connecting>,
     pub(super) screen: Screen,
     pub(super) followed: Option<Followed>,
     pub(super) adding: Option<Entity<SignIn>>,
@@ -40,6 +44,7 @@ impl Shell {
         let mut shell = Self {
             title: cx.new(|cx| TitleBar::new(session.clone(), window, cx)),
             notices: cx.new(|cx| Notices::new(session.clone(), window, cx)),
+            connecting: cx.new(|cx| Connecting::new(session.clone(), window, cx)),
             session,
             screen,
             followed: None,
@@ -66,9 +71,9 @@ impl Render for Shell {
             (Screen::SignedOut(signin), _) => root.child(signin.clone()),
             (Screen::SignedIn(_), Some(adding)) => root.child(adding.clone()),
             (Screen::SignedIn(workspace), None) => root
-                .child(self.notices.clone())
-                .child(workspace.body(cx))
-                .children(workspace.overlays()),
+                .child(workspace.body(self.notices.clone().into(), cx))
+                .children(workspace.overlays())
+                .child(self.connecting.clone()),
         };
         root.children(resize_edges(window))
     }

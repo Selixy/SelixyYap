@@ -10,8 +10,9 @@ impl Composer {
         window: &mut Window,
         cx: &mut Context<'_, Self>,
     ) {
-        let state = session.read(cx).state();
-        let facts = Facts::of(state);
+        let app = session.read(cx).app();
+        let state = &app.state;
+        let facts = Facts::of(app);
         let wanted = match state.edit() {
             Some(edit) if facts.banner == Some(Banner::Edit) => edit.text.as_str(),
             _ => state.draft(),

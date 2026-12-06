@@ -41,6 +41,8 @@ pub(super) const CATPPUCCIN_MOCHA: Theme = Theme {
     avatar: rgb(0x6c7086),
     scrollbar_thin: rgb(0x6c7086),
     scrollbar_auto: rgb(0x6c7086),
+    surface_highest: rgb(0x313244),
+    border_normal: rgb(0x313244),
 };
 
 pub(super) const CATPPUCCIN_LATTE: Theme = Theme {
@@ -84,4 +86,6 @@ pub(super) const CATPPUCCIN_LATTE: Theme = Theme {
     avatar: rgb(0x7c7f93),
     scrollbar_thin: rgb(0x8c8fa1),
     scrollbar_auto: rgb(0x8c8fa1),
+    surface_highest: rgb(0xe6e9ef),
+    border_normal: rgb(0xccd0da),
 };

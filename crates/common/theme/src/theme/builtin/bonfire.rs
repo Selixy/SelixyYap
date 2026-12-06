@@ -41,6 +41,8 @@ pub(crate) const BONFIRE: Theme = Theme {
     avatar: rgb(0x5c5e66),
     scrollbar_thin: rgb(0x5f606a),
     scrollbar_auto: rgb(0x666770),
+    surface_highest: rgb(0x2c2d32),
+    border_normal: rgba(0x97979f33),
 };
 
 impl Theme {

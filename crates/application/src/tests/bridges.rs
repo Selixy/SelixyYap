@@ -29,6 +29,7 @@ fn bridged_rooms_join_the_list_and_can_be_pinned_across_networks() {
 }
 
 #[test]
+#[cfg(feature = "bridges")]
 fn linking_shows_its_warning_then_asks_the_sidecar() {
     let mut app = Application::default();
     app.dispatch(Action::BridgeWarn(Network::Messenger));

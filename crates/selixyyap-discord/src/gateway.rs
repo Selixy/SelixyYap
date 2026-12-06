@@ -100,6 +100,7 @@ fn presence_window() -> Duration {
     }
 }
 const MEMBERS_HELD: Duration = Duration::from_secs(5 * 60);
+pub(crate) const RESUMING: &str = "SELIXYYAP_RESUMING";
 const RESUME_TRIES: u32 = 3;
 #[cfg(not(test))]
 const RESUME_WAIT: Duration = Duration::from_secs(1);
@@ -539,7 +540,7 @@ impl Connection {
                 Ok(()) => return,
                 Err(error) => error,
             };
-            if let Err(error) = self.resume(lost).await {
+            if let Err(error) = self.resume(lost, &events).await {
                 let _ = events.send(Err(error));
                 return;
             }
@@ -672,7 +673,11 @@ impl Connection {
         Ok(())
     }
 
-    async fn resume(&mut self, lost: anyhow::Error) -> Result<()> {
+    async fn resume(
+        &mut self,
+        lost: anyhow::Error,
+        events: &mpsc::UnboundedSender<Result<Dispatch>>,
+    ) -> Result<()> {
         let resumable = lost.downcast_ref::<Invalidated>().is_none()
             && !lost
                 .downcast_ref::<Closed>()
@@ -683,6 +688,11 @@ impl Connection {
             return Err(lost);
         };
         tracing::info!(error = %lost, "resuming the Discord gateway session");
+        let resuming = Dispatch {
+            event: Event::Other(RESUMING.to_owned()),
+            data: Value::Null,
+        };
+        let _ = events.send(Ok(resuming));
         let url = format!("{}{QUERY}", resume_url.trim_end_matches('/'));
         loop {
             if self.resumes >= RESUME_TRIES {
@@ -996,6 +1006,12 @@ mod tests {
         peer.sequence = 2;
         peer.dispatch("MESSAGE_CREATE", json!({"id": "2"})).await;
         peer.dispatch("RESUMED", json!({})).await;
+        let resuming = next(&mut gateway).await.unwrap();
+        assert_eq!(
+            resuming.event.name(),
+            RESUMING,
+            "the session hears of the resume"
+        );
         let missed = next(&mut gateway).await.unwrap();
         assert_eq!(missed.data["id"], "2");
         assert_eq!(next(&mut gateway).await.unwrap().event, Event::Resumed);
@@ -1071,6 +1087,7 @@ mod tests {
         assert_eq!(peer.command().await["op"], RESUME);
         drop(peer);
         drop(discord);
+        assert_eq!(next(&mut gateway).await.unwrap().event.name(), RESUMING);
         let error = timeout(Duration::from_secs(20), gateway.next())
             .await
             .expect("the session still waits")

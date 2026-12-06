@@ -1,4 +1,4 @@
-use gpui::{Pixels, Point};
+use gpui::{Corner, Pixels, Point};
 use selixyyap_core::{emoji::card, mention, spoiler};
 use selixyyap_markdown::{AUTHOR_LINK, JUMP_LINK, PINS_LINK};
 
@@ -35,6 +35,10 @@ pub enum ChatEvent {
         index: usize,
     },
     Jump(String),
+    ReplyJump {
+        item: String,
+        from: String,
+    },
     Pins,
     Thread(String),
     React {
@@ -47,6 +51,7 @@ pub enum ChatEvent {
         item: String,
         answer: u64,
     },
+    Unvote(String),
     Attachment {
         item: String,
         index: usize,
@@ -58,8 +63,13 @@ pub enum ChatEvent {
     AddReaction {
         item: String,
         position: Point<Pixels>,
+        anchor: Corner,
     },
     HoverReaction(Option<(String, String)>),
+    ShowReactions {
+        item: String,
+        key: String,
+    },
 }
 
 impl ChatEvent {

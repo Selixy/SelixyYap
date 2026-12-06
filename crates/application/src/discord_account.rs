@@ -436,8 +436,11 @@ impl Application {
             self.state.account_status = Some(match &snapshot.status {
                 Status::Online => "Online".into(),
                 Status::Connecting => "Connecting to Discord...".into(),
+                Status::Reconnecting => "Can't reach Discord. Reconnecting...".into(),
                 Status::Offline(reason) => reason.clone(),
             });
+            self.state.discord_connecting =
+                matches!(snapshot.status, Status::Connecting | Status::Reconnecting);
         }
         self.state.discord_linked = true;
         self.state.discord_user.clone_from(&snapshot.user_id);

@@ -41,29 +41,67 @@ pub struct Channels {
     pub(super) aside: Option<OpenChannel>,
     pub(super) recent: Vec<OpenChannel>,
     pub(super) previews: SharedPreviews,
-    pub(super) typing: HashMap<String, HashMap<String, (String, Instant)>>,
+    pub(super) typing: HashMap<String, Vec<Typist>>,
     pub(super) typed: Option<(String, Instant)>,
     pub(super) searches: Arc<std::sync::atomic::AtomicU64>,
+}
+
+pub(super) struct Typist {
+    pub(super) user: String,
+    pub(super) name: String,
+    pub(super) until: Instant,
 }
 
 pub(super) const SEARCH_PAUSE: Duration = Duration::from_millis(300);
 
 impl Channels {
-    pub(super) fn typing_changed(&mut self, room: &str, events: &UnboundedSender<Event>) {
-        let now = Instant::now();
-        let mut names = Vec::new();
-        if let Some(typing) = self.typing.get_mut(room) {
-            typing.retain(|_, (_, until)| *until > now);
-            names = typing.values().map(|(name, _)| name.clone()).collect();
-            names.sort();
-            if typing.is_empty() {
-                self.typing.remove(room);
-            }
-        }
+    pub(super) fn typing_changed(
+        &mut self,
+        room: &str,
+        discord: Option<&Discord>,
+        events: &UnboundedSender<Event>,
+    ) {
+        let people = discord.map(|discord| discord.snapshots().borrow().clone());
+        let names = self.typing_names(room, people.as_deref());
         let _ = events.send(Event::Typing {
             room: room.to_owned(),
             names,
         });
+    }
+
+    fn typing_names(&mut self, room: &str, people: Option<&Snapshot>) -> Vec<String> {
+        let now = Instant::now();
+        let Some(typing) = self.typing.get_mut(room) else {
+            return Vec::new();
+        };
+        typing.retain(|typist| {
+            typist.until > now
+                && people.is_none_or(|people| {
+                    let user = &typist.user;
+                    !people.blocked.contains(user) && !people.ignored.contains(user)
+                })
+        });
+        let names = typing.iter().map(|typist| typist.name.clone()).collect();
+        if typing.is_empty() {
+            self.typing.remove(room);
+        }
+        names
+    }
+
+    pub(super) fn typed_by(&mut self, room: &str, user: &str, name: String) {
+        let until = Instant::now() + TYPING;
+        let typing = self.typing.entry(room.to_owned()).or_default();
+        match typing.iter_mut().find(|typist| typist.user == user) {
+            Some(typist) => {
+                typist.name = name;
+                typist.until = until;
+            }
+            None => typing.push(Typist {
+                user: user.to_owned(),
+                name,
+                until,
+            }),
+        }
     }
 
     pub(super) fn close(&mut self) {
@@ -165,6 +203,37 @@ mod tests {
             rgba: selixyyap_model::chat::Pixels::new(0, 0, vec![0; bytes]),
             ..Default::default()
         })
+    }
+
+    fn typing(channels: &mut Channels, user: &str) {
+        channels.typed_by("room", user, format!("name-{user}"));
+    }
+
+    #[test]
+    fn typists_keep_their_order_of_arrival() {
+        let mut channels = Channels::default();
+        for user in ["b", "a", "c", "a"] {
+            typing(&mut channels, user);
+        }
+        assert_eq!(
+            channels.typing_names("room", None),
+            ["name-b", "name-a", "name-c"]
+        );
+    }
+
+    #[test]
+    fn blocked_and_ignored_typists_leave_the_line() {
+        let mut channels = Channels::default();
+        for user in ["a", "b", "c"] {
+            typing(&mut channels, user);
+        }
+        let people = Snapshot {
+            blocked: Arc::from(["a".to_owned()]),
+            ignored: Arc::from(["c".to_owned()]),
+            ..Default::default()
+        };
+        assert_eq!(channels.typing_names("room", Some(&people)), ["name-b"]);
+        assert_eq!(channels.typing_names("room", None), ["name-b"]);
     }
 
     #[test]

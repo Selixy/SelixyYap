@@ -66,7 +66,7 @@ fn menus_offer_what_fits_their_conversation_or_server() {
     app.apply(Event::Rooms(RoomIndex { rooms, servers }));
     assert_eq!(
         app.state.menu_choices("dm"),
-        [Profile, Pin, Archive, CopyLink, CopyId]
+        [Profile, Pin, Call, Archive, CopyLink, CopyId]
     );
     assert_eq!(
         app.state.menu_choices("general"),
@@ -74,7 +74,7 @@ fn menus_offer_what_fits_their_conversation_or_server() {
     );
     assert_eq!(
         app.state.menu_choices("lounge"),
-        [JoinVoice, Archive, CopyLink, CopyId]
+        [JoinVoice, OpenChat, Archive, CopyLink, CopyId]
     );
     assert_eq!(
         app.state.menu_choices("friends"),
@@ -106,10 +106,14 @@ fn menus_offer_what_fits_their_conversation_or_server() {
 
     let mut app = Application::default();
     app.dispatch(Action::Preview);
-    assert_eq!(app.state.menu_choices("lounge"), [JoinVoice]);
+    assert_eq!(app.state.menu_choices("lounge"), [JoinVoice, OpenChat]);
     assert!(app.state.menu_choices("friends").is_empty());
     app.dispatch(Action::RequestJoinVoice("lounge".into()));
-    assert!(app.state.menu_choices("lounge").is_empty(), "already in it");
+    assert_eq!(
+        app.state.menu_choices("lounge"),
+        [OpenChat],
+        "already in it"
+    );
 
     #[cfg(feature = "discord")]
     {
@@ -566,23 +570,20 @@ fn a_discord_dms_menu_manages_its_person_and_notifications() {
 }
 
 #[test]
-fn matrix_peoples_menus_offer_a_dm_but_not_to_this_account() {
+fn a_dms_person_menu_is_its_conversations_and_a_friend_can_be_messaged() {
     use MenuChoice::*;
     let mut app = connected();
-    assert_eq!(app.state.person_choices("@alice:test"), [Profile, CopyId]);
+    app.state.discord_friends = Arc::from(["77".to_owned()]);
     assert_eq!(
         app.state.person_choices("@dm:preview.local"),
-        [Profile, Pin, Archive, CopyId]
+        [Profile, Pin, Call, Archive, CopyId]
     );
-    assert_eq!(
-        app.state.person_choices("@bob:test"),
-        [Profile, Message, CopyId]
-    );
+    assert_eq!(app.state.person_choices("77"), [Message, CopyId]);
     app.dispatch(Action::SelectRoom("general".into()));
     app.dispatch(Action::MessagePerson("@dm:preview.local".into()));
     assert_eq!(app.state.selected.as_deref(), Some("dm"));
     assert!(matches!(
-        app.dispatch(Action::MessagePerson("@bob:test".into())).as_slice(),
-        [Effect::Backend(Command::StartDm { id, discord: false })] if id == "@bob:test"
+        app.dispatch(Action::MessagePerson("77".into())).as_slice(),
+        [Effect::Backend(Command::StartDm { id, discord: true })] if id == "77"
     ));
 }

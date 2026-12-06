@@ -105,3 +105,23 @@ sleep pour afficher le contenu puis retour au sleep » (Selixy). La batterie est
   appliquait déjà la matrice des sprites monochromes ; `paint_glyph` passe la matrice unité.
 - Sert au gummy des styles de pseudo : chaque lettre s'étire en largeur et en hauteur autour de
   son centre sans déplacer les autres, comme un `transform: scaleX() scaleY()` du web.
+
+## Fondu des masques de contenu
+
+`ContentMask` porte, en plus de ses bornes, un `ContentFade { start, end }` (`src/window.rs`) :
+un masque alpha vertical, en coordonnées de fenêtre. Le contenu est opaque au-dessus de `start`,
+s'efface linéairement jusqu'à `end` et reste transparent en dessous ; un fondu dont `end` n'est
+pas sous `start` (le défaut, tout à zéro) ne change rien. `ContentMask::clip(bounds)` construit un
+masque sans fondu ; `intersect` garde le fondu du masque intérieur, ou celui de l'extérieur si
+l'intérieur n'en a pas : un `overflow_hidden` ou une liste dans le sous-arbre gardent le fondu.
+
+- Linux (`platform/blade/shaders.wgsl`) : `fade_out` multiplie l'alpha (et la couleur en alpha
+  prémultiplié) de chaque fragment des quads, ombres, soulignés, sprites mono et polychromes ;
+  la rastérisation des tracés reçoit le fondu par `PathRasterizationVertex::fade`. Les surfaces
+  vidéo (`SurfaceParams`) gardent leurs seules bornes.
+- macOS (en-tête généré par cbindgen, `build.rs` exporte `ContentFade`) et Windows
+  (`platform/windows/shaders.hlsl`, `struct ContentMask`) suivent la nouvelle disposition des
+  primitives mais n'appliquent pas le fondu.
+- Le coût est nul sans fondu : le fragment ne fait qu'une comparaison.
+
+Utilisé par `faded` du kit (`crates/gpui/kit/src/layout/fade/`).

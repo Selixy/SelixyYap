@@ -78,12 +78,12 @@ fn a_reply_mentions_its_author_unless_switched_off() {
     let Command::Send { body, options, .. } = send_command(app.dispatch(Action::Send)) else {
         unreachable!()
     };
-    assert_eq!(body, "@silent hi", "Matrix has no silent messages");
+    assert_eq!(body, "hi", "the silent marker leaves the text");
     assert_eq!(
         options,
         selixyyap_model::chat::SendOptions {
             quiet_reply: true,
-            silent: false
+            silent: true
         }
     );
 }
@@ -349,19 +349,6 @@ fn files_wait_in_the_composer_until_sent() {
         "sent files leave the composer"
     );
     app.dispatch(Action::Stage(vec![picture.clone(), notes]));
-    app.dispatch(Action::ToggleSpoiler(0));
-    assert!(
-        !app.state.staged()[0].spoiler,
-        "Matrix has no spoiler files"
-    );
-    let room = app
-        .state
-        .rooms
-        .iter_mut()
-        .map(Arc::make_mut)
-        .find(|room| room.id == "dm")
-        .unwrap();
-    room.capabilities = Network::Discord.capabilities();
     app.dispatch(Action::ToggleSpoiler(1));
     app.dispatch(Action::ToggleSpoiler(1));
     app.dispatch(Action::ToggleSpoiler(0));

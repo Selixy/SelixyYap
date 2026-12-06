@@ -32,6 +32,7 @@ pub fn inline(markdown: &str) -> Vec<Run> {
             link,
             color: style.colors.last().copied(),
             emoji: None,
+            icon: None,
         };
         match runs.last_mut() {
             Some(last) if last.same_style(&run) => last.text.push_str(text),

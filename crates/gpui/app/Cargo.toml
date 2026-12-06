@@ -43,6 +43,7 @@ selixyyap-instance = { path = "../../common/instance", features = ["discord", "w
 selixyyap-core = { path = "../../selixyyap-core", default-features = false, features = ["discord"] }
 selixyyap-dialogs = { path = "../../common/dialogs" }
 anyhow.workspace = true
+image = { version = "0.25", default-features = false, features = ["webp"] }
 tokio.workspace = true
 tracing.workspace = true
 

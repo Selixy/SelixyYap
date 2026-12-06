@@ -566,7 +566,10 @@ SelixyYap is back, rather than showing an error.
   server shows as a mention, and clicking it opens the channel, a voice
   channel's chat without joining its call. Any other shows as `#channel`.
 - Who else is typing shows above the composer, for ten seconds after Discord
-  last said so or until their message arrives. Writing tells Discord Alice is
+  last said so or until their message arrives. Names come in the order the
+  people first started, and someone who types again keeps their place. Blocked
+  and ignored people never show, even if they were blocked or ignored while
+  typing, and neither does someone whose name SelixyYap doesn't know yet. Writing tells Discord Alice is
   typing, at most every eight seconds, unless a setting turns it off. In the
   DM list, someone typing in a DM replaces that row's status line with three
   pulsing dots (the kit's `Spinner::typing`, also used above the composer);

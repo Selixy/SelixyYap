@@ -433,6 +433,32 @@ impl ListState {
         None
     }
 
+    /// Get the bounds for the given item in window coordinates, above the
+    /// scroll top too, if it and every item between it and the scroll top
+    /// have been measured.
+    pub fn measured_bounds_for_item(&self, ix: usize) -> Option<Bounds<Pixels>> {
+        let state = &*self.0.borrow();
+        let bounds = state.last_layout_bounds.unwrap_or_default();
+        let scroll_top = state.logical_scroll_top();
+        let mut cursor = state.items.cursor::<ListItemSummary>(());
+        let top: ListItemSummary = cursor.summary(&Count(scroll_top.item_ix), Bias::Right);
+        let mut cursor = state.items.cursor::<ListItemSummary>(());
+        let before: ListItemSummary = cursor.summary(&Count(ix), Bias::Right);
+        if top.unrendered_count != before.unrendered_count {
+            return None;
+        }
+        let mut cursor = state.items.cursor::<Count>(());
+        cursor.seek(&Count(ix), Bias::Right);
+        let Some(&ListItem::Measured { size, .. }) = cursor.item() else {
+            return None;
+        };
+        let top = bounds.top() + before.height - top.height - scroll_top.offset_in_item;
+        Some(Bounds::from_corners(
+            point(bounds.left(), top),
+            point(bounds.right(), top + size.height),
+        ))
+    }
+
     /// Call this method when the user starts dragging the scrollbar.
     ///
     /// This will prevent the height reported to the scrollbar from changing during the drag
@@ -828,7 +854,7 @@ impl StateInner {
                 let mut item_origin = bounds.origin + Point::new(px(0.), padding.top);
                 item_origin.y -= layout_response.scroll_top.offset_in_item;
                 for item in &mut layout_response.item_layouts {
-                    window.with_content_mask(Some(ContentMask { bounds }), |window| {
+                    window.with_content_mask(Some(ContentMask::clip(bounds)), |window| {
                         item.element.prepaint_at(item_origin, window, cx);
                     });
 
@@ -1083,7 +1109,7 @@ impl Element for List {
         cx: &mut App,
     ) {
         let current_view = window.current_view();
-        window.with_content_mask(Some(ContentMask { bounds }), |window| {
+        window.with_content_mask(Some(ContentMask::clip(bounds)), |window| {
             for item in &mut prepaint.layout.item_layouts {
                 item.element.paint(window, cx);
             }

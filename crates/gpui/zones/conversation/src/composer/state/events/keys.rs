@@ -38,6 +38,11 @@ impl Composer {
 
     fn pressed(&mut self, event: &KeyDownEvent, _: &mut Window, cx: &mut Context<'_, Self>) {
         let stroke = &event.keystroke;
+        if self.more && stroke.key == "escape" {
+            cx.stop_propagation();
+            self.more = false;
+            return cx.notify();
+        }
         let command = stroke.modifiers.secondary() && !stroke.modifiers.alt;
         let tab = match stroke.key.as_str() {
             "tab" if !stroke.modifiers.control && !stroke.modifiers.alt => {

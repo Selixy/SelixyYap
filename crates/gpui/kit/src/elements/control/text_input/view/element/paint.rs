@@ -108,7 +108,7 @@ impl Element for TextElement {
         let Some(prepared) = prepared.take() else {
             return;
         };
-        window.with_content_mask(Some(ContentMask { bounds }), |window| {
+        window.with_content_mask(Some(ContentMask::clip(bounds)), |window| {
             for quad in prepared.selection {
                 window.paint_quad(quad);
             }

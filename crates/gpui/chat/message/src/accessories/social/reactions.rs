@@ -1,11 +1,14 @@
 use gpui::{
-    AnyElement, App, FontWeight, HighlightStyle, InteractiveElement, IntoElement, ParentElement,
-    SharedString, StatefulInteractiveElement, Styled, StyledText, div, px,
+    AnyElement, App, Corner, FontWeight, InteractiveElement, IntoElement, ParentElement,
+    SharedString, StatefulInteractiveElement, Styled, div, px,
 };
 use selixyyap_chat_core::{ChatContext, ChatEvent};
 use selixyyap_core::chat::{ChatMessage, Reaction};
 use selixyyap_core::reaction_words::reaction_text;
-use selixyyap_gpui_kit::{above_tip, color, metrics, theme};
+use selixyyap_core::i18n::tr;
+use selixyyap_gpui_kit::{
+    Glyph, HoverTip, Icon, color, metrics, place_above, rich_bubble, theme,
+};
 
 use crate::common::*;
 
@@ -25,18 +28,34 @@ fn hover_tip(
         &hover.names,
         hover.count,
     );
-    let bold = HighlightStyle {
-        font_weight: Some(FontWeight::BOLD),
-        ..Default::default()
-    };
-    let text = StyledText::new(words.text)
-        .with_highlights(words.bold.into_iter().map(|range| (range, bold)));
     let content = line()
         .items_center()
         .gap(px(metrics::SPACE_SM))
         .child(emoji(ctx, message, &hover.key, metrics::REACTION_TIP_EMOJI))
-        .child(div().child(text));
-    Some(above_tip(content.into_any_element(), cx).into_any_element())
+        .child(div().child(words.text));
+    let (item, key) = (message.item.clone(), reaction.key.clone());
+    let (watch, opener) = (ctx.clone(), ctx.clone());
+    let bubble = rich_bubble(cx)
+        .id(SharedString::from(format!("reaction-tip-{key}")))
+        .cursor_pointer()
+        .on_hover({
+            let (item, key) = (item.clone(), key.clone());
+            move |over: &bool, window, cx| {
+                let hovered = over.then(|| (item.clone(), key.clone()));
+                watch.emit(&ChatEvent::HoverReaction(hovered), window, cx);
+            }
+        })
+        .on_click(move |_, window, cx| {
+            cx.stop_propagation();
+            opener.emit(&ChatEvent::HoverReaction(None), window, cx);
+            let event = ChatEvent::ShowReactions {
+                item: item.clone(),
+                key: key.clone(),
+            };
+            opener.emit(&event, window, cx);
+        })
+        .child(content);
+    Some(place_above(bubble, metrics::RICH_TOOLTIP_GAP).into_any_element())
 }
 
 fn chip(message: &ChatMessage, ctx: &ChatContext, reaction: &Reaction, cx: &App) -> AnyElement {
@@ -97,6 +116,7 @@ fn chip(message: &ChatMessage, ctx: &ChatContext, reaction: &Reaction, cx: &App)
 
 fn add_reaction_button(message: &ChatMessage, ctx: &ChatContext, cx: &App) -> AnyElement {
     let theme = theme(cx);
+    let group = "add-reaction-chip";
     let face = line()
         .h(px(metrics::REACTION_HEIGHT))
         .w(px(metrics::REACTION_ADD_WIDTH))
@@ -107,25 +127,33 @@ fn add_reaction_button(message: &ChatMessage, ctx: &ChatContext, cx: &App) -> An
         .items_center()
         .justify_center()
         .child(
-            selixyyap_gpui_kit::Glyph::new(selixyyap_gpui_kit::Icon::SmilePlus)
+            Glyph::new(Icon::SmilePlus)
                 .size(metrics::REACTION_ADD_ICON)
-                .color(color(theme.secondary)),
+                .color(color(theme.secondary))
+                .group_hover(group, color(theme.text)),
         );
     let item = message.item.clone();
     let ctx = ctx.clone();
-    div()
-        .id("add-reaction-chip")
+    let (measured, probe) = measure();
+    let button = div()
+        .id(group)
+        .group(group)
+        .relative()
         .cursor_pointer()
-        .on_click(move |event, window, cx| {
+        .on_click(move |_, window, cx| {
             cx.stop_propagation();
+            let anchor = Corner::TopLeft;
             let event = ChatEvent::AddReaction {
                 item: item.clone(),
-                position: event.position(),
+                position: picker_corner(measured.get(), anchor),
+                anchor,
             };
             ctx.emit(&event, window, cx);
         })
         .child(face)
-        .into_any_element()
+        .child(probe);
+    let id = SharedString::from(format!("add-reaction-tip-{}", message.item));
+    HoverTip::new(id, tr("common.add_reaction"), button).into_any_element()
 }
 
 pub(crate) fn reactions(message: &ChatMessage, ctx: &ChatContext, cx: &App) -> Option<AnyElement> {

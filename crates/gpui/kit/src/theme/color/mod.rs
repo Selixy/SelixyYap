@@ -1,3 +1,5 @@
+mod notice;
+mod poll;
 mod text;
 mod wash;
 
@@ -7,6 +9,8 @@ use selixyyap_theme::{
     theme::Colour,
 };
 
+pub use notice::*;
+pub use poll::*;
 pub use text::*;
 pub use wash::*;
 
@@ -26,9 +30,13 @@ pub fn rgb_color(rgb: u32) -> Hsla {
 }
 
 pub fn card_block_color() -> Hsla {
+    wash_color(CONTROL_HOVER_WASH)
+}
+
+pub fn wash_color(alpha: f32) -> Hsla {
     color(
         backdrop::Rgba {
-            a: CONTROL_HOVER_WASH,
+            a: alpha,
             ..backdrop::WASH
         }
         .into(),

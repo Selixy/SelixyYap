@@ -9,9 +9,11 @@ Les icônes de la liste ci-dessous remplacent celles de Solar ou de Lucide ; la 
 | `bell.svg` | common.notification_settings | Cloche, Paramètres de notification |
 | `calendar-filled.svg` | — | Calendrier plein (liste des salons) |
 | `chat-arrow-right.svg` | window_bar.jump_to_message | Bulle avec flèche vers la droite (Aller au message) |
+| `chat-check.svg` | place_menus.mark_as_read | Bulle avec coche (Marquer comme lu, bandeau des nouveaux messages) |
 | `check.svg` | common.cancel | Coche simple |
 | `chevron-down.svg` | forum.sort_and_view | Chevron bas (Options d'entrée) |
 | `chevron-right.svg` | — | Chevron droit (Actions du salon) |
+| `circle-check-filled.svg` | — | Coche dans un rond plein (Tu as voté pour cette réponse) |
 | `circle-info-filled.svg` | common.permissions | Information dans un rond plein (Actions du serveur) |
 | `circle-plus.svg` | bot_modal.choose_files | Plus dans un rond plein (Actions du serveur) |
 | `clock.svg` | — | Horloge pleine (Fréquemment utilisés) |
@@ -146,3 +148,7 @@ sketches: a comic shout balloon with typing dots cut out of it.
 - Taken from the Discord web client's text formatting bar (the bar above a selection
   in the message field): bold, italic, underline, strikethrough, quote, code and
   spoiler.
+
+- Taken from the Discord web client's message field and its « + » menu: apps
+  (Applications, Utiliser des applications), file-upload (Uploader un fichier) and poll
+  (Créer le sondage).

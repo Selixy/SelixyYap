@@ -248,7 +248,11 @@ impl OpenChannel {
     }
 
     pub(super) fn latest_due(&self, discord: &Discord) -> bool {
-        !self.synced && !matches!(discord.snapshots().borrow().status, Status::Offline(_))
+        !self.synced
+            && !matches!(
+                discord.snapshots().borrow().status,
+                Status::Offline(_) | Status::Reconnecting
+            )
     }
 
     pub(super) fn missed(&mut self) {

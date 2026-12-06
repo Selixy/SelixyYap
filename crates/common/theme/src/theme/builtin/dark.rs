@@ -41,6 +41,8 @@ pub(super) const DRACULA: Theme = Theme {
     avatar: rgb(0x6272a4),
     scrollbar_thin: rgb(0x6272a4),
     scrollbar_auto: rgb(0x6272a4),
+    surface_highest: rgb(0x343746),
+    border_normal: rgb(0x343746),
 };
 
 pub(super) const NORD: Theme = Theme {
@@ -84,6 +86,8 @@ pub(super) const NORD: Theme = Theme {
     avatar: rgb(0x616e88),
     scrollbar_thin: rgb(0x616e88),
     scrollbar_auto: rgb(0x616e88),
+    surface_highest: rgb(0x3b4252),
+    border_normal: rgb(0x3b4252),
 };
 
 pub(super) const GRUVBOX_DARK: Theme = Theme {
@@ -127,6 +131,8 @@ pub(super) const GRUVBOX_DARK: Theme = Theme {
     avatar: rgb(0x7c6f64),
     scrollbar_thin: rgb(0x7c6f64),
     scrollbar_auto: rgb(0x7c6f64),
+    surface_highest: rgb(0x3c3836),
+    border_normal: rgb(0x3c3836),
 };
 
 pub(super) const TOKYO_NIGHT: Theme = Theme {
@@ -170,4 +176,6 @@ pub(super) const TOKYO_NIGHT: Theme = Theme {
     avatar: rgb(0x565f89),
     scrollbar_thin: rgb(0x545c7e),
     scrollbar_auto: rgb(0x545c7e),
+    surface_highest: rgb(0x1f2335),
+    border_normal: rgb(0x292e42),
 };

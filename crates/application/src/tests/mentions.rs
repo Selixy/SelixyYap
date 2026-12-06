@@ -31,10 +31,13 @@ fn clicked_mentions_show_people_and_roles() {
     });
     let view = app.state.profile.as_ref().expect("a card");
     assert_eq!(view.profile.name, "Riley");
-    assert_eq!(view.profile.handle, "@riley:test");
+    assert_eq!(view.profile.handle, "", "Discord shows no handle");
     app.dispatch(Action::CloseProfile);
 
-    assert!(app.dispatch(Action::ShowRole("30".into())).is_empty());
+    assert!(matches!(
+        app.dispatch(Action::ShowRole("30".into())).as_slice(),
+        [Effect::Backend(Command::Discord(DiscordCommand::RoleMembers { role, .. }))] if role == "30"
+    ));
     let role = app.state.role.clone().expect("a role card");
     assert_eq!((role.name.as_str(), role.members), ("Mods", None));
     app.apply(Event::RoleMembers {
@@ -66,11 +69,11 @@ fn clicked_mentions_show_people_and_roles() {
 }
 
 #[test]
-fn matrix_mentions_link_to_the_person() {
+fn a_mention_is_sent_as_discords_markup() {
     let mut app = connected();
     app.apply(Event::Members {
         room: "dm".into(),
-        members: Ok(vec![member("@sam:test", "Sam")]),
+        members: Ok(vec![member("42", "Sam")]),
     });
     assert!(
         app.dispatch(Action::MentionQuery(Some(('@', "s".into()))))
@@ -87,7 +90,7 @@ fn matrix_mentions_link_to_the_person() {
     let Command::Send { body, .. } = send_command(app.dispatch(Action::Send)) else {
         unreachable!()
     };
-    assert_eq!(body, "[Sam](https://matrix.to/#/@sam:test) are you in?");
+    assert_eq!(body, "<@42> are you in?");
     assert_eq!(app.state.mention_query, None);
     app.apply(Event::SendResult {
         room: "dm".into(),

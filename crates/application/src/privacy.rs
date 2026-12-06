@@ -17,7 +17,7 @@ impl Application {
             if let Some(sent) = &self.discord {
                 self.state.discord_privacy = sent.privacy.clone();
             }
-            self.state.notice = Some(format!("Couldn't change your privacy settings: {error}"));
+            self.state.notice = Some(crate::notice::said("notice.couldn_t_change_your_privacy_settings", &[&error]));
         }
     }
 }

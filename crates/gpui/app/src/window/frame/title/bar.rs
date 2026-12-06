@@ -8,7 +8,11 @@ use selixyyap_gpui_kit::{ButtonSize, Icon, IconButton, Level, ground, metrics, t
 use selixyyap_gpui_session::Session;
 use selixyyap_gpui_signin::signed_in;
 
-use super::{caption::captions, inbox::inbox_button, place::Place};
+use super::{
+    caption::captions,
+    inbox::inbox_button,
+    place::{Place, window_title},
+};
 
 pub const TITLE_BAR_HEIGHT: f32 = 32.0;
 const HELP_URL: &str = "https://support.discord.com";
@@ -16,6 +20,7 @@ const HELP_URL: &str = "https://support.discord.com";
 pub struct TitleBar {
     session: Entity<Session>,
     armed: bool,
+    title: String,
 }
 
 impl TitleBar {
@@ -26,6 +31,7 @@ impl TitleBar {
         Self {
             session,
             armed: false,
+            title: String::new(),
         }
     }
 
@@ -49,6 +55,14 @@ impl Render for TitleBar {
         Session::sync_later(&self.session, window);
         let chat = Session::chat(&self.session, Surface::default(), cx);
         let state = self.session.read(cx).state();
+        let title = match signed_in(state) {
+            true => window_title(state),
+            false => "SelixyYap".to_owned(),
+        };
+        if self.title != title {
+            window.set_window_title(&title);
+            self.title = title;
+        }
         let place = signed_in(state).then(|| Place::of(state));
         let middle = place.map(|place| place.label(&chat, window.is_window_active(), cx));
         let inbox = signed_in(state).then(|| inbox_button(&self.session, cx));

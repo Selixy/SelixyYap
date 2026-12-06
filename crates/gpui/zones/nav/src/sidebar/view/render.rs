@@ -1,7 +1,9 @@
 use gpui::{App, Context, IntoElement, ParentElement, Render, Styled, Window, list, px};
 use selixyyap_chat::Surface;
 use selixyyap_gpui_call::popup_layer;
-use selixyyap_gpui_kit::{Panel, Scrollbar, ScrollbarOverlay, color, metrics, theme};
+use selixyyap_gpui_kit::{
+    Panel, Scrollbar, ScrollbarOverlay, color, metrics, notice_shown, theme,
+};
 use selixyyap_gpui_session::Session;
 
 use super::Sidebar;
@@ -37,6 +39,11 @@ impl Render for Sidebar {
         } else {
             metrics::SPACE_XS
         };
+        let corner = if notice_shown(cx) {
+            0.0
+        } else {
+            metrics::RADIUS_MD
+        };
         let bar = ScrollbarOverlay::new("sidebar-bar", scroll.clone()).kind(Scrollbar::ThinFade);
         let lines = list(scroll, move |index, _, cx| {
             line(rows.get(index), &session, &view, &chat, cx)
@@ -45,7 +52,7 @@ impl Render for Sidebar {
             .border_t(px(metrics::BORDER))
             .border_l(px(metrics::BORDER))
             .border_color(color(colors.outline))
-            .rounded_tl(px(metrics::RADIUS_MD))
+            .rounded_tl(px(corner))
             .header(top)
             .child(viewport.child(bar.on(
                 lines

@@ -1,5 +1,5 @@
 use selixyyap_core::{
-    application::{AppState, Compose},
+    application::{AppState, Application, Compose},
     chat::ChatRoom,
     clock,
     i18n::{self, tr},
@@ -39,10 +39,14 @@ pub(in crate::composer) struct Facts {
     pub attach: bool,
     pub gifs: bool,
     pub stickers: bool,
+    pub threads: bool,
+    pub polls: bool,
+    pub apps: bool,
 }
 
 impl Facts {
-    pub(in crate::composer) fn of(state: &AppState) -> Self {
+    pub(in crate::composer) fn of(app: &Application) -> Self {
+        let state = &app.state;
         let room = state.selected_room();
         let banner = banner(state);
         let editing = banner == Some(Banner::Edit);
@@ -62,6 +66,12 @@ impl Facts {
             attach: state.can_attach(),
             gifs: !editing && state.can_pick_gifs(),
             stickers: !editing && state.can_pick_stickers(),
+            threads: app.can_start_threads(),
+            polls: app.can_create_polls(),
+            apps: !editing
+                && state.command_draft().is_none()
+                && state.draft().is_empty()
+                && room.is_some_and(|room| room.network == Network::Discord),
         }
     }
 }

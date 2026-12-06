@@ -24,6 +24,7 @@ pub fn neutral(mut theme: Theme, gradient: &Gradient) -> Theme {
         &mut theme.stage,
         &mut theme.field,
         &mut theme.raised,
+        &mut theme.surface_highest,
         &mut theme.tooltip,
         &mut theme.scrollbar_thin,
         &mut theme.scrollbar_auto,
@@ -49,6 +50,7 @@ pub fn neutral(mut theme: Theme, gradient: &Gradient) -> Theme {
     theme.outline = border;
     theme.outline_chat = border;
     theme.outline_field = border;
+    theme.border_normal = border;
     theme.row_hover = wash(WASH, ROW_HOVER_WASH, base, gradient.base_amount).into();
     theme.hover = wash(WASH, HOVER_WASH, base, gradient.base_amount).into();
     theme.active = wash(WASH, ACTIVE_WASH, base, gradient.base_amount).into();

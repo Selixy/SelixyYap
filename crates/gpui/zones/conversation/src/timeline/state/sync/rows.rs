@@ -3,16 +3,20 @@ use std::rc::Rc;
 use gpui::{Context, Entity, ListOffset, px};
 use selixyyap_gpui_session::Session;
 
-use super::Timeline;
 use crate::{
     conversation::common::Paint,
-    timeline::model::{EDGE_HEIGHT, Marks, Row, rows, splices},
+    timeline::{
+        Timeline,
+        model::{EDGE_HEIGHT, Marks, Row, rows, splices},
+    },
 };
 
-const JUMP_CONTEXT: usize = 2;
-
 impl Timeline {
-    pub(super) fn sync(&mut self, session: Entity<Session>, cx: &mut Context<'_, Self>) {
+    pub(in crate::timeline::state) fn sync(
+        &mut self,
+        session: Entity<Session>,
+        cx: &mut Context<'_, Self>,
+    ) {
         let state = session.read(cx).state();
         let marks = Marks::of(state);
         let paint = Paint::of(state, &self.pictures);
@@ -20,6 +24,10 @@ impl Timeline {
         let next = moved.then(|| rows(&state.messages, &marks));
         let jump = state.jump.clone();
         let unread = state.unread_jump;
+        let loaded = marks.room == self.marks.room
+            && jump.as_ref().is_some_and(|(item, _)| {
+                self.rows.iter().any(|row| row.message.item == *item)
+            });
         if !paint.same_places(&self.paint) {
             self.context = None;
         }
@@ -28,10 +36,11 @@ impl Timeline {
         if let Some(next) = next {
             if marks.room != self.marks.room {
                 self.select.clear(cx);
+                self.return_to = None;
             }
             self.apply(marks, next);
         }
-        let followed = self.follow(jump, unread);
+        let followed = self.follow(jump, unread, loaded, cx);
         if moved {
             self.sync_select(cx);
         }
@@ -61,6 +70,9 @@ impl Timeline {
         }
         self.marks = Rc::new(marks);
         self.rows = next;
+        if let Some(anchor) = self.anchor.as_mut() {
+            anchor.top = self.list.logical_scroll_top();
+        }
     }
 
     fn hold(&self, held: &Row, top: ListOffset, next: &[Row]) {
@@ -77,29 +89,5 @@ impl Timeline {
         if current.item_ix != target.item_ix || current.offset_in_item != target.offset_in_item {
             self.list.scroll_to(target);
         }
-    }
-
-    fn follow(&mut self, jump: Option<(String, u64)>, unread: u64) -> bool {
-        let place = |item: &str| self.rows.iter().position(|row| row.message.item == item);
-        let mut target = None;
-        if unread != self.unread_jumped
-            && let Some(found) = self.marks.first_unread.as_deref().and_then(place)
-        {
-            self.unread_jumped = unread;
-            target = Some(found);
-        }
-        if jump != self.jumped
-            && let Some(found) = jump.as_ref().and_then(|(item, _)| place(item))
-        {
-            self.jumped = jump;
-            target = Some(found.saturating_sub(JUMP_CONTEXT));
-        }
-        if let Some(item_ix) = target {
-            self.list.scroll_to(ListOffset {
-                item_ix,
-                offset_in_item: px(0.0),
-            });
-        }
-        target.is_some()
     }
 }

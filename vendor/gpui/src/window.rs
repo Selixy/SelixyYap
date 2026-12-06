@@ -1358,20 +1358,51 @@ pub(crate) struct DispatchEventResult {
 pub struct ContentMask<P: Clone + Debug + Default + PartialEq> {
     /// The bounds
     pub bounds: Bounds<P>,
+    /// A vertical fade applied to the content inside the bounds.
+    pub fade: ContentFade<P>,
+}
+
+/// A vertical alpha mask: content is opaque above `start`, fades linearly to transparent at
+/// `end`, and stays transparent below it. A fade whose `end` is not below `start` does nothing.
+#[derive(Clone, Copy, Debug, Default, PartialEq, Eq)]
+#[repr(C)]
+pub struct ContentFade<P: Clone + Debug + Default + PartialEq> {
+    /// Where the content starts fading out, in window coordinates.
+    pub start: P,
+    /// Where the content becomes fully transparent, in window coordinates.
+    pub end: P,
 }
 
 impl ContentMask<Pixels> {
+    /// A content mask that clips to the given bounds without fading.
+    pub fn clip(bounds: Bounds<Pixels>) -> Self {
+        ContentMask {
+            bounds,
+            fade: ContentFade::default(),
+        }
+    }
+
     /// Scale the content mask's pixel units by the given scaling factor.
     pub fn scale(&self, factor: f32) -> ContentMask<ScaledPixels> {
         ContentMask {
             bounds: self.bounds.scale(factor),
+            fade: ContentFade {
+                start: self.fade.start.scale(factor),
+                end: self.fade.end.scale(factor),
+            },
         }
     }
 
-    /// Intersect the content mask with the given content mask.
+    /// Intersect the content mask with the given content mask. The inner fade wins, and an
+    /// inner mask without fade keeps the outer one.
     pub fn intersect(&self, other: &Self) -> Self {
         let bounds = self.bounds.intersect(&other.bounds);
-        ContentMask { bounds }
+        let fade = if self.fade == ContentFade::default() {
+            other.fade
+        } else {
+            self.fade
+        };
+        ContentMask { bounds, fade }
     }
 }
 
@@ -2629,11 +2660,11 @@ impl Window {
         self.content_mask_stack
             .last()
             .cloned()
-            .unwrap_or_else(|| ContentMask {
-                bounds: Bounds {
+            .unwrap_or_else(|| {
+                ContentMask::clip(Bounds {
                     origin: Point::default(),
                     size: self.viewport_size,
-                },
+                })
             })
     }
 

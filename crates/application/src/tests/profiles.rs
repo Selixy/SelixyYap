@@ -41,7 +41,7 @@ fn a_linked_discord_profile_loads_for_someone_not_listed() {
 }
 
 #[test]
-fn matrix_profiles_show_what_the_member_list_knows() {
+fn a_discord_profile_opens_from_the_member_list_then_loads() {
     let mut app = connected();
     app.dispatch(Action::Navigate(Navigation::Server("friends".into())));
     app.dispatch(Action::SelectRoom("general".into()));
@@ -49,7 +49,7 @@ fn matrix_profiles_show_what_the_member_list_knows() {
         room: "general".into(),
         members: Ok(vec![ChatMember {
             bot: false,
-            id: "@bob:test".into(),
+            id: "55".into(),
             name: "Bob".into(),
             username: None,
             role: Role::Moderator,
@@ -71,20 +71,21 @@ fn matrix_profiles_show_what_the_member_list_knows() {
         }]),
     });
     let effects = app.dispatch(Action::ShowProfile {
-        user: "@bob:test".into(),
+        user: "55".into(),
         large: false,
     });
     assert!(
-        !effects.iter().any(|effect| matches!(
+        effects.iter().any(|effect| matches!(
             effect,
-            Effect::Backend(Command::Discord(DiscordCommand::Profile { .. }))
+            Effect::Backend(Command::Discord(DiscordCommand::Profile { user, .. })) if user == "55"
         )),
-        "Matrix has nothing more to fetch"
+        "Discord's profile is fetched"
     );
     let view = app.state.profile.as_ref().unwrap();
-    assert!(!view.large && !view.loading);
-    assert_eq!(view.profile.handle, "@bob:test");
-    assert_eq!(view.profile.roles[0].name, "Moderator");
+    assert!(!view.large && view.loading);
+    assert_eq!(view.profile.name, "Bob");
+    assert_eq!(view.profile.handle, "");
+    assert!(view.profile.roles.is_empty());
     app.dispatch(Action::EnlargeProfile);
     assert!(app.state.profile.as_ref().unwrap().large);
     app.dispatch(Action::SelectRoom("games".into()));
@@ -632,7 +633,7 @@ fn a_servers_card_asks_for_what_it_shows_once() {
         "the server's answer stands"
     );
     assert!(
-        asked(&app.dispatch(Action::PreviewServer("friends".into()))).is_empty(),
+        asked(&app.dispatch(Action::PreviewServer("wa:acc:friends".into()))).is_empty(),
         "only Discord's servers have one"
     );
 }
@@ -694,7 +695,7 @@ fn a_server_tags_card_asks_for_its_servers_profile_and_keeps_the_answer() {
     );
     assert_eq!(app.state.tag_server, None, "it loads again");
     assert!(
-        asked(&app.dispatch(Action::OpenServerTag("friends".into()))).is_empty(),
+        asked(&app.dispatch(Action::OpenServerTag("wa:acc:friends".into()))).is_empty(),
         "only Discord's servers have tags"
     );
 }

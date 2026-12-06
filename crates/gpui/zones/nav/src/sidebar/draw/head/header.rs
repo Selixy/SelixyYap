@@ -5,7 +5,7 @@ use gpui::{
 use selixyyap_core::{application::Action, i18n::tr};
 use selixyyap_gpui_kit::{
     Button, ButtonKind, ButtonSize, Glyph, HeaderBar, Icon, IconButton, Level, RichText, color,
-    metrics, theme,
+    metrics, notice_shown, theme,
 };
 use selixyyap_gpui_session::Session;
 
@@ -43,7 +43,11 @@ pub(crate) fn header(
 ) -> AnyElement {
     let colors = theme(cx);
     let (hover, outline) = (color(colors.row_hover), color(colors.outline));
-    let corner = px(metrics::RADIUS_MD - metrics::BORDER);
+    let corner = if notice_shown(cx) {
+        px(0.0)
+    } else {
+        px(metrics::RADIUS_MD - metrics::BORDER)
+    };
     let state = session.read(cx).state();
     let found = server.and_then(|id| state.servers.iter().find(|known| known.id == id));
     let Some(server) = found else {

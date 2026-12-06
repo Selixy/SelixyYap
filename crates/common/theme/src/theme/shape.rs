@@ -62,6 +62,8 @@ theme! {
     avatar,
     scrollbar_thin,
     scrollbar_auto,
+    surface_highest,
+    border_normal,
 }
 
 pub fn token(name: &str) -> String {

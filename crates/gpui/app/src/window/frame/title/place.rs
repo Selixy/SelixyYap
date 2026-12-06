@@ -75,6 +75,17 @@ impl Place {
     }
 }
 
+pub(super) fn window_title(state: &AppState) -> String {
+    let room = state.selected_room();
+    match (Place::of(state), room) {
+        (Place::Server { name, .. }, Some(room)) => format!("#{} | {name}", room.name),
+        (Place::Server { name, .. }, None) => name.to_string(),
+        (_, Some(room)) if room.direct => format!("@{}", room.name),
+        (Place::Friends, _) => tr("profile.look.friends").to_string(),
+        _ => tr("common.direct_messages_2").to_string(),
+    }
+}
+
 fn glyph(icon: Icon, ink: Hsla) -> AnyElement {
     Glyph::new(icon)
         .size(metrics::TITLE_BAR_ICON)

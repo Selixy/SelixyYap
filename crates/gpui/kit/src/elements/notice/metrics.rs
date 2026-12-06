@@ -1,0 +1,9 @@
+pub(super) const HEIGHT: f32 = 36.0;
+pub(super) const START_PADDING: f32 = 4.0;
+pub(super) const END_PADDING: f32 = 28.0;
+pub(super) const BUTTON_HEIGHT: f32 = 24.0;
+pub(super) const BUTTON_PADDING: f32 = 10.0;
+pub(super) const BUTTON_GAP: f32 = 10.0;
+pub(super) const BUTTON_RADIUS: f32 = 3.0;
+pub(super) const CLOSE_SIZE: f32 = 36.0;
+pub(super) const CLOSE_ICON: f32 = 18.0;

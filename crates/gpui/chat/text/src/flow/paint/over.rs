@@ -8,7 +8,7 @@ use gpui::{
 use super::{Placed, Slot, pill_over};
 use crate::{
     flow::{Content, TAIL_SIZE},
-    inline::paint_emoji,
+    inline::{paint_emoji, paint_place},
 };
 
 const UNDERLINE_THICKNESS: f32 = 1.0;
@@ -67,6 +67,10 @@ fn fill_insets(placed: &Placed, window: &mut Window, cx: &mut App) {
             } => paint_emoji(image, slot.row, *side, window),
             Content::Picture { image: None, .. } => {}
             Content::Words { text, ink } => words(text, *ink, slot, window, cx),
+            Content::Place { icon, size, ink } => {
+                let anchor = (slot.row.origin.x, slot.content().center().y, slot.baseline());
+                paint_place(*icon, *size, *ink, anchor, window, cx);
+            }
         }
     }
 }

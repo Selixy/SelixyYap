@@ -2,8 +2,13 @@ use std::{collections::HashMap, rc::Rc};
 
 use gpui::{App, Context, Entity, EventEmitter};
 use selixyyap_chat::{ChatContext, ChatEvent, Places, ReactionHover, Surface};
-use selixyyap_core::{application::Action, emoji as names, links::{masked, openable}};
-use selixyyap_desktop_policy::route_link;
+use selixyyap_core::{
+    application::Action,
+    emoji as names,
+    i18n::tr,
+    links::{masked, openable},
+};
+use selixyyap_desktop_policy::{PlaceNames, route_link};
 use selixyyap_layout::Animate;
 
 use crate::session::Session;
@@ -59,13 +64,8 @@ impl Session {
     }
 
     fn room_names(&self) -> Places {
-        let names: HashMap<String, String> = self
-            .state()
-            .rooms
-            .iter()
-            .map(|room| (room.id.clone(), room.name.clone()))
-            .collect();
-        Rc::new(move |link| names.get(link).map(|name| format!("#{name}")))
+        let places = PlaceNames::of(self.state(), tr("common.unknown"));
+        Rc::new(move |link| places.label(link))
     }
 
     fn follow_link(&mut self, link: &str, cx: &mut Context<'_, Self>) {
@@ -86,16 +86,24 @@ impl Session {
                 cx.notify();
             }
             ChatEvent::React { item, key } => self.dispatch(Action::React { item, key }, cx),
-            ChatEvent::HoverReaction(hovered) => {
-                self.dispatch(Action::HoverReaction(hovered), cx);
+            ChatEvent::HoverReaction(hovered) => self.hover_reaction(hovered, cx),
+            ChatEvent::ShowReactions { item, key } => {
+                let key = Some(key);
+                self.dispatch(Action::ShowReactions { item, key }, cx);
             }
             ChatEvent::Reply(item) => self.dispatch(Action::Reply(item), cx),
             ChatEvent::CancelSend(item) => self.dispatch(Action::CancelSend(item), cx),
-            ChatEvent::Jump(item) => self.dispatch(Action::Jump(item), cx),
+            ChatEvent::Jump(item) | ChatEvent::ReplyJump { item, .. } => {
+                self.dispatch(Action::Jump(item), cx)
+            }
             ChatEvent::Thread(room) => self.dispatch(Action::OpenAside(room), cx),
             ChatEvent::Channel(room) => self.dispatch(Action::Open(room), cx),
             ChatEvent::Vote { item, answer } => {
                 let answers = vec![answer];
+                self.dispatch(Action::Vote { item, answers }, cx);
+            }
+            ChatEvent::Unvote(item) => {
+                let answers = Vec::new();
                 self.dispatch(Action::Vote { item, answers }, cx);
             }
             other => cx.emit(other),

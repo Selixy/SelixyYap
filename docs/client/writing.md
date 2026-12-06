@@ -19,10 +19,21 @@ the desktop's primary selection, and a middle click pastes it at the
 pointer, taking no autoscroll; the field that took the keys last, by any
 button, holds them alone.
 
+Left of the field, the + ("More message options") opens Discord's menu
+above it, lit while open, closed by Escape or a click outside: "Upload a
+File" (greyed where files can't go), "Create Thread" in a server channel
+this account may start threads in (`ThreadFrom::PlusButton`), "Create
+Poll" where it may post polls (Create a Poll, see [dialogs](dialogs.md)),
+and "Use Apps" in a Discord room with an empty field, which starts a
+slash command as the Apps button right of the field does. Right of the
+field, in Discord's order and 8 px apart: GIF and stickers where they can
+be picked, emoji, then Apps under the same rule as "Use Apps". Discord's
+Send Gift button and its Schedule Message entry are absent: the first
+opens Discord's own purchase dialog, the second needs a route the core
+lacks.
+
 Files go with the next message (`uploads.rs`) from the system's file
-dialog (the + where nothing else can start, or the + menu's "Upload a
-File", whose Create Thread shows greyed until threads come; its Create
-Poll opens Create a Poll, see [dialogs](dialogs.md)), from Ctrl+V (files
+dialog (the + menu's "Upload a File"), from Ctrl+V (files
 copied in a file manager, or a picture, which
 the root crate's `paste.rs` reads and saves as `image.<extension>` in a
 folder removed as SelixyYap closes; text otherwise; files are looked for
@@ -123,10 +134,26 @@ the tab lets go of them all the same way (the window going, with
 `Action::UnloadEmojiPictures`, as no settle follows), and opening it starts
 `Action::CacheEmojiPictures`.
 
-Who else is typing shows in the 24 px strip under the composer, as on
-Discord (`composer/view/notice.rs`): the typing dots, then the line, its
-names in semibold in the text colour ("**Sam** is typing...", "**Several
-people** are typing..."), 16 px from the composer's edge. Under a message of one's own that didn't go:
+Who else is typing shows in a 24 px line just above the composer's box, as
+on Discord (`composer/view/notice.rs`): it is laid over the 24 px the
+timeline leaves under its last message and takes no room of its own, so
+nothing moves when someone starts or stops. The line has no background: as
+on Discord (`typingGradientAtBottom`, `typingGradientNotAtBottom`), while
+someone types in the room the timeline puts an alpha mask on its messages
+(`timeline/view/render.rs`, the kit's `faded`): at the bottom of the list,
+over its last 32 px, they fade out over 8 px and are fully transparent over
+the 24 px behind the line; scrolled up, the band is 96 px, a 72 px fade then
+the same 24 px. When no one types, the list keeps Discord's
+`gradientDefault`, a 16 px fade at its bottom, so the switch to the typing
+mask is gentle. The chat's ground, a theme's gradient included, shows
+through; nothing is painted over the messages, and the mask costs nothing
+per frame (`Paint::typing` re-renders the timeline when it changes;
+the fade itself is GPUI's `ContentFade`, `vendor/gpui/README.selixyyap.md`). The typing dots sit
+16 px from the box's edge, then, 24 px further, the line, its names in
+semibold in the text colour ("**Sam** is typing...", "**Several people**
+are typing..."). When one to three names don't fit the line, with 56 px to
+spare as in Discord (`kit` `FitText`), the line says "**Several people** are
+typing..." whole instead of cutting the names short. 8 px stay under the box. Under a message of one's own that didn't go:
 Discord's upload card while its files upload (`body/upload.rs`): a 432 px
 panel with the file icon, the file's name, or "Uploading 3 Files" for
 several, and their size in the muted colour, then a 4 px bar in the accent

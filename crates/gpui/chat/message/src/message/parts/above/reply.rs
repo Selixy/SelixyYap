@@ -73,9 +73,15 @@ fn quote(view: &Message, reply: &Reply, cx: &App) -> AnyElement {
         .child(author(view, reply))
         .child(preview);
     match &reply.item {
-        Some(item) => pressable("reply", &view.ctx, ChatEvent::Jump(item.clone()))
-            .child(content)
-            .into_any_element(),
+        Some(item) => {
+            let event = ChatEvent::ReplyJump {
+                item: item.clone(),
+                from: view.message.item.clone(),
+            };
+            pressable("reply", &view.ctx, event)
+                .child(content)
+                .into_any_element()
+        }
         None => content.into_any_element(),
     }
 }

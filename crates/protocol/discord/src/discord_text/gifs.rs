@@ -793,6 +793,7 @@ mod tests {
 
     #[test]
     fn keeps_a_favourites_thumbnail_as_vp9_unless_small() {
+        selixyyap_playback::moving::register_moving_pictures();
         let directory = tempfile::tempdir().unwrap();
         selixyyap_discord::cache::keep_in(directory.path().join("discord-account.json"));
         let download = |url: &str, data: &[u8]| {

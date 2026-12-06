@@ -1,5 +1,8 @@
 use std::{
-    sync::{Arc, OnceLock},
+    sync::{
+        Arc, OnceLock,
+        atomic::{AtomicBool, Ordering},
+    },
     time::{Duration, Instant},
 };
 
@@ -12,6 +15,7 @@ use super::schedule::schedule;
 use crate::pictures::cadence::played_at;
 
 static EPOCH: OnceLock<Instant> = OnceLock::new();
+static REPORTED: AtomicBool = AtomicBool::new(false);
 
 #[derive(Clone, Copy)]
 pub struct Playback {
@@ -84,7 +88,14 @@ pub(super) fn draw(
     };
     let target = fit.get_bounds(bounds, image.size(index));
     let radii = corners.clamp_radii_for_quad_size(target.size);
-    window.paint_image(target, radii, image, index, false).ok();
+    if let Err(error) = window.paint_image(target, radii, Arc::clone(&image), index, false) {
+        if !REPORTED.swap(true, Ordering::Relaxed) {
+            tracing::warn!("moving picture frame {index} not painted: {error}");
+        }
+        if index != 0 {
+            window.paint_image(target, radii, image, 0, false).ok();
+        }
+    }
     if moving && !wait.is_zero() && window.is_window_active() {
         schedule(id, wait, window, cx);
     }

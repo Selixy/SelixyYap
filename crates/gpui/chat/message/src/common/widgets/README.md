@@ -6,3 +6,4 @@
 - `picture.rs` : images de `ChatContext::pictures`, aperçus des pièces jointes, émojis.
 - `press.rs` : éléments cliquables qui émettent un `ChatEvent` (inertes en `Surface::Preview`), clic et
   cache de spoiler d'une pièce jointe.
+- `measure.rs` : `measure`, une sonde qui relève la place d'un élément à chaque dessin, et `picker_corner`, le point où poser le sélecteur d'emoji à 8 px à côté d'un bouton, bords hauts alignés (à droite du bouton « Ajouter une réaction » des pastilles, à gauche de celui de la barre du message), comme le client web.

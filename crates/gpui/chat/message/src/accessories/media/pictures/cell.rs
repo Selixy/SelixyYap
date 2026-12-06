@@ -68,7 +68,7 @@ fn face(message: &ChatMessage, ctx: &ChatContext, index: usize, cx: &App) -> Sta
         return face.child(notice(tr("message.attachments.download"), cx));
     }
     let face = match preview(ctx, message, index) {
-        Some(picture) => face.child(filling(picture).rounded(px(metrics::RADIUS_SM))),
+        Some(picture) => face.child(filling(ctx, message, index, picture)),
         None if attachment.preview_failed => {
             face.child(notice(tr("message.attachments.preview_unavailable"), cx))
         }

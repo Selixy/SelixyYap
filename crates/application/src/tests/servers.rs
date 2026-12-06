@@ -345,6 +345,7 @@ fn a_discord_servers_menu_and_header_offer_its_notifications() {
             HideMuted,
             ServerSettings,
             EditServerProfile,
+            ServerPrivacy,
             Archive,
             LeaveServer,
             CopyLink,

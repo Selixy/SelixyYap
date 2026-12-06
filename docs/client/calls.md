@@ -24,6 +24,9 @@ The call's views and what they do are in `call/`.
   the tray meanwhile, the tile is back in the call and the next window
   opens as a window; brought forward while full screen, it stays so. A
   right click opens the person's voice menu.
+- The dock's status line reads Discord's RTC words: RTC Connecting while
+  the call joins or reconnects, Voice Connected once in, Voice Disconnected
+  after.
 - The controls under the stage, in this order: mute and
   deafen (each with its device menu), the camera, Go Live, the soundboard,
   and leave.

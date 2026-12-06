@@ -1,12 +1,11 @@
 use std::sync::Arc;
 
 use gpui::{
-    AnyElement, Corners, Img, IntoElement, ObjectFit, ParentElement, RenderImage, Styled,
-    StyledImage, div, img, px,
+    AnyElement, Corners, ElementId, IntoElement, ObjectFit, ParentElement, RenderImage, Styled, div, px,
 };
-use selixyyap_chat_core::{ChatContext, PREVIEW_PREFIX, held, moving};
+use selixyyap_chat_core::{ChatContext, PREVIEW_PREFIX, held, hovering, moving};
 use selixyyap_core::chat::{ChatMessage, emoji_picture_of};
-use selixyyap_gpui_kit::Twemoji;
+use selixyyap_gpui_kit::{Twemoji, metrics};
 
 pub(crate) fn preview(
     ctx: &ChatContext,
@@ -22,8 +21,18 @@ pub(crate) fn preview(
     })
 }
 
-pub(crate) fn filling(image: Arc<RenderImage>) -> Img {
-    img(image).size_full().object_fit(ObjectFit::Cover)
+pub(crate) fn filling(
+    ctx: &ChatContext,
+    message: &ChatMessage,
+    index: usize,
+    image: Arc<RenderImage>,
+) -> AnyElement {
+    let id = ElementId::NamedInteger(message.item.clone().into(), index as u64);
+    let corners = Corners::all(px(metrics::RADIUS_SM));
+    match ctx.reduced_motion {
+        true => hovering(id, image, ObjectFit::Cover, corners).into_any_element(),
+        false => moving(id, image, ObjectFit::Cover, corners).into_any_element(),
+    }
 }
 
 pub fn emoji(ctx: &ChatContext, message: &ChatMessage, key: &str, size: f32) -> AnyElement {

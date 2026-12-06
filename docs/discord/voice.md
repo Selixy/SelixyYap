@@ -56,7 +56,10 @@ from the channel's row, from Move to in the account's menu there, or by
 and the join waits for a voice state of this session. When the other client
 joins voice, SelixyYap's call ends without sending op 4 with no channel, which
 would end the other client's call too; SelixyYap sends that only for a join under
-way or a voice state of its own session.
+way or a voice state of its own session. The ended call's channel stays in
+`voice::State::remote_disconnect` until the next join, for the window's
+notice (Your voice has been disconnected because you connected at another
+location, with Reconnect).
 
 Camera video works in server voice channels and DM calls; see
 [Camera video](#camera-video). Go Live is in [go-live.md](go-live.md).

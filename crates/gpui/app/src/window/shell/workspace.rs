@@ -96,16 +96,7 @@ impl Workspace {
         }
     }
 
-    pub(super) fn body(&self, cx: &App) -> Div {
-        let navigation = div()
-            .relative()
-            .flex()
-            .flex_none()
-            .h_full()
-            .child(self.rail.clone())
-            .child(self.sidebar.clone())
-            .child(self.account.clone())
-            .child(self.handle.clone());
+    pub(super) fn body(&self, notices: AnyView, cx: &App) -> Div {
         let covered = covers_conversation(self.session.read(cx).state());
         let main = div()
             .flex()
@@ -120,13 +111,30 @@ impl Workspace {
                 let talk = div().flex().flex_1().min_h_0().child(self.main.clone());
                 main.child(talk)
             });
+        let beside = div()
+            .flex()
+            .flex_1()
+            .min_h_0()
+            .child(self.sidebar.clone())
+            .child(main);
+        let column = div()
+            .flex()
+            .flex_col()
+            .flex_1()
+            .min_w_0()
+            .h_full()
+            .child(notices)
+            .child(beside);
         div()
+            .relative()
             .flex()
             .flex_1()
             .w_full()
             .min_h_0()
-            .child(navigation)
-            .child(main)
+            .child(self.rail.clone())
+            .child(column)
+            .child(self.account.clone())
+            .child(self.handle.clone())
     }
 
     pub(super) fn overlays(&self) -> Vec<AnyView> {

@@ -16,3 +16,4 @@ doctest = false
 selixyyap-core = { path = "../../../selixyyap-core", default-features = false, features = ["discord"] }
 selixyyap-call = { path = "../../call" }
 selixyyap-layout = { path = "../../layout" }
+selixyyap-markdown = { path = "../../markdown" }

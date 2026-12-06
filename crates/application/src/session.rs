@@ -10,7 +10,7 @@ impl Application {
             vec![]
         } else if self.state.account.is_some() {
             self.state.busy = true;
-            self.state.notice = Some("Signing out...".into());
+            self.state.notice = Some(crate::notice::said("notice.signing_out", &[]));
             vec![Effect::Backend(Command::Logout)]
         } else {
             vec![]
@@ -51,7 +51,7 @@ impl Application {
         }
         self.stop_waiting();
         self.state.online = false;
-        self.state.notice = Some(STOPPED.into());
+        self.state.notice = Some(crate::notice::said(STOPPED, &[]));
     }
 
     fn stop_waiting(&mut self) {
@@ -62,7 +62,7 @@ impl Application {
             .filter(|dialog| dialog.sending)
         {
             dialog.sending = false;
-            dialog.outcome = Some(Err(STOPPED.into()));
+            dialog.outcome = Some(Err(crate::notice::said(STOPPED, &[])));
         }
         if let Some(editor) = self
             .state
@@ -71,7 +71,7 @@ impl Application {
             .filter(|editor| editor.saving)
         {
             editor.saving = false;
-            editor.error = Some(STOPPED.into());
+            editor.error = Some(crate::notice::said(STOPPED, &[]));
         }
         let views = [&mut self.state.profile, &mut self.state.panel_profile];
         for view in views
@@ -93,7 +93,7 @@ impl Application {
         self.state.loading_history = false;
         self.stop_waiting();
         if self.state.account.is_some() && (self.state.notice.is_none() || was_busy) {
-            self.state.notice = Some(STOPPED.into());
+            self.state.notice = Some(crate::notice::said(STOPPED, &[]));
         }
     }
 

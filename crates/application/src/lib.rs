@@ -74,6 +74,7 @@ mod server;
 mod server_order;
 mod server_create;
 mod server_settings;
+mod notice;
 mod session;
 mod sign_in;
 mod slash;
@@ -154,7 +155,7 @@ use profiles::{dm_profile, keep_board, names_games, same_board};
 const MENTION_SUGGESTIONS: usize = 8;
 const MENTION_GROUPS: usize = 4;
 
-const STOPPED: &str = "The connection has stopped. Restart SelixyYap to restore your session.";
+const STOPPED: &str = "notice.connection_stopped";
 
 pub const DEFAULT_REACTIONS: [&str; 4] = ["👍", "❤️", "😂", "🎉"];
 
@@ -396,6 +397,7 @@ pub struct AppState {
     pub select_menu: Option<SelectMenu>,
     pub voice: voice::State,
     pub discord_online: bool,
+    pub discord_connecting: bool,
     pub discord_user: Option<String>,
     pub discord_presence: Option<String>,
     pub discord_friends: Arc<[String]>,
@@ -704,7 +706,7 @@ impl AppState {
         if !room.has_text() {
             false
         } else if room.network == Network::Discord {
-            self.discord_online && !room.locked && !room.read_only
+            (self.discord_online || self.preview) && !room.locked && !room.read_only
         } else {
             !room.locked && !room.read_only
         }
@@ -714,7 +716,7 @@ impl AppState {
         if !room.has_text() {
             Reacts::None
         } else if room.network == Network::Discord {
-            if self.discord_online && !room.locked {
+            if (self.discord_online || self.preview) && !room.locked {
                 room.reacts
             } else {
                 Reacts::None
@@ -1273,7 +1275,7 @@ impl AppState {
                     && !room.locked
                     && !room.join_locked
                     && if room.network == Network::Discord {
-                        self.discord_online && !self.busy
+                        (self.discord_online || self.preview) && !self.busy
                     } else {
                         self.preview
                             || (self.trusted && self.online && room.encrypted && !self.busy)
@@ -4139,20 +4141,21 @@ impl Application {
             }
             Event::StatusSet(result) => {
                 if let Err(error) = result {
-                    self.state.notice = Some(format!("Couldn't change your status: {error}"));
+                    self.state.notice = Some(crate::notice::said("notice.couldn_t_change_your_status", &[&error]));
                 }
             }
             Event::SoundboardVolumeSet(Err(error)) => {
-                self.state.notice = Some(format!("Couldn't change the soundboard volume: {error}"));
+                self.state.notice = Some(crate::notice::said("notice.couldn_t_change_the_soundboard_volume", &[&error]));
             }
             Event::AfkTimeoutSet(Err(error)) => {
-                self.state.notice = Some(format!(
-                    "Couldn't change the mobile notification delay: {error}"
+                self.state.notice = Some(crate::notice::said(
+                    "notice.couldn_t_change_the_mobile_notification_delay",
+                    &[&error],
                 ));
             }
             Event::AfkTimeoutSet(Ok(())) => {}
             Event::JoinSoundSet(Err(error)) => {
-                self.state.notice = Some(format!("Couldn't change your entrance sound: {error}"));
+                self.state.notice = Some(crate::notice::said("notice.couldn_t_change_your_entrance_sound", &[&error]));
             }
             Event::ClientThemeSet(Err(error)) => {
                 #[cfg(feature = "discord")]
@@ -4160,7 +4163,7 @@ impl Application {
                     self.state.client_theme_shown = None;
                     self.state.discord_standard_pending = None;
                 }
-                self.state.notice = Some(format!("Couldn't change your theme: {error}"));
+                self.state.notice = Some(crate::notice::said("notice.couldn_t_change_your_theme", &[&error]));
             }
             Event::ClientThemeSet(Ok(())) => {}
             Event::SoundboardVolumeSet(Ok(())) | Event::JoinSoundSet(Ok(())) => {}
@@ -4183,15 +4186,16 @@ impl Application {
                 if let Err(error) = result {
                     self.state.stream_previews_disabled = !self.state.stream_previews_disabled;
                     self.state.notice =
-                        Some(format!("Couldn't change your stream previews: {error}"));
+                        Some(crate::notice::said("notice.couldn_t_change_your_stream_previews", &[&error]));
                 }
             }
             Event::PrivacySet(result) => self.privacy_set(result),
             Event::ShowGameSet(result) => {
                 if let Err(error) = result {
                     self.state.discord_show_game = !self.state.discord_show_game;
-                    self.state.notice = Some(format!(
-                        "Couldn't change sharing the game you play: {error}"
+                    self.state.notice = Some(crate::notice::said(
+                        "notice.couldn_t_change_sharing_the_game_you_play",
+                        &[&error],
                     ));
                 }
             }
@@ -4199,14 +4203,14 @@ impl Application {
                 if let Err(error) = result {
                     self.state.discord_display = self.state.discord_display_sent;
                     self.state.notice =
-                        Some(format!("Couldn't change this setting on your account: {error}"));
+                        Some(crate::notice::said("notice.couldn_t_change_this_setting_on_your_account", &[&error]));
                 }
             }
             Event::DeveloperModeSet(result) => {
                 if let Err(error) = result {
                     self.state.discord_developer_mode =
                         self.state.discord_developer_mode.map(|on| !on);
-                    self.state.notice = Some(format!("Couldn't change Developer Mode: {error}"));
+                    self.state.notice = Some(crate::notice::said("notice.couldn_t_change_developer_mode", &[&error]));
                 }
             }
             Event::CustomStatusSet(Err(error)) => {
@@ -4338,7 +4342,7 @@ impl Application {
             Event::Saved { room, name, result } => {
                 if self.state.selected.as_ref() == Some(&room) {
                     self.state.notice = Some(match result {
-                        Ok(()) => format!("Saved {name}."),
+                        Ok(()) => crate::notice::said("notice.saved", &[&name]),
                         Err(error) => error.into(),
                     });
                 }
@@ -4359,7 +4363,7 @@ impl Application {
 
     fn start(&mut self, start: chat::Start) -> Vec<Effect> {
         self.state.busy = true;
-        self.state.notice = Some("Connecting to Discord...".into());
+        self.state.notice = Some(crate::notice::said("notice.connecting_to_discord", &[]));
         vec![Effect::Start(start)]
     }
 
@@ -4569,9 +4573,9 @@ impl Application {
                 favorites.remove(index);
             }
             None if favorites.len() >= selixyyap_discord::frecency::MOST_FAVORITE_EMOJIS => {
-                self.state.notice = Some(format!(
-                    "You can have up to {} favourite emoji.",
-                    selixyyap_discord::frecency::MOST_FAVORITE_EMOJIS
+                self.state.notice = Some(crate::notice::said(
+                    "notice.you_can_have_up_to_favourite_emoji",
+                    &[&selixyyap_discord::frecency::MOST_FAVORITE_EMOJIS],
                 ));
                 return vec![];
             }
