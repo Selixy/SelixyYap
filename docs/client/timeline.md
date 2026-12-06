@@ -60,6 +60,35 @@ thread beside the channel. A short history
 is held down over the composer. While the "New" divider is
 out of view a bar jumps to it, saying how many messages are new; a window
 of older messages has the bar back to the present, and its last row ends
+with "Newer messages" (loading, or failed with a retry); a reply's line,
+a message link, and "Jump" in search, pins and the inbox take the
+message into view as Discord's client does: centred, 8 px below the
+middle, its top never closer than 16 px to the top of the view (the
+message alone: a day or "New" divider, a loading band or the group's
+spacing above it don't count), and held there while pictures above it
+finish loading, until the list is scrolled. A message already loaded is
+reached with the spring of Discord's scroller (tension 200, friction 35,
+mass 2, stopping as it reaches the place), one frame at a time, and asks
+for no frame once there; a message not loaded yet is fetched with the
+messages around it first and shown at once, as is one too far up the list
+to have been measured. The message flashes: an accent tint at 16 % rises in 0.2 s, holds
+until 2 s and fades out in 0.6 s; over it a second tint with a 2 px
+brand bar blinks twice in the first 0.6 s. Scrolling near the
+
+is held down over the composer. While the "New" divider is above the
+view and the channel is unread, Discord's new messages bar sits on the
+list's top edge in the accent colour (`timeline::view::bars`): "3 new
+messages since 21:52" (with the date on another day, and "50+" when the
+window doesn't reach the present) jumps to the divider, and "Mark As Read"
+with its check bubble marks the channel read. A window of older messages
+(history loaded far back, or a jump to a message) shows "You're Viewing
+Older Messages" centred 36 px above the list's bottom, a raised pill with
+"Jump To Present" in a primary button; the whole pill goes back, and three
+pulsing dots take the button's place on the way. When a reply's line opened
+that window, the pill says "You Are Viewing a Reply." with "Jump To
+Original Message", which jumps back to the reply; any other jump forgets
+it. Scrolling up within the
+loaded window shows neither, as in Discord. The window's last row ends
 with "Newer messages" (loading, or failed with a retry); a reply's line
 jumps to the message it quotes and tints it a moment. Scrolling near the
 top asks for earlier history, and near the end of a window of older
@@ -90,7 +119,12 @@ slash command, where one may write, is written in the composer
 (`Action::SlashQuery`) with the keys there.
 
 - Pictures (`media.rs`): one shows at its own size, several as square
-  tiles two to a row, scaled down to the room there is. A picture's corners are 4 px round. A moving picture the star
+  tiles two to a row, scaled down to the room there is. A picture's corners are 4 px round. A moving picture (a GIF, a
+  Tenor or GIPHY clip) plays in place on the timeline's shared clock while
+  it is in view and the window in front, and only under the pointer with
+  Appearance's animations off (`pictures::moving`, `hovering`), under an id made of
+  its message and its place in it. A frame the GPU atlas refuses is logged once and
+  replaced by the first frame, so the tile never goes blank. A moving picture the star
   could favourite wears a "GIF" badge in its top left while it isn't
   playing (Appearance's animations off, or the window not in front) and isn't
   pointed at, covered or loading, as Discord's does, the star taking its place
@@ -141,8 +175,11 @@ slash command, where one may write, is written in the composer
   account may use it there. Text in no timeline row (a bio, a topic, a
   found card) shows its still.
 - A poll (`polls.rs`) lists its answers to pick, one or several, then
-  Vote; once voted or ended it shows each answer's share with a bar, and
-  Show results looks without voting. Its time left counts down. With the
+  Vote; once voted or ended it shows each answer's votes and rounded share
+  with a bar, the answer this account voted for outlined in the accent with
+  a check, an ended poll's leading answers outlined in green. While it is
+  open, Remove Vote sends an empty vote. Its foot gives the votes and the
+  time left (days, hours, minutes) or Poll closed. With the
   shares showing, a click on an answer opens the Reactions window on who
   voted for it (`reactions.rs`, "Votes", the answers down its left), and
   one on the votes so far opens it on the first answer. In a found card
@@ -179,7 +216,9 @@ slash command, where one may write, is written in the composer
   has none; not in the thread beside) and (one's own) Reply, and More for
   a Delete that doesn't ask, as Discord's client does, unless its menu or
   picker is open. The bar reaches over the row above; the pointer on it
-  stays on its message. It stays while what it opened is open, its menu,
+  stays on its message, which keeps its hover ground, and the row above
+  neither lights nor shows its own bar, while the wheel still scrolls
+  (`message/row/bar/`). It stays while what it opened is open, its menu,
   its picker or the question whether to delete it, wherever the pointer
   goes (`hover_bar::kept`).
 - A message's reaction chips (`message/reaction_chips.rs`) are 30 px
@@ -224,7 +263,8 @@ slash command, where one may write, is written in the composer
   and "Blocked message." with Show it, as Discord's does, until asked; with
   blocked messages hidden in Settings, the core leaves them out.
 - A masked link (words that aren't where they go) asks first: Go back,
-  or Visit site. The text, and its embeds', is laid out once per message (`markdown.rs`):
+  or Visit site. A bot's link button and an embed's title whose words
+  aren't their address ask the same, as Discord's do. The text, and its embeds', is laid out once per message (`markdown.rs`):
 the core's blocks (headings, subtext, quotes, fenced code) apart, and in
 each the inline styles as runs, with mentions of people, roles and
 everyone on pills of their colour (a channel's and a notice's coloured text

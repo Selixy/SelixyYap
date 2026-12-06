@@ -54,6 +54,7 @@ pub use selixyyap_i18n::reaction_words;
 pub mod layout_file;
 pub mod leveling;
 pub use selixyyap_model::links;
+pub use selixyyap_model::private;
 pub use selixyyap_playback::logging;
 pub use selixyyap_model::media;
 #[cfg(feature = "discord")]
@@ -112,11 +113,7 @@ pub fn keep_discord_files(root: &std::path::Path) {
         roster.accounts.into_iter().find(|account| account.id == active)
     });
     let root = &account.map_or_else(|| root.to_owned(), |account| account.folder(root));
-    let mut folder = std::fs::DirBuilder::new();
-    folder.recursive(true);
-    #[cfg(unix)]
-    std::os::unix::fs::DirBuilderExt::mode(&mut folder, 0o700);
-    if let Err(error) = folder.create(root) {
+    if let Err(error) = private::folder(root) {
         tracing::warn!(%error, "could not create the data folder");
     }
     selixyyap_discord::cookies::keep_in(root.join("discord-cookies.json"));

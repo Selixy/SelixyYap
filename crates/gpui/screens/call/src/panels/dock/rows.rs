@@ -20,7 +20,7 @@ fn signal(state: &selixyyap_core::voice::State, colors: &Theme) -> (Icon, Hsla) 
         let tone = match state.phase {
             Phase::Connected => colors.live,
             Phase::Disconnected => colors.danger,
-            _ => colors.accent,
+            _ => colors.loud,
         };
         return (Icon::Volume2, color(tone));
     }

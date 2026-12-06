@@ -39,7 +39,17 @@ How long a member search waits for more typing before it goes to Discord.
 
 ## `Channels::typing_changed`
 
-Forgets who stopped typing in `room`, and says who still is.
+Forgets who stopped typing in `room`, or became blocked or ignored, and
+says who still is, in the order they first started.
+
+## `Channels::typed_by`
+
+Notes that `user` is typing in `room`; someone already typing keeps their
+place in the line.
+
+## `Typist`
+
+Someone typing in a room: who, the name shown, and until when.
 
 ## `Channels::close_aside`
 

@@ -1,6 +1,6 @@
 use serde_json::{Value, json};
 
-#[derive(Clone, Debug, Default, PartialEq, Eq)]
+#[derive(Clone, Default, PartialEq, Eq)]
 pub struct Credentials {
     pub login: String,
     pub password: String,
@@ -12,6 +12,15 @@ pub enum MfaMethod {
     Totp,
     Sms,
     Backup,
+}
+
+impl std::fmt::Debug for Credentials {
+    fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
+        f.debug_struct("Credentials")
+            .field("login", &self.login)
+            .field("undelete", &self.undelete)
+            .finish_non_exhaustive()
+    }
 }
 
 impl Credentials {

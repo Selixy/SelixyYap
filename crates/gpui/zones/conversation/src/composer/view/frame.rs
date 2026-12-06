@@ -1,5 +1,5 @@
 use gpui::{
-    App, Context, Corners, IntoElement, ParentElement, Render, Styled, Window, div, px,
+    App, Context, Corners, Div, IntoElement, ParentElement, Render, Styled, Window, div, px,
 };
 use selixyyap_gpui_kit::{Level, color, framed_ground, metrics, theme};
 
@@ -13,7 +13,7 @@ use crate::composer::{Composer, Mode, files::attach};
 pub(super) const BOX_PADDING: f32 = 17.0;
 const FIELD_LEFT: f32 = 20.0;
 
-pub(super) fn boxed(cx: &App) -> gpui::Div {
+pub(super) fn boxed(cx: &App) -> Div {
     let theme = theme(cx);
     let outer = Corners::all(px(metrics::RADIUS_SM));
     framed_ground(cx, Level::Highest, theme.field, outer, [metrics::BORDER; 4])
@@ -27,6 +27,14 @@ pub(super) fn boxed(cx: &App) -> gpui::Div {
 }
 
 impl Composer {
+    fn anchored(&self, body: impl IntoElement, cx: &App) -> Div {
+        div()
+            .relative()
+            .w_full()
+            .children(typing(&self.facts.typing, &self.facts.typing_marks, cx))
+            .child(body)
+    }
+
     fn writing(&self, cx: &mut Context<'_, Self>) -> impl IntoElement + use<> {
         let head = self
             .facts
@@ -43,7 +51,7 @@ impl Composer {
             .text_size(px(metrics::TEXT_SIZE))
             .line_height(px(metrics::LINE_HEIGHT))
             .child(self.input.clone());
-        let add = attach(&self.session, self.facts.attach);
+        let add = attach(self, cx);
         let pickers = buttons(self, cx);
         let line = div()
             .flex()
@@ -63,7 +71,7 @@ impl Composer {
             .flex_col()
             .w_full()
             .child(self.suggest.clone())
-            .child(writing)
+            .child(self.anchored(writing, cx))
     }
 }
 
@@ -74,13 +82,16 @@ impl Render for Composer {
             .flex_col()
             .flex_none()
             .w_full()
-            .px(px(metrics::SPACE_XS));
-        let area = match &self.facts.mode {
-            Mode::Hidden => return div(),
+            .px(px(metrics::SPACE_XS))
+            .pb(px(metrics::SPACE_XS));
+        match &self.facts.mode {
+            Mode::Hidden => div(),
             Mode::Writing => area.child(self.writing(cx)),
-            Mode::Closed(words) => area.child(closed(words.clone(), cx)),
-            Mode::Request(title) => area.child(request(&self.session, title.clone(), cx)),
-        };
-        area.child(typing(&self.facts.typing, &self.facts.typing_marks, cx))
+            Mode::Closed(words) => area.child(self.anchored(closed(words.clone(), cx), cx)),
+            Mode::Request(title) => {
+                let asked = request(&self.session, title.clone(), cx);
+                area.child(self.anchored(asked, cx))
+            }
+        }
     }
 }

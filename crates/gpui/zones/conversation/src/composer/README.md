@@ -6,7 +6,7 @@ La zone d'écriture sous les messages.
 
 - `state/` : `Composer`, ce qu'il montre, le brouillon et les touches.
 - `view/` : le dessin.
-- `files/` : le bouton d'ajout et les fichiers en attente.
+- `files/` : le bouton « + », son menu et les fichiers en attente.
 - `suggest/` : les propositions pendant la frappe et la commande en cours d'écriture.
 
 ## Comment
@@ -17,4 +17,4 @@ Chaque frappe envoie `SetDraft` (ou `SetEditText` pendant une édition). Entrée
 Les propositions ouvertes prennent haut, bas, Entrée, Tab et Échap avant le champ. Pendant
 une commande, Tab passe à l'option suivante, Entrée demande le fichier manquant, Échap ou
 effacer dans une première option vide la quitte. Haut dans un champ vide modifie le dernier
-message. Ctrl+E ouvre les emojis, Ctrl+G les GIF.
+message. Ctrl+E ouvre les emojis, Ctrl+G les GIF. Échap ferme le menu du « + » ouvert.

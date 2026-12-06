@@ -668,7 +668,7 @@ fn a_call_moved_to_another_channel_takes_its_view_along() {
 }
 
 #[test]
-fn native_voice_switch_is_explicit_and_rechecks_trust_before_leaving() {
+fn native_voice_switch_is_explicit_and_rechecks_the_connection_before_leaving() {
     let mut app = connected();
     app.apply(Event::Voice(voice::State {
         phase: Phase::Connected,
@@ -683,10 +683,10 @@ fn native_voice_switch_is_explicit_and_rechecks_trust_before_leaving() {
             .is_empty()
     );
     assert_eq!(app.state.voice.room.as_deref(), Some("lounge"));
-    app.state.trusted = false;
+    app.state.discord_online = false;
     assert!(app.dispatch(Action::ConfirmVoiceSwitch).is_empty());
     assert!(app.state.switch_voice.is_none());
-    app.state.trusted = true;
+    app.state.discord_online = true;
     app.dispatch(Action::RequestJoinVoice("party-voice".into()));
     assert!(matches!(
         app.dispatch(Action::ConfirmVoiceSwitch).as_slice(),

@@ -1,5 +1,6 @@
 mod composed;
 mod inset;
+mod place;
 mod span;
 
 pub(crate) use composed::*;

@@ -247,11 +247,13 @@ pub(super) fn live_events(
             {
                 names.learn_member(guild, &data["member"]);
             }
-            let name = guild
+            let Some(name) = guild
                 .and_then(|guild| names.name(guild, user))
                 .or_else(|| names.user_name(user))
-                .unwrap_or("Someone")
-                .to_owned();
+                .map(str::to_owned)
+            else {
+                return vec![];
+            };
             vec![Live::Typing {
                 guild: guild.map(str::to_owned),
                 channel: channel(),
@@ -361,6 +363,24 @@ mod tests {
                 reaction(":party:", false)
             ]
         );
+    }
+
+    #[test]
+    fn only_known_people_are_shown_typing() {
+        let names = RwLock::<Names>::default();
+        names
+            .write()
+            .unwrap()
+            .learn_user(&json!({"id": "7", "username": "lorem", "global_name": "Lorem"}));
+        let typing = |user: &str| {
+            let data = json!({"channel_id": "10", "user_id": user});
+            live_events("3", None, &names, &Event::TypingStart, &data, None)
+        };
+        assert!(typing("8").is_empty());
+        assert!(matches!(
+            typing("7").as_slice(),
+            [Live::Typing { name, .. }] if name == "Lorem"
+        ));
     }
 
     #[test]

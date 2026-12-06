@@ -34,32 +34,20 @@ fn stopped_transport_unblocks_retry_and_failed_logout_keeps_session() {
 fn security_gates_are_shared_by_every_ui_adapter() {
     let mut app = connected();
     app.dispatch(Action::SetDraft("Hello".into()));
-    app.state.trusted = false;
+    app.state.discord_online = false;
     assert!(app.dispatch(Action::Send).is_empty());
     assert!(
         app.dispatch(Action::RequestJoinVoice("lounge".into()))
             .is_empty()
     );
-    app.state.trusted = true;
-    app.state
-        .rooms
-        .iter_mut()
-        .map(Arc::make_mut)
-        .find(|room| room.id == "dm")
-        .unwrap()
-        .encrypted = false;
+    app.state.discord_online = true;
+    app.state.busy = true;
     assert!(app.dispatch(Action::Send).is_empty());
-    app.state
-        .rooms
-        .iter_mut()
-        .map(Arc::make_mut)
-        .find(|room| room.id == "lounge")
-        .unwrap()
-        .encrypted = false;
     assert!(
         app.dispatch(Action::RequestJoinVoice("lounge".into()))
             .is_empty()
     );
+    app.state.busy = false;
     app.dispatch(Action::Navigate(Navigation::Server("friends".into())));
     app.dispatch(Action::SelectRoom("party-voice".into()));
     app.dispatch(Action::SetDraft("Never send text to voice".into()));

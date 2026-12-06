@@ -1,7 +1,7 @@
 use super::*;
 use selixyyap_model::chat::MfaMethod;
 
-#[derive(Clone, Debug, PartialEq, Eq)]
+#[derive(Clone, PartialEq, Eq)]
 pub struct MfaPrompt {
     pub id: u64,
     pub methods: Vec<MfaMethod>,

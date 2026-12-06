@@ -449,7 +449,7 @@ mod tests {
                 Route::Discord,
             ),
             (forward(&bridged, &bridged), Route::Bridge),
-            (forward(&bridged, &discord), Route::Discord),
+            (forward(&bridged, &discord), Route::Bridge),
             (forward(&discord, &bridged), Route::Discord),
             (
                 Command::MarkRead {

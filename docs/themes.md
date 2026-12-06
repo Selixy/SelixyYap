@@ -230,6 +230,13 @@ colours, not their names for UI parts, so each mapping is SelixyYap's:
   32 and 31 for Light); a client theme mixes them with its base colour, as
   it does raised surfaces.
 
+`surface-highest` (`--background-surface-highest`) and `border-normal`
+(`--border-normal`) are Discord's own: Ash `#3f4048`, Dark `#2c2d32`, Onyx
+`#17181b`, Light `#ffffff`, with the border the grey `#97979f` at 20 %, 20 %,
+24 % and 40 %. The other themes take raised and line; a client theme mixes
+them with its base colour like the rest. The Jump to present pill and the
+older-messages bar use them.
+
 Bonfire maps Discord's Dark theme from the CSS variables of its web client
 (`.theme-dark` with `.theme-darker`, which is what its settings call Dark;
 `.theme-dark` alone is Ash, `.theme-midnight` Onyx), read from the public

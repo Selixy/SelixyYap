@@ -25,6 +25,7 @@ pub(crate) struct Composer {
     pub(in crate::composer) files: Entity<Files>,
     pub(in crate::composer) suggest: Entity<Suggest>,
     pub(in crate::composer) corner: Rc<Cell<Point<Pixels>>>,
+    pub(in crate::composer) more: bool,
 }
 
 impl EventEmitter<Pick> for Composer {}
@@ -55,6 +56,7 @@ impl Composer {
             files,
             suggest,
             corner: Rc::default(),
+            more: false,
         };
         composer.sync(session, window, cx);
         composer

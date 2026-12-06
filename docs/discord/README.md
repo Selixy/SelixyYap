@@ -73,6 +73,10 @@ SelixyYap follows the rules Discord documents for every client:
   answers IDENTIFY after 60 seconds, so a dead connection fails and reconnects
   rather than hangs on « Connecting to Discord ». SelixyYap drops a connection without a close frame,
   because a close with 1000 or 1001 ends the session.
+  While it resumes, the snapshot's status is `Connecting` (the gateway sends
+  the session its own `RESUMING` before the first attempt, `RESUMED` ends it);
+  between two sessions it is `Reconnecting`. Both show the connecting screen
+  ([window](../client/window.md#the-connecting-screen)).
 - **Gateway send limit.** A connection may send 120 commands a minute and is
   closed with 4008 past that. SelixyYap holds commands back at 110, so heartbeats
   always fit. The connection runs in a task of its own, so heartbeats go on

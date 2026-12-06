@@ -6,7 +6,8 @@ Les morceaux de texte et les parties d'un corps.
 
 - `body.rs` : `Body` et ses méthodes.
 - `part.rs` : `Shape` et `Part`, avec les émojis qu'elle contient.
-- `run.rs` : `Run` et `with_places`.
+- `run.rs` : `Run`, un passage de texte d'un seul style.
+- `place.rs` : `Placed`, `Piece`, `PlaceIcon` et `with_places`, les pastilles des liens vers un salon ou un message.
 
 ## Notes des fichiers
 
@@ -68,11 +69,35 @@ A spoiler not yet revealed: covered, its link reveals it.
 A custom emoji: the address of its picture, and its `:name:`. Its
 text is [`EMOJI_MARK`], which keeps its picture's room.
 
+#### `Run::icon`
+
+An icon of a channel pill drawn in the run's place; its text is what
+copying it gives.
+
+### `place.rs`
+
 #### `with_places`
 
 Each link in `body` written out as an address to a channel or a message
-that `label` knows, drawn on a pill of the mention colour as its name,
-as Discord's client does. A link with words of its own keeps them.
+that `label` knows, and each channel mention, drawn on a pill of the
+mention colour as the `Placed` pieces, one run per piece (italic when
+it says so), as Discord's client does. A link with words of its own
+keeps them.
+
+#### `Placed`
+
+What a channel or message link shows in place of its address: its
+pieces, and whether it is in italics (a channel Discord does not know).
+
+#### `Piece`
+
+A piece of a pill: words, or an icon.
+
+#### `PlaceIcon`
+
+The icons of Discord's channel pill: the channel's `#`, the chevron
+between two places and a message's bubble. `copy` is the text each
+gives when copied.
 
 #### `EMOJI_MARK`
 

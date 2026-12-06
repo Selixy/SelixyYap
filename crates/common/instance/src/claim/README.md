@@ -13,7 +13,8 @@ La prise du dossier de données.
 
 One SelixyYap for each data folder, unless Settings → Advanced allows more:
 starting it again brings the running one's window forward and ends. The
-first start holds `instance.lock` in the folder, which the system lets go
+first start makes the folder `0700` (and sets an existing one back to it,
+[`private::folder`]), holds `instance.lock` (`0600`) in it, which the system lets go
 of when the process ends, and listens for later starts: on a Unix socket
 beside the lock, which carries the desktop's activation token, or on
 Windows a named event. See docs/tray.md.

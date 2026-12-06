@@ -8,6 +8,7 @@ pub mod links;
 pub mod media;
 pub mod mention;
 pub mod network;
+pub mod private;
 pub mod social;
 pub mod sound;
 pub mod spoiler;

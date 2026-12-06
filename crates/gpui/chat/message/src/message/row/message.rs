@@ -11,6 +11,7 @@ pub struct Message {
     pub(crate) grouped: bool,
     pub(crate) fresh: bool,
     pub(crate) replying: bool,
+    pub(crate) flash: Option<u64>,
 }
 
 impl Message {
@@ -21,6 +22,7 @@ impl Message {
             grouped: false,
             fresh: false,
             replying: false,
+            flash: None,
         }
     }
 
@@ -36,6 +38,11 @@ impl Message {
 
     pub fn replying(mut self, replying: bool) -> Self {
         self.replying = replying;
+        self
+    }
+
+    pub fn flash(mut self, flash: Option<u64>) -> Self {
+        self.flash = flash;
         self
     }
 }

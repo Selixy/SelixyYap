@@ -41,6 +41,7 @@ The method's name in `POST /mfa/finish`.
 
 Discord held a request back until it's confirmed: the error a refused
 request carries at its root, for [`crate::service::Discord::stepping_up`].
+Its `Debug` leaves the ticket out.
 
 ## `Required::from_body`
 

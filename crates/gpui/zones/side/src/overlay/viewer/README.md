@@ -28,4 +28,6 @@ hors de la fenêtre.
 - Message vocal : lecture et pause.
 - Autre fichier, dont un son joint : enregistrer ou ouvrir le lien.
 - Fichier qui attend son téléchargement : le clic le demande (`BridgeFetch`).
+- Ouvrir le lien hors de la fenêtre : seulement une adresse web que `links::openable` accepte
+  (`http` ou `https`, sans identifiant ni caractère caché) ; les autres n'ont pas de bouton.
 - Échap, la croix et un clic sur le fond ferment.

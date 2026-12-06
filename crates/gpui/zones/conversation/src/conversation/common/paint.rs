@@ -9,6 +9,7 @@ pub(crate) struct Paint {
     lists: u64,
     missing: u64,
     tip: u64,
+    typing: bool,
 }
 
 impl Paint {
@@ -26,7 +27,16 @@ impl Paint {
             lists: state.list_changes,
             missing,
             tip,
+            typing: state
+                .selected
+                .as_ref()
+                .and_then(|room| state.typing.get(room))
+                .is_some_and(|names| !names.is_empty()),
         }
+    }
+
+    pub(crate) fn typing(&self) -> bool {
+        self.typing
     }
 
     pub(crate) fn same_places(&self, other: &Self) -> bool {

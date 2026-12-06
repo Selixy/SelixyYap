@@ -15,6 +15,7 @@ fn owned<T: Clone>(list: &[Arc<T>]) -> Vec<T> {
 
 fn connected() -> Application {
     let mut app = Application::default();
+    app.state.discord_online = true;
     app.apply(Event::Connected {
         user: "@alice:test".into(),
         trusted: true,

@@ -26,6 +26,31 @@ fn sends_what_the_web_client_sends() {
 }
 
 #[test]
+fn debug_leaves_the_secrets_out() {
+    let credentials = Credentials {
+        login: "someone@example.com".into(),
+        password: "pass word".into(),
+        undelete: false,
+    };
+    let mfa = Mfa {
+        ticket: "the-ticket".into(),
+        instance: None,
+        totp: true,
+        sms: false,
+        backup: false,
+        webauthn: false,
+    };
+    let shown = format!(
+        "{credentials:?} {:?} {:?}",
+        Answer::Token("the-token".into()),
+        Answer::Mfa(mfa)
+    );
+    for secret in ["pass word", "the-ticket", "the-token"] {
+        assert!(!shown.contains(secret), "{shown}");
+    }
+}
+
+#[test]
 fn reads_a_login_and_a_second_factor() {
     let ok = json!({"user_id": "1", "token": "tok", "user_settings": {}});
     assert_eq!(Answer::read(StatusCode::OK, &ok), Answer::Token("tok".into()));

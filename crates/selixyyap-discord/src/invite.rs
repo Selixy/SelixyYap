@@ -148,7 +148,7 @@ mod tests {
         assert_eq!(link_code("http://www.discord.gg/abc-123/"), Some("abc-123"));
         assert_eq!(
             link_code("https://discord.com/invite/yapfast"),
-            Some("selixyyap")
+            Some("yapfast")
         );
         assert_eq!(
             link_code("https://ptb.discord.com/invite/abc."),

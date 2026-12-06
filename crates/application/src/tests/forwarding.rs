@@ -11,6 +11,8 @@ fn forwarding_sends_a_message_to_the_conversations_chosen() {
     app.dispatch(Action::ChooseForward("general".into()));
     app.dispatch(Action::ChooseForward("general".into()));
     app.dispatch(Action::ChooseForward("lounge".into()));
+    assert_eq!(app.state.forwarding.as_ref().unwrap().chosen, ["games", "lounge"]);
+    app.dispatch(Action::ChooseForward("lounge".into()));
     assert_eq!(app.state.forwarding.as_ref().unwrap().chosen, ["games"]);
     app.dispatch(Action::Forward("  for you ".into()));
     assert!(app.state.forwarding.is_none());
@@ -20,7 +22,7 @@ fn forwarding_sends_a_message_to_the_conversations_chosen() {
     };
     assert!(forward.forwarded && forward.body == body);
     assert_eq!(note.body, "for you");
-    assert_eq!(app.state.notice.as_deref(), Some("Message forwarded."));
+    assert_eq!(app.state.notice.as_deref(), Some(crate::notice::said("notice.message_forwarded", &[]).as_str()));
 
     let mut app = connected();
     let mut sent = message("e:$bob", false);
@@ -42,13 +44,14 @@ fn forwarding_sends_a_message_to_the_conversations_chosen() {
     }
     app.state.rooms.push(Arc::new(ChatRoom {
         thread_owner: None,
-        id: selixyyap_protocol_discord::discord::room_id("10", "11"),
-        network: Network::Discord,
+        id: "wa:acc:chat".into(),
+        network: Network::WhatsApp,
         ..general
     }));
     assert!(
         !app.state
-            .can_forward_to("dm", app.state.rooms.last().unwrap())
+            .can_forward_to("dm", app.state.rooms.last().unwrap()),
+        "a message stays on its own network"
     );
     for id in ["general", "c1", "c2", "c3", "c4", "c5"] {
         assert!(app.dispatch(Action::ChooseForward(id.into())).is_empty());
@@ -107,7 +110,13 @@ fn forwarding_sends_a_message_to_the_conversations_chosen() {
     assert!(app.state.forwarding.is_none());
     assert_eq!(
         app.state.notice.as_deref(),
-        Some("Forwarded, but the message you added didn't go to #general: too fast")
+        Some(
+            crate::notice::said(
+                "notice.forwarded_but_the_message_you_added_didn_t_go",
+                &[&"#general", &"too fast"],
+            )
+            .as_str()
+        )
     );
     app.dispatch(Action::Navigate(Navigation::Server("friends".into())));
     assert!(app.state.forwarding.is_none());

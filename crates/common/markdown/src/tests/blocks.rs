@@ -39,16 +39,24 @@ fn a_channel_link_shows_as_its_name_on_a_pill() {
     let text = format!("c'est lui {link} et [mots]({link})");
     let mut body = parse(&text, &[], 0xff0000, "", |_| true);
     with_places(&mut body, 0xff0000, &|found| {
-        (found == link).then(|| "#staff ›".to_owned())
+        (found == link).then(|| Placed {
+            pieces: vec![
+                Piece::Icon(PlaceIcon::Channel),
+                Piece::Text("staff".to_owned()),
+                Piece::Icon(PlaceIcon::Chevron),
+                Piece::Icon(PlaceIcon::Message),
+            ],
+            italic: false,
+        })
     });
-    assert_eq!(body.parts[0].plain(), "c'est lui #staff › et mots");
+    assert_eq!(body.parts[0].plain(), "c'est lui #staff › 💬 et mots");
     let pilled_runs = body.parts[0]
         .runs
         .iter()
         .filter(|run| Class::of(run) == Class::Mention)
         .count();
     assert_eq!(
-        pilled_runs, 1,
+        pilled_runs, 4,
         "the masked link keeps its words and its look"
     );
 }

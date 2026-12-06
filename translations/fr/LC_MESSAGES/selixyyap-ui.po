@@ -452,7 +452,7 @@ msgid "call.dock.end_to_end_encrypted"
 msgstr "{} · Chiffré de bout en bout"
 
 msgid "call.dock.joining_voice"
-msgstr "Connexion en cours..."
+msgstr "Connexion SCTR"
 
 msgid "call.dock.leaving_voice"
 msgstr "Déconnexion du vocal..."
@@ -461,7 +461,7 @@ msgid "call.dock.preview_voice"
 msgstr "Écouter l'aperçu vocal"
 
 msgid "call.dock.reconnecting_voice"
-msgstr "Reconnexion au vocal..."
+msgstr "Connexion SCTR"
 
 msgid "call.dock.sample"
 msgstr "{} · Exemple"
@@ -1382,7 +1382,7 @@ msgid "composer.choose_a_dm_or_server_channel_to_write_a"
 msgstr "Choisissez un MP ou un salon de serveur pour écrire un message."
 
 msgid "composer.create_poll"
-msgstr "Créer un sondage"
+msgstr "Créer le sondage"
 
 msgid "composer.cut"
 msgstr "Couper"
@@ -1404,6 +1404,9 @@ msgstr "Mentionner la personne à qui vous répondez"
 
 msgid "composer.message"
 msgstr "Envoyer un message dans #{}"
+
+msgid "composer.more_message_options"
+msgstr "Plus d'options de message"
 
 msgid "composer.more_options"
 msgstr "plus d'options"
@@ -1451,7 +1454,10 @@ msgid "composer.unencrypted_room_reading_only_in_this_bu"
 msgstr "Salon non chiffré. Lecture seule dans cette version."
 
 msgid "composer.upload_a_file"
-msgstr "Importer un fichier"
+msgstr "Uploader un fichier"
+
+msgid "composer.use_apps"
+msgstr "Utiliser des applications"
 
 msgid "composer.wants_to_message_you"
 msgstr "{} veut vous écrire"
@@ -1461,6 +1467,156 @@ msgstr "Vous n'avez pas la permission d'envoyer des messages dans ce salon."
 
 msgid "composer.you_re_timed_out_in_this_server_until"
 msgstr "Vous êtes exclu temporairement de ce serveur jusqu'à {}."
+
+msgid "connecting.connection_problems_let_us_know"
+msgstr "Problèmes de connexion ? Dis-le nous !"
+
+msgid "connecting.did_you_know"
+msgstr "Le savais-tu"
+
+msgid "connecting.server_status"
+msgstr "État du réseau"
+
+msgid "connecting.tip.a_red_mic_icon_means_that"
+msgstr "Une icône de micro rouge indique qu'un administrateur du serveur a rendu cette personne muette."
+
+msgid "connecting.tip.adjust_color_saturation_in_accessibility_settings"
+msgstr "Règle la saturation des couleurs dans les paramètres d’accessibilité."
+
+msgid "connecting.tip.change_each_participants_volume_by_right"
+msgstr "Change le volume de chaque participant en faisant un clic droit dessus pendant un appel."
+
+msgid "connecting.tip.change_text_to_speech_speed_in"
+msgstr "Règle la vitesse de la synthèse vocale dans les paramètres d’accessibilité."
+
+msgid "connecting.tip.characters_like_and_will_narrow_quick"
+msgstr "Les caractères comme @, #, ! et * affineront les résultats de Quick Switcher."
+
+msgid "connecting.tip.click_a_server_name_in_the"
+msgstr "Clique sur le nom d'un serveur dans le sélecteur d'émojis pour cacher les émojis de ce serveur."
+
+msgid "connecting.tip.click_the_compass_in_your_server"
+msgstr "Clique sur la boussole dans ta liste de serveurs pour trouver de nouveaux serveurs."
+
+msgid "connecting.tip.click_your_avatar_in_the_lower"
+msgstr "Clique sur ton avatar dans le coin inférieur gauche pour définir un statut personnalisé."
+
+msgid "connecting.tip.customize_discords_appearance_in_the_user"
+msgstr "Personnalise l'apparence de Discord dans le menu des paramètres utilisateur."
+
+msgid "connecting.tip.discord_started_as_a_game_company"
+msgstr "Discord a fait ses premiers pas en tant qu'entreprise de jeux vidéo avec un jeu pour mobile intitulé Fates Forever."
+
+msgid "connecting.tip.discord_was_almost_called_bonfire_before"
+msgstr "Avant de choisir notre nom actuel, Discord a failli s'appeler Bonfire, ou feu de joie, pour rappeler un endroit chaleureux et accueillant."
+
+msgid "connecting.tip.discord_was_almost_called_wyvern_before"
+msgstr "Avant de choisir notre nom actuel, Discord a failli s'appeler Wyvern. D'accord, nous n'étions pas particulièrement inspirés."
+
+msgid "connecting.tip.discords_official_birthday_is_may_13"
+msgstr "La date de création officielle de Discord est le 13 mai 2015."
+
+msgid "connecting.tip.drag_and_drop_servers_on_top"
+msgstr "Fais glisser des serveurs et dépose-les les uns sur les autres pour créer des dossiers de serveurs."
+
+msgid "connecting.tip.group_dms_can_have_up_to"
+msgstr "Les groupes privés peuvent contenir jusqu'à dix membres."
+
+msgid "connecting.tip.hide_muted_channels_in_a_server"
+msgstr "Cache les salons muets dans un serveur en faisant un clic droit sur le nom du serveur."
+
+msgid "connecting.tip.highlight_text_in_your_chat_bar"
+msgstr "Surligne du texte dans ta barre de discussion pour le mettre en gras, en italique, et plus encore."
+
+msgid "connecting.tip.hover_a_gif_and_click_the"
+msgstr "Survole un GIF et clique sur l'étoile pour l'ajouter à tes favoris."
+
+msgid "connecting.tip.in_discords_early_days_light_theme"
+msgstr "À ses débuts, Discord n'avait que le thème clair de disponible. Le thème sombre n'est arrivé qu'en août 2015."
+
+msgid "connecting.tip.in_the_ancient_days_discord_started"
+msgstr "En des temps bien reculés, Discord n'était accessible que par navigateur web."
+
+msgid "connecting.tip.link_your_favorite_social_media_accounts"
+msgstr "Relie tes comptes de réseaux sociaux préférés dans les paramètres de connexion."
+
+msgid "connecting.tip.make_images_accessible_to_everyone_add"
+msgstr "Rends les images accessibles à tous. Ajoute une description lors de l’upload."
+
+msgid "connecting.tip.make_roles_with_unique_colors_easier"
+msgstr "Crée des rôles aux couleurs plus lisibles dans les paramètres d’accessibilité."
+
+msgid "connecting.tip.no_keyboard_enable_the_send_message"
+msgstr "Pas de clavier ? Active le bouton Envoyer un message dans les paramètres d'apparence pour discuter."
+
+msgid "connecting.tip.our_mascot_wumpus_was_originally_created"
+msgstr "Notre mascotte, Wumpus, avait été créée à l'origine comme un personnage qui n'avait pas d'amis :("
+
+msgid "connecting.tip.our_old_partner_mascot_was_an"
+msgstr "L'ancienne mascotte du programme Partner était incarnée par un elfe appelé Springle. Il a récemment décidé de prendre une retraite bien méritée."
+
+msgid "connecting.tip.pick_light_or_dark_theme_in"
+msgstr "Choisis entre les thèmes clair et sombre dans les paramètres d’apparence."
+
+msgid "connecting.tip.right_click_to_pin_messages_in"
+msgstr "Fais un clic droit pour épingler un message dans un salon ou en MP pour le sauvegarder pour plus tard."
+
+msgid "connecting.tip.scale_chat_font_size_in_accessibility"
+msgstr "Adapte la taille de police du chat dans les paramètres d'accessibilité."
+
+msgid "connecting.tip.share_what_youre_playing_by_using"
+msgstr "Partage les jeux auxquels tu joues avec les paramètres d'activité de jeu."
+
+msgid "connecting.tip.the_character_on_our_404_page"
+msgstr "Le personnage qui se trouve sur notre page 404 est un hamster robot répondant au doux nom de Nelly."
+
+msgid "connecting.tip.the_top_most_role_for_a"
+msgstr "Le rôle supérieur pour un utilisateur définit la couleur de cet utilisateur."
+
+msgid "connecting.tip.there_are_a_bunch_of_hidden"
+msgstr "Psst ! En cliquant sur certaines choses dans l'application, il est possible de découvrir tout un tas de références cachées."
+
+msgid "connecting.tip.theres_a_very_small_and_we"
+msgstr "Tu as une toute petite - et nous insistons sur « petite » - chance d'obtenir une sonnerie secrète quand tu appelles quelqu'un. Bonne chance !"
+
+msgid "connecting.tip.turn_off_animations_with_reduced_motion"
+msgstr "Désactive les animations grâce au paramètre de mouvement réduit dans les paramètres d’accessibilité."
+
+msgid "connecting.tip.type_a_plus_sign_before_an"
+msgstr "Tape un signe plus devant le nom d'un émoji pour le transformer en réaction."
+
+msgid "connecting.tip.type_gif_anything_to_find_a"
+msgstr "Tape /gif + n'importe quoi pour trouver un GIF pour ce sujet !"
+
+msgid "connecting.tip.we_came_up_with_the_idea"
+msgstr "L'idée de l'abonnement Discord Nitro nous est venue en mangeant nos céréales au petit déj'."
+
+msgid "connecting.tip.you_can_create_channel_categories_to"
+msgstr "Tu peux créer des catégories de salons pour grouper et organiser tes salons."
+
+msgid "connecting.tip.you_can_drag_and_drop_files"
+msgstr "Tu peux faire glisser et déposer des fichiers dans Discord pour les mettre en ligne."
+
+msgid "connecting.tip.you_can_join_up_to_100"
+msgstr "Tu peux rejoindre jusqu'à 100 serveurs, mais grâce à Nitro, il est possible d'en rejoindre jusqu'à 200 !"
+
+msgid "connecting.tip.you_can_temporarily_mute_a_server"
+msgstr "Tu peux rendre temporairement muet un serveur ou un salon en faisant un clic droit dessus."
+
+msgid "connecting.tip.you_can_type_nick_to_quickly"
+msgstr "Tu peux taper /nick pour changer rapidement ton pseudo dans un serveur."
+
+msgid "connecting.tip.you_can_type_tableflip_and_unflip"
+msgstr "Tu peux taper /tableflip et /unflip pour pimenter tes messages."
+
+msgid "connecting.tip.you_can_type_to_view_bot"
+msgstr "Tu peux taper / pour afficher les commandes de bot et autres commandes intégrées"
+
+msgid "connecting.tip.you_can_use_streamer_mode_to"
+msgstr "Tu peux utiliser le mode streamer pour masquer tes informations personnelles en streamant."
+
+msgid "connecting.tweet_us"
+msgstr "Tweete-nous"
 
 msgid "contacts.add.description"
 msgstr "Tu peux ajouter des amis grâce à leurs noms d'utilisateur Discord."
@@ -2305,6 +2461,72 @@ msgstr "Vérifier autrement"
 msgid "new_dm.create_dm"
 msgstr "Créer un MP"
 
+msgid "notice.choose_the_required_number_of_options"
+msgstr "Choisis le nombre d'options requis."
+
+msgid "notice.connecting_to_discord"
+msgstr "Connexion à Discord..."
+
+msgid "notice.connection_stopped"
+msgstr "La connexion s'est arrêtée. Redémarre SelixyYap pour rétablir ta session."
+
+msgid "notice.couldn_t_change_developer_mode"
+msgstr "Impossible de modifier le mode développeur : {}"
+
+msgid "notice.couldn_t_change_sharing_the_game_you_play"
+msgstr "Impossible de modifier le partage du jeu auquel tu joues : {}"
+
+msgid "notice.couldn_t_change_the_mobile_notification_delay"
+msgstr "Impossible de modifier le délai des notifications mobiles : {}"
+
+msgid "notice.couldn_t_change_the_soundboard_volume"
+msgstr "Impossible de modifier le volume de la table de mixage : {}"
+
+msgid "notice.couldn_t_change_this_setting_on_your_account"
+msgstr "Impossible de modifier ce réglage sur ton compte : {}"
+
+msgid "notice.couldn_t_change_your_entrance_sound"
+msgstr "Impossible de modifier ton son d'entrée : {}"
+
+msgid "notice.couldn_t_change_your_privacy_settings"
+msgstr "Impossible de modifier tes réglages de confidentialité : {}"
+
+msgid "notice.couldn_t_change_your_status"
+msgstr "Impossible de modifier ton statut : {}"
+
+msgid "notice.couldn_t_change_your_stream_previews"
+msgstr "Impossible de modifier tes aperçus de stream : {}"
+
+msgid "notice.couldn_t_change_your_theme"
+msgstr "Impossible de modifier ton thème : {}"
+
+msgid "notice.couldn_t_show_this_app_s_form"
+msgstr "SelixyYap n'a pas pu afficher le formulaire de cette application."
+
+msgid "notice.forwarded_but_the_message_you_added_didn_t_go"
+msgstr "Transféré, mais le message que tu as ajouté n'est pas parti vers {} : {}"
+
+msgid "notice.keep_messages_under_16_kb"
+msgstr "Garde les messages sous 16 Ko."
+
+msgid "notice.message_forwarded"
+msgstr "Message transféré."
+
+msgid "notice.saved"
+msgstr "{} enregistré."
+
+msgid "notice.signing_out"
+msgstr "Déconnexion..."
+
+msgid "notice.takes_up_to_files"
+msgstr "{} accepte jusqu'à {} fichiers."
+
+msgid "notice.voice_disconnected_elsewhere"
+msgstr "Ta voix a été déconnectée car tu t'es connecté(e) à un autre endroit."
+
+msgid "notice.you_can_have_up_to_favourite_emoji"
+msgstr "Tu peux avoir jusqu'à {} émojis favoris."
+
 msgid "person_menu.ban"
 msgstr "Bannir {}"
 
@@ -2391,6 +2613,9 @@ msgstr "Trouver un émoji"
 
 msgid "picker.emoji.find_the_perfect_emoji"
 msgstr "Trouve l'émoji parfait"
+
+msgid "picker.emoji.find_the_perfect_reaction"
+msgstr "Trouve la réaction parfaite"
 
 msgid "picker.emoji.frequently_used"
 msgstr "Fréquemment utilisés"
@@ -2681,7 +2906,7 @@ msgid "polls.1m_left"
 msgstr "< 1 min restante"
 
 msgid "polls.d_left"
-msgstr "{} j restants"
+msgstr "{} j restant(s)"
 
 msgid "polls.go_back_to_vote"
 msgstr "Retourner voter"
@@ -2692,14 +2917,17 @@ msgstr "{} h restantes"
 msgid "polls.m_left"
 msgstr "{} min restantes"
 
+msgid "polls.percent"
+msgstr "{}%"
+
 msgid "polls.poll_closed"
 msgstr "Sondage terminé"
 
 msgid "polls.remove_vote"
-msgstr "Retirer le vote"
+msgstr "Supprimer le vote"
 
 msgid "polls.select_one_answer"
-msgstr "Choisissez une réponse"
+msgstr "Sélectionne une réponse"
 
 msgid "polls.select_one_or_more_answers"
 msgstr "Choisissez une ou plusieurs réponses"
@@ -2708,7 +2936,7 @@ msgid "polls.show_results"
 msgstr "Afficher les résultats"
 
 msgid "polls.view_original_message_to_interact"
-msgstr "Voir le message d'origine pour interagir"
+msgstr "Consulte le message original pour interagir"
 
 msgid "polls.vote"
 msgstr "Voter"
@@ -4327,14 +4555,29 @@ msgstr "Ton activité est toujours partagée avec tes ami(e)s."
 msgid "settings.activity_privacy"
 msgstr "Confidentialité des activités"
 
+msgid "settings.advanced.advanced"
+msgstr "Avancé"
+
 msgid "settings.advanced.allow_multiple_windows"
 msgstr "Autoriser plusieurs fenêtres"
+
+msgid "settings.advanced.diagnostic_settings_about"
+msgstr "Des paramètres qui collectent des données techniques à analyser pour l'assistance Discord, comme les journaux de débogage et l'enregistrement audio"
 
 msgid "settings.advanced.encode_streams_with_the_gpu"
 msgstr "Encoder les flux avec le GPU"
 
 msgid "settings.advanced.open_discord_links_in_selixyyap"
 msgstr "Ouvrir les liens Discord dans SelixyYap"
+
+msgid "settings.advanced.reset_all_voice_video"
+msgstr "Réinitialiser tous les paramètres vocaux et vidéo"
+
+msgid "settings.advanced.reset_voice_video_about"
+msgstr "Retourne aux paramètres vocaux et vidéo par défaut."
+
+msgid "settings.advanced.show_diagnostic_settings"
+msgstr "Afficher les paramètres de diagnostic"
 
 msgid "settings.appearance.animate_decorations_and_nameplates"
 msgstr "Animer les décorations et les plaques nominatives"
@@ -4483,11 +4726,17 @@ msgstr "Voir {} de plus"
 msgid "settings.blocked.unignore"
 msgstr "Ne plus ignorer"
 
+msgid "settings.camera.always_show_video_preview"
+msgstr "Toujours afficher un aperçu de la vidéo"
+
 msgid "settings.camera.camera"
 msgstr "Caméra"
 
 msgid "settings.camera.no_camera_found_connect_one_then_refresh"
 msgstr "Aucune caméra trouvée. Branchez-en une, puis actualisez."
+
+msgid "settings.camera.opens_preview_each_time_camera_turns_on"
+msgstr "Ouvre un mode aperçu à chaque fois que tu actives ta caméra"
 
 msgid "settings.camera.refresh_devices"
 msgstr "Actualiser les périphériques"
@@ -4686,6 +4935,9 @@ msgstr "Micro"
 msgid "settings.devices.microphone_volume"
 msgstr "Volume du micro"
 
+msgid "settings.devices.need_help"
+msgstr "Besoin d'aide ? Consulte notre "
+
 msgid "settings.devices.no_audio_devices_found_connect_one_then"
 msgstr "Aucun périphérique audio trouvé. Branchez-en un, puis actualisez."
 
@@ -4715,6 +4967,9 @@ msgstr "Volume du haut-parleur"
 
 msgid "settings.devices.stop_testing"
 msgstr "Arrêter le test"
+
+msgid "settings.devices.troubleshooting_guide"
+msgstr "guide de dépannage"
 
 msgid "settings.devices.turn_on_your_microphone_when_you_join_a"
 msgstr "Activer votre micro quand vous rejoignez un appel"
@@ -4884,6 +5139,9 @@ msgstr "Ajuste la taille de la police du chat."
 msgid "settings.messages.adjust_the_spacing_between_message_group"
 msgstr "Ajuste l'espacement entre les groupes de messages."
 
+msgid "settings.messages.adjust_the_spacing_between_server_channe"
+msgstr "Ajuste l'espacement entre les listes de serveurs, de salons et de membres."
+
 msgid "settings.messages.always_animate"
 msgstr "Toujours animer"
 
@@ -4893,14 +5151,47 @@ msgstr "Toujours souligner les liens"
 msgid "settings.messages.animate_on_interaction"
 msgstr "Animer en cas d'interaction"
 
+msgid "settings.messages.applies_the_setting_above_to_custom_colo"
+msgstr "Applique le paramètre ci-dessus aux choix de couleurs personnalisées, comme les couleurs de rôle."
+
+msgid "settings.messages.apply_saturation_setting_to_custom_color"
+msgstr "Appliquer le réglage de saturation aux couleurs personnalisées"
+
+msgid "settings.messages.audio_and_screen_reader"
+msgstr "Audio et lecteur d'écran"
+
 msgid "settings.messages.auto"
 msgstr "Automatique"
+
+msgid "settings.messages.change_the_theme_of_your_app"
+msgstr "Changer le thème de ton application"
+
+msgid "settings.messages.changes_how_chat_messages_look"
+msgstr "Modifie l'apparence des messages des discussions."
+
+msgid "settings.messages.chat_message_display"
+msgstr "Affichage des messages de discussion"
 
 msgid "settings.messages.check_spelling"
 msgstr "Vérifier l'orthographe"
 
+msgid "settings.messages.choose_how_official_developer_messages_a"
+msgstr "Choisis comment les messages officiels des développeurs apparaissent sur les serveurs vérifiés qui les prennent en charge."
+
+msgid "settings.messages.choose_how_you_want_role_colors_to_be_di"
+msgstr "Choisis comment tu souhaites que les couleurs de rôle soient affichées."
+
 msgid "settings.messages.collapse_long_messages"
 msgstr "Réduire les longs messages"
+
+msgid "settings.messages.color_and_contrast"
+msgstr "Couleur et contraste"
+
+msgid "settings.messages.compact"
+msgstr "Compacte"
+
+msgid "settings.messages.controls_how_fast_text_is_read_aloud_whe"
+msgstr "Contrôle la vitesse à laquelle le texte est lu à haute voix lorsque tu utilises la fonction « Dicter le message » ou d'autres fonctionnalités de synthèse vocale."
 
 msgid "settings.messages.date_format"
 msgstr "FORMAT DE LA DATE"
@@ -4911,8 +5202,41 @@ msgstr "Jour/Mois/Année"
 msgid "settings.messages.discord_shows"
 msgstr "Discord affiche"
 
+msgid "settings.messages.enable_custom_cursor_in_the_shop"
+msgstr "Activer le curseur personnalisé dans la Boutique"
+
+msgid "settings.messages.enable_high_contrast_mode"
+msgstr "Activer le mode Contraste élevé"
+
 msgid "settings.messages.enable_reduced_motion"
 msgstr "Activer Mouvement réduit"
+
+msgid "settings.messages.enables_the"
+msgstr "Active les "
+
+msgid "settings.messages.example_button"
+msgstr "Bouton d’exemple"
+
+msgid "settings.messages.faster"
+msgstr "Plus rapide"
+
+msgid "settings.messages.here_is_a_link"
+msgstr "voici un lien"
+
+msgid "settings.messages.image_descriptions_are_used_by_screen_re"
+msgstr "Les descriptions des images sont utilisées par les lecteurs d'écran pour décrire les images."
+
+msgid "settings.messages.improves_visibility_with_vivid_colors_an"
+msgstr "Améliore la visibilité avec des couleurs vives et un contraste élevé."
+
+msgid "settings.messages.in_names"
+msgstr "Dans les noms"
+
+msgid "settings.messages.interface_density"
+msgstr "Densité de l'interface"
+
+msgid "settings.messages.keeps_pop_up_notifications_on_screen_for"
+msgstr "Garde les notifications pop-up à l'écran pendant au moins cette durée. Les notifications qui restent déjà plus longtemps ne sont pas affectées."
 
 msgid "settings.messages.let_others_see_when_you_re_typing"
 msgstr "Laisser les autres voir quand vous écrivez"
@@ -4926,11 +5250,26 @@ msgstr "Mentionner les personnes auxquelles vous répondez"
 msgid "settings.messages.message_times_show_them_as_21_41_05"
 msgstr "Les heures des messages les affichent, comme 21:41:05."
 
+msgid "settings.messages.minimum_notification_duration"
+msgstr "Durée minimale des notifications"
+
 msgid "settings.messages.month_day_year"
 msgstr "Mois/Jour/Année"
 
+msgid "settings.messages.name_styles"
+msgstr "styles de pseudonymes"
+
 msgid "settings.messages.never_animate"
 msgstr "Ne jamais animer"
+
+msgid "settings.messages.official_messages"
+msgstr "Messages officiels"
+
+msgid "settings.messages.on_desktop_stickers_animate_when_you_sel"
+msgstr "Sur ordinateur, les autocollants s'animent en les sélectionnant ou en passant la souris dessus. Sur mobile, les autocollants s'animent en appuyant longtemps dessus."
+
+msgid "settings.messages.on_forms_menus_and_settings_on_off_toggl"
+msgstr "Sur les formulaires, les menus et les paramètres, les boutons d'activation/désactivation auront des icônes."
 
 msgid "settings.messages.play_animated_emoji"
 msgstr "Afficher les émojis animés"
@@ -4945,16 +5284,25 @@ msgid "settings.messages.protect_against_media_from_unknown_conve"
 msgstr "Protéger contre les médias des conversations inconnues"
 
 msgid "settings.messages.reduce_the_amount_and_intensity_of_anima"
-msgstr "Réduit la quantité et l'intensité des animations, des effets au survol et d'autres effets de mouvement."
+msgstr "Réduis le nombre et l'intensité des animations, effets de survol et autres effets de mouvement."
 
 msgid "settings.messages.reduced_motion"
 msgstr "Mouvement réduit"
 
+msgid "settings.messages.reduces_color_saturation_in_the_app_for_"
+msgstr "Réduit la saturation des couleurs dans l'appli pour les personnes sensibles aux couleurs. Par défaut, ceci n'affecte pas la saturation des images, des vidéos, des couleurs de rôles ou de tout autre contenu des utilisateurs."
+
 msgid "settings.messages.remove_tracking_from_links_you_send"
 msgstr "Supprimer le suivi des liens que vous envoyez"
 
+msgid "settings.messages.role_colors"
+msgstr "Couleurs de rôle"
+
 msgid "settings.messages.sam"
 msgstr "Sam"
+
+msgid "settings.messages.saturation"
+msgstr "Saturation"
 
 msgid "settings.messages.show_boost_gems"
 msgstr "Afficher les gemmes de boost"
@@ -4965,11 +5313,26 @@ msgstr "Afficher les intégrations et aperçus de lien"
 msgid "settings.messages.show_emoji_reactions"
 msgstr "Afficher les réactions émoji"
 
+msgid "settings.messages.show_image_descriptions"
+msgstr "Afficher les descriptions d'image"
+
+msgid "settings.messages.show_on_off_indicators"
+msgstr "Afficher les indicateurs activé/désactivé"
+
 msgid "settings.messages.show_seconds"
 msgstr "Afficher les secondes"
 
+msgid "settings.messages.slower"
+msgstr "Plus lent"
+
 msgid "settings.messages.space_between_message_groups"
 msgstr "Espacement entre les groupes de messages"
+
+msgid "settings.messages.spacious"
+msgstr "Spacieuse"
+
+msgid "settings.messages.sync_with_computer_settings"
+msgstr "Synchroniser avec les paramètres de l'ordinateur"
 
 msgid "settings.messages.text_readability"
 msgstr "Lisibilité du texte"
@@ -4977,14 +5340,32 @@ msgstr "Lisibilité du texte"
 msgid "settings.messages.text_size_in_chat"
 msgstr "Taille du texte dans le chat"
 
+msgid "settings.messages.text_to_speech_speed"
+msgstr "Vitesse synthèse vocale"
+
+msgid "settings.messages.that_include_a_font_an_effect_and_a_colo"
+msgstr " qui comprennent une police, un effet et une couleur sur tout Discord."
+
 msgid "settings.messages.thinking_co_op_after_nine_if_people_are"
 msgstr "Je pense à du coop après neuf heures, si ça vous dit."
 
 msgid "settings.messages.time_format"
 msgstr "Format de l'heure"
 
+msgid "settings.messages.turns_off_most_chat_features_but_may_wor"
+msgstr "Désactive la plupart des fonctionnalités de la discussion mais est susceptible de mieux fonctionner avec les lecteurs d'écran."
+
+msgid "settings.messages.use_the_legacy_message_input"
+msgstr "Utiliser l'ancienne zone de saisie des messages"
+
+msgid "settings.messages.uses_a_custom_cursor_design_when_browsin"
+msgstr "Utilise un design de curseur personnalisé lors de la navigation dans la Boutique. Peut être désactivé si le curseur te distrait ou interfère avec la navigation."
+
 msgid "settings.messages.visual_density"
 msgstr "Densité visuelle"
+
+msgid "settings.messages.what_happened_to_all_the_beans"
+msgstr "qu'est-ce qui est arrivé à tous les haricots"
 
 msgid "settings.messages.year_month_day"
 msgstr "Année-Mois-Jour"
@@ -5310,8 +5691,14 @@ msgstr "Boost de serveur"
 msgid "settings.soundboard.all_servers"
 msgstr "Tous les serveurs"
 
+msgid "settings.soundboard.choose_a_server"
+msgstr "Choisir un serveur"
+
 msgid "settings.soundboard.choose_a_sound"
 msgstr "Choisir un son"
+
+msgid "settings.soundboard.choose_a_soundboard_sound_to_play"
+msgstr "Choisis un son Soundboard pour le faire jouer automatiquement chaque fois que tu rejoins un salon vocal. Fais un clic droit sur un salon vocal pour le rejoindre sans jouer ton son d’entrée."
 
 msgid "settings.soundboard.choose_an_entrance_sound"
 msgstr "Choisir un son d'entrée"
@@ -5321,6 +5708,15 @@ msgstr "Contrôle le volume des sons uniquement pour toi."
 
 msgid "settings.soundboard.entrance_sounds"
 msgstr "Sons d'entrée"
+
+msgid "settings.soundboard.input_volume"
+msgstr "Volume d'entrée du Soundboard"
+
+msgid "settings.soundboard.learn_more_about_volume"
+msgstr "En savoir plus sur le volume du Soundboard."
+
+msgid "settings.soundboard.none"
+msgstr "Aucun"
 
 msgid "settings.soundboard.soundboard_volume"
 msgstr "Volume du Soundboard"
@@ -5883,7 +6279,7 @@ msgid "timeline.view.0_since_1"
 msgstr "{0} depuis {1}"
 
 msgid "timeline.view.0_since_1_on_2"
-msgstr "{0} depuis {1} le {2}"
+msgstr "{0} depuis le {2} à {1}"
 
 msgid "timeline.view.couldn_t_load_earlier_messages_retry"
 msgstr "Impossible de charger les messages précédents. Réessayer"
@@ -5900,8 +6296,11 @@ msgstr "Messages précédents"
 msgid "timeline.view.history_not_available_only_new_messages"
 msgstr "Historique non disponible : seuls les nouveaux messages apparaîtront."
 
+msgid "timeline.view.jump_to_original_message"
+msgstr "Aller au message original"
+
 msgid "timeline.view.jump_to_present"
-msgstr "Aller au présent"
+msgstr "Revenir aux messages les plus récents"
 
 msgid "timeline.view.loading_conversation"
 msgstr "Chargement de la conversation..."
@@ -5912,11 +6311,14 @@ msgstr "Chargement des messages précédents..."
 msgid "timeline.view.loading_newer_messages"
 msgstr "Chargement des messages plus récents..."
 
+msgid "timeline.view.more_new_messages"
+msgstr "{}+ nouveaux messages"
+
 msgid "timeline.view.new_message"
-msgstr "{} nouveau message"
+msgstr "{} nouveau message"
 
 msgid "timeline.view.new_messages"
-msgstr "{} nouveaux messages"
+msgstr "{} nouveaux messages"
 
 msgid "timeline.view.newer_messages"
 msgstr "Messages plus récents"
@@ -5948,8 +6350,11 @@ msgstr "Bienvenue sur #{}"
 msgid "timeline.view.welcome_to_3"
 msgstr "Bienvenue dans #{} !"
 
+msgid "timeline.view.you_are_viewing_a_reply"
+msgstr "Tu visualises une réponse."
+
 msgid "timeline.view.you_re_viewing_older_messages"
-msgstr "Vous consultez des messages plus anciens"
+msgstr "Tu consultes d'anciens messages"
 
 msgctxt "weekday"
 msgid "Tuesday"
@@ -6100,6 +6505,11 @@ msgid "{n} month ago"
 msgid_plural "{n} months ago"
 msgstr[0] "Il y a {n} mois"
 msgstr[1] "Il y a {n} mois"
+
+msgid "{n} vote"
+msgid_plural "{n} votes"
+msgstr[0] "{n} vote"
+msgstr[1] "{n} votes"
 
 msgid "{n} year ago"
 msgid_plural "{n} years ago"

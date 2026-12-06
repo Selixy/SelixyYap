@@ -177,7 +177,7 @@ fn discord_text_channels_write_without_matrix_trust_and_read_once_read() {
         messages: timeline(vec![]),
     });
     app.apply(discord_event(Snapshot {
-        status: Status::Offline("Reconnecting".into()),
+        status: Status::Reconnecting,
         ..snapshot(false)
     }));
     assert!(!app.state.can_write(), "sending waits for Discord");
@@ -226,13 +226,13 @@ fn discord_dms_list_with_their_pictures_and_read_once_read() {
     let listed: Vec<_> = app
         .state
         .scoped_rooms()
-        .filter(|room| room.network == Network::Discord)
+        .filter(|room| room.id.starts_with("discord:@me:"))
         .map(|room| (room.id.as_str(), room.members, room.mentions))
         .collect();
     assert_eq!(
         listed,
         [("discord:@me:30", 2, 2), ("discord:@me:31", 3, 0)],
-        "Discord's order, after the Matrix DMs"
+        "Discord's order"
     );
     let effects = app.dispatch(Action::SelectRoom("discord:@me:30".into()));
     assert!(matches!(

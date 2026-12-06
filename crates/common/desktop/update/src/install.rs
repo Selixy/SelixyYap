@@ -28,14 +28,54 @@ impl Target {
         }
     }
 
-    pub fn part(&self) -> PathBuf {
+    pub fn folder(&self) -> PathBuf {
         match self {
-            Target::AppImage { current, .. } => current.with_file_name(".selixyyap-update.part"),
-            Target::Installer { asset, .. } => std::env::temp_dir()
-                .join("selixyyap-update")
-                .join(&asset.name),
+            Target::AppImage { current, .. } => current
+                .parent()
+                .map_or_else(PathBuf::new, Path::to_path_buf),
+            Target::Installer { .. } => std::env::temp_dir(),
         }
     }
+
+    fn workspace(&self) -> PathBuf {
+        let nanos = std::time::SystemTime::now()
+            .duration_since(std::time::UNIX_EPOCH)
+            .map_or(0, |since| since.as_nanos());
+        let name = format!("{WORKSPACE}{}-{nanos}", std::process::id());
+        self.folder().join(name)
+    }
+}
+
+pub const WORKSPACE: &str = ".selixyyap-update-";
+
+pub const MOST: u64 = 1 << 30;
+
+pub fn bound(size: u64) -> u64 {
+    if size == 0 {
+        return MOST;
+    }
+    size.saturating_add(size / 8)
+        .saturating_add(1 << 20)
+        .min(MOST)
+}
+
+fn create_private(folder: &Path, name: &str) -> Result<std::fs::File, String> {
+    if Path::new(name).file_name() != Some(std::ffi::OsStr::new(name)) {
+        return Err(tr("The release names its file oddly, so it wasn't installed.").into());
+    }
+    let mut builder = std::fs::DirBuilder::new();
+    let mut options = std::fs::OpenOptions::new();
+    options.write(true).create_new(true);
+    #[cfg(unix)]
+    {
+        use std::os::unix::fs::{DirBuilderExt, OpenOptionsExt};
+        builder.mode(0o700);
+        options.mode(0o700);
+    }
+    builder.create(folder).map_err(|error| error.to_string())?;
+    options
+        .open(folder.join(name))
+        .map_err(|error| error.to_string())
 }
 
 pub const FLAVOUR: &str = "";
@@ -200,19 +240,16 @@ impl Progress {
     }
 }
 
-async fn fetch_small(client: &reqwest::Client, url: &str, limit: u64) -> Result<String, String> {
-    const TOO_LARGE: &str = later("The release's sums are too large to be right.");
-    let mut response = client
-        .get(url)
-        .send()
-        .await
-        .and_then(|response| response.error_for_status())
-        .map_err(|error| error.without_url().to_string())?;
+pub(crate) async fn read_limited(
+    mut response: reqwest::Response,
+    limit: u64,
+    too_large: &'static str,
+) -> Result<Vec<u8>, String> {
     if response
         .content_length()
         .is_some_and(|length| length > limit)
     {
-        return Err(tr(TOO_LARGE).into());
+        return Err(tr(too_large).into());
     }
     let mut bytes = Vec::new();
     while let Some(chunk) = response
@@ -221,41 +258,59 @@ async fn fetch_small(client: &reqwest::Client, url: &str, limit: u64) -> Result<
         .map_err(|error| error.without_url().to_string())?
     {
         if (bytes.len() + chunk.len()) as u64 > limit {
-            return Err(tr(TOO_LARGE).into());
+            return Err(tr(too_large).into());
         }
         bytes.extend_from_slice(&chunk);
     }
+    Ok(bytes)
+}
+
+async fn fetch_small(client: &reqwest::Client, url: &str, limit: u64) -> Result<String, String> {
+    let response = client
+        .get(url)
+        .send()
+        .await
+        .and_then(|response| response.error_for_status())
+        .map_err(|error| error.without_url().to_string())?;
+    let too_large = later("The release's sums are too large to be right.");
+    let bytes = read_limited(response, limit, too_large).await?;
     String::from_utf8(bytes).map_err(|_| tr("The release's sums aren't text.").to_owned())
 }
 
 async fn download(
     client: &reqwest::Client,
     url: &str,
-    to: &Path,
+    mut file: std::fs::File,
     expected_size: u64,
     progress: &Progress,
 ) -> Result<String, String> {
+    const TOO_LARGE: &str = later("The download is larger than the release said.");
+    let limit = bound(expected_size);
     let mut response = client
         .get(url)
         .send()
         .await
         .and_then(|response| response.error_for_status())
         .map_err(|error| error.without_url().to_string())?;
-    progress.total.store(
-        response.content_length().unwrap_or(expected_size),
-        Ordering::Relaxed,
-    );
-    progress.done.store(0, Ordering::Relaxed);
-    if let Some(folder) = to.parent() {
-        std::fs::create_dir_all(folder).map_err(|error| error.to_string())?;
+    let length = response.content_length();
+    if length.is_some_and(|length| length > limit) {
+        return Err(tr(TOO_LARGE).into());
     }
-    let mut file = std::fs::File::create(to).map_err(|error| error.to_string())?;
+    progress
+        .total
+        .store(length.unwrap_or(expected_size), Ordering::Relaxed);
+    progress.done.store(0, Ordering::Relaxed);
     let mut hasher = Sha256::new();
+    let mut written = 0u64;
     while let Some(chunk) = response
         .chunk()
         .await
         .map_err(|error| error.without_url().to_string())?
     {
+        written += chunk.len() as u64;
+        if written > limit {
+            return Err(tr(TOO_LARGE).into());
+        }
         hasher.update(&chunk);
         file.write_all(&chunk).map_err(|error| error.to_string())?;
         progress
@@ -263,6 +318,13 @@ async fn download(
             .fetch_add(chunk.len() as u64, Ordering::Relaxed);
     }
     file.sync_all().map_err(|error| error.to_string())?;
+    Ok(hex(&hasher.finalize()))
+}
+
+fn hash_file(path: &Path) -> Result<String, String> {
+    let mut file = std::fs::File::open(path).map_err(|error| error.to_string())?;
+    let mut hasher = Sha256::new();
+    std::io::copy(&mut file, &mut hasher).map_err(|error| error.to_string())?;
     Ok(hex(&hasher.finalize()))
 }
 
@@ -276,9 +338,6 @@ fn hex(bytes: &[u8]) -> String {
 
 #[cfg(unix)]
 fn smoke_test(program: &Path) -> Result<(), String> {
-    use std::os::unix::fs::PermissionsExt;
-    std::fs::set_permissions(program, std::fs::Permissions::from_mode(0o755))
-        .map_err(|error| error.to_string())?;
     let mut child = std::process::Command::new(program)
         .arg("--smoke-test")
         .stdin(std::process::Stdio::null())
@@ -319,10 +378,10 @@ pub async fn prepare(
     target: &Target,
     progress: Arc<Progress>,
 ) -> Result<Prepared, String> {
-    let part = target.part();
-    let result = prepare_in(runtime, client, release, target, &part, &progress).await;
-    if result.is_err() {
-        let _ = std::fs::remove_file(&part);
+    let workspace = target.workspace();
+    let result = prepare_in(runtime, client, release, target, &workspace, &progress).await;
+    if result.is_err() || matches!(target, Target::AppImage { .. }) {
+        let _ = std::fs::remove_dir_all(&workspace);
     }
     result
 }
@@ -332,7 +391,7 @@ async fn prepare_in(
     client: &reqwest::Client,
     release: &Release,
     target: &Target,
-    part: &Path,
+    workspace: &Path,
     progress: &Arc<Progress>,
 ) -> Result<Prepared, String> {
     let asset = target.asset();
@@ -350,7 +409,9 @@ async fn prepare_in(
         )
     })?;
     progress.stage(Stage::Downloading);
-    let actual = download(client, &asset.url, part, asset.size, progress).await?;
+    let file = create_private(workspace, &asset.name)?;
+    let part = workspace.join(&asset.name);
+    let actual = download(client, &asset.url, file, asset.size, progress).await?;
     if &actual != expected {
         return Err(i18n::fill(
             tr("{} doesn't match the sum the release published."),
@@ -362,10 +423,16 @@ async fn prepare_in(
             progress.stage(Stage::Testing);
             #[cfg(unix)]
             {
-                let (new, to) = (part.to_path_buf(), current.clone());
+                use std::os::unix::fs::PermissionsExt;
+                let (new, to, expected) = (part, current.clone(), expected.clone());
                 runtime
                     .spawn_blocking(move || {
+                        if hash_file(&new)? != expected {
+                            return Err(tr("The update changed on disk before it ran.").into());
+                        }
                         smoke_test(&new)?;
+                        let shared = std::fs::Permissions::from_mode(0o755);
+                        std::fs::set_permissions(&new, shared).map_err(|error| error.to_string())?;
                         std::fs::rename(&new, &to).map_err(|error| error.to_string())
                     })
                     .await
@@ -379,12 +446,10 @@ async fn prepare_in(
                 Err(tr("AppImages are for Linux.").into())
             }
         }
-        Target::Installer { asset, program } => {
-            let installer = part.with_file_name(&asset.name);
-            std::fs::rename(part, &installer).map_err(|error| error.to_string())?;
+        Target::Installer { program, .. } => {
             progress.stage(Stage::Installing);
             Ok(Prepared::Installer {
-                installer,
+                installer: part,
                 program: program.clone(),
             })
         }
@@ -490,7 +555,7 @@ mod tests {
         }
         let target = target_for(&release, Source::AppImage, &program, Some(&app), "").unwrap();
         assert_eq!(target.asset().name, "SelixyYap-0.4.1-x86_64.AppImage");
-        assert_eq!(target.part(), folder.path().join(".selixyyap-update.part"));
+        assert_eq!(target.folder(), folder.path());
         assert!(
             target_for(&release, Source::AppImage, &program, None, "")
                 .unwrap_err()
@@ -503,14 +568,7 @@ mod tests {
         std::fs::write(folder.path().join("unins000.exe"), b"").unwrap();
         let target = target_for(&release, Source::Installer, &program, None, "").unwrap();
         assert_eq!(target.asset().name, "SelixyYap-0.4.1-windows-x64-setup.exe");
-        assert!(
-            target
-                .part()
-                .ends_with("selixyyap-update/SelixyYap-0.4.1-windows-x64-setup.exe")
-                || target
-                    .part()
-                    .ends_with(r"selixyyap-update\SelixyYap-0.4.1-windows-x64-setup.exe")
-        );
+        assert_eq!(target.folder(), std::env::temp_dir());
     }
 
     #[test]
@@ -748,9 +806,37 @@ mod tests {
                     .unwrap_err();
                 assert!(result.contains(error), "{result}");
                 assert_eq!(progress.read().0, Stage::Starting, "nothing was downloaded");
-                assert!(!target.part().exists());
+                assert_eq!(leftovers(&target), 0);
             }
         });
+    }
+
+    #[test]
+    fn a_download_is_bounded_and_lands_in_a_folder_of_its_own() {
+        assert_eq!(bound(0), MOST);
+        assert_eq!(bound(8 << 20), (9 << 20) + (1 << 20));
+        assert_eq!(bound(u64::MAX), MOST);
+        let folder = tempfile::tempdir().unwrap();
+        let workspace = folder.path().join(".selixyyap-update-test");
+        create_private(&workspace, "SelixyYap.AppImage").unwrap();
+        assert!(create_private(&workspace, "SelixyYap.AppImage").is_err());
+        let other = folder.path().join(".selixyyap-update-other");
+        assert!(create_private(&other, "../SelixyYap.AppImage").is_err());
+        #[cfg(unix)]
+        {
+            use std::os::unix::fs::PermissionsExt;
+            let mode = |path: &Path| std::fs::metadata(path).unwrap().permissions().mode();
+            assert_eq!(mode(&workspace) & 0o777, 0o700);
+            assert_eq!(mode(&workspace.join("SelixyYap.AppImage")) & 0o777, 0o700);
+        }
+    }
+
+    fn leftovers(target: &Target) -> usize {
+        std::fs::read_dir(target.folder())
+            .unwrap()
+            .flatten()
+            .filter(|entry| entry.file_name().to_string_lossy().starts_with(WORKSPACE))
+            .count()
     }
 
     fn served_release(base: &str) -> Release {
@@ -842,7 +928,7 @@ mod tests {
         .await
         .unwrap_err();
         assert!(error.contains("doesn't match"), "{error}");
-        assert!(!target.part().exists());
+        assert_eq!(leftovers(&target), 0);
         let base = serve(vec![
             ("SelixyYap-0.4.1-windows-x64-setup.exe", b"x".to_vec()),
             ("SHA256SUMS.txt", b"".to_vec()),
@@ -906,7 +992,7 @@ mod tests {
                 Arc::new(Progress::default()),
             )
             .await;
-            assert!(!target.part().exists());
+            assert_eq!(leftovers(&target), 0);
             if works {
                 assert_eq!(result, Ok(Prepared::Replaced(current.clone())));
                 assert_eq!(std::fs::read(&current).unwrap(), script);

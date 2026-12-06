@@ -41,6 +41,8 @@ pub(super) const ROSE_PINE_DAWN: Theme = Theme {
     avatar: rgb(0x9893a5),
     scrollbar_thin: rgb(0x9893a5),
     scrollbar_auto: rgb(0x9893a5),
+    surface_highest: rgb(0xfffaf3),
+    border_normal: rgb(0xdfdad9),
 };
 
 pub(super) const SAKURA: Theme = Theme {
@@ -84,4 +86,6 @@ pub(super) const SAKURA: Theme = Theme {
     avatar: rgb(0xc08aa2),
     scrollbar_thin: rgb(0xa8899a),
     scrollbar_auto: rgb(0xa8899a),
+    surface_highest: rgb(0xfbe9f0),
+    border_normal: rgb(0xf2d6e1),
 };

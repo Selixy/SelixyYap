@@ -520,7 +520,13 @@ fn sets_the_status_and_holds_notifications_while_busy() {
     app.apply(Event::StatusSet(Err("Discord said no.".into())));
     assert_eq!(
         app.state.notice.as_deref(),
-        Some("Couldn't change your status: Discord said no.")
+        Some(
+            crate::notice::said(
+                "notice.couldn_t_change_your_status",
+                &[&"Discord said no."],
+            )
+            .as_str()
+        )
     );
 }
 

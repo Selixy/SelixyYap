@@ -2,7 +2,7 @@ use gpui::{
     AnyElement, Context, InteractiveElement, IntoElement, MouseButton, ParentElement, Styled,
     Window, div, img, px,
 };
-use selixyyap_core::{chat::ChatMessage, i18n::tr};
+use selixyyap_core::{chat::ChatMessage, i18n::tr, links::openable};
 use selixyyap_gpui_kit::{Button, Icon, IconButton, Spinner, metrics};
 use selixyyap_side::{fitted, natural_size};
 
@@ -38,7 +38,7 @@ impl Viewer {
         let error = video.and_then(|video| video.error.as_deref());
         let middle: Option<AnyElement> = match error {
             Some(error) => {
-                let open = attachment.url.clone().map(|url| {
+                let open = attachment.url.clone().filter(|url| openable(url)).map(|url| {
                     Button::new("viewer-external", tr("common.open_link"))
                         .icon(Icon::ExternalLink)
                         .on_click(move |_, _, cx| cx.open_url(&url))

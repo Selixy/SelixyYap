@@ -147,6 +147,7 @@ async fn online(discord: &Discord) -> Result<Arc<Snapshot>> {
         match &snapshot.status {
             Status::Online => return Ok(snapshot),
             Status::Offline(reason) => bail!("{reason}"),
+            Status::Reconnecting => bail!("Can't reach Discord"),
             Status::Connecting => {}
         }
     }

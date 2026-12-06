@@ -67,6 +67,15 @@ fn send(composer: &Composer, cx: &Context<'_, Composer>) -> impl IntoElement + u
         .child(glyph)
 }
 
+fn apps(cx: &Context<'_, Composer>) -> impl IntoElement + use<> {
+    let start = cx.listener(|composer, _, window, cx| composer.insert("/", window, cx));
+    IconButton::new("composer-apps", Icon::Apps)
+        .size(ButtonSize::Sm)
+        .plain()
+        .tooltip(tr("common.apps"))
+        .on_click(start)
+}
+
 fn corner(composer: &Composer) -> impl IntoElement + use<> {
     let corner = composer.corner.clone();
     canvas(
@@ -94,6 +103,7 @@ pub(super) fn buttons(composer: &Composer, cx: &Context<'_, Composer>) -> impl I
         .pt(px(BUTTON_TOP))
         .child(corner(composer))
         .children(shown.into_iter().flatten().map(|tab| button(tab, cx)))
+        .when(facts.apps, |row| row.child(apps(cx)))
         .when(composer.session.read(cx).send_button(), |row| {
             row.child(send(composer, cx))
         })

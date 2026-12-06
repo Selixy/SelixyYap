@@ -33,15 +33,16 @@ impl Composed {
         let grounded = part.shape != Shape::Code;
         for run in &part.runs {
             let side = emoji_side(pen.size);
-            let range = match (&run.emoji, unicode_emoji(run)) {
-                (Some((url, alt)), _) => {
+            let range = match (run.icon, &run.emoji, unicode_emoji(run)) {
+                (Some(icon), _, _) => composed.push_place(icon, run, pen, window),
+                (None, Some((url, alt)), _) => {
                     composed.push_emoji(ctx.pictures.get(url), side, alt.clone(), pen, window)
                 }
-                (None, Some(emoji)) => {
+                (None, None, Some(emoji)) => {
                     let picture = twemoji(&emoji, side, window);
                     composed.push_emoji(picture, side, emoji, pen, window)
                 }
-                (None, None) => composed.push(&run.text, pen.text_run(run.text.len(), run)),
+                (None, None, None) => composed.push(&run.text, pen.text_run(run.text.len(), run)),
             };
             composed.mark(Span::of(run, pen, range, grounded));
         }

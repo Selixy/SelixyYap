@@ -6,7 +6,7 @@
 
 - `builder.rs` : les entrées (`tool` : une icône, allumée ou non, et ce qu'elle fait ; `divider` : un séparateur).
 - `view.rs` : la barre (fond, ombre, bouton de 32 px, survol, bouton allumé) et sa position.
-- `arrow.rs` : la pointe en triangle sous la barre.
+- `arrow.rs` : la pointe en triangle sous la barre, partagée dans le kit (la flèche de `HoverTip` aussi).
 
 ## Pourquoi
 

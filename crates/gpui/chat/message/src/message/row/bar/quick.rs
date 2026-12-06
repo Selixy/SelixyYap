@@ -5,7 +5,7 @@ use gpui::{
 use selixyyap_chat_core::ChatEvent;
 use selixyyap_gpui_kit::{Twemoji, color, metrics, theme};
 
-use super::message::Message;
+use crate::message::row::message::Message;
 
 const SHOWN: usize = 3;
 const EMOJI_SIZE: f32 = 20.0;

@@ -322,6 +322,7 @@ pub(crate) async fn call(
             Ok(event) = live.recv() => match event {
                 Live::VoiceElsewhere { .. } => {
                     tracing::info!("joined voice on another client while the call connected");
+                    state.remote_disconnect = state.room.clone();
                     return Ok(());
                 }
                 Live::VoiceChannel { guild: moved, channel: to } if moved == guild && to != channel => {
@@ -856,6 +857,7 @@ pub(crate) async fn call(
                     }
                     Live::VoiceElsewhere { .. } => {
                         tracing::info!("joined voice on another client; ending the call here");
+                        state.remote_disconnect = state.room.clone();
                         break;
                     }
                     Live::StreamUpdated { stream_key, viewers, .. } => {

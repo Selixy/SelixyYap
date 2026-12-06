@@ -45,6 +45,8 @@ const ASH: Theme = Theme {
     avatar: Colour::rgb(0x68686f),
     scrollbar_thin: Colour::rgb(0x767780),
     scrollbar_auto: Colour::rgb(0x7d7e87),
+    surface_highest: Colour::rgb(0x3f4048),
+    border_normal: Colour::rgba(0x97979f33),
 };
 
 const ONYX: Theme = Theme {
@@ -88,6 +90,8 @@ const ONYX: Theme = Theme {
     avatar: Colour::rgb(0x555559),
     scrollbar_thin: Colour::rgb(0x595a63),
     scrollbar_auto: Colour::rgb(0x595a63),
+    surface_highest: Colour::rgb(0x17181b),
+    border_normal: Colour::rgba(0x97979f3d),
 };
 
 const LIGHT: Theme = Theme {
@@ -131,6 +135,8 @@ const LIGHT: Theme = Theme {
     avatar: Colour::rgb(0xbfbfc4),
     scrollbar_thin: Colour::rgb(0x8b8c94),
     scrollbar_auto: Colour::rgb(0x8f9097),
+    surface_highest: Colour::rgb(0xffffff),
+    border_normal: Colour::rgba(0x97979f66),
 };
 
 pub const STANDARD: [BuiltIn; 4] = [

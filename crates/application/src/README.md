@@ -32,6 +32,7 @@ Les commentaires de documentation du code, repris tels quels (en anglais).
 - `messages.rs` : [`messages.md`](messages.md).
 - `event_submit.rs` : [`event_submit.md`](event_submit.md).
 - `mfa.rs` : [`mfa.md`](mfa.md).
+- `mfa_debug.rs` : [`mfa_debug.md`](mfa_debug.md).
 - `new_event.rs` : [`new_event.md`](new_event.md).
 - `new_post.rs` : [`new_post.md`](new_post.md).
 - `oauth.rs` : [`oauth.md`](oauth.md).

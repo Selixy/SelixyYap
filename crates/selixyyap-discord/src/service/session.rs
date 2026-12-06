@@ -119,7 +119,7 @@ pub(super) async fn run(
         }
         snapshots.send_modify(|snapshot| {
             let snapshot = Arc::make_mut(snapshot);
-            snapshot.status = Status::Offline("Can't reach Discord. Reconnecting...".into());
+            snapshot.status = Status::Reconnecting;
             snapshot.voice.clear();
         });
         let wait = tokio::time::sleep(reconnects.wait(&error, up));
@@ -570,6 +570,14 @@ impl Session<'_> {
     }
 
     async fn event(&mut self, mut dispatch: Dispatch) -> Result<()> {
+        let resuming = dispatch.event.name() == crate::gateway::RESUMING;
+        if resuming || dispatch.event == Event::Resumed {
+            self.tracker.resuming = resuming;
+            self.publisher.changed();
+        }
+        if resuming {
+            return Ok(());
+        }
         self.place_ephemeral(&mut dispatch);
         let (event, data) = (&dispatch.event, &dispatch.data);
         let awaited = match event {

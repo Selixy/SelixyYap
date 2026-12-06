@@ -11,6 +11,7 @@ pub(in crate::timeline::view) struct Scene {
     pub ctx: ChatContext,
     pub marks: Rc<Marks>,
     pub session: Entity<Session>,
+    pub flash: Option<(String, u64)>,
 }
 
 fn divider(row: &Row) -> Option<Divider> {
@@ -33,7 +34,14 @@ pub(in crate::timeline::view) fn item(
     let message = Message::new(row.message.clone(), scene.ctx.clone())
         .grouped(row.grouped)
         .fresh(row.fresh)
-        .replying(row.replying);
+        .replying(row.replying)
+        .flash(
+            scene
+                .flash
+                .as_ref()
+                .filter(|(item, _)| *item == row.message.item)
+                .map(|(_, sequence)| *sequence),
+        );
     let mut whole = div().flex().flex_col().w_full();
     if let Some(above) = row.above {
         whole = whole.child(edge(above, false, scene, cx));

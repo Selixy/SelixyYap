@@ -45,7 +45,7 @@ impl Method {
     }
 }
 
-#[derive(Clone, Debug)]
+#[derive(Clone)]
 pub struct Required {
     pub ticket: String,
     pub methods: Vec<Method>,
@@ -62,6 +62,14 @@ impl Required {
             .filter_map(|method| Method::from_name(method["type"].as_str()?))
             .collect();
         Some(Self { ticket, methods })
+    }
+}
+
+impl std::fmt::Debug for Required {
+    fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
+        f.debug_struct("Required")
+            .field("methods", &self.methods)
+            .finish_non_exhaustive()
     }
 }
 

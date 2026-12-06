@@ -112,15 +112,7 @@ pub fn mark_masked(markdown: &str) -> Cow<'_, str> {
                 marked.push_str(&markdown[copied..link.start]);
                 marked.push_str(&markdown[link.start..link.text_end]);
                 marked.push_str("](<");
-                marked.push_str(LEAVE);
-                for character in link.dest.chars() {
-                    match character {
-                        '<' | '>' | '\\' | ' ' => {
-                            let _ = write!(marked, "%{:02X}", character as u32);
-                        }
-                        character => marked.push(character),
-                    }
-                }
+                push_leave(&link.dest, &mut marked);
                 marked.push_str(">)");
                 copied = range.end;
             }
@@ -152,6 +144,27 @@ fn shows(text: &str, dest: &str) -> bool {
         link[scheme..].to_ascii_lowercase()
     };
     bare(text) == bare(dest)
+}
+
+fn push_leave(dest: &str, out: &mut String) {
+    out.push_str(LEAVE);
+    for character in dest.chars() {
+        match character {
+            '<' | '>' | '\\' | ' ' => {
+                let _ = write!(out, "%{:02X}", character as u32);
+            }
+            character => out.push(character),
+        }
+    }
+}
+
+pub fn leave<'a>(text: &str, dest: &'a str) -> Cow<'a, str> {
+    if !openable(dest) || shows(text, dest) {
+        return Cow::Borrowed(dest);
+    }
+    let mut link = String::with_capacity(LEAVE.len() + dest.len());
+    push_leave(dest, &mut link);
+    Cow::Owned(link)
 }
 
 pub fn masked(link: &str) -> Option<&str> {
@@ -435,6 +448,20 @@ mod tests {
             Some("a\\*b <https://e.example/x_y>".into())
         );
         assert_eq!(plain_with_links("no links"), None);
+    }
+
+    #[test]
+    fn leads_a_link_showing_other_words_to_leave() {
+        assert_eq!(
+            leave("Open the docs", "https://evil.example/a b"),
+            "selixyyap:leave/https://evil.example/a%20b"
+        );
+        for (text, dest) in [
+            ("a.example", "https://a.example/"),
+            ("Open", "file:///etc/passwd"),
+        ] {
+            assert!(matches!(leave(text, dest), Cow::Borrowed(_)), "{dest}");
+        }
     }
 
     #[test]

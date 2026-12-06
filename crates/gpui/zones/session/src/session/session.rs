@@ -7,6 +7,7 @@ use selixyyap_core::application::{Action, AppState, Application};
 use selixyyap_layout::Layout;
 
 use super::backend::Link;
+use super::messages::TipTimers;
 use crate::preferences::restore;
 
 pub struct Session {
@@ -16,6 +17,7 @@ pub struct Session {
     pub(super) places: OnceCell<Places>,
     pub(crate) layout: Layout,
     pub(super) link: Link,
+    pub(super) tips: TipTimers,
 }
 
 fn connects(action: &Action) -> bool {
@@ -39,6 +41,7 @@ impl Session {
             revealed: Rc::default(),
             places: OnceCell::new(),
             link,
+            tips: TipTimers::default(),
         };
         session.follow(cx);
         session

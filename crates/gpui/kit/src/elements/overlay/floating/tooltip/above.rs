@@ -1,11 +1,11 @@
 use gpui::{
-    AnchoredPositionMode, AnyElement, App, BoxShadow, Corner, FontWeight, IntoElement,
+    AnchoredPositionMode, AnyElement, App, BoxShadow, Corner, Div, FontWeight, IntoElement,
     ParentElement, Styled, anchored, deferred, div, point, px, white,
 };
 
 use crate::{color, floating_shadow, metrics, theme};
 
-pub fn above_tip(content: AnyElement, cx: &App) -> impl IntoElement + use<> {
+pub fn rich_bubble(cx: &App) -> Div {
     let theme = theme(cx);
     let mut shadow = floating_shadow();
     shadow.push(BoxShadow {
@@ -14,7 +14,7 @@ pub fn above_tip(content: AnyElement, cx: &App) -> impl IntoElement + use<> {
         blur_radius: px(0.),
         spread_radius: px(1.),
     });
-    let bubble = div()
+    div()
         .flex_none()
         .max_w(px(metrics::RICH_TOOLTIP_MAX_WIDTH))
         .p(px(metrics::RICH_TOOLTIP_PADDING))
@@ -25,11 +25,13 @@ pub fn above_tip(content: AnyElement, cx: &App) -> impl IntoElement + use<> {
         .line_height(px(metrics::SMALL_LINE_HEIGHT))
         .font_weight(FontWeight::NORMAL)
         .shadow(shadow)
-        .child(content);
+}
+
+pub fn place_above(bubble: impl IntoElement, gap: f32) -> impl IntoElement {
     let placed = anchored()
         .position_mode(AnchoredPositionMode::Local)
         .anchor(Corner::BottomLeft)
-        .offset(point(px(0.), px(-metrics::RICH_TOOLTIP_GAP)))
+        .offset(point(px(0.), px(-gap)))
         .child(bubble);
     div()
         .absolute()
@@ -40,4 +42,8 @@ pub fn above_tip(content: AnyElement, cx: &App) -> impl IntoElement + use<> {
         .flex()
         .justify_center()
         .child(deferred(placed))
+}
+
+pub fn above_tip(content: AnyElement, cx: &App) -> impl IntoElement + use<> {
+    place_above(rich_bubble(cx).child(content), metrics::RICH_TOOLTIP_GAP)
 }

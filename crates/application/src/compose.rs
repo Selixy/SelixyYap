@@ -159,7 +159,7 @@ impl Application {
         }
         let body = self.outgoing_body(&edit.room, &edit.text);
         if body.len() > chat::MAX_MESSAGE_BYTES {
-            self.state.notice = Some("Keep messages under 16 KB.".into());
+            self.state.notice = Some(crate::notice::said("notice.keep_messages_under_16_kb", &[]));
             return vec![];
         }
         if self.state.preview {
@@ -290,7 +290,7 @@ impl Application {
         let text = silent_text.map_or(draft.as_str(), str::trim_start);
         let body = self.outgoing_body(&id, text);
         if body.len() > chat::MAX_MESSAGE_BYTES {
-            self.state.notice = Some("Keep messages under 16 KB.".into());
+            self.state.notice = Some(crate::notice::said("notice.keep_messages_under_16_kb", &[]));
             return vec![];
         }
         if self.state.preview {

@@ -1,16 +1,21 @@
 use std::ops::Range;
 
 use gpui::{
-    App, Entity, FontWeight, HighlightStyle, IntoElement, ParentElement, Styled, StyledText, div,
-    px,
+    App, Div, Entity, FontWeight, HighlightStyle, IntoElement, ParentElement, Styled, div, px,
 };
-use selixyyap_core::{application::Action, i18n::tr};
-use selixyyap_gpui_kit::{Button, ButtonKind, ButtonSize, Spinner, color, metrics, theme};
+use selixyyap_core::{
+    application::Action,
+    i18n::{fill, tr},
+};
+use selixyyap_gpui_kit::{
+    Button, ButtonKind, ButtonSize, FitText, Spinner, color, metrics, theme,
+};
 use selixyyap_gpui_session::Session;
 
 use super::frame::{BOX_PADDING, boxed};
 use crate::conversation::common::sends;
 
+const TYPING_FIT_RESERVE: f32 = 56.0;
 
 pub(super) fn closed(words: String, cx: &App) -> impl IntoElement {
     boxed(cx)
@@ -75,31 +80,41 @@ fn marked(words: &str, names: &[String]) -> Vec<Range<usize>> {
         .collect()
 }
 
-pub(super) fn typing(words: &str, names: &[String], cx: &App) -> impl IntoElement {
-    let theme = theme(cx);
-    let line = div()
-        .flex()
-        .items_center()
-        .w_full()
-        .h(px(metrics::TYPING_HEIGHT))
-        .pl(px(metrics::SPACE_XS))
-        .gap(px(metrics::SPACE_XXS))
-        .text_size(px(metrics::TIME_TEXT_SIZE))
-        .line_height(px(metrics::TINY_LINE_HEIGHT))
-        .font_weight(FontWeight::MEDIUM)
-        .text_color(color(theme.secondary));
+pub(super) fn typing(words: &str, names: &[String], cx: &App) -> Option<Div> {
     if words.is_empty() {
-        return line;
+        return None;
     }
+    let theme = theme(cx);
     let strong = HighlightStyle {
         color: Some(color(theme.text)),
         font_weight: Some(FontWeight::SEMIBOLD),
         ..Default::default()
     };
-    let marks = marked(words, names)
-        .into_iter()
-        .map(|range| (range, strong));
-    let text = StyledText::new(words.to_owned()).with_highlights(marks);
-    line.child(Spinner::typing("typing").color(color(theme.text)))
-        .child(div().min_w_0().truncate().child(text))
+    let people = tr("typing.several_people").to_string();
+    let several = fill(tr("typing.several"), &[&people]);
+    let text = FitText::new(
+        words.to_owned(),
+        marked(words, names),
+        several.clone(),
+        marked(&several, &[people]),
+    )
+    .reserve(px(TYPING_FIT_RESERVE))
+    .strong(strong);
+    let line = div()
+        .absolute()
+        .top(px(-metrics::TYPING_HEIGHT))
+        .left(px(-metrics::SPACE_XS))
+        .right(px(-metrics::SPACE_XS))
+        .flex()
+        .items_center()
+        .h(px(metrics::TYPING_HEIGHT))
+        .pl(px(metrics::TYPING_INSET))
+        .gap(px(metrics::TYPING_TEXT_GAP))
+        .text_size(px(metrics::TIME_TEXT_SIZE))
+        .line_height(px(metrics::TINY_LINE_HEIGHT))
+        .font_weight(FontWeight::MEDIUM)
+        .text_color(color(theme.secondary))
+        .child(Spinner::typing("typing").color(color(theme.text)))
+        .child(div().flex_1().min_w_0().child(text));
+    Some(line)
 }

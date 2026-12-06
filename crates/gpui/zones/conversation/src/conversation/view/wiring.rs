@@ -66,14 +66,19 @@ pub(super) fn react_from_messages(
         session,
         window,
         move |_, _, event: &ChatEvent, window, cx| {
-            let ChatEvent::AddReaction { item, position } = event else {
+            let ChatEvent::AddReaction {
+                item,
+                position,
+                anchor,
+            } = event
+            else {
                 return;
             };
             let request = Request {
                 target: Target::React(item.clone()),
                 tab: PickerTab::Emoji,
                 position: *position,
-                anchor: Corner::TopRight,
+                anchor: *anchor,
             };
             opened.update(cx, |picker, cx| picker.show(request, window, cx));
         },

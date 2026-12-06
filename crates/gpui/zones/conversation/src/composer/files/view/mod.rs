@@ -1,4 +1,5 @@
 mod button;
+mod menu;
 mod tile;
 mod tray;
 

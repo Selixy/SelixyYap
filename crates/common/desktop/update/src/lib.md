@@ -17,6 +17,10 @@ docs/packaging.md.
 Where SelixyYap's releases are listed. Thirty reach the newest stable release
 behind a run of nightlies.
 
+## `RELEASES_LIMIT`
+
+The most [`check`] reads of the list of releases: 8 MiB.
+
 ## `PAGES`
 
 Where a release's page is, for the browser to open: only this project's.
@@ -151,4 +155,4 @@ connections install. A download that stops for a minute is given up.
 ## `check`
 
 Asks GitHub for the releases: one request, with no account or identifier
-beyond the program's name and version.
+beyond the program's name and version, read up to [`RELEASES_LIMIT`].

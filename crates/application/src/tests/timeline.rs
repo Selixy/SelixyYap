@@ -253,7 +253,7 @@ fn deletion_needs_confirmation_and_queue_actions_need_a_pending_message() {
         app.dispatch(Action::React { item: "e:$bob".into(), key: "👍".into() }).as_slice(),
         [Effect::Backend(Command::React { key, .. })] if key == "👍"
     ));
-    app.state.trusted = false;
+    app.state.discord_online = false;
     assert!(
         app.dispatch(Action::React {
             item: "e:$bob".into(),

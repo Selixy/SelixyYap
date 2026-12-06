@@ -6,7 +6,11 @@ use selixyyap_chat_core::{Density, Surface};
 use selixyyap_core::selixyyap_discord::message::EPHEMERAL;
 use selixyyap_gpui_kit::{color, metrics, theme};
 
-use super::{actions::actions, message::Message};
+use super::{
+    bar::{Part, actions, pointer, watch},
+    flash::flash,
+    message::Message,
+};
 use crate::{
     common::*,
     message::layout::{blocked, compact, cozy, system},
@@ -66,12 +70,15 @@ fn arranged(view: &Message, group: &SharedString, cx: &App) -> AnyElement {
 }
 
 impl RenderOnce for Message {
-    fn render(mut self, _window: &mut Window, cx: &mut App) -> impl IntoElement {
+    fn render(mut self, window: &mut Window, cx: &mut App) -> impl IntoElement {
         let group = SharedString::from(self.message.item.clone());
+        let pointer = pointer(group.clone(), window, cx);
+        let shown = pointer.read(cx).over();
         self.ctx.enter_message(group.clone());
         let look = backdrop(&self, cx);
         let spaced = starts(&self) && self.ctx.surface != Surface::Preview;
         let hover = look.hover;
+        let ground = if shown { Some(hover) } else { look.rest };
         let mut row = div()
             .id(group.clone())
             .group(group.clone())
@@ -79,9 +86,11 @@ impl RenderOnce for Message {
             .w_full()
             .py(px(ROW_PADDING))
             .hover(move |style| style.bg(hover))
+            .children(self.flash.map(|sequence| flash(sequence, cx)))
+            .child(watch(pointer.clone(), Part::Row))
             .child(arranged(&self, &group, cx));
-        if let Some(rest) = look.rest {
-            row = row.bg(rest);
+        if let Some(ground) = ground {
+            row = row.bg(ground);
         }
         if let Some(ink) = look.bar {
             let bar = div().absolute().top_0().bottom_0().left_0();
@@ -94,7 +103,7 @@ impl RenderOnce for Message {
             });
         }
         if !is_hidden(&self) {
-            row = row.children(actions(&self, group, cx));
+            row = row.children(actions(&self, shown.then_some(pointer), cx));
         }
         let gap = if spaced { metrics::GROUP_SPACING } else { 0.0 };
         div().w_full().pt(px(gap)).child(row)

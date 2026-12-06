@@ -14,6 +14,7 @@ doctest = false
 
 [dependencies]
 gpui.workspace = true
+tracing.workspace = true
 image = { version = "0.25", default-features = false }
 selixyyap-layout = { path = "../../../common/layout" }
 selixyyap-core = { path = "../../../selixyyap-core", default-features = false, features = ["discord"] }

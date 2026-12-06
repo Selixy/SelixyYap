@@ -2,7 +2,7 @@ use gpui::{Hsla, IntoElement, PathBuilder, Styled, canvas, point, px};
 
 use crate::metrics;
 
-pub(super) fn arrow(ink: Hsla) -> impl IntoElement {
+pub(crate) fn arrow(ink: Hsla) -> impl IntoElement {
     let half = metrics::FORMAT_BAR_ARROW;
     canvas(
         |_, _, _| (),

@@ -2,7 +2,7 @@ use gpui::{
     App, ClipboardItem, Context, Div, FontWeight, InteractiveElement, MouseButton, ParentElement,
     Styled, div, px,
 };
-use selixyyap_core::{chat::ChatMessage, i18n::tr};
+use selixyyap_core::{chat::ChatMessage, i18n::tr, links::openable};
 use selixyyap_gpui_kit::{Icon, IconButton, color, floating_surface, metrics, theme};
 use selixyyap_side::{gallery, gallery_place, media_offers};
 
@@ -55,10 +55,12 @@ impl Viewer {
                 .on_click(move |_, _, cx| {
                     cx.write_to_clipboard(ClipboardItem::new_string(copied.clone()));
                 });
-            let open = IconButton::new("viewer-open", Icon::ExternalLink)
-                .tooltip(tr("common.open_link"))
-                .on_click(move |_, _, cx| cx.open_url(&opened));
-            [copy, open]
+            let open = openable(&url).then(|| {
+                IconButton::new("viewer-open", Icon::ExternalLink)
+                    .tooltip(tr("common.open_link"))
+                    .on_click(move |_, _, cx| cx.open_url(&opened))
+            });
+            [Some(copy), open]
         });
         let close = IconButton::new("viewer-close", Icon::X)
             .tooltip(tr("common.close"))
@@ -67,7 +69,7 @@ impl Viewer {
             .w_full()
             .child(words)
             .children(save)
-            .children(links.into_iter().flatten())
+            .children(links.into_iter().flatten().flatten())
             .child(close);
         div()
             .absolute()

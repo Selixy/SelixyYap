@@ -5,8 +5,9 @@ use crate::theme;
 
 const DANGER_TEXT_DARK: u32 = 0xf89797;
 const POSITIVE_TEXT_DARK: u32 = 0x83c096;
+const BRAND_TEXT_DARK: u32 = 0x949cf7;
 
-fn tinted(cx: &App, dark: u32, light: fn(&crate::Theme) -> crate::Colour) -> Hsla {
+pub(super) fn tinted(cx: &App, dark: u32, light: fn(&crate::Theme) -> crate::Colour) -> Hsla {
     let theme = theme(cx);
     if theme.dark {
         rgb_color(dark)
@@ -21,4 +22,8 @@ pub fn danger_text_color(cx: &App) -> Hsla {
 
 pub fn positive_text_color(cx: &App) -> Hsla {
     tinted(cx, POSITIVE_TEXT_DARK, |theme| theme.live)
+}
+
+pub fn brand_text_color(cx: &App) -> Hsla {
+    tinted(cx, BRAND_TEXT_DARK, |theme| theme.accent)
 }

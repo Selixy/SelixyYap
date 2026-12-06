@@ -53,6 +53,7 @@ pub enum Status {
     #[default]
     Connecting,
     Online,
+    Reconnecting,
     Offline(String),
 }
 

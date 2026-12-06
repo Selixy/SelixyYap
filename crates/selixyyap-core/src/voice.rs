@@ -97,6 +97,7 @@ async fn worker(
         match command {
             Command::Join(id) => {
                 state.error = None;
+                state.remote_disconnect = None;
                 state.room = Some(id.clone());
                 state.name.clear();
                 state.phase = Phase::Joining;

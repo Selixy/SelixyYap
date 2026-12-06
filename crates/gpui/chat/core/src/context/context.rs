@@ -34,7 +34,7 @@ pub struct ReactionHover {
 }
 
 pub type Handler = Rc<dyn Fn(&ChatEvent, &mut Window, &mut App)>;
-pub type Places = Rc<dyn Fn(&str) -> Option<String>>;
+pub type Places = Rc<dyn Fn(&str) -> Option<selixyyap_markdown::Placed>>;
 pub type Quick = Rc<Vec<String>>;
 pub type Revealed = Rc<HashSet<(String, usize)>>;
 

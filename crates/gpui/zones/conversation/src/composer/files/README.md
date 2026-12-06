@@ -5,7 +5,7 @@ Les fichiers qui partent avec le prochain message.
 ## Qui fait quoi
 
 - `state/` : la boîte de fichiers, `Files` et les aperçus.
-- `view/` : le bouton d'ajout et les tuiles en attente.
+- `view/` : le bouton « + », son menu et les tuiles en attente.
 
 ## Comment
 

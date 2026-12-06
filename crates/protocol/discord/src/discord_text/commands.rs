@@ -456,7 +456,7 @@ pub fn finished(
         | Done::ReactionRefused { room, .. }
         | Done::Failed { room, .. } => room.clone(),
         Done::Typing { room } => {
-            channels.typing_changed(room, events);
+            channels.typing_changed(room, discord, events);
             return;
         }
         Done::MembersLate { room } => {
@@ -757,19 +757,18 @@ pub fn live(
         name,
     }) = &event
     {
-        if discord.snapshots().borrow().blocked.contains(user) {
-            return;
+        {
+            let people = discord.snapshots().borrow().clone();
+            if people.blocked.contains(user) || people.ignored.contains(user) {
+                return;
+            }
         }
         let room = discord::room_id(
             guild.as_deref().unwrap_or(selixyyap_discord::ready::PRIVATE),
             channel,
         );
-        channels
-            .typing
-            .entry(room.clone())
-            .or_default()
-            .insert(user.clone(), (name.clone(), Instant::now() + TYPING));
-        channels.typing_changed(&room, events);
+        channels.typed_by(&room, user, name.clone());
+        channels.typing_changed(&room, Some(discord), events);
         let done = done.clone();
         tokio::spawn(async move {
             tokio::time::sleep(TYPING).await;
@@ -787,9 +786,12 @@ pub fn live(
             .cloned();
         if let Some(room) = room
             && let Some(typing) = channels.typing.get_mut(&room)
-            && typing.remove(&message.author_id).is_some()
+            && let Some(at) = typing
+                .iter()
+                .position(|typist| typist.user == message.author_id)
         {
-            channels.typing_changed(&room, events);
+            typing.remove(at);
+            channels.typing_changed(&room, Some(discord), events);
         }
     }
     match &event {

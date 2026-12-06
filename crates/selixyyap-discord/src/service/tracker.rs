@@ -113,6 +113,7 @@ pub(super) struct Tracker {
     order: Vec<String>,
     folders: Vec<settings::Folder>,
     pub(super) status: String,
+    pub(super) resuming: bool,
     pub(super) custom_status: Option<CustomStatus>,
     pub(super) afk_timeout: u64,
     pub(super) show_game: bool,
@@ -194,6 +195,7 @@ impl Tracker {
             order: Vec::new(),
             folders: Vec::new(),
             status: "online".into(),
+            resuming: false,
             custom_status: None,
             afk_timeout: settings::AFK_TIMEOUT,
             show_game: true,
@@ -1908,7 +1910,11 @@ impl Tracker {
         let people = self.people(&names, &mut kept);
         self.kept = kept;
         Snapshot {
-            status: Status::Online,
+            status: if self.resuming {
+                Status::Connecting
+            } else {
+                Status::Online
+            },
             user_id: Some(self.me.clone()),
             account: names.user_name(&self.me).map(|name| Account {
                 name: name.to_owned(),

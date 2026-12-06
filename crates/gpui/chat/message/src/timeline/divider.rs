@@ -7,7 +7,7 @@ use selixyyap_gpui_kit::{Separator, color, metrics, theme};
 
 use crate::common::{EDITED_TEXT_SIZE, line};
 
-const DIVIDER_HEIGHT: f32 = 26.0;
+pub const DIVIDER_HEIGHT: f32 = 26.0;
 
 #[derive(IntoElement)]
 pub struct Divider {

@@ -1,3 +1,4 @@
+mod connecting;
 mod frame;
 mod shell;
 mod start;
