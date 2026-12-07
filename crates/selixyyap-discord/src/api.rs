@@ -185,6 +185,7 @@ const STALL: std::time::Duration = std::time::Duration::from_secs(20);
 pub struct DiscordError {
     pub code: u64,
     pub message: String,
+    pub field_message: Option<String>,
 }
 
 impl std::fmt::Display for DiscordError {
@@ -215,6 +216,12 @@ pub fn may_work_later(error: &anyhow::Error) -> bool {
                 || error.downcast_ref::<Stalled>().is_some()
         }
     }
+}
+
+pub struct FileHead {
+    pub bytes: Vec<u8>,
+    pub left: u64,
+    pub content_type: Option<String>,
 }
 
 pub struct Api {
@@ -283,7 +290,9 @@ impl Api {
             let mut page = Vec::new();
             while let Some(chunk) = response.chunk().await? {
                 page.extend_from_slice(&chunk);
-                if client::learn_build_number(&page) || page.len() >= READ {
+                let numbered = client::learn_build_number(&page);
+                let hashed = crate::version_hash::learn_version_hash(&page);
+                if (numbered && hashed) || page.len() >= READ {
                     break;
                 }
             }
@@ -302,7 +311,7 @@ impl Api {
         }
     }
 
-    fn request(&self, method: Method, path: &str) -> RequestBuilder {
+    pub(crate) fn request(&self, method: Method, path: &str) -> RequestBuilder {
         let request = self
             .http
             .request(method, format!("{}{path}", self.base))
@@ -595,6 +604,16 @@ impl Api {
             let _ = write!(path, "&refresh_token={}", encode(token));
         }
         self.json(self.request(Method::GET, &path)).await
+    }
+
+    pub async fn auth_sessions(&self) -> Result<Value> {
+        self.json(self.request(Method::GET, "/auth/sessions"))
+            .await
+    }
+
+    pub async fn safety_hub(&self) -> Result<Value> {
+        self.json(self.request(Method::GET, "/safety-hub/@me"))
+            .await
     }
 
     pub async fn badges(&self, user: &str) -> Result<Value> {
@@ -1833,6 +1852,40 @@ impl Api {
         self.read_file(url, limit).await
     }
 
+    pub async fn download_head(&self, url: &str, last_byte: u64) -> Result<FileHead> {
+        allowed(url)?;
+        let _turn = self.downloads.acquire().await?;
+        self.read_head(url, last_byte).await
+    }
+
+    async fn read_head(&self, url: &str, last_byte: u64) -> Result<FileHead> {
+        self.hosts.ready(&self.http, url).await;
+        let request = self
+            .http
+            .get(url)
+            .header(reqwest::header::RANGE, format!("bytes=0-{last_byte}"))
+            .header(reqwest::header::ACCEPT, "text/plain");
+        let mut response = self.send_file(request).await?;
+        let header = |name| response.headers().get(name)?.to_str().ok();
+        let content_type = header(reqwest::header::CONTENT_TYPE).map(str::to_owned);
+        let total = header(reqwest::header::CONTENT_RANGE)
+            .and_then(|range| range.rsplit('/').next()?.parse::<u64>().ok());
+        let mut bytes = Vec::new();
+        while let Some(chunk) = self.next_chunk(&mut response).await? {
+            bytes.extend_from_slice(&chunk);
+            if bytes.len() as u64 > last_byte {
+                break;
+            }
+        }
+        bytes.truncate(usize::try_from(last_byte + 1)?);
+        let left = total.map_or(0, |total| total.saturating_sub(bytes.len() as u64));
+        Ok(FileHead {
+            bytes,
+            left,
+            content_type,
+        })
+    }
+
     pub async fn download_now(&self, url: &str, limit: usize) -> Result<Vec<u8>> {
         allowed(url)?;
         self.read_file(url, limit).await
@@ -1962,7 +2015,7 @@ impl Api {
             .context("the download stopped")
     }
 
-    async fn json(&self, request: RequestBuilder) -> Result<Value> {
+    pub(crate) async fn json(&self, request: RequestBuilder) -> Result<Value> {
         let response = self.execute(request).await?;
         let body = response
             .bytes()
@@ -2063,6 +2116,7 @@ fn refusal(status: StatusCode, body: &Value) -> anyhow::Error {
         (Some(code), Some(message)) => detail.context(DiscordError {
             code,
             message: message.to_owned(),
+            field_message: first_field_message(&body["errors"]),
         }),
         _ => detail,
     };
@@ -2146,6 +2200,13 @@ fn refusal(status: StatusCode, body: &Value) -> anyhow::Error {
             },
         },
     })
+}
+
+fn first_field_message(errors: &Value) -> Option<String> {
+    match errors.get("_errors") {
+        Some(found) => found[0]["message"].as_str().map(str::to_owned),
+        None => first_field_message(errors.as_object()?.values().next()?),
+    }
 }
 
 fn form_errors(body: &Value) -> Option<String> {
@@ -2280,7 +2341,7 @@ fn form(fields: &[(&str, &str)], file: (&str, &str, &[u8])) -> (String, Vec<u8>)
     (format!("multipart/form-data; boundary={boundary}"), body)
 }
 
-fn with_json(request: RequestBuilder, body: &Value) -> RequestBuilder {
+pub(crate) fn with_json(request: RequestBuilder, body: &Value) -> RequestBuilder {
     request
         .header(header::CONTENT_TYPE, "application/json")
         .body(body.to_string())
@@ -2470,6 +2531,77 @@ mod tests {
             assert!(error.is::<super::Stalled>(), "{error:#}");
             assert!(super::may_work_later(&error));
         }
+    }
+
+    #[tokio::test]
+    async fn the_head_of_a_file_asks_a_range_and_counts_what_is_left() {
+        use tokio::{
+            io::{AsyncReadExt, AsyncWriteExt},
+            net::TcpListener,
+        };
+        let listener = TcpListener::bind("127.0.0.1:0").await.unwrap();
+        let address = listener.local_addr().unwrap();
+        let requests = tokio::spawn(async move {
+            let mut requests = vec![];
+            for answer in [
+                &b"HTTP/1.1 206 Partial Content\r\ncontent-type: text/plain; charset=utf-16\r\n\
+                   content-range: bytes 0-3/10\r\ncontent-length: 4\r\nconnection: close\r\n\r\nhead"
+                    [..],
+                b"HTTP/1.1 404 Not Found\r\ncontent-length: 0\r\nconnection: close\r\n\r\n",
+            ] {
+                let (mut socket, _) = listener.accept().await.unwrap();
+                let mut read = [0; 1024];
+                let got = socket.read(&mut read).await.unwrap();
+                requests.push(String::from_utf8_lossy(&read[..got]).to_lowercase());
+                socket.write_all(answer).await.unwrap();
+            }
+            requests
+        });
+        let api = super::Api::anonymous().unwrap();
+        let url = format!("http://{address}/a.txt");
+        let head = api.read_head(&url, 3).await.unwrap();
+        assert_eq!((head.bytes.as_slice(), head.left), (&b"head"[..], 6));
+        assert_eq!(
+            head.content_type.as_deref(),
+            Some("text/plain; charset=utf-16")
+        );
+        assert!(api.read_head(&url, 3).await.is_err());
+        assert!(requests.await.unwrap()[0].contains("range: bytes=0-3\r\n"));
+    }
+
+    #[tokio::test]
+    async fn a_vote_puts_its_answers_and_keeps_why_discord_refused() {
+        use tokio::{
+            io::{AsyncReadExt, AsyncWriteExt},
+            net::TcpListener,
+        };
+        let listener = TcpListener::bind("127.0.0.1:0").await.unwrap();
+        let address = listener.local_addr().unwrap();
+        let asked = tokio::spawn(async move {
+            let (mut socket, _) = listener.accept().await.unwrap();
+            let mut read = String::new();
+            while !read.ends_with('}') {
+                let mut chunk = [0; 4096];
+                let got = socket.read(&mut chunk).await.unwrap();
+                read.push_str(&String::from_utf8_lossy(&chunk[..got]));
+            }
+            let body = r#"{"code": 520001, "message": "Poll has expired"}"#;
+            let answer = format!(
+                "HTTP/1.1 400 Bad Request\r\ncontent-length: {}\r\n\
+                 connection: close\r\n\r\n{body}",
+                body.len()
+            );
+            socket.write_all(answer.as_bytes()).await.unwrap();
+            read
+        });
+        let mut api = super::Api::anonymous().unwrap();
+        api.base = format!("http://{address}/api/v9");
+        let error = api.vote("11", "5", &[2]).await.unwrap_err();
+        let refusal = error.downcast_ref::<super::DiscordError>().unwrap();
+        assert_eq!(refusal.message, "Poll has expired");
+        let asked = asked.await.unwrap();
+        assert!(asked.starts_with("PUT /api/v9/channels/11/polls/5/answers/@me "));
+        assert!(asked.ends_with(r#"{"answer_ids":[2]}"#));
     }
 
     #[tokio::test]

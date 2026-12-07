@@ -1,6 +1,10 @@
-use std::collections::{BTreeSet, HashMap};
+use std::{
+    cell::Cell,
+    collections::{BTreeSet, HashMap},
+    rc::Rc,
+};
 
-use gpui::{Context, Entity, FocusHandle, Window};
+use gpui::{Bounds, Context, Entity, FocusHandle, Pixels, Window};
 use selixyyap_core::application::Navigation;
 use selixyyap_gpui_call::{PopupHost, Popups};
 use selixyyap_gpui_session::Session;
@@ -19,6 +23,7 @@ pub struct Sidebar {
     pub(super) menu: Option<Opened>,
     pub(super) focus: FocusHandle,
     pub(super) popups: Popups,
+    pub(super) header_bounds: Rc<Cell<Bounds<Pixels>>>,
 }
 
 impl PopupHost for Sidebar {
@@ -48,6 +53,7 @@ impl Sidebar {
             menu: None,
             focus: cx.focus_handle(),
             popups: Popups::default(),
+            header_bounds: Rc::default(),
         };
         sidebar.refresh(cx);
         sidebar

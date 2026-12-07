@@ -1,5 +1,5 @@
 use gpui::{AnyElement, ParentElement, SharedString, Styled, div, px};
-use selixyyap_gpui_kit::metrics;
+use selixyyap_gpui_kit::{input_ground_color, metrics};
 
 use crate::{parts::note, ui::Ui};
 
@@ -23,7 +23,7 @@ pub fn boxed_with<S>(
         .rounded(px(metrics::RADIUS_SM))
         .border(px(metrics::BORDER))
         .border_color(ui.ink(|theme| theme.outline_field))
-        .bg(ui.ink(|theme| theme.field))
+        .bg(input_ground_color())
         .text_size(px(metrics::TEXT_SIZE))
         .text_color(ui.ink(|theme| theme.text))
         .children(leading)

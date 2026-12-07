@@ -41,6 +41,7 @@ pub(crate) fn members_fields() -> Vec<Want> {
     vec![
         Want::new(SEARCH, "", typed)
             .hint(tr("server_settings.people.search_by_username_or_id"))
+            .search(true)
             .submit(submitted),
     ]
 }

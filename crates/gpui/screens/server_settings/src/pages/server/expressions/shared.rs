@@ -4,12 +4,11 @@ use gpui::{
     AnyElement, Corners, ElementId, IntoElement, ObjectFit, ParentElement, RenderImage, Styled,
     div, px,
 };
-use selixyyap_chat::moving;
 use selixyyap_core::{
     chat::Picture,
     i18n::{tr, trn},
 };
-use selixyyap_gpui_kit::metrics;
+use selixyyap_gpui_kit::{Motion, animated, metrics};
 
 use crate::common::Ui;
 
@@ -38,7 +37,13 @@ pub(super) fn shown(id: impl Into<ElementId>, image: Arc<RenderImage>, side: f32
     div()
         .flex_none()
         .size(px(side))
-        .child(moving(id, image, ObjectFit::Contain, Corners::default()))
+        .child(animated(
+            id,
+            Motion::Media,
+            image,
+            ObjectFit::Contain,
+            Corners::default(),
+        ))
         .into_any_element()
 }
 

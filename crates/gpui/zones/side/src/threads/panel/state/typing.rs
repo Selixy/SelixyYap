@@ -1,4 +1,4 @@
-use gpui::{Context, Entity};
+use gpui::{AnyView, Context, Entity};
 use selixyyap_core::application::Action;
 use selixyyap_gpui_kit::{TextInput, TextInputEvent};
 
@@ -16,19 +16,19 @@ impl ThreadPanel {
         event: &TextInputEvent,
         cx: &mut Context<'_, Self>,
     ) {
-        let editing = self.editing(cx);
         let replying = self.session.read(cx).state().aside_compose().is_some();
         let text = input.read(cx).text().to_owned();
         let action = match event {
-            TextInputEvent::Changed if editing => Action::SetEditText(text),
             TextInputEvent::Changed => Action::SetAsideDraft(text),
-            TextInputEvent::Submitted if editing => Action::SaveEdit,
             TextInputEvent::Submitted => Action::SendAside,
-            TextInputEvent::Cancelled if editing => Action::CancelEdit,
             TextInputEvent::Cancelled if replying => Action::CancelAsideCompose,
             TextInputEvent::Cancelled => return,
         };
         self.session
             .update(cx, |session, cx| session.dispatch(action, cx));
+    }
+
+    pub fn set_editor(&mut self, editor: AnyView) {
+        self.editor = Some(editor);
     }
 }

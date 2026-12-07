@@ -4,12 +4,14 @@ use super::*;
 fn videos_play_in_the_open_room_until_it_closes() {
     let mut app = connected();
     let file = |name: &str, video: bool| chat::Attachment {
+        id: None,
         name: name.into(),
         size: None,
         image: false,
         dimensions: None,
         preview: None,
         preview_failed: false,
+        text: Default::default(),
         fetch: Default::default(),
         placement: chat::Placement::Message,
         gif: None,
@@ -189,12 +191,14 @@ fn a_voice_message_plays_and_pauses_one_at_a_time() {
 fn the_viewer_steps_through_a_messages_images() {
     let mut app = connected();
     let file = |name: &str, image: bool| chat::Attachment {
+        id: None,
         name: name.into(),
         size: None,
         image,
         dimensions: None,
         preview: None,
         preview_failed: false,
+        text: Default::default(),
         fetch: Default::default(),
         placement: chat::Placement::Message,
         gif: None,
@@ -272,12 +276,14 @@ fn the_viewer_steps_through_a_messages_images() {
 fn a_picture_with_an_address_is_copied_to_the_clipboard() {
     let mut app = connected();
     let file = |url: Option<&str>| chat::Attachment {
+        id: None,
         name: "cat.png".into(),
         size: None,
         image: true,
         dimensions: None,
         preview: None,
         preview_failed: false,
+        text: Default::default(),
         fetch: Default::default(),
         placement: chat::Placement::Message,
         gif: None,

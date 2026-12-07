@@ -1,17 +1,13 @@
 # emoji
 
-Les émojis Unicode en images Twemoji.
+Les émojis : où ils sont dans un texte, et leurs images.
 
 ## Qui fait quoi
 
-- `pack/` : le bloc des images et leur recherche (`has`).
-- `cache/` : les images décodées à la taille voulue (`image`).
-- `split.rs` : `pieces`, le découpage d'un texte en mots, en émojis et en émojis personnalisés (`<:nom:id>`, `<a:nom:id>`) ; un émoji Unicode n'est retenu que si le bloc en a l'image.
-- `tests.rs` : les tests du découpage.
-
-## Comment
-
-`pieces` essaie à chaque caractère non ASCII la plus longue séquence que Twemoji connaît (ZWJ, variantes, drapeaux, tons de peau, touches), puis avale un sélecteur de variante resté derrière.
+- `pack/` : le bloc des images Twemoji et leur recherche (`has`).
+- `cache/` : les images décodées à la taille voulue (`image` pour Twemoji, `file_image` pour un fichier).
+- `source/` : l'API des sources d'émojis et les sources de base.
+- `tests/` : les tests de la recherche, avec une source factice.
 
 ## Pourquoi
 

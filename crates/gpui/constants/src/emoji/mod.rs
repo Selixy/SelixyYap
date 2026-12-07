@@ -1,10 +1,12 @@
 mod cache;
 mod pack;
-mod split;
+mod source;
 
-pub use cache::image;
+pub use cache::{file_image, image};
 pub use pack::has;
-pub use split::{Piece, pieces};
+pub use source::{
+    DiscordEmojis, EmojiArt, EmojiSource, FoundEmoji, ListedEmojis, find_emojis, only_emoji,
+};
 
 #[cfg(test)]
 mod tests;

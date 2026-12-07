@@ -26,7 +26,11 @@ fn hsla(colour: backdrop::Rgba) -> Hsla {
 pub fn backgrounds(angle: f32, stops: &[(Hsla, f32)]) -> Vec<Background> {
     let stop = |(colour, at): (Hsla, f32)| linear_color_stop(colour, at);
     let &[first, second, ..] = stops else {
-        return stops.first().map(|(colour, _)| (*colour).into()).into_iter().collect();
+        return stops
+            .first()
+            .map(|(colour, _)| (*colour).into())
+            .into_iter()
+            .collect();
     };
     let base = linear_gradient(angle, stop(first), stop(second)).color_space(ColorSpace::Srgb);
     let laid = stops.windows(2).skip(1).map(|pair| {
@@ -44,7 +48,12 @@ impl Paint {
         let stops = gradient
             .stops
             .iter()
-            .map(|(colour, at)| (hsla(backdrop::laid((*colour).into(), overlay, opacity)), *at))
+            .map(|(colour, at)| {
+                (
+                    hsla(backdrop::laid((*colour).into(), overlay, opacity)),
+                    *at,
+                )
+            })
             .collect();
         Arc::new(Self {
             angle: gradient.angle,

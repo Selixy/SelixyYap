@@ -58,6 +58,7 @@ pub(super) fn chat_members(
                 .or_else(|| known.and_then(|person| picture_address(&person.avatar)));
             ChatMember {
                 bot: false,
+                verified_app: false,
                 id: member.id.clone(),
                 name,
                 username: Some(member.handle.clone()).filter(|handle| !handle.is_empty()),

@@ -9,11 +9,14 @@ use std::sync::Mutex;
 use selixyyap_discord::upload_progress::UploadProgress;
 use selixyyap_model::chat::{SendOptions, Uploading};
 
+use super::clyde::{self, Clyde, SendError};
+use super::source::kept_source;
 use super::{
     channels::SharedPreviews,
+    embed::chat_embed,
     local_media::{self, Handover, Media},
     render::{
-        chat_card, chat_embed, chat_notice, chat_poll, chat_voice, custom_emoji, rendered, sent_id,
+        chat_card, chat_notice, chat_poll, chat_voice, custom_emoji, rendered, sent_id,
         system_body, used_command,
     },
     *,
@@ -142,6 +145,7 @@ pub struct OpenChannel {
     pub(super) shown: Run,
     pub(super) latest: Option<Run>,
     pub(super) pending: Vec<Pending>,
+    pub(super) clydes: Vec<Clyde>,
     pub(super) sent: HashSet<String>,
     deleted: HashSet<u64>,
     reacting: Arc<Mutex<HashSet<(String, String)>>>,
@@ -151,17 +155,18 @@ pub struct OpenChannel {
     pub(super) generation: u64,
     pub(super) loaded: bool,
     pub(super) synced: bool,
-    dirty: bool,
+    pub(super) dirty: bool,
     pub(super) pictures: HashMap<String, Option<Arc<Picture>>>,
     pub(super) requested: HashSet<String>,
-    visible: HashSet<u64>,
+    pub(super) texts: super::text_previews::Texts,
+    pub(super) visible: HashSet<u64>,
     originals: HashMap<String, bool>,
     pub(super) previews: SharedPreviews,
     pub(super) handover: Handover,
     pub(super) rendered: HashMap<u64, Arc<ChatMessage>>,
     rendered_with: Rendering,
     pub(super) topic_sent: Option<(Option<Arc<str>>, u64)>,
-    tasks: JoinSet<()>,
+    pub(super) tasks: JoinSet<()>,
 }
 
 impl OpenChannel {
@@ -209,6 +214,7 @@ impl OpenChannel {
             shown: Run::default(),
             latest: None,
             pending: Vec::new(),
+            clydes: Vec::new(),
             sent: HashSet::new(),
             deleted: HashSet::new(),
             reacting: Arc::default(),
@@ -221,6 +227,7 @@ impl OpenChannel {
             dirty: false,
             pictures: HashMap::new(),
             requested: HashSet::new(),
+            texts: Default::default(),
             visible: HashSet::new(),
             originals: HashMap::new(),
             previews: SharedPreviews::default(),
@@ -458,6 +465,7 @@ impl OpenChannel {
         self.trim();
         self.pictures.clear();
         self.requested.clear();
+        self.texts.clear();
         self.handover.clear();
         self.visible.clear();
         self.originals.clear();
@@ -484,6 +492,11 @@ impl OpenChannel {
     }
 
     pub fn dismiss(&mut self, item: &str) -> bool {
+        if let Some(nonce) = item.strip_prefix("c:") {
+            let before = self.clydes.len();
+            self.clydes.retain(|clyde| clyde.after != nonce);
+            return self.clydes.len() != before;
+        }
         let Some(order) = item
             .strip_prefix("d:")
             .and_then(|id| id.parse::<u64>().ok())
@@ -701,7 +714,7 @@ impl OpenChannel {
                 for (path, name, spoiler) in files {
                     let data = tokio::fs::read(&path)
                         .await
-                        .map_err(|_| format!("SelixyYap could not read {name}."))?;
+                        .map_err(|_| SendError::from(format!("SelixyYap could not read {name}.")))?;
                     read.push((upload_name(&name, spoiler), data));
                 }
                 let progress = (!read.is_empty()).then(|| {
@@ -724,7 +737,7 @@ impl OpenChannel {
                 discord
                     .send(&guild, &channel, &body, sending, read, progress)
                     .await
-                    .map_err(|error| error.to_string())
+                    .map_err(|error| SendError::of(&error))
             }
             .await;
             let _ = done.send(Done::Sent {
@@ -736,7 +749,7 @@ impl OpenChannel {
         pending.sending = Some(task.abort_handle());
     }
 
-    pub fn sent(&mut self, nonce: &str, result: Result<Message, String>) -> Option<String> {
+    pub fn sent(&mut self, nonce: &str, result: Result<Message, SendError>) -> Option<String> {
         match result {
             Ok(message) => {
                 self.confirm(nonce);
@@ -750,7 +763,14 @@ impl OpenChannel {
                         pending.sending = None;
                     }
                 }
-                Some(error)
+                self.clydes.retain(|clyde| clyde.after != nonce);
+                match error.clyde(nonce, &self.guild) {
+                    Some(clyde) => {
+                        self.clydes.push(clyde);
+                        None
+                    }
+                    None => Some(error.text),
+                }
             }
         }
     }
@@ -1117,28 +1137,6 @@ impl OpenChannel {
         });
     }
 
-    pub fn vote(
-        &self,
-        discord: &Discord,
-        done: &UnboundedSender<Done>,
-        item: &str,
-        answers: Vec<u64>,
-    ) {
-        let Some(message) = self.poll_message(item) else {
-            return;
-        };
-        let (discord, done) = (discord.clone(), done.clone());
-        let (room, channel, id) = (self.room.clone(), self.channel.clone(), message.id.clone());
-        tokio::spawn(async move {
-            if let Err(error) = discord.vote(&channel, &id, &answers).await {
-                let _ = done.send(Done::Failed {
-                    room,
-                    message: format!("Couldn't vote: {error}"),
-                });
-            }
-        });
-    }
-
     pub fn end_poll(&self, discord: &Discord, done: &UnboundedSender<Done>, item: &str) {
         let Some(message) = self.poll_message(item) else {
             return;
@@ -1210,7 +1208,7 @@ impl OpenChannel {
         });
     }
 
-    fn poll_message(&self, item: &str) -> Option<&Message> {
+    pub(super) fn poll_message(&self, item: &str) -> Option<&Message> {
         sent_id(item)
             .and_then(|id| self.message(id.parse().unwrap_or_default()))
             .filter(|message| message.poll.is_some())
@@ -1257,11 +1255,14 @@ impl OpenChannel {
             .collect();
         self.pictures.retain(|url, _| urls.contains(url));
         self.requested.retain(|url| urls.contains(url));
+        self.keep_visible_texts();
         let shown = &self.shown.messages;
         self.rendered.retain(|order, _| {
             !shown.get(order).is_some_and(|message| {
                 message.attachments.iter().any(|attachment| {
-                    attachment.preview_url.is_some() || attachment.still_url.is_some()
+                    attachment.preview_url.is_some()
+                        || attachment.still_url.is_some()
+                        || super::text_previews::has_text(attachment)
                 })
             })
         });
@@ -1576,6 +1577,9 @@ impl OpenChannel {
         let me_name = name(&me, "You");
         let me_avatar = discord.avatar(Some(&self.guild), &me);
         let me_color = server.and_then(|server| discord.color(server, &me));
+        let alone = |clyde: &&Clyde| !pending.iter().any(|sent| sent.nonce == clyde.after);
+        let unsent = self.clydes.iter().filter(alone).filter(|_| !self.detached());
+        clyde::push_rows(&mut rows, unsent, discord);
         for pending in pending {
             let (body, mentions) = rendered(discord, server.map(|server| &**server), &pending.body);
             rows.push(Arc::new(ChatMessage {
@@ -1612,12 +1616,14 @@ impl OpenChannel {
                     .files
                     .iter()
                     .map(|file| Attachment {
+                        id: None,
                         name: file.name.clone(),
                         size: Some(file.size),
                         image: file.media == Some(Media::Image),
                         dimensions: file.dimensions,
                         preview: file.picture.clone(),
                         preview_failed: false,
+                        text: Default::default(),
                         fetch: Default::default(),
                         placement: Placement::Message,
                         gif: None,
@@ -1630,10 +1636,13 @@ impl OpenChannel {
                 upload: pending.upload(),
                 ..Default::default()
             }));
+            let after = self.clydes.iter().filter(|clyde| clyde.after == pending.nonce);
+            clyde::push_rows(&mut rows, after, discord);
         }
         for url in wanted {
             self.fetch_picture(discord, done, url);
         }
+        self.fetch_texts(discord, done);
         rows
     }
 
@@ -1691,11 +1700,13 @@ impl OpenChannel {
                     preview = preview_of(still);
                 }
                 Attachment {
+                    id: attachment.id.clone(),
                     name: attachment.name.clone(),
                     size: attachment.size,
                     image: attachment.image && attachment.preview_url.is_some(),
                     dimensions: attachment.dimensions,
                     preview_failed: matches!(preview, Some(None)),
+                    text: self.text_of(message, attachment),
                     fetch: Default::default(),
                     preview: preview.flatten().or_else(|| self.handed(message, index)),
                     placement: match attachment.shown {
@@ -1721,7 +1732,7 @@ impl OpenChannel {
         let embeds = message
             .embeds
             .iter()
-            .map(|embed| chat_embed(discord, server, embed))
+            .map(|embed| chat_embed(embed, |text| rendered(discord, server, text)))
             .collect();
         let cards = message
             .components
@@ -1787,6 +1798,7 @@ impl OpenChannel {
                 .map(|style| Arc::new(style.into())),
             color: server.and_then(|server| discord.color(server, &message.author_id)),
             bot: message.bot,
+            verified_app: message.verified_app,
             tag: discord::server_tag(discord.server_tag(&message.author_id)),
             new_member: server.is_some() && !message.bot && {
                 let now = selixyyap_i18n::clock::now_ms();
@@ -1797,6 +1809,7 @@ impl OpenChannel {
                         .is_some_and(|joined| now.saturating_sub(joined) < NEW_MEMBER_MS)
             },
             forwarded: message.forwarded,
+            source: kept_source(&message.content, &body),
             body,
             formatted: ordinary,
             time: selixyyap_i18n::clock::time(timestamp),

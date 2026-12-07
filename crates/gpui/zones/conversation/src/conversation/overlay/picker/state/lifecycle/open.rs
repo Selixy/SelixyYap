@@ -1,10 +1,7 @@
 use gpui::{Context, Focusable, Pixels, Point, Window};
 use selixyyap_core::chat::Reacts;
 
-use crate::conversation::{
-    common::editing,
-    overlay::picker::{Open, Picker, PickerTab, Request, Target},
-};
+use crate::conversation::overlay::picker::{Open, Picker, PickerTab, Request, Target};
 
 impl Picker {
     pub(crate) fn toggle(
@@ -41,7 +38,7 @@ impl Picker {
         {
             return;
         }
-        let tabs = request.target == Target::Composer && state.can_pick_gifs() && !editing(state);
+        let tabs = request.target == Target::Composer && state.can_pick_gifs();
         if !tabs {
             request.tab = PickerTab::Emoji;
         }

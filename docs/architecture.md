@@ -12,7 +12,9 @@ messages, sound, Lottie stickers), `i18n` (translations, clock, keybinds),
 (what changing a setting does), `notify` (the names of the notification
 choices, which both windows share), `server_settings` (what a server's and a
 channel's settings show), `profile` (a profile's effect, frame and nameplate,
-its editor's drafts, name style and status) and `runtime`.
+its editor's drafts, name style and status), `words` (the word
+prediction plugin's process and its bubble's state), `plugins` (the plugin
+contract, the catalogue and importing) and `runtime`.
 [`crates/protocol`](../crates/protocol) holds one crate per messenger, which
 talks to its network and speaks the model's types: `discord`, and `bridges`
 for the sidecar's messengers.

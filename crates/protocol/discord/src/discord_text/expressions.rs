@@ -8,6 +8,7 @@ use selixyyap_discord::{
 
 use super::{
     commands::NOT_DISCORD,
+    nickname::under_nick,
     own_profile::{picture, read_shaped},
     *,
 };
@@ -209,12 +210,30 @@ async fn sticker(discord: &Discord, guild: &str, action: StickerAction) -> Resul
 
 pub(super) async fn emojis(discord: &Discord, guild: &str) -> anyhow::Result<Vec<ServerEmoji>> {
     let emojis = discord.guild_emojis(guild).await?;
-    Ok(emojis.into_iter().map(server_emoji).collect())
+    let emojis = emojis.into_iter().map(server_emoji);
+    Ok(emojis
+        .map(|mut emoji| {
+            emoji.user = emoji.user.map(|user| {
+                let nick = discord.name(guild, &user.id);
+                under_nick(user, nick)
+            });
+            emoji
+        })
+        .collect())
 }
 
 pub(super) async fn stickers(discord: &Discord, guild: &str) -> anyhow::Result<Vec<ServerSticker>> {
     let stickers = discord.guild_stickers(guild).await?;
-    Ok(stickers.into_iter().map(server_sticker).collect())
+    let stickers = stickers.into_iter().map(server_sticker);
+    Ok(stickers
+        .map(|mut sticker| {
+            sticker.user = sticker.user.map(|user| {
+                let nick = discord.name(guild, &user.id);
+                under_nick(user, nick)
+            });
+            sticker
+        })
+        .collect())
 }
 
 fn server_emoji(emoji: GuildEmoji) -> ServerEmoji {

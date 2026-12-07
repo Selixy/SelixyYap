@@ -1,7 +1,7 @@
-use gpui::{Context, Entity, FocusHandle, ListAlignment, ListState, SharedString, Window, px};
+use gpui::{Context, Entity, FocusHandle, ListAlignment, ListState, Window, px};
 use selixyyap_core::{
     application::{AppState, Search},
-    discord::{parse_room, parse_server, server_id},
+    discord::parse_server,
     i18n::{self, tr},
 };
 use selixyyap_gpui_session::Session;
@@ -19,16 +19,6 @@ pub struct Results {
     query: Option<(String, String)>,
 }
 
-fn server_name(state: &AppState, room: &str) -> Option<SharedString> {
-    let (guild, _) = parse_room(room)?;
-    let id = server_id(guild);
-    state
-        .servers
-        .iter()
-        .find(|server| server.id == id)
-        .map(|server| server.name.clone().into())
-}
-
 fn headings(state: &AppState, search: &Search) -> Vec<Option<Heading>> {
     let server = parse_server(&search.place).is_some();
     let mut previous = None;
@@ -41,7 +31,7 @@ fn headings(state: &AppState, search: &Search) -> Vec<Option<Heading>> {
             let room = rooms?.find(|room| room.id == hit.room)?;
             Some(Heading {
                 room: room.name.clone().into(),
-                server: server_name(state, &hit.room),
+                category: (!room.category.is_empty()).then(|| room.category.clone().into()),
             })
         })
         .collect()

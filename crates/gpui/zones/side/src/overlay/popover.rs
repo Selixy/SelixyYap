@@ -1,11 +1,6 @@
-use gpui::{App, Entity, Pixels, Point, Window, point, px};
+use gpui::{App, Entity, Pixels, Window, px};
 use selixyyap_gpui_kit::metrics;
 use selixyyap_gpui_session::Session;
-
-pub fn under_header(window: &Window, top: Pixels) -> Point<Pixels> {
-    let right = window.mouse_position().x + px(metrics::SPACE_MD);
-    point(right, top + px(metrics::HEADER_HEIGHT))
-}
 
 pub fn dismissing(
     session: &Entity<Session>,

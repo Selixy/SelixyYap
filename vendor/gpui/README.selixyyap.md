@@ -106,6 +106,17 @@ sleep pour afficher le contenu puis retour au sleep » (Selixy). La batterie est
 - Sert au gummy des styles de pseudo : chaque lettre s'étire en largeur et en hauteur autour de
   son centre sans déplacer les autres, comme un `transform: scaleX() scaleY()` du web.
 
+## Images dans le texte
+
+`TextSystem::set_inline_pictures` (`src/text_system/pictures/`) : un `InlinePictures` dit quels
+morceaux d'un texte sont des images. Après la mise en forme de la plateforme, `apply.rs` remplace
+les glyphes de chaque morceau par un seul glyphe réservé (bit de poids fort de `GlyphId`) à la
+largeur de l'image et décale la suite : curseur, sélection, retour à la ligne suivent.
+`LineWrapper::truncate_line` compte le morceau d'un bloc. `paint_line` dessine l'image par
+`Window::paint_inline_picture` ; un dessin de glyphes fait à la main doit en faire autant
+(`GlyphId::is_picture`). La mise en page reste en cache : rien ne se refait à chaque rendu.
+Changer de source vide le cache. Texte à largeur forcée (`force_width`) : inchangé.
+
 ## Fondu des masques de contenu
 
 `ContentMask` porte, en plus de ses bornes, un `ContentFade { start, end }` (`src/window.rs`) :
@@ -125,3 +136,59 @@ l'intérieur n'en a pas : un `overflow_hidden` ou une liste dans le sous-arbre g
 - Le coût est nul sans fondu : le fragment ne fait qu'une comparaison.
 
 Utilisé par `faded` du kit (`crates/gpui/kit/src/layout/fade/`).
+
+## Rendu du texte aligné sur Chromium
+
+Le texte doit donner les mêmes pixels que le client web Discord dans Chromium sous Linux
+(HarfBuzz, FreeType, Skia, niveaux de gris).
+
+- Ligne de base (`line_baseline`, `src/text_system.rs`) : comme Blink, l'ascent et le descent sont
+  arrondis au pixel physique, puis la moitié de l'interligne, arrondie vers le bas en pixels
+  physiques, s'ajoute à l'ascent ; le facteur d'échelle de la fenêtre entre dans le calcul.
+  `ShapedLine` (`src/text_system/line.rs`) et `TextSystem::baseline_offset` passent par elle.
+- Position d'un glyphe (`Window::paint_glyph`, `src/window.rs`) : y arrondi au pixel physique le
+  plus proche, x au quart de pixel le plus proche (Skia) au lieu de l'inférieur.
+- Rastérisation (`src/platform/linux/freetype_glyph.rs`) : FreeType avec les réglages de Skia sous
+  Linux (`FT_LOAD_TARGET_LIGHT`, sans bitmaps embarqués, niveaux de gris, décalage horizontal des
+  quatre positions sous-pixel de l'atlas, boîte arrondie au pixel comme Skia). Une face FreeType
+  par police, gardée tant que le système de texte vit ; les clés de l'atlas ne changent pas.
+  Les emoji couleur et les polices que FreeType ne lit pas gardent swash.
+- Mélange (`src/platform/blade/shaders.wgsl`, `skia_coverage`) : la table de pré-mélange de Skia
+  (`SkTMaskGamma`), calculée dans le shader à partir de la luminance de la couleur du texte (3 bits),
+  gamma 1,2 et contraste 0,2 par défaut ; `ZED_FONTS_GAMMA` et
+  `ZED_FONTS_GRAYSCALE_ENHANCED_CONTRAST` les remplacent.
+- Écart restant : sur les bords horizontaux, la couverture de FreeType du système diffère de celle
+  du Chromium du banc (FreeType intégré à Chromium) ; les niveaux s'écartent de quelques unités.
+
+### Pourquoi
+
+« le rendu des textes doit également être pixel perfect » (Selixy).
+
+## Curseurs de zoom
+
+`CursorStyle::ZoomIn` et `ZoomOut` (`zoom-in`, `zoom-out` du CSS), que la visionneuse montre sur
+l'image comme le client web (`wrapper__CdFCR`, `zoomed__CdFCR`). X11 et Wayland les ont ; Windows
+garde sa flèche et macOS sa main.
+
+## Troncature mesurée plusieurs fois
+
+Un texte tronqué (`truncate`) est mesuré à plusieurs largeurs. `truncate_line` raccourcit les
+plages de style qu'on lui donne : `src/elements/text.rs` lui passe une copie à chaque mesure.
+Sans elle, après une mesure étroite, seuls les premiers octets du texte entier gardaient leur
+police (dans la visionneuse, « Sé » en Monkey Bars et « lixy » dans la police de secours).
+
+Les tests de ce paquet ne se lancent pas (hors de l'espace de travail) : cette correction se
+vérifie à l'écran.
+
+## Images d'émojis et vues réutilisées
+
+Quand une image d'émoji arrive, `finish_frame` jette les mises en forme de l'image précédente, mais
+garde la liste de leurs clés (`used_lines`, `used_wrapped_lines`) : une vue réutilisée y lit par
+indice (`reuse_layouts`). Vider aussi ces listes faisait planter la fenêtre (« range start index
+out of range »), vu au démarrage en `--preview`.
+
+## Pas de troncature d'un texte qui tient
+
+`truncate_line` additionne la largeur de chaque lettre, sans le crénage, alors que la boîte prend
+la largeur du texte mis en forme : « L’autre » s'affichait « L’aut... » dans la visionneuse.
+`src/elements/text.rs` ne tronque que si le texte entier, mis en forme, dépasse la largeur.

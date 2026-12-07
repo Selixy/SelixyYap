@@ -1,14 +1,14 @@
-use gpui::{AnyElement, IntoElement, ParentElement};
+use gpui::{AnyElement, FontWeight, IntoElement, ParentElement, Styled};
 use selixyyap_core::{
     application::{Action, ChannelInput, ChannelSettingsScreen},
     chat::ChannelKind,
     i18n::tr,
 };
 
-use super::slowmode::slowmode;
+use super::{slowmode::slowmode, topic::topic};
 use crate::{
     common::{Toggle, Ui, entry, group, page, title},
-    pages::channel::frame::{NAME, TOPIC},
+    pages::channel::frame::NAME,
 };
 
 pub(crate) fn overview_page(ui: Ui<'_>, core: &ChannelSettingsScreen) -> AnyElement {
@@ -21,14 +21,11 @@ pub(crate) fn overview_page(ui: Ui<'_>, core: &ChannelSettingsScreen) -> AnyElem
     } else {
         tr("common.channel_name")
     };
-    let mut column = page().child(title(ui, tr("common.overview"))).child(group(
-        ui,
-        heading,
-        None,
-        entry(ui, (NAME, ""), &draft.name, ready),
-    ));
+    let head = title(ui, tr("common.overview")).font_weight(FontWeight::MEDIUM);
+    let name = entry(ui, (NAME, ""), &draft.name, ready);
+    let mut column = page().child(head).child(group(ui, heading, None, name));
     if core.kind == ChannelKind::Text {
-        let topic = entry(ui, (TOPIC, ""), &draft.topic, ready);
+        let topic = topic(ui, &draft.topic, core.topic_left(), ready);
         let nsfw = !draft.nsfw;
         let press = ready.then(|| {
             ui.handle

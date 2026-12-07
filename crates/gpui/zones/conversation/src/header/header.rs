@@ -1,6 +1,6 @@
-use std::sync::Arc;
+use std::{cell::Cell, rc::Rc, sync::Arc};
 
-use gpui::{AppContext, Context, Entity, EventEmitter};
+use gpui::{AppContext, Context, Entity, EventEmitter, Pixels, Point};
 use selixyyap_chat::{ChatContext, Surface};
 use selixyyap_core::{
     application::Action,
@@ -10,7 +10,10 @@ use selixyyap_gpui_kit::{TextInput, TextInputEvent};
 use selixyyap_gpui_session::Session;
 use selixyyap_markdown::Body;
 
-use super::facts::{Facts, topic_body};
+use super::{
+    HeaderAnchors,
+    facts::{Facts, topic_body},
+};
 use crate::{ConversationEvent, conversation::common::Paint};
 
 pub(crate) struct Header {
@@ -20,13 +23,19 @@ pub(crate) struct Header {
     pub(super) search: Entity<TextInput>,
     pub(super) context: ChatContext,
     pub(super) members_shown: bool,
+    pub(super) bell: Rc<Cell<Point<Pixels>>>,
+    pub(super) anchors: HeaderAnchors,
     paint: Paint,
 }
 
 impl EventEmitter<ConversationEvent> for Header {}
 
 impl Header {
-    pub(crate) fn new(session: Entity<Session>, cx: &mut Context<'_, Self>) -> Self {
+    pub(crate) fn new(
+        session: Entity<Session>,
+        anchors: HeaderAnchors,
+        cx: &mut Context<'_, Self>,
+    ) -> Self {
         let search = cx.new(|cx| TextInput::new(cx).bare());
         cx.observe(&session, Self::sync).detach();
         cx.subscribe(&search, Self::typed).detach();
@@ -39,6 +48,8 @@ impl Header {
             topic: None,
             search,
             members_shown,
+            bell: Rc::default(),
+            anchors,
             paint: Paint::default(),
         };
         header.sync(session, cx);

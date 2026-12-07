@@ -1,7 +1,10 @@
-// Les amis et les serveurs en commun : trois avatars qui se chevauchent, puis les deux nombres.
+// Les amis et les serveurs en commun : trois avatars qui se chevauchent, puis les deux nombres, qui ouvrent le profil à leur onglet.
 
-use gpui::{App, Div, ParentElement, SharedString, Styled, div, px};
-use selixyyap_chat::people::Avatar;
+use gpui::{
+    App, Div, InteractiveElement, ParentElement, SharedString, Stateful,
+    StatefulInteractiveElement, Styled, div, px,
+};
+use selixyyap_chat::{ChatEvent, people::Avatar};
 use selixyyap_core::{
     chat::{Profile, ProfileFriend},
     i18n::{self, tr},
@@ -43,8 +46,22 @@ fn faces(friends: &[ProfileFriend], look: &SheetLook) -> Div {
         .children(stack)
 }
 
-fn section(cx: &App) -> Div {
+fn section(user: &str, friends: bool, look: &SheetLook, cx: &App) -> Stateful<Div> {
+    let chat = look.chat.clone();
+    let event = ChatEvent::Mutual {
+        user: user.to_owned(),
+        friends,
+    };
+    let text = color(theme(cx).text);
     div()
+        .id(if friends {
+            "mutual-friends"
+        } else {
+            "mutual-servers"
+        })
+        .cursor_pointer()
+        .hover(move |style| style.text_color(text).underline())
+        .on_click(move |_, window, cx| chat.emit(&event, window, cx))
         .flex()
         .items_center()
         .gap(px(metrics::SPACE_XXS))
@@ -74,7 +91,7 @@ pub fn mutuals(profile: &Profile, look: &SheetLook, cx: &App) -> Option<Div> {
                 "profile.look.friends_in_common",
             ),
         );
-        section(cx)
+        section(&profile.id, true, look, cx)
             .child(faces(&profile.friends, look))
             .child(text)
     });
@@ -86,7 +103,7 @@ pub fn mutuals(profile: &Profile, look: &SheetLook, cx: &App) -> Option<Div> {
                 "profile.look.servers_in_common",
             ),
         );
-        section(cx).child(text)
+        section(&profile.id, false, look, cx).child(text)
     });
     let both = friends.is_some() && servers.is_some();
     Some(

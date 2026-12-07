@@ -16,6 +16,7 @@ pub(super) struct CardColors {
     pub(super) hover: Colour,
     pub(super) head: Colour,
     pub(super) line: Colour,
+    pub(super) lower: Colour,
 }
 
 impl CardColors {
@@ -36,12 +37,17 @@ impl CardColors {
             hover: mixed(lifted.into()),
             head: Rgba { a: MUTED_WASH, ..WASH }.into(),
             line: line.into(),
+            lower: mixed(theme.chat),
         }
     }
 }
 
 pub fn card_rest(cx: &App) -> Colour {
     CardColors::of(cx).rest
+}
+
+pub fn base_lower(cx: &App) -> Colour {
+    CardColors::of(cx).lower
 }
 
 pub fn border_subtle(cx: &App) -> Colour {

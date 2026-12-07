@@ -3,7 +3,7 @@ use selixyyap_core::application::{Application, SettingsPage};
 use crate::{
     common::Want,
     pages::{
-        ban_fields, expression_fields, members_fields, ownership_fields, profile_fields,
+        ban_fields, expression_fields, members_fields, ownership_fields, profile_fields, template_fields,
         roles_fields,
     },
 };
@@ -25,6 +25,7 @@ fn page_fields(app: &Application) -> Vec<Want> {
         .and_then(|core| core.page.as_ref())
     {
         Some(SettingsPage::Profile(page)) => profile_fields(page),
+        Some(SettingsPage::Template(page)) => template_fields(page),
         Some(SettingsPage::Bans(page)) => ban_fields(page),
         Some(SettingsPage::Members(_)) => members_fields(),
         Some(SettingsPage::Roles(page)) => roles_fields(app, page),

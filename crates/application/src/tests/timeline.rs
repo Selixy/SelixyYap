@@ -39,6 +39,7 @@ fn members_belong_to_the_selected_text_room() {
     assert!(app.state.lists_members() && app.state.members.is_none());
     let member = ChatMember {
         bot: false,
+        verified_app: false,
         id: "@bob:test".into(),
         name: "Bob".into(),
         username: None,
@@ -582,7 +583,7 @@ fn a_reactions_tooltip_and_window_ask_for_who_reacted() {
         tip.names.as_deref(),
         Some(&["A".into(), "B".into(), "C".into()][..])
     );
-    assert_eq!(shown.count, 5);
+    assert_eq!(shown, 5);
     app.dispatch(Action::HoverReaction(None));
     assert!(app.state.reaction_tip().is_none());
     assert!(

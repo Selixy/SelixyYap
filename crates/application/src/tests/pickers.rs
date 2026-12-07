@@ -135,12 +135,14 @@ fn favourite_gifs_show_from_disk_and_stars_wait_for_discords() {
     };
     let with_gif = ChatMessage {
         attachments: vec![selixyyap_model::chat::Attachment {
+            id: None,
             name: "cat.webp".into(),
             size: None,
             image: true,
             dimensions: Some((200, 100)),
             preview: None,
             preview_failed: false,
+            text: Default::default(),
             fetch: Default::default(),
             placement: selixyyap_model::chat::Placement::Message,
             gif: Some(gif.clone()),

@@ -15,7 +15,7 @@ pub fn copy_heading(message: &ChatMessage, ctx: &ChatContext) -> String {
 }
 
 pub fn copy_text(message: &ChatMessage, ctx: &ChatContext, headed: bool) -> String {
-    let body = body_of(message, ctx).plain();
+    let body = body_of(message, ctx).copied();
     if headed {
         copy_heading(message, ctx) + "\n" + &body
     } else {

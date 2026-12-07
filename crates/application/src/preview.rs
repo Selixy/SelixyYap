@@ -257,6 +257,7 @@ pub(super) fn preview_members(room: &str) -> Vec<ChatMember> {
         .iter()
         .map(|&(name, role)| ChatMember {
             bot: false,
+            verified_app: false,
             id: format!("@{}:preview.local", name.to_lowercase()),
             name: shown_name(name).into(),
             username: None,

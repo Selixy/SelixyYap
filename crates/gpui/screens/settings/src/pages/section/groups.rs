@@ -1,6 +1,6 @@
 use super::Section;
 
-pub(crate) const GROUPS: [(Option<&str>, &[Section]); 4] = [
+pub(crate) const GROUPS: [(Option<&str>, &[Section]); 6] = [
     (
         None,
         &[
@@ -32,10 +32,8 @@ pub(crate) const GROUPS: [(Option<&str>, &[Section]); 4] = [
     ),
     (
         Some("settings.games_apps"),
-        &[
-            Section::ActivityPrivacy,
-            Section::ConnectedApps,
-            Section::Developer,
-        ],
+        &[Section::ActivityPrivacy, Section::ConnectedApps],
     ),
+    (Some("settings.other"), &[Section::Plugins]),
+    (None, &[Section::Developer]),
 ];

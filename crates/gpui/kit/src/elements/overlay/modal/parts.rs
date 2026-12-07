@@ -6,10 +6,13 @@ use gpui::{
 
 use crate::{ButtonSize, Dismiss, Icon, IconButton, color, metrics, theme};
 
-pub(super) fn close_button(dismiss: Dismiss, bar: bool) -> IconButton {
-    IconButton::new("modal-close", Icon::X)
-        .plain()
-        .size(ButtonSize::Md)
+pub(super) fn close_button(dismiss: Dismiss, (bar, boxed): (bool, bool)) -> IconButton {
+    let button = IconButton::new("modal-close", Icon::X);
+    let button = match boxed {
+        true => button.secondary(),
+        false => button.plain().size(ButtonSize::Md),
+    };
+    button
         .when(bar, |button| button.glyph_size(metrics::ICON_MEDIUM))
         .on_click(move |_, window, cx| dismiss(window, cx))
 }

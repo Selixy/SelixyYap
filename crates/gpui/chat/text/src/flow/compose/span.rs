@@ -16,7 +16,7 @@ pub(crate) struct Span {
 
 impl Span {
     pub(crate) fn of(run: &Run, pen: &Pen, range: Range<usize>, grounded: bool) -> Option<Self> {
-        let pill = ground(run, pen.ink, &pen.theme).filter(|_| grounded);
+        let pill = ground(run, pen).filter(|_| grounded);
         let underlined = matches!(Class::of(run), Class::Link | Class::Coloured);
         let underline = run
             .link

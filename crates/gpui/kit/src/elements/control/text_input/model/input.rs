@@ -1,12 +1,15 @@
 use std::{cell::RefCell, ops::Range};
 
-use gpui::{Context, FocusHandle, Pixels, Point, SharedString};
+use gpui::{AnyView, Context, FocusHandle, Pixels, Point, SharedString};
 
-use crate::elements::control::text_input::{
-    edit::{FormatState, bind_keys},
-    model::TextMenu,
-    spelling::Spelling,
-    view::ViewState,
+use crate::{
+    Icon,
+    elements::control::text_input::{
+        edit::{FormatState, bind_keys},
+        model::TextMenu,
+        spelling::Spelling,
+        view::{TextSpan, ViewState},
+    },
 };
 
 pub struct TextInput {
@@ -27,6 +30,11 @@ pub struct TextInput {
     pub(crate) menu_at: Option<Point<Pixels>>,
     pub(crate) format: FormatState,
     pub(crate) masked: bool,
+    pub(crate) leading: Option<Icon>,
+    pub(crate) small: bool,
+    pub(crate) area: Option<f32>,
+    pub(crate) floating: Option<(usize, AnyView)>,
+    pub(crate) spans: Vec<TextSpan>,
 }
 
 impl TextInput {
@@ -50,6 +58,11 @@ impl TextInput {
             menu_at: None,
             format: FormatState::default(),
             masked: false,
+            leading: None,
+            small: false,
+            area: None,
+            floating: None,
+            spans: Vec::new(),
         }
     }
 

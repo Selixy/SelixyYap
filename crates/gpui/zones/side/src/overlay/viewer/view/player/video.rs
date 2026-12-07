@@ -4,12 +4,12 @@ use gpui::{
 };
 use selixyyap_core::{chat::ChatMessage, i18n::tr, links::openable};
 use selixyyap_gpui_kit::{Button, Icon, IconButton, Spinner, metrics};
-use selixyyap_side::{fitted, natural_size};
+use selixyyap_side::{fitted, gallery, natural_size};
 
 use crate::overlay::viewer::{
     media::video_of,
     state::{Shown, Viewer},
-    view::bar::surface,
+    view::chrome::surface,
 };
 
 impl Viewer {
@@ -32,17 +32,21 @@ impl Viewer {
         };
         let viewport = window.viewport_size();
         let room = (f32::from(viewport.width), f32::from(viewport.height));
-        let (width, height) = fitted(natural, room);
+        let (width, height) = fitted(natural, room, gallery(message, true).len() > 1);
         let loading = video.is_some_and(|video| video.loading);
         let playing = video.is_some_and(|video| video.playing);
         let error = video.and_then(|video| video.error.as_deref());
         let middle: Option<AnyElement> = match error {
             Some(error) => {
-                let open = attachment.url.clone().filter(|url| openable(url)).map(|url| {
-                    Button::new("viewer-external", tr("common.open_link"))
-                        .icon(Icon::ExternalLink)
-                        .on_click(move |_, _, cx| cx.open_url(&url))
-                });
+                let open = attachment
+                    .url
+                    .clone()
+                    .filter(|url| openable(url))
+                    .map(|url| {
+                        Button::new("viewer-external", tr("common.open_link"))
+                            .icon(Icon::ExternalLink)
+                            .on_click(move |_, _, cx| cx.open_url(&url))
+                    });
                 let words = surface(cx).child(error.to_owned()).children(open);
                 Some(words.into_any_element())
             }

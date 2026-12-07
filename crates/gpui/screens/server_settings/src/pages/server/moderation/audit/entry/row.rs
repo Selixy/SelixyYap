@@ -6,7 +6,7 @@ use selixyyap_core::{
     application::{Action, AuditInput, AuditKind, AuditLogPage, AuditRow},
     clock,
 };
-use selixyyap_gpui_kit::{Glyph, Icon, metrics};
+use selixyyap_gpui_kit::{Glyph, Icon, border_subtle, color, metrics, theme};
 
 use super::words::words;
 use crate::common::{Ui, avatar, line, rule, stack};
@@ -44,17 +44,22 @@ fn head(ui: Ui<'_>, page: &AuditLogPage, index: usize, now: u64) -> AnyElement {
     let text = stack()
         .flex_1()
         .min_w_0()
-        .gap(px(2.0))
-        .child(words(
-            ui,
-            &entry.title,
-            metrics::TEXT_SIZE,
-            ui.ink(|theme| theme.secondary),
-            now,
-        ))
+        .gap_0()
+        .child(
+            div()
+                .line_height(px(metrics::AUDIT_LINE_HEIGHT))
+                .child(words(
+                    ui,
+                    &entry.title,
+                    metrics::TEXT_SIZE,
+                    ui.ink(|theme| theme.text),
+                    now,
+                )),
+        )
         .child(
             div()
                 .text_size(px(metrics::SMALL_TEXT_SIZE))
+                .line_height(px(metrics::SMALL_LINE_HEIGHT))
                 .text_color(ui.ink(|theme| theme.muted))
                 .child(span(ui, entry, now)),
         );
@@ -103,7 +108,7 @@ fn kind_colour(ui: Ui<'_>, kind: AuditKind) -> gpui::Hsla {
     match kind {
         AuditKind::Create => ui.ink(|theme| theme.live),
         AuditKind::Delete => ui.ink(|theme| theme.danger),
-        AuditKind::Update => ui.ink(|theme| theme.accent),
+        AuditKind::Update => ui.ink(|theme| theme.loud),
     }
 }
 
@@ -150,8 +155,8 @@ pub(crate) fn audit_row(ui: Ui<'_>, page: &AuditLogPage, index: usize) -> AnyEle
         .p(px(metrics::AUDIT_ROW_PADDING))
         .rounded(px(metrics::RADIUS_SM))
         .border(px(metrics::BORDER))
-        .border_color(ui.ink(|theme| theme.outline))
-        .bg(ui.ink(|theme| theme.sunken))
+        .border_color(color(border_subtle(ui.cx)))
+        .bg(color(theme(ui.cx).raised))
         .child(head(ui, page, index, now));
     if page.open == Some(index) {
         card = card.child(rule()).child(lines(ui, &page.rows[index], now));

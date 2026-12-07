@@ -1,4 +1,5 @@
 mod edge;
+mod guild;
 mod item;
 mod start;
 

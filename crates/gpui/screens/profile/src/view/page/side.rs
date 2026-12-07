@@ -11,20 +11,11 @@ use selixyyap_core::{
     i18n::tr,
 };
 use selixyyap_gpui_kit::{Tab, color, metrics, theme};
+use selixyyap_gpui_side::widget_title;
 
 use crate::view::ProfileEditor;
 
 const TILE: f32 = 133.;
-
-fn widget_title(title: &str) -> String {
-    match title {
-        "Favorite Game" => tr("profile.full.favorite_game"),
-        "Games in Rotation" => tr("profile.full.games_in_rotation"),
-        "Want to Play" => tr("profile.full.want_to_play"),
-        other => other,
-    }
-    .to_owned()
-}
 
 #[derive(Clone, Copy, Debug, Default, PartialEq, Eq)]
 pub enum Pane {
@@ -82,7 +73,7 @@ impl ProfileEditor {
                     view.profile
                         .widgets
                         .iter()
-                        .map(|widget| card(widget_title(&widget.title))),
+                        .map(|widget| card(widget_title(&widget.title).to_owned())),
                 )
                 .into_any_element(),
             Pane::Activity => list

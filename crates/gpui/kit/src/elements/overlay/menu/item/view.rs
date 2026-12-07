@@ -1,6 +1,8 @@
+use std::ops::Range;
+
 use gpui::{
-    App, Div, FontWeight, Hsla, InteractiveElement, IntoElement, ParentElement,
-    RenderOnce, SharedString, StatefulInteractiveElement, Styled, Window, div,
+    AnyElement, App, Div, FontWeight, HighlightStyle, Hsla, InteractiveElement, IntoElement,
+    ParentElement, RenderOnce, SharedString, StatefulInteractiveElement, Styled, Window, div,
     prelude::FluentBuilder, px,
 };
 
@@ -13,7 +15,7 @@ use super::{
     MenuItem,
     marks::{GROUP, Tone, trailing},
 };
-use crate::{Glyph, RichText, color, danger_text_color, danger_wash_color, metrics, theme};
+use crate::{Glyph, RoundText, color, danger_text_color, danger_wash_color, metrics, theme};
 
 struct Shape {
     line: f32,
@@ -33,7 +35,27 @@ const OVERLAY: Shape = Shape {
     icon: metrics::ICON_SMALL,
 };
 
-fn texts(label: SharedString, sublabel: Option<SharedString>, muted: Hsla) -> Div {
+fn label_text(label: SharedString, strong: Vec<Range<usize>>, truncate: bool) -> AnyElement {
+    if !truncate {
+        let bold = HighlightStyle {
+            font_weight: Some(FontWeight::SEMIBOLD),
+            ..HighlightStyle::default()
+        };
+        RoundText::new(label)
+            .strong(strong, bold)
+            .into_any_element()
+    } else {
+        label.into_any_element()
+    }
+}
+
+fn texts(
+    label: SharedString,
+    strong: Vec<Range<usize>>,
+    sublabel: Option<SharedString>,
+    muted: Hsla,
+    truncate: bool,
+) -> Div {
     let under = sublabel.map(|sublabel| {
         div()
             .mt(px(metrics::MENU_SUBLABEL_GAP))
@@ -45,9 +67,15 @@ fn texts(label: SharedString, sublabel: Option<SharedString>, muted: Hsla) -> Di
     div()
         .flex()
         .flex_col()
-        .flex_1()
+        .flex_grow()
         .min_w_0()
-        .child(div().truncate().child(RichText::new(label)))
+        .child(
+            div()
+                .whitespace_nowrap()
+                .overflow_hidden()
+                .when(truncate, |line| line.text_ellipsis())
+                .child(label_text(label, strong, truncate)),
+        )
         .children(under)
 }
 
@@ -58,17 +86,19 @@ impl RenderOnce for MenuItem {
         let shape = if self.overlay { &OVERLAY } else { &MENU };
         let (ink, lit) = if self.danger {
             (danger_text_color(cx), danger_wash_color(cx))
-        } else if self.overlay {
+        } else {
             let wash: Colour = Rgba {
                 a: ACTIVE_WASH,
                 ..WASH
             }
             .into();
-            (color(theme.secondary), color(wash))
-        } else {
-            (color(theme.text), color(theme.hover))
+            if self.overlay {
+                (color(theme.secondary), color(wash))
+            } else {
+                (color(theme.text), color(theme.hover))
+            }
         };
-        let lit_ink = if self.overlay { color(theme.text) } else { ink };
+        let lit_ink = if self.danger { ink } else { color(theme.text) };
         let icon_ink = if self.danger {
             ink
         } else {
@@ -82,7 +112,11 @@ impl RenderOnce for MenuItem {
             } else {
                 color(theme.on_accent)
             },
-            check_lit: if self.danger { ink } else { color(theme.accent) },
+            check_lit: if self.danger {
+                ink
+            } else {
+                color(theme.accent)
+            },
         };
         let marks = trailing(&self, &tone, shape.icon, cx);
         let own = self.icon.map(|own| {
@@ -115,7 +149,13 @@ impl RenderOnce for MenuItem {
             })
             .children(own)
             .children(leading)
-            .child(texts(self.label, self.sublabel, muted))
+            .child(texts(
+                self.label,
+                self.strong,
+                self.sublabel,
+                muted,
+                self.truncate,
+            ))
             .children(self.shortcut.map(|shortcut| {
                 div()
                     .flex_none()

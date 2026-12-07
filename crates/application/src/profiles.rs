@@ -268,7 +268,29 @@ impl Application {
             }
             view.kept = false;
         }
-        self.ask_open_tabs()
+        let mut effects = self.ask_panel_board();
+        effects.extend(self.ask_open_tabs());
+        effects
+    }
+
+    fn ask_panel_board(&mut self) -> Vec<Effect> {
+        let preview = self.state.preview;
+        let Some(view) = self
+            .state
+            .panel_profile
+            .as_mut()
+            .filter(|view| !preview && !view.loading && !view.profile.board_asked)
+            .filter(|view| !view.profile.id.starts_with('@'))
+            .filter(|view| names_games(&view.profile.widgets))
+            .map(Arc::make_mut)
+        else {
+            return vec![];
+        };
+        view.profile.board_asked = true;
+        vec![Effect::Backend(Command::Discord(DiscordCommand::ProfileBoard {
+            user: view.profile.id.clone(),
+            widgets: view.profile.widgets.clone(),
+        }))]
     }
 
     pub(super) fn show_kept_profile(&mut self, user: String, profile: Profile) -> Vec<Effect> {
@@ -337,7 +359,6 @@ impl Application {
             .state
             .profile
             .as_mut()
-            .filter(|view| view.large || view.account)
             .map(Arc::make_mut)
         else {
             return vec![];
@@ -355,7 +376,7 @@ impl Application {
                 },
             )));
         }
-        let board_shown = view.board_open || view.account;
+        let board_shown = view.board_open || view.account || !view.large;
         if board_shown && !profile.board_asked && names_games(&profile.widgets) {
             profile.board_asked = true;
             effects.push(Effect::Backend(Command::Discord(
@@ -365,7 +386,16 @@ impl Application {
                 },
             )));
         }
-        if view.wishlist_open && matches!(profile.wishlist, Wishlist::Unasked | Wishlist::Failed) {
+        let public = profile
+            .wishlist_place
+            .as_ref()
+            .is_some_and(|place| !place.private);
+        let wanted = match profile.wishlist {
+            Wishlist::Unasked => view.wishlist_open || view.large && public,
+            Wishlist::Failed => view.wishlist_open,
+            _ => false,
+        };
+        if wanted {
             match &profile.wishlist_place {
                 Some(place) => {
                     let id = place.id.clone();
@@ -415,15 +445,13 @@ impl Application {
             .as_mut()
             .and_then(|editor| editor.profile.as_mut())
             .map(|profile| &mut profile.fallback);
-        let view = self
-            .state
-            .profile
-            .as_mut()
+        let views = [&mut self.state.profile, &mut self.state.panel_profile]
+            .into_iter()
+            .filter_map(Option::as_mut)
             .filter(|view| view.profile.id == user && view.profile.board_asked)
             .map(|view| &mut Arc::make_mut(view).profile);
-        for profile in [view, editor]
-            .into_iter()
-            .flatten()
+        for profile in views
+            .chain(editor)
             .filter(|profile| profile.id == user && profile.board_asked)
         {
             profile.widgets.clone_from(&widgets);
@@ -445,7 +473,7 @@ impl Application {
     pub(super) fn show_profile_frame(
         &mut self,
         user: &str,
-        frame: &Arc<[selixyyap_model::chat::ProfileFrameLayer]>,
+        frame: &Arc<selixyyap_model::chat::ProfileFrame>,
     ) {
         for view in [&mut self.state.profile, &mut self.state.panel_profile]
             .into_iter()
@@ -453,7 +481,18 @@ impl Application {
             .filter(|view| view.profile.id == user && !view.loading)
             .map(Arc::make_mut)
         {
-            view.profile.frame = frame.clone();
+            view.profile.frame = Some(frame.clone());
+        }
+    }
+
+    pub(super) fn show_profile_theme(&mut self, user: &str, theme: [u32; 2]) {
+        for view in [&mut self.state.profile, &mut self.state.panel_profile]
+            .into_iter()
+            .filter_map(Option::as_mut)
+            .filter(|view| view.profile.id == user && view.profile.theme.is_none())
+            .map(Arc::make_mut)
+        {
+            view.profile.theme = Some(theme);
         }
     }
 

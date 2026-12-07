@@ -4,7 +4,7 @@ use gpui::{Bounds, IntoElement, Pixels, Styled, Window, canvas, fill, point, px,
 
 use super::Placed;
 use crate::{flow::highlight, inline::Pill};
-use selixyyap_gpui_kit::selection_color;
+use selixyyap_gpui_kit::{found_color, metrics, selection_color};
 
 pub(crate) fn pill_over(area: Bounds<Pixels>, pill: Pill, window: &mut Window) {
     let bounds = Bounds {
@@ -17,7 +17,11 @@ pub(crate) fn pill_over(area: Bounds<Pixels>, pill: Pill, window: &mut Window) {
             area.size.height + px(2.0 * pill.pad_y),
         ),
     };
-    window.paint_quad(fill(bounds, pill.color).corner_radii(px(pill.radius)));
+    let mut quad = fill(bounds, pill.color).corner_radii(px(pill.radius));
+    if let Some(edge) = pill.edge {
+        quad = quad.border_widths(px(metrics::BORDER)).border_color(edge);
+    }
+    window.paint_quad(quad);
 }
 
 pub(crate) fn under(placed: Rc<Placed>) -> impl IntoElement {
@@ -30,6 +34,11 @@ pub(crate) fn under(placed: Rc<Placed>) -> impl IntoElement {
                 };
                 for slot in placed.slots(span.range.clone()) {
                     pill_over(slot.content(), pill, window);
+                }
+            }
+            for range in &placed.found {
+                for slot in placed.slots(range.clone()) {
+                    window.paint_quad(fill(slot.row, found_color()));
                 }
             }
             highlight(&placed, selection_color(cx), window);

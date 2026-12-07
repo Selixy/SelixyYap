@@ -1,7 +1,7 @@
 use gpui::{ElementId, Hsla, IntoElement, SharedString};
 use selixyyap_chat_core::ChatContext;
 use selixyyap_core::network::Network;
-use selixyyap_gpui_kit::metrics;
+use selixyyap_gpui_kit::{Motion, metrics};
 
 use super::Status;
 
@@ -18,6 +18,7 @@ pub struct Avatar {
     pub(crate) logo: Option<Network>,
     pub(crate) ground: Option<Hsla>,
     pub(crate) moving: bool,
+    pub(crate) motion: Motion,
 }
 
 impl Avatar {
@@ -34,6 +35,7 @@ impl Avatar {
             logo: None,
             ground: None,
             moving: false,
+            motion: Motion::Listed,
         }
     }
 

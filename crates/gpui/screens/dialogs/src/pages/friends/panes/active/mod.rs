@@ -1,12 +1,12 @@
 // La colonne « En ligne » : une carte par ami connecté qui a une activité en cours.
 
 use gpui::{Div, FontWeight, IntoElement, ParentElement, Styled, div, px, relative};
-use selixyyap_chat::Surface;
+use selixyyap_chat::{Surface, people::current_activity};
 use selixyyap_core::i18n::tr;
 use selixyyap_gpui_kit::{Scroller, border_subtle, card_rest, color, metrics, strong_text, theme};
 use selixyyap_gpui_session::Session;
 
-use crate::pages::friends::{Friends, lists::current};
+use crate::pages::friends::Friends;
 
 mod card;
 mod time;
@@ -61,7 +61,7 @@ pub(in crate::pages::friends) fn active_now(
         .friends
         .iter()
         .filter_map(|friend| {
-            let activity = current(friend)?;
+            let activity = current_activity(friend)?;
             Some(card::card((friend, activity), (state, &chat), cx))
         })
         .collect();

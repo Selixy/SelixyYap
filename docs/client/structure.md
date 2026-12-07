@@ -10,7 +10,7 @@ Each area is a view that receives the `Entity<Session>`
 | `app/` | `selixyyap-gpui` | The window's library, which `selixyyap` runs (and `selixyyap-gpui`, a thin binary on it): arguments, data folder, the window, sign-in and the zones |
 | `kit/` | `selixyyap-gpui-kit` | The theme, the grounds, the layout and generic elements (`Button`, `Modal`, `Menu`…) |
 | `chat/` | `selixyyap-chat` and its `core`, `text`, `people` | Rendering messages, pictures, texts, avatars, names, badges and plates |
-| `zones/` | `selixyyap-gpui-session`, `-signin`, `-nav`, `-conversation`, `-side` | The session, sign-in, the rail, sidebar and account panel, the conversation, the member list, search, pins, profile cards, threads and the viewer |
+| `zones/` | `selixyyap-gpui-session`, `-signin`, `-nav`, `-conversation`, `-side`, `-words` | The session, sign-in, the rail, sidebar and account panel, the conversation, the member list, search, pins, profile cards, threads and the viewer, the word bubble |
 | `screens/` | `selixyyap-gpui-call`, `-dialogs`, `-profile`, `-settings`, `-server-settings`, `-screens-common` | The screens that take the window's place or open over it |
 
 What the window reads from the core without drawing it is in

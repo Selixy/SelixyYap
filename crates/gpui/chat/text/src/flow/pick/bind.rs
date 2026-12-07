@@ -39,3 +39,23 @@ pub(crate) fn highlight(placed: &Placed, ink: Hsla, window: &mut Window) {
         window.paint_quad(fill(row, ink));
     }
 }
+
+pub(crate) fn found_ranges(text: &str, words: &str) -> Vec<Range<usize>> {
+    let bytes = text.as_bytes();
+    let mut found = Vec::new();
+    for word in words.split_whitespace().map(str::as_bytes) {
+        let mut at = 0;
+        while at + word.len() <= bytes.len() {
+            let hit = text.is_char_boundary(at)
+                && text.is_char_boundary(at + word.len())
+                && bytes[at..at + word.len()].eq_ignore_ascii_case(word);
+            if hit {
+                found.push(at..at + word.len());
+                at += word.len();
+            } else {
+                at += 1;
+            }
+        }
+    }
+    found
+}

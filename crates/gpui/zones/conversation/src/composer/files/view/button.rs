@@ -17,7 +17,7 @@ pub(in crate::composer) fn attach(
         composer.more = !open;
         cx.notify();
     });
-    let button = IconButton::new("composer-attach", Icon::Plus)
+    let button = IconButton::new("composer-attach", Icon::ComposerPlus)
         .size(ButtonSize::Sm)
         .plain()
         .selected(open)

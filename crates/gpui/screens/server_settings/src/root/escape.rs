@@ -11,7 +11,12 @@ impl ServerSettings {
     }
 
     pub(crate) fn escape(&mut self, cx: &mut Context<'_, Self>) {
-        if self.local.menu.take().is_some() || self.local.scale.take().is_some() {
+        if self.local.menu.take().is_some()
+            || self.local.scale.take().is_some()
+            || self.local.checkout.take().is_some()
+            || self.local.perks.take().is_some()
+            || std::mem::take(&mut self.local.learn)
+        {
             cx.notify();
             return;
         }

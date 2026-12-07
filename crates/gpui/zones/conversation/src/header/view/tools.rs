@@ -1,9 +1,14 @@
-use gpui::{AnyElement, App, Context, Corners, IntoElement, ParentElement, Styled, Window, div, px};
+use gpui::{
+    AnyElement, App, Context, Corners, IntoElement, ParentElement, Styled, Window, div, point, px,
+};
 use selixyyap_chat::ChatEvent;
 use selixyyap_core::{application::Action, i18n::tr};
 use selixyyap_gpui_kit::{ButtonSize, Glyph, Icon, IconButton, color, input_ground, metrics, theme};
 
-use super::filters::filters;
+use super::{
+    corner::{cornered, popout_shift},
+    filters::filters,
+};
 use crate::{
     conversation::common::sends,
     header::{Facts, Header},
@@ -11,7 +16,7 @@ use crate::{
 
 const SEARCH_WIDTH: f32 = 244.0;
 
-fn bell(header: &Header, room: &str, cx: &App) -> IconButton {
+fn bell(header: &Header, room: &str, cx: &App) -> AnyElement {
     let muted = header
         .session
         .read(cx)
@@ -24,20 +29,23 @@ fn bell(header: &Header, room: &str, cx: &App) -> IconButton {
         tr("common.notification_settings")
     };
     let (context, room) = (header.context.clone(), room.to_owned());
-    IconButton::new(
+    let corner = header.bell.clone();
+    let drop = px((metrics::HEADER_HEIGHT - metrics::BUTTON_SM) / 2.0);
+    let button = IconButton::new(
         "header-bell",
         if muted { Icon::BellOff } else { Icon::Bell },
     )
         .size(ButtonSize::Sm)
         .plain()
         .tooltip(tip)
-        .on_click(move |click, window, cx| {
+        .on_click(move |_, window, cx| {
             let event = ChatEvent::BellMenu {
                 room: room.clone(),
-                position: click.position(),
+                position: corner.get(),
             };
             context.emit(&event, window, cx);
-        })
+        });
+    cornered(button, header.bell.clone(), point(px(0.0), drop))
 }
 
 fn pins(header: &Header, open: bool) -> IconButton {
@@ -118,6 +126,7 @@ fn search(
         .items_center()
         .w(px(SEARCH_WIDTH))
         .h(px(metrics::BUTTON_SM))
+        .ml(px(metrics::SPACE_XXS))
         .px(px(metrics::SPACE_XS))
         .gap(px(metrics::SPACE_XXS))
         .rounded(px(metrics::RADIUS_SM))
@@ -143,13 +152,15 @@ pub(super) fn tools(
 ) -> Vec<AnyElement> {
     let mut tools = Vec::new();
     if let Some(open) = facts.threads {
-        tools.push(threads(header, open).into_any_element());
+        let corner = header.anchors.threads.clone();
+        tools.push(cornered(threads(header, open), corner, popout_shift()));
     }
     if facts.bell {
-        tools.push(bell(header, &facts.room, cx).into_any_element());
+        tools.push(bell(header, &facts.room, cx));
     }
     if let Some(open) = facts.pins {
-        tools.push(pins(header, open).into_any_element());
+        let corner = header.anchors.pins.clone();
+        tools.push(cornered(pins(header, open), corner, popout_shift()));
     }
     if let Some(open) = facts.profile {
         tools.push(profile(header, open).into_any_element());

@@ -52,13 +52,10 @@ What an entry was done to, as Discord's client names it.
 
 A channel an entry's options name.
 
-## `Render::title`
+## `Render::names`
 
-Discord's sentence for an entry.
-
-## `Render::moved`
-
-Discord's sentence for moving or disconnecting members from voice.
+The names an entry's title sets in bold, resolved for `audit_title::title`
+(which writes the sentence, see `audit_title/README.md`).
 
 ## `Render::lines`
 

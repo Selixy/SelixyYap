@@ -21,7 +21,7 @@ Les commentaires de documentation du code, repris tels quels (en anglais).
 - `ephemeral.rs` : [`ephemeral.md`](ephemeral.md).
 - `forum.rs` : [`forum.md`](forum.md).
 - `gifs.rs` : [`gifs.md`](gifs.md).
-- `gift.rs` : [`gift.md`](gift.md).
+- `gift/` : [`gift/README.md`](gift/README.md).
 - `group_servers.rs` : [`group_servers.md`](group_servers.md).
 - `header.rs` : [`header.md`](header.md).
 - `interactions.rs` : [`interactions.md`](interactions.md), [`interactions-2.md`](interactions-2.md).
@@ -49,6 +49,7 @@ Les commentaires de documentation du code, repris tels quels (en anglais).
 - `rooms.rs` : [`rooms.md`](rooms.md), [`rooms-2.md`](rooms-2.md).
 - `scheduled_event.rs` : [`scheduled_event.md`](scheduled_event.md).
 - `server.rs` : [`server.md`](server.md).
+- `server_moves.rs` : [`server_moves.md`](server_moves.md).
 - `server_order.rs` : [`server_order.md`](server_order.md).
 - `session.rs` : [`session.md`](session.md).
 - `slash.rs` : [`slash.md`](slash.md), [`slash-2.md`](slash-2.md).

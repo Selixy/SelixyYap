@@ -1,6 +1,5 @@
 use gpui::{
-    AnyElement, App, ElementId, IntoElement, ParentElement, RenderOnce, Styled, Window, canvas,
-    div,
+    AnyElement, App, ElementId, IntoElement, ParentElement, RenderOnce, Styled, Window, canvas, div,
 };
 
 use super::{
@@ -49,11 +48,22 @@ impl RenderOnce for ScrollbarOverlay {
         let colours = theme(cx);
         let ink = Ink {
             thumb: color(match self.kind {
-                Scrollbar::Auto | Scrollbar::AutoThemed => colours.scrollbar_auto,
+                Scrollbar::Auto | Scrollbar::AutoThemed | Scrollbar::AutoFade => {
+                    colours.scrollbar_auto
+                }
                 _ => colours.scrollbar_thin,
             }),
-            track: (self.kind == Scrollbar::AutoThemed && backdrop_gradient(cx).is_some())
-                .then(|| color(Rgba { a: MUTED_WASH, ..WASH }.into())),
+            track: (self.kind == Scrollbar::AutoThemed && backdrop_gradient(cx).is_some()).then(
+                || {
+                    color(
+                        Rgba {
+                            a: MUTED_WASH,
+                            ..WASH
+                        }
+                        .into(),
+                    )
+                },
+            ),
         };
         let (kind, source) = (self.kind, self.source);
         let bar = canvas(

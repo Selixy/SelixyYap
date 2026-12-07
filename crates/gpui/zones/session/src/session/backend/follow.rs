@@ -20,6 +20,7 @@ impl Session {
         self.keep();
         self.tell_system(cx);
         self.places.take();
+        self.starred.take();
         cx.notify();
     }
 

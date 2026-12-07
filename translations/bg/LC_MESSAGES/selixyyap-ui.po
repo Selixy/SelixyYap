@@ -3,11 +3,464 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language: bg\n"
 
+msgid "Add Reactions"
+msgstr "Добави реакции"
+
+msgid "Administrator"
+msgstr "Администратор"
+
+msgid "Advanced Permissions"
+msgstr "Разширени разрешения"
+
+msgid "Allow members to change this server's name, switch regions, view all invites, add apps to this server and create and update AutoMod rules."
+msgstr "Позволи на членовете да променят името на сървъра, да сменят региони, да преглеждат всички покани, да добавят приложения към този сървър и да създават и актуализират правила за AutoMod."
+
+msgid "Allow members to create invite-only threads in this channel."
+msgstr "Позволява на членовете да създават теми само с покана в този канал."
+
+msgid "Allow members to create invite-only threads."
+msgstr "Позволява на членовете да създават теми само с покана."
+
+msgid "Allow members to create threads that everyone in a channel can view."
+msgstr "Разрешава на членовете да създават теми, които всеки в канала може да вижда."
+
+msgid "Allow members to create threads that everyone in this channel can view."
+msgstr "Позволява на членовете да създават теми, които всеки в този канал може да види."
+
+msgid "Allow members to send messages in text channels and create posts in forum channels."
+msgstr "Разрешаване на членовете да изпращат съобщения в текстови канали и да създават публикации във канали на форуми."
+
+msgid "Allow members to send messages in threads and in posts on forum channels."
+msgstr "Позволява на членовете да изпращат съобщения в теми и в публикации в канали на форумите."
+
+msgid "Allow members to send messages in threads under this channel."
+msgstr "Позволява на членовете да изпращат съобщения в теми под този канал."
+
+msgid "Allows apps that members have added to their account to post messages in this channel. When disabled, the messages will be private."
+msgstr "Позволява на приложенията, които членовете са добавили към своите акаунти, да публикуват съобщения в този канал. Когато е деактивирано, съобщенията ще бъдат лични."
+
+msgid "Allows apps that members have added to their account to post messages. When disabled, the messages will be private."
+msgstr "Позволява на приложенията, които членовете са добавили към своите акаунти, да публикуват съобщения. Когато е деактивирано, съобщенията ще бъдат лични."
+
+msgid "Allows links that members share to show embedded content in text channels."
+msgstr "Разрешава връзки, които членовете споделят, за да показват вградено съдържание в текстови канали."
+
+msgid "Allows links that members share to show embedded content in this channel."
+msgstr "Разрешава връзки, които членовете споделят, за да показват вградено съдържание в този канал."
+
+msgid "Allows members to add custom emoji, stickers, and sounds in this server."
+msgstr "Разрешава на членовете да добавят персонализирани емоджита, стикери и звуци в този сървър."
+
+msgid "Allows members to add new emoji reactions to a message in this channel. If this permission is disabled, members can still react using any existing reactions on a message."
+msgstr "Разрешава на членовете да добавят нови емотикони за реакция към съобщение в този канал. Ако разрешението е деактивирано, членовете могат да реагират в съобщение, като използват съществуващите реакции."
+
+msgid "Allows members to add new emoji reactions to a message. If this permission is disabled, members can still react using any existing reactions on a message."
+msgstr "Разрешава на членовете да добавят нови емотикони за реакция към съобщение. Ако разрешението е деактивирано, членовете могат да реагират в съобщение, като използват съществуващите реакции."
+
+msgid "Allows members to change the nicknames of other members."
+msgstr "Разрешава на членовете да променят псевдонимите на други членове."
+
+msgid "Allows members to change their own nickname, a custom name for just this server."
+msgstr "Разрешава на членовете да променят псевдонима си – персонализирано име само за този сървър."
+
+msgid "Allows members to change this channel’s name, description, and text settings. They can also delete the channel."
+msgstr "Разрешава на членовете да променят името, описанието и текстовите настройки за канала. Те могат също така да изтрият канала."
+
+msgid "Allows members to change this channel’s permissions."
+msgstr "Разрешава на членовете да променят разрешенията за канала."
+
+msgid "Allows members to create and edit voice channel status."
+msgstr "Разрешава на членове да създават и редактират статус за гласов канал."
+
+msgid "Allows members to create new roles and edit or delete roles lower than their highest role. Also allows members to change permissions of individual channels that they have access to."
+msgstr "Разрешава на членовете да създават нови роли и да редактират или изтриват роли, които са по-нисши от тяхната най-висша роля. Също така разрешава на членовете да променят разрешенията за отделните канали, до които имат достъп."
+
+msgid "Allows members to create polls in this channel."
+msgstr "Разрешава на членовете да създават анкети в този канал."
+
+msgid "Allows members to create, edit, or delete channels."
+msgstr "Разрешава на членовете да създават, редактират или изтриват канали."
+
+msgid "Allows members to create, edit, or delete webhooks in this channel, which can post messages from other apps or sites."
+msgstr "Разрешава на членовете да създават, редактират или изтриват webhook в този канал, който може да публикува съобщения от други приложения или сайтове."
+
+msgid "Allows members to create, edit, or delete webhooks, which can post messages from other apps or sites into this server."
+msgstr "Разрешава на членовете да създават, редактират или изтриват webhook, който може да публикува съобщения от други приложения или сайтове."
+
+msgid "Allows members to deafen other members in voice channels, which means they won’t be able to speak or hear others."
+msgstr "Разрешава на членовете да заглушат други членове в гласови канали, което означава, че няма да могат да говорят или чуват другите."
+
+msgid "Allows members to delete or remove embeds from messages by other members in this channel."
+msgstr "Позволява на членовете да изтриват или премахват вградени елементи (embeds) от съобщенията на други членове в този канал."
+
+msgid "Allows members to delete or remove embeds from messages by other members."
+msgstr "Позволява на членовете да изтриват или премахват вградени елементи (embeds) от съобщенията на други членове."
+
+msgid "Allows members to disconnect or move other members between voice channels that the member with this permission has access to."
+msgstr "Разрешаване на членове да прекъснат връзката или да преместват други членове от един гласов канал в друг, ако съответният член, който извършва преместването, има достъп до въпросните канали."
+
+msgid "Allows members to edit and cancel events."
+msgstr "Разрешава на членовете да редактират и отменят събития."
+
+msgid "Allows members to edit or remove custom emoji, stickers, and sounds in this server."
+msgstr "Разрешава на членовете да редактират или премахват персонализирани емоджита, стикери и звуци в този сървър."
+
+msgid "Allows members to invite new people to this server via a direct invite link to this channel."
+msgstr "Разрешава на членовете да канят други хора в този сървър чрез директна връзка за покана към този канал."
+
+msgid "Allows members to invite new people to this server."
+msgstr "Разрешава на членовете да канят други хора в този сървър."
+
+msgid "Allows members to join voice channels and hear others."
+msgstr "Разрешава на членовете да се присъединят към гласови канали и да слушат другите."
+
+msgid "Allows members to mute other members in voice channels for everyone."
+msgstr "Разрешава на членовете да изключват микрофона на други членове в гласови канали за всички."
+
+msgid "Allows members to permanently ban and delete the message history of other members from this server."
+msgstr "Позволява на членовете за постоянно да баннат и изтрият хронологията на съобщенията на други членове от този сървър."
+
+msgid "Allows members to pin or unpin any message in this channel."
+msgstr "Разрешаване на всички членове да закачат или откачат всяко съобщение в канала."
+
+msgid "Allows members to pin or unpin any message."
+msgstr "Разрешава на всички членове да закачат или откачат всяко съобщение."
+
+msgid "Allows members to read previous messages sent in channels. If this permission is disabled, members only see messages sent when they are online. This does not fully apply to threads and forum posts."
+msgstr "Разрешава на членовете да четат предходни съобщения, изпратени в канали. Ако разрешението е деактивирано, членовете ще виждат само съобщения, изпратени, когато те са били онлайн. Това не важи изцяло за теми и публикации във форуми."
+
+msgid "Allows members to read previous messages sent in this channel. If this permission is disabled, members only see messages sent when they are online."
+msgstr "Разрешава на членовете да четат предходни съобщения, изпратени в този канал. Ако разрешението е деактивирано, членовете ще виждат само съобщения, изпратени, когато те са били онлайн."
+
+msgid "Allows members to rename, delete, close, and turn on slow mode for threads and posts. They can also view private threads."
+msgstr "Разрешава на членове да преименуват, изтриват, затварят и да включват бавен режим за теми и публикации. Могат да виждат също и частни теми."
+
+msgid "Allows members to rename, delete, close, and turn on slow mode for threads in this channel. They can also view private threads."
+msgstr "Разрешаване на членове да преименуват, изтриват, затварят и да включват бавен режим за теми в този канал. Могат да виждат също и частни теми."
+
+msgid "Allows members to send messages in this channel without being affected by slowmode."
+msgstr "Позволява на членовете да изпращат съобщения в този канал, без да бъдат засегнати от бавния режим."
+
+msgid "Allows members to send messages in this channel."
+msgstr "Разрешава на членовете да изпращат съобщения в този канал."
+
+msgid "Allows members to send messages without being affected by slowmode."
+msgstr "Позволява на членовете да изпращат съобщения, без да бъдат засегнати от бавния режим."
+
+msgid "Allows members to send sounds from server soundboard."
+msgstr "Разрешава на членовете ти да изпращат звуци от звуковото табло на сървъра."
+
+msgid "Allows members to send text-to-speech messages by starting a message with /tts. These messages can be heard by anyone focused on the channel."
+msgstr "Разрешава на членовете да изпращат Text-to-Speech (текст с изговаряне) съобщения, като започват съобщение с /tts. Тези съобщения могат да бъдат чути от всеки, който в този момент е в конкретния канал."
+
+msgid "Allows members to send text-to-speech messages in this channel by starting a message with /tts. These messages can be heard by anyone focused on this channel."
+msgstr "Разрешава на членовете да изпращат Text-to-Speech (текст с изговаряне) съобщения в този канал, като започват съобщение с /tts. Тези съобщения могат да бъдат чути от всеки, който е в конкретния канал."
+
+msgid "Allows members to send voice messages in this channel. Requires the \"Attach Files\" permission as well."
+msgstr "Разрешава на членовете да изпращат гласови съобщения в този канал. Нужно е и разрешение за прикачване на файлове."
+
+msgid "Allows members to send voice messages."
+msgstr "Разрешава на членовете да изпращат гласови съобщения."
+
+msgid "Allows members to share their video, screen share, or stream a game in this server."
+msgstr "Разрешава на членовете да споделят видео и екрана си или да стриймват игра в този сървър."
+
+msgid "Allows members to speak in voice channels by simply talking. If this permission is disabled, members are required to use Push-to-talk. Good for controlling background noise or noisy members."
+msgstr "Разрешава на членовете да говорят в гласови канали, като просто говорят. Ако разрешението бъде деактивирано, членовете трябва да използват опцията Push-to-Talk. Полезно при контролиране на фоновия шум или на шумни членове."
+
+msgid "Allows members to talk in voice channels. If this permission is disabled, members are default muted until somebody with the “Mute Members” permission un-mutes them."
+msgstr "Разрешава на членовете да говорят в гласови канали. Ако разрешението е деактивирано, членовете по подразбиране са с изключен микрофон, докато някой с разрешението „Заглушаване на членове“ не включи микрофона им отново."
+
+msgid "Allows members to upload files or media in text channels."
+msgstr "Разрешава на членовете да качват файлове или мултимедия в текстови канали."
+
+msgid "Allows members to upload files or media in this channel."
+msgstr "Разрешава на членовете да качват файлове или мултимедия в този канал."
+
+msgid "Allows members to use @everyone (everyone in the server) or @here (only online members in that channel). They can also @mention all roles, even if the role’s “Allow anyone to mention this role” permission is disabled."
+msgstr "Разрешава на членовете да използват @everyone (всеки на този сървър) или @here (само онлайн членове в този канал). Те могат и да правят @mention на всички роли дори и ако разрешението „Позволи на всеки да споменава тази роля“ е деактивирано."
+
+msgid "Allows members to use @everyone or @here (only online members) in this channel. They can also @mention all roles in this channel, even if the role’s “Allow anyone to mention this role” permission is disabled."
+msgstr "Разрешава на членовете да използват @everyone или @here (само онлайн членове) в този канал. Те могат и да извършват @mention на всички роли в този канал дори и ако разрешението „Позволи на всеки да споменава тази роля“ е деактивирано."
+
+msgid "Allows members to use Activities in this channel."
+msgstr "Разрешава на членовете да използват „Дейности“ в този канал."
+
+msgid "Allows members to use commands from applications in this channel, including slash commands and context menu commands."
+msgstr "Позволява на членовете да използват команди от приложения в този канал, включително и команди с наклонена черта и команди в контекстово меню."
+
+msgid "Allows members to use commands from applications, including slash commands and context menu commands."
+msgstr "Позволява на членовете да използват команди от приложения, включително и команди с наклонена черта и команди в контекстово меню."
+
+msgid "Allows members to use emoji from other servers in this channel, if they’re a Discord Nitro member."
+msgstr "Разрешава на членовете да използват емотикони от други сървъри в този канал, ако са членове на Discord Nitro."
+
+msgid "Allows members to use emoji from other servers, if they’re a Discord Nitro member."
+msgstr "Разрешава на членовете да използват емотикони от други сървъри, ако са членове на Discord Nitro."
+
+msgid "Allows members to use sounds from other servers, if they're a Discord Nitro member."
+msgstr "Разрешаване на членовете да използват звуци и от други сървъри, ако членуват в Discord Nitro."
+
+msgid "Allows members to use stickers from other servers in this channel, if they’re a Discord Nitro member."
+msgstr "Разрешава на членовете да използват стикери от други сървъри в този канал, ако са членове на Discord Nitro."
+
+msgid "Allows members to use stickers from other servers, if they’re a Discord Nitro member."
+msgstr "Разрешава на членовете да използват стикери от други сървъри, ако са членове на Discord Nitro."
+
+msgid "Allows members to view a record of who made which changes in this server."
+msgstr "Разрешава на членовете да преглеждат записите за това кой е извършил промени в този сървър."
+
+msgid "Allows members to view channels by default (excluding private channels)."
+msgstr "Разрешава на членовете да преглеждат канали по подразбиране (с изключение на частните канали)."
+
+msgid "Allows members to view this channel by default."
+msgstr "Разрешава на членовете да преглеждат този канал по подразбиране."
+
+msgid "Allows members to view this channel by default. Disabling this for @everyone will make this channel private."
+msgstr "Разрешава на членовете да преглеждат този канал по подразбиране. Деактивирането на това за @everyone ще направи този канал частен."
+
+msgid "Apps Permissions"
+msgstr "Разрешения за приложения"
+
+msgid "Ban Members"
+msgstr "Бан на членове"
+
+msgid "Bypass Slowmode"
+msgstr "Заобикаляне на бавния режим"
+
+msgid "Change Nickname"
+msgstr "Промяна на псевдоним"
+
+msgid "Connect"
+msgstr "Свързване"
+
+msgid "Create Expressions"
+msgstr "Създаване на изражения"
+
+msgid "Create Polls"
+msgstr "Създаване на анкети"
+
+msgid "Create Private Threads"
+msgstr "Създаване на частни теми"
+
+msgid "Create Public Threads"
+msgstr "Създаване на публични теми"
+
+msgid "Deafen Members"
+msgstr "Заглуши членовете"
+
+msgid "Embed Links"
+msgstr "Вграждане на връзки"
+
+msgid "Events Permissions"
+msgstr "Разрешения за събития"
+
+msgid "General Channel Permissions"
+msgstr "Общи разрешения за канала"
+
+msgid "General Server Permissions"
+msgstr "Общи разрешения за сървъра"
+
+msgid "Joined Discord (Newest first)"
+msgstr "Присъединяване към Discord (първо най-новите)"
+
+msgid "Joined Discord (Oldest first)"
+msgstr "Присъединяване към Discord (първо най-старите)"
+
+msgid "Kick will remove other members from this server. Kicked members will be able to rejoin if they have another invite. If the server enables Member Requirements, this permission enables the ability to approve or reject members who request to join."
+msgstr "Опцията за изритване ще премахне членове от този сървър. Изританите членове ще могат да се присъединят отново, ако получат друга покана. Ако сървърът е с активирани изисквания за членовете, това разрешение дава възможност за одобряване или отхвърляне на членове, които са изпратили заявка за присъединяване."
+
+msgid "Kick, Approve, and Reject Members"
+msgstr "Изритвай, одобрявай и отхвърляй членове"
+
+msgid "Manage Channel"
+msgstr "Управление на канал"
+
+msgid "Manage Channels"
+msgstr "Управление на канали"
+
+msgid "Manage Events"
+msgstr "Управление на събития"
+
+msgid "Manage Expressions"
+msgstr "Управление на изразите"
+
+msgid "Manage Nicknames"
+msgstr "Управление на псевдоними"
+
+msgid "Manage Permissions"
+msgstr "Управление на разрешенията"
+
+msgid "Manage Server"
+msgstr "Управление на сървър"
+
+msgid "Manage Threads"
+msgstr "Управление на теми"
+
+msgid "Manage Threads and Posts"
+msgstr "Управление на теми и публикации"
+
+msgid "Manage Webhooks"
+msgstr "Управление на Webhooks"
+
+msgid "Member Since (Newest first)"
+msgstr "Член от (първо най-новите)"
+
+msgid "Member Since (Oldest first)"
+msgstr "Член от (първо най-старите)"
+
+msgid "Membership Permissions"
+msgstr "Разрешения за членство"
+
+msgid "Move Members"
+msgstr "Местене на членове"
+
+msgid "Mute Members"
+msgstr "Изключване на микрофона на членовете"
+
+msgid "Pin Messages"
+msgstr "Закачане на съобщения"
+
+msgid "Read Message History"
+msgstr "Прочети хронология на съобщения"
+
+msgid "Send Messages"
+msgstr "Изпращане на съобщения"
+
+msgid "Send Messages and Create Posts"
+msgstr "Изпращане на съобщения и създаване на публикации"
+
+msgid "Send Messages in Threads"
+msgstr "Изпращане на съобщения в теми"
+
+msgid "Send Messages in Threads and Posts"
+msgstr "Изпращане на съобщения в теми и публикации"
+
+msgid "Send Text-to-Speech Messages"
+msgstr "Изпращане на Text-to-Speech съобщения"
+
+msgid "Send Voice Messages"
+msgstr "Изпращане на гласови съобщения"
+
+msgid "Set Voice Channel Status"
+msgstr "Задаване на статус за гласов канал"
+
+msgid "Speak"
+msgstr "Говори"
+
+msgid "Text Channel Permissions"
+msgstr "Разрешения за текстов канал"
+
+msgid "Timeout Members"
+msgstr "Членове в таймаут"
+
+msgid "Use Activities"
+msgstr "Използване на дейности"
+
+msgid "Use External Apps"
+msgstr "Използване на външни приложения"
+
+msgid "Use External Emoji"
+msgstr "Използване на външни емотикони"
+
+msgid "Use External Sounds"
+msgstr "Използване на външни звуци"
+
+msgid "Use Soundboard"
+msgstr "Използване на звуково табло"
+
+msgid "Use Voice Activity"
+msgstr "Използвай гласова активност"
+
+msgid "View Audit Log"
+msgstr "Виж запис на одит"
+
+msgid "View Channel"
+msgstr "Преглед на канал"
+
+msgid "View Channels"
+msgstr "Преглед на канали"
+
+msgid "Voice Channel Permissions"
+msgstr "Създаване на гласов канал"
+
+msgid "When you put a user in timeout they will not be able to send messages in chat, reply within threads, react to messages, or speak in voice or Stage channels."
+msgstr "Когато зададеш таймаут за даден потребител, същият няма да може да изпраща съобщения в чата, да отговаря в теми, да реагира на съобщения или да говори в гласови канали или в канали сцена."
+
+msgid "account.active_account"
+msgstr "Активни акаунти"
+
+msgid "account.add_an_account"
+msgstr "Добавяне на акаунт"
+
+msgid "account.log_out"
+msgstr "Излизане"
+
+msgid "account.manage_accounts"
+msgstr "Управление на акаунти"
+
 msgid "account.settings"
 msgstr "Настройки"
 
+msgid "account.switch_accounts"
+msgstr "Превключване на акаунти"
+
+msgid "active_now.in_a_voice_channel"
+msgstr "В гласов канал"
+
+msgid "active_now.it_s_quiet_for_now"
+msgstr "Засега е тихо..."
+
+msgid "app.screens.manage_privacy"
+msgstr "Управление на поверителността"
+
+msgid "app.screens.view_all_activity"
+msgstr "Преглед на цялата дейност"
+
 msgid "bot_modal.choose_files"
 msgstr "Избор на файлове"
+
+msgid "bot_modal.make_a_selection"
+msgstr "Направи избор"
+
+msgid "browse_channels.search_channels"
+msgstr "Търсене на канали"
+
+msgid "browse_channels.you_must_unfollow_this_category_to_add_o"
+msgstr "Трябва да следваш тази категория, за да добавяш или премахваш конкретни канали."
+
+msgid "call.details.end_to_end_encrypted"
+msgstr "Криптирано от край до край"
+
+msgid "call.details.voice_privacy_code"
+msgstr "Код за поверителност за глас"
+
+msgid "call.device.input"
+msgstr "Входно устройство"
+
+msgid "call.device.output"
+msgstr "Изходно устройство"
+
+msgid "call.device.voice_settings"
+msgstr "Гласови настройки"
+
+msgid "call.dm.join_the_call"
+msgstr "Присъедини се към разговора"
+
+msgid "call.dock.joining_voice"
+msgstr "RTC свързване"
+
+msgid "call.dock.reconnecting_voice"
+msgstr "RTC свързване"
+
+msgid "call.dock.voice_connected"
+msgstr "Свързано гласово устройство"
+
+msgid "call.dock.voice_disconnected"
+msgstr "Говорът разкачен"
+
+msgid "call.layout.listening"
+msgstr "Слушане"
 
 msgid "call.layout.live"
 msgstr "НА ЖИВО"
@@ -15,20 +468,149 @@ msgstr "НА ЖИВО"
 msgid "call.layout.muted"
 msgstr "Заглушени"
 
+msgid "call.person.user_volume"
+msgstr "Сила звука на потребителя"
+
+msgid "call.share.source"
+msgstr "Източник"
+
 msgid "call.share.switch"
 msgstr "превключвател"
+
+msgid "call.soundboard.soundboard_disabled_when_deafened"
+msgstr "Звуковото табло е деактивирано, когато е заглушено"
+
+msgid "call.soundboard.soundboard_disabled_when_server_muted"
+msgstr "Звуковото табло е деактивирано, когато сървърът е заглушен"
+
+msgid "channel_settings.add"
+msgstr "Добавяне:"
+
+msgid "channel_settings.age_restricted_channel"
+msgstr "Канал с възрастово ограничение"
+
+msgid "channel_settings.by_making_a_category_private_only_select"
+msgstr "Когато направиш дадена категория частна, само определени членове и роли ще могат да я виждат. Свързаните канали в тази категория автоматично ще съответстват на тази настройка."
+
+msgid "channel_settings.by_making_a_channel_private_only_select"
+msgstr "Когато направиш даден канал частен, само определени членове и роли ще могат да го виждат."
+
+msgid "channel_settings.by_making_a_channel_private_only_select_2"
+msgstr "Когато направиш даден канал частен, само определени членове и роли ще имат достъп за преглед или свързване към този канал."
+
+msgid "channel_settings.category_settings"
+msgstr "Настройки за категория"
+
+msgid "channel_settings.channel_permissions"
+msgstr "Разрешения за канал"
+
+msgid "channel_settings.delete_category"
+msgstr "Изтриване на категория"
+
+msgid "channel_settings.delete_permission_settings"
+msgstr "Изтриване на настройки за разрешение"
+
+msgid "channel_settings.let_everyone_know_how_to_use_this_channe"
+msgstr "Кажи на всеки как да използва този канал!"
+
+msgid "channel_settings.okay"
+msgstr "Добре"
+
+msgid "channel_settings.pretty_sure_you_don_t_want_to_do_this"
+msgstr "Сигурно не искаш да направиш това"
+
+msgid "channel_settings.private_category"
+msgstr "Лична категория"
+
+msgid "channel_settings.private_channel"
+msgstr "Личен канал"
+
+msgid "channel_settings.role_member"
+msgstr "Роля/член"
+
+msgid "channel_settings.slowmode_1h"
+msgstr "1 час"
+
+msgid "channel_settings.slowmode_2h"
+msgstr "2 часа"
+
+msgid "channel_settings.slowmode_6h"
+msgstr "6 часа"
+
+msgid "channel_settings.sync_now"
+msgstr "Синхронизирай сега"
+
+msgid "channel_settings.use_permissions_to_customize_who_can_do"
+msgstr "Използвайте разрешения, за да определите кой какво може да прави в тази категория."
+
+msgid "channel_settings.use_permissions_to_customize_who_can_do_2"
+msgstr "Използвайте разрешения, за да определите кой какво може да прави в този канал."
+
+msgid "common.1_hour"
+msgstr "1 час"
+
+msgid "common.4_hours"
+msgstr "4 часа"
+
+msgid "common.add_reaction"
+msgstr "Добави реакция"
 
 msgid "common.advanced"
 msgstr "Разширени"
 
+msgid "common.appearance"
+msgstr "Външен вид"
+
 msgid "common.block"
 msgstr "Блокиране"
+
+msgid "common.boost_perks"
+msgstr "Бонуси за усилване"
 
 msgid "common.cancel"
 msgstr "Отказ"
 
+msgid "common.category_name"
+msgstr "Име на категория"
+
+msgid "common.change_banner"
+msgstr "Промени банер"
+
+msgid "common.change_custom_status"
+msgstr "Промяна на персонализиран статус"
+
+msgid "common.change_server_icon"
+msgstr "Промяна на икона за сървъра"
+
+msgid "common.channel"
+msgstr "Канал"
+
+msgid "common.channel_name"
+msgstr "Име на канала"
+
+msgid "common.click_to_add_a_note"
+msgstr "Кликни, за да добавиш забележка"
+
+msgid "common.connecting"
+msgstr "Свързване…"
+
+msgid "common.copied"
+msgstr "Копирано"
+
 msgid "common.copy"
 msgstr "Копиране"
+
+msgid "common.copy_link"
+msgstr "Копиране на връзка"
+
+msgid "common.copy_user_id"
+msgstr "Копиране на ID на потребител"
+
+msgid "common.create_thread"
+msgstr "Създаване на тема"
+
+msgid "common.custom_theme"
+msgstr "Персонализирана тема"
 
 msgid "common.dark"
 msgstr "Тъмно"
@@ -36,8 +618,17 @@ msgstr "Тъмно"
 msgid "common.default"
 msgstr "По подразбиране"
 
+msgid "common.default_permissions"
+msgstr "Разрешения по подразбиране"
+
 msgid "common.delete"
 msgstr "Изтриване"
+
+msgid "common.delete_message"
+msgstr "Изтриване на съобщение"
+
+msgid "common.delete_server"
+msgstr "Изтриване на сървъра"
 
 msgid "common.edit"
 msgstr "Редактиране"
@@ -45,17 +636,41 @@ msgstr "Редактиране"
 msgid "common.emoji"
 msgstr "Емоджи"
 
+msgid "common.end_poll_now"
+msgstr "Край на анкетата сега"
+
+msgid "common.engagement"
+msgstr "Ангажираност"
+
 msgid "common.exit_full_screen"
 msgstr "изход от цял екран"
 
+msgid "common.forward"
+msgstr "Препращане"
+
+msgid "common.full_screen"
+msgstr "Пълен екран"
+
+msgid "common.keep_current_permissions"
+msgstr "Запази текущите разрешения"
+
+msgid "common.leave_voice"
+msgstr "Напускане на гласов канал"
+
 msgid "common.light"
-msgstr "Светло"
+msgstr "Светла"
 
 msgid "common.link"
 msgstr "връзка"
 
+msgid "common.mark_unread"
+msgstr "Маркирай като непрочетено"
+
 msgid "common.medium"
 msgstr "Среден"
+
+msgid "common.member_since"
+msgstr "Член от"
 
 msgid "common.mute"
 msgstr "заглушаване"
@@ -75,23 +690,80 @@ msgstr "НОВО"
 msgid "common.none"
 msgstr "Няма"
 
+msgid "common.note_only_visible_to_you"
+msgstr "Бележка (видима само за теб)"
+
 msgid "common.off"
 msgstr "Изключване"
+
+msgid "common.only_mentions"
+msgstr "Само @mentions"
 
 msgid "common.open"
 msgstr "отварям"
 
+msgid "common.password"
+msgstr "Парола"
+
 msgid "common.preview"
 msgstr "ВИЗУАЛИЗАЦИЯ"
+
+msgid "common.reconnect"
+msgstr "Повторно свързване"
+
+msgid "common.reply"
+msgstr "Отговор"
+
+msgid "common.roles_2"
+msgstr "Роли"
+
+msgid "common.safety_setup"
+msgstr "Настройване на безопасността"
 
 msgid "common.search"
 msgstr "search"
 
+msgid "common.searching"
+msgstr "Търсене..."
+
 msgid "common.send"
 msgstr "Изпращане"
 
+msgid "common.sending"
+msgstr "Изпращане..."
+
+msgid "common.server_profile"
+msgstr "Профил на сървъра"
+
+msgid "common.server_settings"
+msgstr "Настройки на сървъра"
+
+msgid "common.set_a_custom_status"
+msgstr "Задай персонален статус"
+
 msgid "common.show_more"
 msgstr "Показване на още"
+
+msgid "common.soundboard"
+msgstr "Звуково табло"
+
+msgid "common.sounds"
+msgstr "Звуци"
+
+msgid "common.stop_watching"
+msgstr "Спри гледането"
+
+msgid "common.sync_permissions"
+msgstr "Синхронизиране на разрешенията"
+
+msgid "common.sync_permissions_2"
+msgstr "Синхронизиране на разрешенията?"
+
+msgid "common.threads"
+msgstr "Теми"
+
+msgid "common.transfer_ownership"
+msgstr "Прехвърляне на собствеността"
 
 msgid "common.turn_off_camera"
 msgstr "Изключване на камерата"
@@ -105,20 +777,230 @@ msgstr "Неизвестно"
 msgid "common.unmute"
 msgstr "пускане на звука"
 
+msgid "common.upload_emoji"
+msgstr "Качване на емотикони"
+
+msgid "common.upload_sticker"
+msgstr "Качване на стикер"
+
+msgid "common.watch_stream"
+msgstr "Гледай стрийм"
+
+msgid "common.wishlist"
+msgstr "Списък с желания"
+
+msgid "common.you_cannot_modify_this_permission_becaus"
+msgstr "Не можеш да променяш това разрешение, защото нито една от ролите ти го няма."
+
+msgid "composer.cancel_reply"
+msgstr "Отмяна на отговора"
+
+msgid "composer.create_poll"
+msgstr "Създаване на анкета"
+
 msgid "composer.cut"
 msgstr "Изрязване"
 
+msgid "composer.more_message_options"
+msgstr "Повече опции за съобщения"
+
 msgid "composer.more_options"
-msgstr "още опции"
+msgstr "Повече опции"
+
+msgid "composer.open_gif_picker"
+msgstr "Отвори избиране на GIF"
+
+msgid "composer.open_sticker_picker"
+msgstr "Отвори избиране на стикери"
 
 msgid "composer.paste"
 msgstr "Поставяне"
 
+msgid "composer.paste_plain"
+msgstr "Поставяне като обикновен текст"
+
 msgid "composer.select_all"
 msgstr "Избиране на всички"
 
+msgid "composer.send_message_button"
+msgstr "Бутон за изпращане на съобщение"
+
+msgid "composer.slash_commands"
+msgstr "Команди с наклонена черта"
+
+msgid "composer.spell_languages"
+msgstr "Езици"
+
+msgid "composer.spellcheck"
+msgstr "Проверка на правописа"
+
+msgid "composer.upload_a_file"
+msgstr "Качване на файл"
+
+msgid "composer.use_apps"
+msgstr "Използване на приложения"
+
+msgid "composer.you_do_not_have_permission_to_send_messa"
+msgstr "Нямаш разрешение да изпращаш съобщения в този канал."
+
+msgid "connecting.connection_problems_let_us_know"
+msgstr "Проблеми с връзката? Уведоми ни!"
+
+msgid "connecting.did_you_know"
+msgstr "Знаеш ли"
+
+msgid "connecting.tip.a_red_mic_icon_means_that"
+msgstr "Икона с червен микрофон означава, че човекът е били заглушен от администратора на сървъра."
+
+msgid "connecting.tip.adjust_color_saturation_in_accessibility_settings"
+msgstr "Регулирай наситеността на цветовете от настройките за достъпност."
+
+msgid "connecting.tip.change_each_participants_volume_by_right"
+msgstr "Промени силата на звука на всеки участник, като кликнеш с десния бутон върху него в обаждане."
+
+msgid "connecting.tip.change_text_to_speech_speed_in"
+msgstr "Промяна на скоростта за text-to-speech от настройките за достъпност."
+
+msgid "connecting.tip.characters_like_and_will_narrow_quick"
+msgstr "Знаците като @, #, ! и * ще стеснят резултатите от Quick Switcher."
+
+msgid "connecting.tip.click_a_server_name_in_the"
+msgstr "Кликни върху име на сървър в избиране на емотикон, за да скриеш емотикона на този сървър."
+
+msgid "connecting.tip.click_the_compass_in_your_server"
+msgstr "Кликни върху компаса в списъка на сървъра ти, за да намериш нови сървъри."
+
+msgid "connecting.tip.click_your_avatar_in_the_lower"
+msgstr "Кликни върху аватара си в долния ляв ъгъл, за да зададеш персонален статус."
+
+msgid "connecting.tip.customize_discords_appearance_in_the_user"
+msgstr "Персонализирай външния вид на Discord в менюто с потребителски настройки."
+
+msgid "connecting.tip.discord_started_as_a_game_company"
+msgstr "Discord стартира като компания за игри, която създаде мобилна игра, наречена Fates Forever."
+
+msgid "connecting.tip.discord_was_almost_called_bonfire_before"
+msgstr "Преди да си изберем името, малко остана да наречем Discord Bonfire. Името трябваше за звучи приятно и уютно."
+
+msgid "connecting.tip.discord_was_almost_called_wyvern_before"
+msgstr "Преди да си изберем името, малко остана да наречем Discord Wyvern. Не сме особено горди с това име."
+
+msgid "connecting.tip.discords_official_birthday_is_may_13"
+msgstr "Официалният рожден ден на Discord е 13 Май 2015."
+
+msgid "connecting.tip.drag_and_drop_servers_on_top"
+msgstr "Плъзни и пусни сървъри един върху друг, за да създадеш папки със сървъри."
+
+msgid "connecting.tip.group_dms_can_have_up_to"
+msgstr "Груповите директни съобщения може да са с до десет члена."
+
+msgid "connecting.tip.hide_muted_channels_in_a_server"
+msgstr "Скрий заглушени канали в сървър, като кликнеш с десния бутон върху името на сървъра."
+
+msgid "connecting.tip.highlight_text_in_your_chat_bar"
+msgstr "Маркирай текст в лентата на чата си, за да го направиш черен, подчертан и други."
+
+msgid "connecting.tip.hover_a_gif_and_click_the"
+msgstr "Премини с курсора над GIF и кликни върху звездата, за да го запазиш като любим."
+
+msgid "connecting.tip.in_discords_early_days_light_theme"
+msgstr "В ранните дни на Discord светлата тема беше единствената тема. Тъмната тема се появи едва през август 2015 г."
+
+msgid "connecting.tip.in_the_ancient_days_discord_started"
+msgstr "В старите времена Discord стартира като приложение само за браузър."
+
+msgid "connecting.tip.link_your_favorite_social_media_accounts"
+msgstr "Свържи акаунтите си в любими социални мрежи в настройките за връзки."
+
+msgid "connecting.tip.make_images_accessible_to_everyone_add"
+msgstr "Направи изображенията достъпни за всеки. Добави описание при качването."
+
+msgid "connecting.tip.make_roles_with_unique_colors_easier"
+msgstr "Направи така, че ролите с уникални цветове да се четат по-лесно от настройките за достъпност."
+
+msgid "connecting.tip.no_keyboard_enable_the_send_message"
+msgstr "Няма клавиатура? Активирай бутона „Изпращане на съобщение“ в „Настройки за външен вид“, за да чатиш."
+
+msgid "connecting.tip.our_mascot_wumpus_was_originally_created"
+msgstr "Нашият талисман, Wumpus, първоначално е създаден като герой, който няма приятели :("
+
+msgid "connecting.tip.our_old_partner_mascot_was_an"
+msgstr "Старият ни партньор талисман беше елф на име Springle. Той наскоро се пенсионира."
+
+msgid "connecting.tip.pick_light_or_dark_theme_in"
+msgstr "Избиране на тъмна или светла тема от настройките за външния вид."
+
+msgid "connecting.tip.right_click_to_pin_messages_in"
+msgstr "Кликни с десния бутон, за да закачиш съобщения в канал или директно съобщение, за да ги запазиш за по-късно."
+
+msgid "connecting.tip.scale_chat_font_size_in_accessibility"
+msgstr "Промени размера на шрифта на чата в настройките за достъп."
+
+msgid "connecting.tip.share_what_youre_playing_by_using"
+msgstr "Сподели какво играеш, като използваш настройките за Активност в игра."
+
+msgid "connecting.tip.the_character_on_our_404_page"
+msgstr "Героят на нашата страница 404 е хамстер робот на име Нели."
+
+msgid "connecting.tip.the_top_most_role_for_a"
+msgstr "Най-горната роля за потребителя определя цвета на този потребител."
+
+msgid "connecting.tip.there_are_a_bunch_of_hidden"
+msgstr "В приложението има куп скрити „великденски яйца“, които се случват, когато щракнете върху определени неща..."
+
+msgid "connecting.tip.theres_a_very_small_and_we"
+msgstr "Има много малък - и наистина имаме предвид малък - шанс да получите секретна мелодия, когато се обаждате на някого. Късмет!"
+
+msgid "connecting.tip.turn_off_animations_with_reduced_motion"
+msgstr "Изключване на анимациите с намалено движение от настройките за достъпност."
+
+msgid "connecting.tip.type_a_plus_sign_before_an"
+msgstr "Напиши знак плюс преди име на емотикон, за да го превърнеш в реакция."
+
+msgid "connecting.tip.type_gif_anything_to_find_a"
+msgstr "Напиши /gif + нещо, за да намериш GIF за тази тема!"
+
+msgid "connecting.tip.we_came_up_with_the_idea"
+msgstr "Идеята за Discord Nitro ни хрумна, докато похапвахме картофките от сутрешна закуска."
+
+msgid "connecting.tip.you_can_create_channel_categories_to"
+msgstr "Можеш да създадеш категории канали, за да групираш и организираш каналите си."
+
+msgid "connecting.tip.you_can_drag_and_drop_files"
+msgstr "Можеш да плъзнеш и пуснеш файлове в Discord, за да ги качиш."
+
+msgid "connecting.tip.you_can_join_up_to_100"
+msgstr "Можеш да се присъединиш към до 100 сървъра и до 200 с Nitro!"
+
+msgid "connecting.tip.you_can_temporarily_mute_a_server"
+msgstr "Можеш временно да заглушиш сървър или канал, като кликнеш с десния бутон върху него."
+
+msgid "connecting.tip.you_can_type_nick_to_quickly"
+msgstr "Можеш да напишеш /nick за бърза промяна на псевдонима ти в сървър."
+
+msgid "connecting.tip.you_can_type_tableflip_and_unflip"
+msgstr "Можеш да напишеш /tableflip и /unflip, за да разнообразиш съобщенията си."
+
+msgid "connecting.tip.you_can_type_to_view_bot"
+msgstr "Можеш да въведеш „/“, за да прегледаш командите за ботове и други вградени команди"
+
+msgid "connecting.tip.you_can_use_streamer_mode_to"
+msgstr "Можеш да използваш Стрийминг режим, за да скриеш лични детайли, докато стриймваш."
+
+msgid "connecting.tweet_us"
+msgstr "Пиши ни в Twitter"
+
+msgid "contacts.add.description"
+msgstr "Можеш да добавяш приятели чрез тяхното потребителско име в Discord."
+
+msgid "contacts.header.new_group_dm"
+msgstr "Ново групово DM"
+
 msgid "contacts.requests.new"
 msgstr "НОВО"
+
+msgid "dialogs.are_you_sure_you_want_to_delete_this_mes"
+msgstr "Наистина ли искаш да изтриеш това съобщение?"
 
 msgid "dialogs.go_back"
 msgstr "Назад"
@@ -126,26 +1008,446 @@ msgstr "Назад"
 msgid "edit.cancel"
 msgstr "Отказ"
 
+msgid "emoji.flags"
+msgstr "Флагове"
+
 msgid "emoji.food_drink"
 msgstr "Храна и напитки"
+
+msgid "emoji.objects"
+msgstr "Предмети"
+
+msgid "emoji.symbols"
+msgstr "Символи"
+
+msgid "forum.add_tags"
+msgstr "Добавяне на тагове"
+
+msgid "forum.date_posted"
+msgstr "Дата на публикация"
+
+msgid "forum.enter_a_message"
+msgstr "Въвеждане на съобщение..."
+
+msgid "forum.new_post"
+msgstr "Нова публикация"
+
+msgid "forum.original_message_was_deleted"
+msgstr "Оригиналното съобщение е изтрито"
+
+msgid "forum.post_guidelines"
+msgstr "Насоки за публикация"
+
+msgid "forum.sort_and_view"
+msgstr "Подреждане и преглед"
+
+msgid "forum.sort_by"
+msgstr "Подреди по"
+
+msgid "forum.title"
+msgstr "Заглавие"
+
+msgid "forward.add_an_optional_message"
+msgstr "Добави съобщение по желание..."
+
+msgid "forward.forward_to"
+msgstr "Препращане до"
+
+msgid "forward.select_where_you_want_to_share_this_mess"
+msgstr "Посочи къде искаш да споделиш това съобщение."
+
+msgid "forward.we_searched_far_and_wide_unfortunately_n"
+msgstr "Потърсихме надлъж и нашир. За съжаление, не намерихме резултати."
 
 msgid "found.jump"
 msgstr "преминаване"
 
+msgid "gradient.aurora"
+msgstr "Аврора"
+
+msgid "gradient.blurple_twilight"
+msgstr "Синьо-лилав здрач"
+
+msgid "gradient.chroma_glow"
+msgstr "Хроматична светлина"
+
+msgid "gradient.citrus_sherbert"
+msgstr "Цитрусов шербет"
+
+msgid "gradient.cotton_candy"
+msgstr "Захарен памук"
+
+msgid "gradient.crimson_moon"
+msgstr "Кървава луна"
+
+msgid "gradient.desert_khaki"
+msgstr "Пустинно каки"
+
+msgid "gradient.forest"
+msgstr "Гора"
+
+msgid "gradient.hanami"
+msgstr "Ханами"
+
+msgid "gradient.lofi_vibes"
+msgstr "LoFi вайб"
+
+msgid "gradient.mars"
+msgstr "Марс"
+
+msgid "gradient.memory_lane"
+msgstr "Разходка из спомените"
+
+msgid "gradient.midnight_blurple"
+msgstr "Среднощна мъглявина"
+
+msgid "gradient.mint_apple"
+msgstr "Ментова ябълка"
+
+msgid "gradient.neon_nights"
+msgstr "Неонови нощи"
+
+msgid "gradient.retro_raincloud"
+msgstr "Ретро дъждовен облак"
+
+msgid "gradient.retro_storm"
+msgstr "Ретро буря"
+
 msgid "gradient.sepia"
 msgstr "Сепия"
+
+msgid "gradient.strawberry_lemonade"
+msgstr "Ягодова лимонада"
+
+msgid "gradient.under_the_sea"
+msgstr "Под водата"
+
+msgid "gradient.vice_city_theme"
+msgstr "Тема Vice City"
+
+msgid "header.join_voice_call"
+msgstr "Присъединяване към гласово обаждане"
+
+msgid "header.start_video_call"
+msgstr "Започни видео обаждане"
+
+msgid "header.start_voice_call"
+msgstr "Започни гласово обаждане"
+
+msgid "header_popovers.add_to_group"
+msgstr "Добавяне към група"
+
+msgid "header_popovers.no_recent_messages"
+msgstr "Няма скорошни съобщения"
+
+msgid "header_popovers.pinned_messages"
+msgstr "Закачени съобщения"
+
+msgid "header_popovers.protip"
+msgstr "Съвет от професионалиста:"
+
+msgid "header_popovers.search_for_thread_name"
+msgstr "Търсене на име на тема"
+
+msgid "header_popovers.stay_focused_on_a_conversation_with_a_th"
+msgstr "Запази концентрация върху разговора в тази тема – временен текстови канал."
+
+msgid "header_popovers.there_are_no_threads"
+msgstr "Няма теми."
+
+msgid "header_popovers.this_channel_doesn_t_have_any_pinned_mes"
+msgstr "Този канал няма\nзакачени съобщения... все още."
+
+msgid "header_popovers.this_conversation_doesn_t_have_any_pinne"
+msgstr "Това директно съобщение няма\nзакачени съобщения... все още."
+
+msgid "header_popovers.users_with_pin_messages_can_pin_from_menu"
+msgstr "Потребителите с разрешение за „закачане на съобщение“ могат да закачат съобщение от контекстовото меню за съобщението."
+
+msgid "image_viewer.save_video"
+msgstr "Запазване на видео"
+
+msgid "keybinds.any_key"
+msgstr "Който и да е клавиш"
+
+msgid "keybinds.escape"
+msgstr "Esc"
+
+msgid "keybinds.hold_to_temporarily_disable_your_microph"
+msgstr "Задръжте за временно изключване на микрофона, докато си във режим за гласова активност."
+
+msgid "keybinds.hold_to_temporarily_enable_your_micropho"
+msgstr "Задръжте за временно включване на микрофона, докато сте в Push-to-Talk режима."
+
+msgid "keybinds.push_to_mute"
+msgstr "Натисни за изключване на звука"
+
+msgid "keybinds.push_to_talk_normal"
+msgstr "Push to Talk (нормален)"
+
+msgid "keybinds.this_action_doesn_t_do_anything_please_c"
+msgstr "Това действие не прави нищо! Моля, избери едно от падащото меню."
+
+msgid "keybinds.toggle_deafen"
+msgstr "Превключване на заглушаване"
+
+msgid "keybinds.toggle_mute"
+msgstr "Превключване на изключване на звука"
+
+msgid "keybinds.toggle_to_switch_between_push_to_talk_an"
+msgstr "Превключване между режимите Push-To-Talk и гласова активност."
+
+msgid "keybinds.toggle_vad"
+msgstr "Превключване на VAD"
+
+msgid "keybinds.toggle_your_microphone_s_transmission_on"
+msgstr "Превключване на предаването на звука от микрофона."
+
+msgid "keybinds.toggle_your_speaker_s_playback_on_and_of"
+msgstr "Превключване на възпроизвеждането на звук от твоя високоговорител. Също така изключва микрофона ти, докато си заглушен."
+
+msgid "keybinds.unassigned"
+msgstr "Невъзложен"
+
+msgid "looks.app"
+msgstr "APP"
+
+msgid "members.hide_activity_cards"
+msgstr "Скриване на картите за дейността"
+
+msgid "menus.copy_message_id"
+msgstr "Копиране на ID на съобщение"
+
+msgid "menus.copy_message_link"
+msgstr "Копирай връзка към съобщение"
+
+msgid "menus.create_thread"
+msgstr "Създаване на тема"
+
+msgid "menus.delete_message"
+msgstr "Изтриване на съобщение"
+
+msgid "menus.edit_message"
+msgstr "Редактиране на съобщение"
+
+msgid "menus.forward"
+msgstr "Препращане"
+
+msgid "menus.pin_message"
+msgstr "Закачи съобщение"
+
+msgid "menus.report_message"
+msgstr "Докладвай съобщение"
+
+msgid "menus.view_reactions"
+msgstr "Преглед на реакциите"
+
+msgid "menus.view_thread"
+msgstr "Преглед на тема"
 
 msgid "message.attachments.download"
 msgstr "Изтегляне"
 
+msgid "message.cancel_upload"
+msgstr "Отмяна на качване"
+
+msgid "message.forwarded"
+msgstr "Препратено"
+
+msgid "message.op"
+msgstr "ПП"
+
 msgid "message.show_less"
 msgstr "Показване на по-малко"
+
+msgid "message.the_application_did_not_respond"
+msgstr "Приложението не реагира"
 
 msgid "mfa.confirm"
 msgstr "Потвърждаване"
 
+msgid "mfa.multi_factor_authentication"
+msgstr "Многофакторно удостоверяване"
+
+msgid "mfa.resend_code"
+msgstr "Повторно изпращане на код"
+
+msgid "mfa.slow_down_are_you_sure"
+msgstr "Забави малко! Сигурен(а) ли си?"
+
+msgid "mfa.use_a_backup_code"
+msgstr "Използване на резервен код"
+
+msgid "mfa.use_a_code_sent_to_your_phone"
+msgstr "Използвай код, изпратен на телефона ти"
+
+msgid "mfa.use_a_passkey_or_security_key"
+msgstr "Използвай ключ за достъп или ключ за сигурност"
+
+msgid "mfa.use_your_authenticator_app"
+msgstr "Използвай приложението за удостоверяване"
+
+msgid "mfa.use_your_password"
+msgstr "Използвай паролата си"
+
+msgid "mfa.verify_with_something_else"
+msgstr "Потвърди чрез нещо друго"
+
+msgid "new_dm.create_dm"
+msgstr "Създай ДС"
+
+msgid "notice.voice_disconnected_elsewhere"
+msgstr "Твоят глас беше изключен, защото се свърза на друго място."
+
+msgid "person_menu.don_t_ask_again"
+msgstr "Не питай пак"
+
+msgid "person_menu.enjoy_this_moment_then_jump_in_when_you"
+msgstr "Наслади се на този момент. След това ела, когато си готов(а)."
+
 msgid "person_menu.note"
 msgstr "забележка"
+
+msgid "person_menu.only_visible_to_you"
+msgstr "Видимо само за теб"
+
+msgid "person_menu.ready_to_start_a_call"
+msgstr "Имаш ли готовност да стартираш обаждане?"
+
+msgid "person_menu.start_call"
+msgstr "Започни обаждане"
+
+msgid "picker.emoji.find_the_perfect_emoji"
+msgstr "Намери перфектния емотикон"
+
+msgid "picker.emoji.find_the_perfect_reaction"
+msgstr "Намери перфектната реакция"
+
+msgid "picker.gifs.no_favorite_gifs_match_your_search"
+msgstr "Няма GIF-ове, отбелязани като любими, които да съответстват на търсенето ти."
+
+msgid "picker.gifs.no_gifs_match_your_search"
+msgstr "Няма съвпадение на търсен GIF."
+
+msgid "picker.gifs.search_klipy"
+msgstr "Търсене в Klipy"
+
+msgid "picker.gifs.trending_gifs"
+msgstr "Популярни GIF-ове"
+
+msgid "picker.gifs.your_perfect_gif_is_in_another_castle_tr"
+msgstr "Твоят идеален GIF е в друг замък. Опитай предложените ключови думи по-долу!"
+
+msgid "picker.kit.gifs"
+msgstr "GIF-ове"
+
+msgid "picker.stickers.find_the_perfect_sticker"
+msgstr "Намери перфектния стикер"
+
+msgid "place_menus.close_all_folders"
+msgstr "Затваряне на всички папки"
+
+msgid "place_menus.close_dm"
+msgstr "Затваряне на директно съобщение"
+
+msgid "place_menus.collapse_all_categories"
+msgstr "Свиване на всички категории"
+
+msgid "place_menus.collapse_category"
+msgstr "Свиване на категория"
+
+msgid "place_menus.copy_category_id"
+msgstr "Копиране на ID на категория"
+
+msgid "place_menus.copy_channel_id"
+msgstr "Копиране на ID на канал"
+
+msgid "place_menus.copy_link"
+msgstr "Копирай връзка"
+
+msgid "place_menus.copy_server_icon_link"
+msgstr "Копиране на връзка към изображението на иконата на сървъра"
+
+msgid "place_menus.copy_server_id"
+msgstr "Копиране на ID на сървър"
+
+msgid "place_menus.copy_server_info"
+msgstr "Копиране на данни за сървър"
+
+msgid "place_menus.copy_user_id"
+msgstr "Копиране на ID на потребител"
+
+msgid "place_menus.create_event"
+msgstr "Създаване на събитие"
+
+msgid "place_menus.edit_channel"
+msgstr "Редактиране на канала"
+
+msgid "place_menus.for_15_minutes"
+msgstr "За 15 минути"
+
+msgid "place_menus.for_1_hour"
+msgstr "За 1 час"
+
+msgid "place_menus.hide_muted_channels"
+msgstr "Скриване на заглушени канали"
+
+msgid "place_menus.mark_folder_as_read"
+msgstr "Маркирай папката като прочетена"
+
+msgid "place_menus.mention"
+msgstr "Споменаване"
+
+msgid "place_menus.move_to"
+msgstr "Премести в"
+
+msgid "place_menus.mute_category"
+msgstr "Заглушаване на категория"
+
+msgid "place_menus.mute_channel"
+msgstr "Заглушаване на канал"
+
+msgid "place_menus.mute_conversation"
+msgstr "Заглушаване на разговор"
+
+msgid "place_menus.mute_server"
+msgstr "Заглушаване на сървър"
+
+msgid "place_menus.mute_soundboard"
+msgstr "Заглушаване на звуковото табло"
+
+msgid "place_menus.nothing"
+msgstr "Нищо"
+
+msgid "place_menus.privacy_settings"
+msgstr "Настройки за поверителност"
+
+msgid "place_menus.profile"
+msgstr "Профил"
+
+msgid "place_menus.start_call"
+msgstr "Започни обаждане"
+
+msgid "place_menus.unmute_category"
+msgstr "Премахване на заглушаване на категория"
+
+msgid "place_menus.unmute_channel"
+msgstr "Премахване на заглушаването на канала"
+
+msgid "place_menus.unmute_conversation"
+msgstr "Премахване на заглушаване на разговор"
+
+msgid "place_menus.unmute_server"
+msgstr "Премахване на заглушаването на сървъра"
+
+msgid "place_menus.until_i_turn_it_back_on"
+msgstr "Докато включа отново"
+
+msgid "place_menus.use_category_default"
+msgstr "Използвай категория по подразбиране"
+
+msgid "place_menus.use_server_default"
+msgstr "Използвай сървъра по подразбиране"
 
 msgid "playback.pause"
 msgstr "поставяне на пауза"
@@ -153,56 +1455,1523 @@ msgstr "поставяне на пауза"
 msgid "playback.play"
 msgstr "пускане"
 
+msgid "polls.go_back_to_vote"
+msgstr "Връщане към гласуването"
+
+msgid "polls.poll_closed"
+msgstr "Анкетата е закрита"
+
+msgid "polls.remove_vote"
+msgstr "Премахване на глас"
+
+msgid "polls.select_one_answer"
+msgstr "Избери един отговор"
+
+msgid "polls.select_one_or_more_answers"
+msgstr "Избери един или повече отговори"
+
+msgid "polls.show_results"
+msgstr "Показване на резултати"
+
+msgid "polls.view_original_message_to_interact"
+msgstr "Прегледай оригиналното съобщение за интерактивни опции"
+
+msgid "polls.vote"
+msgstr "Гласуване"
+
+msgid "preview.channel.announcements"
+msgstr "обяви"
+
+msgid "preview.channel.games"
+msgstr "игри"
+
+msgid "preview.channel.general"
+msgstr "общи"
+
+msgid "preview.poll.racing"
+msgstr "Състезателни"
+
+msgid "preview.you"
+msgstr "Ти"
+
+msgid "profile.body.last_seen"
+msgstr "Последно видян"
+
 msgid "profile.body.more_actions"
 msgstr "Още действия"
+
+msgid "profile.card.add_pronouns"
+msgstr "Добави местоимения"
+
+msgid "profile.card.add_your_pronouns"
+msgstr "Добави местоименията си"
+
+msgid "profile.card.bio"
+msgstr "За мен"
+
+msgid "profile.card.customize_your_profile_for_every_server"
+msgstr "Персонализирай профила си за всеки сървър, от декорации за аватара до био-та. Само с Nitro."
+
+msgid "profile.card.don_t_forget_to_save_your_changes"
+msgstr "Не забравяй да запазиш промените си!"
+
+msgid "profile.card.make_unique_profiles_for_each_server"
+msgstr "Направи уникални профили за всеки сървър"
+
+msgid "profile.card.upgrade_nitro"
+msgstr "Надстройка към Nitro"
+
+msgid "profile.editor.avatar_decoration"
+msgstr "Аватар и декорация"
+
+msgid "profile.editor.effect_frame"
+msgstr "Ефект на профила и рамка"
+
+msgid "profile.editor.main_profile"
+msgstr "Основен профил"
+
+msgid "profile.editor.unsaved_changes"
+msgstr "Внимателно — имаш незапазени промени!"
+
+msgid "profile.face.game_collection"
+msgstr "Колекция с игри"
 
 msgid "profile.full.application"
 msgstr "приложение"
 
+msgid "profile.full.clips_gallery"
+msgstr "Галерия с клипове"
+
+msgid "profile.full.connect_your_accounts_to_share_your_in_g"
+msgstr "Свържи акаунтите си, за да споделяш статуса и активността си в играта. Ти решаваш какво да споделяш."
+
+msgid "profile.full.current_activity"
+msgstr "Текуща активност"
+
+msgid "profile.full.favorite_game"
+msgstr "Любима игра"
+
+msgid "profile.full.games_i_like"
+msgstr "Игри, които харесвам"
+
+msgid "profile.full.games_in_rotation"
+msgstr "Игри в обращение"
+
+msgid "profile.full.looks_like_this_profile_is_still_a_work"
+msgstr "Изглежда, че този профил все още е в процес на изграждане – изпрати на потребителя съобщение, за да кажеш „здрасти“!"
+
+msgid "profile.full.no_mutual_friends_yet_perfect_time_to_ma"
+msgstr "Все още нямате общи приятели – идеален момент да си създадете нови връзки"
+
+msgid "profile.full.recent_activity"
+msgstr "Скорошна активност"
+
+msgid "profile.full.time_to_impress_them_with_your_taste_dro"
+msgstr "Време е да ги впечатлиш с добрия си вкус... Пусни връзка за покана в любимия си сървър"
+
+msgid "profile.full.unknown_game"
+msgstr "Неизвестна игра"
+
+msgid "profile.full.want_to_play"
+msgstr "Иска да играе"
+
+msgid "profile.full.you_don_t_have_any_activity_here"
+msgstr "Нямаш активност тук"
+
+msgid "profile.full.you_don_t_have_any_friends_in_common"
+msgstr "Нямате общи приятели"
+
+msgid "profile.full.you_don_t_have_any_servers_in_common"
+msgstr "Нямате общи сървъри"
+
+msgid "profile.full.your_widgets"
+msgstr "Твоите изпълними модули"
+
+msgid "profile.look.accept_friend_request"
+msgstr "Приеми заявка за приятелство"
+
+msgid "profile.look.just_now"
+msgstr "Току-що"
+
+msgid "profile.look.mutual_friends"
+msgstr "Общи приятели"
+
+msgid "profile.look.mutual_servers"
+msgstr "Общи сървъри"
+
+msgid "profile.look.no_mutual_friends"
+msgstr "Няма общи приятели"
+
+msgid "profile.look.no_mutual_servers"
+msgstr "Няма общи сървъри"
+
+msgid "profile.menus.no_server_tag"
+msgstr "Няма таг за сървър"
+
+msgid "profile.menus.remove_avatar"
+msgstr "Премахване на аватар"
+
+msgid "profile.menus.remove_banner"
+msgstr "Премахване на банер"
+
+msgid "profile.menus.reset_avatar"
+msgstr "Нулиране на аватар"
+
+msgid "profile.menus.reset_banner"
+msgstr "Нулиране на банер"
+
+msgid "profile.menus.server_tag"
+msgstr "Таг на сървъра"
+
+msgid "profile.name_style.8bit"
+msgstr "8Bit"
+
+msgid "profile.name_style.effect"
+msgstr "Ефект"
+
 msgid "profile.name_style.font"
 msgstr "Шрифт"
+
+msgid "profile.name_style.gummy"
+msgstr "Гъми"
+
+msgid "profile.name_style.headbang"
+msgstr "Клатене на глава"
+
+msgid "profile.name_style.jellybean"
+msgstr "Желиран бонбон"
+
+msgid "profile.name_style.journal"
+msgstr "Дневник"
+
+msgid "profile.name_style.medieval"
+msgstr "Средновековен"
+
+msgid "profile.name_style.modern"
+msgstr "Модерен"
+
+msgid "profile.name_style.monkey_bars"
+msgstr "Лостове"
+
+msgid "profile.name_style.neon"
+msgstr "Неоново"
+
+msgid "profile.name_style.pop"
+msgstr "Поп"
+
+msgid "profile.name_style.surprise_me"
+msgstr "Изненадай ме"
+
+msgid "profile.name_style.tempo"
+msgstr "Темпо"
+
+msgid "profile.name_style.toon"
+msgstr "Анимация"
+
+msgid "profile.name_style.vampyre"
+msgstr "Вампир"
+
+msgid "profile.styles.display_name_style"
+msgstr "Стил за име на екрана"
+
+msgid "profile.styles.hide_styles"
+msgstr "Скриване на стиловете"
+
+msgid "profile.styles.main_profile"
+msgstr "Потребителски профил"
+
+msgid "profile.styles.show_styles"
+msgstr "Покажи стилове"
+
+msgid "profile.styles.theme_banner"
+msgstr "Тема и банер"
+
+msgid "profile.view_full_profile"
+msgstr "Преглед на целия профил"
+
+msgid "rail.direct_messages"
+msgstr "Директни съобщения"
+
+msgid "reactions.remove_reaction"
+msgstr "Премахни реакция"
+
+msgid "reactions.votes"
+msgstr "Гласове"
+
+msgid "search.clear_search"
+msgstr "Изчисти търсенето"
+
+msgid "search.from_user"
+msgstr "От конкретен потребител"
+
+msgid "search.has_type"
+msgstr "Включва конкретен тип данни"
+
+msgid "search.in_channel"
+msgstr "Изпрати конкретен канал"
+
+msgid "search.mentions_user"
+msgstr "Споменава конкретен потребител"
+
+msgid "server_dialogs.channel"
+msgstr "канал"
+
+msgid "server_dialogs.channel_type"
+msgstr "Тип канал"
+
+msgid "server_dialogs.community"
+msgstr "общност"
+
+msgid "server_dialogs.create_a_server"
+msgstr "Създай сървър"
+
+msgid "server_dialogs.create_category"
+msgstr "Създаване на категория"
+
+msgid "server_dialogs.create_my_own"
+msgstr "Създай мой собствен"
+
+msgid "server_dialogs.for_a_club"
+msgstr "За клуб или общност"
+
+msgid "server_dialogs.for_me_and_my_friends"
+msgstr "За мен и приятелите ми"
+
+msgid "server_dialogs.forum"
+msgstr "Форум"
+
+msgid "server_dialogs.generate_a_new_link"
+msgstr "Генериране на нова връзка"
+
+msgid "server_dialogs.invite_link"
+msgstr "Връзка за покана"
+
+msgid "server_dialogs.invites_should_look_like"
+msgstr "Поканите трябва да изглеждат така"
+
+msgid "server_dialogs.leave_without_notifying_other_members"
+msgstr "Напускане, без да уведомяваш членовете"
+
+msgid "server_dialogs.link_expires_in_30_minutes"
+msgstr "Твоята връзка за покана изтича след 30 минути."
+
+msgid "server_dialogs.max_number_of_uses"
+msgstr "Максимален брой използвания"
+
+msgid "server_dialogs.new_category"
+msgstr "Нова категория"
+
+msgid "server_dialogs.new_channel"
+msgstr "новканал"
+
+msgid "server_dialogs.paste_an_invite_link_or_code_to_join_a_s"
+msgstr "Въведи поканата по-долу, за да се присъединиш към съществуващ сървър"
+
+msgid "server_dialogs.search_friends"
+msgstr "Търсене на приятели"
+
+msgid "server_dialogs.text_channel_detail"
+msgstr "Изпращане на съобщения, изображения, GIF-ове, емоджита, мнения и игри на думи"
+
+msgid "server_dialogs.voice_channel_detail"
+msgstr "Прекарвай време с приятелите си чрез гласова или видеовръзка или споделяне на екрана"
+
+msgid "server_dialogs.you_ve_been_invited_to_join_a_server"
+msgstr "Получи покана да се присъединиш към сървър"
+
+msgid "server_settings.audit_log.unknown_integration"
+msgstr "Неизвестно интегриране"
+
+msgid "server_settings.audit_log.unknown_user"
+msgstr "Непознат потребител"
+
+msgid "server_settings.bans"
+msgstr "Банове"
+
+msgid "server_settings.editor.choose_image"
+msgstr "Избор на изображение"
+
+msgid "server_settings.editor.clear_permissions"
+msgstr "Изчистване на разрешенията"
+
+msgid "server_settings.editor.display_role_members_separately_from_onl"
+msgstr "Показва членовете на ролята разделени от останалите."
+
+msgid "server_settings.editor.members_use_the_color_of_the_highest_rol"
+msgstr "Членовете използват цвета за най-високата роля, която имат в списъка с роли."
+
+msgid "server_settings.editor.no_permissions_found"
+msgstr "Не са намерени разрешения"
+
+msgid "server_settings.editor.note_members_with_the_mention_everyone_h"
+msgstr "Забележка: Членовете с разрешението „Спомени @everyone, @here, и всички роли“ винаги ще могат да пингнат тази роля."
+
+msgid "server_settings.editor.search_permissions"
+msgstr "Търсене на разрешения"
+
+msgid "server_settings.editor.this_role_is_automatically_managed_by_di"
+msgstr "Тази роля се управлява автоматично от Discord за Усилване на сървър. Не може да се припише ръчно на членове или да се изтрие."
+
+msgid "server_settings.editor.you_cannot_clear_permissions_because_it"
+msgstr "Не можеш да изчистваш разрешенията, защото така ще премахнеш едно или повече от разрешенията си."
+
+msgid "server_settings.editor.you_cannot_modify_this_permission_becaus"
+msgstr "Не можеш да променяш това разрешение, защото премахването му ще го премахне от теб."
+
+msgid "server_settings.engagement.system_messages"
+msgstr "Системни съобщения"
+
+msgid "server_settings.expressions.animated_emoji"
+msgstr "Анимирани емотикони"
+
+msgid "server_settings.expressions.free_slots"
+msgstr "Безплатни слотове"
+
+msgid "server_settings.expressions.get_the_party_started_by_uploading_an_em"
+msgstr "Започнете партито, като качите емотикон"
 
 msgid "server_settings.expressions.upload"
 msgstr "Качване"
 
+msgid "server_settings.expressions.uploading"
+msgstr "Качване…"
+
+msgid "server_settings.list.copy_role_id"
+msgstr "Копиране на ID на роля"
+
+msgid "server_settings.list.duplicate_role"
+msgstr "Дублирана роля"
+
+msgid "server_settings.list.members_use_the_color_of_the_highest_rol"
+msgstr "Членовете използват цвета за най-високата роля, която имат в този списък. Плъзнете ролите, за да ги пренаредите."
+
+msgid "server_settings.list.need_help_with_permissions"
+msgstr "Имате нужда от помощ за разрешенията?"
+
+msgid "server_settings.list.no_roles"
+msgstr "Няма роли"
+
+msgid "server_settings.list.organize_your_members"
+msgstr "Организирай членовете си"
+
+msgid "server_settings.list.search_roles"
+msgstr "Търсене на роли"
+
+msgid "server_settings.members.add_members"
+msgstr "Добавяне на членове"
+
+msgid "server_settings.members.add_members_2"
+msgstr "Добавяне на членове"
+
+msgid "server_settings.members.members_cannot_be_manually_added_or_remo"
+msgstr "Членовете не могат да бъдат ръчно добавяни или премахвани от тази роля"
+
+msgid "server_settings.members.not_all_members_are_shown_use_search_to"
+msgstr "Не всички членове са показани, използвай „Търсене“, за да намериш конкретни членове"
+
+msgid "server_settings.members.search_members_2"
+msgstr "Търсене на членове"
+
+msgid "server_settings.moderation.all_actions"
+msgstr "Всички действия"
+
+msgid "server_settings.moderation.all_messages_will_be_filtered_for_sensit"
+msgstr "Всички съобщения ще се филтрират за чувствително мултимедийно съдържание с изображения."
+
+msgid "server_settings.moderation.all_users"
+msgstr "Всички потребители"
+
+msgid "server_settings.moderation.ban_reason"
+msgstr "Причина за бана"
+
+msgid "server_settings.moderation.filter_by_action"
+msgstr "Филтриране по действие"
+
+msgid "server_settings.moderation.filter_by_user"
+msgstr "Филтриране по потребител"
+
+msgid "server_settings.moderation.filter_messages_from_all_members"
+msgstr "Филтриране на съобщенията от всички членове"
+
+msgid "server_settings.moderation.filter_messages_from_server_members_with"
+msgstr "Филтриране на съобщения от членове на сървъра без роли"
+
+msgid "server_settings.moderation.high"
+msgstr "Високо"
+
+msgid "server_settings.moderation.highest"
+msgstr "Най-високо"
+
+msgid "server_settings.moderation.load_more"
+msgstr "Зареждане на още"
+
+msgid "server_settings.moderation.low"
+msgstr "Ниско"
+
+msgid "server_settings.moderation.members_of_the_server_must_meet_the_foll_2"
+msgstr "Членовете на сървъра трябва да отговарят на следните критерии, преди да могат да изпращат съобщения. Ако член има присвоена роля и включването в сървъра не е активирано, това не важи."
+
+msgid "server_settings.moderation.messages_from_server_members_without_a_r"
+msgstr "Съобщенията от членове на сървъра без роли ще се филтрират за чувствително мултимедийно съдържание с изображения."
+
+msgid "server_settings.moderation.messages_will_not_be_filtered_for_sensit"
+msgstr "Съобщенията няма да се филтрират за чувствително мултимедийно съдържание с изображения."
+
+msgid "server_settings.moderation.moderators_must_have_two_factor_authenti"
+msgstr "Модераторите трябва да имат активирано двойно удостоверяване, за да могат да банват, изгонват или задават таймаут за членове, както и за да изтриват съобщения."
+
+msgid "server_settings.moderation.must_have_a_verified_email_on_their_disc"
+msgstr "Трябва да имат потвърден имейл в акаунта си в Discord."
+
+msgid "server_settings.moderation.must_have_a_verified_phone_on_their_disc"
+msgstr "Трябва да имат потвърден телефонен номер, в акаунта си в Discord."
+
+msgid "server_settings.moderation.no_bans"
+msgstr "Няма банове"
+
+msgid "server_settings.moderation.no_logs_yet"
+msgstr "Все още няма записи"
+
+msgid "server_settings.moderation.no_reason_provided"
+msgstr "Не е посочена причина"
+
+msgid "server_settings.moderation.once_moderators_begin_moderating_you_can"
+msgstr "Когато модераторите започнат да модерират, можеш да модерираш модерирането от тук."
+
+msgid "server_settings.moderation.previous"
+msgstr "Назад"
+
+msgid "server_settings.moderation.require_2fa_for_moderator_actions"
+msgstr "Необходимост от двойно удостоверяване за действията на модератор"
+
+msgid "server_settings.moderation.revoke_ban"
+msgstr "Отмяна на бан"
+
+msgid "server_settings.moderation.search_bans_by_user_id_or_username"
+msgstr "Търсене на банове по потребителски ID или потребителско име"
+
+msgid "server_settings.moderation.server_ban_list"
+msgstr "Списък с банове за сървъра"
+
+msgid "server_settings.moderation.this_is_awkward"
+msgstr "Това е неприятно"
+
+msgid "server_settings.moderation.this_option_is_not_available_for_communi"
+msgstr "Тази опция не е налична за сървъри на общности."
+
+msgid "server_settings.moderation.unrestricted"
+msgstr "Неограничено"
+
+msgid "server_settings.moderation.we_broke_something_come_back_later"
+msgstr "Счупихме нещо. Върни се по-късно."
+
+msgid "server_settings.moderation.you_haven_t_banned_anybody_nbut_if_and_w"
+msgstr "Не си банвал(а) никого...\n, но ако и когато се наложи, не се колебай!"
+
+msgid "server_settings.ownership.check_your_email_we_sent_you_a_verificat"
+msgstr "Провери си имейла: изпратихме ти код за потвърждение. Въведи го тук, за да потвърдиш, че наистина си ти."
+
+msgid "server_settings.ownership.didn_t_receive_a_code_or_it_expired_rese"
+msgstr "Не получи код или е изтекъл? Поискай повторно изпращане."
+
+msgid "server_settings.ownership.partnered_or_verified_servers_must_reach"
+msgstr "Партньорските или проверените сървъри трябва да се свържат с екипа на общността за заявки за прехвърляне на собственост. Нашите програми за партньори и проверени сървъри обаче в момента са поставени на пауза и не могат да обработват никакви заявки."
+
+msgid "server_settings.ownership.verification_code_sent"
+msgstr "Кодът за потвърждение е изпратен."
+
+msgid "server_settings.ownership.you_didn_t_enter_the_server_name_correct"
+msgstr "Не си въвел правилно името на сървъра"
+
+msgid "server_settings.people.12_hours"
+msgstr "12 часа"
+
+msgid "server_settings.people.24_hours"
+msgstr "24 часа"
+
+msgid "server_settings.people.2_hours"
+msgstr "2 часа"
+
+msgid "server_settings.people.6_hours"
+msgstr "6 часа"
+
+msgid "server_settings.people.before_searching_we_need_to_index_this_s"
+msgstr "Преди търсенето, трябва да направим индекс на този сървър. Дай ни малко време."
+
+msgid "server_settings.people.bot_invite"
+msgstr "Покана на бот"
+
+msgid "server_settings.people.create_an_invite_link_anyone_can_use_to"
+msgstr "Създай връзка за покана, която всеки може да използва, за да се присъедини или покани приятели директно."
+
+msgid "server_settings.people.create_invite_link"
+msgstr "Създаване на връзка за покана"
+
+msgid "server_settings.people.enable_invites"
+msgstr "Активиране на покани"
+
+msgid "server_settings.people.engaged_in_suspected_spam_activity"
+msgstr "Участие в потенциална спам дейност"
+
+msgid "server_settings.people.integration"
+msgstr "Интегриране"
+
+msgid "server_settings.people.just_now"
+msgstr "току-що"
+
+msgid "server_settings.people.manual_verification"
+msgstr "Ръчно потвърждение"
+
 msgid "server_settings.people.more_options"
-msgstr "още опции"
+msgstr "Повече опции"
+
+msgid "server_settings.people.no_members_match_these_search_results"
+msgstr "Няма членове, които да отговарят на това търсене."
+
+msgid "server_settings.people.pause_dms"
+msgstr "Поставяне на директните съобщения на пауза"
+
+msgid "server_settings.people.pause_invites"
+msgstr "Покани, поставени на пауза"
+
+msgid "server_settings.people.recent_members"
+msgstr "Скорошни членове"
+
+msgid "server_settings.people.search_by_username_or_id"
+msgstr "Търсене по потребителско име или ID"
+
+msgid "server_settings.people.security_actions"
+msgstr "Действия по сигурността"
+
+msgid "server_settings.people.sent_excessive_dms_to_non_friend_server"
+msgstr "Изпратени прекомерен брой директни съобщения до членове на сървъра, които не са приятели, през последните 24 часа"
+
+msgid "server_settings.people.sort"
+msgstr "Сортирай"
+
+msgid "server_settings.people.student_hub"
+msgstr "Ученически хъб"
+
+msgid "server_settings.people.temporarily_stop_new_direct_messages_fro"
+msgstr "Временно спри изпращането на директни съобщения между членове в сървъра си. Приятелите ще могат да си изпращат директни съобщения помежду си, модераторите ще могат да изпращат директни съобщения до членовете, както и приложенията ще могат да изпращат директни съобщения до членове."
+
+msgid "server_settings.people.temporarily_stop_new_members_from_joinin"
+msgstr "Временно спри новите членове от присъединяване към този сървър чрез покана или рекламни връзки."
+
+msgid "server_settings.people.twitch_integration"
+msgstr "Twitch (интегриране)"
+
+msgid "server_settings.people.user_can_t_talk_in_server_until_they_cha"
+msgstr "Потребителят не може да говори в сървър, докато не промени името си като член"
+
+msgid "server_settings.people.youtube_integration"
+msgstr "YouTube (интегриране)"
+
+msgid "server_settings.profile.no_inactive_channel"
+msgstr "Няма неактивен канал"
+
+msgid "server_settings.profile.no_level"
+msgstr "Няма ниво"
+
+msgid "server_settings.profile.no_system_messages"
+msgstr "Никакви съобщения от системата"
+
+msgid "server_settings.profile.prompt_members_to_reply_to_welcome_messa"
+msgstr "Подкани членовете да отговорят на приветствени съобщения със стикер."
+
+msgid "server_settings.profile.remove_background"
+msgstr "Премахване на фона"
+
+msgid "server_settings.profile.send_a_message_when_someone_boosts_this"
+msgstr "Изпрати съобщение, когато някой усили този сървър."
+
+msgid "server_settings.profile.send_a_random_welcome_message_when_someo"
+msgstr "Изпрати произволно съобщение за добре дошли, когато някой се присъедини към този сървър."
+
+msgid "server_settings.profile.send_helpful_tips_for_server_setup"
+msgstr "Изпращай полезни съвети за настройване на сървър."
+
+msgid "server_settings.profile.server_invite_background"
+msgstr "Фон на покана за сървър"
+
+msgid "server_settings.profile.show_boost_progress_bar"
+msgstr "Показване лентата за състоянието на усилването"
+
+msgid "server_settings.profile.this_will_determine_whether_members_who"
+msgstr "Това определя дали членовете, които не са задали изрично настройки за известията, ще получават такива за всяко съобщение, изпратено в сървъра."
+
+msgid "server_settings.profile.upload_background"
+msgstr "Качване на фон"
+
+msgid "server_settings.profile.we_recommend_an_image_of_at_least_512x51"
+msgstr "Препоръчваме изображение с размер поне 512x512."
+
+msgid "server_settings.role_is_locked_because_it_is_a_higher_ra"
+msgstr "Ролята е заключена, защото е по-висок ранг от най-високата ти роля."
+
+msgid "server_settings.role_is_locked_because_it_is_your_highes"
+msgstr "Ролята е заключена, защото това е ролята ти с най-висок ранг. Попитай някой с по-висок ранг или собственик на сървъра за помощ."
+
+msgid "settings.accessibility"
+msgstr "Достъпност"
 
 msgid "settings.account"
-msgstr "Account"
+msgstr "Акаунт"
+
+msgid "settings.account.account_info"
+msgstr "Информация за акаунта"
+
+msgid "settings.account.close_your_account"
+msgstr "Затвори акаунта си"
+
+msgid "settings.account.delete_account"
+msgstr "Изтриване на акаунт"
+
+msgid "settings.account.disable_account"
+msgstr "Деактивиране на акаунт"
+
+msgid "settings.account.disable_your_account"
+msgstr "Деактивирай своя акаунт"
+
+msgid "settings.account.hide"
+msgstr "Скрий"
+
+msgid "settings.account.multi_factor_authentication"
+msgstr "Многофакторно удостоверяване"
+
+msgid "settings.account.password_and_security"
+msgstr "Парола и сигурност"
+
+msgid "settings.account.permanently_close_your_account"
+msgstr "Завинаги затвори своя акаунт."
+
+msgid "settings.account.reveal"
+msgstr "Покажи"
+
+msgid "settings.account.status"
+msgstr "Статус на акаунта"
+
+msgid "settings.account.temporarily_disable_your_account"
+msgstr "Временно деактивирай своя акаунт."
+
+msgid "settings.activity.allow_friends_to_receive_a_push_notifica"
+msgstr "Позволи на приятели да получават известие, когато се появиш онлайн."
+
+msgid "settings.activity.allow_members_that_you_interact_with_the"
+msgstr "Нека членовете, с които общуваш най-често, да получават известие, когато започнеш стрийминг в малки сървъри."
+
+msgid "settings.activity.automatically_share_my_activity_when_joi"
+msgstr "Автоматично споделяне на активността ми при присъединяване към сървър"
+
+msgid "settings.activity.do_not_share_in_any_servers"
+msgstr "Не споделяй в никакви сървъри"
+
+msgid "settings.activity.server_settings_ignored_when_not_sharing"
+msgstr "Настройките на сървъра се игнорират, когато не е налице споделяне"
+
+msgid "settings.activity.share_activity_information_from_games_an"
+msgstr "Споделяй информация за активността от игрите и свързаните приложения, които използвам, включително кога и как се ангажирам."
+
+msgid "settings.activity.share_in_all_servers"
+msgstr "Споделяне във всички сървъри"
+
+msgid "settings.activity.share_in_servers_with_200_or_fewer_membe"
+msgstr "Споделяй в сървъри с 200 или по-малко членове"
+
+msgid "settings.activity.share_my_activity"
+msgstr "Споделяне на дейността ми"
+
+msgid "settings.activity.share_when_i_come_online"
+msgstr "Споделяй, когато съм на линия"
+
+msgid "settings.activity.share_when_i_start_streaming"
+msgstr "Сподели, когато започна стрийминг"
+
+msgid "settings.activity.show_fewer_servers"
+msgstr "Показване на по-малко сървъри"
+
+msgid "settings.activity.toggle_all_off"
+msgstr "Изключване на всички"
+
+msgid "settings.activity.toggle_all_on"
+msgstr "Включване на всички"
+
+msgid "settings.activity.what_activity_i_share"
+msgstr "Каква дейност споделям"
+
+msgid "settings.activity.where_i_share_activity"
+msgstr "Където споделям дейност"
+
+msgid "settings.activity.your_activity_is_always_shared_with_your"
+msgstr "Твоята дейност винаги се споделя с твоите приятели."
+
+msgid "settings.activity_privacy"
+msgstr "Поверителност на дейностите"
+
+msgid "settings.advanced.show_diagnostic_settings"
+msgstr "Показване на диагностичните настройки"
+
+msgid "settings.appearance.app_icon"
+msgstr "Икона на приложението"
+
+msgid "settings.appearance.chat_box"
+msgstr "Поле за чат"
+
+msgid "settings.appearance.colours"
+msgstr "Цветове"
+
+msgid "settings.appearance.default_themes"
+msgstr "Теми по подразбиране"
+
+msgid "settings.appearance.select_a_language"
+msgstr "Избери език"
+
+msgid "settings.appearance.show_send_message_button"
+msgstr "Показвай бутона за изпращане на съобщение"
+
+msgid "settings.appearance.streamer_mode"
+msgstr "Стрийминг режим"
+
+msgid "settings.billing"
+msgstr "Таксуване"
+
+msgid "settings.billing.payment_methods"
+msgstr "Методи на плащане"
+
+msgid "settings.blocked.blocked_accounts"
+msgstr "Блокирани акаунти"
+
+msgid "settings.blocked.ignore_block"
+msgstr "Игнориране и блокиране"
+
+msgid "settings.blocked.ignored_accounts"
+msgstr "Игнорирани акаунти"
 
 msgid "settings.camera.camera"
 msgstr "Камера"
 
+msgid "settings.camera.test_video"
+msgstr "Тестово видео"
+
+msgid "settings.connected_apps"
+msgstr "Свързани приложения"
+
+msgid "settings.data_privacy"
+msgstr "Данни и поверителност"
+
+msgid "settings.data_privacy.how_discord_uses_data"
+msgstr "Как Discord използва моите данни"
+
+msgid "settings.default_keybinds.add_reaction"
+msgstr "Добави реакция"
+
+msgid "settings.default_keybinds.default_keybinds"
+msgstr "Клавишни комбинации по подразбиране"
+
+msgid "settings.default_keybinds.drag_and_drop"
+msgstr "Плъзни и пусни"
+
+msgid "settings.default_keybinds.edit_message"
+msgstr "Редактиране на съобщение"
+
+msgid "settings.default_keybinds.miscellaneous"
+msgstr "Разни"
+
+msgid "settings.default_keybinds.navigate_forward_and_backward_in_page_hi"
+msgstr "Навигация напред и назад в историята на страниците"
+
 msgid "settings.default_keybinds.navigation"
-msgstr "навигация"
+msgstr "Навигация"
+
+msgid "settings.default_keybinds.open_context_menu"
+msgstr "Отваряне на контекстното меню"
+
+msgid "settings.default_keybinds.show_keyboard_shortcuts_list"
+msgstr "Показване на списък с клавишни комбинации"
+
+msgid "settings.default_keybinds.start_drag_and_drop"
+msgstr "Начало на плъзгане и пускане"
+
+msgid "settings.default_keybinds.these_shortcuts_work_when_focused_on_a_m"
+msgstr "Тези преки пътища работят, когато фокусът е върху съобщение."
+
+msgid "settings.default_keybinds.toggle_emoji_picker"
+msgstr "Превключване на избирането на емотикони"
+
+msgid "settings.default_keybinds.toggle_gif_picker"
+msgstr "Превключи избиране на GIF"
+
+msgid "settings.default_keybinds.toggle_mute"
+msgstr "Превключване на изключване на звука"
+
+msgid "settings.default_keybinds.toggle_quickswitcher"
+msgstr "Превключване на QuickSwitcher"
+
+msgid "settings.default_keybinds.upload_a_file"
+msgstr "Качване на файл"
+
+msgid "settings.default_keybinds.voice_and_video"
+msgstr "Глас и видео"
+
+msgid "settings.developer.developer_mode"
+msgstr "Режим на разработчик"
+
+msgid "settings.devices.mic_test"
+msgstr "Проверка на микрофона"
 
 msgid "settings.devices.microphone"
 msgstr "Микрофон"
 
+msgid "settings.devices.microphone_volume"
+msgstr "Сила на звука на микрофона"
+
+msgid "settings.devices.playing_back_your_beautiful_voice"
+msgstr "Възпроизвеждаме красивия ти глас"
+
+msgid "settings.devices.speaker_volume"
+msgstr "Сила на звука на говорителя"
+
+msgid "settings.devices.stop_testing"
+msgstr "Спри тестването"
+
+msgid "settings.edit_profiles"
+msgstr "Редактиране на профили"
+
+msgid "settings.editor.back_to_settings"
+msgstr "Обратно към настройките"
+
+msgid "settings.editor.color_intensity"
+msgstr "Цветови интензитет"
+
+msgid "settings.editor.dark_mode"
+msgstr "Тъмен режим"
+
+msgid "settings.editor.gradient_direction"
+msgstr "Посока на градиент"
+
+msgid "settings.editor.light_mode"
+msgstr "Светъл режим"
+
 msgid "settings.editor.reset"
 msgstr "Нулиране"
+
+msgid "settings.experience"
+msgstr "Изживяване"
+
+msgid "settings.footer.whats_new"
+msgstr "Какво е новото?"
+
+msgid "settings.games.add_game"
+msgstr "Добавяне на игра"
+
+msgid "settings.games.added_games"
+msgstr "Добавени игри"
+
+msgid "settings.games.current_game"
+msgstr "Текуща игра"
+
+msgid "settings.games.no_games_added"
+msgstr "Няма добавени игри"
+
+msgid "settings.games.now_playing"
+msgstr "Сега играеш!"
+
+msgid "settings.games_apps"
+msgstr "Игри и приложения"
+
+msgid "settings.general.enable_hardware_acceleration"
+msgstr "Активиране на хардуерно ускоряване"
+
+msgid "settings.general.hardware_acceleration_is_disabled_which"
+msgstr "Хардуерното ускоряване е деактивирано, което влошава работата на системата и качеството на визуалните елементи."
+
+msgid "settings.gift_inventory.redeem_codes"
+msgstr "Активирай кодове"
+
+msgid "settings.keybinds.add_a_keybind"
+msgstr "Добавяне на клавишна комбинация"
+
+msgid "settings.keybinds.custom_keybinds"
+msgstr "Персонализирани клавишни комбинации"
+
+msgid "settings.keybinds.disable_keybind"
+msgstr "Деактивиране на клавишна комбинация"
+
+msgid "settings.keybinds.edit_keybind"
+msgstr "Редактиране на клавишна комбинация"
+
+msgid "settings.keybinds.enable_keybind"
+msgstr "Активиране на клавишна комбинация"
+
+msgid "settings.keybinds.keybind"
+msgstr "Клавишна комбинация"
+
+msgid "settings.keybinds.keybind_action"
+msgstr "Действие при клавишна комбинация"
+
+msgid "settings.keybinds.keybinds_are_custom_keyboard_shortcuts_t"
+msgstr "Клавишните комбинации са персонализирани клавишни преки пътища, които ти позволяват да извършваш определени действия в Discord, без да се налага да навигираш през менютата."
+
+msgid "settings.keybinds.remove_keybind"
+msgstr "Премахване на клавишна комбинация"
+
+msgid "settings.keybinds.you_haven_t_added_any_custom_keybinds_ye"
+msgstr "Все още не си добавил(а) собствени клавишни комбинации."
+
+msgid "settings.language_time"
+msgstr "Език и час"
+
+msgid "settings.log_out_question"
+msgstr "Сигурен/на ли си, че искаш да излезеш?"
+
+msgid "settings.messages.12_hour"
+msgstr "12 часа"
+
+msgid "settings.messages.24_hour"
+msgstr "24 часа"
+
+msgid "settings.messages.adjust_the_size_of_the_chat_font"
+msgstr "Настрой размера на шрифта на чата."
+
+msgid "settings.messages.adjust_the_spacing_between_message_group"
+msgstr "Коригиране на разстоянието между групи съобщения."
+
+msgid "settings.messages.always_animate"
+msgstr "Да се анимират винаги"
+
+msgid "settings.messages.always_underline_links"
+msgstr "Нека връзките винаги да се подчертават"
+
+msgid "settings.messages.animate_on_interaction"
+msgstr "Да се анимират при взаимодействие"
+
+msgid "settings.messages.apply_saturation_setting_to_custom_color"
+msgstr "Прилагане на настройката за наситеност към персонализираните цветове"
+
+msgid "settings.messages.enable_reduced_motion"
+msgstr "Активирай намалено движение"
+
+msgid "settings.messages.faster"
+msgstr "По-бързо"
+
+msgid "settings.messages.in_names"
+msgstr "В имена"
+
+msgid "settings.messages.make_links_stand_out_more"
+msgstr "Направи връзките да се открояват повече."
+
+msgid "settings.messages.minimum_notification_duration"
+msgstr "Минимална продължителност на известието"
+
+msgid "settings.messages.never_animate"
+msgstr "Да не се анимират никога"
+
+msgid "settings.messages.play_animated_emoji"
+msgstr "Пусни анимирани емотикони"
+
+msgid "settings.messages.play_sticker_animations"
+msgstr "Възпроизвеждане на анимации на стикери"
+
+msgid "settings.messages.reduced_motion"
+msgstr "Намалено движение"
+
+msgid "settings.messages.saturation"
+msgstr "Наситеност"
+
+msgid "settings.messages.show_embeds_and_link_previews"
+msgstr "Показване на вграждания и визуализация на връзки"
+
+msgid "settings.messages.show_emoji_reactions"
+msgstr "Покажи емоджи реакциите"
+
+msgid "settings.messages.show_image_descriptions"
+msgstr "Показване на описания на изображенията"
+
+msgid "settings.messages.show_on_off_indicators"
+msgstr "Показване на индикатори за включване/изключване"
+
+msgid "settings.messages.slower"
+msgstr "По-бавно"
+
+msgid "settings.messages.space_between_message_groups"
+msgstr "Пространство между групи за съобщения"
+
+msgid "settings.messages.spacious"
+msgstr "Просторно"
+
+msgid "settings.messages.text_readability"
+msgstr "Четимост на текст"
+
+msgid "settings.messages.text_size_in_chat"
+msgstr "Размер на текст в чат"
+
+msgid "settings.messages.time_format"
+msgstr "Формат за час"
+
+msgid "settings.messages.visual_density"
+msgstr "Визуална плътност"
+
+msgid "settings.messages.what_happened_to_all_the_beans"
+msgstr "какво се случи с всички бобчета"
 
 msgid "settings.messages.zoom_level"
 msgstr "Увеличение"
 
+msgid "settings.messaging.all_servers"
+msgstr "Всички сървъри"
+
+msgid "settings.messaging.allow_dms_and_friend_requests_from_other"
+msgstr "Разрешаване на ДС и покани за приятелство от други членове в този сървър"
+
+msgid "settings.messaging.allow_dms_and_friend_requests_from_other_2"
+msgstr "Разреши директни съобщения и покани за приятелство от други членове на сървъра"
+
+msgid "settings.messaging.allow_dms_from_other_members_in_this_ser"
+msgstr "Разрешаване на ДС от други членове в този сървър"
+
+msgid "settings.messaging.allow_friend_requests_from"
+msgstr "Разреши покани за приятелство от..."
+
+msgid "settings.messaging.authorised_apps"
+msgstr "Оторизирани приложения"
+
+msgid "settings.messaging.automatically_filter_suspected_spam_mess"
+msgstr "Автоматично филтрирай предполагаеми спам съобщения"
+
+msgid "settings.messaging.connected_games"
+msgstr "Свързани игри"
+
+msgid "settings.messaging.content_filters"
+msgstr "Филтри за съдържание"
+
+msgid "settings.messaging.control_who_can_send_you_friend_requests"
+msgstr "Определяй кой може да ти изпраща покани за приятелство и как да се появяват."
+
+msgid "settings.messaging.direct_message_dm_permissions"
+msgstr "Разрешения за директно съобщение (ДС)"
+
+msgid "settings.messaging.direct_messages_and_friend_requests"
+msgstr "Директни съобщения и покани за приятелство"
+
+msgid "settings.messaging.discord_can_filter_out_some_messages_tha"
+msgstr "Discord може да филтрира някои съобщения, които съдържат спам. Тези съобщения отиват в папка Спам."
+
+msgid "settings.messaging.do_you_want_to_also_apply_this_change_to"
+msgstr "Искаш ли да приложиш тази промяна за всичките си съществуващи сървъри? Можеш също така да деактивираш директните съобщения на индивидуални сървъри, като отвориш страницата с настройки на съответния сървър."
+
+msgid "settings.messaging.do_you_want_to_also_apply_this_change_to_2"
+msgstr "Искаш ли да приложиш тази промяна за всичките си съществуващи сървъри? Можеш също така да деактивираш заявките за съобщения на индивидуални сървъри, като отвориш страницата за настройки на съответния сървър."
+
+msgid "settings.messaging.don_t_filter_spam"
+msgstr "Да не се филтрира спам"
+
+msgid "settings.messaging.everyone"
+msgstr "Всички"
+
+msgid "settings.messaging.filter_all_spam"
+msgstr "Филтриране на целия спам"
+
+msgid "settings.messaging.filter_messages_from_non_friends_recomme"
+msgstr "Филтрирай съобщения от хора, които не са приятели (Препоръчано)"
+
+msgid "settings.messaging.filter_messages_from_server_members_you"
+msgstr "Филтриране на съобщения от членове на сървъра, които може да познаваш."
+
+msgid "settings.messaging.friend_of_friends"
+msgstr "Приятел на приятели"
+
+msgid "settings.messaging.friend_request_permissions"
+msgstr "Разрешения за покани за приятелство"
+
+msgid "settings.messaging.manage_your_games_in_authorised_apps"
+msgstr "Управлявай игрите си в оторизирани приложения"
+
+msgid "settings.messaging.message_requests_2"
+msgstr "Заявки за съобщения"
+
+msgid "settings.messaging.messaging_in_connected_games"
+msgstr "Съобщения в свързани игри"
+
 msgid "settings.messaging.no"
 msgstr "Не"
+
+msgid "settings.messaging.server_members"
+msgstr "Членове на сървъра"
+
+msgid "settings.messaging.server_members_can_only_send_you_friend"
+msgstr "Членовете на сървъра могат да ти изпращат покани за приятелство само от сървъри, в които също разрешаваш директни съобщения."
+
+msgid "settings.messaging.server_privacy"
+msgstr "Поверителност на сървъра"
+
+msgid "settings.messaging.spam_filters"
+msgstr "Филтри за спам"
 
 msgid "settings.messaging.yes"
 msgstr "Да"
 
+msgid "settings.messaging_permissions"
+msgstr "Разрешения за чат"
+
 msgid "settings.messengers.code"
 msgstr "код"
+
+msgid "settings.nitro"
+msgstr "Nitro"
 
 msgid "settings.notifications"
 msgstr "известия"
 
+msgid "settings.notifications.badges"
+msgstr "Значки"
+
+msgid "settings.notifications.enable_desktop_notifications"
+msgstr "Активиране на десктоп известия"
+
+msgid "settings.notifications.enable_taskbar_flashing"
+msgstr "Активиране на мигане в лентата на задачите"
+
+msgid "settings.notifications.enable_unread_message_badge"
+msgstr "Активиране на бадж за непрочетено съобщение"
+
+msgid "settings.notifications.friends_come_online"
+msgstr "Приятели, минали онлайн"
+
+msgid "settings.notifications.hide_advanced_notification_settings"
+msgstr "Скрий разширените настройки за известията"
+
+msgid "settings.notifications.mobile_notification_delay"
+msgstr "Забавяне на известията на мобилното устройство"
+
+msgid "settings.notifications.show_advanced_notification_settings"
+msgstr "Покажи разширени настройки за известията"
+
+msgid "settings.notifications.shows_a_red_badge_on_the_app_icon_when_y"
+msgstr "Показва червен бадж върху иконата на приложението, когато имате непрочетени съобщения."
+
+msgid "settings.plugins.installed"
+msgstr "Инсталирано"
+
+msgid "settings.profile.advanced_mode_give_me_all_the_buttons_an"
+msgstr "Режим за напреднали: дайте да видим всички бутони и клавишни комбинации!"
+
+msgid "settings.profile.automatic_gain_control"
+msgstr "Автоматично регулиране на усилването"
+
+msgid "settings.profile.automatically_adjust_microphone_volume_t"
+msgstr "Автоматично регулирай силата на звука на микрофона, за да го поддържаш ясен и постоянен."
+
+msgid "settings.profile.bypass_system_audio_input_processing"
+msgstr "Заобикаляне на обработката на входящо аудио в системата"
+
+msgid "settings.profile.controls_how_much_sound_discord_transmits"
+msgstr "Контролира колко звук Discord предава от микрофона ти."
+
+msgid "settings.profile.echo_cancellation"
+msgstr "Заглушаване на ехото"
+
+msgid "settings.profile.hide_advanced_voice_settings"
+msgstr "Скриване на разширените гласови настройки"
+
+msgid "settings.profile.input_profile"
+msgstr "Входящ профил"
+
+msgid "settings.profile.input_sensitivity"
+msgstr "Чувствителност на входа"
+
+msgid "settings.profile.noise_suppression"
+msgstr "Потискане на шума"
+
+msgid "settings.profile.pure_audio_open_mic_with_no_processing"
+msgstr "Само аудио: отворен микрофон без обработка"
+
+msgid "settings.profile.push_to_talk_keybind"
+msgstr "Клавишна комбинация Push-to-Talk"
+
+msgid "settings.profile.show_advanced_voice_settings"
+msgstr "Показване на разширените гласови настройки"
+
+msgid "settings.profile.studio"
+msgstr "Студио"
+
+msgid "settings.profile.voice_isolation"
+msgstr "Гласова изолация"
+
+msgid "settings.registered_games"
+msgstr "Регистрирани игри"
+
+msgid "settings.soundboard.choose_a_server"
+msgstr "Избиране на сървър"
+
+msgid "settings.soundboard.soundboard_volume"
+msgstr "Сила на звука на звуковото табло"
+
+msgid "settings.soundboard.the_sound_used_has_been_removed_from_the"
+msgstr "Използваният звук е премахнат от сървъра, от който е дошъл. Избиране на друг звук."
+
+msgid "settings.sounds.disable_all_notification_sounds"
+msgstr "Деактивирай всички звуци за известия"
+
+msgid "settings.sounds.enable_disable_sounds_for_new_messages_a"
+msgstr "Активирай/деактивирай звуците за нови съобщения и входящи повиквания."
+
+msgid "settings.sounds.incoming_ring"
+msgstr "Входящо позвъняване"
+
+msgid "settings.sounds.new_message"
+msgstr "Ново съобщение"
+
+msgid "settings.sounds.stream_started"
+msgstr "Стриймът започна"
+
+msgid "settings.sounds.stream_stopped"
+msgstr "Стриймът спря"
+
+msgid "settings.sounds.user_join"
+msgstr "Присъединяване на потребител"
+
+msgid "settings.sounds.user_leave"
+msgstr "Напускане на потребител"
+
+msgid "settings.sounds.viewer_join"
+msgstr "Присъединяване на зрители"
+
+msgid "settings.sounds.viewer_leave"
+msgstr "Напускане на зрители"
+
+msgid "settings.sounds.volume"
+msgstr "Сила на звука"
+
+msgid "settings.streaming.allows_others_to_see_a_preview_of_your_s"
+msgstr "Позволява на другите да видят предварителен преглед на стрийма ти, преди да се присъединят."
+
+msgid "settings.streaming.show_stream_previews"
+msgstr "Показване на предварителните прегледи на стрийма"
+
 msgid "settings.system"
-msgstr "Система"
+msgstr "Системни"
+
+msgid "settings.view.make_discord_yours_only_with_nitro"
+msgstr "Направи Discord по свой вкус. Само с Nitro."
+
+msgid "settings.view.preview_theme"
+msgstr "Преглед на тема"
+
+msgid "settings.voice_video"
+msgstr "Глас и видео"
+
+msgid "sidebar.dms.official"
+msgstr "ОФИЦИАЛНО"
+
+msgid "sidebar.top.boost_goal"
+msgstr "Усилване на целта"
+
+msgid "sidebar.top.channels_and_roles"
+msgstr "Канали и роли"
+
+msgid "sidebar.voice.connected_on_another_client"
+msgstr "Свързан на друг клиент"
+
+msgid "signin.account_disabled"
+msgstr "Акаунтът е деактивиран"
+
+msgid "signin.account_scheduled_for_deletion"
+msgstr "Планирано е изтриването на акаунта"
+
+msgid "signin.check_your_phone"
+msgstr "Провери телефона си!"
+
+msgid "signin.email_or_phone"
+msgstr "Имейл или телефонен номер"
+
+msgid "signin.enter_2fa_verification_code"
+msgstr "Въведи 2FA код за потвърждение"
+
+msgid "signin.field_required"
+msgstr "Това поле е задължително."
+
+msgid "signin.forgot_your_password"
+msgstr "Забравена парола?"
+
+msgid "signin.log_in_with_qr_code"
+msgstr "Влезте с QR код"
+
+msgid "signin.multi_factor_authentication"
+msgstr "Многофакторно удостоверяване"
+
+msgid "signin.need_an_account"
+msgstr "Трябва ти акаунт?"
+
+msgid "signin.not_me_start_over"
+msgstr "Не съм аз, започни отначало"
+
+msgid "signin.or_sign_in_with_a_passkey"
+msgstr "Или влез с ключ за достъп"
+
+msgid "signin.password"
+msgstr "Парола"
+
+msgid "signin.register"
+msgstr "Регистриране"
+
+msgid "signin.restore_account"
+msgstr "Възстановяване на акаунт"
+
+msgid "signin.so_excited_to_see_you_again"
+msgstr "Толкова се радваме да те видим отново!"
+
+msgid "signin.use_a_backup_code"
+msgstr "Използване на резервен код"
+
+msgid "signin.use_a_code_sent_to_your_phone"
+msgstr "Използвай код, изпратен на телефона ти"
+
+msgid "signin.welcome_back"
+msgstr "Добре дошли отново!"
+
+msgid "spelling.add_to_dictionary"
+msgstr "Добави към речника"
+
+msgid "standard_theme.ash"
+msgstr "Пепеляво"
+
+msgid "status.dnd_description"
+msgstr "Няма да получаваш десктоп известия"
+
+msgid "status.do_not_disturb"
+msgstr "Не ме безпокой"
+
+msgid "status.for_15_minutes"
+msgstr "За 15 минути"
+
+msgid "status.for_1_hour"
+msgstr "За 1 час"
+
+msgid "status.for_24_hours"
+msgstr "За 24 часа"
+
+msgid "status.for_3_days"
+msgstr "За 3 дни"
+
+msgid "status.for_8_hours"
+msgstr "За 8 часа"
+
+msgid "status.forever"
+msgstr "Завинаги"
+
+msgid "status.idle"
+msgstr "Не се използва"
+
+msgid "status.invisible"
+msgstr "Невидим"
+
+msgid "status.invisible_description"
+msgstr "Ще се виждаш като офлайн"
+
+msgid "status.playing"
+msgstr "Играе"
 
 msgid "status.today"
 msgstr "днес"
 
+msgid "status.user_settings"
+msgstr "Потребителски настройки"
+
+msgid "switcher.1_week"
+msgstr "1 седмица"
+
+msgid "switcher.2_weeks"
+msgstr "2 седмици"
+
+msgid "switcher.3_days"
+msgstr "3 дни"
+
+msgid "switcher.add_another_answer"
+msgstr "Добави друг отговор"
+
+msgid "switcher.allow_multiple_answers"
+msgstr "Разрешаване на повече от един отговор"
+
+msgid "switcher.create_a_poll"
+msgstr "Създаване на анкета"
+
+msgid "switcher.previous_channels"
+msgstr "Предходни канали"
+
+msgid "switcher.what_question_do_you_want_to_ask"
+msgstr "Какъв въпрос искаш да зададеш?"
+
+msgid "switcher.where_would_you_like_to_go"
+msgstr "Къде искаш да отидеш?"
+
+msgid "tag_card.private_server"
+msgstr "Частен сървър"
+
+msgid "tag_card.the_server_has_limited_who_can_see_this"
+msgstr "Сървърът е ограничил кой може да вижда този профил."
+
+msgid "tag_card.unable_to_load_server_profile"
+msgstr "Сървърният профил не може да се зареди"
+
+msgid "tag_card.unknown_server"
+msgstr "Неизвестен сървър"
+
+msgid "thread.any_changes_you_made_will_be_lost_if_you"
+msgstr "Всички направени от теб промени ще се изгубят, ако излезеш сега."
+
+msgid "thread.are_you_sure_you_want_to_go"
+msgstr "Наистина ли искаш да си тръгнеш?"
+
+msgid "thread.back_to_editing"
+msgstr "Назад към редактирането"
+
+msgid "thread.enter_a_message_to_start_the_conversatio"
+msgstr "Въведи съобщение, за да започнеш разговора!"
+
+msgid "thread.exit"
+msgstr "Изход"
+
+msgid "thread.new_thread"
+msgstr "Нова тема"
+
+msgid "thread.only_people_you_invite_and_moderators_ca"
+msgstr "Може да се вижда само от хората, които си поканил(а), и от модераторите"
+
+msgid "thread.private_thread"
+msgstr "Частна тема"
+
+msgid "timeline.view.jump_to_original_message"
+msgstr "Прескачане към оригиналното съобщение"
+
+msgid "timeline.view.jump_to_present"
+msgstr "Прескачане към настоящето"
+
+msgid "timeline.view.this_is_the_beginning_of_this_server"
+msgstr "Това е началото на този сървър."
+
+msgid "timeline.view.you_are_viewing_a_reply"
+msgstr "Ти преглеждаш отговор."
+
+msgid "timeline.view.you_re_viewing_older_messages"
+msgstr "Преглеждаш по-стари съобщения"
+
 msgid "uploads.got_it"
 msgstr "Разбрах"
+
+msgid "uploads.you_can_add_comments_before_uploading"
+msgstr "Можеш да добавиш коментари преди качване."
+
+msgid "window_bar.help"
+msgstr "Помощ"
+
+msgid "window_bar.inbox"
+msgstr "Входяща поща"
+
+msgid "window_bar.jump_to_message"
+msgstr "Прескочи към съобщението"
+
+msgid "window_bar.mark_all_as_read"
+msgstr "Отбелязване на всички като прочетени"
+
+msgid "window_bar.unreads"
+msgstr "Непрочетени"

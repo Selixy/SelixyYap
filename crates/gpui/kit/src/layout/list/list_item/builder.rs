@@ -2,6 +2,7 @@ use std::rc::Rc;
 
 use gpui::{AnyElement, App, ClickEvent, ElementId, IntoElement, MouseDownEvent, StyleRefinement};
 
+use super::ListInks;
 use crate::Listener;
 
 #[derive(IntoElement)]
@@ -15,6 +16,7 @@ pub struct ListItem {
     pub(super) selected: bool,
     pub(super) unread: bool,
     pub(super) muted: bool,
+    pub(super) inks: Option<ListInks>,
     pub(super) click: Option<Listener<ClickEvent>>,
     pub(super) context_menu: Option<Listener<MouseDownEvent>>,
     pub(super) dwell: Option<Rc<dyn Fn(&mut App)>>,
@@ -33,6 +35,7 @@ impl ListItem {
             selected: false,
             unread: false,
             muted: false,
+            inks: None,
             click: None,
             context_menu: None,
             dwell: None,

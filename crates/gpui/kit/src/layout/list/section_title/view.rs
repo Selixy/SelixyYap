@@ -4,14 +4,14 @@ use gpui::{
 };
 
 use super::SectionTitle;
-use crate::{Glyph, Icon, RichText, color, metrics, theme};
+use crate::{Glyph, Icon, channel_text, color, metrics, theme};
 
 const CHEVRON: f32 = 12.0;
 
 impl RenderOnce for SectionTitle {
     fn render(self, _window: &mut Window, cx: &mut App) -> impl IntoElement {
         let theme = theme(cx);
-        let (muted, text) = (color(theme.muted), color(theme.text));
+        let (muted, text) = (color(channel_text(cx)), color(theme.text));
         let chevron = self.collapsed.map(|collapsed| {
             let icon = if collapsed {
                 Icon::ChevronRight
@@ -34,7 +34,7 @@ impl RenderOnce for SectionTitle {
             .line_height(px(metrics::SMALL_LINE_HEIGHT))
             .font_weight(FontWeight::MEDIUM)
             .text_color(muted)
-            .child(div().min_w_0().truncate().child(RichText::new(self.label)))
+            .child(div().min_w_0().truncate().child(self.label))
             .children(chevron)
             .child(div().flex_1())
             .children(self.trailing)

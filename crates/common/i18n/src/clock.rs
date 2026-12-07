@@ -210,7 +210,16 @@ fn month_in<Tz: TimeZone>(zone: &Tz, seconds: u64) -> String
 where
     Tz::Offset: std::fmt::Display,
 {
-    at(zone, seconds).format("%b %Y").to_string()
+    let then = at(zone, seconds);
+    let language = language();
+    if language.is_english() {
+        return then.format("%b %Y").to_string();
+    }
+    format!(
+        "{} {}",
+        short_month_name(then.month(), language),
+        then.year()
+    )
 }
 
 fn profile_day_in<Tz: TimeZone>(zone: &Tz, seconds: u64) -> String
@@ -291,7 +300,8 @@ fn calendar_in<Tz: TimeZone>(
 where
     Tz::Offset: std::fmt::Display,
 {
-    near_in(zone, seconds, now, twelve_hour).unwrap_or_else(|| day_in(zone, seconds, dates))
+    near_in(zone, seconds, now, twelve_hour)
+        .unwrap_or_else(|| date_text(&at(zone, seconds), dates, false))
 }
 
 fn near_in<Tz: TimeZone>(zone: &Tz, seconds: u64, now: u64, twelve_hour: bool) -> Option<String>
@@ -304,12 +314,13 @@ where
     let language = language();
     let weekday = weekday_name(then.weekday(), language);
     let say = |text: &'static str| phrase(language, text, &time, weekday, "");
+    let known = |text: &'static str| language.is_english() || tr_in(language, text) != text;
     Some(match days {
         0 => say("Today at {time}"),
         -1 => say("Yesterday at {time}"),
         1 => say("Tomorrow at {time}"),
-        -6..=-2 if language.is_english() => say("Last {weekday} at {time}"),
-        2..=6 if language.is_english() => say("{weekday} at {time}"),
+        -6..=-2 if known("Last {weekday} at {time}") => say("Last {weekday} at {time}"),
+        2..=6 if known("{weekday} at {time}") => say("{weekday} at {time}"),
         _ => return None,
     })
 }
@@ -505,7 +516,7 @@ mod tests {
         );
         assert_eq!(
             calendar_in(&utc, now - 7 * day, now, false, DateFormat::DayMonthYear),
-            "29 September 2026"
+            "29/09/2026"
         );
         assert_eq!(
             calendar_in(&utc, now + day, now, false, DateFormat::DayMonthYear),
@@ -514,6 +525,29 @@ mod tests {
         assert_eq!(
             calendar_in(&utc, now + 4 * day, now, false, DateFormat::DayMonthYear),
             "Saturday at 23:30"
+        );
+    }
+
+    #[test]
+    fn calendar_times_read_as_the_web_client_in_french() {
+        let now: u64 = 1_791_329_400;
+        let utc = FixedOffset::east_opt(0).unwrap();
+        let day = 86_400;
+        crate::i18n::pin_language(Language::from_code("fr"));
+        let zone = chrono::FixedOffset::east_opt(0).unwrap();
+        assert_eq!(month_in(&zone, 1_791_329_400), "oct. 2026");
+        let said = [-60, -6 * day, 4 * day].map(|step: i64| {
+            let seconds = now.checked_add_signed(step).unwrap_or_default();
+            calendar_in(&utc, seconds, now, false, DateFormat::DayMonthYear)
+        });
+        crate::i18n::pin_language(None);
+        assert_eq!(
+            said,
+            [
+                "Aujourd\u{2019}hui à 23:29",
+                "mercredi dernier à 23:30",
+                "samedi à 23:30",
+            ]
         );
     }
 

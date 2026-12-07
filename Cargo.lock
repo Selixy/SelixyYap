@@ -3097,6 +3097,7 @@ dependencies = [
  "filedescriptor",
  "flume",
  "foreign-types",
+ "freetype-sys",
  "futures",
  "gpui-macros",
  "gpui_collections",
@@ -7809,7 +7810,7 @@ checksum = "2ab42ca02749e120097e328d91d415325bdf43b1c72c4c8badf37375fe40a813"
 
 [[package]]
 name = "selixyyap"
-version = "0.1.1"
+version = "0.1.2"
 dependencies = [
  "anyhow",
  "selixyyap-core",
@@ -7860,6 +7861,7 @@ dependencies = [
  "selixyyap-gpui-kit",
  "selixyyap-look",
  "selixyyap-markdown",
+ "selixyyap-theme",
 ]
 
 [[package]]
@@ -7881,6 +7883,7 @@ dependencies = [
  "gpui",
  "selixyyap-chat-core",
  "selixyyap-core",
+ "selixyyap-gpui-constants",
  "selixyyap-gpui-kit",
  "selixyyap-look",
  "selixyyap-profile",
@@ -8188,14 +8191,22 @@ version = "0.1.0"
 dependencies = [
  "gpui",
  "selixyyap-chat",
+ "selixyyap-client",
  "selixyyap-core",
  "selixyyap-expressions",
  "selixyyap-gpui-call",
  "selixyyap-gpui-kit",
  "selixyyap-gpui-nav",
  "selixyyap-gpui-session",
+ "selixyyap-gpui-words",
  "selixyyap-markdown",
+ "selixyyap-nav",
+ "selixyyap-spell",
  "selixyyap-suggest",
+ "selixyyap-theme",
+ "selixyyap-words",
+ "serde_json",
+ "tempfile",
 ]
 
 [[package]]
@@ -8209,8 +8220,10 @@ dependencies = [
  "selixyyap-gpui-kit",
  "selixyyap-gpui-nav",
  "selixyyap-gpui-session",
+ "selixyyap-gpui-words",
  "selixyyap-look",
  "selixyyap-nav",
+ "selixyyap-theme",
 ]
 
 [[package]]
@@ -8241,6 +8254,7 @@ dependencies = [
  "selixyyap-look",
  "selixyyap-nav",
  "selixyyap-notify",
+ "selixyyap-server-settings",
 ]
 
 [[package]]
@@ -8294,6 +8308,8 @@ dependencies = [
  "selixyyap-desktop-policy",
  "selixyyap-gpui-kit",
  "selixyyap-layout",
+ "selixyyap-plugins",
+ "selixyyap-words",
  "tokio",
  "tracing",
 ]
@@ -8311,6 +8327,7 @@ dependencies = [
  "selixyyap-gpui-screens-common",
  "selixyyap-gpui-session",
  "selixyyap-layout",
+ "selixyyap-plugins",
  "selixyyap-settings",
  "serde",
 ]
@@ -8321,11 +8338,14 @@ version = "0.1.0"
 dependencies = [
  "directories",
  "gpui",
+ "image",
+ "resvg 0.45.1",
  "selixyyap-call",
  "selixyyap-chat",
  "selixyyap-core",
  "selixyyap-gpui-kit",
  "selixyyap-gpui-session",
+ "selixyyap-gpui-words",
  "selixyyap-layout",
  "selixyyap-look",
  "selixyyap-markdown",
@@ -8344,6 +8364,18 @@ dependencies = [
  "selixyyap-core",
  "selixyyap-gpui-kit",
  "selixyyap-gpui-session",
+]
+
+[[package]]
+name = "selixyyap-gpui-words"
+version = "0.1.0"
+dependencies = [
+ "gpui",
+ "selixyyap-gpui-kit",
+ "selixyyap-gpui-session",
+ "selixyyap-plugins",
+ "selixyyap-spell",
+ "selixyyap-words",
 ]
 
 [[package]]
@@ -8378,6 +8410,7 @@ name = "selixyyap-layout"
 version = "0.1.0"
 dependencies = [
  "selixyyap-core",
+ "selixyyap-plugins",
  "selixyyap-spell",
  "serde",
  "serde_json",
@@ -8425,6 +8458,7 @@ dependencies = [
 name = "selixyyap-model"
 version = "0.1.0"
 dependencies = [
+ "encoding_rs",
  "gif",
  "image",
  "memmap2",
@@ -8489,6 +8523,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "selixyyap-plugins"
+version = "0.1.0"
+dependencies = [
+ "serde",
+ "serde_json",
+ "tempfile",
+ "zip",
+]
+
+[[package]]
 name = "selixyyap-profile"
 version = "0.1.0"
 dependencies = [
@@ -8527,6 +8571,7 @@ dependencies = [
  "gif",
  "image",
  "rand 0.9.5",
+ "reqwest 0.13.5",
  "rustls",
  "selixyyap-discord",
  "selixyyap-i18n",
@@ -8612,6 +8657,16 @@ dependencies = [
  "selixyyap-i18n",
  "serde",
  "serde_json",
+]
+
+[[package]]
+name = "selixyyap-words"
+version = "0.1.0"
+dependencies = [
+ "selixyyap-plugins",
+ "serde_json",
+ "tempfile",
+ "tracing",
 ]
 
 [[package]]

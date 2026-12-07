@@ -1,10 +1,10 @@
 use gpui::{
-    AnchoredPositionMode, AnyElement, App, InteractiveElement, IntoElement, ParentElement,
-    RenderOnce, Window, anchored, deferred, div, prelude::FluentBuilder, px,
+    AnchoredPositionMode, AnyElement, App, InteractiveElement, IntoElement, MouseButton,
+    ParentElement, RenderOnce, Window, anchored, deferred, div, prelude::FluentBuilder, px,
 };
 
 use super::Popout;
-use crate::{floating_surface, metrics};
+use crate::floating_surface;
 
 impl ParentElement for Popout {
     fn extend(&mut self, elements: impl IntoIterator<Item = AnyElement>) {
@@ -24,7 +24,12 @@ impl RenderOnce for Popout {
             .occlude()
             .children(self.content)
             .when_some(self.dismiss, |surface, dismiss| {
-                surface.on_mouse_down_out(move |_, window, cx| dismiss(window, cx))
+                surface.on_mouse_down_out(move |event, window, cx| {
+                    dismiss(window, cx);
+                    if event.button == MouseButton::Left {
+                        cx.stop_propagation();
+                    }
+                })
             });
         let mode = if self.local {
             AnchoredPositionMode::Local
@@ -36,7 +41,7 @@ impl RenderOnce for Popout {
                 .position_mode(mode)
                 .position(self.position)
                 .anchor(self.anchor)
-                .snap_to_window_with_margin(px(metrics::FLOATING_WINDOW_MARGIN))
+                .snap_to_window_with_margin(px(self.margin))
                 .child(surface),
         )
         .with_priority(self.priority)

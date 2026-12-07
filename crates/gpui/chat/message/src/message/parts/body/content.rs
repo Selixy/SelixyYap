@@ -46,6 +46,21 @@ fn thinking(message: &ChatMessage, cx: &App) -> AnyElement {
         .into_any_element()
 }
 
+pub(super) fn edited_alone(view: &Message, cx: &App) -> Option<AnyElement> {
+    let message = &view.message;
+    let alone = message.edited && message.notice.is_none() && message.flags & LOADING == 0;
+    (alone && laid(view, cx).is_blank()).then(|| {
+        div()
+            .mt(px(metrics::SPACE_XXS))
+            .h(px(EDITED_LINE_HEIGHT))
+            .line_height(px(EDITED_LINE_HEIGHT))
+            .text_size(px(EDITED_TEXT_SIZE))
+            .text_color(color(theme(cx).muted))
+            .child(tr("message.edited"))
+            .into_any_element()
+    })
+}
+
 pub(super) fn text(view: &Message, cx: &App) -> Option<AnyElement> {
     let message = &view.message;
     if message.flags & LOADING != 0 {
@@ -54,14 +69,8 @@ pub(super) fn text(view: &Message, cx: &App) -> Option<AnyElement> {
     let body = laid(view, cx);
     let edited = (message.edited && message.notice.is_none()).then(|| tr("message.edited"));
     let muted = color(theme(cx).muted);
-    if body.plain().trim().is_empty() {
-        return edited.map(|edited| {
-            div()
-                .text_size(px(EDITED_TEXT_SIZE))
-                .text_color(muted)
-                .child(edited)
-                .into_any_element()
-        });
+    if body.is_blank() {
+        return None;
     }
     let look = Look {
         ink: ink(message, cx),

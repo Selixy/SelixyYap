@@ -2,8 +2,7 @@ use gpui::{AnyElement, IntoElement, ParentElement, Styled, px};
 use selixyyap_core::i18n::tr;
 use selixyyap_gpui_kit::Switch;
 
-use super::with_preview;
-use crate::common::{Ui, line, link, note, setting_row};
+use crate::common::{Ui, line, link, note, page_section, setting_row};
 use crate::pages::inputs::accessibility::widgets::{
     Mark, field_row, nothing, options, scale, switch_row,
 };
@@ -32,7 +31,7 @@ pub(crate) fn text_section(ui: Ui<'_>) -> AnyElement {
         ),
         pseudonyms(ui),
     ];
-    with_preview(ui, "settings.messages.text_readability", rows)
+    page_section(ui, tr("settings.messages.text_readability"), rows)
 }
 
 pub(crate) fn density_section(ui: Ui<'_>) -> AnyElement {
@@ -69,7 +68,7 @@ pub(crate) fn density_section(ui: Ui<'_>) -> AnyElement {
             scale(ui, group_spacing(), 16.0 / 24.0),
         ),
     ];
-    with_preview(ui, "settings.messages.visual_density", rows)
+    page_section(ui, tr("settings.messages.visual_density"), rows)
 }
 
 fn group_spacing() -> Vec<Mark> {

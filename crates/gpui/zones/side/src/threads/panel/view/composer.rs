@@ -4,15 +4,14 @@ use selixyyap_core::{
     i18n::{self, tr},
 };
 use selixyyap_gpui_kit::{Button, ButtonKind, ButtonSize, Icon, IconButton, color, metrics, theme};
+use selixyyap_gpui_words::WordBubble;
 
 use crate::{found::send, threads::panel::state::ThreadPanel};
 
 impl ThreadPanel {
     fn banner(&self, cx: &Context<'_, Self>) -> Option<Div> {
         let state = self.session.read(cx).state();
-        let editing = self.editing(cx);
         let (words, ping) = match state.aside_compose() {
-            _ if editing => (tr("menus.edit_message").to_owned(), None),
             Some(Compose::Reply {
                 author, body, ping, ..
             }) => {
@@ -34,15 +33,10 @@ impl ThreadPanel {
                 .size(ButtonSize::Xs)
                 .on_click(move |_, window, cx| toggle(window, cx))
         });
-        let (tip, action): (_, fn() -> Action) = if editing {
-            (tr("common.cancel"), || Action::CancelEdit)
-        } else {
-            (tr("composer.cancel_reply"), || Action::CancelAsideCompose)
-        };
-        let cancel = send(&self.session, action);
+        let cancel = send(&self.session, || Action::CancelAsideCompose);
         let cancel = IconButton::new("thread-cancel", Icon::X)
             .size(ButtonSize::Xs)
-            .tooltip(tip)
+            .tooltip(tr("composer.cancel_reply"))
             .on_click(move |_, window, cx| cancel(window, cx));
         let banner = div()
             .flex()
@@ -70,7 +64,8 @@ impl ThreadPanel {
             return area;
         };
         if state.preview || state.can_write_in(&aside.room) {
-            area.children(self.banner(cx)).child(self.input.clone())
+            let field = WordBubble::keyed(&self.words, div(), cx).child(self.input.clone());
+            area.children(self.banner(cx)).child(field)
         } else if aside.ready {
             area.text_size(px(metrics::SMALL_TEXT_SIZE))
                 .text_color(color(theme(cx).muted))

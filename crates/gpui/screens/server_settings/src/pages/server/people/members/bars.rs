@@ -1,6 +1,9 @@
 // Le haut et le pied de la liste des membres : recherche, tri, taille de page et pagination.
 
-use gpui::{AnyElement, FontWeight, IntoElement, ParentElement, Styled, div, px};
+use gpui::{
+    AnyElement, Div, FontWeight, HighlightStyle, IntoElement, ParentElement, Styled, StyledText,
+    div, px,
+};
 use selixyyap_core::{
     application::{Action, MEMBER_PAGE_SIZES, MEMBER_SORTS, MemberInput, MembersPage},
     i18n::{fill, tr},
@@ -13,6 +16,17 @@ use crate::common::{Dropdown, MenuHost, Pager, Pick, Ui, button, line, note, pag
 
 const SIZE_WIDTH: f32 = 80.0;
 const SEARCH_WIDTH: f32 = 250.0;
+
+fn counted(ui: Ui<'_>, words: String, count: &str) -> Div {
+    let bold = words
+        .find(count)
+        .map(|at| (at..at + count.len(), HighlightStyle::from(FontWeight::BOLD)));
+    div()
+        .flex_1()
+        .text_size(px(metrics::TEXT_SIZE))
+        .text_color(ui.ink(|theme| theme.muted))
+        .child(StyledText::new(words).with_highlights(bold))
+}
 
 fn page_size(ui: Ui<'_>, page: &MembersPage) -> AnyElement {
     let chosen = MEMBER_PAGE_SIZES
@@ -62,7 +76,7 @@ pub(super) fn members_footer(ui: Ui<'_>, page: &MembersPage) -> AnyElement {
         .flex_none()
         .children(sized.then(|| note(ui, tr("server_settings.people.showing")).flex_none()))
         .children(sized.then(|| page_size(ui, page)))
-        .child(note(ui, words).flex_1())
+        .child(counted(ui, words, &count))
         .children(paged.then(|| {
             let spec = Pager {
                 id: "members",
@@ -118,7 +132,7 @@ pub(super) fn head(ui: Ui<'_>, page: &MembersPage) -> AnyElement {
             div()
                 .flex_1()
                 .text_size(px(metrics::TEXT_SIZE))
-                .font_weight(FontWeight::BOLD)
+                .font_weight(FontWeight::MEDIUM)
                 .child(words),
         )
         .children(search)

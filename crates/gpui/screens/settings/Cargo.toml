@@ -22,5 +22,6 @@ selixyyap-gpui-screens-common = { path = "../common" }
 selixyyap-gpui-profile = { path = "../profile" }
 selixyyap-gpui-session = { path = "../../zones/session" }
 selixyyap-layout = { path = "../../../common/layout" }
+selixyyap-plugins = { path = "../../../common/plugins" }
 selixyyap-settings = { path = "../../../common/settings" }
 serde.workspace = true

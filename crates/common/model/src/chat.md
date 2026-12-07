@@ -40,9 +40,9 @@ status, shared as the gateway parsed it.
 
 Only Discord says what people are doing.
 
-## `pub use selixyyap_discord::activity_feed::{Entry as FeedEntr`
+## `pub use selixyyap_discord::activity_feed::{`
 
-What the member list's Activity panel shows, from Discord's feed.
+What the member list's Activity panel shows, from Discord's feed (`FeedEntry`, `FeedKind`, `FeedPerson`).
 
 ## `FeedEntry`
 

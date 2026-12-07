@@ -1,7 +1,7 @@
 use gpui::{Context, Entity, Focusable, Window};
 use selixyyap_gpui_session::Session;
 
-use crate::composer::{Banner, Composer, Facts, Mode};
+use crate::composer::{Composer, Facts, Mode};
 
 impl Composer {
     pub(in crate::composer::state) fn sync(
@@ -12,10 +12,11 @@ impl Composer {
     ) {
         let app = session.read(cx).app();
         let state = &app.state;
-        let facts = Facts::of(app);
-        let wanted = match state.edit() {
-            Some(edit) if facts.banner == Some(Banner::Edit) => edit.text.as_str(),
-            _ => state.draft(),
+        let (facts, wanted) = if self.inline {
+            let text = state.edit().map_or("", |edit| edit.text.as_str());
+            (Facts::inline(app), text)
+        } else {
+            (Facts::of(app), state.draft())
         };
         let replaced = (self.input.read(cx).text() != wanted).then(|| wanted.to_owned());
         if let Some(text) = replaced {
@@ -24,7 +25,12 @@ impl Composer {
         if facts == self.facts {
             return;
         }
-        let moved = facts.room != self.facts.room || facts.banner != self.facts.banner;
+        let moved = if self.inline {
+            facts.edited != self.facts.edited
+        } else {
+            let closed = facts.edited.is_none() && self.facts.edited.is_some();
+            closed || facts.room != self.facts.room || facts.banner != self.facts.banner
+        };
         if moved && facts.mode == Mode::Writing {
             window.focus(&self.input.focus_handle(cx));
         }

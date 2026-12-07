@@ -1,5 +1,6 @@
 use gpui::Hsla;
 use selixyyap_core::network::Network;
+use selixyyap_gpui_kit::Motion;
 
 use super::{Avatar, Status};
 
@@ -21,6 +22,11 @@ impl Avatar {
 
     pub fn moving(mut self, moving: bool) -> Self {
         self.moving = moving;
+        self
+    }
+
+    pub fn in_card(mut self) -> Self {
+        self.motion = Motion::Card;
         self
     }
 }

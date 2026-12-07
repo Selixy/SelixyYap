@@ -24,6 +24,7 @@ pub struct Modal {
     pub(super) centered: bool,
     pub(super) palette: bool,
     pub(super) action_bar: bool,
+    pub(super) flush: Option<f32>,
 }
 
 impl Modal {
@@ -40,6 +41,7 @@ impl Modal {
             centered: false,
             palette: false,
             action_bar: false,
+            flush: None,
         }
     }
 

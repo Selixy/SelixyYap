@@ -1,7 +1,10 @@
-use gpui::{AnyElement, App, IntoElement, ParentElement, Styled, div, px};
+use gpui::{AnyElement, App, FontWeight, IntoElement, ParentElement, Styled, div, px};
 use selixyyap_chat_core::ChatContext;
 use selixyyap_core::chat::{ChatMessage, Embed, Placement};
-use selixyyap_gpui_kit::{color, metrics, rgb_color, theme};
+use selixyyap_gpui_kit::{
+    border_subtle, border_wash_color, color, embed_ground_color, metrics, rgb_color,
+};
+use selixyyap_theme::backdrop::NORMAL_BORDER_WASH;
 
 use super::{fields::fields, head::head};
 use crate::{
@@ -10,6 +13,7 @@ use crate::{
 };
 
 const EMBED_BAR: f32 = 4.0;
+const EMBED_LINE: f32 = 1.0;
 const EMBED_WIDTH: f32 = 520.0;
 const EMBED_PAD_TOP: f32 = 10.0;
 const EMBED_PAD_LEFT: f32 = 12.0;
@@ -23,7 +27,6 @@ fn embed(
     embed: &Embed,
     cx: &App,
 ) -> AnyElement {
-    let theme = theme(cx);
     let mut words = column()
         .flex_grow()
         .min_w_0()
@@ -39,23 +42,37 @@ fn embed(
     let footer = (!embed.footer.is_empty()).then(|| {
         div()
             .text_size(px(metrics::TIME_TEXT_SIZE))
+            .line_height(px(metrics::TINY_LINE_HEIGHT))
+            .font_weight(FontWeight::MEDIUM)
             .child(embed.footer.clone())
     });
-    let bar = embed.color.map_or(color(theme.edge), rgb_color);
+    let bar = embed
+        .color
+        .map_or_else(|| border_wash_color(NORMAL_BORDER_WASH, cx), rgb_color);
+    let outline = div()
+        .absolute()
+        .inset_0()
+        .border_t(px(EMBED_LINE))
+        .border_r(px(EMBED_LINE))
+        .border_b(px(EMBED_LINE))
+        .border_color(color(border_subtle(cx)))
+        .rounded_r(px(metrics::RADIUS_XS));
     let card = column()
         .max_w(px(EMBED_WIDTH))
         .gap(px(metrics::SPACE_XS))
-        .pt(px(EMBED_PAD_TOP))
+        .relative()
+        .pt(px(EMBED_PAD_TOP + EMBED_LINE))
         .pl(px(EMBED_PAD_LEFT))
-        .pr(px(EMBED_PAD_RIGHT))
-        .pb(px(EMBED_PAD_BOTTOM))
-        .bg(color(theme.raised))
+        .pr(px(EMBED_PAD_RIGHT + EMBED_LINE))
+        .pb(px(EMBED_PAD_BOTTOM + EMBED_LINE))
+        .bg(embed_ground_color(cx))
         .border_l(px(EMBED_BAR))
         .border_color(bar)
         .rounded(px(metrics::RADIUS_XS))
         .child(top)
         .children(gallery(message, ctx, Placement::Embed(place), cx))
-        .children(footer);
+        .children(footer)
+        .child(outline);
     column()
         .items_start()
         .w_full()

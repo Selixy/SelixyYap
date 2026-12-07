@@ -3,7 +3,10 @@ use selixyyap_chat_core::ChatContext;
 use selixyyap_core::chat::{ChatMessage, Embed, EmbedField};
 use selixyyap_gpui_kit::metrics;
 
-use crate::{accessories::rich::markdown::markdown, common::*};
+use crate::{
+    accessories::rich::markdown::{markdown, mentioning},
+    common::*,
+};
 
 const PER_ROW: usize = 3;
 
@@ -27,7 +30,14 @@ fn cell(
             size,
             cx,
         )))
-        .child(markdown(value, &field.value, message, ctx, size, cx))
+        .child(mentioning(
+            value,
+            (&field.value, &field.value_mentions),
+            message,
+            ctx,
+            size,
+            cx,
+        ))
 }
 
 pub(super) fn fields(

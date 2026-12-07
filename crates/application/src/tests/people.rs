@@ -1,9 +1,9 @@
 use super::*;
-use selixyyap_model::chat::{
-    GuildSettings, InvitesAction, JoinMethod, ListedMember, MembersQuery, RoleMember, ServerInvite,
-    ServerSettingsPage, SettingsSection,
-};
 use selixyyap_discord::ready::permission;
+use selixyyap_model::chat::{
+    GuildSettings, InvitesAction, JoinMethod, ListedMember, MembersQuery, Permission, RoleMember,
+    ServerInvite, ServerSettingsPage, SettingsSection,
+};
 
 const SERVER: &str = "discord:10";
 
@@ -247,6 +247,17 @@ fn a_listed_members_menu_acts_in_the_settings_server() {
         (query.text.as_str(), query.after.as_ref(), query.chunk()),
         ("", None, 250)
     );
+}
+
+#[test]
+fn a_members_roles_show_to_who_may_not_manage_roles() {
+    let mut app = granting(permission::MANAGE_NICKNAMES);
+    let mut helper = member(600, 2);
+    helper.roles = vec!["30".into()];
+    listing(&mut app, vec![member(500, 1), helper], None);
+    assert!(!app.may_in_server(SERVER, Permission::ManageRoles));
+    assert!(app.person_choices("600").contains(&MenuChoice::Roles));
+    assert!(!app.person_choices("500").contains(&MenuChoice::Roles));
 }
 
 fn invite(code: &str, inviter: &str, expires: Option<u64>) -> ServerInvite {

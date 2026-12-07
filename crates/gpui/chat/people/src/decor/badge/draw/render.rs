@@ -17,10 +17,15 @@ impl RenderOnce for Badge {
         let mark = |icon, tint| Glyph::new(icon).size(ICON).color(color(tint));
         match self.kind {
             BadgeKind::Bot => badge.child(label_tag(tr("looks.app"), None, colors)),
+            BadgeKind::VerifiedApp => badge.child(label_tag(
+                tr("looks.app"),
+                Some(Icon::VerifiedCheck),
+                colors,
+            )),
             BadgeKind::OriginalPoster => badge.child(label_tag(tr("message.op"), None, colors)),
             BadgeKind::Official => badge.child(label_tag(
                 tr("sidebar.dms.official"),
-                Some(Icon::Check),
+                Some(Icon::VerifiedCheck),
                 colors,
             )),
             BadgeKind::Tag(tag) => badge.child(server_tag(&tag, &self.ctx, colors)),

@@ -54,7 +54,7 @@ How many users' notes are kept before they're read afresh.
 
 ## `Frames`
 
-Profile frames' layers by SKU, as [`Discord::kept_frame`] gives them.
+Profile frames by SKU, as [`Discord::kept_frame`] gives them.
 
 ## `keep_note`
 

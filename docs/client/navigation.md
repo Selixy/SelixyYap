@@ -55,7 +55,8 @@ like the others, its place kept on this device and never sent to Discord
 (see [Large groups as servers](../bridges.md#large-groups-as-servers)).
 A right click on a server, a folder or an unread DM opens its menu, the
 one its row in the sidebar opens; a folder's marks its servers read, and
-it has none while they are.
+it has none while they are. While a folder is open, a folder's menu also
+offers Close All Folders, which closes them all on this device.
 In the GPUI window those menus list their entries in Discord's order and groups
 (`zones/nav/src/common/menu/look/layout.rs`): what the layout does not name,
 such as Archive or Copy Link on a server, is not shown. Muting and the
@@ -84,6 +85,8 @@ while selected, has a close button (an x), which closes the DM as its menu's
 Close DM does, or for a group asks to leave it as Leave Group does; in a
 server its name, which opens the server's menu, then its pinned channels,
 then each category's heading and channels. A category folds on a click,
+or from its menu's Collapse Category box; Collapse All Categories, offered
+while one is still open, folds every heading of the list,
 keeping the open channel, unread ones and busy voice channels, as
 Discord's does; under the pointer its heading offers a "+" that makes a
 channel in it, where this account may. A channel's row shows its kind's
@@ -119,7 +122,9 @@ that ask first or need more opening their dialog (see
 [dialogs](dialogs.md)). A menu
 taller than the window scrolls, kept inside it. A
 DM's menu mutes it for a time and, for its person, offers what their own
-menu does, with Invite to server and Apps in submenus.
+menu does, with Invite to server and Apps in submenus. A group DM's menu
+is Discord's: Mark As Read, Pin, Mute Conversation (for a time), Leave
+Group (asking first) and Copy Channel ID; it offers no call.
 
 In a Discord server, channels and categories drag to move them
 (`arrange.rs`): each category and

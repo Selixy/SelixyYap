@@ -3,48 +3,49 @@
 use std::ops::Range;
 
 use gpui::{
-    AnyElement, App, IntoElement, ParentElement, SharedString, Styled, div, px,
+    AnyElement, App, FontWeight, IntoElement, ParentElement, SharedString, Styled, Window, div,
+    px,
 };
 use selixyyap_core::{
-    application::{Action, Application, InviteInput, InvitesPage, ServerSettings, SettingsPage},
+    application::{Action, InviteInput, InvitesPage, ServerSettings, SettingsPage},
     chat::Permission,
     clock,
     i18n::tr,
 };
-use selixyyap_gpui_kit::{ButtonKind, ScrolledList, metrics};
+use selixyyap_gpui_kit::{ButtonKind, ButtonSize, ScrolledList, code_family, metrics};
 use selixyyap_server_settings::INVITE_COLUMNS;
 
 use super::{
-    row::invite_row,
+    row::{INVITE_GAP, REVOKE_SLOT, invite_row},
     tick::{Tick, counting},
 };
-use crate::{
-    common::{Env, Ui, button, heading, intro, line, stack, title},
-    pages::server::people::table::headings,
-};
+use crate::common::{Env, Ui, button, heading, line, note, stack, title};
 
-fn open(app: &Application) -> Option<(&ServerSettings, &InvitesPage)> {
-    let core = app.state.server_settings.as_ref()?;
-    match core.page.as_ref()? {
-        SettingsPage::Invites(page) => Some((core, &**page)),
-        _ => None,
-    }
-}
-
-fn rows(env: &Env, range: Range<usize>, cx: &App) -> Vec<AnyElement> {
+fn rows(env: &Env, range: Range<usize>, window: &Window, cx: &App) -> Vec<AnyElement> {
+    let mono = code_family(window);
     env.with(cx, |ui| {
-        let Some((core, page)) = open(ui.app) else {
-            return Vec::new();
+        let core = ui.app.state.server_settings.as_ref()?;
+        let page = match core.page.as_ref()? {
+            SettingsPage::Invites(page) => &**page,
+            _ => return None,
         };
         let roles = ui.app.server_roles(&core.server);
         let paused = page.paused(clock::now_ms() / 1000);
-        range
-            .filter_map(|index| {
-                let listed = page.invites.get(index)?;
-                Some(invite_row(ui, index, listed, (&roles, paused)))
-            })
-            .collect()
+        Some(
+            range
+                .filter_map(|index| {
+                    let listed = page.invites.get(index)?;
+                    Some(invite_row(
+                        ui,
+                        index,
+                        listed,
+                        (&roles, paused, mono.as_ref()),
+                    ))
+                })
+                .collect(),
+        )
     })
+    .flatten()
     .unwrap_or_default()
 }
 
@@ -71,7 +72,8 @@ fn actions(ui: Ui<'_>, core: &ServerSettings, page: &InvitesPage) -> AnyElement 
         label,
         kind,
         Some(ui.handle.send(|| Action::Invites(InviteInput::Security))),
-    );
+    )
+    .size(ButtonSize::Md);
     let create = ui.app.may(&core.server, Permission::CreateInvite).then(|| {
         button(
             "invites-create",
@@ -79,11 +81,49 @@ fn actions(ui: Ui<'_>, core: &ServerSettings, page: &InvitesPage) -> AnyElement 
             ButtonKind::Primary,
             Some(ui.handle.send(|| Action::Invites(InviteInput::Create))),
         )
+        .size(ButtonSize::Md)
     });
     line()
-        .child(div().flex_1().child(heading(ui, words)))
+        .child(
+            div()
+                .flex_1()
+                .child(note(ui, words).font_weight(FontWeight::MEDIUM)),
+        )
         .child(security)
         .children(create)
+        .into_any_element()
+}
+
+fn headings(ui: Ui<'_>) -> AnyElement {
+    let ink = ui.ink(|theme| theme.text);
+    let half = INVITE_GAP / 2.0;
+    let cells = INVITE_COLUMNS
+        .iter()
+        .enumerate()
+        .map(|(index, &(words, share))| {
+            let mut cell = div().flex().items_center().flex_basis(px(0.0));
+            cell.style().flex_grow = Some(f32::from(share));
+            cell.style().flex_shrink = Some(1.0);
+            let cell = match index {
+                0 | 1 => cell,
+                4 => cell.ml(px(half)),
+                _ => cell.mx(px(half)),
+            };
+            cell.text_size(px(metrics::TEXT_SIZE))
+                .line_height(px(metrics::NAV_LINE_HEIGHT))
+                .font_weight(FontWeight::MEDIUM)
+                .text_color(ink)
+                .whitespace_nowrap()
+                .child(tr(words))
+                .into_any_element()
+        });
+    div()
+        .flex()
+        .flex_row()
+        .items_center()
+        .w_full()
+        .children(cells)
+        .child(div().flex_none().w(px(REVOKE_SLOT)))
         .into_any_element()
 }
 
@@ -96,7 +136,7 @@ fn list(ui: Ui<'_>, count: usize, live: bool) -> AnyElement {
             if live {
                 window.use_keyed_state("invites-tick", cx, |_, cx| Tick::new(cx));
             }
-            rows(&env, range, cx)
+            rows(&env, range, window, cx)
         },
     )
     .into_any_element()
@@ -107,15 +147,24 @@ pub(crate) fn invites_page(ui: Ui<'_>, core: &ServerSettings, page: &InvitesPage
         .flex_1()
         .min_h_0()
         .gap(px(metrics::SPACE_SM))
-        .child(title(ui, tr("common.invites")))
-        .child(intro(
-            ui,
-            tr("server_settings.people.create_an_invite_link_anyone_can_use_to"),
-        ))
-        .child(actions(ui, core, page));
+        .child(
+            stack()
+                .gap(px(metrics::SPACE_XS))
+                .child(title(ui, tr("common.invites")))
+                .child(heading(
+                    ui,
+                    tr("server_settings.people.create_an_invite_link_anyone_can_use_to"),
+                )),
+        )
+        .child(
+            div()
+                .pt(px(metrics::SPACE_LG))
+                .pb(px(metrics::SPACE_SM))
+                .child(actions(ui, core, page)),
+        );
     if !page.invites.is_empty() {
         parts = parts
-            .child(headings(ui, INVITE_COLUMNS.iter().copied()))
+            .child(headings(ui))
             .child(list(ui, page.invites.len(), counting(page)));
     }
     parts.into_any_element()

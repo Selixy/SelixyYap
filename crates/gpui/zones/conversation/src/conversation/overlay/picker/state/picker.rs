@@ -1,9 +1,11 @@
+use std::collections::HashSet;
+
 use gpui::{
     AppContext, Context, Corner, Entity, EventEmitter, FocusHandle, Pixels, Point, ScrollHandle,
     Window,
 };
 use selixyyap_core::application::Action;
-use selixyyap_gpui_kit::TextInput;
+use selixyyap_gpui_kit::{Icon, TextInput};
 use selixyyap_gpui_session::Session;
 
 use super::Board;
@@ -19,6 +21,7 @@ pub(crate) enum PickerTab {
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub(crate) enum Target {
     Composer,
+    Editor,
     React(String),
 }
 
@@ -38,7 +41,10 @@ pub(in crate::conversation::overlay::picker) struct Open {
 }
 
 #[derive(Clone, Debug)]
-pub(crate) struct Insert(pub String);
+pub(crate) struct Insert {
+    pub text: String,
+    pub editor: bool,
+}
 
 pub(crate) struct Picker {
     pub(in crate::conversation::overlay::picker) session: Entity<Session>,
@@ -51,6 +57,7 @@ pub(crate) struct Picker {
     pub(in crate::conversation::overlay::picker) hover: Option<usize>,
     pub(in crate::conversation::overlay::picker) dismissed: Option<(PickerTab, Point<Pixels>)>,
     pub(in crate::conversation::overlay::picker) typed: u64,
+    pub(in crate::conversation::overlay::picker) folded: HashSet<String>,
 }
 
 impl EventEmitter<Insert> for Picker {}
@@ -61,7 +68,7 @@ impl Picker {
         window: &mut Window,
         cx: &mut Context<'_, Self>,
     ) -> Self {
-        let search = cx.new(TextInput::new);
+        let search = cx.new(|cx| TextInput::new(cx).leading(Icon::Search));
         cx.subscribe_in(&search, window, Self::typed).detach();
         cx.observe_in(&session, window, Self::follow).detach();
         Self {
@@ -75,6 +82,7 @@ impl Picker {
             hover: None,
             dismissed: None,
             typed: 0,
+            folded: HashSet::new(),
         }
     }
 

@@ -3,6 +3,8 @@ use super::{Rgba, oklab_mix};
 pub const INPUT_OPACITY_DARK: f32 = 0.1216;
 pub const INPUT_OPACITY_LIGHT: f32 = 0.0196;
 pub const BORDER_WASH: f32 = 0.1216;
+pub const NORMAL_BORDER_WASH: f32 = 0.2;
+pub const STRONG_BORDER_WASH: f32 = 0.4392;
 pub const ROW_HOVER_WASH: f32 = 0.1216;
 pub const HOVER_WASH: f32 = 0.1216;
 pub const ACTIVE_WASH: f32 = 0.2;

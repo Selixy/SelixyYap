@@ -54,7 +54,18 @@ impl Fields {
 impl Held {
     fn new(want: Want, cx: &mut Context<'_, ServerSettings>) -> Self {
         let input = cx.new(|cx| {
-            let input = TextInput::new(cx).placeholder(want.placeholder.clone());
+            let mut input = TextInput::new(cx)
+                .sunken()
+                .placeholder(want.placeholder.clone());
+            if let Some(icon) = want.leading {
+                input = input.leading(icon);
+            }
+            if want.small {
+                input = input.small();
+            }
+            if let Some(height) = want.area {
+                input = input.area(height);
+            }
             let mut input = match want.lines {
                 0 | 1 => input,
                 lines => input.multiline(lines),

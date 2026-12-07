@@ -1,6 +1,7 @@
 use std::rc::Rc;
 
 use gpui::{App, ClickEvent, SharedString, Window};
+use selixyyap_gpui_kit::Icon;
 
 #[derive(Clone)]
 pub struct Pick {
@@ -8,6 +9,7 @@ pub struct Pick {
     pub chosen: bool,
     pub danger: bool,
     pub disabled: bool,
+    pub icon: Option<Icon>,
     pub(super) action: Rc<dyn Fn(&ClickEvent, &mut Window, &mut App)>,
 }
 
@@ -21,6 +23,7 @@ impl Pick {
             chosen: false,
             danger: false,
             disabled: false,
+            icon: None,
             action: Rc::new(action),
         }
     }
@@ -37,6 +40,11 @@ impl Pick {
 
     pub fn danger(mut self) -> Self {
         self.danger = true;
+        self
+    }
+
+    pub fn icon(mut self, icon: Icon) -> Self {
+        self.icon = Some(icon);
         self
     }
 }

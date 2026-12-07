@@ -5,9 +5,7 @@ use gpui::{
 use selixyyap_call::{ringing, switch_prompt, who_is_here};
 use selixyyap_chat::{ChatContext, people::Avatar};
 use selixyyap_core::{application::Action, i18n, i18n::tr};
-use selixyyap_gpui_kit::{
-    Button, ButtonKind, Modal, RichText, color, floating_surface, metrics, theme,
-};
+use selixyyap_gpui_kit::{Button, ButtonKind, Modal, color, floating_surface, metrics, theme};
 use selixyyap_gpui_session::Session;
 
 use crate::common::{answer_buttons, dispatch, joins_muted};
@@ -36,7 +34,7 @@ pub(super) fn incoming(
         .truncate()
         .text_size(px(metrics::TITLE_TEXT_SIZE))
         .font_weight(FontWeight::BOLD)
-        .child(RichText::new(room.name.clone()));
+        .child(room.name.clone());
     let secondary = color(theme(cx).secondary);
     let card = floating_surface(cx)
         .occlude()

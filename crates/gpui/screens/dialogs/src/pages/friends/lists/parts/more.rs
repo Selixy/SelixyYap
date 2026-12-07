@@ -1,10 +1,11 @@
-// Le bouton « plus » d'un ami et son menu : appel vidéo, appel vocal, retirer l'ami.
+// Le bouton « plus » d'un ami et son menu : appel vidéo, appel vocal, retirer l'ami ;
+// le clic droit sur la ligne ouvre le menu d'une personne.
 
 use std::rc::Rc;
 
 use gpui::{
-    AnyElement, ClickEvent, Context, ElementId, Entity, IntoElement, ParentElement, Pixels, Point,
-    SharedString,
+    AnyElement, ClickEvent, Context, ElementId, Entity, InteractiveElement, IntoElement,
+    MouseButton, MouseDownEvent, ParentElement, Pixels, Point, SharedString, div,
 };
 use selixyyap_core::{
     application::{Action, PersonAsk},
@@ -12,6 +13,7 @@ use selixyyap_core::{
 };
 use selixyyap_dialogs::CONTEXT_MENU;
 use selixyyap_gpui_kit::{Icon, Menu, MenuItem, Popout};
+use selixyyap_gpui_nav::person_menu;
 use selixyyap_gpui_session::Session;
 
 use super::row::round;
@@ -25,6 +27,7 @@ type Make = Rc<dyn Fn() -> Action>;
 pub(in crate::pages::friends) struct Opened {
     pub(in crate::pages::friends) user: String,
     pub(in crate::pages::friends) at: Point<Pixels>,
+    pub(in crate::pages::friends) context: bool,
 }
 
 pub(in crate::pages::friends) fn more(
@@ -44,9 +47,31 @@ pub(in crate::pages::friends) fn more(
         friends.menu = Some(Opened {
             user: user.clone(),
             at: event.position(),
+            context: false,
         });
         cx.notify();
     }))
+}
+
+pub(in crate::pages::friends) fn on_right(
+    user: &str,
+    row: impl IntoElement,
+    cx: &Context<'_, Friends>,
+) -> AnyElement {
+    let user = user.to_owned();
+    let open = cx.listener(move |friends, event: &MouseDownEvent, window, cx| {
+        friends.menu = Some(Opened {
+            user: user.clone(),
+            at: event.position,
+            context: true,
+        });
+        window.focus(&friends.focus);
+        cx.notify();
+    });
+    div()
+        .on_mouse_down(MouseButton::Right, open)
+        .child(row)
+        .into_any_element()
 }
 
 fn entry(
@@ -71,6 +96,7 @@ pub(in crate::pages::friends) fn friend_menu(
 ) -> Option<AnyElement> {
     let opened = friends.menu.clone()?;
     let user = opened.user;
+    let asked = user.clone();
     let room = friends
         .session
         .read(cx)
@@ -95,6 +121,10 @@ pub(in crate::pages::friends) fn friend_menu(
         });
     };
     let session = &friends.session;
+    if opened.context {
+        let menu = person_menu(session, &asked, opened.at, &friends.focus, close, cx);
+        return Some(menu);
+    }
     let menu = Menu::new(MENU_ID)
         .on_dismiss(close)
         .item(entry(

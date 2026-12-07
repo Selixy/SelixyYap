@@ -98,3 +98,29 @@ for with `guild`, wins over the person's own where they set one.
 
 Her main profile: what she set, over her username and Discord's
 default avatar.
+
+## `Frame`
+
+A profile frame, as the shop describes it.
+
+## `Frame::layers`
+
+Its pictures, the back ones first.
+
+## `Frame::inner_width`
+
+The item's `inner_width`: the card's width its pictures are drawn for,
+always more than 0.
+
+## `Frame::overflow_top`
+
+The item's `overflow_top`, how far it reaches above the card, 0 when
+it doesn't say.
+
+## `Frame::overflow_bottom`
+
+The item's `overflow_bottom`, how far it reaches below the card.
+
+## `Frame::overflow_horizontal`
+
+The item's `overflow_horizontal`, how far it reaches past each side.

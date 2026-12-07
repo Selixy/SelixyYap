@@ -28,33 +28,28 @@ fn heat_map_color(value: f32, minValue: f32, maxValue: f32, position: vec2<f32>)
 
 */
 
-fn color_brightness(color: vec3<f32>) -> f32 {
-    // REC. 601 luminance coefficients for perceived brightness
-    return dot(color, vec3<f32>(0.30, 0.59, 0.11));
+fn skia_luminance(color: vec3<f32>, gamma: f32) -> f32 {
+    let channels = round(saturate(color) * 255.0) / 255.0;
+    let luma = dot(pow(channels, vec3<f32>(gamma)), GRAYSCALE_FACTORS);
+    let lum = round(pow(luma, 1.0 / gamma) * 255.0);
+    let a8_lum = lum - floor((255.0 - lum) * lum / 255.0);
+    let bucket = floor(a8_lum / 32.0);
+    return (bucket * 36.0 + floor(bucket / 2.0)) / 255.0;
 }
 
-fn light_on_dark_contrast(enhancedContrast: f32, color: vec3<f32>) -> f32 {
-    let brightness = color_brightness(color);
-    let multiplier = saturate(4.0 * (0.75 - brightness));
-    return enhancedContrast * multiplier;
-}
-
-fn enhance_contrast(alpha: f32, k: f32) -> f32 {
-    return alpha * (k + 1.0) / (alpha * k + 1.0);
-}
-
-fn apply_alpha_correction(a: f32, b: f32, g: vec4<f32>) -> f32 {
-    let brightness_adjustment = g.x * b + g.y;
-    let correction = brightness_adjustment * a + (g.z * b + g.w);
-    return a + a * (1.0 - a) * correction;
-}
-
-fn apply_contrast_and_gamma_correction(sample: f32, color: vec3<f32>, enhanced_contrast_factor: f32, gamma_ratios: vec4<f32>) -> f32 {
-    let enhanced_contrast = light_on_dark_contrast(enhanced_contrast_factor, color);
-    let brightness = color_brightness(color);
-
-    let contrasted = enhance_contrast(sample, enhanced_contrast);
-    return apply_alpha_correction(contrasted, brightness, gamma_ratios);
+fn skia_coverage(sample: f32, color: vec3<f32>, gamma: f32, contrast: f32) -> f32 {
+    let src = skia_luminance(color, gamma);
+    let dst = 1.0 - src;
+    let lin_src = pow(src, gamma);
+    let lin_dst = pow(dst, gamma);
+    let raw = round(sample * 255.0) / 255.0;
+    let srca = raw + (1.0 - raw) * contrast * lin_dst * raw;
+    if (abs(src - dst) < 1.0 / 256.0) {
+        return round(srca * 255.0) / 255.0;
+    }
+    let lin_out = lin_src * srca + (1.0 - srca) * lin_dst;
+    let out = pow(lin_out, 1.0 / gamma);
+    return saturate(round((out - dst) / (src - dst) * 255.0) / 255.0);
 }
 
 struct GlobalParams {
@@ -64,8 +59,8 @@ struct GlobalParams {
 }
 
 var<uniform> globals: GlobalParams;
-var<uniform> gamma_ratios: vec4<f32>;
-var<uniform> grayscale_enhanced_contrast: f32;
+var<uniform> text_gamma: f32;
+var<uniform> text_contrast: f32;
 var t_sprite: texture_2d<f32>;
 var s_sprite: sampler;
 
@@ -1209,7 +1204,7 @@ fn vs_mono_sprite(@builtin(vertex_index) vertex_id: u32, @builtin(instance_index
 @fragment
 fn fs_mono_sprite(input: MonoSpriteVarying) -> @location(0) vec4<f32> {
     let sample = textureSample(t_sprite, s_sprite, input.tile_position).r;
-    let alpha_corrected = apply_contrast_and_gamma_correction(sample, input.color.rgb, grayscale_enhanced_contrast, gamma_ratios);
+    let alpha_corrected = skia_coverage(sample, input.color.rgb, text_gamma, text_contrast);
 
     // Alpha clip after using the derivatives.
     if (any(input.clip_distances < vec4<f32>(0.0))) {

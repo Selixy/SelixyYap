@@ -3,6 +3,7 @@ use serde_json::Value;
 use crate::ready;
 
 const UNKNOWN_GAME: &str = "Unknown game";
+const WHOLE_PICTURE: &str = "&keep_aspect_ratio=true";
 pub const GAMES_AT_ONCE: usize = 20;
 
 #[derive(Clone, Debug, Default, PartialEq, Eq, serde::Serialize, serde::Deserialize)]
@@ -19,6 +20,10 @@ pub struct WidgetGame {
     pub comment: Option<String>,
     pub name: String,
     pub icon: Option<String>,
+    #[serde(default)]
+    pub cover: Option<String>,
+    #[serde(default)]
+    pub tags: Vec<String>,
 }
 
 #[derive(Clone, Debug, Default, PartialEq, Eq)]
@@ -26,6 +31,7 @@ pub struct Game {
     pub id: String,
     pub name: String,
     pub icon: Option<String>,
+    pub cover: Option<String>,
 }
 
 pub fn parse(value: &Value) -> Vec<Widget> {
@@ -64,6 +70,13 @@ fn widget(value: &Value) -> Option<Widget> {
                     .map(str::to_owned),
                 name: UNKNOWN_GAME.to_owned(),
                 icon: None,
+                cover: None,
+                tags: game["tags"]
+                    .as_array()
+                    .into_iter()
+                    .flatten()
+                    .filter_map(|tag| tag.as_str().map(str::to_owned))
+                    .collect(),
             })
         })
         .collect();
@@ -93,6 +106,12 @@ pub fn parse_games(value: &Value) -> Vec<Game> {
                     .or_else(|| hashed(id, &game["icon_hash"]))
                     .or_else(|| hashed(id, &game["cover_image_hash"]))
                     .or_else(|| hashed(id, &game["icon"])),
+                cover: game_picture(id, &media["cover"])
+                    .or_else(|| hashed(id, &game["cover_image_hash"]))
+                    .map(|url| match url.contains("/app-icons/") && url.contains('?') {
+                        true => url + WHOLE_PICTURE,
+                        false => url,
+                    }),
             })
         })
         .collect()
@@ -117,6 +136,7 @@ pub fn name_games(widgets: &mut [Widget], games: &[Game]) {
         if let Some(known) = games.iter().find(|known| known.id == game.id) {
             game.name.clone_from(&known.name);
             game.icon.clone_from(&known.icon);
+            game.cover.clone_from(&known.cover);
         }
     }
 }
@@ -187,6 +207,7 @@ mod tests {
         assert!(widgets.iter().all(|widget| widget.lists_games));
         assert_eq!(widgets[0].games[0].id, "10");
         assert_eq!(widgets[0].games[0].comment.as_deref(), Some("The best"));
+        assert_eq!(widgets[0].games[0].tags, ["rpg"]);
         let rotation: Vec<_> = widgets[1].games.iter().map(|game| &game.id).collect();
         assert_eq!(rotation, ["11", "12"], "a game listed twice shows once");
         assert_eq!(widgets[1].games[0].comment, None);
@@ -243,6 +264,9 @@ mod tests {
             Some("https://cdn.discordapp.com/x.png")
         );
         assert_eq!(games[2].icon, None);
+        let cover = games[0].cover.as_deref().unwrap();
+        assert!(cover.ends_with("co.png?size=128&keep_aspect_ratio=true"));
+        assert_eq!(games[1].cover, games[1].icon);
         let documented = parse_games(&json!([
             {"id": "14", "name": "Hashed", "icon_hash": "ih"},
             {"application_id": "15", "name": "Cover", "cover_image_hash": "ch"},

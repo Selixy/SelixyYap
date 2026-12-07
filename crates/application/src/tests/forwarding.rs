@@ -22,7 +22,7 @@ fn forwarding_sends_a_message_to_the_conversations_chosen() {
     };
     assert!(forward.forwarded && forward.body == body);
     assert_eq!(note.body, "for you");
-    assert_eq!(app.state.notice.as_deref(), Some(crate::notice::said("notice.message_forwarded", &[]).as_str()));
+    assert_eq!(app.state.toast.as_deref(), Some(crate::notice::said("notice.message_forwarded", &[]).as_str()));
 
     let mut app = connected();
     let mut sent = message("e:$bob", false);

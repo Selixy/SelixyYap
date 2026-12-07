@@ -1,13 +1,17 @@
 use std::sync::Arc;
 
-use gpui::{AnyElement, Context, IntoElement, Render, Window, div};
+use gpui::{AnyElement, App, Context, IntoElement, Render, Window, div};
 use selixyyap_chat::Surface;
-use selixyyap_core::application::{Action, AppState, ProfileView};
+use selixyyap_core::application::{Action, AppState, ProfileTab, ProfileView};
+use selixyyap_gpui_kit::metrics;
 use selixyyap_gpui_session::Session;
 use selixyyap_layout::Animate;
 
 use super::Members;
-use crate::people::profile::{banner_buttons, full_profile};
+use crate::{
+    overlay::game_collection,
+    people::profile::{banner_buttons, full_profile},
+};
 
 enum Shown {
     Nothing,
@@ -33,7 +37,12 @@ fn shown(state: &AppState, hidden: bool) -> Shown {
 }
 
 impl Members {
-    fn profile_panel(&mut self, view: &Arc<ProfileView>, cx: &Context<'_, Self>) -> AnyElement {
+    fn profile_panel(
+        &mut self,
+        view: &Arc<ProfileView>,
+        room: f32,
+        cx: &Context<'_, Self>,
+    ) -> AnyElement {
         let chat = Session::chat(&self.session, Surface::default(), cx);
         let silent = self.session.read(cx).layout().prefs.animate == Animate::Never;
         let session = self.session.clone();
@@ -45,11 +54,23 @@ impl Members {
             });
         });
         let buttons = banner_buttons(&self.session, &chat, view, self.session.read(cx).state());
+        let session = self.session.clone();
+        let board = move |cx: &mut App| {
+            session.update(cx, |session, cx| {
+                if let Some(room) = session.state().selected.clone() {
+                    session.dispatch(Action::ShowDmProfile(room), cx);
+                    session.dispatch(Action::OpenProfileTab(ProfileTab::Board), cx);
+                }
+            });
+        };
+        let label = (metrics::SMALL_TEXT_SIZE, metrics::SMALL_LINE_HEIGHT);
+        let games = game_collection(&view.profile, &chat, label, board, cx);
         self.profile
             .panel(
                 view,
                 self.session.read(cx).state(),
-                (silent, open, buttons),
+                (silent, open, buttons, games),
+                room,
                 chat,
                 cx,
             )
@@ -60,9 +81,16 @@ impl Members {
 impl Render for Members {
     fn render(&mut self, window: &mut Window, cx: &mut Context<'_, Self>) -> impl IntoElement {
         let content = match shown(self.session.read(cx).state(), self.hidden) {
-            Shown::Nothing => return div().into_any_element(),
+            Shown::Nothing => {
+                self.sync_tick(false, cx);
+                return div().into_any_element();
+            }
             Shown::List => self.list(cx),
-            Shown::Profile(view) => self.profile_panel(&view, cx),
+            Shown::Profile(view) => {
+                self.sync_tick(false, cx);
+                let room = f32::from(window.viewport_size().height);
+                self.profile_panel(&view, room, cx)
+            }
         };
         Session::sync_later(&self.session, window);
         content

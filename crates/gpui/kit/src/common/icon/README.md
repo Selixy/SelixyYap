@@ -9,7 +9,8 @@ Les icônes de la fenêtre, tirées des SVG de `crates/common/assets/icons/`.
 
 ## Comment ça s'utilise
 
-Le programme déclare la source une fois : `Application::new().with_assets(Assets)`.
+Le programme déclare la source une fois : `Application::new().with_assets(Assets::over(dossier))`.
+Les images récupérées (`set_fetched`, `fetched_file`) sont réexportées de même.
 Sans elle, aucune icône ne se dessine.
 
 ```rust

@@ -3,11 +3,464 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language: hu\n"
 
+msgid "Add Reactions"
+msgstr "Reakciók hozzáadása"
+
+msgid "Administrator"
+msgstr "Rendszergazda"
+
+msgid "Advanced Permissions"
+msgstr "Haladó jogosultságok"
+
+msgid "Allow members to change this server's name, switch regions, view all invites, add apps to this server and create and update AutoMod rules."
+msgstr "Lehetővé teszi a tagok számára, hogy módosítsák a szerver nevét, régiót váltsanak, megtekintsék az összes meghívást, alkalmazásokat adjanak hozzá a szerverhez, és módosítsák az AutoMod-szabályokat."
+
+msgid "Allow members to create invite-only threads in this channel."
+msgstr "Lehetővé teszi a tagok számára, hogy meghívásos gondolatmeneteket hozzanak létre ezen a csatornán."
+
+msgid "Allow members to create invite-only threads."
+msgstr "Lehetővé teszi a tagok számára, hogy meghívásos gondolatmeneteket hozzanak létre."
+
+msgid "Allow members to create threads that everyone in a channel can view."
+msgstr "Lehetővé teszi a tagok számára, hogy olyan gondolatmeneteket hozzanak létre, amelyeket adott csatornán mindenki láthat."
+
+msgid "Allow members to create threads that everyone in this channel can view."
+msgstr "Lehetővé teszi a tagok számára, hogy olyan gondolatmeneteket hozzanak létre, amelyeket ezen a csatornán mindenki láthat."
+
+msgid "Allow members to send messages in text channels and create posts in forum channels."
+msgstr "Lehetővé teszi a tagok számára, hogy szöveges csatornákon üzeneteket küldjenek és bejegyzéseket hozzanak létre fórumcsatornákon."
+
+msgid "Allow members to send messages in threads and in posts on forum channels."
+msgstr "Lehetővé teszi a tagok számára, hogy üzeneteket küldjenek a gondolatmenetekben és bejegyzésekben a fórumcsatornákon."
+
+msgid "Allow members to send messages in threads under this channel."
+msgstr "Lehetővé teszi a tagok számára, hogy üzeneteket küldjenek a gondolatmenetekben ezen a csatornán."
+
+msgid "Allows apps that members have added to their account to post messages in this channel. When disabled, the messages will be private."
+msgstr "Lehetővé teszi az üzenetek közzétételét a csatornán azon alkalmazások számára, amelyeket a tagok hozzáadtak a fiókjukhoz. Letiltás esetén az üzenetek privátak lesznek."
+
+msgid "Allows apps that members have added to their account to post messages. When disabled, the messages will be private."
+msgstr "Lehetővé teszi az üzenetek közzétételét azon alkalmazások számára, amelyeket a tagok hozzáadtak a fiókjukhoz. Letiltás esetén az üzenetek privátak lesznek."
+
+msgid "Allows links that members share to show embedded content in text channels."
+msgstr "Lehetővé teszi a tagok által megosztott hivatkozások számára a beágyazott tartalmak megjelenítését a szöveges csatornákon."
+
+msgid "Allows links that members share to show embedded content in this channel."
+msgstr "Lehetővé teszi a tagok által megosztott hivatkozások számára a beágyazott tartalmak megjelenítését a csatornán."
+
+msgid "Allows members to add custom emoji, stickers, and sounds in this server."
+msgstr "Lehetővé teszi a tagok számára, hogy egyedi emotikonokat, matricákat és hangokat adjanak hozzá ezen a szerveren."
+
+msgid "Allows members to add new emoji reactions to a message in this channel. If this permission is disabled, members can still react using any existing reactions on a message."
+msgstr "Lehetővé teszi a tagok számára, hogy új emotikonos reakciókat adjanak az üzenetekhez a csatornán. Ha ez a jogosultság le van tiltva, a tagok továbbra is reagálhatnak az üzenetekre a meglévő reakciókkal."
+
+msgid "Allows members to add new emoji reactions to a message. If this permission is disabled, members can still react using any existing reactions on a message."
+msgstr "Lehetővé teszi a tagok számára, hogy új emotikonos reakciókat adjanak az üzenetekhez. Ha ez a jogosultság le van tiltva, a tagok továbbra is reagálhatnak az üzenetekre a meglévő reakciókkal."
+
+msgid "Allows members to change the nicknames of other members."
+msgstr "Lehetővé teszi a tagok számára, hogy módosítsák a többi tag becenevét."
+
+msgid "Allows members to change their own nickname, a custom name for just this server."
+msgstr "Lehetővé teszi a tagok számára, hogy módosítsák saját becenevüket, amely az egyedi nevük ezen a szerveren."
+
+msgid "Allows members to change this channel’s name, description, and text settings. They can also delete the channel."
+msgstr "Lehetővé teszi a tagok számára, hogy módosítsák a csatorna nevét, leírását és szöveges beállításait. Emellett törölhetik is a csatornát."
+
+msgid "Allows members to change this channel’s permissions."
+msgstr "Lehetővé teszi a tagok számára, hogy módosítsák a csatorna jogosultságait."
+
+msgid "Allows members to create and edit voice channel status."
+msgstr "Lehetővé teszi a tagok számára, hogy hangcsatorna-állapotot hozzanak létre és szerkesszenek."
+
+msgid "Allows members to create new roles and edit or delete roles lower than their highest role. Also allows members to change permissions of individual channels that they have access to."
+msgstr "Lehetővé teszi a tagok számára, hogy új rangokat hozzanak létre, és a legmagasabb rangjuknál alacsonyabb rangokat szerkesszenek vagy törölhessenek. Lehetővé teszi a tagok számára az egyes csatornák jogosultságainak módosítását is, amelyekhez hozzáférnek."
+
+msgid "Allows members to create polls in this channel."
+msgstr "Lehetővé teszi a tagok számára, hogy szavazásokat hozzanak létre ezen a csatornán."
+
+msgid "Allows members to create, edit, or delete channels."
+msgstr "Lehetővé teszi a tagok számára csatornák létrehozását, szerkesztését vagy törlését."
+
+msgid "Allows members to create, edit, or delete webhooks in this channel, which can post messages from other apps or sites."
+msgstr "Lehetővé teszi a tagok számára webhookok létrehozását, szerkesztését vagy törlését a csatornán, amelyek más alkalmazásokból vagy webhelyekről küldhetnek üzeneteket."
+
+msgid "Allows members to create, edit, or delete webhooks, which can post messages from other apps or sites into this server."
+msgstr "Lehetővé teszi a tagok számára webhookok létrehozását, szerkesztését vagy törlését, amelyek más alkalmazásokból vagy webhelyekről küldhetnek üzeneteket erre a szerverre."
+
+msgid "Allows members to deafen other members in voice channels, which means they won’t be able to speak or hear others."
+msgstr "Lehetővé teszi a tagok számára, hogy süketítést használjanak a többi tagon a hangcsatornákon, ami azt jelenti, hogy nem lesznek képesek beszélni vagy hallani másokat."
+
+msgid "Allows members to delete or remove embeds from messages by other members in this channel."
+msgstr "Lehetővé teszi a tagok számára, hogy töröljék vagy eltávolítsák a beágyazásokat más tagok üzeneteiből ezen a csatornán."
+
+msgid "Allows members to delete or remove embeds from messages by other members."
+msgstr "Lehetővé teszi a tagok számára, hogy töröljék vagy eltávolítsák a beágyazásokat más tagok üzeneteiből."
+
+msgid "Allows members to disconnect or move other members between voice channels that the member with this permission has access to."
+msgstr "Lehetővé teszi a tagok számára, hogy leválasszanak más tagokat, vagy mozgassák őket olyan hangcsatornák között, amelyekhez a jogosultsággal rendelkező tag hozzáfér."
+
+msgid "Allows members to edit and cancel events."
+msgstr "Lehetővé teszi a tagok számára az események szerkesztését és lemondását."
+
+msgid "Allows members to edit or remove custom emoji, stickers, and sounds in this server."
+msgstr "Lehetővé teszi a tagok számára, hogy egyedi emotikonokat, matricákat és hangokat szerkesszenek vagy távolítsanak el ezen a szerveren."
+
+msgid "Allows members to invite new people to this server via a direct invite link to this channel."
+msgstr "Lehetővé teszi a tagok számára, hogy új személyeket hívjanak meg erre a szerverre a csatornára vezető közvetlen meghívó hivatkozások segítségével."
+
+msgid "Allows members to invite new people to this server."
+msgstr "Lehetővé teszi a tagok számára, hogy új személyeket hívjanak meg erre a szerverre."
+
+msgid "Allows members to join voice channels and hear others."
+msgstr "Lehetővé teszi a tagok számára, hogy csatlakozzanak hangcsatornákhoz és hallhassanak másokat."
+
+msgid "Allows members to mute other members in voice channels for everyone."
+msgstr "Lehetővé teszi a tagok számára, hogy mindenki számára elnémítsák a többi tagot a hangcsatornákon."
+
+msgid "Allows members to permanently ban and delete the message history of other members from this server."
+msgstr "Lehetővé teszi a tagok számára, hogy végleg letiltsák és töröljék a szerver egyéb tagjainak üzenetelőzményeit."
+
+msgid "Allows members to pin or unpin any message in this channel."
+msgstr "Lehetővé teszi a tagok számára, hogy bármelyik üzenetet kitűzzék, illetve visszavonják a kitűzését ezen a csatornán."
+
+msgid "Allows members to pin or unpin any message."
+msgstr "Lehetővé teszi a tagok számára, hogy bármelyik üzenetet kitűzzék, illetve visszavonják a kitűzését."
+
+msgid "Allows members to read previous messages sent in channels. If this permission is disabled, members only see messages sent when they are online. This does not fully apply to threads and forum posts."
+msgstr "Lehetővé teszi a tagok számára, hogy elolvassák a csatornákon küldött korábbi üzeneteket. Ha ez a jogosultság le van tiltva, a tagok csak akkor látják az üzeneteket, amikor online állapotban vannak. Ez nem érvényes teljes mértékben a gondolatmenetekre és a fórumbejegyzésekre."
+
+msgid "Allows members to read previous messages sent in this channel. If this permission is disabled, members only see messages sent when they are online."
+msgstr "Lehetővé teszi a tagok számára, hogy elolvassák a csatornán küldött korábbi üzeneteket. Ha ez a jogosultság le van tiltva, a tagok csak akkor látják az üzeneteket, amikor online állapotban vannak."
+
+msgid "Allows members to rename, delete, close, and turn on slow mode for threads and posts. They can also view private threads."
+msgstr "Lehetővé teszi a tagok számára a gondolatmenetek és bejegyzések átnevezését, törlését és a lassú üzemmód bekapcsolását. A privát gondolatmeneteket is láthatják."
+
+msgid "Allows members to rename, delete, close, and turn on slow mode for threads in this channel. They can also view private threads."
+msgstr "Lehetővé teszi a tagok számára a gondolatmenetek átnevezését, törlését és a lassú üzemmód bekapcsolását ezen a csatornán. A privát gondolatmeneteket is láthatják."
+
+msgid "Allows members to send messages in this channel without being affected by slowmode."
+msgstr "Lehetővé teszi, hogy a tagok anélkül küldjenek üzeneteket ezen a csatornán, hogy hatással lenne rájuk a Lassított mód."
+
+msgid "Allows members to send messages in this channel."
+msgstr "Lehetővé teszi a tagok számára, hogy üzeneteket küldjenek ezen a csatornán."
+
+msgid "Allows members to send messages without being affected by slowmode."
+msgstr "Lehetővé teszi, hogy a tagok anélkül küldjenek üzeneteket, hogy hatással lenne rájuk a Lassított mód."
+
+msgid "Allows members to send sounds from server soundboard."
+msgstr "Lehetővé teszi a tagok számára, hogy hangokat küldjenek a szerver soundboardjáról."
+
+msgid "Allows members to send text-to-speech messages by starting a message with /tts. These messages can be heard by anyone focused on the channel."
+msgstr "Lehetővé teszi a tagok számára, hogy szövegfelolvasó üzeneteket küldjenek a /tts parancs segítségével. Ezeket az üzeneteket bárki meghallgathatja, aki a csatornára összpontosít."
+
+msgid "Allows members to send text-to-speech messages in this channel by starting a message with /tts. These messages can be heard by anyone focused on this channel."
+msgstr "Lehetővé teszi a tagok számára, hogy szövegfelolvasó üzeneteket küldjenek a /tts parancs segítségével a csatornán. Ezeket az üzeneteket bárki meghallgathatja, aki a csatornára összpontosít."
+
+msgid "Allows members to send voice messages in this channel. Requires the \"Attach Files\" permission as well."
+msgstr "Lehetővé teszi a tagok számára, hogy hangüzeneteket küldjenek ezen a csatornán. Ehhez a „Fájlok csatolása” jogosultságra is szükség van."
+
+msgid "Allows members to send voice messages."
+msgstr "Lehetővé teszi a tagok számára, hogy hangüzeneteket küldjenek."
+
+msgid "Allows members to share their video, screen share, or stream a game in this server."
+msgstr "Lehetővé teszi a tagok számára, hogy megosszák videóikat, megosszák a képernyőiket, vagy játékokat közvetítsenek a szerveren."
+
+msgid "Allows members to speak in voice channels by simply talking. If this permission is disabled, members are required to use Push-to-talk. Good for controlling background noise or noisy members."
+msgstr "Lehetővé teszi a tagok számára, hogy beszéljenek a hangcsatornákon azáltal, hogy csak megszólalnak. Ha ez a jogosultság le van tiltva, akkor a tagok kötelesek használni a Push-to-talk funkciót. Ez remek módja a háttérzaj vagy a zajos tagok kordában tartásának."
+
+msgid "Allows members to talk in voice channels. If this permission is disabled, members are default muted until somebody with the “Mute Members” permission un-mutes them."
+msgstr "Lehetővé teszi a tagok számára, hogy hangcsatornákon beszéljenek. Ha ez a jogosultság le van tiltva, akkor a tagok alapértelmezés szerint némítva vannak, amíg a „Tagok némítása” jogosultsággal rendelkező személy nem távolítja el a némításukat."
+
+msgid "Allows members to upload files or media in text channels."
+msgstr "Lehetővé teszi a tagok számára, hogy üzeneteket küldjenek a szöveges csatornákon."
+
+msgid "Allows members to upload files or media in this channel."
+msgstr "Lehetővé teszi a tagok számára, hogy fájlokat vagy médiát töltsenek fel a csatornára."
+
+msgid "Allows members to use @everyone (everyone in the server) or @here (only online members in that channel). They can also @mention all roles, even if the role’s “Allow anyone to mention this role” permission is disabled."
+msgstr "Lehetővé teszi a tagok számára a @everyone (mindenki a szerveren) vagy a @here (csak a csatorna online tagjai) csoportok használatát. Az összes rangot is @említhetik, még akkor is, ha letiltották a rang „Bárki említheti ezt a rangot” jogosultságát."
+
+msgid "Allows members to use @everyone or @here (only online members) in this channel. They can also @mention all roles in this channel, even if the role’s “Allow anyone to mention this role” permission is disabled."
+msgstr "Lehetővé teszi a tagok számára a @everyone vagy a @here (csak a csatorna online tagjai) csoportok használatát a csatornán. Az összes rangot is @említhetik a csatornán, még akkor is, ha letiltották a rang „Bárki említheti ezt a rangot” jogosultságát."
+
+msgid "Allows members to use Activities in this channel."
+msgstr "Lehetővé teszi a tagok számára a tevékenységek használatát ezen a csatornán."
+
+msgid "Allows members to use commands from applications in this channel, including slash commands and context menu commands."
+msgstr "Lehetővé teszi, hogy a tagok alkalmazások parancsait használják ezen a csatornán, beleértve a perjeles parancsokat és helyi menü parancsokat is."
+
+msgid "Allows members to use commands from applications, including slash commands and context menu commands."
+msgstr "Lehetővé teszi, hogy a tagok alkalmazások parancsait használják, beleértve a perjeles parancsokat és helyi menü parancsokat is."
+
+msgid "Allows members to use emoji from other servers in this channel, if they’re a Discord Nitro member."
+msgstr "Lehetővé teszi a tagok számára, hogy más szerverekről származó emotikonokat használjanak a csatornán, ha Discord Nitro-tagok."
+
+msgid "Allows members to use emoji from other servers, if they’re a Discord Nitro member."
+msgstr "Lehetővé teszi a tagok számára, hogy más szerverekről származó emotikonokat használjanak, ha Discord Nitro-tagok."
+
+msgid "Allows members to use sounds from other servers, if they're a Discord Nitro member."
+msgstr "Lehetővé teheted a tagok számára, hogy más szerverek hangjait használják, ha a Discord Nitro-előfizetői közé tartoznak."
+
+msgid "Allows members to use stickers from other servers in this channel, if they’re a Discord Nitro member."
+msgstr "Lehetővé teszi a tagok számára, hogy más szerverekről származó matricákat használjanak a csatornán, ha Discord Nitro-tagok."
+
+msgid "Allows members to use stickers from other servers, if they’re a Discord Nitro member."
+msgstr "Lehetővé teszi a tagok számára, hogy más szerverekről származó matricákat használjanak, ha Discord Nitro-tagok."
+
+msgid "Allows members to view a record of who made which changes in this server."
+msgstr "Lehetővé teszi a tagok számára, hogy megtekintsék a szerveren végrehajtott módosításokat."
+
+msgid "Allows members to view channels by default (excluding private channels)."
+msgstr "Lehetővé teszi a tagok számára, hogy alapértelmezés szerint megtekinthessék a csatornákat (a privát csatornák kivételével)."
+
+msgid "Allows members to view this channel by default."
+msgstr "Lehetővé teszi a tagok számára, hogy alapértelmezés szerint megtekintsék a csatornát."
+
+msgid "Allows members to view this channel by default. Disabling this for @everyone will make this channel private."
+msgstr "Lehetővé teszi a tagok számára, hogy alapértelmezés szerint megtekintsék a csatornát. A jogosultság letiltása a @everyone csoport esetében priváttá teszi a csatornát."
+
+msgid "Apps Permissions"
+msgstr "Alkalmazásjogosultságok"
+
+msgid "Ban Members"
+msgstr "Tagok kitiltása"
+
+msgid "Bypass Slowmode"
+msgstr "Lassított mód megkerülése"
+
+msgid "Change Nickname"
+msgstr "Becenév megváltoztatása"
+
+msgid "Connect"
+msgstr "Csatlakozás"
+
+msgid "Create Expressions"
+msgstr "Kifejezések létrehozása"
+
+msgid "Create Polls"
+msgstr "Szavazások létrehozása"
+
+msgid "Create Private Threads"
+msgstr "Privát gondolatmenetek létrehozása"
+
+msgid "Create Public Threads"
+msgstr "Nyilvános gondolatmenetek létrehozása"
+
+msgid "Deafen Members"
+msgstr "Tagok süketítése"
+
+msgid "Embed Links"
+msgstr "Hivatkozások beágyazása"
+
+msgid "Events Permissions"
+msgstr "Események jogosultságai"
+
+msgid "General Channel Permissions"
+msgstr "Általános csatornajogosultságok"
+
+msgid "General Server Permissions"
+msgstr "Általános szerverjogosultságok"
+
+msgid "Joined Discord (Newest first)"
+msgstr "Csatlakozás a Discordhoz (Legújabbak elöl)"
+
+msgid "Joined Discord (Oldest first)"
+msgstr "Csatlakozás a Discordhoz (Legrégebbiek elöl)"
+
+msgid "Kick will remove other members from this server. Kicked members will be able to rejoin if they have another invite. If the server enables Member Requirements, this permission enables the ability to approve or reject members who request to join."
+msgstr "A kirúgással eltávolítasz más tagokat erről a szerverről. A kirúgott tagok újra csatlakozhatnak, ha új meghívót kapnak. Amennyiben a szerver engedélyezi a tagsági követelményeket, ez az engedély lehetővé teszi a csatlakozási kérelmet benyújtó tagok jóváhagyását vagy elutasítását."
+
+msgid "Kick, Approve, and Reject Members"
+msgstr "Tagok kirúgása, jóváhagyása és elutasítása"
+
+msgid "Manage Channel"
+msgstr "Csatorna kezelése"
+
+msgid "Manage Channels"
+msgstr "Csatornák kezelése"
+
+msgid "Manage Events"
+msgstr "Események kezelése"
+
+msgid "Manage Expressions"
+msgstr "Kifejezések kezelése"
+
+msgid "Manage Nicknames"
+msgstr "Becenevek kezelése"
+
+msgid "Manage Permissions"
+msgstr "Jogosultságok kezelése"
+
+msgid "Manage Server"
+msgstr "Szerver kezelése"
+
+msgid "Manage Threads"
+msgstr "Gondolatmenetek kezelése"
+
+msgid "Manage Threads and Posts"
+msgstr "Gondolatmenetek és bejegyzések kezelése"
+
+msgid "Manage Webhooks"
+msgstr "Webhookok kezelése"
+
+msgid "Member Since (Newest first)"
+msgstr "Tagság kezdete (Legújabbak elöl)"
+
+msgid "Member Since (Oldest first)"
+msgstr "Tagság kezdete (Legrégebbiek elöl)"
+
+msgid "Membership Permissions"
+msgstr "Tagi jogosultságok"
+
+msgid "Move Members"
+msgstr "Tagok áthelyezése"
+
+msgid "Mute Members"
+msgstr "Tagok némítása"
+
+msgid "Pin Messages"
+msgstr "Üzenetek kitűzése"
+
+msgid "Read Message History"
+msgstr "Üzenetelőzmények visszaolvasása"
+
+msgid "Send Messages"
+msgstr "Üzenetek küldése"
+
+msgid "Send Messages and Create Posts"
+msgstr "Üzenetek küldése és bejegyzések létrehozása"
+
+msgid "Send Messages in Threads"
+msgstr "Üzenetek küldése a gondolatmenetekben"
+
+msgid "Send Messages in Threads and Posts"
+msgstr "Üzenetek küldése gondolatmenetekben és bejegyzésekben"
+
+msgid "Send Text-to-Speech Messages"
+msgstr "Szövegfelolvasó üzenetek küldése"
+
+msgid "Send Voice Messages"
+msgstr "Hangüzenetek küldése"
+
+msgid "Set Voice Channel Status"
+msgstr "Hangcsatorna-állapot beállítása"
+
+msgid "Speak"
+msgstr "Beszéd"
+
+msgid "Text Channel Permissions"
+msgstr "Szövegescsatorna-jogosultságok"
+
+msgid "Timeout Members"
+msgstr "Tagok felfüggesztése"
+
+msgid "Use Activities"
+msgstr "Tevékenységek használata"
+
+msgid "Use External Apps"
+msgstr "Külső alkalmazások használata"
+
+msgid "Use External Emoji"
+msgstr "Külső emotikon használata"
+
+msgid "Use External Sounds"
+msgstr "Külső hangok használata"
+
+msgid "Use Soundboard"
+msgstr "A Soundboard használata"
+
+msgid "Use Voice Activity"
+msgstr "Voice Activity használata"
+
+msgid "View Audit Log"
+msgstr "Vizsgálati napló megtekintése"
+
+msgid "View Channel"
+msgstr "Csatorna megtekintése"
+
+msgid "View Channels"
+msgstr "Csatornák megtekintése"
+
+msgid "Voice Channel Permissions"
+msgstr "Hangcsatorna-jogosultságok"
+
+msgid "When you put a user in timeout they will not be able to send messages in chat, reply within threads, react to messages, or speak in voice or Stage channels."
+msgstr "Ha felfüggesztesz egy felhasználót, nem küldhet üzeneteket a beszélgetésben, nem válaszolhat gondolatmeneteken, nem reagálhat üzenetekre, illetve nem beszélhet a hang- és a pódiumcsatornákon."
+
+msgid "account.active_account"
+msgstr "Aktív fiók"
+
+msgid "account.add_an_account"
+msgstr "Felhasználói fiók hozzáadása"
+
+msgid "account.log_out"
+msgstr "Kijelentkezés"
+
+msgid "account.manage_accounts"
+msgstr "Fiókok kezelése"
+
 msgid "account.settings"
 msgstr "Beállítások"
 
+msgid "account.switch_accounts"
+msgstr "Fiókváltás"
+
+msgid "active_now.in_a_voice_channel"
+msgstr "Egy hangcsatornán"
+
+msgid "active_now.it_s_quiet_for_now"
+msgstr "Egyelőre csend van..."
+
+msgid "app.screens.manage_privacy"
+msgstr "Adatvédelem kezelése"
+
+msgid "app.screens.view_all_activity"
+msgstr "Összes tevékenység megtekintése"
+
 msgid "bot_modal.choose_files"
 msgstr "Fájlok kiválasztása"
+
+msgid "bot_modal.make_a_selection"
+msgstr "Válassz"
+
+msgid "browse_channels.search_channels"
+msgstr "Csatornák keresése"
+
+msgid "browse_channels.you_must_unfollow_this_category_to_add_o"
+msgstr "Bizonyos csatornák hozzáadásához vagy eltávolításához vissza kell vonnod a kategória követését."
+
+msgid "call.details.end_to_end_encrypted"
+msgstr "Végpontok között titkosított"
+
+msgid "call.details.voice_privacy_code"
+msgstr "Privát hang mód"
+
+msgid "call.device.input"
+msgstr "Bemeneti eszköz"
+
+msgid "call.device.output"
+msgstr "Kimeneti eszköz"
+
+msgid "call.device.voice_settings"
+msgstr "Hangbeállítások"
+
+msgid "call.dm.join_the_call"
+msgstr "Csatlakozás a híváshoz"
+
+msgid "call.dock.joining_voice"
+msgstr "RTC csatlakozás"
+
+msgid "call.dock.reconnecting_voice"
+msgstr "RTC csatlakozás"
+
+msgid "call.dock.voice_connected"
+msgstr "Hang csatlakoztatva"
+
+msgid "call.dock.voice_disconnected"
+msgstr "Hangkapcsolat bontva"
+
+msgid "call.layout.listening"
+msgstr "Hallgatás"
 
 msgid "call.layout.live"
 msgstr "ÉLŐ"
@@ -15,23 +468,152 @@ msgstr "ÉLŐ"
 msgid "call.layout.muted"
 msgstr "Némítva"
 
+msgid "call.person.user_volume"
+msgstr "Felhasználó hangereje"
+
+msgid "call.share.source"
+msgstr "Forrás"
+
 msgid "call.share.switch"
 msgstr "váltás"
+
+msgid "call.soundboard.soundboard_disabled_when_deafened"
+msgstr "A Soundboard le van tiltva süketítéskor"
+
+msgid "call.soundboard.soundboard_disabled_when_server_muted"
+msgstr "A Soundboard le van tiltva a szerver némításakor"
+
+msgid "channel_settings.add"
+msgstr "Hozzáadás:"
+
+msgid "channel_settings.age_restricted_channel"
+msgstr "Korhatáros csatorna"
+
+msgid "channel_settings.by_making_a_category_private_only_select"
+msgstr "Ha priváttá teszel egy kategóriát, csak bizonyos tagok és rangok láthatják ezt a kategóriát. Az ebbe a kategóriába tartozó hozzákapcsolt csatornák automatikusan megfelelnek ennek a beállításnak."
+
+msgid "channel_settings.by_making_a_channel_private_only_select"
+msgstr "Ha priváttá teszel egy csatornát, csak bizonyos tagok és rangok láthatják ezt a csatornát."
+
+msgid "channel_settings.by_making_a_channel_private_only_select_2"
+msgstr "Ha priváttá teszel egy csatornát, akkor csak a kiválasztott tagoknak és rangoknak lesz engedélyük megtekinteni, vagy csatlakozni az adott csatornához."
+
+msgid "channel_settings.category_settings"
+msgstr "Kategória beállítások"
+
+msgid "channel_settings.channel_permissions"
+msgstr "Csatorna jogosultságok"
+
+msgid "channel_settings.delete_category"
+msgstr "Kategória törlése"
+
+msgid "channel_settings.delete_permission_settings"
+msgstr "Jogosultsági beállítások törlése"
+
+msgid "channel_settings.let_everyone_know_how_to_use_this_channe"
+msgstr "Mondd el a többieknek, hogyan használják ezt a csatornát!"
+
+msgid "channel_settings.okay"
+msgstr "Oké"
+
+msgid "channel_settings.pretty_sure_you_don_t_want_to_do_this"
+msgstr "Egész biztos, hogy nem akarod ezt tenni"
+
+msgid "channel_settings.private_category"
+msgstr "Privát kategória"
+
+msgid "channel_settings.private_channel"
+msgstr "Privát csatorna"
+
+msgid "channel_settings.role_member"
+msgstr "Rang/Tag"
+
+msgid "channel_settings.slowmode_1h"
+msgstr "1 óra"
+
+msgid "channel_settings.slowmode_2h"
+msgstr "2 óra"
+
+msgid "channel_settings.slowmode_6h"
+msgstr "6 óra"
+
+msgid "channel_settings.sync_now"
+msgstr "Szinkronizálás most"
+
+msgid "channel_settings.use_permissions_to_customize_who_can_do"
+msgstr "A jogosultságokkal személyre szabhatod, ki mit tehet a kategóriában."
+
+msgid "channel_settings.use_permissions_to_customize_who_can_do_2"
+msgstr "A jogosultságokkal személyre szabhatod, ki mit tehet a csatornán."
+
+msgid "common.1_hour"
+msgstr "1 óra"
+
+msgid "common.4_hours"
+msgstr "4 óra"
+
+msgid "common.add_reaction"
+msgstr "Reakció hozzáadása"
 
 msgid "common.advanced"
 msgstr "Speciális"
 
+msgid "common.appearance"
+msgstr "Megjelenés"
+
 msgid "common.block"
 msgstr "Letiltás"
+
+msgid "common.boost_perks"
+msgstr "Gyorsítási jutalmak"
 
 msgid "common.cancel"
 msgstr "Mégse"
 
+msgid "common.category_name"
+msgstr "Kategória neve"
+
+msgid "common.change_banner"
+msgstr "Bannercsere"
+
+msgid "common.change_custom_status"
+msgstr "Egyéni állapot módosítása"
+
+msgid "common.change_server_icon"
+msgstr "Szerverikon módosítása"
+
+msgid "common.channel"
+msgstr "Csatorna"
+
+msgid "common.channel_name"
+msgstr "Csatorna neve"
+
+msgid "common.click_to_add_a_note"
+msgstr "Kattints ide jegyzet hozzáadásához"
+
 msgid "common.close"
 msgstr "Bezárás"
 
+msgid "common.connecting"
+msgstr "Csatlakozás…"
+
+msgid "common.copied"
+msgstr "Kimásolva"
+
 msgid "common.copy"
 msgstr "Másolás"
+
+msgid "common.copy_link"
+msgstr "Hivatkozás másolása"
+
+msgid "common.copy_user_id"
+msgstr "Felhasználói azonosító másolása"
+
+msgid "common.create_thread"
+msgstr "Gondolatmenet létrehozása"
+
+msgid "common.custom_theme"
+msgstr "Egyéni téma"
 
 msgid "common.dark"
 msgstr "Sötét"
@@ -39,8 +621,17 @@ msgstr "Sötét"
 msgid "common.default"
 msgstr "Alapértelmezett"
 
+msgid "common.default_permissions"
+msgstr "Alapértelmezett jogosultságok"
+
 msgid "common.delete"
 msgstr "Törlés"
+
+msgid "common.delete_message"
+msgstr "Üzenet törlése"
+
+msgid "common.delete_server"
+msgstr "Szerver törlése"
 
 msgid "common.edit"
 msgstr "Szerkesztés"
@@ -48,8 +639,26 @@ msgstr "Szerkesztés"
 msgid "common.emoji"
 msgstr "Hangulatjel"
 
+msgid "common.end_poll_now"
+msgstr "Szavazás befejezése most"
+
+msgid "common.engagement"
+msgstr "Aktivitás"
+
 msgid "common.exit_full_screen"
 msgstr "kilépés a teljes képernyős nézetből"
+
+msgid "common.forward"
+msgstr "Továbbítás"
+
+msgid "common.full_screen"
+msgstr "Teljes képernyő"
+
+msgid "common.keep_current_permissions"
+msgstr "Jelenlegi jogosultságok megtartása"
+
+msgid "common.leave_voice"
+msgstr "Hangalapú csevegés elhagyása"
 
 msgid "common.light"
 msgstr "Világos"
@@ -57,8 +666,14 @@ msgstr "Világos"
 msgid "common.link"
 msgstr "link"
 
+msgid "common.mark_unread"
+msgstr "Megjelölés olvasatlannak"
+
 msgid "common.medium"
 msgstr "Közepes"
+
+msgid "common.member_since"
+msgstr "Tagság kezdete:"
 
 msgid "common.mute"
 msgstr "némítás"
@@ -73,28 +688,85 @@ msgid "common.never"
 msgstr "Soha"
 
 msgid "common.new"
-msgstr "ÚJ"
+msgstr "ÚJDONSÁG"
 
 msgid "common.none"
 msgstr "Nincs"
 
+msgid "common.note_only_visible_to_you"
+msgstr "Megjegyzés (csak számodra látható)"
+
 msgid "common.off"
 msgstr "Ki"
+
+msgid "common.only_mentions"
+msgstr "Csak @mentions (említések)"
 
 msgid "common.open"
 msgstr "megnyitás"
 
+msgid "common.password"
+msgstr "Jelszó"
+
 msgid "common.preview"
 msgstr "ELŐNÉZET"
+
+msgid "common.reconnect"
+msgstr "Újracsatlakozás"
+
+msgid "common.reply"
+msgstr "Válasz"
+
+msgid "common.roles_2"
+msgstr "Rangok"
+
+msgid "common.safety_setup"
+msgstr "Biztonsági beállítás"
 
 msgid "common.search"
 msgstr "search"
 
+msgid "common.searching"
+msgstr "Keresés…"
+
 msgid "common.send"
 msgstr "Küldés"
 
+msgid "common.sending"
+msgstr "Küldés..."
+
+msgid "common.server_profile"
+msgstr "Szerverprofil"
+
+msgid "common.server_settings"
+msgstr "Szerverbeállítások"
+
+msgid "common.set_a_custom_status"
+msgstr "Egyéni állapot beállítása"
+
 msgid "common.show_more"
 msgstr "Több"
+
+msgid "common.soundboard"
+msgstr "Soundboard"
+
+msgid "common.sounds"
+msgstr "Hangok"
+
+msgid "common.stop_watching"
+msgstr "Megtekintés leállítása"
+
+msgid "common.sync_permissions"
+msgstr "Jogosultságok szinkronizálása"
+
+msgid "common.sync_permissions_2"
+msgstr "Szinkronizálod a jogosultságokat?"
+
+msgid "common.threads"
+msgstr "Gondolatmenetek"
+
+msgid "common.transfer_ownership"
+msgstr "Tulajdonjog átadása"
 
 msgid "common.turn_off_camera"
 msgstr "Kamera kikapcsolása"
@@ -108,20 +780,230 @@ msgstr "Ismeretlen"
 msgid "common.unmute"
 msgstr "némítás feloldása"
 
+msgid "common.upload_emoji"
+msgstr "Emotikon feltöltése"
+
+msgid "common.upload_sticker"
+msgstr "Matrica feltöltése"
+
+msgid "common.watch_stream"
+msgstr "Közvetítés megtekintése"
+
+msgid "common.wishlist"
+msgstr "Kívánságlista"
+
+msgid "common.you_cannot_modify_this_permission_becaus"
+msgstr "Nem tudod módosítani ezt a jogosultságot, mert egyik rangodnak sincs meg."
+
+msgid "composer.cancel_reply"
+msgstr "Válasz visszavonása"
+
+msgid "composer.create_poll"
+msgstr "Szavazás létrehozása"
+
 msgid "composer.cut"
 msgstr "Kivágás"
 
+msgid "composer.more_message_options"
+msgstr "További üzenetbeállítások"
+
 msgid "composer.more_options"
-msgstr "további beállítások"
+msgstr "További beállítások"
+
+msgid "composer.open_gif_picker"
+msgstr "GIF válogató megnyitása"
+
+msgid "composer.open_sticker_picker"
+msgstr "Matricaválogató megnyitása"
 
 msgid "composer.paste"
 msgstr "Beillesztés"
 
+msgid "composer.paste_plain"
+msgstr "Beillesztés sima szövegként"
+
 msgid "composer.select_all"
 msgstr "Összes kiválasztása"
 
+msgid "composer.send_message_button"
+msgstr "Üzenet küldése gomb"
+
+msgid "composer.slash_commands"
+msgstr "Perjeles parancsok"
+
+msgid "composer.spell_languages"
+msgstr "Nyelvek"
+
+msgid "composer.spellcheck"
+msgstr "Helyesírás-ellenőrzés"
+
+msgid "composer.upload_a_file"
+msgstr "Fájl feltöltése"
+
+msgid "composer.use_apps"
+msgstr "Alkalmazások használata"
+
+msgid "composer.you_do_not_have_permission_to_send_messa"
+msgstr "Nincs jogosultságod, hogy üzenetet küldj ezen a csatornán."
+
+msgid "connecting.connection_problems_let_us_know"
+msgstr "Kapcsolódási problémák? Oszd meg velünk!"
+
+msgid "connecting.did_you_know"
+msgstr "Tudtad?"
+
+msgid "connecting.tip.a_red_mic_icon_means_that"
+msgstr "A piros mikrofon ikon azt jelzi, hogy az adott személyt elnémította a szerveradmin."
+
+msgid "connecting.tip.adjust_color_saturation_in_accessibility_settings"
+msgstr "Szabd személyre a színtelítettséget a Kisegítő lehetőségek beállításai között."
+
+msgid "connecting.tip.change_each_participants_volume_by_right"
+msgstr "A hívás során jobb gombbal az adott résztvevők nevére kattintva megváltoztathatod bármelyikük hangerejét."
+
+msgid "connecting.tip.change_text_to_speech_speed_in"
+msgstr "Változtasd meg a Szövegfelolvasás sebességét a Kisegítő lehetőségek beállításai között."
+
+msgid "connecting.tip.characters_like_and_will_narrow_quick"
+msgstr "A @, #, ! és * karakterekkel szűkítheted a Quick Switcher találatait."
+
+msgid "connecting.tip.click_a_server_name_in_the"
+msgstr "Kattints egy szervernévre az emotikonválasztóban a szerver emotikonjának elrejtéséhez."
+
+msgid "connecting.tip.click_the_compass_in_your_server"
+msgstr "Kattints az iránytűre a szerverlistán, ha szeretnél új szervereket találni."
+
+msgid "connecting.tip.click_your_avatar_in_the_lower"
+msgstr "Kattints a bal alsó sarokban látható profilképedre egyedi állapot beállításához."
+
+msgid "connecting.tip.customize_discords_appearance_in_the_user"
+msgstr "Szabd személyre a Discord megjelenését a felhasználói beállítások menüben!"
+
+msgid "connecting.tip.discord_started_as_a_game_company"
+msgstr "A Discord eredetileg játékkészítő cégként indult, amely a Fates Forever mobiljátékról híres."
+
+msgid "connecting.tip.discord_was_almost_called_bonfire_before"
+msgstr "A Discordot a jelenlegi név kiválasztása előtt majdnem Bonefire-nek neveztük el. A kellemes hangulatra törekedtünk."
+
+msgid "connecting.tip.discord_was_almost_called_wyvern_before"
+msgstr "A Discordot a jelenlegi név kiválasztása előtt majdnem Wyvernnek neveztük el. Erre nem vagyunk túl büszkék."
+
+msgid "connecting.tip.discords_official_birthday_is_may_13"
+msgstr "A Discord hivatalos születésnapja 2015. május 13."
+
+msgid "connecting.tip.drag_and_drop_servers_on_top"
+msgstr "Húzd és ejtsd egymásra a szervereket, ha szervermappákat szeretnél létrehozni."
+
+msgid "connecting.tip.group_dms_can_have_up_to"
+msgstr "A Csoportos DM-beszélgetéseknek akár tíz résztvevője is lehet."
+
+msgid "connecting.tip.hide_muted_channels_in_a_server"
+msgstr "A némított csatornákat az adott szerveren jobb gombbal a szerver nevére kattintva rejtheted el."
+
+msgid "connecting.tip.highlight_text_in_your_chat_bar"
+msgstr "Emeld ki a csevegésben a szöveget félkövérrel, használj dőlt betűket stb."
+
+msgid "connecting.tip.hover_a_gif_and_click_the"
+msgstr "Mozgasd a mutatót egy GIF fölé, majd kattints a csillagra, hogy elmentsd a kedvenceid közé."
+
+msgid "connecting.tip.in_discords_early_days_light_theme"
+msgstr "A Discord indulását követően csak a világos téma volt elérhető. A sötét téma csak 2015 augusztusában érkezett."
+
+msgid "connecting.tip.in_the_ancient_days_discord_started"
+msgstr "Az ősidőkben a Discord csak böngészőkben volt elérhető."
+
+msgid "connecting.tip.link_your_favorite_social_media_accounts"
+msgstr "Kapcsolódj kedvenc közösségimédia-fiókjaidhoz a csatlakozási beállítások között."
+
+msgid "connecting.tip.make_images_accessible_to_everyone_add"
+msgstr "Tedd mindenki számára elérhetővé a képeket. Adj hozzá leírást feltöltéskor."
+
+msgid "connecting.tip.make_roles_with_unique_colors_easier"
+msgstr "Tedd az egyedi színekkel rendelkező rangokat könnyebben olvashatóvá a Kisegítő lehetőségek beállításai között."
+
+msgid "connecting.tip.no_keyboard_enable_the_send_message"
+msgstr "Nincs billentyűzeted? A csevegéshez engedélyezd az Üzenet küldése gombot a Megjelenés beállításai pontban."
+
+msgid "connecting.tip.our_mascot_wumpus_was_originally_created"
+msgstr "Kabalánk, Wumpus eredetileg egy barátok nélküli, magányos karakter volt :("
+
+msgid "connecting.tip.our_old_partner_mascot_was_an"
+msgstr "A régi Partner-kabalánk Springle volt, az elf. Nemrég ment nyugdíjba."
+
+msgid "connecting.tip.pick_light_or_dark_theme_in"
+msgstr "Válassz világos vagy sötét témát a Megjelenési beállítások között."
+
+msgid "connecting.tip.right_click_to_pin_messages_in"
+msgstr "Ha ki szeretnél tűzni egy üzenetet valamelyik csatornán vagy DM-beszélgetésben, hogy elmentsd későbbre, kattints rá a jobb gombbal!"
+
+msgid "connecting.tip.scale_chat_font_size_in_accessibility"
+msgstr "A csevegés betűméretét a Kisegítő lehetőségek beállításai pontban szabályozhatod."
+
+msgid "connecting.tip.share_what_youre_playing_by_using"
+msgstr "Oszd meg, mivel játszol a Játéktevékenység beállításoknál."
+
+msgid "connecting.tip.the_character_on_our_404_page"
+msgstr "A 404-es oldalunkon látható karakter Nelly, a robothörcsög."
+
+msgid "connecting.tip.the_top_most_role_for_a"
+msgstr "A felhasználó legmagasabb rangja határozza meg a felhasználó színét."
+
+msgid "connecting.tip.there_are_a_bunch_of_hidden"
+msgstr "Számos „húsvéti tojást” rejtettünk el az alkalmazásban – meglepő dolgok történnek, ha bizonyos elemekre kattintasz..."
+
+msgid "connecting.tip.theres_a_very_small_and_we"
+msgstr "A hívások során aprócska – komolyan, szinte mikroszkopikus – esélyed van, hogy a titkos csengőhang szólaljon meg. Sok szerencsét!"
+
+msgid "connecting.tip.turn_off_animations_with_reduced_motion"
+msgstr "Kapcsold ki az animációkat a Csökkentett mozgás lehetőséggel a Kisegítő lehetőségek beállításai között."
+
+msgid "connecting.tip.type_a_plus_sign_before_an"
+msgstr "Az emotikon neve elé plusz jelet téve reakcióvá változtathatod."
+
+msgid "connecting.tip.type_gif_anything_to_find_a"
+msgstr "Adott témához kapcsolódó GIF-et a /gif + bármilyen szó beírásával kereshetsz!"
+
+msgid "connecting.tip.we_came_up_with_the_idea"
+msgstr "A Discord Nitro-előfizetés ötletével egy kiadós reggeli közben álltunk elő."
+
+msgid "connecting.tip.you_can_create_channel_categories_to"
+msgstr "Csatornáid csoportosításához és rendezéséhez csatornakategóriákat hozhatsz létre."
+
+msgid "connecting.tip.you_can_drag_and_drop_files"
+msgstr "A fájlokat a Discordra húzva és ejtve töltheted fel."
+
+msgid "connecting.tip.you_can_join_up_to_100"
+msgstr "Csatlakozhatsz akár 100 szerverhez is, sőt Nitro-előfizetéssel akár 200-hoz is!"
+
+msgid "connecting.tip.you_can_temporarily_mute_a_server"
+msgstr "A jobb gombbal az adott csatornára vagy szerverre kattintva ideiglenesen elnémíthatod."
+
+msgid "connecting.tip.you_can_type_nick_to_quickly"
+msgstr "A beceneved gyors módosításához a szerveren írd be a /nick parancsot."
+
+msgid "connecting.tip.you_can_type_tableflip_and_unflip"
+msgstr "A /tableflip és az /unflip beírásával felturbózhatod üzeneteidet."
+
+msgid "connecting.tip.you_can_type_to_view_bot"
+msgstr "A botparancsok és az egyéb beépített parancsok megtekintéséhez írj be egy / jelet"
+
+msgid "connecting.tip.you_can_use_streamer_mode_to"
+msgstr "A Közvetítő mód használatával közvetítés közben elrejtheted a személyes adatokat."
+
+msgid "connecting.tweet_us"
+msgstr "Tweetelj nekünk"
+
+msgid "contacts.add.description"
+msgstr "Barátokat a Discord-felhasználónevükkel adhatsz hozzá."
+
+msgid "contacts.header.new_group_dm"
+msgstr "Új csoportos közvetlen üzenet"
+
 msgid "contacts.requests.new"
 msgstr "ÚJ"
+
+msgid "dialogs.are_you_sure_you_want_to_delete_this_mes"
+msgstr "Biztos, hogy törölni akarod ezt az üzenetet?"
 
 msgid "dialogs.go_back"
 msgstr "Visszalépés"
@@ -129,26 +1011,446 @@ msgstr "Visszalépés"
 msgid "edit.cancel"
 msgstr "Mégse"
 
+msgid "emoji.flags"
+msgstr "Zászlók"
+
 msgid "emoji.food_drink"
 msgstr "Étel-ital"
+
+msgid "emoji.objects"
+msgstr "Tárgyak"
+
+msgid "emoji.symbols"
+msgstr "Szimbólumok"
+
+msgid "forum.add_tags"
+msgstr "Címkék hozzáadása"
+
+msgid "forum.date_posted"
+msgstr "Közzététel dátuma"
+
+msgid "forum.enter_a_message"
+msgstr "Üzenet beírása…"
+
+msgid "forum.new_post"
+msgstr "Új bejegyzés"
+
+msgid "forum.original_message_was_deleted"
+msgstr "Az eredeti üzenetet törölték"
+
+msgid "forum.post_guidelines"
+msgstr "Bejegyzésekre vonatkozó útmutató"
+
+msgid "forum.sort_and_view"
+msgstr "Rendezés és megtekintés"
+
+msgid "forum.sort_by"
+msgstr "Rendezési elv"
+
+msgid "forum.title"
+msgstr "Cím"
+
+msgid "forward.add_an_optional_message"
+msgstr "Opcionális üzenet hozzáadása…"
+
+msgid "forward.forward_to"
+msgstr "Továbbítás a következőnek:"
+
+msgid "forward.select_where_you_want_to_share_this_mess"
+msgstr "Add meg, hol szeretnéd megosztani ezt az üzenetet."
+
+msgid "forward.we_searched_far_and_wide_unfortunately_n"
+msgstr "Közel s távol kerestünk, de sajnos nem találtunk semmit."
 
 msgid "found.jump"
 msgstr "Mehet"
 
+msgid "gradient.aurora"
+msgstr "Pirkadat"
+
+msgid "gradient.blurple_twilight"
+msgstr "Blurple alkonyat"
+
+msgid "gradient.chroma_glow"
+msgstr "Ragyogó színrobbanás"
+
+msgid "gradient.citrus_sherbert"
+msgstr "Citrussörbet"
+
+msgid "gradient.cotton_candy"
+msgstr "Vattacukor"
+
+msgid "gradient.crimson_moon"
+msgstr "Bíborvörös hold"
+
+msgid "gradient.desert_khaki"
+msgstr "Sivatagi khaki"
+
+msgid "gradient.forest"
+msgstr "Erdő"
+
+msgid "gradient.hanami"
+msgstr "Hanami"
+
+msgid "gradient.lofi_vibes"
+msgstr "LoFi-hangulat"
+
+msgid "gradient.mars"
+msgstr "Mars"
+
+msgid "gradient.memory_lane"
+msgstr "Nosztalgia"
+
+msgid "gradient.midnight_blurple"
+msgstr "Éjféli Blurple"
+
+msgid "gradient.mint_apple"
+msgstr "Zöld alma"
+
+msgid "gradient.neon_nights"
+msgstr "Neon éjszakák"
+
+msgid "gradient.retro_raincloud"
+msgstr "Retró esőfelhő"
+
+msgid "gradient.retro_storm"
+msgstr "Retró vihar"
+
 msgid "gradient.sepia"
 msgstr "Szépia"
+
+msgid "gradient.strawberry_lemonade"
+msgstr "Epres limonádé"
+
+msgid "gradient.under_the_sea"
+msgstr "Víz alatti"
+
+msgid "gradient.vice_city_theme"
+msgstr "Vice City téma"
+
+msgid "header.join_voice_call"
+msgstr "Csatlakozás hanghíváshoz"
+
+msgid "header.start_video_call"
+msgstr "Videohívás indítása"
+
+msgid "header.start_voice_call"
+msgstr "Hanghívás indítása"
+
+msgid "header_popovers.add_to_group"
+msgstr "Hozzáadás a csoporthoz"
+
+msgid "header_popovers.no_recent_messages"
+msgstr "Nincsenek friss üzenetek"
+
+msgid "header_popovers.pinned_messages"
+msgstr "Kitűzött üzenetek"
+
+msgid "header_popovers.protip"
+msgstr "Profi tipp:"
+
+msgid "header_popovers.search_for_thread_name"
+msgstr "Gondolatmenet nevének keresése"
+
+msgid "header_popovers.stay_focused_on_a_conversation_with_a_th"
+msgstr "A gondolatmenetekkel – azaz ideiglenes szöveges csatornákkal – témánál maradhatsz."
+
+msgid "header_popovers.there_are_no_threads"
+msgstr "Itt nincsenek gondolatmenetek."
+
+msgid "header_popovers.this_channel_doesn_t_have_any_pinned_mes"
+msgstr "Ennek a csatornának nincs\nkitűzött üzenete... egyelőre."
+
+msgid "header_popovers.this_conversation_doesn_t_have_any_pinne"
+msgstr "Ennek a beszélgetésnek nincs\nkitűzött üzenete... egyelőre."
+
+msgid "header_popovers.users_with_pin_messages_can_pin_from_menu"
+msgstr "Az „Üzenetek kitűzése” jogosultsággal rendelkező felhasználók kitűzhetnek egy üzenetet a hozzá tartozó helyi menüből."
+
+msgid "image_viewer.save_video"
+msgstr "Videó mentése"
+
+msgid "keybinds.any_key"
+msgstr "Bármely billentyű"
+
+msgid "keybinds.escape"
+msgstr "Esc"
+
+msgid "keybinds.hold_to_temporarily_disable_your_microph"
+msgstr "Tartsd lenyomva a mikrofon ideiglenes letiltásához, ha Voice Activity módban vagy."
+
+msgid "keybinds.hold_to_temporarily_enable_your_micropho"
+msgstr "Tartsd lenyomva a mikrofon ideiglenes aktiválásához, ha Push to Talk módban vagy."
+
+msgid "keybinds.push_to_mute"
+msgstr "Azonnali némítás"
+
+msgid "keybinds.push_to_talk_normal"
+msgstr "Push to Talk (Normál)"
+
+msgid "keybinds.this_action_doesn_t_do_anything_please_c"
+msgstr "Ez a művelet nem csinál semmit! Válassz egy másikat a legördülő menüből."
+
+msgid "keybinds.toggle_deafen"
+msgstr "Süketítés ki/be"
+
+msgid "keybinds.toggle_mute"
+msgstr "Némítás ki/be"
+
+msgid "keybinds.toggle_to_switch_between_push_to_talk_an"
+msgstr "Aktiváld ahhoz, hogy váltani tudj a Push To Talk és a Voice Activity között."
+
+msgid "keybinds.toggle_vad"
+msgstr "Hang mód ki/be"
+
+msgid "keybinds.toggle_your_microphone_s_transmission_on"
+msgstr "Kapcsold a mikrofonod ki és be."
+
+msgid "keybinds.toggle_your_speaker_s_playback_on_and_of"
+msgstr "Kapcsold a hangszóródat ki és be. A mikrofonodat is kikapcsolja ha süketítve vagy."
+
+msgid "keybinds.unassigned"
+msgstr "Nincs hozzárendelve"
+
+msgid "looks.app"
+msgstr "APP"
+
+msgid "members.hide_activity_cards"
+msgstr "Tevékenységkártyák elrejtése"
+
+msgid "menus.copy_message_id"
+msgstr "Üzenetazonosító másolása"
+
+msgid "menus.copy_message_link"
+msgstr "Üzenethivatkozás másolása"
+
+msgid "menus.create_thread"
+msgstr "Gondolatmenet létrehozása"
+
+msgid "menus.delete_message"
+msgstr "Üzenet törlése"
+
+msgid "menus.edit_message"
+msgstr "Üzenet szerkesztése"
+
+msgid "menus.forward"
+msgstr "Továbbítás"
+
+msgid "menus.pin_message"
+msgstr "Üzenet kitűzése"
+
+msgid "menus.report_message"
+msgstr "Üzenet jelentése"
+
+msgid "menus.view_reactions"
+msgstr "Reakciók megtekintése"
+
+msgid "menus.view_thread"
+msgstr "Gondolatmenet megtekintése"
 
 msgid "message.attachments.download"
 msgstr "Letöltés"
 
+msgid "message.cancel_upload"
+msgstr "Feltöltés megszakítása"
+
+msgid "message.forwarded"
+msgstr "Továbbítva"
+
+msgid "message.op"
+msgstr "EB"
+
 msgid "message.show_less"
 msgstr "Kevesebb"
+
+msgid "message.the_application_did_not_respond"
+msgstr "Az alkalmazás nem válaszolt"
 
 msgid "mfa.confirm"
 msgstr "Megerősítés"
 
+msgid "mfa.multi_factor_authentication"
+msgstr "Többlépcsős hitelesítés"
+
+msgid "mfa.resend_code"
+msgstr "Kód újraküldése"
+
+msgid "mfa.slow_down_are_you_sure"
+msgstr "Lassíts egy kicsit! Biztos vagy benne?"
+
+msgid "mfa.use_a_backup_code"
+msgstr "Tartalékkód használata"
+
+msgid "mfa.use_a_code_sent_to_your_phone"
+msgstr "Telefonra küldött kód használata"
+
+msgid "mfa.use_a_passkey_or_security_key"
+msgstr "Hozzáférési kulcs vagy biztonsági kulcs használata"
+
+msgid "mfa.use_your_authenticator_app"
+msgstr "Használd a hitelesítő alkalmazást"
+
+msgid "mfa.use_your_password"
+msgstr "Saját jelszó használata"
+
+msgid "mfa.verify_with_something_else"
+msgstr "Hitelesítés elvégzése más módon"
+
+msgid "new_dm.create_dm"
+msgstr "DM létrehozása"
+
+msgid "notice.voice_disconnected_elsewhere"
+msgstr "Le lettél csatlakozva a hangos beszélgetésről, mert máshonnan is bejelentkeztél."
+
+msgid "person_menu.don_t_ask_again"
+msgstr "Ne kérdezd többször"
+
+msgid "person_menu.enjoy_this_moment_then_jump_in_when_you"
+msgstr "Élvezd ki a pillanatot! Aztán ugorj fejest, amikor készen állsz!"
+
 msgid "person_menu.note"
 msgstr "jegyzet"
+
+msgid "person_menu.only_visible_to_you"
+msgstr "Csak számodra látható"
+
+msgid "person_menu.ready_to_start_a_call"
+msgstr "Készen állsz a hívás indítására?"
+
+msgid "person_menu.start_call"
+msgstr "Hívás indítása"
+
+msgid "picker.emoji.find_the_perfect_emoji"
+msgstr "Találd meg a tökéletes emotikont"
+
+msgid "picker.emoji.find_the_perfect_reaction"
+msgstr "A tökéletes reakció megkeresése"
+
+msgid "picker.gifs.no_favorite_gifs_match_your_search"
+msgstr "Nem található a keresésnek megfelelő, kedvencként megjelölt GIF."
+
+msgid "picker.gifs.no_gifs_match_your_search"
+msgstr "Nincs a keresésnek megfelelő GIF."
+
+msgid "picker.gifs.search_klipy"
+msgstr "Keresés a Klipy felületén"
+
+msgid "picker.gifs.trending_gifs"
+msgstr "Felkapott GIF-ek"
+
+msgid "picker.gifs.your_perfect_gif_is_in_another_castle_tr"
+msgstr "A tökéletes GIF-ed sajnos nem találtuk. Próbáld meg a javasolt kulcsszavakkal!"
+
+msgid "picker.kit.gifs"
+msgstr "GIF-ek"
+
+msgid "picker.stickers.find_the_perfect_sticker"
+msgstr "Találd meg a tökéletes matricát!"
+
+msgid "place_menus.close_all_folders"
+msgstr "Minden mappa bezárása"
+
+msgid "place_menus.close_dm"
+msgstr "Beszélgetés bezárása"
+
+msgid "place_menus.collapse_all_categories"
+msgstr "Minden kategória becsukása"
+
+msgid "place_menus.collapse_category"
+msgstr "Kategória becsukása"
+
+msgid "place_menus.copy_category_id"
+msgstr "Kategóriaazonosító másolása"
+
+msgid "place_menus.copy_channel_id"
+msgstr "Csatornaazonosító másolása"
+
+msgid "place_menus.copy_link"
+msgstr "Hivatkozás másolása"
+
+msgid "place_menus.copy_server_icon_link"
+msgstr "Szerverikonkép-hivatkozás másolása"
+
+msgid "place_menus.copy_server_id"
+msgstr "Szerverazonosító másolása"
+
+msgid "place_menus.copy_server_info"
+msgstr "Szerveradatok másolása"
+
+msgid "place_menus.copy_user_id"
+msgstr "Felhasználói azonosító másolása"
+
+msgid "place_menus.create_event"
+msgstr "Esemény létrehozása"
+
+msgid "place_menus.edit_channel"
+msgstr "Csatorna szerkesztése"
+
+msgid "place_menus.for_15_minutes"
+msgstr "15 percre"
+
+msgid "place_menus.for_1_hour"
+msgstr "1 órára"
+
+msgid "place_menus.hide_muted_channels"
+msgstr "Némított csatornák elrejtése"
+
+msgid "place_menus.mark_folder_as_read"
+msgstr "Mappa megjelölése olvasottként"
+
+msgid "place_menus.mention"
+msgstr "Említés"
+
+msgid "place_menus.move_to"
+msgstr "Áthelyezés ide:"
+
+msgid "place_menus.mute_category"
+msgstr "Kategória némítása"
+
+msgid "place_menus.mute_channel"
+msgstr "Csatorna némítása"
+
+msgid "place_menus.mute_conversation"
+msgstr "Beszélgetés némítása"
+
+msgid "place_menus.mute_server"
+msgstr "Szerver némítása"
+
+msgid "place_menus.mute_soundboard"
+msgstr "Soundboard némítása"
+
+msgid "place_menus.nothing"
+msgstr "Semmi"
+
+msgid "place_menus.privacy_settings"
+msgstr "Adatvédelmi beállítások"
+
+msgid "place_menus.profile"
+msgstr "Profil"
+
+msgid "place_menus.start_call"
+msgstr "Hívás indítása"
+
+msgid "place_menus.unmute_category"
+msgstr "Kategória némításának visszavonása"
+
+msgid "place_menus.unmute_channel"
+msgstr "Csatorna némításának visszavonása"
+
+msgid "place_menus.unmute_conversation"
+msgstr "Beszélgetés némításának visszavonása"
+
+msgid "place_menus.unmute_server"
+msgstr "Szerver némításának visszavonása"
+
+msgid "place_menus.until_i_turn_it_back_on"
+msgstr "Amíg vissza nem kapcsolom"
+
+msgid "place_menus.use_category_default"
+msgstr "Kategória alapértelmezett használata"
+
+msgid "place_menus.use_server_default"
+msgstr "A szerver alapértelmezésének használata"
 
 msgid "playback.pause"
 msgstr "szüneteltetés"
@@ -156,56 +1458,1523 @@ msgstr "szüneteltetés"
 msgid "playback.play"
 msgstr "lejátszás"
 
+msgid "polls.go_back_to_vote"
+msgstr "Vissza a szavazáshoz"
+
+msgid "polls.poll_closed"
+msgstr "Szavazás lezárva"
+
+msgid "polls.remove_vote"
+msgstr "Szavazat eltávolítása"
+
+msgid "polls.select_one_answer"
+msgstr "Adj meg egy választ"
+
+msgid "polls.select_one_or_more_answers"
+msgstr "Adj meg egy vagy több választ"
+
+msgid "polls.show_results"
+msgstr "Eredmények megjelenítése"
+
+msgid "polls.view_original_message_to_interact"
+msgstr "Ha valamilyen interakciót szeretnél folytatni, tekintsd meg az eredeti üzenetet"
+
+msgid "polls.vote"
+msgstr "Szavazás"
+
+msgid "preview.channel.announcements"
+msgstr "bejelentések"
+
+msgid "preview.channel.games"
+msgstr "játékok"
+
+msgid "preview.channel.general"
+msgstr "általános"
+
+msgid "preview.poll.racing"
+msgstr "Versenyzés"
+
+msgid "preview.you"
+msgstr "Te"
+
+msgid "profile.body.last_seen"
+msgstr "Utoljára aktív"
+
 msgid "profile.body.more_actions"
 msgstr "További műveletek"
+
+msgid "profile.card.add_pronouns"
+msgstr "Névmások megadása"
+
+msgid "profile.card.add_your_pronouns"
+msgstr "Add hozzá a névmásaidat"
+
+msgid "profile.card.bio"
+msgstr "Bemutatkozás"
+
+msgid "profile.card.customize_your_profile_for_every_server"
+msgstr "Minden szervernél személyre szabhatod a profilodat, legyen szó profilkép-dekorációkról, vagy akár a bemutatkozásról. Kizárólag Discord Nitro-előfizetéssel."
+
+msgid "profile.card.don_t_forget_to_save_your_changes"
+msgstr "Ne felejtsd el menteni a módosításokat!"
+
+msgid "profile.card.make_unique_profiles_for_each_server"
+msgstr "Minden szerverhez egyedi profilt hozhatsz létre"
+
+msgid "profile.card.upgrade_nitro"
+msgstr "Frissítés a Nitróra"
+
+msgid "profile.editor.avatar_decoration"
+msgstr "Profilkép és dekoráció"
+
+msgid "profile.editor.effect_frame"
+msgstr "Profileffektus és -keret"
+
+msgid "profile.editor.main_profile"
+msgstr "Fő profil"
+
+msgid "profile.editor.unsaved_changes"
+msgstr "Óvatosan – Nem mentett változások vannak!"
+
+msgid "profile.face.game_collection"
+msgstr "Játékgyűjtemény"
 
 msgid "profile.full.application"
 msgstr "alkalmazás"
 
+msgid "profile.full.clips_gallery"
+msgstr "Klipgaléria"
+
+msgid "profile.full.connect_your_accounts_to_share_your_in_g"
+msgstr "Kapcsold hozzá a fiókjaidat, hogy megoszthasd a játékon belüli állapotodat és tevékenységedet. Te döntöd el, mit osztasz meg."
+
+msgid "profile.full.current_activity"
+msgstr "Jelenlegi tevékenység"
+
+msgid "profile.full.favorite_game"
+msgstr "Kedvenc játék"
+
+msgid "profile.full.games_i_like"
+msgstr "Nekem tetsző játékok"
+
+msgid "profile.full.games_in_rotation"
+msgstr "Rotálódó játékok"
+
+msgid "profile.full.looks_like_this_profile_is_still_a_work"
+msgstr "Úgy tűnik, a profil kialakítása még folyamatban van – köszönj neki üzenetben!"
+
+msgid "profile.full.no_mutual_friends_yet_perfect_time_to_ma"
+msgstr "Még nincsenek közös barátaitok – tökéletes alkalom új kapcsolat kialakítására"
+
+msgid "profile.full.recent_activity"
+msgstr "Legutóbbi tevékenységek"
+
+msgid "profile.full.time_to_impress_them_with_your_taste_dro"
+msgstr "Ideje lenyűgözni az ízléseddel… küldj meghívó linket a kedvenc szerveredhez"
+
+msgid "profile.full.unknown_game"
+msgstr "Ismeretlen játék"
+
+msgid "profile.full.want_to_play"
+msgstr "Játszani szeretnék"
+
+msgid "profile.full.you_don_t_have_any_activity_here"
+msgstr "Semmilyen tevékenységed nem észlelhető itt"
+
+msgid "profile.full.you_don_t_have_any_friends_in_common"
+msgstr "Nincsenek közös barátaitok"
+
+msgid "profile.full.you_don_t_have_any_servers_in_common"
+msgstr "Nincsenek közös szervereitek"
+
+msgid "profile.full.your_widgets"
+msgstr "Saját widgetek"
+
+msgid "profile.look.accept_friend_request"
+msgstr "Barátkérelem elfogadása"
+
+msgid "profile.look.just_now"
+msgstr "Az imént"
+
+msgid "profile.look.mutual_friends"
+msgstr "Közös barátok"
+
+msgid "profile.look.mutual_servers"
+msgstr "Közös szerverek"
+
+msgid "profile.look.no_mutual_friends"
+msgstr "Nincsenek közös barátok"
+
+msgid "profile.look.no_mutual_servers"
+msgstr "Nincsenek közös szerverek"
+
+msgid "profile.menus.no_server_tag"
+msgstr "Nincs szervercímke"
+
+msgid "profile.menus.remove_avatar"
+msgstr "Profilkép eltávolítása"
+
+msgid "profile.menus.remove_banner"
+msgstr "Banner eltávolítása"
+
+msgid "profile.menus.reset_avatar"
+msgstr "Profilkép visszaállítása"
+
+msgid "profile.menus.reset_banner"
+msgstr "Banner visszaállítása"
+
+msgid "profile.menus.server_tag"
+msgstr "Szervercímke"
+
+msgid "profile.name_style.8bit"
+msgstr "8Bit"
+
+msgid "profile.name_style.effect"
+msgstr "Effektus"
+
 msgid "profile.name_style.font"
 msgstr "Betűtípus"
+
+msgid "profile.name_style.gummy"
+msgstr "Gumicukor"
+
+msgid "profile.name_style.headbang"
+msgstr "Headbang"
+
+msgid "profile.name_style.jellybean"
+msgstr "Jellybean"
+
+msgid "profile.name_style.journal"
+msgstr "Journal"
+
+msgid "profile.name_style.medieval"
+msgstr "Medieval"
+
+msgid "profile.name_style.modern"
+msgstr "Modern"
+
+msgid "profile.name_style.monkey_bars"
+msgstr "Monkey Bars"
+
+msgid "profile.name_style.neon"
+msgstr "Neon"
+
+msgid "profile.name_style.pop"
+msgstr "Pop"
+
+msgid "profile.name_style.surprise_me"
+msgstr "Lepj meg"
+
+msgid "profile.name_style.tempo"
+msgstr "Tempo"
+
+msgid "profile.name_style.toon"
+msgstr "Toon"
+
+msgid "profile.name_style.vampyre"
+msgstr "Vampyre"
+
+msgid "profile.styles.display_name_style"
+msgstr "Megjelenítettnév-stílus"
+
+msgid "profile.styles.hide_styles"
+msgstr "Stílusok elrejtése"
+
+msgid "profile.styles.main_profile"
+msgstr "Felhasználói profil"
+
+msgid "profile.styles.show_styles"
+msgstr "Stílusok megjelenítése"
+
+msgid "profile.styles.theme_banner"
+msgstr "Téma és banner"
+
+msgid "profile.view_full_profile"
+msgstr "Teljes profil megtekintése"
+
+msgid "rail.direct_messages"
+msgstr "Közvetlen üzenetek"
+
+msgid "reactions.remove_reaction"
+msgstr "Reakció eltávolítása"
+
+msgid "reactions.votes"
+msgstr "Szavazatok"
+
+msgid "search.clear_search"
+msgstr "Keresés törlése"
+
+msgid "search.from_user"
+msgstr "Adott felhasználótól"
+
+msgid "search.has_type"
+msgstr "Adott típusú adatot tartalmaz"
+
+msgid "search.in_channel"
+msgstr "Adott csatornán küldve"
+
+msgid "search.mentions_user"
+msgstr "Megemlít egy konkrét felhasználót"
+
+msgid "server_dialogs.channel"
+msgstr "csatorna"
+
+msgid "server_dialogs.channel_type"
+msgstr "Csatorna típusa"
+
+msgid "server_dialogs.community"
+msgstr "közösség"
+
+msgid "server_dialogs.create_a_server"
+msgstr "Szerver létrehozása"
+
+msgid "server_dialogs.create_category"
+msgstr "Kategória létrehozása"
+
+msgid "server_dialogs.create_my_own"
+msgstr "Saját létrehozása"
+
+msgid "server_dialogs.for_a_club"
+msgstr "Egy klub vagy közösség számára"
+
+msgid "server_dialogs.for_me_and_my_friends"
+msgstr "Magamnak és a barátaimnak"
+
+msgid "server_dialogs.forum"
+msgstr "Fórum"
+
+msgid "server_dialogs.generate_a_new_link"
+msgstr "Új link generálása"
+
+msgid "server_dialogs.invite_link"
+msgstr "Meghívó link"
+
+msgid "server_dialogs.invites_should_look_like"
+msgstr "A meghívók valahogy így kell kinézzenek:"
+
+msgid "server_dialogs.leave_without_notifying_other_members"
+msgstr "Kilépés más tagok értesítése nélkül"
+
+msgid "server_dialogs.link_expires_in_30_minutes"
+msgstr "A meghívó link 30 percen belül lejár."
+
+msgid "server_dialogs.max_number_of_uses"
+msgstr "Maximális használat"
+
+msgid "server_dialogs.new_category"
+msgstr "Új kategória"
+
+msgid "server_dialogs.new_channel"
+msgstr "új-csatorna"
+
+msgid "server_dialogs.paste_an_invite_link_or_code_to_join_a_s"
+msgstr "Ha meglévő szerverhez csatlakoznál, adj meg egy meghívót lent"
+
+msgid "server_dialogs.search_friends"
+msgstr "Barátok keresése"
+
+msgid "server_dialogs.text_channel_detail"
+msgstr "Üzeneteket, képeket, GIF-eket, emotikonokat, véleményeket és szójátékokat küldhetsz"
+
+msgid "server_dialogs.voice_channel_detail"
+msgstr "Lazuljatok együtt és beszélgessetek hanggal, videóval és képernyőmegosztással"
+
+msgid "server_dialogs.you_ve_been_invited_to_join_a_server"
+msgstr "Meghívtak, hogy csatlakozz egy szerverre"
+
+msgid "server_settings.audit_log.unknown_integration"
+msgstr "Ismeretlen integráció"
+
+msgid "server_settings.audit_log.unknown_user"
+msgstr "Ismeretlen felhasználó"
+
+msgid "server_settings.bans"
+msgstr "Kitiltások"
+
+msgid "server_settings.editor.choose_image"
+msgstr "Kép kiválasztása"
+
+msgid "server_settings.editor.clear_permissions"
+msgstr "Jogosultságok törlése"
+
+msgid "server_settings.editor.display_role_members_separately_from_onl"
+msgstr "Rang megjelenítése külön az elérhető tagoktól"
+
+msgid "server_settings.editor.members_use_the_color_of_the_highest_rol"
+msgstr "A tagok színe a ranglistán lévő legmagasabb rangjuk színe."
+
+msgid "server_settings.editor.no_permissions_found"
+msgstr "Nem található jogosultság"
+
+msgid "server_settings.editor.note_members_with_the_mention_everyone_h"
+msgstr "Megjegyzés: az „@everyone, @here és minden rang megemlítése” jogosultsággal rendelkező tagok mindig meg tudják pingelni ezt a rangot."
+
+msgid "server_settings.editor.search_permissions"
+msgstr "Jogosultságok keresése"
+
+msgid "server_settings.editor.this_role_is_automatically_managed_by_di"
+msgstr "Ezt a rangot a Discord automatikusan kezeli a Szervergyorsítás végett. Manuálisan nem rendelhető tagokhoz és nem törölhető."
+
+msgid "server_settings.editor.you_cannot_clear_permissions_because_it"
+msgstr "Nem törölheted az engedélyeket, mivel ez egy vagy több engedélyt eltávolítana tőled."
+
+msgid "server_settings.editor.you_cannot_modify_this_permission_becaus"
+msgstr "Nem tudod módosítani ezt a jogosultságot, mert az eltávolításával rólad is lekerülne."
+
+msgid "server_settings.engagement.system_messages"
+msgstr "Rendszerüzenetek"
+
+msgid "server_settings.expressions.animated_emoji"
+msgstr "Animált emotikon"
+
+msgid "server_settings.expressions.free_slots"
+msgstr "Ingyenes helyek"
+
+msgid "server_settings.expressions.get_the_party_started_by_uploading_an_em"
+msgstr "Indítsd el a partit egy emotikon feltöltésével"
 
 msgid "server_settings.expressions.upload"
 msgstr "Feltöltés"
 
+msgid "server_settings.expressions.uploading"
+msgstr "Feltöltés..."
+
+msgid "server_settings.list.copy_role_id"
+msgstr "Rangazonosító másolása"
+
+msgid "server_settings.list.duplicate_role"
+msgstr "Duplikált rang"
+
+msgid "server_settings.list.members_use_the_color_of_the_highest_rol"
+msgstr "A tagok színe a legmagasabb általuk birtokolt rang színe. Készíts új sorrendet a rangok mozgatásával."
+
+msgid "server_settings.list.need_help_with_permissions"
+msgstr "Segítségre van szükséged a jogosultságokkal kapcsolatban?"
+
+msgid "server_settings.list.no_roles"
+msgstr "Nincsenek rangok"
+
+msgid "server_settings.list.organize_your_members"
+msgstr "Rendszerezd a tagokat"
+
+msgid "server_settings.list.search_roles"
+msgstr "Rangok keresése"
+
+msgid "server_settings.members.add_members"
+msgstr "Tagok hozzáadása"
+
+msgid "server_settings.members.add_members_2"
+msgstr "Tagok hozzáadása"
+
+msgid "server_settings.members.members_cannot_be_manually_added_or_remo"
+msgstr "A tagokat nem lehet manuálisan hozzáadni vagy eltávolítani ebből a rangból"
+
+msgid "server_settings.members.not_all_members_are_shown_use_search_to"
+msgstr "Nem minden tag jelenik meg, használd a Keresés lehetőséget konkrét tagok esetében"
+
+msgid "server_settings.members.search_members_2"
+msgstr "Tagok keresése"
+
+msgid "server_settings.moderation.all_actions"
+msgstr "Minden művelet"
+
+msgid "server_settings.moderation.all_messages_will_be_filtered_for_sensit"
+msgstr "Az összes üzenetnél szűrni fogjuk a kényes képalapú médiatartalmakat."
+
+msgid "server_settings.moderation.all_users"
+msgstr "Minden felhasználó"
+
+msgid "server_settings.moderation.ban_reason"
+msgstr "Kitiltás oka"
+
+msgid "server_settings.moderation.filter_by_action"
+msgstr "Művelet szerinti szűrés"
+
+msgid "server_settings.moderation.filter_by_user"
+msgstr "Felhasználó szerinti szűrés"
+
+msgid "server_settings.moderation.filter_messages_from_all_members"
+msgstr "Az összes tag üzeneteinek szűrése"
+
+msgid "server_settings.moderation.filter_messages_from_server_members_with"
+msgstr "A szerver rang nélküli tagjai által küldött üzenetek szűrése"
+
+msgid "server_settings.moderation.high"
+msgstr "Magas"
+
+msgid "server_settings.moderation.highest"
+msgstr "Magasabb"
+
+msgid "server_settings.moderation.load_more"
+msgstr "Több betöltése"
+
+msgid "server_settings.moderation.low"
+msgstr "Alacsony"
+
+msgid "server_settings.moderation.members_of_the_server_must_meet_the_foll_2"
+msgstr "A szerver tagjainak meg kell felelniük a következő kritériumoknak, mielőtt üzeneteket küldhetnének. Ez nem alkalmazandó, ha egy taghoz rangot rendeltek, és nincs engedélyezve a szerveres beléptetés."
+
+msgid "server_settings.moderation.messages_from_server_members_without_a_r"
+msgstr "Szűrni fogjuk a kényes képalapú médiatartalmakat a rang nélküli szervertagok üzeneteinél."
+
+msgid "server_settings.moderation.messages_will_not_be_filtered_for_sensit"
+msgstr "Az üzeneteknél nem fogjuk szűrni a kényes képalapú médiatartalmakat."
+
+msgid "server_settings.moderation.moderators_must_have_two_factor_authenti"
+msgstr "A moderátoroknak engedélyezniük kell a kétlépcsős hitelesítést a tagok kitiltásához, kirúgásához és felfüggesztéséhez, valamint az üzenetek törléséhez."
+
+msgid "server_settings.moderation.must_have_a_verified_email_on_their_disc"
+msgstr "Megerősített e-mail cím szükséges a Discord-fiókban."
+
+msgid "server_settings.moderation.must_have_a_verified_phone_on_their_disc"
+msgstr "Legyen a felhasználónak megerősített telefonszáma a Discord-fiókján."
+
+msgid "server_settings.moderation.no_bans"
+msgstr "Nincsenek kitiltások"
+
+msgid "server_settings.moderation.no_logs_yet"
+msgstr "Még nem található tevékenységnapló"
+
+msgid "server_settings.moderation.no_reason_provided"
+msgstr "Nincs ok megadva"
+
+msgid "server_settings.moderation.once_moderators_begin_moderating_you_can"
+msgstr "Amint a moderátorok megkezdik a moderálást, itt moderálhatod a moderálást."
+
+msgid "server_settings.moderation.previous"
+msgstr "Előző"
+
+msgid "server_settings.moderation.require_2fa_for_moderator_actions"
+msgstr "Kétlépcsős hitelesítés megkövetelése a moderátori műveletekhez"
+
+msgid "server_settings.moderation.revoke_ban"
+msgstr "Kitiltás visszavonása"
+
+msgid "server_settings.moderation.search_bans_by_user_id_or_username"
+msgstr "Tiltások keresése felhasználói azonosító vagy felhasználónév szerint"
+
+msgid "server_settings.moderation.server_ban_list"
+msgstr "Szerver tiltólistája"
+
+msgid "server_settings.moderation.this_is_awkward"
+msgstr "Ez kínos"
+
+msgid "server_settings.moderation.this_option_is_not_available_for_communi"
+msgstr "Ez a lehetőség közösségi szerverek esetében nem érhető el."
+
+msgid "server_settings.moderation.unrestricted"
+msgstr "Korlátlan"
+
+msgid "server_settings.moderation.we_broke_something_come_back_later"
+msgstr "Valamit elrontottunk. Térj vissza később."
+
+msgid "server_settings.moderation.you_haven_t_banned_anybody_nbut_if_and_w"
+msgstr "Még nem tiltottál ki senkit...\nde amennyiben majd szükséges lesz, ne töprengj sokat rajta."
+
+msgid "server_settings.ownership.check_your_email_we_sent_you_a_verificat"
+msgstr "Ellenőrizd az e-mail-postafiókodat, mivel egy hitelesítő kódot küldtünk. Add meg itt ahhoz, hogy hitelesítsd, valóban te vagy az."
+
+msgid "server_settings.ownership.didn_t_receive_a_code_or_it_expired_rese"
+msgstr "Nem kaptál kódot vagy lejárt? Küldd újra!"
+
+msgid "server_settings.ownership.partnered_or_verified_servers_must_reach"
+msgstr "A partner- vagy hitelesített szervereknek a közösségi csapathoz kell fordulniuk a tulajdonjog-átadási kérelmekkel. A partner- és hitelesített szerverekre vonatkozó programjaink azonban jelenleg szünetelnek, ezért nem tudjuk kezelni az ilyen jellegű kérelmeket."
+
+msgid "server_settings.ownership.verification_code_sent"
+msgstr "Hitelesítő kód elküldve."
+
+msgid "server_settings.ownership.you_didn_t_enter_the_server_name_correct"
+msgstr "Helytelenül adtad meg a szerver nevét"
+
+msgid "server_settings.people.12_hours"
+msgstr "12 óra"
+
+msgid "server_settings.people.24_hours"
+msgstr "24 óra"
+
+msgid "server_settings.people.2_hours"
+msgstr "2 óra"
+
+msgid "server_settings.people.6_hours"
+msgstr "6 óra"
+
+msgid "server_settings.people.before_searching_we_need_to_index_this_s"
+msgstr "Keresés előtt indexelnünk kell ezt a szervert. Adj egy kis időt."
+
+msgid "server_settings.people.bot_invite"
+msgstr "Botmeghívó"
+
+msgid "server_settings.people.create_an_invite_link_anyone_can_use_to"
+msgstr "Létrehozhatsz egy meghívó linket, amellyel bárki csatlakozhat, vagy közvetlenül is meghívhatsz barátokat."
+
+msgid "server_settings.people.create_invite_link"
+msgstr "Meghívó link létrehozása"
+
+msgid "server_settings.people.enable_invites"
+msgstr "Meghívók engedélyezése"
+
+msgid "server_settings.people.engaged_in_suspected_spam_activity"
+msgstr "Gyanított, kéretlen tartalmakhoz kapcsolódó tevékenységben vett részt"
+
+msgid "server_settings.people.integration"
+msgstr "Integráció"
+
+msgid "server_settings.people.just_now"
+msgstr "épp most"
+
+msgid "server_settings.people.manual_verification"
+msgstr "Manuális hitelesítés"
+
 msgid "server_settings.people.more_options"
-msgstr "további beállítások"
+msgstr "Több beállítás"
+
+msgid "server_settings.people.no_members_match_these_search_results"
+msgstr "Egy tag sem felel meg a keresési találatoknak."
+
+msgid "server_settings.people.pause_dms"
+msgstr "Közvetlen üzenetek szüneteltetése"
+
+msgid "server_settings.people.pause_invites"
+msgstr "Meghívók szüneteltetése"
+
+msgid "server_settings.people.recent_members"
+msgstr "Legutóbbi tagok"
+
+msgid "server_settings.people.search_by_username_or_id"
+msgstr "Keresés felhasználónév vagy azonosító alapján"
+
+msgid "server_settings.people.security_actions"
+msgstr "Biztonsági intézkedések"
+
+msgid "server_settings.people.sent_excessive_dms_to_non_friend_server"
+msgstr "Túl sok közvetlen üzenetet küldött az elmúlt 24 órában olyan szervertagoknak, akik nem a barátai"
+
+msgid "server_settings.people.sort"
+msgstr "Rendezés"
+
+msgid "server_settings.people.student_hub"
+msgstr "Diákcsomópont"
+
+msgid "server_settings.people.temporarily_stop_new_direct_messages_fro"
+msgstr "Ideiglenesen leállíthatod az új közvetlen üzenetek küldését a szervered tagjai között. A barátok továbbra is küldhetnek egymásnak közvetlen üzenetet, a moderátorok továbbra is küldhetnek közvetlen üzenetet a tagoknak, az alkalmazások pedig továbbra is küldhetnek közvetlen üzenetet a tagoknak."
+
+msgid "server_settings.people.temporarily_stop_new_members_from_joinin"
+msgstr "Ideiglenesen megakadályozhatod, hogy új tagok csatlakozzanak ehhez a szerverhez meghívó vagy egyéni hivatkozások segítségével."
+
+msgid "server_settings.people.twitch_integration"
+msgstr "Twitch (integráció)"
+
+msgid "server_settings.people.user_can_t_talk_in_server_until_they_cha"
+msgstr "A felhasználó nem beszélhet ezen a szerveren, amíg nem módosítja a tagi nevét"
+
+msgid "server_settings.people.youtube_integration"
+msgstr "YouTube (integráció)"
+
+msgid "server_settings.profile.no_inactive_channel"
+msgstr "Nincs inaktív csatorna"
+
+msgid "server_settings.profile.no_level"
+msgstr "Nincs szint"
+
+msgid "server_settings.profile.no_system_messages"
+msgstr "Nincsenek rendszerüzenetek"
+
+msgid "server_settings.profile.prompt_members_to_reply_to_welcome_messa"
+msgstr "Kérd meg a tagokat, hogy egy matricával válaszoljanak az üdvözlő üzenetekre."
+
+msgid "server_settings.profile.remove_background"
+msgstr "Háttér eltávolítása"
+
+msgid "server_settings.profile.send_a_message_when_someone_boosts_this"
+msgstr "Üzenet küldése, amikor valaki felturbózza ezt a szervert."
+
+msgid "server_settings.profile.send_a_random_welcome_message_when_someo"
+msgstr "Véletlen üdvözlő üzenet küldése, amikor valaki csatlakozik ehhez a szerverhez."
+
+msgid "server_settings.profile.send_helpful_tips_for_server_setup"
+msgstr "Küldj hasznos tippeket a szervertelepítéshez!"
+
+msgid "server_settings.profile.server_invite_background"
+msgstr "Szerver meghívó háttér"
+
+msgid "server_settings.profile.show_boost_progress_bar"
+msgstr "A gyorsítás folyamatjelző sávjának megjelenítése"
+
+msgid "server_settings.profile.this_will_determine_whether_members_who"
+msgstr "Azt határozza meg, hogy kapjanak értesítést minden üzenetről a szerveren azok a tagok, akik nem állították be az erre vonatkozó értékeket az értesítési beállításaikban."
+
+msgid "server_settings.profile.upload_background"
+msgstr "Háttér feltöltése"
+
+msgid "server_settings.profile.we_recommend_an_image_of_at_least_512x51"
+msgstr "Azt javasoljuk, hogy legalább 512x512-es felbontású képet válassz."
+
+msgid "server_settings.role_is_locked_because_it_is_a_higher_ra"
+msgstr "A rang zárolva van, mert magasabb, mint a legmagasabb rangod."
+
+msgid "server_settings.role_is_locked_because_it_is_your_highes"
+msgstr "A rang zárolva van, mert ez a legmagasabb rangod. Kérj segítséget egy magasabb rangú felhasználótól, vagy a szerver tulajdonosától."
+
+msgid "settings.accessibility"
+msgstr "Kisegítő lehetőségek"
 
 msgid "settings.account"
-msgstr "Account"
+msgstr "Fiók"
+
+msgid "settings.account.account_info"
+msgstr "Fiókadatok"
+
+msgid "settings.account.close_your_account"
+msgstr "A fiókod bezárása"
+
+msgid "settings.account.delete_account"
+msgstr "Fiók törlése"
+
+msgid "settings.account.disable_account"
+msgstr "Fiók deaktiválása"
+
+msgid "settings.account.disable_your_account"
+msgstr "A fiókod letiltása"
+
+msgid "settings.account.hide"
+msgstr "Elrejt"
+
+msgid "settings.account.multi_factor_authentication"
+msgstr "Többlépcsős hitelesítés"
+
+msgid "settings.account.password_and_security"
+msgstr "Jelszó és biztonság"
+
+msgid "settings.account.permanently_close_your_account"
+msgstr "A fiókod végleges bezárása."
+
+msgid "settings.account.reveal"
+msgstr "Megmutat"
+
+msgid "settings.account.status"
+msgstr "Fiók állapota"
+
+msgid "settings.account.temporarily_disable_your_account"
+msgstr "A fiókod ideiglenes letiltása."
+
+msgid "settings.activity.allow_friends_to_receive_a_push_notifica"
+msgstr "Annak engedélyezése, hogy a barátok leküldéses értesítést kapjanak, amikor online állapotú leszel."
+
+msgid "settings.activity.allow_members_that_you_interact_with_the"
+msgstr "Engedélyezheted, hogy értesítést kapjanak azok a tagok, akikkel a legtöbbször lépsz interakcióba, amikor kis szervereken indítasz élő közvetítést."
+
+msgid "settings.activity.automatically_share_my_activity_when_joi"
+msgstr "A tevékenységem automatikus megosztása, ha csatlakozom egy szerverhez"
+
+msgid "settings.activity.do_not_share_in_any_servers"
+msgstr "Egyetlen szerveren se legyenek megosztva"
+
+msgid "settings.activity.server_settings_ignored_when_not_sharing"
+msgstr "Szerverbeállítások mellőzve, ha nincs megosztás"
+
+msgid "settings.activity.share_activity_information_from_games_an"
+msgstr "Megosztom az általam használt játékokból és hozzákapcsolt alkalmazásokból származó tevékenységadatokat, többek között azt, hogy mikor és hogyan használom ezeket."
+
+msgid "settings.activity.share_in_all_servers"
+msgstr "Megosztás az összes szerveren"
+
+msgid "settings.activity.share_in_servers_with_200_or_fewer_membe"
+msgstr "Megosztás a 200 vagy kevesebb tagból álló szervereken"
+
+msgid "settings.activity.share_my_activity"
+msgstr "A tevékenységem megosztása"
+
+msgid "settings.activity.share_when_i_come_online"
+msgstr "Megosztom, amikor online állapotúra váltok"
+
+msgid "settings.activity.share_when_i_start_streaming"
+msgstr "Legyen megosztva, amikor elkezdek közvetíteni"
+
+msgid "settings.activity.show_fewer_servers"
+msgstr "Kevesebb szerver megjelenítése"
+
+msgid "settings.activity.toggle_all_off"
+msgstr "Az összes kikapcsoltra állítása"
+
+msgid "settings.activity.toggle_all_on"
+msgstr "Az összes bekapcsoltra állítása"
+
+msgid "settings.activity.what_activity_i_share"
+msgstr "Milyen tevékenységeket osztok meg"
+
+msgid "settings.activity.where_i_share_activity"
+msgstr "Hol osztok meg tevékenységeket?"
+
+msgid "settings.activity.your_activity_is_always_shared_with_your"
+msgstr "A tevékenységedet mindig megosztjuk a barátaiddal."
+
+msgid "settings.activity_privacy"
+msgstr "Tevékenység-adatvédelem"
+
+msgid "settings.advanced.show_diagnostic_settings"
+msgstr "Diagnosztikai beállítások megjelenítése"
+
+msgid "settings.appearance.app_icon"
+msgstr "Alkalmazás ikon"
+
+msgid "settings.appearance.chat_box"
+msgstr "Csevegőablak"
+
+msgid "settings.appearance.colours"
+msgstr "Színek"
+
+msgid "settings.appearance.default_themes"
+msgstr "Alapértelmezett témák"
+
+msgid "settings.appearance.select_a_language"
+msgstr "Nyelv kiválasztása"
+
+msgid "settings.appearance.show_send_message_button"
+msgstr "Üzenet küldése gomb megjelenítése"
+
+msgid "settings.appearance.streamer_mode"
+msgstr "Közvetítő mód"
+
+msgid "settings.billing"
+msgstr "Számlázás"
+
+msgid "settings.billing.payment_methods"
+msgstr "Fizetési módok"
+
+msgid "settings.blocked.blocked_accounts"
+msgstr "Letiltott fiókok"
+
+msgid "settings.blocked.ignore_block"
+msgstr "Mellőzés és tiltás"
+
+msgid "settings.blocked.ignored_accounts"
+msgstr "Mellőzött fiókok"
 
 msgid "settings.camera.camera"
 msgstr "Kamera"
 
+msgid "settings.camera.test_video"
+msgstr "Videó tesztelése"
+
+msgid "settings.connected_apps"
+msgstr "Hozzákapcsolt alkalmazások"
+
+msgid "settings.data_privacy"
+msgstr "Adatok és adatvédelem"
+
+msgid "settings.data_privacy.how_discord_uses_data"
+msgstr "Hogyan használja fel a Discord az adataimat?"
+
+msgid "settings.default_keybinds.add_reaction"
+msgstr "Reakció hozzáadása"
+
+msgid "settings.default_keybinds.default_keybinds"
+msgstr "Alapértelmezett billentyűparancsok"
+
+msgid "settings.default_keybinds.drag_and_drop"
+msgstr "Húzás"
+
+msgid "settings.default_keybinds.edit_message"
+msgstr "Üzenet szerkesztése"
+
+msgid "settings.default_keybinds.miscellaneous"
+msgstr "Egyéb"
+
+msgid "settings.default_keybinds.navigate_forward_and_backward_in_page_hi"
+msgstr "Navigálás előre és hátra az oldal előzményeiben"
+
 msgid "settings.default_keybinds.navigation"
-msgstr "navigáció"
+msgstr "Navigáció"
+
+msgid "settings.default_keybinds.open_context_menu"
+msgstr "Helyi menü megnyitása"
+
+msgid "settings.default_keybinds.show_keyboard_shortcuts_list"
+msgstr "Billentyűparancs-lista megjelenítése"
+
+msgid "settings.default_keybinds.start_drag_and_drop"
+msgstr "Ráhúzásos elhelyezés megkezdése"
+
+msgid "settings.default_keybinds.these_shortcuts_work_when_focused_on_a_m"
+msgstr "Ezek a parancsikonok akkor működnek, ha a kurzorral az üzenetre mutat."
+
+msgid "settings.default_keybinds.toggle_emoji_picker"
+msgstr "Emotikon választó ki/be"
+
+msgid "settings.default_keybinds.toggle_gif_picker"
+msgstr "GIF választó ki/be"
+
+msgid "settings.default_keybinds.toggle_mute"
+msgstr "Némítás ki/be"
+
+msgid "settings.default_keybinds.toggle_quickswitcher"
+msgstr "QuickSwitcher ki/be"
+
+msgid "settings.default_keybinds.upload_a_file"
+msgstr "Fájl feltöltése"
+
+msgid "settings.default_keybinds.voice_and_video"
+msgstr "Hang és videó"
+
+msgid "settings.developer.developer_mode"
+msgstr "Fejlesztői mód"
+
+msgid "settings.devices.mic_test"
+msgstr "Mikrofonteszt"
 
 msgid "settings.devices.microphone"
 msgstr "Mikrofon"
 
+msgid "settings.devices.microphone_volume"
+msgstr "Mikrofon hangereje"
+
+msgid "settings.devices.playing_back_your_beautiful_voice"
+msgstr "A csodálatos hangod lejátszása"
+
+msgid "settings.devices.speaker_volume"
+msgstr "Beszélő hangereje"
+
+msgid "settings.devices.stop_testing"
+msgstr "Tesztelés leállítása"
+
+msgid "settings.edit_profiles"
+msgstr "Profilok szerkesztése"
+
+msgid "settings.editor.back_to_settings"
+msgstr "Vissza a beállításokhoz"
+
+msgid "settings.editor.color_intensity"
+msgstr "Színintenzitás"
+
+msgid "settings.editor.dark_mode"
+msgstr "Sötét mód"
+
+msgid "settings.editor.gradient_direction"
+msgstr "Színátmenet iránya"
+
+msgid "settings.editor.light_mode"
+msgstr "Világos mód"
+
 msgid "settings.editor.reset"
 msgstr "Visszaállítás"
+
+msgid "settings.experience"
+msgstr "Tapasztalat"
+
+msgid "settings.footer.whats_new"
+msgstr "Újdonságok"
+
+msgid "settings.games.add_game"
+msgstr "Játék hozzáadása"
+
+msgid "settings.games.added_games"
+msgstr "Hozzáadott játékok"
+
+msgid "settings.games.current_game"
+msgstr "Jelenlegi játék"
+
+msgid "settings.games.no_games_added"
+msgstr "Nincs hozzáadott játék"
+
+msgid "settings.games.now_playing"
+msgstr "Éppen fut!"
+
+msgid "settings.games_apps"
+msgstr "Játék és alkalmazások"
+
+msgid "settings.general.enable_hardware_acceleration"
+msgstr "Hardveres gyorsítás engedélyezése"
+
+msgid "settings.general.hardware_acceleration_is_disabled_which"
+msgstr "A hardveres gyorsítás le van tiltva, ami rontja a rendszer teljesítményét és a vizuális minőséget."
+
+msgid "settings.gift_inventory.redeem_codes"
+msgstr "Kódok beváltása"
+
+msgid "settings.keybinds.add_a_keybind"
+msgstr "Gyorsgomb hozzáadása"
+
+msgid "settings.keybinds.custom_keybinds"
+msgstr "Egyéni gyorsgombok"
+
+msgid "settings.keybinds.disable_keybind"
+msgstr "Gyorsgomb letiltása"
+
+msgid "settings.keybinds.edit_keybind"
+msgstr "Gyorsgomb szerkesztése"
+
+msgid "settings.keybinds.enable_keybind"
+msgstr "Gyorsgomb engedélyezése"
+
+msgid "settings.keybinds.keybind"
+msgstr "Gyorsgomb"
+
+msgid "settings.keybinds.keybind_action"
+msgstr "Gyorsgombművelet"
+
+msgid "settings.keybinds.keybinds_are_custom_keyboard_shortcuts_t"
+msgstr "A gyorsgombok olyan, egyéni billentyűparancsok, amelyekkel adott műveleteket hajthatsz végre a Discordon anélkül, hogy menükön kellene végigkattintgatnod."
+
+msgid "settings.keybinds.remove_keybind"
+msgstr "Gyorsgomb eltávolítása"
+
+msgid "settings.keybinds.you_haven_t_added_any_custom_keybinds_ye"
+msgstr "Egyelőre nem adtál meg egyéni gyorsgombokat."
+
+msgid "settings.language_time"
+msgstr "Nyelv és idő"
+
+msgid "settings.log_out_question"
+msgstr "Biztos, hogy kijelentkezel?"
+
+msgid "settings.messages.12_hour"
+msgstr "12 óra"
+
+msgid "settings.messages.24_hour"
+msgstr "24 óra"
+
+msgid "settings.messages.adjust_the_size_of_the_chat_font"
+msgstr "Módosíthatod a csevegés betűméretét."
+
+msgid "settings.messages.adjust_the_spacing_between_message_group"
+msgstr "Módosíthatod a térközt az üzenetcsoportok között."
+
+msgid "settings.messages.always_animate"
+msgstr "Mindig animált"
+
+msgid "settings.messages.always_underline_links"
+msgstr "Mindig húzza alá a hivatkozásokat"
+
+msgid "settings.messages.animate_on_interaction"
+msgstr "Animáció tevékenység esetén"
+
+msgid "settings.messages.apply_saturation_setting_to_custom_color"
+msgstr "Telítettségi beállítás alkalmazása egyéni színekre"
+
+msgid "settings.messages.enable_reduced_motion"
+msgstr "Csökkentett mozgás engedélyezése"
+
+msgid "settings.messages.faster"
+msgstr "Gyorsabb"
+
+msgid "settings.messages.in_names"
+msgstr "Neveken belül"
+
+msgid "settings.messages.make_links_stand_out_more"
+msgstr "Kiemelheted a hivatkozásokat."
+
+msgid "settings.messages.minimum_notification_duration"
+msgstr "Értesítés minimális időtartama"
+
+msgid "settings.messages.never_animate"
+msgstr "Soha ne legyen animáció"
+
+msgid "settings.messages.play_animated_emoji"
+msgstr "Animált emotikon lejátszása"
+
+msgid "settings.messages.play_sticker_animations"
+msgstr "Matricaanimációk lejátszása"
+
+msgid "settings.messages.reduced_motion"
+msgstr "Csökkentett mozgás"
+
+msgid "settings.messages.saturation"
+msgstr "Telítettség"
+
+msgid "settings.messages.show_embeds_and_link_previews"
+msgstr "Beágyazások és hivatkozás-előnézetek megjelenítése"
+
+msgid "settings.messages.show_emoji_reactions"
+msgstr "Emotikonreakciók megjelenítése"
+
+msgid "settings.messages.show_image_descriptions"
+msgstr "Képleírások megjelenítése"
+
+msgid "settings.messages.show_on_off_indicators"
+msgstr "Be-/kikapcsolás jelzőinek megjelenítése"
+
+msgid "settings.messages.slower"
+msgstr "Lassabb"
+
+msgid "settings.messages.space_between_message_groups"
+msgstr "Hely az üzenetcsoportok között"
+
+msgid "settings.messages.spacious"
+msgstr "Tágas"
+
+msgid "settings.messages.text_readability"
+msgstr "Szövegolvashatóság"
+
+msgid "settings.messages.text_size_in_chat"
+msgstr "Szövegméret a csevegésben"
+
+msgid "settings.messages.time_format"
+msgstr "Időformátum"
+
+msgid "settings.messages.visual_density"
+msgstr "Vizuális zsúfoltság"
+
+msgid "settings.messages.what_happened_to_all_the_beans"
+msgstr "mi történt a babokkal"
 
 msgid "settings.messages.zoom_level"
 msgstr "Nagyítás/kicsinyítés szintje"
 
+msgid "settings.messaging.all_servers"
+msgstr "Összes szerver"
+
+msgid "settings.messaging.allow_dms_and_friend_requests_from_other"
+msgstr "Közvetlen üzenetek és barátkérelmek engedélyezése a szerver egyéb tagjaitól"
+
+msgid "settings.messaging.allow_dms_and_friend_requests_from_other_2"
+msgstr "Közvetlen üzenetek és barátkérelmek engedélyezése más szervertagoktól"
+
+msgid "settings.messaging.allow_dms_from_other_members_in_this_ser"
+msgstr "Közvetlen üzenetek engedélyezése a szerver egyéb tagjaitól"
+
+msgid "settings.messaging.allow_friend_requests_from"
+msgstr "Barátkérelmek engedélyezése a következőtől…"
+
+msgid "settings.messaging.authorised_apps"
+msgstr "Azonosított alkalmazások"
+
+msgid "settings.messaging.automatically_filter_suspected_spam_mess"
+msgstr "Gyanított spamüzenetek automatikus szűrése"
+
+msgid "settings.messaging.connected_games"
+msgstr "Hozzákapcsolt játékok"
+
+msgid "settings.messaging.content_filters"
+msgstr "Tartalomszűrők"
+
+msgid "settings.messaging.control_who_can_send_you_friend_requests"
+msgstr "Szabályozhatod, ki küldhet neked barátkérelmeket, és hogyan fognak megjelenni."
+
+msgid "settings.messaging.direct_message_dm_permissions"
+msgstr "Közvetlen üzenetekhez (DM) kapcsolódó jogosultságok"
+
+msgid "settings.messaging.direct_messages_and_friend_requests"
+msgstr "Közvetlen üzenetek és barátkérelmek"
+
+msgid "settings.messaging.discord_can_filter_out_some_messages_tha"
+msgstr "A Discord szűrhet bizonyos, spamet tartalmazó üzeneteket. Ezek az üzenetek a Spam postaládádba kerülnek."
+
+msgid "settings.messaging.do_you_want_to_also_apply_this_change_to"
+msgstr "Szeretnéd, hogy ez a változtatás a már meglévő szervereidre is érvényes legyen? Emellett ha ellátogatsz az adott szerverek beállítási oldalára, ott le is tilthatod a közvetlen üzeneteket."
+
+msgid "settings.messaging.do_you_want_to_also_apply_this_change_to_2"
+msgstr "Szeretnéd, hogy ez a változtatás a már meglévő szervereidre is érvényes legyen? Emellett ha ellátogatsz az adott szerverek beállítási oldalára, ott le is tilthatod az üzenetkérelmeket."
+
+msgid "settings.messaging.don_t_filter_spam"
+msgstr "Nem szeretném szűrni a spamüzeneteket"
+
+msgid "settings.messaging.everyone"
+msgstr "Mindenki"
+
+msgid "settings.messaging.filter_all_spam"
+msgstr "Minden spam szűrése"
+
+msgid "settings.messaging.filter_messages_from_non_friends_recomme"
+msgstr "Nem barátok által küldött üzenetek szűrése (Ajánlott)"
+
+msgid "settings.messaging.filter_messages_from_server_members_you"
+msgstr "A szerver ismeretlen tagjaitól származó üzenetek szűrése."
+
+msgid "settings.messaging.friend_of_friends"
+msgstr "Barátok barátja"
+
+msgid "settings.messaging.friend_request_permissions"
+msgstr "Barátkérelem-jogosultságok"
+
+msgid "settings.messaging.manage_your_games_in_authorised_apps"
+msgstr "A játékaid kezelése a Hitelesített alkalmazások területen"
+
+msgid "settings.messaging.message_requests_2"
+msgstr "Üzenetkérelmek"
+
+msgid "settings.messaging.messaging_in_connected_games"
+msgstr "Üzenetküldés a hozzákapcsolt játékokon belül"
+
 msgid "settings.messaging.no"
 msgstr "Nem"
+
+msgid "settings.messaging.server_members"
+msgstr "Szervertagok"
+
+msgid "settings.messaging.server_members_can_only_send_you_friend"
+msgstr "A szervertagok csak olyan szerverekről küldhetnek neked barátkérelmet, ahol a közvetlen üzeneteket is engedélyezed."
+
+msgid "settings.messaging.server_privacy"
+msgstr "Adatvédelem a szerveren"
+
+msgid "settings.messaging.spam_filters"
+msgstr "Spamszűrők"
 
 msgid "settings.messaging.yes"
 msgstr "Igen"
 
+msgid "settings.messaging_permissions"
+msgstr "Üzenetküldési jogosultságok"
+
 msgid "settings.messengers.code"
 msgstr "kód"
+
+msgid "settings.nitro"
+msgstr "Nitro"
 
 msgid "settings.notifications"
 msgstr "értesítések"
 
+msgid "settings.notifications.badges"
+msgstr "Jelvények"
+
+msgid "settings.notifications.enable_desktop_notifications"
+msgstr "Asztali értesítés engedélyezése"
+
+msgid "settings.notifications.enable_taskbar_flashing"
+msgstr "Tálcaikon-villogás engedélyezése"
+
+msgid "settings.notifications.enable_unread_message_badge"
+msgstr "Értesítési ikon engedélyezése olvasatlan üzeneteknél"
+
+msgid "settings.notifications.friends_come_online"
+msgstr "Barátok online állapotra váltanak"
+
+msgid "settings.notifications.hide_advanced_notification_settings"
+msgstr "Speciális értesítési beállítások elrejtése"
+
+msgid "settings.notifications.mobile_notification_delay"
+msgstr "Mobilos értesítések késleltetése"
+
+msgid "settings.notifications.show_advanced_notification_settings"
+msgstr "Speciális értesítési beállítások megjelenítése"
+
+msgid "settings.notifications.shows_a_red_badge_on_the_app_icon_when_y"
+msgstr "Megjelenít egy piros jelet az alkalmazás ikonján, ha olvasatlan üzeneted van."
+
+msgid "settings.plugins.installed"
+msgstr "Telepítve"
+
+msgid "settings.profile.advanced_mode_give_me_all_the_buttons_an"
+msgstr "Haladó mód: kérem az összes gombot és tárcsát!"
+
+msgid "settings.profile.automatic_gain_control"
+msgstr "Automatikus erősségszabályozás"
+
+msgid "settings.profile.automatically_adjust_microphone_volume_t"
+msgstr "Automatikusan úgy igazítja a mikrofon hangerejét, hogy jól hallható és következetes minőségű legyen."
+
+msgid "settings.profile.bypass_system_audio_input_processing"
+msgstr "Audiobemenet rendszer általi feldolgozásának megkerülése"
+
+msgid "settings.profile.controls_how_much_sound_discord_transmits"
+msgstr "Azt szabályozza, hogy a Discord mennyi hangot közvetítsen a mikrofonodból."
+
+msgid "settings.profile.echo_cancellation"
+msgstr "Visszhangcsökkentés"
+
+msgid "settings.profile.hide_advanced_voice_settings"
+msgstr "Speciális hangbeállítások elrejtése"
+
+msgid "settings.profile.input_profile"
+msgstr "Profilbevitel"
+
+msgid "settings.profile.input_sensitivity"
+msgstr "Bemeneti érzékenység"
+
+msgid "settings.profile.noise_suppression"
+msgstr "Zajcsökkentés"
+
+msgid "settings.profile.pure_audio_open_mic_with_no_processing"
+msgstr "Színtiszta hang: „open mic” feldolgozás nélkül"
+
+msgid "settings.profile.push_to_talk_keybind"
+msgstr "Push to Talk gyorsgomb"
+
+msgid "settings.profile.show_advanced_voice_settings"
+msgstr "Speciális hangbeállítások megjelenítése"
+
+msgid "settings.profile.studio"
+msgstr "Stúdió"
+
+msgid "settings.profile.voice_isolation"
+msgstr "Hangelszigetelés"
+
+msgid "settings.registered_games"
+msgstr "Regisztrált játékok"
+
+msgid "settings.soundboard.choose_a_server"
+msgstr "Szerver kiválasztása"
+
+msgid "settings.soundboard.soundboard_volume"
+msgstr "Soundboard hangereje"
+
+msgid "settings.soundboard.the_sound_used_has_been_removed_from_the"
+msgstr "A használt hangot eltávolították a szerverről, ahonnan származott. Válassz másik hangot."
+
+msgid "settings.sounds.disable_all_notification_sounds"
+msgstr "Minden értesítési hang kikapcsolása"
+
+msgid "settings.sounds.enable_disable_sounds_for_new_messages_a"
+msgstr "Hangok engedélyezése/letiltása az új üzeneteknél és bejövő hívásoknál."
+
+msgid "settings.sounds.incoming_ring"
+msgstr "Bejövő csengetés"
+
+msgid "settings.sounds.new_message"
+msgstr "Új üzenet"
+
+msgid "settings.sounds.stream_started"
+msgstr "Élő közvetítés elindítva"
+
+msgid "settings.sounds.stream_stopped"
+msgstr "Élő közvetítés leállítva"
+
+msgid "settings.sounds.user_join"
+msgstr "Felhasználó csatlakozás"
+
+msgid "settings.sounds.user_leave"
+msgstr "Felhasználó kilépés"
+
+msgid "settings.sounds.viewer_join"
+msgstr "Csatlakozás nézőként"
+
+msgid "settings.sounds.viewer_leave"
+msgstr "Kilépés nézőként"
+
+msgid "settings.sounds.volume"
+msgstr "Hangerő"
+
+msgid "settings.streaming.allows_others_to_see_a_preview_of_your_s"
+msgstr "Lehetővé teszi mások számára, hogy megtekintsék a közvetítésed előnézetét, mielőtt csatlakoznának."
+
+msgid "settings.streaming.show_stream_previews"
+msgstr "Közvetítések előnézetének megjelenítése"
+
 msgid "settings.system"
 msgstr "Rendszer"
+
+msgid "settings.view.make_discord_yours_only_with_nitro"
+msgstr "Teljesen a saját ízlésedhez igazíthatod a Discordot. Kizárólag a Nitróval."
+
+msgid "settings.view.preview_theme"
+msgstr "Téma előnézetének megtekintése"
+
+msgid "settings.voice_video"
+msgstr "Hang és videó"
+
+msgid "sidebar.dms.official"
+msgstr "HIVATALOS"
+
+msgid "sidebar.top.boost_goal"
+msgstr "Gyorsítási cél"
+
+msgid "sidebar.top.channels_and_roles"
+msgstr "Csatornák és rangok"
+
+msgid "sidebar.voice.connected_on_another_client"
+msgstr "Csatlakozás másik klienshez"
+
+msgid "signin.account_disabled"
+msgstr "Fiók deaktiválva"
+
+msgid "signin.account_scheduled_for_deletion"
+msgstr "Fiók beütemezve törlésre"
+
+msgid "signin.check_your_phone"
+msgstr "Ellenőrizd a telefonod!"
+
+msgid "signin.email_or_phone"
+msgstr "E-mail-cím vagy telefonszám"
+
+msgid "signin.enter_2fa_verification_code"
+msgstr "Kétlépcsős hitelesítési kód megadása"
+
+msgid "signin.field_required"
+msgstr "A mező kitöltése kötelező."
+
+msgid "signin.forgot_your_password"
+msgstr "Elfelejtetted a jelszavad?"
+
+msgid "signin.log_in_with_qr_code"
+msgstr "Bejelentkezés QR-kóddal"
+
+msgid "signin.multi_factor_authentication"
+msgstr "Többlépcsős hitelesítés"
+
+msgid "signin.need_an_account"
+msgstr "Nincs még felhasználói fiókod?"
+
+msgid "signin.not_me_start_over"
+msgstr "Ez nem én vagyok, kezdjük újra"
+
+msgid "signin.or_sign_in_with_a_passkey"
+msgstr "Vagy jelentkezz be hozzáférési kulccsal"
+
+msgid "signin.password"
+msgstr "Jelszó"
+
+msgid "signin.register"
+msgstr "Regisztráció"
+
+msgid "signin.restore_account"
+msgstr "Fiók visszaállítása"
+
+msgid "signin.so_excited_to_see_you_again"
+msgstr "Nagyon örülünk, hogy újra láthatunk!"
+
+msgid "signin.use_a_backup_code"
+msgstr "Tartalékkód használata"
+
+msgid "signin.use_a_code_sent_to_your_phone"
+msgstr "Telefonra küldött kód használata"
+
+msgid "signin.welcome_back"
+msgstr "Üdv újra!"
+
+msgid "spelling.add_to_dictionary"
+msgstr "Hozzáadás a szótárhoz"
+
+msgid "standard_theme.ash"
+msgstr "Hamu"
+
+msgid "status.dnd_description"
+msgstr "Nem fogsz asztali értesítéseket kapni"
+
+msgid "status.do_not_disturb"
+msgstr "Elfoglalt"
+
+msgid "status.for_15_minutes"
+msgstr "15 percre"
+
+msgid "status.for_1_hour"
+msgstr "1 órára"
+
+msgid "status.for_24_hours"
+msgstr "24 órára"
+
+msgid "status.for_3_days"
+msgstr "3 napig"
+
+msgid "status.for_8_hours"
+msgstr "8 órára"
+
+msgid "status.forever"
+msgstr "A végtelenségig"
+
+msgid "status.idle"
+msgstr "Tétlen"
+
+msgid "status.invisible"
+msgstr "Láthatatlan"
+
+msgid "status.invisible_description"
+msgstr "Offline állapotúként fogsz megjelenni"
+
+msgid "status.playing"
+msgstr "Ezzel játszik:"
 
 msgid "status.today"
 msgstr "Ma"
 
+msgid "status.user_settings"
+msgstr "Felhasználói beállítások"
+
+msgid "switcher.1_week"
+msgstr "1 hét"
+
+msgid "switcher.2_weeks"
+msgstr "2 hetes"
+
+msgid "switcher.3_days"
+msgstr "3 napos"
+
+msgid "switcher.add_another_answer"
+msgstr "Másik válasz megadása"
+
+msgid "switcher.allow_multiple_answers"
+msgstr "Több válasz engedélyezése"
+
+msgid "switcher.create_a_poll"
+msgstr "Szavazás létrehozása"
+
+msgid "switcher.previous_channels"
+msgstr "Előző csatornák"
+
+msgid "switcher.what_question_do_you_want_to_ask"
+msgstr "Milyen kérdést szeretnél feltenni?"
+
+msgid "switcher.where_would_you_like_to_go"
+msgstr "Hová szeretnél menni?"
+
+msgid "tag_card.private_server"
+msgstr "Privát szerver"
+
+msgid "tag_card.the_server_has_limited_who_can_see_this"
+msgstr "A szerver korlátozta, ki láthatja ezt a profilt."
+
+msgid "tag_card.unable_to_load_server_profile"
+msgstr "A szerverprofil betöltése sikertelen"
+
+msgid "tag_card.unknown_server"
+msgstr "Ismeretlen szerver"
+
+msgid "thread.any_changes_you_made_will_be_lost_if_you"
+msgstr "Minden módosításod elveszik, ha kilépsz."
+
+msgid "thread.are_you_sure_you_want_to_go"
+msgstr "Biztosan távozni szeretnél?"
+
+msgid "thread.back_to_editing"
+msgstr "Vissza a szerkesztéshez"
+
+msgid "thread.enter_a_message_to_start_the_conversatio"
+msgstr "Adj meg egy üzenetet a beszélgetés megkezdéséhez."
+
+msgid "thread.exit"
+msgstr "Kilépés"
+
+msgid "thread.new_thread"
+msgstr "Új gondolatmenet"
+
+msgid "thread.only_people_you_invite_and_moderators_ca"
+msgstr "Csak az általad meghívottak és a moderátorok láthatják"
+
+msgid "thread.private_thread"
+msgstr "Privát gondolatmenet"
+
+msgid "timeline.view.jump_to_original_message"
+msgstr "Ugrás az eredeti üzenetre"
+
+msgid "timeline.view.jump_to_present"
+msgstr "Ugrás a legutóbbihoz"
+
+msgid "timeline.view.this_is_the_beginning_of_this_server"
+msgstr "Ez a szerver kezdete."
+
+msgid "timeline.view.you_are_viewing_a_reply"
+msgstr "Egy választ tekintesz meg."
+
+msgid "timeline.view.you_re_viewing_older_messages"
+msgstr "Régebbi üzeneteket tekintesz meg"
+
 msgid "uploads.got_it"
 msgstr "Értem"
+
+msgid "uploads.you_can_add_comments_before_uploading"
+msgstr "A feltöltés előtt hozzáadhatsz egy megjegyzést."
+
+msgid "window_bar.help"
+msgstr "Segítség"
+
+msgid "window_bar.inbox"
+msgstr "Bejövő üzenetek"
+
+msgid "window_bar.jump_to_message"
+msgstr "Ugrás az üzenethez"
+
+msgid "window_bar.mark_all_as_read"
+msgstr "Összes megjelölése olvasottként"
+
+msgid "window_bar.unreads"
+msgstr "Olvasatlan"

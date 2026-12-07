@@ -7,8 +7,8 @@ use selixyyap_gpui_session::Session;
 
 use crate::{
     composer::Composer,
-    conversation::overlay::{AnchoredMenu, ConfirmDelete, MessageMenu, Picker},
-    header::Header,
+    conversation::overlay::{AnchoredMenu, ConfirmDelete, MessageMenu, Picker, VoteRefused},
+    header::{Header, HeaderAnchors},
     timeline::Timeline,
 };
 
@@ -23,31 +23,49 @@ pub struct Conversation {
     anchored: Entity<AnchoredMenu>,
     picker: Entity<Picker>,
     confirm: Entity<ConfirmDelete>,
+    refused: Entity<VoteRefused>,
     beside: Vec<AnyView>,
+    editor: AnyView,
 }
 
 impl Conversation {
-    pub fn new(session: Entity<Session>, window: &mut Window, cx: &mut Context<'_, Self>) -> Self {
-        let header = cx.new(|cx| Header::new(session.clone(), cx));
+    pub fn new(
+        session: Entity<Session>,
+        anchors: HeaderAnchors,
+        window: &mut Window,
+        cx: &mut Context<'_, Self>,
+    ) -> Self {
+        let header = cx.new(|cx| Header::new(session.clone(), anchors, cx));
         cx.subscribe(&header, |_, _, event, cx| cx.emit(*event))
             .detach();
         let composer = cx.new(|cx| Composer::new(session.clone(), window, cx));
         let menu = cx.new(|cx| MessageMenu::new(session.clone(), window, cx));
         let anchored = cx.new(|cx| AnchoredMenu::new(session.clone(), window, cx));
         let picker = cx.new(|cx| Picker::new(session.clone(), window, cx));
-        wire(&composer, &menu, &picker, window, cx);
+        let editor = cx.new(|cx| Composer::inline(session.clone(), window, cx));
+        wire((&composer, &editor), &menu, &picker, window, cx);
+        let timeline = cx.new(|cx| Timeline::new(session.clone(), cx));
+        timeline.update(cx, |timeline, _| {
+            timeline.editor = Some(editor.clone().into())
+        });
         react_from_messages(&session, &picker, window, cx);
         Self {
             session: session.clone(),
             header,
-            timeline: cx.new(|cx| Timeline::new(session.clone(), cx)),
+            timeline,
             composer,
             menu,
             anchored,
             picker,
+            refused: cx.new(|cx| VoteRefused::new(session.clone(), cx)),
             confirm: cx.new(|cx| ConfirmDelete::new(session, window, cx)),
             beside: Vec::new(),
+            editor: editor.into(),
         }
+    }
+
+    pub fn editor(&self) -> AnyView {
+        self.editor.clone()
     }
 
     pub fn set_beside(&mut self, panels: Vec<AnyView>) {
@@ -91,5 +109,6 @@ impl Render for Conversation {
             .child(self.menu.clone())
             .child(self.anchored.clone())
             .child(self.confirm.clone())
+            .child(self.refused.clone())
     }
 }

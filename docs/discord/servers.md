@@ -72,6 +72,7 @@ copying them.
   URL-encoded and cut to the 512 characters Discord keeps.
 - One's own entry has Profile, Change nickname, Roles and Copy ID. Nobody
   outranks the owner, so nobody kicks, bans or times out the owner.
+- A bot can be kicked, but is never offered Ban, as in Discord's client.
 - The GPUI window's menu lists these rows in the groups above. Its Block and
   Unblock both ask first, in the person dialog; iced's Unblock is immediate.
   Its Time out, Kick, Ban and Change nickname dialogs read the same core state

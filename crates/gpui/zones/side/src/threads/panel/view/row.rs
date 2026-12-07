@@ -1,10 +1,10 @@
-use gpui::{AnyElement, App, Div, Entity, FontWeight, IntoElement, ParentElement, Styled, div, px};
+use gpui::{AnyElement, AnyView, App, Div, Entity, FontWeight, IntoElement, ParentElement, Styled, div, px};
 use selixyyap_chat::{ChatContext, Divider, Message};
 use selixyyap_core::{
     application::{Action, AppState},
     i18n::{self, tr},
 };
-use selixyyap_gpui_kit::{Button, ButtonKind, ButtonSize, Icon, RichText, color, metrics, theme};
+use selixyyap_gpui_kit::{Button, ButtonKind, ButtonSize, Icon, color, metrics, theme};
 use selixyyap_gpui_session::Session;
 
 use crate::{
@@ -18,7 +18,7 @@ pub(super) fn start(state: &AppState, cx: &App) -> Div {
             .text_size(px(metrics::TITLE_TEXT_SIZE))
             .line_height(px(metrics::TITLE_LINE_HEIGHT))
             .font_weight(FontWeight::BOLD)
-            .child(RichText::new(room.name.clone()))
+            .child(room.name.clone())
     });
     let owner = state
         .aside_room()
@@ -78,6 +78,7 @@ pub(super) fn item(
     index: usize,
     chat: &ChatContext,
     session: &Entity<Session>,
+    editor: Option<&AnyView>,
     cx: &App,
 ) -> AnyElement {
     let Some(row) = rows.get(index) else {
@@ -86,7 +87,8 @@ pub(super) fn item(
     let message = Message::new(row.message.clone(), chat.clone())
         .grouped(row.grouped)
         .fresh(row.fresh)
-        .replying(row.replying);
+        .replying(row.replying)
+        .editor(editor.filter(|_| row.editing).cloned());
     let day = row.day.then(|| Divider::day(row.message.timestamp));
     div()
         .flex()

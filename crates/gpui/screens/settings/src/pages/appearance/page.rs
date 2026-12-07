@@ -2,7 +2,7 @@ use gpui::AnyElement;
 use selixyyap_core::i18n::tr;
 
 use super::{
-    messages::message_toggles,
+    messages::{chat_box_toggles, message_toggles},
     themes::{color_themes, default_themes, nitro_card, preview_button},
 };
 use crate::common::{Ui, page_section_with};
@@ -23,5 +23,11 @@ pub(crate) fn appearance_sections(ui: Ui<'_>) -> Vec<AnyElement> {
             theme_rows(ui),
         ),
         page_section_with(ui, tr("common.messages"), None, message_toggles(ui)),
+        page_section_with(
+            ui,
+            tr("settings.appearance.chat_box"),
+            None,
+            chat_box_toggles(ui),
+        ),
     ]
 }

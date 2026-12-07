@@ -126,17 +126,18 @@ pub(super) async fn list(discord: &Discord, guild: &str) -> Result<Vec<ServerInv
 }
 
 fn invite(invite: Invite) -> ServerInvite {
+    let voice = invite.voice();
     ServerInvite {
         code: invite.code,
         inviter: invite.inviter.map(|user| RoleMember {
             id: user.id,
-            name: user.username,
-            username: None,
+            name: user.global_name.unwrap_or_else(|| user.username.clone()),
+            username: Some(user.username),
             avatar: user.avatar,
         }),
         channel: invite
             .channel
-            .map(|(_, name)| format!("#{name}"))
+            .map(|(_, name)| if voice { name } else { format!("#{name}") })
             .unwrap_or_default(),
         uses: invite.uses,
         max_uses: invite.max_uses,

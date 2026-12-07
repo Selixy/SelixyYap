@@ -5,6 +5,7 @@ use selixyyap_model::chat::{
 
 mod overwrites;
 mod permissions;
+mod topic;
 
 pub use overwrites::{OverwriteConfirm, OverwriteRules, OverwriteState, Overwrites};
 pub use permissions::{channel_groups, channel_permission};

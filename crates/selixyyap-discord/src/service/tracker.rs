@@ -99,7 +99,7 @@ pub(super) struct Tracker {
     names: Arc<RwLock<Names>>,
     voice: HashMap<(String, String), VoiceEntry>,
     voice_started: Arc<HashMap<String, u64>>,
-    voice_places: Arc<HashMap<String, Arc<str>>>,
+    voice_places: Arc<HashMap<String, (Arc<str>, bool)>>,
     calls: HashMap<String, Vec<String>>,
     my_roles: HashMap<String, Vec<String>>,
     pub(super) unreads: Unreads,
@@ -1038,14 +1038,15 @@ impl Tracker {
         }
     }
 
-    fn voice_places(&self) -> HashMap<String, Arc<str>> {
+    fn voice_places(&self) -> HashMap<String, (Arc<str>, bool)> {
         let named = |guild: &str, channel: &str| {
             let server = self.servers.iter().find(|server| server.id == guild)?;
             let channel = server
                 .voice_channels
                 .iter()
                 .find(|known| known.id == channel)?;
-            Some(Arc::<str>::from(channel.name.as_str()))
+            let name = Arc::<str>::from(channel.name.as_str());
+            Some((name, server.private(channel)))
         };
         self.voice
             .iter()
@@ -1186,6 +1187,7 @@ impl Tracker {
                 ListedMember {
                     user_id: user.clone(),
                     bot: names.is_bot(user),
+                    verified_app: names.has_verified_app(user),
                     name: names.user_name(user).unwrap_or("Discord user").to_owned(),
                     username: names.username(user).map(str::to_owned),
                     avatar: names.avatar(None, user),
@@ -2602,8 +2604,9 @@ mod tests {
         }
         let first = tracker.snapshot().voice_places;
         assert_eq!(first.len(), 2);
-        assert_eq!(&*first["2"], "Lounge");
-        assert_eq!(&*first["3"], "Lounge");
+        assert_eq!(&*first["2"].0, "Lounge");
+        assert!(!first["2"].1);
+        assert_eq!(&*first["3"].0, "Lounge");
         assert!(Arc::ptr_eq(&first, &tracker.snapshot().voice_places));
 
         tracker.apply(&Event::VoiceStateUpdate, &state("2", Value::Null));

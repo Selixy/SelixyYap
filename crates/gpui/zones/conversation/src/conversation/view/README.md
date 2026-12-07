@@ -7,7 +7,9 @@ panneaux reçus par `set_beside`, et les surfaces posées au-dessus.
 
 - `view.rs` : `Conversation`.
 - `event.rs` : `ConversationEvent`, ce que la fenêtre peut écouter.
-- `wiring.rs` : ce qui relie le composeur, le menu d'un message et le sélecteur.
+- `wiring.rs` : ce qui relie le composeur, le menu d'un message et le sélecteur. Le sélecteur
+  du composeur s'ouvre 24 px à gauche et 9 px au-dessus du coin de la rangée de boutons : il
+  tombe sur les 485, 240 du web.
 
 ## Comment
 

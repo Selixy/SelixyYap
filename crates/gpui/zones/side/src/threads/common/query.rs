@@ -1,5 +1,5 @@
 use gpui::{AppContext, Context, Entity};
-use selixyyap_gpui_kit::{TextInput, TextInputEvent};
+use selixyyap_gpui_kit::{Icon, TextInput, TextInputEvent};
 
 pub struct Query {
     pub input: Entity<TextInput>,
@@ -9,7 +9,12 @@ pub struct Query {
 impl Query {
     pub fn new<V>(placeholder: &'static str, cx: &mut Context<'_, V>) -> Self {
         Self {
-            input: cx.new(|cx| TextInput::new(cx).placeholder(placeholder)),
+            input: cx.new(|cx| {
+                TextInput::new(cx)
+                    .placeholder(placeholder)
+                    .leading(Icon::Search)
+                    .small()
+            }),
             sent: false,
         }
     }

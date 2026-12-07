@@ -24,6 +24,10 @@ pub fn enabled() -> bool {
     checker::CHECKER.with_borrow(|checker| checker.enabled())
 }
 
+pub fn languages() -> Vec<String> {
+    checker::CHECKER.with_borrow(|checker| checker.settings.languages.clone())
+}
+
 pub fn misspellings(text: &str, found: &mut Vec<Range<usize>>) {
     found.clear();
     checker::CHECKER.with_borrow_mut(|checker| {

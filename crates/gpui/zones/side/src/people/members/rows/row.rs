@@ -13,7 +13,7 @@ use crate::people::members::roster::Row;
 const GROUP_ABOVE: f32 = 20.;
 
 pub struct RowLook {
-    pub(super) chat: ChatContext,
+    pub(in crate::people::members) chat: ChatContext,
     pub(super) colors: Theme,
     pub(super) cosmetics: Cosmetics,
     pub(super) plates: bool,

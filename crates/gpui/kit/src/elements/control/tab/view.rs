@@ -7,12 +7,12 @@ use gpui::{
 };
 
 use super::Tab;
-use crate::{color, metrics, pressed_wash, theme};
+use crate::{brand_text_color, color, metrics, pressed_wash, theme};
 
 fn underlined(tab: Tab, cx: &App) -> Stateful<Div> {
     let theme = theme(cx);
     let (ink, rule) = if tab.selected {
-        (color(theme.text), color(theme.link))
+        (brand_text_color(cx), brand_text_color(cx))
     } else {
         (color(theme.secondary), gpui::transparent_black())
     };
@@ -48,10 +48,47 @@ fn underlined(tab: Tab, cx: &App) -> Stateful<Div> {
         })
 }
 
+fn ruled(tab: Tab, cx: &App) -> Stateful<Div> {
+    let theme = theme(cx);
+    let lit = color(theme.text);
+    let (ink, rule) = if tab.selected {
+        (lit, lit)
+    } else {
+        (color(theme.secondary), gpui::transparent_black())
+    };
+    div()
+        .id(tab.id)
+        .relative()
+        .flex_none()
+        .h(px(metrics::RULED_TAB_HEIGHT))
+        .text_color(ink)
+        .text_size(px(metrics::SMALL_TEXT_SIZE))
+        .line_height(px(metrics::RULED_TAB_LINE_HEIGHT))
+        .font_weight(FontWeight::SEMIBOLD)
+        .cursor_pointer()
+        .hover(move |style| style.text_color(lit))
+        .child(tab.label)
+        .child(
+            div()
+                .absolute()
+                .bottom_0()
+                .left_0()
+                .right_0()
+                .h(px(metrics::UNDERLINE_TAB_RULE))
+                .bg(rule),
+        )
+        .when_some(tab.click, |tab, click| {
+            tab.on_click(move |event, window, cx| click(event, window, cx))
+        })
+}
+
 impl RenderOnce for Tab {
     fn render(self, _window: &mut Window, cx: &mut App) -> impl IntoElement {
         if self.underline {
             return underlined(self, cx);
+        }
+        if self.ruled {
+            return ruled(self, cx);
         }
         let theme = theme(cx);
         let (rest, ink) = match (self.call, self.selected) {

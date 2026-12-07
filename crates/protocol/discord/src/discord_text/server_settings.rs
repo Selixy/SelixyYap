@@ -158,6 +158,7 @@ pub(super) fn command(
                             (_, Err(error)) => Err(error),
                         }
                     }
+                    SettingsSection::Template => super::template::load(&discord, &guild).await,
                     SettingsSection::Bans => discord
                         .bans(&guild, None)
                         .await
@@ -229,6 +230,14 @@ pub(super) fn command(
                     }
                     ServerSettingsChange::Roles { positions, role } => {
                         super::roles::save(&discord, &guild, positions, role).await
+                    }
+                    ServerSettingsChange::Template {
+                        code,
+                        name,
+                        description,
+                    } => {
+                        let change = (code.as_str(), name.as_str(), description.as_str());
+                        super::template::save(&discord, &guild, change).await
                     }
                     ServerSettingsChange::MfaLevel(level) => discord
                         .stepping_up(|| discord.set_mfa_level(&guild, level))

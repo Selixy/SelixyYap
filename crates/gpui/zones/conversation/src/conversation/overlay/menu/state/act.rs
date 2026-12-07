@@ -6,7 +6,13 @@ use super::{AddReaction, Choice, MessageMenu};
 fn copied(state: &AppState, item: &str, choice: Choice) -> Option<String> {
     match choice {
         Choice::CopyId => Some(network_id(item).to_owned()),
-        Choice::CopyText => state.message(item).map(|message| message.body.clone()),
+        Choice::CopyText => state.message(item).map(|message| {
+            message
+                .source
+                .as_deref()
+                .unwrap_or(&message.body)
+                .to_owned()
+        }),
         Choice::CopyLink => state.message_link(item).map(|(link, _)| link),
         _ => None,
     }
@@ -19,6 +25,8 @@ fn action(item: String, choice: Choice, shift: bool) -> Option<Action> {
         Choice::Pin { .. } => Some(Action::PinMessage(item)),
         Choice::Delete if shift => Some(Action::DeleteNow(item)),
         Choice::Delete => Some(Action::RequestDelete(item)),
+        Choice::Resend => Some(Action::Retry(item)),
+        Choice::Discard => Some(Action::CancelSend(item)),
         Choice::Forward => Some(Action::StartForward(item)),
         Choice::Thread => Some(Action::NewThread {
             message: Some(item),

@@ -3,9 +3,9 @@
 use super::*;
 
 impl AppState {
-    pub fn voice_place(&self, room: &ChatRoom) -> Option<&str> {
+    pub fn voice_place(&self, room: &ChatRoom) -> Option<&(Arc<str>, bool)> {
         let person = room.person.as_deref()?;
-        self.voice_places.get(person).map(|name| &**name)
+        self.voice_places.get(person)
     }
 
     pub fn person_typing(&self, room: &ChatRoom) -> bool {

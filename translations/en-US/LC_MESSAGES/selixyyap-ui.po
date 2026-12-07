@@ -1843,9 +1843,6 @@ msgstr "Most played: {}h"
 msgid "members.no_one_else_has_joined_yet"
 msgstr "No one else has joined yet."
 
-msgid "members.show_activity_cards"
-msgstr "Show Activity Cards"
-
 msgid "members.tracks_this_week"
 msgstr "{} tracks this week"
 
@@ -2230,9 +2227,6 @@ msgstr "Cancel friend request"
 msgid "place_menus.change_friend_nickname"
 msgstr "Change friend nickname"
 
-msgid "place_menus.change_nickname"
-msgstr "Change nickname"
-
 msgid "place_menus.close_dm"
 msgstr "Close DM"
 
@@ -2421,12 +2415,6 @@ msgstr "This program is too large for a plugin."
 
 msgid "plugins.import.this_zip_doesn_t_hold_a_known_plugin_s_p"
 msgstr "This ZIP doesn't hold a known plugin's program."
-
-msgid "plugins.locate.not_found_build_the_plugin_cargo_build_r"
-msgstr "Not found. Build the plugin (cargo build --release), then put its binary next to SelixyYap, in the folder below, or on your PATH, and press Add again."
-
-msgid "plugins.word_suggestions_while_you_type_offline"
-msgstr "Word suggestions while you type, offline."
 
 msgid "polls.1m_left"
 msgstr "< 1m left"
@@ -4503,9 +4491,6 @@ msgstr "Show what messages say"
 
 msgid "settings.notifications.shows_a_red_badge_on_the_app_icon_when_y"
 msgstr "Shows a red badge on the app icon when you have unread messages."
-
-msgid "settings.other"
-msgstr "Other"
 
 msgid "settings.plugins.available"
 msgstr "Available"

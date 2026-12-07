@@ -1,4 +1,4 @@
-use selixyyap_core::chat::ProfileFrameLayer;
+use selixyyap_core::chat::ProfileFrame;
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum FrameKind {
@@ -23,10 +23,10 @@ pub struct FrameSlot<'a> {
 }
 
 pub fn frame_slots(
-    frame: &[ProfileFrameLayer],
+    frame: &ProfileFrame,
     large: bool,
 ) -> impl Iterator<Item = FrameSlot<'_>> {
-    frame.iter().filter_map(move |layer| {
+    frame.layers.iter().filter_map(move |layer| {
         let kind = match layer.kind.as_str() {
             "staple" => FrameKind::Staple,
             "rail" => FrameKind::Rail,

@@ -11,6 +11,7 @@ pub struct Tab {
     pub(super) selected: bool,
     pub(super) call: bool,
     pub(super) underline: bool,
+    pub(super) ruled: bool,
     pub(super) click: Option<Listener<ClickEvent>>,
 }
 
@@ -22,22 +23,13 @@ impl Tab {
             selected: false,
             call: false,
             underline: false,
+            ruled: false,
             click: None,
         }
     }
 
     pub fn selected(mut self, selected: bool) -> Self {
         self.selected = selected;
-        self
-    }
-
-    pub fn underline(mut self) -> Self {
-        self.underline = true;
-        self
-    }
-
-    pub fn call(mut self) -> Self {
-        self.call = true;
         self
     }
 

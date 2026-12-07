@@ -46,6 +46,6 @@ pub(in crate::pages::friends) fn label(
         .flex()
         .items_center()
         .gap(px(metrics::SPACE_XS))
-        .child(shown)
+        .child(div().flex_none().child(shown))
         .children(tag)
 }

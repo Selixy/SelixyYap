@@ -71,4 +71,16 @@ impl Picker {
             .set_offset(point(px(0.0), px(-top.unwrap_or(0.0))));
         cx.notify();
     }
+
+    pub(in crate::conversation::overlay::picker) fn fold(
+        &mut self,
+        name: String,
+        cx: &mut Context<'_, Self>,
+    ) {
+        if !self.folded.remove(&name) {
+            self.folded.insert(name);
+        }
+        self.board.redo();
+        cx.notify();
+    }
 }

@@ -1,13 +1,13 @@
 use gpui::{
     AnyElement, FontWeight, InteractiveElement, IntoElement, ParentElement, SharedString,
-    StatefulInteractiveElement, Styled, div, px,
+    Styled, div, px,
 };
 use selixyyap_core::{
     application::{Action, ExpressionRules, StickerInput},
     chat::ServerSticker,
     i18n::tr,
 };
-use selixyyap_gpui_kit::{ButtonSize, Glyph, Icon, IconButton, metrics};
+use selixyyap_gpui_kit::{ButtonSize, Icon, IconButton, metrics};
 
 use crate::{
     common::{Ui, reveal},
@@ -17,8 +17,6 @@ use crate::{
 const WIDTH: f32 = 140.0;
 const HEIGHT: f32 = 160.0;
 const PICTURE: f32 = 80.0;
-const ADD_GLYPH: f32 = 32.0;
-const BORDER: f32 = 2.0;
 
 fn buttons(
     ui: Ui<'_>,
@@ -113,35 +111,5 @@ pub(super) fn sticker_tile(
             ui.ink(|theme| theme.secondary),
         ))
         .children(may_change.then(|| buttons(ui, listed, (index, &group))))
-        .into_any_element()
-}
-
-pub(super) fn add_tile(ui: Ui<'_>) -> AnyElement {
-    let (line, lit) = (ui.ink(|theme| theme.line), ui.ink(|theme| theme.secondary));
-    let press = ui.handle.send(|| Action::Stickers(StickerInput::Upload));
-    div()
-        .id("sticker-add")
-        .flex()
-        .flex_col()
-        .flex_none()
-        .items_center()
-        .justify_center()
-        .gap(px(metrics::SPACE_XS))
-        .w(px(WIDTH))
-        .h(px(HEIGHT))
-        .rounded(px(metrics::RADIUS_SM))
-        .border(px(BORDER))
-        .border_color(line)
-        .cursor_pointer()
-        .hover(move |style| style.border_color(lit))
-        .on_click(press)
-        .child(Glyph::new(Icon::CirclePlus).size(ADD_GLYPH).color(lit))
-        .child(
-            div()
-                .text_size(px(metrics::SMALL_TEXT_SIZE))
-                .font_weight(FontWeight::SEMIBOLD)
-                .text_color(lit)
-                .child(tr("common.upload_sticker")),
-        )
         .into_any_element()
 }

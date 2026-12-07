@@ -56,10 +56,6 @@ not a string for each of its pieces.
 
 The sentence's pieces, in order.
 
-## `Piece`
-
-A piece of a sentence as it's made.
-
 ## `AuditKind`
 
 Whether an action made, changed or removed something, which colours

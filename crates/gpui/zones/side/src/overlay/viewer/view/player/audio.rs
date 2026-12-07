@@ -5,7 +5,7 @@ use selixyyap_look::voice_time;
 
 use crate::overlay::viewer::{
     state::{Shown, Viewer},
-    view::bar::surface,
+    view::chrome::surface,
 };
 
 impl Viewer {

@@ -48,9 +48,9 @@ fn nobody_acts_on_those_above_them_or_the_owner() {
     assert_eq!(
         app.person_choices("3"),
         [
-            Profile, Mention, Message, Call, AddNote, AddFriend, Ignore, Block, CopyId
+            Profile, Mention, Message, Call, AddNote, AddFriend, Ignore, Block, Roles, CopyId
         ],
-        "Leads may do nothing, to another Lead"
+        "Leads may do nothing, to another Lead, but see their roles"
     );
 }
 
@@ -74,7 +74,7 @@ fn ones_own_entry_has_no_friend_or_moderation_choices() {
     );
     assert_eq!(
         server(&["20"]).person_choices("1"),
-        [Profile, EditServerProfile, CopyId]
+        [Profile, EditServerProfile, Roles, CopyId]
     );
 }
 
@@ -93,6 +93,7 @@ fn without_permissions_only_personal_choices_show() {
             Unfriend,
             Ignore,
             Block,
+            Roles,
             CopyId
         ]
     );
@@ -422,8 +423,19 @@ fn invite_to_server_lists_where_one_may_invite_but_the_server_theyre_shown_in() 
     assert_eq!(names(app.invite_servers("4")), ["Test", "Club"]);
     assert_eq!(
         app.person_choices("4"),
-        [Message, InviteToServer, Block, CopyId],
-        "a friend's"
+        [
+            Profile,
+            Message,
+            Call,
+            AddNote,
+            AddNickname,
+            InviteToServer,
+            Unfriend,
+            Ignore,
+            Block,
+            CopyId
+        ],
+        "a friend's, as on Discord's friends page"
     );
 }
 
@@ -607,4 +619,11 @@ fn server_mute_deafen_move_and_disconnect_change_straight_from_the_menu() {
         !change("3", MemberChange::ServerMute(true)),
         "Cara isn't in voice"
     );
+}
+
+#[test]
+fn a_bot_can_be_kicked_but_is_not_offered_a_ban() {
+    let helper = staff().person_choices("8");
+    assert!(helper.contains(&Kick), "{helper:?}");
+    assert!(!helper.contains(&Ban), "{helper:?}");
 }

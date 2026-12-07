@@ -3,7 +3,7 @@ use selixyyap_core::application::Action;
 use selixyyap_gpui_kit::{CancelText, EraseText, MoveCursor, SubmitText, TextMotion};
 
 use crate::{
-    composer::{Banner, Composer, suggest::Key},
+    composer::{Composer, suggest::Key},
     conversation::PickerTab,
 };
 
@@ -11,10 +11,7 @@ impl Composer {
     fn captured(&self, key: Key, cx: &mut Context<'_, Self>) {
         if self.suggest.update(cx, |suggest, cx| suggest.key(key, cx)) {
             cx.stop_propagation();
-        } else if key == Key::Previous
-            && self.input.read(cx).text().is_empty()
-            && self.facts.banner != Some(Banner::Edit)
-        {
+        } else if key == Key::Previous && self.input.read(cx).text().is_empty() && !self.inline {
             cx.stop_propagation();
             self.session.update(cx, |session, cx| {
                 session.dispatch(Action::EditLast, cx);

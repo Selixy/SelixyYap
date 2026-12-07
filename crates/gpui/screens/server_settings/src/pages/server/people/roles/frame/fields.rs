@@ -66,11 +66,13 @@ fn editor_wants(
                 page.permission_search.clone(),
                 permission_search,
             )
-            .hint(tr("server_settings.editor.search_permissions")),
+            .hint(tr("server_settings.editor.search_permissions"))
+            .search(false),
         ],
         RoleTab::Members => vec![
             Want::new(MEMBER_SEARCH, draft.member_search.clone(), member_search)
-                .hint(tr("server_settings.members.search_members")),
+                .hint(tr("server_settings.members.search_members"))
+                .search(false),
         ],
     }
 }
@@ -80,7 +82,8 @@ pub(crate) fn roles_fields(app: &Application, page: &RolesPage) -> Vec<Want> {
         (Some(draft), Some(role)) => editor_wants(app, page, draft, role),
         _ => vec![
             Want::new(SEARCH, page.search.clone(), search)
-                .hint(tr("server_settings.list.search_roles")),
+                .hint(tr("server_settings.list.search_roles"))
+                .search(false),
         ],
     };
     if let Some(adding) = &page.adding {

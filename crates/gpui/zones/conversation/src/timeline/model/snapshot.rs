@@ -4,7 +4,7 @@ use selixyyap_core::{
 };
 use selixyyap_gpui_kit::Icon;
 
-use super::Edge;
+use super::{Edge, guild::guild_name};
 use crate::conversation::common::room_icon;
 
 #[derive(Clone, Default, PartialEq)]
@@ -17,6 +17,7 @@ pub(crate) struct Intro {
     pub bridged: bool,
     pub avatar: Option<String>,
     pub unavailable: Option<Network>,
+    pub guild: Option<String>,
 }
 
 #[derive(Clone, Default, PartialEq)]
@@ -25,6 +26,7 @@ pub(crate) struct Marks {
     pub first_unread: Option<String>,
     pub seen: Option<String>,
     pub reply: Option<String>,
+    pub edit: Option<String>,
     pub ready: bool,
     pub history_start: bool,
     pub loading_history: bool,
@@ -52,6 +54,7 @@ impl Marks {
             first_unread: state.first_unread.clone(),
             seen: state.seen.clone(),
             reply,
+            edit: state.edit().map(|edit| edit.item.clone()),
             ready: state.room_ready,
             history_start: state.history_start,
             loading_history: state.loading_history,
@@ -94,6 +97,7 @@ impl Intro {
             bridged: room.network.is_bridged(),
             avatar: room.avatar.clone(),
             unavailable: state.history_unavailable.then_some(room.network),
+            guild: guild_name(state, room),
         }
     }
 }

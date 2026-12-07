@@ -8,8 +8,8 @@ use selixyyap_gpui_session::Session;
 use super::Settings;
 use crate::{
     common::{Handle, SettingsWindow, Ui},
-    frame::{account_header, groups, search_field},
-    pages::{Section, page_sections},
+    frame::{account_header, groups, logout_dialog, nav_footer, search_field},
+    pages::{Section, page_pinned, page_sections},
 };
 
 impl Render for Settings {
@@ -48,6 +48,8 @@ impl Render for Settings {
             search: search_field(&self.search, cx).into_any_element(),
             groups: nav,
             sections: page_sections(ui, self.section, &self.profile),
+            pinned: page_pinned(ui, self.section),
+            footer: Some(nav_footer(ui)),
             scroll: self.scroll.clone(),
             nav: self.nav.clone(),
         }
@@ -61,20 +63,24 @@ impl Render for Settings {
             .menu
             .as_ref()
             .map(|menu| crate::common::dropdown(ui, menu));
+        let asking = self.logging_out.then(|| logout_dialog(ui));
         let size = window.viewport_size();
         Session::sync_later(&session, window);
-        div().absolute().child(
-            gpui::anchored().position(point(px(0.), px(0.))).child(
-                div()
-                    .id("user-settings")
-                    .track_focus(&focus)
-                    .on_key_down(keys)
-                    .occlude()
-                    .w(size.width)
-                    .h(size.height)
-                    .child(shown)
-                    .children(popup),
-            ),
-        )
+        div()
+            .absolute()
+            .child(
+                gpui::anchored().position(point(px(0.), px(0.))).child(
+                    div()
+                        .id("user-settings")
+                        .track_focus(&focus)
+                        .on_key_down(keys)
+                        .occlude()
+                        .w(size.width)
+                        .h(size.height)
+                        .child(shown),
+                ),
+            )
+            .children(popup)
+            .children(asking)
     }
 }

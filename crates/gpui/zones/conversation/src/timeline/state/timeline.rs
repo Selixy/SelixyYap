@@ -1,6 +1,6 @@
 use std::rc::Rc;
 
-use gpui::{Context, Entity, ListAlignment, ListOffset, ListState, Pixels, Task, px};
+use gpui::{AnyView, Context, Entity, ListAlignment, ListOffset, ListState, Pixels, Task, px};
 use selixyyap_chat::{ChatContext, ChatEvent, Pictures, Selection, Surface};
 use selixyyap_gpui_session::Session;
 
@@ -40,6 +40,7 @@ pub(crate) struct Timeline {
     pub(super) seen: Option<Seen>,
     pub(in crate::timeline) pending: Option<Task<()>>,
     pub(in crate::timeline) select: Selection,
+    pub(crate) editor: Option<AnyView>,
 }
 
 impl Timeline {
@@ -77,6 +78,7 @@ impl Timeline {
             seen: None,
             pending: None,
             select: Selection::new(cx.focus_handle()),
+            editor: None,
         };
         timeline.sync(session, cx);
         timeline
@@ -95,7 +97,7 @@ impl Timeline {
                     .ok();
             }
             forward(event, window, cx);
-            if matches!(event, ChatEvent::Reveal { .. }) {
+            if event.changes_view() {
                 this.update(cx, |timeline, cx| {
                     timeline.context = None;
                     cx.notify();

@@ -7,7 +7,11 @@ use selixyyap_gpui_profile::ProfileEditor;
 use selixyyap_gpui_session::{Request, Session};
 
 use super::Revealed;
-use crate::{common::Dropdown, frame::make_search, pages::Section};
+use crate::{
+    common::Dropdown,
+    frame::make_search,
+    pages::{PluginsPanel, Section},
+};
 
 pub(crate) const ROWS_STEP: usize = 20;
 
@@ -21,12 +25,17 @@ pub struct Settings {
     pub(crate) sounds_open: bool,
     pub(crate) open: bool,
     pub(crate) menu: Option<Dropdown>,
+    pub(crate) logging_out: bool,
     pub(crate) search: Entity<TextInput>,
+    pub(crate) plugins: PluginsPanel,
     pub(crate) scroll: ScrollHandle,
     pub(crate) nav: ScrollHandle,
     pub(crate) nav_anchor: ScrollAnchor,
     pub(crate) nav_follow: bool,
     pub(crate) reveal: Revealed,
+    pub(crate) age_notice_closed: bool,
+    pub(crate) graphic_filters: bool,
+    pub(crate) advanced_notices: bool,
     pub(super) focus: FocusHandle,
     pub(super) before: Option<FocusHandle>,
     _watch: Subscription,
@@ -37,6 +46,7 @@ impl Settings {
         let profile = cx.new(|cx| ProfileEditor::new(session.clone(), window, cx));
         cx.observe_in(&session, window, |screen, _, window, cx| {
             screen.follow(window, cx);
+            screen.follow_asked_page(window, cx);
         })
         .detach();
         cx.subscribe_in(
@@ -49,7 +59,8 @@ impl Settings {
             },
         )
         .detach();
-        let (search, watch) = make_search(cx);
+        let (search, watch) = make_search("settings.search_settings", cx);
+        let plugins = PluginsPanel::new(cx);
         let nav = ScrollHandle::new();
         let nav_anchor = ScrollAnchor::for_handle(nav.clone());
         let mut screen = Self {
@@ -62,12 +73,17 @@ impl Settings {
             sounds_open: false,
             open: false,
             menu: None,
+            logging_out: false,
             search,
+            plugins,
             scroll: ScrollHandle::new(),
             nav,
             nav_anchor,
             nav_follow: false,
             reveal: Revealed::default(),
+            age_notice_closed: false,
+            graphic_filters: false,
+            advanced_notices: false,
             focus: cx.focus_handle(),
             before: None,
             _watch: watch,
@@ -103,7 +119,15 @@ impl Settings {
 
     pub(crate) fn go_to(&mut self, index: usize, cx: &mut Context<'_, Self>) {
         self.sub = index;
-        self.scroll.scroll_to_top_of_item(index);
+        let Some(bounds) = self.scroll.bounds_for_item(index) else {
+            self.scroll.scroll_to_top_of_item(index);
+            cx.notify();
+            return;
+        };
+        let most = self.scroll.max_offset().height;
+        let top = self.scroll.bounds().top() + self.lift() - bounds.top();
+        self.scroll
+            .set_offset(point(px(0.), top.min(px(0.)).max(-most)));
         cx.notify();
     }
 }

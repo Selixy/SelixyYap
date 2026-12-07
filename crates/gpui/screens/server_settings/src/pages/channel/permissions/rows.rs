@@ -9,9 +9,9 @@ use selixyyap_core::{
     },
     i18n::{fill, tr},
 };
-use selixyyap_gpui_kit::{ButtonKind, Glyph, Icon, Scroller, Tooltip, metrics};
+use selixyyap_gpui_kit::{ButtonKind, Glyph, Icon, Tooltip, metrics};
 
-use crate::common::{Tri, Ui, button, heading, label, line, note, rule, stack, tri_state};
+use crate::common::{Tri, Ui, button, label, line, note, rule, section_title, stack, tri_state};
 
 fn state(tri: Tri) -> OverwriteState {
     match tri {
@@ -54,24 +54,32 @@ fn permission_row(ui: Ui<'_>, bit: u32, core: &ChannelSettingsScreen, ready: boo
                 "common.you_cannot_modify_this_permission_becaus",
             )))
     });
-    let name = line().flex_1().child(label(ui, title)).children(lock);
+    let name = line().child(label(ui, title)).children(lock);
     let current = tri(Overwrites::state(&shown, bit));
+    let words = stack()
+        .flex_1()
+        .min_w_0()
+        .gap(px(metrics::SPACE_XXS))
+        .child(name)
+        .child(note(ui, about));
+    let choice = tri_state(ui, ("permission", bit as usize), current, choose);
     stack()
-        .child(line().child(name).child(tri_state(
-            ui,
-            ("permission", bit as usize),
-            current,
-            choose,
-        )))
-        .child(note(ui, about))
+        .gap(px(metrics::SPACE_LG))
+        .child(
+            line()
+                .items_start()
+                .gap(px(metrics::SPACE_LG))
+                .child(words)
+                .child(choice),
+        )
         .child(rule())
         .into_any_element()
 }
 
 pub(super) fn permission_rows(ui: Ui<'_>, core: &ChannelSettingsScreen, ready: bool) -> AnyElement {
-    let mut list = stack().gap(px(metrics::SPACE_SM));
+    let mut list = stack().gap(px(metrics::SPACE_LG));
     for (group, bits) in channel_groups(core.kind) {
-        list = list.child(heading(ui, tr(group).to_uppercase()));
+        list = list.child(section_title(ui, tr(group)));
         for &bit in *bits {
             list = list.child(permission_row(ui, bit, core, ready));
         }
@@ -91,20 +99,11 @@ pub(super) fn permission_rows(ui: Ui<'_>, core: &ChannelSettingsScreen, ready: b
             }),
         )
     });
-    div()
-        .flex()
-        .flex_col()
+    stack()
         .flex_1()
-        .h_full()
         .min_w_0()
-        .min_h_0()
-        .gap(px(metrics::SPACE_XS))
-        .child(
-            Scroller::new("permission-rows")
-                .flex_1()
-                .min_h_0()
-                .child(list),
-        )
+        .pr(px(metrics::PERMISSION_END))
+        .child(list)
         .children(remove)
         .into_any_element()
 }

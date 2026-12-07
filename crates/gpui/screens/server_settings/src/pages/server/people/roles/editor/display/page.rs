@@ -3,19 +3,19 @@ use selixyyap_core::{application::RoleInput, i18n::tr};
 
 use super::{colours::role_colours, icon::role_icon};
 use crate::{
-    common::{Toggle, Ui, entry, group, page as column},
+    common::{Toggle, Ui, entry, page as column, required_group, rule},
     pages::server::people::roles::{Edit, NAME, send_role},
 };
 
 pub(crate) fn role_display(ui: Ui<'_>, edit: &Edit<'_>) -> AnyElement {
     let (draft, editable) = (edit.draft, edit.editable);
-    let name = group(
+    let name = required_group(
         ui,
         tr("server_settings.editor.role_name"),
         None,
         entry(ui, (NAME, ""), &draft.name, editable),
     );
-    let colour = group(
+    let colour = required_group(
         ui,
         tr("server_settings.editor.role_color"),
         Some(tr("server_settings.editor.members_use_the_color_of_the_highest_rol").into()),
@@ -44,6 +44,7 @@ pub(crate) fn role_display(ui: Ui<'_>, edit: &Edit<'_>) -> AnyElement {
     );
     column()
         .child(name)
+        .child(rule())
         .child(colour)
         .child(role_icon(ui, edit))
         .child(hoist)

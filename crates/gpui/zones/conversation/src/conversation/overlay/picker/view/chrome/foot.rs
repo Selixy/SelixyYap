@@ -1,6 +1,10 @@
-use gpui::{AnyElement, Context, FontWeight, IntoElement, ParentElement, Styled, div, px};
+use gpui::{
+    AnyElement, Context, FontWeight, HighlightStyle, IntoElement, ParentElement, Styled,
+    StyledText, div, px,
+};
 use selixyyap_core::i18n::{self, tr};
-use selixyyap_gpui_kit::{color, metrics, theme};
+use selixyyap_gpui_kit::{border_wash_color, color, metrics, plain_theme, theme};
+use selixyyap_theme::backdrop::NORMAL_BORDER_WASH;
 
 use crate::conversation::overlay::picker::Picker;
 
@@ -14,7 +18,7 @@ pub(in crate::conversation::overlay::picker::view) fn foot(
 ) -> AnyElement {
     let theme = theme(cx);
     let (ink, weight) = if named {
-        (theme.text, FontWeight::BOLD)
+        (theme.text, FontWeight::SEMIBOLD)
     } else {
         (theme.muted, FontWeight::NORMAL)
     };
@@ -25,8 +29,10 @@ pub(in crate::conversation::overlay::picker::view) fn foot(
         .w_full()
         .h(px(HEIGHT))
         .gap(px(metrics::SPACE_XS))
-        .px(px(metrics::SPACE_SM))
-        .bg(color(theme.sunken))
+        .px(px(metrics::SPACE_MD))
+        .bg(color(plain_theme(cx).chat))
+        .border_t_1()
+        .border_color(border_wash_color(NORMAL_BORDER_WASH, cx))
         .text_color(color(ink))
         .font_weight(weight)
         .children(face)
@@ -56,8 +62,8 @@ pub(in crate::conversation::overlay::picker::view) fn sticker_foot(
             div()
                 .truncate()
                 .text_size(px(metrics::TIME_TEXT_SIZE))
-                .text_color(color(theme.muted))
-                .child(i18n::fill(tr("picker.stickers.from"), &[&pack]))
+                .text_color(color(theme.secondary))
+                .child(from_line(&pack))
         }));
     div()
         .flex()
@@ -67,8 +73,21 @@ pub(in crate::conversation::overlay::picker::view) fn sticker_foot(
         .h(px(HEIGHT))
         .gap(px(metrics::SPACE_XS))
         .px(px(metrics::SPACE_MD))
-        .bg(color(theme.sunken))
+        .bg(color(plain_theme(cx).chat))
+        .border_t_1()
+        .border_color(border_wash_color(NORMAL_BORDER_WASH, cx))
         .children(face)
         .child(lines)
         .into_any_element()
+}
+
+fn from_line(pack: &str) -> StyledText {
+    let words = i18n::fill(tr("picker.stickers.from"), &[&pack]);
+    let start = words.rfind(pack).unwrap_or(words.len());
+    let strong = HighlightStyle {
+        font_weight: Some(FontWeight::SEMIBOLD),
+        ..Default::default()
+    };
+    let end = start + pack.len().min(words.len() - start);
+    StyledText::new(words).with_highlights([(start..end, strong)])
 }

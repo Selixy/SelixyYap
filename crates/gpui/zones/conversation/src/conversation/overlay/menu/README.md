@@ -17,6 +17,6 @@ suppression supprime sans demander.
 
 Les lignes suivent le menu du client Discord : « Ajouter une réaction », « Voir les réactions »
 (si le message en a, ouvre la fenêtre `Reactions` des dialogues), les actions du message,
-« Copier le texte » (le corps du message au presse-papiers), puis signaler ou supprimer en rouge
+« Copier le texte » (le corps du message au presse-papiers), puis supprimer et signaler en rouge
 et l'identifiant. Absentes faute d'action dans le cœur : « Marquer un message », « Créer un
 rappel », « Applications » et « Dicter le message ».

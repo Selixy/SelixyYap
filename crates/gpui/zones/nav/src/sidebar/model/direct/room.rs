@@ -22,9 +22,7 @@ pub(super) fn direct(state: &AppState, room: &ChatRoom) -> Direct {
         presence: direct_presence(room),
         status: status(room).map(Into::into),
         activities: room.activities.clone(),
-        voice: state
-            .voice_place(room)
-            .map(|channel| channel.to_owned().into()),
+        voice: state.voice_place(room).cloned(),
         typing: state.person_typing(room),
         selected: state.selected.as_ref() == Some(&room.id),
         unread: room.unread > 0,

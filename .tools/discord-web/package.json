@@ -1,0 +1,11 @@
+{
+  "name": "discord-web",
+  "private": true,
+  "type": "module",
+  "imports": {
+    "#common": "./common/index.js",
+    "#host": "./host/index.js",
+    "#session": "./session/index.js",
+    "#steps": "./steps/index.js"
+  }
+}

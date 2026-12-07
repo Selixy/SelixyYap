@@ -1,78 +1,16 @@
-use gpui::{
-    AnyElement, InteractiveElement, IntoElement, ParentElement, StatefulInteractiveElement, Styled,
-    div, px,
-};
+use gpui::{AnyElement, IntoElement, ParentElement, Styled, div, px};
 use selixyyap_core::{
     application::{RoleInput, RoleRules, RolesPage, ServerSettings},
-    chat::RoleDetail,
-    i18n::{fill, tr},
+    i18n::tr,
+    links::PERMISSIONS_HELP,
 };
-use selixyyap_gpui_kit::{ButtonKind, Glyph, Icon, metrics};
+use selixyyap_gpui_kit::{ButtonKind, metrics};
 
-use super::{
-    drag::HANDLE,
-    row::{Place, role_row},
-};
+use super::{everyone::everyone_card, table::table};
 use crate::common::{
-    CARD_ICON, Ui, button, heading, intro, line, note, page as column, rule, section_title,
-    stack, title,
+    Ui, button, intro, line, page as column, rule, section_title, stack, title, web_linked,
 };
 use crate::pages::server::people::roles::{SEARCH, send_role};
-
-const MEMBERS: f32 = 80.0;
-const BUTTON: f32 = 32.0;
-
-fn everyone_card(ui: Ui<'_>, everyone: Option<&RoleDetail>) -> AnyElement {
-    let name = everyone.map_or("@everyone", |role| role.name.as_str());
-    let hover = ui.ink(|theme| theme.row_hover);
-    let icon = div()
-        .flex()
-        .flex_none()
-        .items_center()
-        .justify_center()
-        .size(px(CARD_ICON))
-        .rounded(px(CARD_ICON))
-        .bg(ui.ink(|theme| theme.field))
-        .child(
-            Glyph::new(Icon::Users)
-                .size(metrics::ICON_MEDIUM)
-                .color(ui.ink(|theme| theme.secondary)),
-        );
-    let words = div()
-        .flex()
-        .flex_col()
-        .flex_1()
-        .min_w_0()
-        .gap(px(2.0))
-        .child(heading(ui, tr("common.default_permissions")))
-        .child(note(
-            ui,
-            fill(
-                tr("server_settings.list.applies_to_all_server_members"),
-                &[&name],
-            ),
-        ));
-    let card = line()
-        .id("roles-everyone")
-        .p(px(metrics::SPACE_SM))
-        .rounded(px(metrics::RADIUS_SM))
-        .bg(ui.ink(|theme| theme.raised))
-        .child(icon)
-        .child(words)
-        .child(
-            Glyph::new(Icon::ChevronRight)
-                .size(metrics::ICON_MEDIUM)
-                .color(ui.ink(|theme| theme.secondary)),
-        );
-    match everyone {
-        Some(role) => card
-            .cursor_pointer()
-            .hover(move |style| style.bg(hover))
-            .on_click(send_role(ui, RoleInput::Open(Some(role.id.clone()))))
-            .into_any_element(),
-        None => card.into_any_element(),
-    }
-}
 
 fn controls(ui: Ui<'_>, ready: bool) -> AnyElement {
     let search = ui.screen.fields.input(SEARCH, "");
@@ -83,38 +21,9 @@ fn controls(ui: Ui<'_>, ready: bool) -> AnyElement {
         ready.then(|| send_role(ui, RoleInput::Create)),
     );
     line()
+        .gap(px(metrics::SPACE_MD))
         .child(div().flex_1().children(search))
         .child(create)
-        .into_any_element()
-}
-
-fn table(ui: Ui<'_>, page: &RolesPage, rules: &RoleRules, ready: bool) -> AnyElement {
-    let listed = page.listed();
-    let count = listed.len();
-    let may_drag = page.search.is_empty() && ready;
-    let first_movable = listed
-        .iter()
-        .take_while(|role| rules.lock(&role.id, role.position).is_some())
-        .count();
-    let header = line()
-        .child(div().w(px(HANDLE)))
-        .child(heading(ui, fill(tr("server_settings.list.roles"), &[&count])).flex_1())
-        .child(heading(ui, tr("common.members")).w(px(MEMBERS + 2.0 * BUTTON)));
-    let rows = listed.into_iter().enumerate().map(|(index, role)| {
-        let lock = rules.lock(&role.id, role.position);
-        let place = Place {
-            index,
-            count,
-            first_movable,
-        };
-        role_row(ui, role, lock, (place, may_drag && lock.is_none()))
-    });
-    let empty = (count == 0).then(|| note(ui, tr("server_settings.list.no_roles")));
-    stack()
-        .child(header)
-        .child(rule())
-        .children(empty)
-        .children(rows)
         .into_any_element()
 }
 
@@ -158,13 +67,39 @@ pub(crate) fn roles_list(
         return blank(ui, core, page);
     }
     let about = tr("server_settings.list.use_roles_to_group_your_server_members_a");
-    let colours = tr("server_settings.list.members_use_the_color_of_the_highest_rol");
-    column()
+    let help = tr("server_settings.list.need_help_with_permissions");
+    let colours = format!(
+        "{} {help}",
+        tr("server_settings.list.members_use_the_color_of_the_highest_rol")
+    );
+    let colours = div()
+        .text_size(px(metrics::SMALL_TEXT_SIZE))
+        .line_height(px(metrics::SMALL_LINE_HEIGHT))
+        .text_color(ui.ink(|theme| theme.text))
+        .child(web_linked(
+            ui,
+            "roles-help",
+            (colours.into(), &help),
+            PERMISSIONS_HELP,
+        ));
+    let head = div()
+        .flex()
+        .flex_col()
         .child(title(ui, tr("common.roles_2")))
-        .child(intro(ui, about))
-        .child(everyone_card(ui, page.everyone()))
-        .child(controls(ui, !core.saving))
-        .child(note(ui, colours))
+        .child(intro(ui, about).font_weight(gpui::FontWeight::NORMAL));
+    column()
+        .gap(px(metrics::SPACE_XL))
+        .child(
+            stack()
+                .gap(px(metrics::SPACE_MD))
+                .child(head)
+                .child(everyone_card(ui, page.everyone())),
+        )
+        .child(
+            stack()
+                .child(controls(ui, !core.saving))
+                .child(colours),
+        )
         .child(table(ui, page, rules, !core.saving))
         .into_any_element()
 }

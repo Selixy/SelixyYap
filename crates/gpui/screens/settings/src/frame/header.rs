@@ -74,7 +74,7 @@ pub(crate) fn account_header(ui: Ui<'_>, selected: bool, press: Press) -> AnyEle
                         .line_height(px(metrics::SMALL_LINE_HEIGHT))
                         .text_color(muted)
                         .child(div().truncate().child(tr("settings.edit_profiles")))
-                        .child(Glyph::new(Icon::Pen).size(ACCOUNT_PEN_SIZE).color(muted)),
+                        .child(Glyph::new(Icon::SettingsPencil).size(ACCOUNT_PEN_SIZE).color(muted)),
                 ),
         )
         .into_any_element()

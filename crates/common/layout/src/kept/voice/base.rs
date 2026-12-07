@@ -6,6 +6,8 @@ use selixyyap_core::{
     sounds::{Sound, SoundSet},
 };
 
+const STUDIO_SENSITIVITY: i32 = -84;
+
 #[derive(Default, serde::Deserialize)]
 #[serde(default)]
 pub struct Voice {
@@ -66,7 +68,7 @@ impl Voice {
             }
             InputProfile::Studio => {
                 self.input_mode = InputMode::VoiceActivity;
-                self.input_sensitivity = Some(-80);
+                self.input_sensitivity = Some(STUDIO_SENSITIVITY);
                 self.level_voice = Some(false);
                 self.noise_suppression = Suppressor::Off;
                 self.reduce_room_echo = false;
@@ -74,5 +76,17 @@ impl Voice {
             }
             InputProfile::Custom => {}
         }
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn the_studio_profile_sets_discords_studio_threshold() {
+        let mut voice = Voice::default();
+        voice.choose_profile(InputProfile::Studio);
+        assert_eq!(voice.input_sensitivity, Some(-84));
     }
 }

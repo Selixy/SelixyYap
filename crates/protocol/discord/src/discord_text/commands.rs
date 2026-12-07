@@ -104,7 +104,16 @@ pub fn command(
     let Some(command) = super::audit_log::command(command, discord, events) else {
         return;
     };
+    let Some(command) = super::boost::command(command, discord, events) else {
+        return;
+    };
+    let Some(command) = super::template::command(command, discord, events) else {
+        return;
+    };
     let Some(command) = super::privacy::command(command, discord, events) else {
+        return;
+    };
+    let Some(command) = super::emails::command(command, discord, events) else {
         return;
     };
     let Some(command) = super::people::command(command, discord, events) else {
@@ -448,12 +457,14 @@ pub fn finished(
         | Done::Deleted { room, .. }
         | Done::Pinned { room, .. }
         | Done::Picture { room, .. }
+        | Done::Text { room, .. }
         | Done::LocalPicture { room, .. }
         | Done::Uploading { room, .. }
         | Done::Image { room, .. }
         | Done::Saved { room, .. }
         | Done::Copied { room, .. }
         | Done::ReactionRefused { room, .. }
+        | Done::VoteRefused { room, .. }
         | Done::Failed { room, .. } => room.clone(),
         Done::Typing { room } => {
             channels.typing_changed(room, discord, events);
@@ -602,6 +613,10 @@ pub fn finished(
             channel.original(&id, result);
             changed = true;
         }
+        (Done::Text { url, preview, .. }, Some(channel)) => {
+            channel.text(url, preview);
+            changed = true;
+        }
         (Done::Picture { url, picture, .. }, Some(channel)) => {
             channel.picture(url, picture);
             changed = true;
@@ -628,6 +643,18 @@ pub fn finished(
                 changed = true;
             }
             let _ = events.send(Event::RoomError { room, message });
+        }
+        (
+            Done::VoteRefused {
+                id, before, reason, ..
+            },
+            channel,
+        ) => {
+            if let Some(channel) = channel {
+                channel.vote_shown(&id, &before);
+                changed = true;
+            }
+            let _ = events.send(Event::VoteRefused { reason });
         }
         (Done::Failed { message, .. }, Some(_)) => {
             let _ = events.send(Event::RoomError { room, message });

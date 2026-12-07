@@ -65,7 +65,8 @@ impl Render for TitleBar {
         }
         let place = signed_in(state).then(|| Place::of(state));
         let middle = place.map(|place| place.label(&chat, window.is_window_active(), cx));
-        let inbox = signed_in(state).then(|| inbox_button(&self.session, cx));
+        let room = window.viewport_size().height;
+        let inbox = signed_in(state).then(|| inbox_button(&self.session, room, cx));
         let help = signed_in(state).then(|| {
             div()
                 .flex()

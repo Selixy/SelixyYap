@@ -1,6 +1,6 @@
 use std::rc::Rc;
 
-use gpui::{AnyElement, App, Entity, IntoElement, ParentElement, Styled, div};
+use gpui::{AnyElement, AnyView, App, Entity, IntoElement, ParentElement, Styled, div};
 use selixyyap_chat::{ChatContext, Divider, Message};
 use selixyyap_gpui_session::Session;
 
@@ -12,6 +12,7 @@ pub(in crate::timeline::view) struct Scene {
     pub marks: Rc<Marks>,
     pub session: Entity<Session>,
     pub flash: Option<(String, u64)>,
+    pub editor: Option<AnyView>,
 }
 
 fn divider(row: &Row) -> Option<Divider> {
@@ -35,6 +36,7 @@ pub(in crate::timeline::view) fn item(
         .grouped(row.grouped)
         .fresh(row.fresh)
         .replying(row.replying)
+        .editor(scene.editor.clone().filter(|_| row.editing))
         .flash(
             scene
                 .flash

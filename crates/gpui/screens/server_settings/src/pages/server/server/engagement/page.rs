@@ -8,14 +8,14 @@ use selixyyap_core::{
 use selixyyap_gpui_kit::metrics;
 
 use super::{
-    channels::channel_select,
+    channels::{channel_select, text_channel_select},
     words::{SYSTEM_MESSAGES, TIMEOUTS},
 };
 use crate::common::{
     Choice, Pick, Toggle, Ui, group, layer, line, note, radio, section_title, select, setting_row,
 };
 
-const SELECT_WIDTH: f32 = 162.0;
+const SELECT_WIDTH: f32 = 222.0;
 
 fn section(
     ui: Ui<'_>,
@@ -26,15 +26,16 @@ fn section(
     div()
         .flex()
         .flex_col()
-        .gap(px(metrics::SPACE_MD))
+        .gap(px(metrics::SPACE_XXS))
         .child(
             div()
                 .flex()
                 .flex_col()
+                .gap(px(metrics::SPACE_XXS))
                 .child(section_title(ui, tr(words)))
                 .child(note(ui, tr(about))),
         )
-        .children(rows)
+        .child(div().flex().flex_col().children(rows))
         .into_any_element()
 }
 
@@ -46,10 +47,10 @@ fn system_group(ui: Ui<'_>, core: &ServerSettings, page: &EngagementPage) -> Vec
         page.system_channel.as_deref(),
     );
     let channel = (!core.saving).then(|| {
-        channel_select(
+        text_channel_select(
             ui,
             "server-system-channel",
-            shown,
+            (shown, &core.server),
             SettingsChoice::SystemChannel,
         )
     });

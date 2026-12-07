@@ -3,7 +3,7 @@ use selixyyap_core::{
     application::Action,
     chat::{Picture, Pixels as Rgba, VideoCommand},
 };
-use selixyyap_side::{fitted, natural_size};
+use selixyyap_side::{fitted, gallery, natural_size};
 
 use super::{frames::watch, video_of};
 use crate::overlay::viewer::state::{Kind, Viewer};
@@ -24,9 +24,12 @@ impl Viewer {
         else {
             return;
         };
+        let several = state
+            .message(&shown.item)
+            .is_some_and(|message| gallery(message, true).len() > 1);
         let viewport = window.viewport_size();
         let room = (f32::from(viewport.width), f32::from(viewport.height));
-        let (width, height) = fitted(natural_size(None, attachment), room);
+        let (width, height) = fitted(natural_size(None, attachment), room, several);
         let scale = window.scale_factor();
         let device = |side: f32| ((side * scale).round() as u32).max(1);
         self.watch = Some(watch(window, cx));

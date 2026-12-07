@@ -1,4 +1,5 @@
 use gpui::{Context, SharedString};
+use selixyyap_gpui_kit::Icon;
 
 use crate::root::ServerSettings;
 
@@ -14,6 +15,9 @@ pub(crate) struct Want {
     pub typed: Typed,
     pub submitted: Option<Submitted>,
     pub focus: bool,
+    pub leading: Option<Icon>,
+    pub small: bool,
+    pub area: Option<f32>,
 }
 
 impl Want {
@@ -27,6 +31,9 @@ impl Want {
             typed,
             submitted: None,
             focus: false,
+            leading: None,
+            small: false,
+            area: None,
         }
     }
 
@@ -42,6 +49,12 @@ impl Want {
 
     pub fn focused(mut self) -> Self {
         self.focus = true;
+        self
+    }
+
+    pub fn search(mut self, small: bool) -> Self {
+        self.leading = Some(Icon::Search);
+        self.small = small;
         self
     }
 }

@@ -205,6 +205,8 @@ fn asked_widget(widget: &selixyyap_model::chat::ProfileWidget) -> selixyyap_disc
                 comment: None,
                 name: game.name.clone(),
                 icon: game.icon.clone(),
+                cover: game.cover.clone(),
+                tags: game.tags.clone(),
             })
             .collect(),
     }
@@ -226,6 +228,8 @@ fn named_widget(
                 id: game.id,
                 name: named.name,
                 icon: named.icon,
+                cover: named.cover,
+                tags: game.tags,
                 comment: game.comment,
             })
             .collect(),

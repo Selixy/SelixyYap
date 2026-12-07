@@ -7,7 +7,7 @@ use selixyyap_core::{application::Action, i18n::tr};
 use selixyyap_gpui_kit::{Icon, Popout, Scroller, metrics};
 use selixyyap_gpui_session::Session;
 
-use super::{Pinned, listed};
+use super::{Pinned, empty::empty, listed};
 use crate::{
     found::common::{entry_card, head, jumping, note, waiting},
     overlay::{dismissing, escapes},
@@ -15,7 +15,6 @@ use crate::{
 
 const WIDTH: f32 = 420.;
 const LEAST: f32 = 200.;
-const HEIGHT_SHARE: f32 = 0.8;
 
 fn close(session: &Entity<Session>) -> impl Fn(&mut Window, &mut App) + 'static {
     let session = session.clone();
@@ -36,14 +35,9 @@ impl Pinned {
         let state = self.session.read(cx).state();
         let body = match &listed(state)?.messages {
             None => waiting(tr("header_popovers.loading_pinned_messages"), cx),
-            Some(Err(error)) => note(Some(Icon::Pin), error.clone(), cx),
+            Some(Err(error)) => note(Some(Icon::Pin), error.clone(), false, cx),
             Some(Ok(messages)) if messages.is_empty() => {
-                let words = if state.selected_room().is_some_and(|room| room.direct) {
-                    tr("header_popovers.this_conversation_doesn_t_have_any_pinne")
-                } else {
-                    tr("header_popovers.this_channel_doesn_t_have_any_pinned_mes")
-                };
-                note(Some(Icon::Pin), words, cx)
+                empty(state.selected_room().is_some_and(|room| room.direct), cx)
             }
             Some(Ok(_)) => {
                 let chat = jumping(&self.session, Surface::Pins, jump, cx);
@@ -85,7 +79,7 @@ impl Render for Pinned {
             .flex_col()
             .w(px(WIDTH))
             .min_h(px(LEAST))
-            .max_h(window.viewport_size().height * HEIGHT_SHARE)
+            .max_h(window.viewport_size().height * metrics::POPOUT_HEIGHT_SHARE)
             .overflow_hidden()
             .child(head(Icon::Pin, title, cx))
             .child(body);

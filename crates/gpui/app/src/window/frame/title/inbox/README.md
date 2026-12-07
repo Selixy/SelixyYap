@@ -5,7 +5,7 @@ Le bouton de la boîte de réception, dans la barre de titre, et le panneau qu'i
 ## Qui fait quoi
 
 - `button.rs` : le bouton ; un appui l'ouvre, un appui dessus ou au-dehors le referme. Le panneau est un `Popout` local du kit, accroché sous le bouton par son coin haut droit, `INBOX_DROP` plus bas : le cadre tombe à 36 px du haut de la fenêtre, comme sur Discord.
-- `panel.rs` : le cadre de 560 × 570, l'en-tête (icône, titre, « Tout marquer comme lu » sur l'onglet des non-lus), les onglets soulignés et la liste qui défile.
+- `panel.rs` : le cadre de 560 px de large et de 80 % de la hauteur de la fenêtre, l'en-tête (icône, titre, « Tout marquer comme lu » sur l'onglet des non-lus), les onglets soulignés et la liste qui défile.
 - `cards/` : les cartes de chaque onglet.
 
 ## Comment

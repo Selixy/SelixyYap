@@ -1,4 +1,4 @@
-use gpui::{Context, Entity, EventEmitter, FocusHandle, Pixels, Point, Window};
+use gpui::{Context, Corner, Entity, EventEmitter, FocusHandle, Pixels, Point, Window};
 use selixyyap_chat::ChatEvent;
 use selixyyap_gpui_session::Session;
 
@@ -7,6 +7,7 @@ use super::Choices;
 pub(in crate::conversation::overlay::menu) struct Open {
     pub item: String,
     pub position: Point<Pixels>,
+    pub anchor: Corner,
     back: Option<FocusHandle>,
 }
 
@@ -46,7 +47,12 @@ impl MessageMenu {
         window: &mut Window,
         cx: &mut Context<'_, Self>,
     ) {
-        let ChatEvent::Menu { item, position } = event else {
+        let ChatEvent::Menu {
+            item,
+            position,
+            anchor,
+        } = event
+        else {
             return;
         };
         if Choices::of(session.read(cx).app(), item).is_none() {
@@ -59,6 +65,7 @@ impl MessageMenu {
         self.open = Some(Open {
             item: item.clone(),
             position: *position,
+            anchor: *anchor,
             back,
         });
         window.focus(&self.focus);

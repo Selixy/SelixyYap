@@ -4,7 +4,7 @@ use gpui::{
     Window, div, prelude::FluentBuilder, px, relative,
 };
 use selixyyap_core::chat::NameStyle;
-use selixyyap_gpui_kit::{RichText, color, metrics, rgb_color, theme};
+use selixyyap_gpui_kit::{animations, color, hover_rule, metrics, rgb_color, theme};
 
 use super::{
     gummy::{Face, squished},
@@ -81,9 +81,7 @@ impl RenderOnce for Drawn {
             (None, Some(letters)) => {
                 line.child(StyledText::new(text.clone()).with_highlights(letters))
             }
-            (None, None) => {
-                line.child(RichText::new(text.clone()).side(size * metrics::EMOJI_TEXT_SCALE))
-            }
+            (None, None) => line.child(text.clone()),
         };
         div()
             .relative()
@@ -91,18 +89,6 @@ impl RenderOnce for Drawn {
             .children(under.into_iter().map(|layer| copy(text.clone(), layer)))
             .child(line)
     }
-}
-
-fn underline(fill: Hsla) -> Div {
-    div()
-        .absolute()
-        .left_0()
-        .right_0()
-        .bottom_0()
-        .h(px(metrics::BORDER))
-        .bg(fill)
-        .invisible()
-        .group_hover(GROUP, |hovered| hovered.visible())
 }
 
 struct Playing {
@@ -115,7 +101,7 @@ struct Playing {
 fn playing(name: &Name, state: &Entity<Track>, window: &mut Window, cx: &mut App) -> Playing {
     let hovered = state.read(cx).hovered(name.hovered);
     let plays = state.update(cx, |state, _| state.plays(hovered));
-    let shown = hovered || name.ctx.always_moving;
+    let shown = hovered || animations(cx).lists;
     Playing {
         shown,
         plays,
@@ -132,9 +118,12 @@ impl RenderOnce for Name {
         let text = face.map_or_else(|| self.text.clone(), |face| shown(face, &self.text));
         let state = track(&self.id, window, cx);
         let play = playing(&self, &state, window, cx);
-        let style = decoration
-            .filter(|style| (self.effect || play.shown) && !style.colors().is_empty());
-        let own = self.color.or(self.base).map_or_else(|| color(theme(cx).text), rgb_color);
+        let style =
+            decoration.filter(|style| (self.effect || play.shown) && !style.colors().is_empty());
+        let own = self
+            .color
+            .or(self.base)
+            .map_or_else(|| color(theme(cx).text), rgb_color);
         let main = style
             .and_then(|style| style.colors().first().copied())
             .map_or(own, rgb_color);
@@ -188,7 +177,7 @@ impl RenderOnce for Name {
             root = root.font_family(face.family);
         }
         if let Some(user) = self.user {
-            root = opens_person(root.child(underline(main)), self.ctx, user);
+            root = opens_person(root.child(hover_rule(GROUP, main)), self.ctx, user);
         }
         div().flex().min_w_0().child(root)
     }

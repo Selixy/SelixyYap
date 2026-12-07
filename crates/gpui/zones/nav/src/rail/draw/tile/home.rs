@@ -44,11 +44,13 @@ pub(crate) fn home_button(
     let shown = Cell {
         id: HOME_ID.into(),
         tip: tr("rail.direct_messages").into(),
+        rows: Vec::new(),
         side: metrics::RAIL_ICON,
         inset: 0.0,
-        marks: marks.clone(),
+        marks: *marks,
         face,
         hovered,
+        points: true,
     };
     let session = session.clone();
     cell(shown, cx)

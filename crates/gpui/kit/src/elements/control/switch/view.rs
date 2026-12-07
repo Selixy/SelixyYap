@@ -4,23 +4,22 @@ use gpui::{
 };
 
 use super::Switch;
-use crate::{color, metrics, theme};
+use crate::{color, input_ground_color, metrics, switch_edge_color, theme};
 
 impl RenderOnce for Switch {
     fn render(self, _window: &mut Window, cx: &mut App) -> impl IntoElement {
         let theme = theme(cx);
-        let (track, knob) = if self.on {
-            (theme.accent, theme.on_accent)
+        let track = if self.on {
+            color(theme.accent)
         } else {
-            (theme.button_default, theme.text)
+            input_ground_color()
         };
-        let inset = (metrics::SWITCH_HEIGHT - metrics::SWITCH_THUMB) / 2.0;
         let next = !self.on;
         let toggle = self.toggle.filter(|_| !self.disabled);
         let thumb = div()
             .size(px(metrics::SWITCH_THUMB))
             .rounded_full()
-            .bg(color(knob));
+            .bg(color(theme.on_accent));
         div()
             .id(self.id)
             .flex()
@@ -28,9 +27,12 @@ impl RenderOnce for Switch {
             .items_center()
             .w(px(metrics::SWITCH_WIDTH))
             .h(px(metrics::SWITCH_HEIGHT))
-            .px(px(inset))
+            .pl(px(metrics::SWITCH_THUMB_LEAD))
+            .pr(px(metrics::SWITCH_THUMB_TRAIL))
             .rounded_full()
-            .bg(color(track))
+            .border(px(metrics::BORDER))
+            .border_color(switch_edge_color(self.on))
+            .bg(track)
             .when(self.on, Styled::justify_end)
             .when(self.disabled, |switch| {
                 switch.opacity(metrics::DISABLED_OPACITY)

@@ -4,7 +4,7 @@ use gpui::{
     point, px, relative, size,
 };
 
-use super::TextElement;
+use super::{TextElement, float::place};
 use crate::{
     color,
     elements::control::text_input::view::layout::{TextLayout, ViewState},
@@ -15,6 +15,7 @@ const SELECTION_OPACITY: f32 = 0.35;
 
 pub(crate) struct Prepared {
     view: ViewState,
+    grounds: Vec<PaintQuad>,
     selection: Vec<PaintQuad>,
     caret: PaintQuad,
 }
@@ -78,10 +79,27 @@ impl Element for TextElement {
         let layout = TextLayout::shape(text, &runs, font, wrap, row, window).masking(input);
         let scroll = self.scrolled(&layout, bounds, cx);
         let origin = point(bounds.origin.x - scroll.x, bounds.origin.y - scroll.y);
+        if self.input.read(cx).floating.is_some() {
+            self.input
+                .update(cx, |input, cx| place(input, &layout, origin, window, cx));
+        }
+        let width = bounds.size.width.max(px(0.));
+        let mut grounds = Vec::new();
+        let shown = self.input.read(cx);
+        for span in shown.spans.iter().filter(|_| !shown.content.is_empty()) {
+            let Some(ground) = span.ground else {
+                continue;
+            };
+            for mut quad in layout.selection_quads(&span.range, origin, width, ground) {
+                quad.bounds.origin.x -= px(span.pad);
+                quad.bounds.size.width += px(span.pad * 2.);
+                grounds.push(quad.corner_radii(px(span.radius)));
+            }
+        }
         let theme = theme(cx);
         let ink = color(theme.accent).opacity(SELECTION_OPACITY);
-        let width = bounds.size.width.max(px(0.));
         Some(Prepared {
+            grounds,
             selection: layout.selection_quads(&selected, origin, width, ink),
             caret: layout.caret_quad(cursor, origin, color(theme.text)),
             view: ViewState {
@@ -109,7 +127,7 @@ impl Element for TextElement {
             return;
         };
         window.with_content_mask(Some(ContentMask::clip(bounds)), |window| {
-            for quad in prepared.selection {
+            for quad in prepared.grounds.into_iter().chain(prepared.selection) {
                 window.paint_quad(quad);
             }
             let layout = &prepared.view.layout;

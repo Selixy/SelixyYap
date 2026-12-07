@@ -1,5 +1,5 @@
 use std::{
-    cell::RefCell,
+    cell::{Cell, RefCell},
     rc::Rc,
     sync::Arc,
     time::{Duration, Instant},
@@ -20,6 +20,7 @@ pub struct Run {
     view: Arc<ProfileView>,
     pub began: Instant,
     wake: Waker,
+    pub hovered: Rc<Cell<Option<bool>>>,
 }
 
 impl Run {
@@ -28,6 +29,7 @@ impl Run {
             view: Arc::clone(view),
             began: Instant::now(),
             wake: Waker::default(),
+            hovered: Rc::default(),
         }
     }
 

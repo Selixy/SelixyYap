@@ -1,6 +1,6 @@
 use gpui::{
     AnyElement, ElementId, InteractiveElement, IntoElement, ParentElement, SharedString,
-    StatefulInteractiveElement, Styled, div,
+    StatefulInteractiveElement, Styled, div, px,
 };
 use selixyyap_gpui_kit::{Glyph, Icon, metrics};
 
@@ -28,11 +28,13 @@ pub fn select_with<S: MenuHost + 'static>(
     let open = ui.handle.act(move |screen, event, _| {
         screen.open_menu(Dropdown::new(event.position(), picks.clone()));
     });
-    let face = boxed_with(ui, leading, shown, trailing).child(
-        Glyph::new(Icon::ChevronDown)
-            .size(metrics::ICON_SMALL)
-            .color(ui.ink(|theme| theme.secondary)),
-    );
+    let face = boxed_with(ui, leading, shown, trailing)
+        .pr(px(metrics::SPACE_XS))
+        .child(
+            Glyph::new(Icon::ChevronDown)
+                .size(metrics::ICON)
+                .color(ui.ink(|theme| theme.text)),
+        );
     let part = div().id(id).w_full().child(face);
     if enabled {
         part.cursor_pointer().on_click(open).into_any_element()

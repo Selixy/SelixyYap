@@ -10,6 +10,7 @@ pub(crate) struct Placed {
     pub(crate) spans: Vec<Span>,
     pub(crate) insets: Vec<Inset>,
     pub(crate) bind: Option<Bind>,
+    pub(crate) found: Vec<Range<usize>>,
 }
 
 #[derive(Clone, Copy)]

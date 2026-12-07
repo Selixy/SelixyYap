@@ -16,7 +16,7 @@ impl Voice {
         let sensitivity = self
             .input_sensitivity
             .unwrap_or(noise::DEFAULT_SENSITIVITY as i32)
-            .clamp(-80, 0);
+            .clamp(noise::LOWEST_SENSITIVITY as i32, 0);
         noise::set_sensitivity(sensitivity as f32);
         push_to_talk::set_on(self.input_mode == InputMode::PushToTalk);
         push_to_talk::set_release_delay(

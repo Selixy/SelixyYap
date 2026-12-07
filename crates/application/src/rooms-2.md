@@ -68,7 +68,8 @@ or matrix.to's, through the server a Matrix id names when it names one.
 ## `network_id`
 
 A room's or server's id as its network knows it: a Discord channel's or
-server's, or a Matrix room's or Space's.
+server's, or a Matrix room's or Space's; a Discord message's too, without
+the `d:` its timeline item carries.
 
 ## `Application::open`
 

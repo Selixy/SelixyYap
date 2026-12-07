@@ -1,12 +1,10 @@
 // L'icône d'un jeu, les joueurs qui y jouent et la parenté de deux activités.
 
 use gpui::{Div, ObjectFit, ParentElement, Styled, StyledImage, div, img, px};
-use selixyyap_chat::ChatContext;
+use selixyyap_chat::{ChatContext, people::current_activity};
 use selixyyap_core::{
     application::AppState, chat::Friend, selixyyap_discord::activity::Activity,
 };
-
-use crate::pages::friends::lists::current;
 
 pub(super) fn art(activity: &Activity, (side, radius): (f32, f32), chat: &ChatContext) -> Div {
     let picture = activity
@@ -22,11 +20,11 @@ pub(super) fn art(activity: &Activity, (side, radius): (f32, f32), chat: &ChatCo
 }
 
 pub(super) fn players(friend: &Friend, state: &AppState) -> usize {
-    let game = current(friend);
+    let game = current_activity(friend);
     state
         .friends
         .iter()
-        .filter(|other| current(other).zip(game).is_some_and(same))
+        .filter(|other| current_activity(other).zip(game).is_some_and(same))
         .count()
 }
 

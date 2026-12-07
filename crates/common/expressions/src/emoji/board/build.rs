@@ -13,18 +13,27 @@ pub struct EmojiBoard {
 }
 
 impl EmojiBoard {
-    fn section(&mut self, group: Group, starred: &HashSet<&str>, width: f32) {
+    fn section(
+        &mut self,
+        group: Group,
+        starred: &HashSet<&str>,
+        folded: &HashSet<String>,
+        width: f32,
+    ) {
         let Group { heading, cells } = group;
         if cells.is_empty() {
             return;
         }
+        let shut = heading
+            .as_ref()
+            .is_some_and(|(name, _)| folded.contains(name));
         let across = columns(width - 2.0 * EMOJI_INSET, EMOJI_CELL);
         let start = self.grid.height;
         let mut top = start;
         if let Some((name, mark)) = heading {
             self.headings
                 .insert(self.grid.tiles.len(), self.grid.sections.len());
-                        let name_shown = name.clone();
+            let name_shown = name.clone();
             self.grid.sections.push(Section {
                 top: start,
                 end: start,
@@ -37,7 +46,8 @@ impl EmojiBoard {
             );
             top += EMOJI_HEADING;
         }
-        for (index, (face, usable)) in cells.into_iter().enumerate() {
+        let shown = if shut { 0 } else { cells.len() };
+        for (index, (face, usable)) in cells.into_iter().take(shown).enumerate() {
             let (column, line) = (index % across, index / across);
             let favorite = starred.contains(face.key().as_str());
             let x = EMOJI_INSET + column as f32 * EMOJI_CELL;
@@ -60,7 +70,12 @@ impl EmojiBoard {
     }
 }
 
-pub fn emoji_board(lists: &EmojiLists, catalog: &'static [Category], width: f32) -> EmojiBoard {
+pub fn emoji_board(
+    lists: &EmojiLists,
+    catalog: &'static [Category],
+    folded: &HashSet<String>,
+    width: f32,
+) -> EmojiBoard {
     let starred: HashSet<&str> = lists
         .favorites
         .iter()
@@ -68,7 +83,7 @@ pub fn emoji_board(lists: &EmojiLists, catalog: &'static [Category], width: f32)
         .collect();
     let mut board = EmojiBoard::default();
     for group in groups(lists, catalog) {
-        board.section(group, &starred, width);
+        board.section(group, &starred, folded, width);
     }
     board
 }

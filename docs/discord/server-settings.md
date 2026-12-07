@@ -535,3 +535,23 @@ instead. A confirmation Discord refuses (60008) leaves the prompt open to
 try again; Cancel fails the request, "Two-factor authentication was
 cancelled." Requests held back at once each get a prompt, one after
 another.
+
+## Boost checkout
+
+"Booster le serveur" opens the first step of Discord's checkout. It reads the
+account's boost slots (`GET /users/@me/guilds/premium/subscription-slots`),
+its subscription (`GET /users/@me/billing/subscriptions`) and the Server
+Boost plans (`GET /store/published-listings/skus/{sku}/subscription-plans`).
+Nothing is bought from the app: "Continue" opens the server's boosts page in
+the browser.
+
+## Server Template
+
+With Manage Server, the last page before Delete Server. It reads
+`GET /guilds/{id}/templates` and shows the first template. Without one, a title
+of at least two characters (100 at most) and a description (120 at most) make
+one with `POST`. With one, the page shows its `https://discord.new/{code}` link,
+Sync Template when Discord marks it dirty (`PUT .../templates/{code}`), Delete
+Template after a confirmation (`DELETE`), and Preview Template, which opens the
+link in the browser. A changed title or description is saved with `PATCH` from
+the unsaved changes bar.

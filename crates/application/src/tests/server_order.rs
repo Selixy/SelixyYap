@@ -4,7 +4,7 @@ use selixyyap_discord::{marked::MarkedServer, service::Status, settings::Folder}
 
 const GAMES: &str = "discord-folder:7";
 
-fn rail(status: Status) -> Application {
+pub(super) fn rail(status: Status) -> Application {
     let server = |id: &str, name: &str| MarkedServer {
         server: Arc::new(
             selixyyap_discord::ready::server(&serde_json::json!({"id": id, "name": name})).unwrap(),
@@ -32,11 +32,11 @@ fn rail(status: Status) -> Application {
     app
 }
 
-fn id(raw: &str) -> String {
+pub(super) fn id(raw: &str) -> String {
     format!("discord:{raw}")
 }
 
-fn moved(
+pub(super) fn moved(
     app: &mut Application,
     dragged: &str,
     drop: ServerDrop,

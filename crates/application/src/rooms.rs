@@ -52,6 +52,7 @@ pub enum MenuChoice {
     Apps,
     CopyLink,
     CopyId,
+    CopyChannelId,
     Mention,
     ServerNickname,
     Roles,
@@ -93,6 +94,10 @@ pub enum MenuChoice {
     ServerSettings,
     CreateEvent,
     ServerPrivacy,
+    CollapseCategory,
+    CollapseAllCategories,
+    CloseAllFolders,
+    MoveRailTile,
 }
 
 pub const MUTE_TIMES: [Muting; 6] = [
@@ -279,17 +284,24 @@ impl AppState {
         }
         if room.network == Network::Discord
             && !room.direct
-            && !room.voice
             && !room.locked
             && room.parent.is_none()
         {
-            choices.extend(self.notification_choices());
+            if room.voice {
+                choices.push(MenuChoice::ChannelMute);
+            } else {
+                choices.extend(self.notification_choices());
+            }
         }
         if !self.preview && room.parent.is_none() && !room.request {
             choices.push(self.archive_choice(id));
         }
         if !self.preview {
             choices.extend([MenuChoice::CopyLink, MenuChoice::CopyId]);
+        }
+        let one_to_one = room.direct && room.person.is_some();
+        if !self.preview && one_to_one && room.network == Network::Discord {
+            choices.push(MenuChoice::CopyChannelId);
         }
         choices
     }
@@ -330,7 +342,7 @@ impl AppState {
         choices
     }
 
-    fn is_folder(&self, id: &str) -> bool {
+    pub fn is_folder(&self, id: &str) -> bool {
         self.folder_servers(id).next().is_some()
     }
 
@@ -386,6 +398,9 @@ pub fn network_link(id: &str) -> String {
 }
 
 pub fn network_id(id: &str) -> &str {
+    if let Some(item) = id.strip_prefix(selixyyap_model::discord_ids::ITEM_PREFIX) {
+        return item;
+    }
     match id.strip_prefix(discord::PREFIX) {
         Some(discord) => discord.rsplit(':').next().unwrap_or(discord),
         None => id,

@@ -1,27 +1,27 @@
 # `i18n_plugins.rs`
 
-The translations a plugin ships in its own folder, read when the plugins
-start and when one is added or switched on:
+The translations a plugin ships in its own folder, read at start and
+when a plugin is added or switched, for the plugins that are on only:
 `<data>/plugins/<plugin>/lang/<code>/LC_MESSAGES/*.po`. A plugin
 names its texts itself, and a language without one reads English.
 
-## `ROOT`
+## `FOLDERS`
 
-The data folder the plugins are read from, as the last `load` gave it.
+The `lang/` folders of the plugins that are on, as the last `load` gave them.
 
 ## `TEXTS`
 
-Each language code's texts, from every plugin's files. Loaded texts are
+Each language code's texts, from those files. Loaded texts are
 leaked: they are few and they must be `&'static str` like the built-in ones.
 
 ## `load`
 
-Reads every plugin's translation files under `root`, replacing what was read.
+Takes the plugins that are on and reads their translation files under `root`,
+replacing what was read. With none on, no file is looked at.
 
 ## `reload`
 
-Reads the plugins' files again, from the folder the last `load` gave; the
-language changed. Nothing when no plugins were loaded yet.
+Reads those folders again; the language changed.
 
 ## `text`
 

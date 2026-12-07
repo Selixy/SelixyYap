@@ -13,7 +13,7 @@ use selixyyap_nav::{
     rooms_by_id, server_marks, waiting_directs,
 };
 
-use super::{Group, Kind, Preview, Row, Tile};
+use super::{Activity, Group, Kind, Preview, Row, Tile, activity::server_activity};
 
 fn direct_tiles(state: &AppState) -> impl Iterator<Item = Row> {
     waiting_directs(state).map(|room| {
@@ -29,11 +29,17 @@ fn direct_tiles(state: &AppState) -> impl Iterator<Item = Row> {
             },
             unavailable: false,
             group: None,
+            activity: Activity::default(),
         })
     })
 }
 
-fn server_tile(server: &ChatServer, marks: Marks, group: Option<Group>) -> Tile {
+fn server_tile(
+    rooms: &HashMap<&str, &Arc<ChatRoom>>,
+    server: &ChatServer,
+    marks: Marks,
+    group: Option<Group>,
+) -> Tile {
     Tile {
         id: server.id.clone(),
         name: server.name.clone().into(),
@@ -45,6 +51,7 @@ fn server_tile(server: &ChatServer, marks: Marks, group: Option<Group>) -> Tile 
         marks,
         unavailable: server.unavailable,
         group,
+        activity: server_activity(rooms, server),
     }
 }
 
@@ -74,6 +81,7 @@ fn folder_tile(
         marks,
         unavailable: false,
         group: None,
+        activity: Activity::default(),
     }
 }
 
@@ -109,7 +117,7 @@ fn folder_rows(
                 head: false,
                 last: at + 1 == count,
             };
-            Row::Tile(server_tile(server, marks, Some(group)))
+            Row::Tile(server_tile(rooms, server, marks, Some(group)))
         }));
     }
     rows
@@ -125,7 +133,7 @@ pub(crate) fn rail_rows(state: &AppState, open_folders: &BTreeSet<String>) -> Ve
         match group {
             RailGroup::Server(server) => {
                 let marks = server_marks(state, &rooms, server);
-                rows.push(Row::Tile(server_tile(server, marks, None)));
+                rows.push(Row::Tile(server_tile(&rooms, server, marks, None)));
             }
             RailGroup::Folder(folder, inside) => {
                 let open = open_folders.contains(&folder.id);

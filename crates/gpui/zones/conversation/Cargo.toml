@@ -21,8 +21,16 @@ selixyyap-expressions = { path = "../../../common/expressions" }
 selixyyap-gpui-kit = { path = "../../kit" }
 selixyyap-gpui-nav = { path = "../nav" }
 selixyyap-gpui-session = { path = "../session" }
+selixyyap-gpui-words = { path = "../words" }
 selixyyap-markdown = { path = "../../../common/markdown" }
+selixyyap-nav = { path = "../../../common/nav" }
 selixyyap-suggest = { path = "../../../common/suggest" }
+selixyyap-theme = { path = "../../../common/theme" }
 
 [dev-dependencies]
 gpui = { workspace = true, features = ["test-support"] }
+selixyyap-client = { path = "../../../common/client" }
+selixyyap-spell = { path = "../../../common/spell" }
+selixyyap-words = { path = "../../../common/words" }
+serde_json.workspace = true
+tempfile.workspace = true

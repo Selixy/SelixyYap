@@ -18,6 +18,11 @@ impl Modal {
         self
     }
 
+    pub fn flush(mut self, height: f32) -> Self {
+        self.flush = Some(height);
+        self
+    }
+
     pub fn decorate(mut self, decorate: impl FnOnce(Pixels, Pixels) -> Decor + 'static) -> Self {
         self.decorate = Some(Box::new(decorate));
         self

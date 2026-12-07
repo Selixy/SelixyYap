@@ -6,25 +6,35 @@ use selixyyap_core::{
     application::{PermissionInfo, RoleInput},
     i18n::tr,
 };
-use selixyyap_gpui_kit::{ButtonKind, Scroller, Tooltip, metrics};
+use selixyyap_gpui_kit::{Tooltip, brand_text_color, metrics};
 use selixyyap_server_settings::{permission_why, permissions_clearable, shown_permissions};
 
 use super::edit::Edit;
 use crate::{
-    common::{Toggle, Ui, button, heading, line, note, rule, stack},
+    common::{Toggle, Ui, line, note, rule, section_title, stack},
     pages::server::people::roles::{PERMISSION_SEARCH, send_role},
 };
 
 fn clear_button(ui: Ui<'_>, edit: &Edit<'_>) -> AnyElement {
     let held = edit.draft.permissions;
     let clearable = permissions_clearable(edit.rules, &edit.role.id, held);
-    let clear = button(
-        "role-clear-permissions",
-        tr("server_settings.editor.clear_permissions"),
-        ButtonKind::Secondary,
-        (edit.editable && held != 0 && clearable)
-            .then(|| send_role(ui, RoleInput::ClearPermissions)),
-    );
+    let ready = edit.editable && held != 0 && clearable;
+    let clear = div()
+        .id("role-clear-permissions")
+        .flex_none()
+        .text_size(px(metrics::SMALL_TEXT_SIZE))
+        .line_height(px(metrics::SMALL_LINE_HEIGHT))
+        .font_weight(gpui::FontWeight::SEMIBOLD)
+        .text_color(brand_text_color(ui.cx))
+        .child(tr("server_settings.editor.clear_permissions"));
+    let clear = if ready {
+        clear
+            .cursor_pointer()
+            .hover(|style| style.underline())
+            .on_click(send_role(ui, RoleInput::ClearPermissions))
+    } else {
+        clear.opacity(metrics::DISABLED_OPACITY)
+    };
     if clearable {
         return clear.into_any_element();
     }
@@ -59,20 +69,25 @@ fn permission_row(ui: Ui<'_>, edit: &Edit<'_>, info: &PermissionInfo) -> AnyElem
             .text_color(ui.ink(|theme| theme.text))
     });
     stack()
-        .py(px(metrics::SPACE_XS))
+        .gap(px(metrics::SPACE_MD))
+        .pb(px(metrics::SPACE_MD))
         .child(toggle)
         .children(warning)
         .child(rule())
         .into_any_element()
 }
 
-pub(super) fn role_permissions(ui: Ui<'_>, edit: &Edit<'_>) -> AnyElement {
+pub(crate) fn role_permissions(ui: Ui<'_>, edit: &Edit<'_>) -> AnyElement {
     let search = ui.screen.fields.input(PERMISSION_SEARCH, "");
     let mut rows = Vec::new();
+    let mut clear = Some(clear_button(ui, edit));
     for (group, shown) in shown_permissions(edit.page) {
         rows.push(
-            heading(ui, tr(group.heading).to_uppercase())
+            line()
+                .items_start()
                 .pt(px(metrics::SPACE_MD))
+                .child(section_title(ui, tr(group.heading)).flex_1())
+                .children(clear.take())
                 .into_any_element(),
         );
         rows.extend(shown.into_iter().map(|info| permission_row(ui, edit, info)));
@@ -80,24 +95,13 @@ pub(super) fn role_permissions(ui: Ui<'_>, edit: &Edit<'_>) -> AnyElement {
     let list = if rows.is_empty() {
         note(ui, tr("server_settings.editor.no_permissions_found")).into_any_element()
     } else {
-        Scroller::new("role-permissions")
-            .flex_1()
-            .min_h_0()
-            .pr(px(metrics::SPACE_SM))
-            .children(rows)
-            .into_any_element()
+        div().children(rows).into_any_element()
     };
     div()
         .flex()
         .flex_col()
-        .flex_1()
-        .min_h_0()
         .gap(px(metrics::SPACE_MD))
-        .child(
-            line()
-                .child(div().flex_1().children(search))
-                .child(clear_button(ui, edit)),
-        )
+        .child(div().children(search))
         .child(list)
         .into_any_element()
 }

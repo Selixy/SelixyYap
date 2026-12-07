@@ -40,3 +40,4 @@ tracing.workspace = true
 
 [dev-dependencies]
 rustls.workspace = true
+reqwest = { version = "0.13", default-features = false }

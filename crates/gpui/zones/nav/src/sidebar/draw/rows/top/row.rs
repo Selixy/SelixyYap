@@ -5,7 +5,9 @@ use selixyyap_core::{
     application::{Action, DmScreen},
     chat::SettingsSection,
 };
-use selixyyap_gpui_kit::{Badge, Glyph, ListItem, color, metrics, theme};
+use selixyyap_gpui_kit::{
+    Badge, Glyph, ListInks, ListItem, channel_text, color, metrics, strong_text, theme,
+};
 use selixyyap_gpui_session::Session;
 
 use crate::{
@@ -35,15 +37,25 @@ pub(super) fn open_settings(
 pub(crate) fn top_row(item: &TopItem, hands: &Hands, cx: &App) -> AnyElement {
     let (session, view) = (hands.session.clone(), hands.view.clone());
     let kind = item.kind;
-    let height = match kind {
-        TopKind::Friends | TopKind::Nitro | TopKind::Shop | TopKind::Quests => TOP_ROW_HEIGHT,
-        _ => metrics::LIST_ITEM_HEIGHT,
+    let home = matches!(
+        kind,
+        TopKind::Friends | TopKind::Nitro | TopKind::Shop | TopKind::Quests
+    );
+    let (height, gap) = if home {
+        (TOP_ROW_HEIGHT, metrics::SPACE_SM)
+    } else {
+        (metrics::LIST_ITEM_HEIGHT, metrics::SPACE_XS)
     };
     let colors = theme(cx);
-    let ink = if item.selected {
-        colors.text
-    } else {
-        colors.muted
+    let ink = match (item.selected, home) {
+        (true, _) => colors.text,
+        (false, true) => colors.muted,
+        (false, false) => channel_text(cx),
+    };
+    let inks = ListInks {
+        idle: color(ink),
+        hover: color(strong_text(cx)),
+        lit: color(colors.text),
     };
     let glyph = Glyph::new(kind.icon())
         .size(metrics::ICON_MEDIUM)
@@ -52,7 +64,8 @@ pub(crate) fn top_row(item: &TopItem, hands: &Hands, cx: &App) -> AnyElement {
         .leading(glyph)
         .label(item.label.clone())
         .selected(item.selected)
-        .gap(px(metrics::SPACE_SM))
+        .inks(inks)
+        .gap(px(gap))
         .text_size(px(metrics::TEXT_SIZE))
         .min_h(px(height))
         .on_click(move |event, _, cx| match kind {

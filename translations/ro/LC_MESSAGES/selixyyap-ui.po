@@ -3,11 +3,464 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language: ro\n"
 
+msgid "Add Reactions"
+msgstr "Adaugă reacții"
+
+msgid "Administrator"
+msgstr "Administrator"
+
+msgid "Advanced Permissions"
+msgstr "Permisiuni avansate"
+
+msgid "Allow members to change this server's name, switch regions, view all invites, add apps to this server and create and update AutoMod rules."
+msgstr "Le permite membrilor să modifice numele acestui server, să-i schimbe regiunea, să vadă toate invitațiile, să adauge aplicații pe server, precum și să creeze și să actualizeze reguli pentru AutoMod."
+
+msgid "Allow members to create invite-only threads in this channel."
+msgstr "Le permite membrilor să creeze fire accesibile doar pe bază de invitație pe acest canal."
+
+msgid "Allow members to create invite-only threads."
+msgstr "Le permite membrilor să creeze fire accesibile doar pe bază de invitație."
+
+msgid "Allow members to create threads that everyone in a channel can view."
+msgstr "Le permite membrilor să creeze fire pe care le poate vedea toată lumea de pe un canal."
+
+msgid "Allow members to create threads that everyone in this channel can view."
+msgstr "Le permite membrilor să creeze fire pe care le poate vedea toată lumea de pe acest canal."
+
+msgid "Allow members to send messages in text channels and create posts in forum channels."
+msgstr "Le permite membrilor să trimită mesaje pe canalele de text și să creeze postări pe canelele de tip forum."
+
+msgid "Allow members to send messages in threads and in posts on forum channels."
+msgstr "Le permite membrilor să trimită mesaje în fire și în postări pe canalele forum."
+
+msgid "Allow members to send messages in threads under this channel."
+msgstr "Le permite membrilor să trimită mesaje în fire de pe acest canal."
+
+msgid "Allows apps that members have added to their account to post messages in this channel. When disabled, the messages will be private."
+msgstr "Le permite aplicațiilor adăugate de membri în contul lor să posteze mesaje în acest canal. Când opțiunea este dezactivată, mesajele sunt private."
+
+msgid "Allows apps that members have added to their account to post messages. When disabled, the messages will be private."
+msgstr "Le permite aplicațiilor adăugate de membri în contul lor să posteze mesaje. Când opțiunea este dezactivată, mesajele sunt private."
+
+msgid "Allows links that members share to show embedded content in text channels."
+msgstr "Le permite link-urilor partajate de membri să arate conținutul încorporat pe canalele de text."
+
+msgid "Allows links that members share to show embedded content in this channel."
+msgstr "Le permite link-urilor partajate de membri să arate conținutul încorporat pe acest canal."
+
+msgid "Allows members to add custom emoji, stickers, and sounds in this server."
+msgstr "Le permite membrilor să adauge emojiuri personalizate, stickere și sunete pe acest server."
+
+msgid "Allows members to add new emoji reactions to a message in this channel. If this permission is disabled, members can still react using any existing reactions on a message."
+msgstr "Le permite membrilor să adauge noi reacții emoji la mesaje pe acest canal. Dacă această permisiune este dezactivată, membrii pot reacționa în continuare folosind orice reacții existente pentru mesajul respectiv."
+
+msgid "Allows members to add new emoji reactions to a message. If this permission is disabled, members can still react using any existing reactions on a message."
+msgstr "Le permite membrilor să adauge noi reacții emoji la un mesaj. Dacă această permisiune este dezactivată, membrii pot reacționa în continuare folosind orice reacții existente pentru mesajul respectiv."
+
+msgid "Allows members to change the nicknames of other members."
+msgstr "Le permite membrilor să modifice poreclele altor membri."
+
+msgid "Allows members to change their own nickname, a custom name for just this server."
+msgstr "Le permite membrilor să își modifice propria poreclă, un nume personalizat doar pentru acest server."
+
+msgid "Allows members to change this channel’s name, description, and text settings. They can also delete the channel."
+msgstr "Le permite membrilor să schimbe numele, descrierea și setările de text ale acestui canal. De asemenea, aceștia pot șterge canalul."
+
+msgid "Allows members to change this channel’s permissions."
+msgstr "Le permite membrilor să schimbe permisiunile acestui canal."
+
+msgid "Allows members to create and edit voice channel status."
+msgstr "Le permite membrilor să creeze și să editeze statusul canalului de voce."
+
+msgid "Allows members to create new roles and edit or delete roles lower than their highest role. Also allows members to change permissions of individual channels that they have access to."
+msgstr "Le permite membrilor să creeze roluri noi și să editeze sau să șteargă roluri inferioare față de cel mai important rol al lor. De asemenea, le permite membrilor să modifice permisiunile canalelor individuale la care au acces."
+
+msgid "Allows members to create polls in this channel."
+msgstr "Le permite membrilor să creeze sondaje pe acest canal."
+
+msgid "Allows members to create, edit, or delete channels."
+msgstr "Le permite membrilor să creeze, să editeze sau să șteargă canale."
+
+msgid "Allows members to create, edit, or delete webhooks in this channel, which can post messages from other apps or sites."
+msgstr "Le permite membrilor să creeze, să editeze sau să șteargă webhook-uri pe acest canal. Webhook-urile pot posta mesaje din alte aplicații sau site-uri."
+
+msgid "Allows members to create, edit, or delete webhooks, which can post messages from other apps or sites into this server."
+msgstr "Le permite membrilor să creeze, să editeze sau să șteargă webhook-uri, care pot posta mesaje din alte aplicații sau site-uri pe acest server."
+
+msgid "Allows members to deafen other members in voice channels, which means they won’t be able to speak or hear others."
+msgstr "Le permite membrilor să oprească microfonul și să dezactiveze sunetul altor membri pe canalele de voce, ceea ce înseamnă că nu vor putea vorbi cu ceilalți și nu îi vor putea auzi."
+
+msgid "Allows members to delete or remove embeds from messages by other members in this channel."
+msgstr "Permite membrilor să șteargă sau să elimine încorporările din mesajele altor membri de pe acest canal."
+
+msgid "Allows members to delete or remove embeds from messages by other members."
+msgstr "Permite membrilor să șteargă sau să elimine încorporările din mesajele altor membri."
+
+msgid "Allows members to disconnect or move other members between voice channels that the member with this permission has access to."
+msgstr "Le permite membrilor să-i deconecteze sau să-i mute pe ceilalți membri pe alte canale de voce la care membrii cu această permisiune au acces."
+
+msgid "Allows members to edit and cancel events."
+msgstr "Le permite membrilor să editeze și să anuleze evenimente."
+
+msgid "Allows members to edit or remove custom emoji, stickers, and sounds in this server."
+msgstr "Le permite membrilor să editeze sau să elimine emojiuri personalizate, stickere și sunete pe acest server."
+
+msgid "Allows members to invite new people to this server via a direct invite link to this channel."
+msgstr "Le permite membrilor să invite oameni noi pe acest server prin intermediul unui link de invitație pe acest canal."
+
+msgid "Allows members to invite new people to this server."
+msgstr "Le permite membrilor să invite oameni noi pe acest server."
+
+msgid "Allows members to join voice channels and hear others."
+msgstr "Le permite membrilor să se alăture canalelor de voce și să-i audă pe ceilalți."
+
+msgid "Allows members to mute other members in voice channels for everyone."
+msgstr "Le permite membrilor să oprească pentru toată lumea microfonul altor membri pe canalele de voce."
+
+msgid "Allows members to permanently ban and delete the message history of other members from this server."
+msgstr "Le permite membrilor să interzică permanent accesul altor membri și să le șteargă istoricul mesajelor de pe acest server."
+
+msgid "Allows members to pin or unpin any message in this channel."
+msgstr "Le permite membrilor să fixeze sau să anuleze fixarea pentru orice mesaj din acest canal."
+
+msgid "Allows members to pin or unpin any message."
+msgstr "Le permite membrilor să fixeze sau să anuleze fixarea pentru orice mesaj."
+
+msgid "Allows members to read previous messages sent in channels. If this permission is disabled, members only see messages sent when they are online. This does not fully apply to threads and forum posts."
+msgstr "Le permite membrilor să citească mesajele anterioare trimise pe canale. Dacă această permisiune este dezactivată, membrii văd numai mesajele trimise când sunt online. Această opțiune nu se aplică pe deplin firelor și postărilor de pe forum."
+
+msgid "Allows members to read previous messages sent in this channel. If this permission is disabled, members only see messages sent when they are online."
+msgstr "Le permite membrilor să citească mesajele anterioare trimise pe acest canal. Dacă această permisiune este dezactivată, membrii văd numai mesajele trimise când sunt online."
+
+msgid "Allows members to rename, delete, close, and turn on slow mode for threads and posts. They can also view private threads."
+msgstr "Le permite membrilor să redenumească, să șteargă și să închidă firele și postările, precum și să activeze modul lent pentru fire și postări. În plus, acești membri pot vedea firele private."
+
+msgid "Allows members to rename, delete, close, and turn on slow mode for threads in this channel. They can also view private threads."
+msgstr "Le permite membrilor să redenumească, să șteargă și să închidă firele de pe acest canal, precum și să activeze modul lent pentru aceste fire. În plus, acești membri pot vedea firele private."
+
+msgid "Allows members to send messages in this channel without being affected by slowmode."
+msgstr "Le permite membrilor să trimită mesaje în acest canal fără a fi afectați de regimul lent."
+
+msgid "Allows members to send messages in this channel."
+msgstr "Le permite membrilor să trimită mesaje pe acest canal."
+
+msgid "Allows members to send messages without being affected by slowmode."
+msgstr "Le permite membrilor să trimită mesaje fără a fi afectați de regimul lent."
+
+msgid "Allows members to send sounds from server soundboard."
+msgstr "Le permite membrilor să trimită sunete de pe Soundboardul serverului."
+
+msgid "Allows members to send text-to-speech messages by starting a message with /tts. These messages can be heard by anyone focused on the channel."
+msgstr "Le permite membrilor să trimită mesaje de tip text-to-speech cu ajutorul comenzii /tts. Aceste mesaje pot fi auzite de toată lumea care este activă pe canal."
+
+msgid "Allows members to send text-to-speech messages in this channel by starting a message with /tts. These messages can be heard by anyone focused on this channel."
+msgstr "Le permite membrilor să trimită pe acest canal mesaje de tip text-to-speech cu ajutorul comenzii /tts. Aceste mesaje pot fi auzite de toată lumea care este activă pe canal."
+
+msgid "Allows members to send voice messages in this channel. Requires the \"Attach Files\" permission as well."
+msgstr "Le permite membrilor să trimită mesaje vocale pe acest canal. Necesită și permisiunea „Atașare fișiere”."
+
+msgid "Allows members to send voice messages."
+msgstr "Le permite membrilor să trimită mesaje vocale."
+
+msgid "Allows members to share their video, screen share, or stream a game in this server."
+msgstr "Le permite membrilor să partajeze conținut video, să-și partajeze ecranul sau să facă streaming la un joc pe acest server."
+
+msgid "Allows members to speak in voice channels by simply talking. If this permission is disabled, members are required to use Push-to-talk. Good for controlling background noise or noisy members."
+msgstr "Le permite membrilor să discute pe canalele de voce vorbind pur și simplu. Dacă această permisiune este dezactivată, membrii vor trebui să folosească modul Push-to-talk. Bun pentru controlul zgomotului de fundal sau al membrilor zgomotoși."
+
+msgid "Allows members to talk in voice channels. If this permission is disabled, members are default muted until somebody with the “Mute Members” permission un-mutes them."
+msgstr "Le permite membrilor să discute pe canalele de voce. Dacă această permisiune este dezactivată, microfonul membrilor se oprește implicit până când îl pornește cineva cu permisiunea „Oprește microfonul membrilor”."
+
+msgid "Allows members to upload files or media in text channels."
+msgstr "Le permite membrilor să încarce fișiere sau materiale media pe canalele de text."
+
+msgid "Allows members to upload files or media in this channel."
+msgstr "Le permite membrilor să încarce fișiere sau conținut media pe acest canal."
+
+msgid "Allows members to use @everyone (everyone in the server) or @here (only online members in that channel). They can also @mention all roles, even if the role’s “Allow anyone to mention this role” permission is disabled."
+msgstr "Le permite membrilor să folosească @everyone (toată lumea de pe server) sau @here (numai membrii online de pe canalul respectiv). În plus, pot folosi @mention pentru toate rolurile, chiar dacă este dezactivată permisiunea „Permite oricui să menționeze acest rol”."
+
+msgid "Allows members to use @everyone or @here (only online members) in this channel. They can also @mention all roles in this channel, even if the role’s “Allow anyone to mention this role” permission is disabled."
+msgstr "Le permite membrilor să folosească @everyone sau @here (numai membrii online) pe acest canal. În plus, aceștia pot folosi @mention pentru toate rolurile de pe acest canal, chiar dacă este dezactivată permisiunea „Permite oricui să menționeze acest rol”."
+
+msgid "Allows members to use Activities in this channel."
+msgstr "Le permite membrilor să folosească activitățile pe acest canal."
+
+msgid "Allows members to use commands from applications in this channel, including slash commands and context menu commands."
+msgstr "Le permite membrilor să folosească comenzile din aplicații pe acest canal, inclusiv comenzile cu bară oblică și cele din meniul contextual."
+
+msgid "Allows members to use commands from applications, including slash commands and context menu commands."
+msgstr "Le permite membrilor să folosească comenzile din aplicații, inclusiv comenzile cu bară oblică și cele din meniul contextual."
+
+msgid "Allows members to use emoji from other servers in this channel, if they’re a Discord Nitro member."
+msgstr "Le permite membrilor să folosească emoji-uri de pe alte servere pe acest canal, dacă aceștia sunt membri Discord Nitro."
+
+msgid "Allows members to use emoji from other servers, if they’re a Discord Nitro member."
+msgstr "Le permite membrilor să folosească emoji-uri de pe alte servere, dacă aceștia sunt membri Discord Nitro."
+
+msgid "Allows members to use sounds from other servers, if they're a Discord Nitro member."
+msgstr "Le permite membrilor să folosească sunete de pe alte servere, dacă au Discord Nitro."
+
+msgid "Allows members to use stickers from other servers in this channel, if they’re a Discord Nitro member."
+msgstr "Le permite membrilor să folosească stickere de pe alte servere pe acest canal, dacă au Discord Nitro."
+
+msgid "Allows members to use stickers from other servers, if they’re a Discord Nitro member."
+msgstr "Le permite membrilor să folosească stickere de pe alte servere, dacă au Discord Nitro."
+
+msgid "Allows members to view a record of who made which changes in this server."
+msgstr "Le permite membrilor să vizualizeze o evidență a modificărilor făcute pe acest server și a autorilor acestor modificări."
+
+msgid "Allows members to view channels by default (excluding private channels)."
+msgstr "Le permite membrilor să vizualizeze canalele în mod implicit (cu excepția canalelor private)."
+
+msgid "Allows members to view this channel by default."
+msgstr "Le permite membrilor să vizualizeze acest canal în mod implicit."
+
+msgid "Allows members to view this channel by default. Disabling this for @everyone will make this channel private."
+msgstr "Le permite membrilor să vizualizeze acest canal în mod implicit. Dezactivarea acestei opțiuni pentru @everyone va face ca acest canal să devină privat."
+
+msgid "Apps Permissions"
+msgstr "Permisiuni aplicații"
+
+msgid "Ban Members"
+msgstr "Interzice accesul membrilor"
+
+msgid "Bypass Slowmode"
+msgstr "Ignoră regimul lent"
+
+msgid "Change Nickname"
+msgstr "Schimbă porecla"
+
+msgid "Connect"
+msgstr "Conectează-te"
+
+msgid "Create Expressions"
+msgstr "Creare expresii"
+
+msgid "Create Polls"
+msgstr "Creare sondaje"
+
+msgid "Create Private Threads"
+msgstr "Creare fire private"
+
+msgid "Create Public Threads"
+msgstr "Creare fire publice"
+
+msgid "Deafen Members"
+msgstr "Asurzește membri (deafen)"
+
+msgid "Embed Links"
+msgstr "Încorporează link-uri"
+
+msgid "Events Permissions"
+msgstr "Permisiuni evenimente"
+
+msgid "General Channel Permissions"
+msgstr "Permisiuni generale canal"
+
+msgid "General Server Permissions"
+msgstr "Permisiuni generale server"
+
+msgid "Joined Discord (Newest first)"
+msgstr "S-a alăturat Discord (cei mai noi)"
+
+msgid "Joined Discord (Oldest first)"
+msgstr "S-a alăturat Discord (cei mai vechi)"
+
+msgid "Kick will remove other members from this server. Kicked members will be able to rejoin if they have another invite. If the server enables Member Requirements, this permission enables the ability to approve or reject members who request to join."
+msgstr "Excluderea elimină alți membri de pe acest server. Membrii eliminați se vor putea realătura dacă primesc o nouă invitație. Dacă serverul activează cerințele pentru membri, această permisiune activează funcția de aprobare sau respingere alătură-te canalului membrilor care solicită alăturarea la server."
+
+msgid "Kick, Approve, and Reject Members"
+msgstr "Exclude, aprobă și respinge membri"
+
+msgid "Manage Channel"
+msgstr "Gestionează canalul"
+
+msgid "Manage Channels"
+msgstr "Gestionează canalele"
+
+msgid "Manage Events"
+msgstr "Gestionare evenimente"
+
+msgid "Manage Expressions"
+msgstr "Gestionează expresiile"
+
+msgid "Manage Nicknames"
+msgstr "Gestionează poreclele"
+
+msgid "Manage Permissions"
+msgstr "Gestionează permisiunile"
+
+msgid "Manage Server"
+msgstr "Gestionează server-ul"
+
+msgid "Manage Threads"
+msgstr "Gestionare fire"
+
+msgid "Manage Threads and Posts"
+msgstr "Gestionare fire și postări"
+
+msgid "Manage Webhooks"
+msgstr "Gestionează Webhook-urile"
+
+msgid "Member Since (Newest first)"
+msgstr "Membru începând cu (cei mai noi)"
+
+msgid "Member Since (Oldest first)"
+msgstr "Membru începând cu (cei mai vechi)"
+
+msgid "Membership Permissions"
+msgstr "Permisiuni membri"
+
+msgid "Move Members"
+msgstr "Mută membri"
+
+msgid "Mute Members"
+msgstr "Oprește microfonul membrilor"
+
+msgid "Pin Messages"
+msgstr "Fixează mesajele"
+
+msgid "Read Message History"
+msgstr "Citește istoricul mesajelor"
+
+msgid "Send Messages"
+msgstr "Trimite mesaje"
+
+msgid "Send Messages and Create Posts"
+msgstr "Trimitere mesaje și creare postări"
+
+msgid "Send Messages in Threads"
+msgstr "Trimitere mesaje în fire"
+
+msgid "Send Messages in Threads and Posts"
+msgstr "Trimitere mesaje în fire și postări"
+
+msgid "Send Text-to-Speech Messages"
+msgstr "Trimite mesaje de tip Text-to-Speech"
+
+msgid "Send Voice Messages"
+msgstr "Trimitere mesaje vocale"
+
+msgid "Set Voice Channel Status"
+msgstr "Setează statusul canalului de voce"
+
+msgid "Speak"
+msgstr "Vorbește"
+
+msgid "Text Channel Permissions"
+msgstr "Permisiuni canal de text"
+
+msgid "Timeout Members"
+msgstr "Punere membri pe pauză"
+
+msgid "Use Activities"
+msgstr "Folosește activitățile"
+
+msgid "Use External Apps"
+msgstr "Folosirea aplicațiilor externe"
+
+msgid "Use External Emoji"
+msgstr "Folosește emoji-uri externe"
+
+msgid "Use External Sounds"
+msgstr "Folosește sunetele externe"
+
+msgid "Use Soundboard"
+msgstr "Folosire Soundboard"
+
+msgid "Use Voice Activity"
+msgstr "Folosește activitatea vocală"
+
+msgid "View Audit Log"
+msgstr "Vizualizează Audit Log"
+
+msgid "View Channel"
+msgstr "Vezi canalul"
+
+msgid "View Channels"
+msgstr "Vizualizează canalele"
+
+msgid "Voice Channel Permissions"
+msgstr "Permisiuni canal de voce"
+
+msgid "When you put a user in timeout they will not be able to send messages in chat, reply within threads, react to messages, or speak in voice or Stage channels."
+msgstr "Când pui un utilizator pe pauză, acesta nu va mai putea trimite mesaje pe chat, răspunde în cadrul firelor, reacționa la mesaje sau vorbi pe canalele de voce sau podium."
+
+msgid "account.active_account"
+msgstr "Cont activ"
+
+msgid "account.add_an_account"
+msgstr "Adaugă un cont"
+
+msgid "account.log_out"
+msgstr "Deconectează-te"
+
+msgid "account.manage_accounts"
+msgstr "Gestionarea conturilor"
+
 msgid "account.settings"
 msgstr "Setări"
 
+msgid "account.switch_accounts"
+msgstr "Schimbă conturile"
+
+msgid "active_now.in_a_voice_channel"
+msgstr "Într-un canal de voce"
+
+msgid "active_now.it_s_quiet_for_now"
+msgstr "Deocamdată e liniște..."
+
+msgid "app.screens.manage_privacy"
+msgstr "Gestionează confidențialitatea"
+
+msgid "app.screens.view_all_activity"
+msgstr "Vezi toată activitatea"
+
 msgid "bot_modal.choose_files"
 msgstr "Alege fișierele"
+
+msgid "bot_modal.make_a_selection"
+msgstr "Fă o selecție"
+
+msgid "browse_channels.search_channels"
+msgstr "Caută canale"
+
+msgid "browse_channels.you_must_unfollow_this_category_to_add_o"
+msgstr "Trebuie să anulezi urmărirea acestei categorii pentru a adăuga sau a elimina canale specifice."
+
+msgid "call.details.end_to_end_encrypted"
+msgstr "Criptat end-to-end"
+
+msgid "call.details.voice_privacy_code"
+msgstr "Cod de confidențialitate apel vocal"
+
+msgid "call.device.input"
+msgstr "Dispozitiv de intrare"
+
+msgid "call.device.output"
+msgstr "Dispozitiv de ieșire"
+
+msgid "call.device.voice_settings"
+msgstr "Setări voce"
+
+msgid "call.dm.join_the_call"
+msgstr "Alătură-te apelului"
+
+msgid "call.dock.joining_voice"
+msgstr "Conectare RTC"
+
+msgid "call.dock.reconnecting_voice"
+msgstr "Conectare RTC"
+
+msgid "call.dock.voice_connected"
+msgstr "Voce conectată"
+
+msgid "call.dock.voice_disconnected"
+msgstr "Conexiune vocală deconectată"
+
+msgid "call.layout.listening"
+msgstr "Ascultă"
 
 msgid "call.layout.live"
 msgstr "LIVE"
@@ -15,23 +468,152 @@ msgstr "LIVE"
 msgid "call.layout.muted"
 msgstr "Cu sunetul dezactivat"
 
+msgid "call.person.user_volume"
+msgstr "Volum utilizator"
+
+msgid "call.share.source"
+msgstr "Sursă"
+
 msgid "call.share.switch"
 msgstr "comutator"
+
+msgid "call.soundboard.soundboard_disabled_when_deafened"
+msgstr "Soundboard este dezactivat când este asurzit"
+
+msgid "call.soundboard.soundboard_disabled_when_server_muted"
+msgstr "Soundboardul este dezactivat când serverul este amuțit"
+
+msgid "channel_settings.add"
+msgstr "Adaugă:"
+
+msgid "channel_settings.age_restricted_channel"
+msgstr "Canal cu restricționare în funcție de vârstă"
+
+msgid "channel_settings.by_making_a_category_private_only_select"
+msgstr "Dacă marchezi o categorie ca fiind privată, doar membrii și rolurile selectate o vor putea vedea. Canalele asociate din această categorie vor fi modificate automat pentru a respecta această setare."
+
+msgid "channel_settings.by_making_a_channel_private_only_select"
+msgstr "Dacă marchezi un canal ca fiind privat, doar membrii și rolurile selectate îl vor putea vedea."
+
+msgid "channel_settings.by_making_a_channel_private_only_select_2"
+msgstr "Dacă marchezi un canal ca fiind privat, doar membrii și rolurile selectate îl vor putea vedea și se vor putea conecta la el."
+
+msgid "channel_settings.category_settings"
+msgstr "Setări categorie"
+
+msgid "channel_settings.channel_permissions"
+msgstr "Permisiuni canal"
+
+msgid "channel_settings.delete_category"
+msgstr "Șterge Categoria"
+
+msgid "channel_settings.delete_permission_settings"
+msgstr "Șterge setările pentru permisiuni"
+
+msgid "channel_settings.let_everyone_know_how_to_use_this_channe"
+msgstr "Spune-le tuturor cum să folosească acest canal!"
+
+msgid "channel_settings.okay"
+msgstr "În regulă"
+
+msgid "channel_settings.pretty_sure_you_don_t_want_to_do_this"
+msgstr "Sunt destul de sigur că nu vrei să faci asta"
+
+msgid "channel_settings.private_category"
+msgstr "Categorie privată"
+
+msgid "channel_settings.private_channel"
+msgstr "Canal privat"
+
+msgid "channel_settings.role_member"
+msgstr "Rol/Membru"
+
+msgid "channel_settings.slowmode_1h"
+msgstr "1 oră"
+
+msgid "channel_settings.slowmode_2h"
+msgstr "2 ore"
+
+msgid "channel_settings.slowmode_6h"
+msgstr "6 ore"
+
+msgid "channel_settings.sync_now"
+msgstr "Sincronizează acum"
+
+msgid "channel_settings.use_permissions_to_customize_who_can_do"
+msgstr "Folosește permisiunile pentru a personaliza accesul fiecărui utilizator din această categorie."
+
+msgid "channel_settings.use_permissions_to_customize_who_can_do_2"
+msgstr "Folosește permisiunile pentru a personaliza accesul fiecărui utilizator de pe acest canal."
+
+msgid "common.1_hour"
+msgstr "1 oră"
+
+msgid "common.4_hours"
+msgstr "4 ore"
+
+msgid "common.add_reaction"
+msgstr "Adaugă o reacție"
 
 msgid "common.advanced"
 msgstr "Avansate"
 
+msgid "common.appearance"
+msgstr "Aspect"
+
 msgid "common.block"
 msgstr "Blochează"
+
+msgid "common.boost_perks"
+msgstr "Avantaje din boosturi"
 
 msgid "common.cancel"
 msgstr "Anulează"
 
+msgid "common.category_name"
+msgstr "Nume categorie"
+
+msgid "common.change_banner"
+msgstr "Schimbă banner-ul"
+
+msgid "common.change_custom_status"
+msgstr "Schimbă statusul personalizat"
+
+msgid "common.change_server_icon"
+msgstr "Schimbă pictograma serverului"
+
+msgid "common.channel"
+msgstr "Canal"
+
+msgid "common.channel_name"
+msgstr "Numele canalului"
+
+msgid "common.click_to_add_a_note"
+msgstr "Dă click pentru a adăuga o notiță"
+
 msgid "common.close"
 msgstr "Închide"
 
+msgid "common.connecting"
+msgstr "Se conectează…"
+
+msgid "common.copied"
+msgstr "Copiat"
+
 msgid "common.copy"
 msgstr "Copiază"
+
+msgid "common.copy_link"
+msgstr "Copiază link-ul"
+
+msgid "common.copy_user_id"
+msgstr "Copiază ID-ul utilizatorului"
+
+msgid "common.create_thread"
+msgstr "Creează fir"
+
+msgid "common.custom_theme"
+msgstr "Temă personalizată"
 
 msgid "common.dark"
 msgstr "Întunecat"
@@ -39,8 +621,17 @@ msgstr "Întunecat"
 msgid "common.default"
 msgstr "Prestabilit"
 
+msgid "common.default_permissions"
+msgstr "Permisiuni implicite"
+
 msgid "common.delete"
 msgstr "Șterge"
+
+msgid "common.delete_message"
+msgstr "Șterge mesajul"
+
+msgid "common.delete_server"
+msgstr "Șterge server-ul"
 
 msgid "common.edit"
 msgstr "Editează"
@@ -48,17 +639,41 @@ msgstr "Editează"
 msgid "common.emoji"
 msgstr "Emoji"
 
+msgid "common.end_poll_now"
+msgstr "Încheie sondajul acum"
+
+msgid "common.engagement"
+msgstr "Implicare"
+
 msgid "common.exit_full_screen"
 msgstr "ieșiți din ecranul complet"
 
+msgid "common.forward"
+msgstr "Redirecționează"
+
+msgid "common.full_screen"
+msgstr "Ecran complet"
+
+msgid "common.keep_current_permissions"
+msgstr "Păstrează permisiunile actuale"
+
+msgid "common.leave_voice"
+msgstr "Ieși din canalul de voce"
+
 msgid "common.light"
-msgstr "Luminos"
+msgstr "Luminoasă"
 
 msgid "common.link"
 msgstr "link"
 
+msgid "common.mark_unread"
+msgstr "Marchează necitit"
+
 msgid "common.medium"
 msgstr "Mediu"
+
+msgid "common.member_since"
+msgstr "Membru începând cu"
 
 msgid "common.mute"
 msgstr "dezactivați sunetul"
@@ -81,23 +696,80 @@ msgstr "Înainte"
 msgid "common.none"
 msgstr "Niciuna"
 
+msgid "common.note_only_visible_to_you"
+msgstr "Notă (vizibilă doar pentru tine)"
+
 msgid "common.off"
 msgstr "Dezactivat"
+
+msgid "common.only_mentions"
+msgstr "Doar @mentions"
 
 msgid "common.open"
 msgstr "deschide"
 
+msgid "common.password"
+msgstr "Parolă"
+
 msgid "common.preview"
 msgstr "PREVIZUALIZEAZĂ"
+
+msgid "common.reconnect"
+msgstr "Reconectează-te"
+
+msgid "common.reply"
+msgstr "Răspunde"
+
+msgid "common.roles_2"
+msgstr "Roluri"
+
+msgid "common.safety_setup"
+msgstr "Configurare siguranță"
 
 msgid "common.search"
 msgstr "căutați"
 
+msgid "common.searching"
+msgstr "Se caută..."
+
 msgid "common.send"
 msgstr "Trimite"
 
+msgid "common.sending"
+msgstr "Se trimite..."
+
+msgid "common.server_profile"
+msgstr "Profil server"
+
+msgid "common.server_settings"
+msgstr "Setări server"
+
+msgid "common.set_a_custom_status"
+msgstr "Setează un status personalizat"
+
 msgid "common.show_more"
 msgstr "Afișează mai multe"
+
+msgid "common.soundboard"
+msgstr "Soundboard"
+
+msgid "common.sounds"
+msgstr "Sunete"
+
+msgid "common.stop_watching"
+msgstr "Nu mai urmări"
+
+msgid "common.sync_permissions"
+msgstr "Sincronizează permisiunile"
+
+msgid "common.sync_permissions_2"
+msgstr "Dorești să sincronizezi permisiunile?"
+
+msgid "common.threads"
+msgstr "Fire"
+
+msgid "common.transfer_ownership"
+msgstr "Transferă rolul de proprietar"
 
 msgid "common.turn_off_camera"
 msgstr "Dezactivează camera foto"
@@ -111,20 +783,230 @@ msgstr "Necunoscut"
 msgid "common.unmute"
 msgstr "activați sunetul"
 
+msgid "common.upload_emoji"
+msgstr "Încarcă emoji"
+
+msgid "common.upload_sticker"
+msgstr "Încarcă sticker"
+
+msgid "common.watch_stream"
+msgstr "Urmărește streamul"
+
+msgid "common.wishlist"
+msgstr "Listă de dorințe"
+
+msgid "common.you_cannot_modify_this_permission_becaus"
+msgstr "Nu poți modifica această permisiune deoarece niciunul dintre rolurile tale nu o are."
+
+msgid "composer.cancel_reply"
+msgstr "Anulează răspunsul"
+
+msgid "composer.create_poll"
+msgstr "Creează sondaj"
+
 msgid "composer.cut"
 msgstr "Taie"
 
+msgid "composer.more_message_options"
+msgstr "Mai multe opțiuni pentru mesaj"
+
 msgid "composer.more_options"
-msgstr "mai multe opțiuni"
+msgstr "Mai multe opțiuni"
+
+msgid "composer.open_gif_picker"
+msgstr "Deschide selectorul de GIF"
+
+msgid "composer.open_sticker_picker"
+msgstr "Deschide selectorul de stickere"
 
 msgid "composer.paste"
-msgstr "Inserează"
+msgstr "Lipește"
+
+msgid "composer.paste_plain"
+msgstr "Lipește ca text simplu"
 
 msgid "composer.select_all"
 msgstr "Selectează tot"
 
+msgid "composer.send_message_button"
+msgstr "Butonul Trimite mesaj"
+
+msgid "composer.slash_commands"
+msgstr "Comenzi cu bară oblică"
+
+msgid "composer.spell_languages"
+msgstr "Limbi"
+
+msgid "composer.spellcheck"
+msgstr "Corector ortografic"
+
+msgid "composer.upload_a_file"
+msgstr "Încarcă un fișier"
+
+msgid "composer.use_apps"
+msgstr "Folosește aplicații"
+
+msgid "composer.you_do_not_have_permission_to_send_messa"
+msgstr "Nu ai permisiunea de a trimite mesaje pe acest canal."
+
+msgid "connecting.connection_problems_let_us_know"
+msgstr "Probleme de conexiune? Anunță-ne!"
+
+msgid "connecting.did_you_know"
+msgstr "Știai că?"
+
+msgid "connecting.tip.a_red_mic_icon_means_that"
+msgstr "Pictograma cu un microfon roșu arată că un administrator al serverului a oprit microfonul persoanei respective."
+
+msgid "connecting.tip.adjust_color_saturation_in_accessibility_settings"
+msgstr "Poți ajusta saturația culorilor în setările de Accesibilitate."
+
+msgid "connecting.tip.change_each_participants_volume_by_right"
+msgstr "Poți schimba volumul fiecărui participant dând clic dreapta pe el în timpul apelurilor."
+
+msgid "connecting.tip.change_text_to_speech_speed_in"
+msgstr "Modifică viteza redării Text-to-Speech din setările de Accesibilitate."
+
+msgid "connecting.tip.characters_like_and_will_narrow_quick"
+msgstr "Caracterele @, #, ! și * te ajută să obții rezultate mai exacte când folosești Quick Switcher."
+
+msgid "connecting.tip.click_a_server_name_in_the"
+msgstr "Poți da clic pe numele unui server din selectorul de emojiuri pentru a ascunde emojiurile server-ului respectiv."
+
+msgid "connecting.tip.click_the_compass_in_your_server"
+msgstr "Poți da clic pe busola din lista de servere pentru a găsi noi servere."
+
+msgid "connecting.tip.click_your_avatar_in_the_lower"
+msgstr "Poți da clic pe avatar în colțul din stânga jos pentru a-ți seta un status personalizat."
+
+msgid "connecting.tip.customize_discords_appearance_in_the_user"
+msgstr "Poți personaliza aspectul Discord din meniul de setări utilizator."
+
+msgid "connecting.tip.discord_started_as_a_game_company"
+msgstr "La început, Discord a fost o companie de jocuri video ce dezvolta un joc pentru telefoane mobile numit Fates Forever."
+
+msgid "connecting.tip.discord_was_almost_called_bonfire_before"
+msgstr "Discord era cât pe ce să se numească Bonfire înainte să-i alegem numele actual. Ideea era să transmită sentimentul de confort."
+
+msgid "connecting.tip.discord_was_almost_called_wyvern_before"
+msgstr "Discord era cât pe ce să se numească Wyvern înainte să-i alegem numele actual. Nu suntem prea mândri de treaba asta."
+
+msgid "connecting.tip.discords_official_birthday_is_may_13"
+msgstr "Ziua de naștere oficială a Discord este 13 mai 2015."
+
+msgid "connecting.tip.drag_and_drop_servers_on_top"
+msgstr "Poți glisa și fixa serverele unele peste altele pentru a crea foldere cu servere."
+
+msgid "connecting.tip.group_dms_can_have_up_to"
+msgstr "DM-urile de grup pot avea până la zece membri."
+
+msgid "connecting.tip.hide_muted_channels_in_a_server"
+msgstr "Poți ascunde canalele amuțite de pe un server dând clic dreapta pe numele serverului."
+
+msgid "connecting.tip.highlight_text_in_your_chat_bar"
+msgstr "Poți evidenția textul din bara de chat pentru a scrie cu caractere aldine, cursive și multe altele."
+
+msgid "connecting.tip.hover_a_gif_and_click_the"
+msgstr "Poți ține mouse-ul peste un GIF și dă clic pe steluță pentru a-l salva la Favorite."
+
+msgid "connecting.tip.in_discords_early_days_light_theme"
+msgstr "La început de tot, singura temă din Discord era cea luminoasă. Tema întunecată a fost lansată de-abia în august 2015."
+
+msgid "connecting.tip.in_the_ancient_days_discord_started"
+msgstr "În timpurile străvechi, Discord era o aplicație disponibilă doar în browser."
+
+msgid "connecting.tip.link_your_favorite_social_media_accounts"
+msgstr "Îți poți asocia conturile de pe rețele preferate de socializare din setările de conexiune."
+
+msgid "connecting.tip.make_images_accessible_to_everyone_add"
+msgstr "Fă-ți imaginile accesibile tuturor. Adaugă-le o descriere la încărcare."
+
+msgid "connecting.tip.make_roles_with_unique_colors_easier"
+msgstr "Dacă rolurile au culori unice, fă-le mai ușor de citit din setările de Accesibilitate."
+
+msgid "connecting.tip.no_keyboard_enable_the_send_message"
+msgstr "N-ai tastatură? Pentru a sta de vorbă, activează butonul „Trimite un mesaj” din setările de aspect."
+
+msgid "connecting.tip.our_mascot_wumpus_was_originally_created"
+msgstr "Mascota noastră, Wumpus, a fost creată inițial să fie un personaj fără prieteni :("
+
+msgid "connecting.tip.our_old_partner_mascot_was_an"
+msgstr "Vechea noastră mascotă de Parteneriat era un elf pe nume Springle. S-a pensionat de curând."
+
+msgid "connecting.tip.pick_light_or_dark_theme_in"
+msgstr "Alege tema luminoasă sau întunecată din setările de Aspect."
+
+msgid "connecting.tip.right_click_to_pin_messages_in"
+msgstr "Poți da clic dreapta pe mesaje într-un canal sau DM pentru a le fixa și salva pentru mai târziu."
+
+msgid "connecting.tip.scale_chat_font_size_in_accessibility"
+msgstr "Modifică dimensiunea fontului din chat din Setările de accesibilitate."
+
+msgid "connecting.tip.share_what_youre_playing_by_using"
+msgstr "Poți arăta jocul pe care îl joci cu ajutorul setărilor Activitate joc."
+
+msgid "connecting.tip.the_character_on_our_404_page"
+msgstr "Personajul de pe pagina noastră 404 este un hamster-robot pe nume Nelly."
+
+msgid "connecting.tip.the_top_most_role_for_a"
+msgstr "Rolul cel mai de sus al unui utilizator îi stabilește culoarea."
+
+msgid "connecting.tip.there_are_a_bunch_of_hidden"
+msgstr "Am ascuns în aplicație o grămadă de surprize care apar atunci când dai clic pe anumite chestii..."
+
+msgid "connecting.tip.theres_a_very_small_and_we"
+msgstr "Există o șansă mică (de fapt, minusculă) să obții un ton de apel secret atunci când suni pe cineva. Baftă!"
+
+msgid "connecting.tip.turn_off_animations_with_reduced_motion"
+msgstr "Dezactivează animațiile folosind Mișcare redusă din setările de Accesibilitate."
+
+msgid "connecting.tip.type_a_plus_sign_before_an"
+msgstr "Poți tasta semnul plus înaintea numelui unui emoji pentru a-l transforma într-o reacție."
+
+msgid "connecting.tip.type_gif_anything_to_find_a"
+msgstr "Poți tasta /gif + orice pentru a găsi GIF-uri cu tema respectivă!"
+
+msgid "connecting.tip.we_came_up_with_the_idea"
+msgstr "Discord Nitro este o idee care ne-a venit în timp ce mâncam cartofi la micul dejun."
+
+msgid "connecting.tip.you_can_create_channel_categories_to"
+msgstr "Poți crea categorii de canale pentru a-ți grupa și organiza canalele."
+
+msgid "connecting.tip.you_can_drag_and_drop_files"
+msgstr "Poți glisa și fixa fișiere pe Discord pentru a le încărca."
+
+msgid "connecting.tip.you_can_join_up_to_100"
+msgstr "Te poți alătura la maximum 100 de servere, iar cu Nitro la maximum 200!"
+
+msgid "connecting.tip.you_can_temporarily_mute_a_server"
+msgstr "Poți amuți temporar un server sau un canal dând clic dreapta pe el."
+
+msgid "connecting.tip.you_can_type_nick_to_quickly"
+msgstr "Poți tasta /nick pentru a-ți schimba rapid porecla pe server."
+
+msgid "connecting.tip.you_can_type_tableflip_and_unflip"
+msgstr "Poți tasta /tableflip și /unflip pentru a-ți face mesajele mai interesante."
+
+msgid "connecting.tip.you_can_type_to_view_bot"
+msgstr "Poți tasta / pentru a vedea comenzile pentru boți și alte comenzi încorporate"
+
+msgid "connecting.tip.you_can_use_streamer_mode_to"
+msgstr "Poți folosi Modul streamer pentru a-ți ascunde detaliile personale când faci streaming."
+
+msgid "connecting.tweet_us"
+msgstr "Trimite-ne un tweet"
+
+msgid "contacts.add.description"
+msgstr "Poți adăuga prieteni folosindu-le numele de utilizator Discord."
+
+msgid "contacts.header.new_group_dm"
+msgstr "Grup de mesaje directe nou"
+
 msgid "contacts.requests.new"
 msgstr "NOU"
+
+msgid "dialogs.are_you_sure_you_want_to_delete_this_mes"
+msgstr "Ești sigur că vrei să ștergi acest mesaj?"
 
 msgid "dialogs.go_back"
 msgstr "Înapoi"
@@ -132,26 +1014,446 @@ msgstr "Înapoi"
 msgid "edit.cancel"
 msgstr "Anulează"
 
+msgid "emoji.flags"
+msgstr "Steaguri"
+
 msgid "emoji.food_drink"
 msgstr "Mâncare și băutură"
+
+msgid "emoji.objects"
+msgstr "Obiecte"
+
+msgid "emoji.symbols"
+msgstr "Simboluri"
+
+msgid "forum.add_tags"
+msgstr "Adaugă taguri"
+
+msgid "forum.date_posted"
+msgstr "Data postării"
+
+msgid "forum.enter_a_message"
+msgstr "Introdu un mesaj..."
+
+msgid "forum.new_post"
+msgstr "Postare nouă"
+
+msgid "forum.original_message_was_deleted"
+msgstr "Mesajul original a fost șters"
+
+msgid "forum.post_guidelines"
+msgstr "Regulament pentru postări"
+
+msgid "forum.sort_and_view"
+msgstr "Sortează și afișează"
+
+msgid "forum.sort_by"
+msgstr "Sortează după"
+
+msgid "forum.title"
+msgstr "Titlu"
+
+msgid "forward.add_an_optional_message"
+msgstr "Adaugă un mesaj opțional..."
+
+msgid "forward.forward_to"
+msgstr "Redirecționează către"
+
+msgid "forward.select_where_you_want_to_share_this_mess"
+msgstr "Selectează unde vrei să partajezi acest mesaj."
+
+msgid "forward.we_searched_far_and_wide_unfortunately_n"
+msgstr "Am căutat peste tot. Din păcate, nu a fost găsit niciun rezultat."
 
 msgid "found.jump"
 msgstr "accesează"
 
+msgid "gradient.aurora"
+msgstr "Auroră"
+
+msgid "gradient.blurple_twilight"
+msgstr "Albastrolet crepuscular"
+
+msgid "gradient.chroma_glow"
+msgstr "Strălucire cromatică"
+
+msgid "gradient.citrus_sherbert"
+msgstr "Șerbet de citrice"
+
+msgid "gradient.cotton_candy"
+msgstr "Vată pe băț"
+
+msgid "gradient.crimson_moon"
+msgstr "Lună stacojie"
+
+msgid "gradient.desert_khaki"
+msgstr "Deșert kaki"
+
+msgid "gradient.forest"
+msgstr "Pădure"
+
+msgid "gradient.hanami"
+msgstr "Hanami"
+
+msgid "gradient.lofi_vibes"
+msgstr "Atmosferă LoFi"
+
+msgid "gradient.mars"
+msgstr "Marte"
+
+msgid "gradient.memory_lane"
+msgstr "Aleea Amintirilor"
+
+msgid "gradient.midnight_blurple"
+msgstr "Albastroletul de la miezul nopții"
+
+msgid "gradient.mint_apple"
+msgstr "Măr verde"
+
+msgid "gradient.neon_nights"
+msgstr "Nopți de neon"
+
+msgid "gradient.retro_raincloud"
+msgstr "Nor de ploaie retro"
+
+msgid "gradient.retro_storm"
+msgstr "Furtună retro"
+
 msgid "gradient.sepia"
 msgstr "Sepia"
+
+msgid "gradient.strawberry_lemonade"
+msgstr "Limonadă cu căpșuni"
+
+msgid "gradient.under_the_sea"
+msgstr "În adâncul mării"
+
+msgid "gradient.vice_city_theme"
+msgstr "Tema Vice City"
+
+msgid "header.join_voice_call"
+msgstr "Alătură-te apelului"
+
+msgid "header.start_video_call"
+msgstr "Începe un apel video"
+
+msgid "header.start_voice_call"
+msgstr "Începe un apel vocal"
+
+msgid "header_popovers.add_to_group"
+msgstr "Adaugă în grup"
+
+msgid "header_popovers.no_recent_messages"
+msgstr "Nu există mesaje recente"
+
+msgid "header_popovers.pinned_messages"
+msgstr "Mesaje fixate"
+
+msgid "header_popovers.protip"
+msgstr "Sfat:"
+
+msgid "header_popovers.search_for_thread_name"
+msgstr "Caută după numele firului"
+
+msgid "header_popovers.stay_focused_on_a_conversation_with_a_th"
+msgstr "Concentrează-te pe o singură conversație cu ajutorul firelor, care sunt canale de text temporare."
+
+msgid "header_popovers.there_are_no_threads"
+msgstr "Nu există fire."
+
+msgid "header_popovers.this_channel_doesn_t_have_any_pinned_mes"
+msgstr "Acest canal nu are niciun\nmesaj fixat... încă."
+
+msgid "header_popovers.this_conversation_doesn_t_have_any_pinne"
+msgstr "Acest mesaj direct nu are\nniciun mesaj fixat.. încă."
+
+msgid "header_popovers.users_with_pin_messages_can_pin_from_menu"
+msgstr "Utilizatorii cu permisiunea „Fixează mesajele” pot fixa un mesaj din cadrul meniului său contextual."
+
+msgid "image_viewer.save_video"
+msgstr "Salvează videoclipul"
+
+msgid "keybinds.any_key"
+msgstr "Orice tastă"
+
+msgid "keybinds.escape"
+msgstr "Esc"
+
+msgid "keybinds.hold_to_temporarily_disable_your_microph"
+msgstr "Ține apăsat pentru a dezactiva temporar microfonul atunci când ești în modul Activitate vocală."
+
+msgid "keybinds.hold_to_temporarily_enable_your_micropho"
+msgstr "Ține apăsat pentru a activa temporar microfonul atunci când ești în modul Push to Talk."
+
+msgid "keybinds.push_to_mute"
+msgstr "Apasă pentru a opri microfonul"
+
+msgid "keybinds.push_to_talk_normal"
+msgstr "Push to Talk (Normal)"
+
+msgid "keybinds.this_action_doesn_t_do_anything_please_c"
+msgstr "Această acțiune nu face nimic! Te rugăm să alegi una din listă."
+
+msgid "keybinds.toggle_deafen"
+msgstr "Comută Asurzește"
+
+msgid "keybinds.toggle_mute"
+msgstr "Comută microfonul"
+
+msgid "keybinds.toggle_to_switch_between_push_to_talk_an"
+msgstr "Comută pentru a schimba între modurile Push To Talk și Activitate vocală."
+
+msgid "keybinds.toggle_vad"
+msgstr "Comută VAD"
+
+msgid "keybinds.toggle_your_microphone_s_transmission_on"
+msgstr "Activează și dezactivează transmisiunea microfonului tău."
+
+msgid "keybinds.toggle_your_speaker_s_playback_on_and_of"
+msgstr "Oprește și pornește sunetul boxei. Îți dezactivează și microfonul în timp ce ești asurzit."
+
+msgid "keybinds.unassigned"
+msgstr "Neatribuit(ă)"
+
+msgid "looks.app"
+msgstr "BOT"
+
+msgid "members.hide_activity_cards"
+msgstr "Ascunde cărțile de activitate"
+
+msgid "menus.copy_message_id"
+msgstr "Copiază ID-ul mesajului"
+
+msgid "menus.copy_message_link"
+msgstr "Copiază link-ul mesajului"
+
+msgid "menus.create_thread"
+msgstr "Creează fir"
+
+msgid "menus.delete_message"
+msgstr "Șterge mesajul"
+
+msgid "menus.edit_message"
+msgstr "Modifică mesajul"
+
+msgid "menus.forward"
+msgstr "Redirecționează"
+
+msgid "menus.pin_message"
+msgstr "Fixează mesajul"
+
+msgid "menus.report_message"
+msgstr "Raportează mesajul"
+
+msgid "menus.view_reactions"
+msgstr "Vezi reacțiile"
+
+msgid "menus.view_thread"
+msgstr "Vezi firul"
 
 msgid "message.attachments.download"
 msgstr "Descarcă"
 
+msgid "message.cancel_upload"
+msgstr "Anulează încărcarea"
+
+msgid "message.forwarded"
+msgstr "Redirecționat"
+
+msgid "message.op"
+msgstr "AO"
+
 msgid "message.show_less"
 msgstr "Afișează mai puține"
 
+msgid "message.the_application_did_not_respond"
+msgstr "Aplicația nu a răspuns"
+
 msgid "mfa.confirm"
-msgstr "Confirmați"
+msgstr "Confirmă"
+
+msgid "mfa.multi_factor_authentication"
+msgstr "Autentificarea cu mai mulți factori"
+
+msgid "mfa.resend_code"
+msgstr "Retrimite codul"
+
+msgid "mfa.slow_down_are_you_sure"
+msgstr "Stai puțin! Sigur vrei să faci asta?"
+
+msgid "mfa.use_a_backup_code"
+msgstr "Folosește un cod de rezervă"
+
+msgid "mfa.use_a_code_sent_to_your_phone"
+msgstr "Folosește un cod trimis pe telefon"
+
+msgid "mfa.use_a_passkey_or_security_key"
+msgstr "Folosește o cheie de acces sau o cheie de securitate"
+
+msgid "mfa.use_your_authenticator_app"
+msgstr "Folosește-ți aplicația de autentificare"
+
+msgid "mfa.use_your_password"
+msgstr "Folosește-ți parola"
+
+msgid "mfa.verify_with_something_else"
+msgstr "Verifică-ți identitatea altfel"
+
+msgid "new_dm.create_dm"
+msgstr "Creează DM"
+
+msgid "notice.voice_disconnected_elsewhere"
+msgstr "Vocea ta a fost deconectată deoarece te-ai conectat dintr-o locație diferită."
+
+msgid "person_menu.don_t_ask_again"
+msgstr "Nu mai întreba"
+
+msgid "person_menu.enjoy_this_moment_then_jump_in_when_you"
+msgstr "Trăiește clipa! Și alătură-ni-te când ești gata."
 
 msgid "person_menu.note"
 msgstr "notă"
+
+msgid "person_menu.only_visible_to_you"
+msgstr "Vizibilă doar pentru tine"
+
+msgid "person_menu.ready_to_start_a_call"
+msgstr "Ești gata să începi un apel?"
+
+msgid "person_menu.start_call"
+msgstr "Începe un apel"
+
+msgid "picker.emoji.find_the_perfect_emoji"
+msgstr "Găsește emoji-ul perfect"
+
+msgid "picker.emoji.find_the_perfect_reaction"
+msgstr "Găsește reacția perfectă"
+
+msgid "picker.gifs.no_favorite_gifs_match_your_search"
+msgstr "Niciun GIF favorit nu corespunde căutării."
+
+msgid "picker.gifs.no_gifs_match_your_search"
+msgstr "Niciun GIF nu corespunde căutării tale."
+
+msgid "picker.gifs.search_klipy"
+msgstr "Caută Klipy"
+
+msgid "picker.gifs.trending_gifs"
+msgstr "GIF-uri în tendințe"
+
+msgid "picker.gifs.your_perfect_gif_is_in_another_castle_tr"
+msgstr "GIF-ul tău perfect se află într-un alt castel. Încearcă cuvintele-cheie sugerate mai jos!"
+
+msgid "picker.kit.gifs"
+msgstr "GIF-uri"
+
+msgid "picker.stickers.find_the_perfect_sticker"
+msgstr "Găsește stickerul perfect"
+
+msgid "place_menus.close_all_folders"
+msgstr "Închide toate folderele"
+
+msgid "place_menus.close_dm"
+msgstr "Închide MD"
+
+msgid "place_menus.collapse_all_categories"
+msgstr "Restrânge toate categoriile"
+
+msgid "place_menus.collapse_category"
+msgstr "Restrânge categoria"
+
+msgid "place_menus.copy_category_id"
+msgstr "Copiază ID-ul categoriei"
+
+msgid "place_menus.copy_channel_id"
+msgstr "Copiază ID-ul canalului"
+
+msgid "place_menus.copy_link"
+msgstr "Copiază link-ul"
+
+msgid "place_menus.copy_server_icon_link"
+msgstr "Copiază linkul imaginii pictogramei serverului"
+
+msgid "place_menus.copy_server_id"
+msgstr "Copiază ID-ul serverului"
+
+msgid "place_menus.copy_server_info"
+msgstr "Copiază informațiile serverului"
+
+msgid "place_menus.copy_user_id"
+msgstr "Copiază ID-ul utilizatorului"
+
+msgid "place_menus.create_event"
+msgstr "Creează un eveniment"
+
+msgid "place_menus.edit_channel"
+msgstr "Editează canalul"
+
+msgid "place_menus.for_15_minutes"
+msgstr "15 minute"
+
+msgid "place_menus.for_1_hour"
+msgstr "1 oră"
+
+msgid "place_menus.hide_muted_channels"
+msgstr "Ascunde canalele amuțite"
+
+msgid "place_menus.mark_folder_as_read"
+msgstr "Marchează folder-ul ca citit"
+
+msgid "place_menus.mention"
+msgstr "Menționează"
+
+msgid "place_menus.move_to"
+msgstr "Mută în"
+
+msgid "place_menus.mute_category"
+msgstr "Amuțește categoria"
+
+msgid "place_menus.mute_channel"
+msgstr "Amuțește canalul"
+
+msgid "place_menus.mute_conversation"
+msgstr "Amuțește conversația"
+
+msgid "place_menus.mute_server"
+msgstr "Amuțește serverul"
+
+msgid "place_menus.mute_soundboard"
+msgstr "Amuțire Soundboard"
+
+msgid "place_menus.nothing"
+msgstr "Nimic"
+
+msgid "place_menus.privacy_settings"
+msgstr "Setări de confidențialitate"
+
+msgid "place_menus.profile"
+msgstr "Profil"
+
+msgid "place_menus.start_call"
+msgstr "Începe un apel"
+
+msgid "place_menus.unmute_category"
+msgstr "Dezamuțește categoria"
+
+msgid "place_menus.unmute_channel"
+msgstr "Dezamuțește canalul"
+
+msgid "place_menus.unmute_conversation"
+msgstr "Dezamuțește conversația"
+
+msgid "place_menus.unmute_server"
+msgstr "Dezamuțește serverul"
+
+msgid "place_menus.until_i_turn_it_back_on"
+msgstr "Până reactivez"
+
+msgid "place_menus.use_category_default"
+msgstr "Folosește setarea implicită a categoriei"
+
+msgid "place_menus.use_server_default"
+msgstr "Folosește setarea implicită a server-ului"
 
 msgid "playback.pause"
 msgstr "întrerupe"
@@ -159,47 +1461,1514 @@ msgstr "întrerupe"
 msgid "playback.play"
 msgstr "redați"
 
+msgid "polls.go_back_to_vote"
+msgstr "Mergi înapoi la vot"
+
+msgid "polls.poll_closed"
+msgstr "Sondaj închis"
+
+msgid "polls.remove_vote"
+msgstr "Elimină votul"
+
+msgid "polls.select_one_answer"
+msgstr "Selectează un răspuns"
+
+msgid "polls.select_one_or_more_answers"
+msgstr "Selectează unul sau mai multe răspunsuri"
+
+msgid "polls.show_results"
+msgstr "Arată rezultatele"
+
+msgid "polls.view_original_message_to_interact"
+msgstr "Vezi mesajul original pentru a interacționa"
+
+msgid "polls.vote"
+msgstr "Votează"
+
+msgid "preview.channel.announcements"
+msgstr "anunțuri"
+
+msgid "preview.channel.games"
+msgstr "jocuri"
+
+msgid "preview.channel.general"
+msgstr "general"
+
+msgid "preview.poll.racing"
+msgstr "Curse"
+
+msgid "preview.you"
+msgstr "Tu"
+
+msgid "profile.body.last_seen"
+msgstr "Văzut ultima dată"
+
 msgid "profile.body.more_actions"
 msgstr "Mai multe acțiuni"
+
+msgid "profile.card.add_pronouns"
+msgstr "Adaugă pronume"
+
+msgid "profile.card.add_your_pronouns"
+msgstr "Adaugă-ți pronumele"
+
+msgid "profile.card.bio"
+msgstr "Despre mine"
+
+msgid "profile.card.customize_your_profile_for_every_server"
+msgstr "Personalizează-ți profilul pentru fiecare server, de la decorațiunile pentru avatar la profil. Numai cu Nitro."
+
+msgid "profile.card.don_t_forget_to_save_your_changes"
+msgstr "Nu uita să salvezi modificările!"
+
+msgid "profile.card.make_unique_profiles_for_each_server"
+msgstr "Creează-ți profiluri unice pentru fiecare server"
+
+msgid "profile.card.upgrade_nitro"
+msgstr "Fă upgrade la Nitro"
+
+msgid "profile.editor.avatar_decoration"
+msgstr "Avatar și decorațiune"
+
+msgid "profile.editor.effect_frame"
+msgstr "Efect și ramă pentru profil"
+
+msgid "profile.editor.main_profile"
+msgstr "Profilul principal"
+
+msgid "profile.editor.unsaved_changes"
+msgstr "Ai grijă — schimbările nu au fost salvate!"
+
+msgid "profile.face.game_collection"
+msgstr "Colecție de jocuri"
 
 msgid "profile.full.application"
 msgstr "aplicație"
 
+msgid "profile.full.clips_gallery"
+msgstr "Galerie clipuri"
+
+msgid "profile.full.connect_your_accounts_to_share_your_in_g"
+msgstr "Conectează-ți conturile ca să-ți partajezi activitățile și statusul din joc. Tu alegi ce vrei să partajezi."
+
+msgid "profile.full.current_activity"
+msgstr "Activitate actuală"
+
+msgid "profile.full.favorite_game"
+msgstr "Joc favorit"
+
+msgid "profile.full.games_i_like"
+msgstr "Jocuri care-mi plac"
+
+msgid "profile.full.games_in_rotation"
+msgstr "Jocuri în rotație"
+
+msgid "profile.full.looks_like_this_profile_is_still_a_work"
+msgstr "Se pare că acest profil este încă în curs de amenajare – dar poți saluta utilizatorul trimițându-i un mesaj!"
+
+msgid "profile.full.no_mutual_friends_yet_perfect_time_to_ma"
+msgstr "Nu aveți încă prieteni în comun – e momentul perfect să-ți faci cunoștințe noi"
+
+msgid "profile.full.recent_activity"
+msgstr "Activitate recentă"
+
+msgid "profile.full.time_to_impress_them_with_your_taste_dro"
+msgstr "E momentul să impresionezi cu gusturile tale excelente... trimite un link de invitație către serverul tău favorit"
+
+msgid "profile.full.unknown_game"
+msgstr "Joc necunoscut"
+
+msgid "profile.full.want_to_play"
+msgstr "Vreau să joc"
+
+msgid "profile.full.you_don_t_have_any_activity_here"
+msgstr "Nu ai nicio activitate aici"
+
+msgid "profile.full.you_don_t_have_any_friends_in_common"
+msgstr "Nu aveți prieteni comuni"
+
+msgid "profile.full.you_don_t_have_any_servers_in_common"
+msgstr "Nu aveți servere în comun"
+
+msgid "profile.full.your_widgets"
+msgstr "Widgeturile tale"
+
+msgid "profile.look.accept_friend_request"
+msgstr "Acceptă cererea de prietenie"
+
+msgid "profile.look.just_now"
+msgstr "Chiar acum"
+
+msgid "profile.look.mutual_friends"
+msgstr "Prieteni comuni"
+
+msgid "profile.look.mutual_servers"
+msgstr "Servere comune"
+
+msgid "profile.look.no_mutual_friends"
+msgstr "Nu există prieteni comuni"
+
+msgid "profile.look.no_mutual_servers"
+msgstr "Nu există servere comune"
+
+msgid "profile.menus.no_server_tag"
+msgstr "Niciun tag de server"
+
+msgid "profile.menus.remove_avatar"
+msgstr "Elimină avatarul"
+
+msgid "profile.menus.remove_banner"
+msgstr "Elimină bannerul"
+
+msgid "profile.menus.reset_avatar"
+msgstr "Resetează avatarul"
+
+msgid "profile.menus.reset_banner"
+msgstr "Resetează bannerul"
+
+msgid "profile.menus.server_tag"
+msgstr "Tagul serverului"
+
+msgid "profile.name_style.8bit"
+msgstr "8Bit"
+
+msgid "profile.name_style.effect"
+msgstr "Efect"
+
 msgid "profile.name_style.font"
 msgstr "Font"
+
+msgid "profile.name_style.gummy"
+msgstr "Jeleu"
+
+msgid "profile.name_style.headbang"
+msgstr "Headbang"
+
+msgid "profile.name_style.jellybean"
+msgstr "Jeleu"
+
+msgid "profile.name_style.journal"
+msgstr "Journal"
+
+msgid "profile.name_style.medieval"
+msgstr "Medieval"
+
+msgid "profile.name_style.modern"
+msgstr "Modern"
+
+msgid "profile.name_style.monkey_bars"
+msgstr "Monkey Bars"
+
+msgid "profile.name_style.neon"
+msgstr "Neon"
+
+msgid "profile.name_style.pop"
+msgstr "Pop"
+
+msgid "profile.name_style.surprise_me"
+msgstr "Surprinde-mă"
+
+msgid "profile.name_style.tempo"
+msgstr "Tempo"
+
+msgid "profile.name_style.toon"
+msgstr "Desen animat"
+
+msgid "profile.name_style.vampyre"
+msgstr "Vampyr"
+
+msgid "profile.styles.display_name_style"
+msgstr "Stilul numelui afișat"
+
+msgid "profile.styles.hide_styles"
+msgstr "Ascunde stilurile"
+
+msgid "profile.styles.main_profile"
+msgstr "Profil utilizator"
+
+msgid "profile.styles.show_styles"
+msgstr "Afișează stilurile"
+
+msgid "profile.styles.theme_banner"
+msgstr "Temă și banner"
+
+msgid "profile.view_full_profile"
+msgstr "Vezi profilul complet"
+
+msgid "rail.direct_messages"
+msgstr "Mesaje directe"
+
+msgid "reactions.remove_reaction"
+msgstr "Elimină reacția"
+
+msgid "reactions.votes"
+msgstr "Voturi"
+
+msgid "search.clear_search"
+msgstr "Golește căutarea"
+
+msgid "search.from_user"
+msgstr "De la un anumit utilizator"
+
+msgid "search.has_type"
+msgstr "Include un tip specific de date"
+
+msgid "search.in_channel"
+msgstr "Trimis pe un anumit canal"
+
+msgid "search.mentions_user"
+msgstr "Menționează un anumit utilizator"
+
+msgid "server_dialogs.channel"
+msgstr "canal"
+
+msgid "server_dialogs.channel_type"
+msgstr "Tip de canal"
+
+msgid "server_dialogs.community"
+msgstr "comunitate"
+
+msgid "server_dialogs.create_a_server"
+msgstr "Creează un server"
+
+msgid "server_dialogs.create_category"
+msgstr "Creează o categorie"
+
+msgid "server_dialogs.create_my_own"
+msgstr "Creez eu unul propriu"
+
+msgid "server_dialogs.for_a_club"
+msgstr "De un club sau o comunitate"
+
+msgid "server_dialogs.for_me_and_my_friends"
+msgstr "Doar de mine și prietenii mei"
+
+msgid "server_dialogs.forum"
+msgstr "Forum"
+
+msgid "server_dialogs.generate_a_new_link"
+msgstr "Generează un link nou"
+
+msgid "server_dialogs.invite_link"
+msgstr "Link de invitație"
+
+msgid "server_dialogs.invites_should_look_like"
+msgstr "Invitațiile ar trebui să arate așa:"
+
+msgid "server_dialogs.leave_without_notifying_other_members"
+msgstr "Pleacă fără să notifici membrii"
+
+msgid "server_dialogs.link_expires_in_30_minutes"
+msgstr "Link-ul tău de invitație expiră în 30 de minute."
+
+msgid "server_dialogs.max_number_of_uses"
+msgstr "Număr maxim de utilizări"
+
+msgid "server_dialogs.new_category"
+msgstr "Categorie nouă"
+
+msgid "server_dialogs.new_channel"
+msgstr "canal-nou"
+
+msgid "server_dialogs.paste_an_invite_link_or_code_to_join_a_s"
+msgstr "Introdu o invitație mai jos pentru a te alătura unui server existent"
+
+msgid "server_dialogs.search_friends"
+msgstr "Caută prieteni"
+
+msgid "server_dialogs.text_channel_detail"
+msgstr "Trimite mesaje, imagini, GIF-uri, emojiuri, opinii și jocuri de cuvinte"
+
+msgid "server_dialogs.voice_channel_detail"
+msgstr "Petrece-ți timpul cu alții folosind canale de voce, video și partajarea ecranului"
+
+msgid "server_dialogs.you_ve_been_invited_to_join_a_server"
+msgstr "Ai fost invitat să te alături unui server"
+
+msgid "server_settings.audit_log.unknown_integration"
+msgstr "Integrare necunoscută"
+
+msgid "server_settings.audit_log.unknown_user"
+msgstr "Utilizator necunoscut"
+
+msgid "server_settings.bans"
+msgstr "Interdicții"
+
+msgid "server_settings.editor.choose_image"
+msgstr "Alege o imagine"
+
+msgid "server_settings.editor.clear_permissions"
+msgstr "Șterge permisiunile"
+
+msgid "server_settings.editor.display_role_members_separately_from_onl"
+msgstr "Afișează membrii cu rol separat de membrii online"
+
+msgid "server_settings.editor.members_use_the_color_of_the_highest_rol"
+msgstr "Membrii folosesc culoarea celui mai important rol pe care îl au din lista de roluri."
+
+msgid "server_settings.editor.no_permissions_found"
+msgstr "Nu s-a găsit nicio permisiune"
+
+msgid "server_settings.editor.note_members_with_the_mention_everyone_h"
+msgstr "Notă: Membrii care au permisiunea „Menționează @everyone, @here și Toate rolurile” vor putea întotdeauna să dea ping acestui rol."
+
+msgid "server_settings.editor.search_permissions"
+msgstr "Caută permisiuni"
+
+msgid "server_settings.editor.this_role_is_automatically_managed_by_di"
+msgstr "Acest rol este gestionat automat de Discord pentru Stimularea serverelor. Rolul nu poate fi șters sau atribuit manual membrilor."
+
+msgid "server_settings.editor.you_cannot_clear_permissions_because_it"
+msgstr "Nu poți elimina permisiunile, deoarece acțiunea ar înlătura una sau mai multe dintre permisiunile tale."
+
+msgid "server_settings.editor.you_cannot_modify_this_permission_becaus"
+msgstr "Nu poți modifica această permisiune deoarece ștergerea acesteia o va șterge și pentru tine."
+
+msgid "server_settings.engagement.system_messages"
+msgstr "Mesaje de sistem"
+
+msgid "server_settings.expressions.animated_emoji"
+msgstr "Emoji-uri animate"
+
+msgid "server_settings.expressions.free_slots"
+msgstr "Locuri gratuite"
+
+msgid "server_settings.expressions.get_the_party_started_by_uploading_an_em"
+msgstr "Începe petrecerea încărcând un emoji"
 
 msgid "server_settings.expressions.upload"
 msgstr "Încărcați"
 
+msgid "server_settings.expressions.uploading"
+msgstr "Se încarcă..."
+
+msgid "server_settings.list.copy_role_id"
+msgstr "Copiază ID-ul rolului"
+
+msgid "server_settings.list.duplicate_role"
+msgstr "Duplică rolul"
+
+msgid "server_settings.list.members_use_the_color_of_the_highest_rol"
+msgstr "Membrii folosesc culoarea celui mai important rol pe care îl au de pe listă. Trage rolurile pentru a le reordona."
+
+msgid "server_settings.list.need_help_with_permissions"
+msgstr "Ai nevoie de ajutor cu permisiunile?"
+
+msgid "server_settings.list.no_roles"
+msgstr "Niciun rol"
+
+msgid "server_settings.list.organize_your_members"
+msgstr "Organizează-ți membrii"
+
+msgid "server_settings.list.search_roles"
+msgstr "Caută roluri"
+
+msgid "server_settings.members.add_members"
+msgstr "Adaugă membri"
+
+msgid "server_settings.members.add_members_2"
+msgstr "Adaugă membri"
+
+msgid "server_settings.members.members_cannot_be_manually_added_or_remo"
+msgstr "Nu se pot adăuga sau elimina manual membrii cu acest rol"
+
+msgid "server_settings.members.not_all_members_are_shown_use_search_to"
+msgstr "Nu sunt afișați toți membrii, folosește funcția de căutare pentru a găsi membri specifici"
+
+msgid "server_settings.members.search_members_2"
+msgstr "Caută membri"
+
+msgid "server_settings.moderation.all_actions"
+msgstr "Toate acțiunile"
+
+msgid "server_settings.moderation.all_messages_will_be_filtered_for_sensit"
+msgstr "Toate mesajele vor fi filtrate pentru a detecta fișierele media sensibile bazate pe imagini."
+
+msgid "server_settings.moderation.all_users"
+msgstr "Toți utilizatorii"
+
+msgid "server_settings.moderation.ban_reason"
+msgstr "Motivul interzicerii"
+
+msgid "server_settings.moderation.filter_by_action"
+msgstr "Filtrează după acțiune"
+
+msgid "server_settings.moderation.filter_by_user"
+msgstr "Filtrează după utilizator"
+
+msgid "server_settings.moderation.filter_messages_from_all_members"
+msgstr "Filtrează mesajele tuturor membrilor"
+
+msgid "server_settings.moderation.filter_messages_from_server_members_with"
+msgstr "Filtrează mesajele de la membrii serverului care nu au roluri"
+
+msgid "server_settings.moderation.high"
+msgstr "Ridicat"
+
+msgid "server_settings.moderation.highest"
+msgstr "Cel mai ridicat"
+
+msgid "server_settings.moderation.load_more"
+msgstr "Încarcă mai mult"
+
+msgid "server_settings.moderation.low"
+msgstr "Scăzut"
+
+msgid "server_settings.moderation.members_of_the_server_must_meet_the_foll_2"
+msgstr "Membrii serverului trebuie să îndeplinească următoarele criterii înainte de a putea trimite mesaje. Dacă un membru are un rol atribuit și orientarea pe server nu este activată, atunci această regulă nu se aplică."
+
+msgid "server_settings.moderation.messages_from_server_members_without_a_r"
+msgstr "Mesajele de la membrii serverului care nu au roluri vor fi filtrate pentru a depista fișierele media sensibile bazate pe imagini."
+
+msgid "server_settings.moderation.messages_will_not_be_filtered_for_sensit"
+msgstr "Mesajele nu vor fi filtrate pentru a detecta fișierele media sensibile bazate pe imagini."
+
+msgid "server_settings.moderation.moderators_must_have_two_factor_authenti"
+msgstr "Moderatorii trebuie să aibă activă autentificarea cu doi factori pentru a putea interzice accesul, a da afară sau a pune pe pauză membrii și pentru a șterge mesajele."
+
+msgid "server_settings.moderation.must_have_a_verified_email_on_their_disc"
+msgstr "Trebuie sa aibă un e-mail verificat pe contul Discord."
+
+msgid "server_settings.moderation.must_have_a_verified_phone_on_their_disc"
+msgstr "Trebuie să aibă un număr de telefon verificat pe contul Discord."
+
+msgid "server_settings.moderation.no_bans"
+msgstr "Nicio interzicere"
+
+msgid "server_settings.moderation.no_logs_yet"
+msgstr "Nicio intrare încă"
+
+msgid "server_settings.moderation.no_reason_provided"
+msgstr "Niciun motiv furnizat"
+
+msgid "server_settings.moderation.once_moderators_begin_moderating_you_can"
+msgstr "Odată ce moderatorii încep moderarea, poți să moderezi moderarea aici."
+
+msgid "server_settings.moderation.previous"
+msgstr "Anterior"
+
+msgid "server_settings.moderation.require_2fa_for_moderator_actions"
+msgstr "Cere A2F pentru acțiunile de moderare"
+
+msgid "server_settings.moderation.revoke_ban"
+msgstr "Revocă interzicerea"
+
+msgid "server_settings.moderation.search_bans_by_user_id_or_username"
+msgstr "Caută interdicții după ID sau nume utilizator"
+
+msgid "server_settings.moderation.server_ban_list"
+msgstr "Lista interdicțiilor pe server"
+
+msgid "server_settings.moderation.this_is_awkward"
+msgstr "E cam jenant"
+
+msgid "server_settings.moderation.this_option_is_not_available_for_communi"
+msgstr "Această opțiune nu e disponibilă pentru serverele comunitare."
+
+msgid "server_settings.moderation.unrestricted"
+msgstr "Fără restricții"
+
+msgid "server_settings.moderation.we_broke_something_come_back_later"
+msgstr "Am stricat ceva. Revino mai târziu."
+
+msgid "server_settings.moderation.you_haven_t_banned_anybody_nbut_if_and_w"
+msgstr "Nu ai interzis accesul nimănui...\nînsă atunci când va trebui, nu ezita!"
+
+msgid "server_settings.ownership.check_your_email_we_sent_you_a_verificat"
+msgstr "Verifică-ți e-mailul, tocmai ți-am trimis un cod de verificare. Introdu-l aici ca să verificăm că ești tu."
+
+msgid "server_settings.ownership.didn_t_receive_a_code_or_it_expired_rese"
+msgstr "N-ai primit niciun cod sau ți-a expirat codul înainte să-l folosești? Retrimite-l."
+
+msgid "server_settings.ownership.partnered_or_verified_servers_must_reach"
+msgstr "Serverele Partenere sau Verificate trebuie să se adreseze echipei de Comunitate pentru solicitările cu privire la transferul posesiei. Cu toate acestea, programele de parteneriat și verificare a servelor sunt în prezent suspendate și nu putem procesa nicio cerere."
+
+msgid "server_settings.ownership.verification_code_sent"
+msgstr "Cod de verificare trimis."
+
+msgid "server_settings.ownership.you_didn_t_enter_the_server_name_correct"
+msgstr "Nu ai introdus corect numele server-ului"
+
+msgid "server_settings.people.12_hours"
+msgstr "12 ore"
+
+msgid "server_settings.people.24_hours"
+msgstr "24 de ore"
+
+msgid "server_settings.people.2_hours"
+msgstr "2 ore"
+
+msgid "server_settings.people.6_hours"
+msgstr "6 ore"
+
+msgid "server_settings.people.before_searching_we_need_to_index_this_s"
+msgstr "Înainte de a căuta, trebuie să indexăm acest server. Câteva momente."
+
+msgid "server_settings.people.bot_invite"
+msgstr "Invitație bot"
+
+msgid "server_settings.people.create_an_invite_link_anyone_can_use_to"
+msgstr "Creează un link de invitație pe care îl poate folosi oricine pentru a se alătura sau invită-ți direct prietenii."
+
+msgid "server_settings.people.create_invite_link"
+msgstr "Creează un link de invitație"
+
+msgid "server_settings.people.enable_invites"
+msgstr "Activează invitațiile"
+
+msgid "server_settings.people.engaged_in_suspected_spam_activity"
+msgstr "S-a angajat în activitate suspectă de spam"
+
+msgid "server_settings.people.integration"
+msgstr "Integrare"
+
+msgid "server_settings.people.just_now"
+msgstr "chiar în momentul ăsta"
+
+msgid "server_settings.people.manual_verification"
+msgstr "Verificare manuală"
+
 msgid "server_settings.people.more_options"
-msgstr "mai multe opțiuni"
+msgstr "Mai multe opțiuni"
+
+msgid "server_settings.people.no_members_match_these_search_results"
+msgstr "Niciun membru nu corespunde rezultatelor căutării."
+
+msgid "server_settings.people.pause_dms"
+msgstr "Dezactivează temporar mesajele directe"
+
+msgid "server_settings.people.pause_invites"
+msgstr "Dezactivează temporar invitațiile"
+
+msgid "server_settings.people.recent_members"
+msgstr "Membri recenți"
+
+msgid "server_settings.people.search_by_username_or_id"
+msgstr "Caută după numele de utilizator sau id"
+
+msgid "server_settings.people.security_actions"
+msgstr "Acțiuni de securitate"
+
+msgid "server_settings.people.sent_excessive_dms_to_non_friend_server"
+msgstr "În ultimele 24 de ore, a trimis un număr excesiv de mesaje directe către membri ai serverului care nu îi sunt prieteni"
+
+msgid "server_settings.people.sort"
+msgstr "Sortează"
+
+msgid "server_settings.people.student_hub"
+msgstr "Hub studențesc"
+
+msgid "server_settings.people.temporarily_stop_new_direct_messages_fro"
+msgstr "Oprește temporar mesajele directe noi, astfel încât să nu fie trimise între membri pe server. Prietenii își pot trimite în continuare mesaje directe, iar moderatorii și aplicațiile tale le pot trimite în continuare mesaje directe membrilor."
+
+msgid "server_settings.people.temporarily_stop_new_members_from_joinin"
+msgstr "Oprește temporar alăturarea membrilor noi pe acest server prin invitație sau URL personalizat."
+
+msgid "server_settings.people.twitch_integration"
+msgstr "Twitch (integrare)"
+
+msgid "server_settings.people.user_can_t_talk_in_server_until_they_cha"
+msgstr "Utilizatorul nu poate vorbi pe server până nu-și schimbă numele de membru"
+
+msgid "server_settings.people.youtube_integration"
+msgstr "YouTube (integrare)"
+
+msgid "server_settings.profile.no_inactive_channel"
+msgstr "Niciun canal de inactivitate"
+
+msgid "server_settings.profile.no_level"
+msgstr "Niciun nivel"
+
+msgid "server_settings.profile.no_system_messages"
+msgstr "Fără mesaje de sistem"
+
+msgid "server_settings.profile.prompt_members_to_reply_to_welcome_messa"
+msgstr "Invită membrii răspundă la mesajele de bun venit folosind stickere."
+
+msgid "server_settings.profile.remove_background"
+msgstr "Elimină fundalul"
+
+msgid "server_settings.profile.send_a_message_when_someone_boosts_this"
+msgstr "Trimite un mesaj atunci când cineva oferă un boost acestui server."
+
+msgid "server_settings.profile.send_a_random_welcome_message_when_someo"
+msgstr "Trimite un mesaj de bun venit aleatoriu atunci când cineva se alătură acestui server."
+
+msgid "server_settings.profile.send_helpful_tips_for_server_setup"
+msgstr "Trimite sfaturi utile pentru configurarea server-ului."
+
+msgid "server_settings.profile.server_invite_background"
+msgstr "Fundalul invitației pe server"
+
+msgid "server_settings.profile.show_boost_progress_bar"
+msgstr "Afișează bara de progres pentru boost"
+
+msgid "server_settings.profile.this_will_determine_whether_members_who"
+msgstr "Aceasta va determina dacă membrii care nu și-au stabilit în mod explicit setările de notificare primesc sau nu o notificare pentru fiecare mesaj trimis pe acest server."
+
+msgid "server_settings.profile.upload_background"
+msgstr "Încarcă un fundal"
+
+msgid "server_settings.profile.we_recommend_an_image_of_at_least_512x51"
+msgstr "Recomandăm o imagine de cel puțin 512x512."
+
+msgid "server_settings.role_is_locked_because_it_is_a_higher_ra"
+msgstr "Rolul este blocat deoarece este de rang mai înalt decât cel mai mare rol al tău."
+
+msgid "server_settings.role_is_locked_because_it_is_your_highes"
+msgstr "Rolul este blocat pentru că este rolul tău cel mai înalt. Te rugăm să întrebi pe cineva cu rang mai înalt sau pe Proprietarul server-ului pentru ajutor."
+
+msgid "settings.accessibility"
+msgstr "Accesibilitate"
 
 msgid "settings.account"
-msgstr "Account"
+msgstr "Cont"
+
+msgid "settings.account.account_info"
+msgstr "Informații despre cont"
+
+msgid "settings.account.close_your_account"
+msgstr "Închide-ți contul"
+
+msgid "settings.account.delete_account"
+msgstr "Șterge contul"
+
+msgid "settings.account.disable_account"
+msgstr "Dezactivează contul"
+
+msgid "settings.account.disable_your_account"
+msgstr "Dezactivează-ți contul"
+
+msgid "settings.account.hide"
+msgstr "Ascunde"
+
+msgid "settings.account.multi_factor_authentication"
+msgstr "Autentificarea cu mai mulți factori"
+
+msgid "settings.account.password_and_security"
+msgstr "Parolă și securitate"
+
+msgid "settings.account.permanently_close_your_account"
+msgstr "Închide-ți permanent contul."
+
+msgid "settings.account.reveal"
+msgstr "Arată"
+
+msgid "settings.account.status"
+msgstr "Stare cont"
+
+msgid "settings.account.temporarily_disable_your_account"
+msgstr "Dezactivează-ți temporar contul."
+
+msgid "settings.activity.allow_friends_to_receive_a_push_notifica"
+msgstr "Permite-le prietenilor să primească o notificare push când intri online."
+
+msgid "settings.activity.allow_members_that_you_interact_with_the"
+msgstr "Permite membrilor cu care interacționezi cel mai des să primească o notificare când începi un stream pe servere mici."
+
+msgid "settings.activity.automatically_share_my_activity_when_joi"
+msgstr "Partajează-mi automat activitatea când mă alătur unui server"
+
+msgid "settings.activity.do_not_share_in_any_servers"
+msgstr "Nu partaja pe niciun server"
+
+msgid "settings.activity.server_settings_ignored_when_not_sharing"
+msgstr "Setările serverului sunt ignorate atunci când nu se partajează"
+
+msgid "settings.activity.share_activity_information_from_games_an"
+msgstr "Partajează informații despre activitatea din jocuri și aplicații conectate pe care le folosesc, inclusiv când și cum interacționez cu ele."
+
+msgid "settings.activity.share_in_all_servers"
+msgstr "Partajează în toate serverele"
+
+msgid "settings.activity.share_in_servers_with_200_or_fewer_membe"
+msgstr "Partajează pe servere cu maximum 200 membri"
+
+msgid "settings.activity.share_my_activity"
+msgstr "Partajează-mi activitatea"
+
+msgid "settings.activity.share_when_i_come_online"
+msgstr "Partajează când intru online"
+
+msgid "settings.activity.share_when_i_start_streaming"
+msgstr "Partajează când încep un stream"
+
+msgid "settings.activity.show_fewer_servers"
+msgstr "Afișează mai puține servere"
+
+msgid "settings.activity.toggle_all_off"
+msgstr "Dezactivează toate"
+
+msgid "settings.activity.toggle_all_on"
+msgstr "Activează toate"
+
+msgid "settings.activity.what_activity_i_share"
+msgstr "Ce activitate partajez"
+
+msgid "settings.activity.where_i_share_activity"
+msgstr "Unde îmi partajez activitatea"
+
+msgid "settings.activity.your_activity_is_always_shared_with_your"
+msgstr "Activitatea ta este partajată întotdeauna cu prietenii."
+
+msgid "settings.activity_privacy"
+msgstr "Confidențialitate activitate"
+
+msgid "settings.advanced.show_diagnostic_settings"
+msgstr "Afișează setările de diagnosticare"
+
+msgid "settings.appearance.app_icon"
+msgstr "Pictograma aplicației"
+
+msgid "settings.appearance.chat_box"
+msgstr "Căsuță de chat"
+
+msgid "settings.appearance.colours"
+msgstr "Culori"
+
+msgid "settings.appearance.default_themes"
+msgstr "Teme implicite"
+
+msgid "settings.appearance.select_a_language"
+msgstr "Alege o limbă"
+
+msgid "settings.appearance.show_send_message_button"
+msgstr "Arată butonul „Trimite mesaj”"
+
+msgid "settings.appearance.streamer_mode"
+msgstr "Mod Streamer"
+
+msgid "settings.billing"
+msgstr "Facturare"
+
+msgid "settings.billing.payment_methods"
+msgstr "Metode de plată"
+
+msgid "settings.blocked.blocked_accounts"
+msgstr "Conturi blocate"
+
+msgid "settings.blocked.ignore_block"
+msgstr "Ignoră și blochează"
+
+msgid "settings.blocked.ignored_accounts"
+msgstr "Conturi ignorate"
+
+msgid "settings.camera.test_video"
+msgstr "Testează video"
+
+msgid "settings.connected_apps"
+msgstr "Aplicații conectate"
+
+msgid "settings.data_privacy"
+msgstr "Date și confidențialitate"
+
+msgid "settings.data_privacy.how_discord_uses_data"
+msgstr "Cum îmi folosește Discord datele"
+
+msgid "settings.default_keybinds.add_reaction"
+msgstr "Adaugă o reacție"
+
+msgid "settings.default_keybinds.default_keybinds"
+msgstr "Scurtături taste implicite"
+
+msgid "settings.default_keybinds.drag_and_drop"
+msgstr "Glisează și fixează"
+
+msgid "settings.default_keybinds.edit_message"
+msgstr "Editează mesajul"
+
+msgid "settings.default_keybinds.miscellaneous"
+msgstr "Diverse"
+
+msgid "settings.default_keybinds.navigate_forward_and_backward_in_page_hi"
+msgstr "Navighează înainte și înapoi în istoricul paginilor"
 
 msgid "settings.default_keybinds.navigation"
-msgstr "navigare"
+msgstr "Navigare"
+
+msgid "settings.default_keybinds.open_context_menu"
+msgstr "Deschide meniul contextual"
+
+msgid "settings.default_keybinds.show_keyboard_shortcuts_list"
+msgstr "Afișează lista comenzilor rapide din tastatură"
+
+msgid "settings.default_keybinds.start_drag_and_drop"
+msgstr "Inițiază Glisează și fixează"
+
+msgid "settings.default_keybinds.these_shortcuts_work_when_focused_on_a_m"
+msgstr "Aceste comenzi rapide funcționează atunci când vizează un mesaj."
+
+msgid "settings.default_keybinds.toggle_emoji_picker"
+msgstr "Comută selectorul de emoji"
+
+msgid "settings.default_keybinds.toggle_gif_picker"
+msgstr "Comută selectorul de GIF-uri"
+
+msgid "settings.default_keybinds.toggle_mute"
+msgstr "Comută microfonul"
+
+msgid "settings.default_keybinds.toggle_quickswitcher"
+msgstr "Comută Trecerea Rapidă"
+
+msgid "settings.default_keybinds.upload_a_file"
+msgstr "Încarcă un fișier"
+
+msgid "settings.default_keybinds.voice_and_video"
+msgstr "Voce și video"
+
+msgid "settings.developer.developer_mode"
+msgstr "Mod Dezvoltator"
+
+msgid "settings.devices.mic_test"
+msgstr "Test microfon"
+
+msgid "settings.devices.microphone_volume"
+msgstr "Volum microfon"
+
+msgid "settings.devices.playing_back_your_beautiful_voice"
+msgstr "Vocea ta frumoasă este în curs de redare"
+
+msgid "settings.devices.speaker_volume"
+msgstr "Volum difuzor"
+
+msgid "settings.devices.stop_testing"
+msgstr "Oprește testarea"
+
+msgid "settings.edit_profiles"
+msgstr "Editează profilurile"
+
+msgid "settings.editor.back_to_settings"
+msgstr "Înapoi la Setări"
+
+msgid "settings.editor.color_intensity"
+msgstr "Intensitatea culorilor"
+
+msgid "settings.editor.dark_mode"
+msgstr "Mod întunecat"
+
+msgid "settings.editor.gradient_direction"
+msgstr "Direcția gradientului"
+
+msgid "settings.editor.light_mode"
+msgstr "Mod luminos"
 
 msgid "settings.editor.reset"
 msgstr "Resetează"
 
+msgid "settings.experience"
+msgstr "Experiență"
+
+msgid "settings.footer.whats_new"
+msgstr "Ce-i nou?"
+
+msgid "settings.games.add_game"
+msgstr "Adaugă un joc"
+
+msgid "settings.games.added_games"
+msgstr "Jocuri adăugate"
+
+msgid "settings.games.current_game"
+msgstr "Jocul curent"
+
+msgid "settings.games.no_games_added"
+msgstr "Niciun joc adăugat"
+
+msgid "settings.games.now_playing"
+msgstr "Joci acum!"
+
+msgid "settings.games_apps"
+msgstr "Jocuri și aplicații"
+
+msgid "settings.general.enable_hardware_acceleration"
+msgstr "Activează accelerarea hardware"
+
+msgid "settings.general.hardware_acceleration_is_disabled_which"
+msgstr "Accelerarea hardware este dezactivată, scăzând performanța sistemului și calitatea vizuală."
+
+msgid "settings.gift_inventory.redeem_codes"
+msgstr "Valorifică codurile"
+
+msgid "settings.keybinds.add_a_keybind"
+msgstr "Adaugă o scurtătură"
+
+msgid "settings.keybinds.custom_keybinds"
+msgstr "Scurtături personalizate"
+
+msgid "settings.keybinds.disable_keybind"
+msgstr "Dezactivează scurtătura"
+
+msgid "settings.keybinds.edit_keybind"
+msgstr "Editează scurtătura"
+
+msgid "settings.keybinds.enable_keybind"
+msgstr "Activează scurtătura"
+
+msgid "settings.keybinds.keybind"
+msgstr "Scurtătură"
+
+msgid "settings.keybinds.keybind_action"
+msgstr "Acțiunea scurtăturii"
+
+msgid "settings.keybinds.keybinds_are_custom_keyboard_shortcuts_t"
+msgstr "Scurtăturile sunt comenzi rapide personalizate de la tastatură care îți permit să efectuezi acțiuni specifice în Discord fără să trebuiască să navighezi prin meniuri."
+
+msgid "settings.keybinds.remove_keybind"
+msgstr "Elimină scurtătura"
+
+msgid "settings.keybinds.you_haven_t_added_any_custom_keybinds_ye"
+msgstr "Încă nu ai adăugat nicio scurtătură personalizată."
+
+msgid "settings.language_time"
+msgstr "Limbă și oră"
+
+msgid "settings.log_out_question"
+msgstr "Ești sigur că vrei să te deconectezi?"
+
+msgid "settings.messages.12_hour"
+msgstr "12 ore"
+
+msgid "settings.messages.24_hour"
+msgstr "24 de ore"
+
+msgid "settings.messages.adjust_the_size_of_the_chat_font"
+msgstr "Ajustează dimensiunea textului din chat."
+
+msgid "settings.messages.adjust_the_spacing_between_message_group"
+msgstr "Ajustează spațierea dintre grupurile de mesaje."
+
+msgid "settings.messages.always_animate"
+msgstr "Animă întotdeauna"
+
+msgid "settings.messages.always_underline_links"
+msgstr "Subliniază întotdeauna linkurile"
+
+msgid "settings.messages.animate_on_interaction"
+msgstr "Animă la interacțiune"
+
+msgid "settings.messages.apply_saturation_setting_to_custom_color"
+msgstr "Aplică setarea de saturație la culorile personalizate"
+
+msgid "settings.messages.enable_reduced_motion"
+msgstr "Activează Mișcare redusă"
+
+msgid "settings.messages.faster"
+msgstr "Mai rapid"
+
+msgid "settings.messages.in_names"
+msgstr "În nume"
+
+msgid "settings.messages.make_links_stand_out_more"
+msgstr "Fă ca linkurile să iasă mai mult în evidență."
+
+msgid "settings.messages.minimum_notification_duration"
+msgstr "Durata minimă de afișare a notificărilor"
+
+msgid "settings.messages.never_animate"
+msgstr "Nu anima niciodată"
+
+msgid "settings.messages.play_animated_emoji"
+msgstr "Redă emoji-urile animate"
+
+msgid "settings.messages.play_sticker_animations"
+msgstr "Redă animațiile stickerelor"
+
+msgid "settings.messages.reduced_motion"
+msgstr "Mișcare redusă"
+
+msgid "settings.messages.saturation"
+msgstr "Saturație"
+
+msgid "settings.messages.show_embeds_and_link_previews"
+msgstr "Afișează încorporări și previzualizări de linkuri"
+
+msgid "settings.messages.show_emoji_reactions"
+msgstr "Arată reacțiile emoji"
+
+msgid "settings.messages.show_image_descriptions"
+msgstr "Afișează descrierile imaginilor"
+
+msgid "settings.messages.show_on_off_indicators"
+msgstr "Afișează indicatorii activat/dezactivat"
+
+msgid "settings.messages.slower"
+msgstr "Mai lent"
+
+msgid "settings.messages.space_between_message_groups"
+msgstr "Spațiu între grupurile de mesaje"
+
+msgid "settings.messages.spacious"
+msgstr "Spațios"
+
+msgid "settings.messages.text_readability"
+msgstr "Lizibilitate text"
+
+msgid "settings.messages.text_size_in_chat"
+msgstr "Dimensiunea textului în chat"
+
+msgid "settings.messages.time_format"
+msgstr "Formatul orei"
+
+msgid "settings.messages.visual_density"
+msgstr "Densitate vizuală"
+
+msgid "settings.messages.what_happened_to_all_the_beans"
+msgstr "ce s-a întâmplat cu fasolea mea?"
+
 msgid "settings.messages.zoom_level"
 msgstr "Nivel de zoom"
+
+msgid "settings.messaging.all_servers"
+msgstr "Toate serverele"
+
+msgid "settings.messaging.allow_dms_and_friend_requests_from_other"
+msgstr "Permite mesaje directe și cereri de prietenie de la alți membri ai acestui server"
+
+msgid "settings.messaging.allow_dms_and_friend_requests_from_other_2"
+msgstr "Permite mesaje directe și cereri de prietenie de la membrii serverelor din care fac parte"
+
+msgid "settings.messaging.allow_dms_from_other_members_in_this_ser"
+msgstr "Permite mesaje directe de la alți membri ai acestui server"
+
+msgid "settings.messaging.allow_friend_requests_from"
+msgstr "Permite cereri de prietenie de la..."
+
+msgid "settings.messaging.authorised_apps"
+msgstr "Aplicații autorizate"
+
+msgid "settings.messaging.automatically_filter_suspected_spam_mess"
+msgstr "Filtrează automat mesajele suspectate că ar fi spam"
+
+msgid "settings.messaging.connected_games"
+msgstr "Jocuri conectate"
+
+msgid "settings.messaging.content_filters"
+msgstr "Filtre de conținut"
+
+msgid "settings.messaging.control_who_can_send_you_friend_requests"
+msgstr "Alege cine îți poate trimite cereri de prietenie și cum vrei să apară cererile."
+
+msgid "settings.messaging.direct_message_dm_permissions"
+msgstr "Permisiuni legate de mesajele directe (DM)"
+
+msgid "settings.messaging.direct_messages_and_friend_requests"
+msgstr "Mesaje directe și cereri de prietenie"
+
+msgid "settings.messaging.discord_can_filter_out_some_messages_tha"
+msgstr "Discord poate filtra unele mesaje care conțin spam. Aceste mesaje ajung în inboxul tău de spam."
+
+msgid "settings.messaging.do_you_want_to_also_apply_this_change_to"
+msgstr "Vrei să aplici schimbarea pentru toate celelalte servere? Poți dezactiva mesajele directe și pentru servere individuale, vizitând pagina de setări a serverului respectiv."
+
+msgid "settings.messaging.do_you_want_to_also_apply_this_change_to_2"
+msgstr "Vrei să aplici schimbarea pentru toate celelalte servere? Poți dezactiva solicitările de mesaje și pentru servere individuale, vizitând pagina de setări a serverului respectiv."
+
+msgid "settings.messaging.don_t_filter_spam"
+msgstr "Nu filtra spamul"
+
+msgid "settings.messaging.everyone"
+msgstr "Toată lumea"
+
+msgid "settings.messaging.filter_all_spam"
+msgstr "Filtrează tot spamul"
+
+msgid "settings.messaging.filter_messages_from_non_friends_recomme"
+msgstr "Filtrează mesajele de la non-prieteni (recomandat)"
+
+msgid "settings.messaging.filter_messages_from_server_members_you"
+msgstr "Filtrează mesajele de la membrii de pe server pe care nu îi cunoști."
+
+msgid "settings.messaging.friend_of_friends"
+msgstr "Prieten ai prietenilor"
+
+msgid "settings.messaging.friend_request_permissions"
+msgstr "Permisiuni legate de cererile de prietenie"
+
+msgid "settings.messaging.manage_your_games_in_authorised_apps"
+msgstr "Gestionează-ți jocurile din Aplicații autorizate"
+
+msgid "settings.messaging.message_requests_2"
+msgstr "Solicitări de mesaje"
+
+msgid "settings.messaging.messaging_in_connected_games"
+msgstr "Mesaje în jocurile conectate"
 
 msgid "settings.messaging.no"
 msgstr "Nu"
 
+msgid "settings.messaging.server_members"
+msgstr "Membri ai serverului"
+
+msgid "settings.messaging.server_members_can_only_send_you_friend"
+msgstr "Membrii serverului îți pot trimite cereri de prietenie doar de pe serverele pentru care permiți și mesaje directe."
+
+msgid "settings.messaging.server_privacy"
+msgstr "Confidențialitate server"
+
+msgid "settings.messaging.spam_filters"
+msgstr "Filtre de spam"
+
 msgid "settings.messaging.yes"
 msgstr "Da"
+
+msgid "settings.messaging_permissions"
+msgstr "Permisiuni legate de mesaje"
 
 msgid "settings.messengers.code"
 msgstr "cod"
 
+msgid "settings.nitro"
+msgstr "Nitro"
+
+msgid "settings.notifications.badges"
+msgstr "Insigne"
+
+msgid "settings.notifications.enable_desktop_notifications"
+msgstr "Activează notificările desktop"
+
+msgid "settings.notifications.enable_taskbar_flashing"
+msgstr "Activează evidențierea barei de activități"
+
+msgid "settings.notifications.enable_unread_message_badge"
+msgstr "Activează semnul pentru mesaje necitite"
+
+msgid "settings.notifications.friends_come_online"
+msgstr "Prietenii intră online"
+
+msgid "settings.notifications.hide_advanced_notification_settings"
+msgstr "Ascunde setările avansate pentru notificări"
+
+msgid "settings.notifications.mobile_notification_delay"
+msgstr "Întârziere notificări pe mobil"
+
+msgid "settings.notifications.show_advanced_notification_settings"
+msgstr "Afișează setările avansate pentru notificări"
+
+msgid "settings.notifications.shows_a_red_badge_on_the_app_icon_when_y"
+msgstr "Arată un semn roşu pe pictograma aplicației atunci când ai mesaje necitite."
+
+msgid "settings.plugins.installed"
+msgstr "Instalat"
+
+msgid "settings.profile.advanced_mode_give_me_all_the_buttons_an"
+msgstr "Modul avansat: vreau toate butoanele și manetele!"
+
+msgid "settings.profile.automatic_gain_control"
+msgstr "Automatic Gain Control"
+
+msgid "settings.profile.automatically_adjust_microphone_volume_t"
+msgstr "Ajustează automat volumul microfonului pentru ca acesta să rămână clar și consecvent."
+
+msgid "settings.profile.bypass_system_audio_input_processing"
+msgstr "Ignoră procesarea din sistem a intrărilor audio"
+
+msgid "settings.profile.controls_how_much_sound_discord_transmits"
+msgstr "Stabilește cât sunet transmite Discord de la microfonul tău."
+
+msgid "settings.profile.echo_cancellation"
+msgstr "Anularea ecoului"
+
+msgid "settings.profile.hide_advanced_voice_settings"
+msgstr "Ascunde setările avansate pentru voce"
+
+msgid "settings.profile.input_profile"
+msgstr "Profil de intrare"
+
+msgid "settings.profile.input_sensitivity"
+msgstr "Sensibilitatea de intrare"
+
+msgid "settings.profile.noise_suppression"
+msgstr "Suprimarea zgomotului"
+
+msgid "settings.profile.pure_audio_open_mic_with_no_processing"
+msgstr "Audio fără modificări: microfon deschis fără procesare"
+
+msgid "settings.profile.push_to_talk_keybind"
+msgstr "Scurtătură Push to Talk"
+
+msgid "settings.profile.show_advanced_voice_settings"
+msgstr "Afișează setările avansate pentru voce"
+
+msgid "settings.profile.studio"
+msgstr "Studio"
+
+msgid "settings.profile.voice_isolation"
+msgstr "Izolarea vocii"
+
+msgid "settings.registered_games"
+msgstr "Jocuri înregistrate"
+
+msgid "settings.soundboard.choose_a_server"
+msgstr "Alege un server"
+
+msgid "settings.soundboard.soundboard_volume"
+msgstr "Volum Soundboard"
+
+msgid "settings.soundboard.the_sound_used_has_been_removed_from_the"
+msgstr "Acest sunet a fost eliminat de pe severul de proveniență. Alege alt sunet."
+
+msgid "settings.sounds.disable_all_notification_sounds"
+msgstr "Dezactivează toate sunetele de notificare"
+
+msgid "settings.sounds.enable_disable_sounds_for_new_messages_a"
+msgstr "Activează/dezactivează sunetele pentru mesaje noi și apeluri primite."
+
+msgid "settings.sounds.incoming_ring"
+msgstr "Sunet pentru apel primit"
+
+msgid "settings.sounds.new_message"
+msgstr "Mesaj nou"
+
+msgid "settings.sounds.stream_started"
+msgstr "Stream pornit"
+
+msgid "settings.sounds.stream_stopped"
+msgstr "Stream oprit"
+
+msgid "settings.sounds.user_join"
+msgstr "Un utilizator se alătură"
+
+msgid "settings.sounds.user_leave"
+msgstr "Un utilizator pleacă"
+
+msgid "settings.sounds.viewer_join"
+msgstr "Un spectator se alătură"
+
+msgid "settings.sounds.viewer_leave"
+msgstr "Un spectator pleacă"
+
+msgid "settings.sounds.volume"
+msgstr "Volum"
+
+msgid "settings.streaming.allows_others_to_see_a_preview_of_your_s"
+msgstr "Permite-le celorlalți să vadă o previzualizare a stream-ului tău înainte de a se alătura."
+
+msgid "settings.streaming.show_stream_previews"
+msgstr "Afișează previzualizările stream-ului"
+
 msgid "settings.system"
 msgstr "Sistem"
+
+msgid "settings.view.make_discord_yours_only_with_nitro"
+msgstr "Exprimă-ți personalitatea pe Discord. Numai cu Nitro."
+
+msgid "settings.view.preview_theme"
+msgstr "Previzualizează tema"
+
+msgid "settings.voice_video"
+msgstr "Voce și video"
+
+msgid "sidebar.dms.official"
+msgstr "OFICIAL"
+
+msgid "sidebar.top.boost_goal"
+msgstr "Obiectiv de stimulare"
+
+msgid "sidebar.top.channels_and_roles"
+msgstr "Canale și roluri"
+
+msgid "sidebar.voice.connected_on_another_client"
+msgstr "Conectat prin alt client"
+
+msgid "signin.account_disabled"
+msgstr "Cont dezactivat"
+
+msgid "signin.account_scheduled_for_deletion"
+msgstr "Cont programat pentru ștergere"
+
+msgid "signin.check_your_phone"
+msgstr "Verifică-ți telefonul!"
+
+msgid "signin.email_or_phone"
+msgstr "E-mail sau număr de telefon"
+
+msgid "signin.enter_2fa_verification_code"
+msgstr "Introdu codul de verificare A2F"
+
+msgid "signin.field_required"
+msgstr "Acest câmp este obligatoriu."
+
+msgid "signin.forgot_your_password"
+msgstr "Ți-ai uitat parola?"
+
+msgid "signin.log_in_with_qr_code"
+msgstr "Autentifică-te prin cod QR"
+
+msgid "signin.multi_factor_authentication"
+msgstr "Autentificarea cu mai mulți factori"
+
+msgid "signin.need_an_account"
+msgstr "Ai nevoie de un cont?"
+
+msgid "signin.not_me_start_over"
+msgstr "N-am fost eu, ia-o de la capăt"
+
+msgid "signin.or_sign_in_with_a_passkey"
+msgstr "Sau autentifică-te cu o cheie de acces"
+
+msgid "signin.password"
+msgstr "Parolă"
+
+msgid "signin.register"
+msgstr "Înregistrează-te"
+
+msgid "signin.restore_account"
+msgstr "Restaurează-ți contul"
+
+msgid "signin.so_excited_to_see_you_again"
+msgstr "Suntem atât de încântați să te revedem!"
+
+msgid "signin.use_a_backup_code"
+msgstr "Folosește un cod de rezervă"
+
+msgid "signin.use_a_code_sent_to_your_phone"
+msgstr "Folosește un cod trimis pe telefon"
+
+msgid "signin.welcome_back"
+msgstr "Bine ai revenit!"
+
+msgid "spelling.add_to_dictionary"
+msgstr "Adaugă în dicționar"
+
+msgid "standard_theme.ash"
+msgstr "Cenușă"
+
+msgid "status.dnd_description"
+msgstr "Nu vei primi notificări pe desktop"
+
+msgid "status.do_not_disturb"
+msgstr "Nu deranja"
+
+msgid "status.for_15_minutes"
+msgstr "15 minute"
+
+msgid "status.for_1_hour"
+msgstr "1 oră"
+
+msgid "status.for_24_hours"
+msgstr "24 de ore"
+
+msgid "status.for_3_days"
+msgstr "Timp de 3 zile"
+
+msgid "status.for_8_hours"
+msgstr "8 ore"
+
+msgid "status.forever"
+msgstr "Permanent"
+
+msgid "status.idle"
+msgstr "Inactiv"
+
+msgid "status.invisible"
+msgstr "Invizibil"
+
+msgid "status.invisible_description"
+msgstr "Vei apărea offline"
+
+msgid "status.playing"
+msgstr "Joacă"
 
 msgid "status.today"
 msgstr "Astăzi"
 
+msgid "status.user_settings"
+msgstr "Setări utilizator"
+
+msgid "switcher.1_week"
+msgstr "1 săptămână"
+
+msgid "switcher.2_weeks"
+msgstr "2 săptămâni"
+
+msgid "switcher.3_days"
+msgstr "3 zile"
+
+msgid "switcher.add_another_answer"
+msgstr "Adaugă alt răspuns"
+
+msgid "switcher.allow_multiple_answers"
+msgstr "Permite răspunsuri multiple"
+
+msgid "switcher.create_a_poll"
+msgstr "Creează un sondaj"
+
+msgid "switcher.previous_channels"
+msgstr "Canale anterioare"
+
+msgid "switcher.what_question_do_you_want_to_ask"
+msgstr "Ce întrebare vrei să pui?"
+
+msgid "switcher.where_would_you_like_to_go"
+msgstr "Unde ai vrea să mergi?"
+
+msgid "tag_card.private_server"
+msgstr "Server privat"
+
+msgid "tag_card.the_server_has_limited_who_can_see_this"
+msgstr "Serverul a setat limite pentru cine poate vedea acest profil."
+
+msgid "tag_card.unable_to_load_server_profile"
+msgstr "Nu s-a putut încărca profilul pentru server"
+
+msgid "tag_card.unknown_server"
+msgstr "Server necunoscut"
+
+msgid "thread.any_changes_you_made_will_be_lost_if_you"
+msgstr "Schimbările făcute se vor pierde dacă ieși acum."
+
+msgid "thread.are_you_sure_you_want_to_go"
+msgstr "Sigur vrei să pleci?"
+
+msgid "thread.back_to_editing"
+msgstr "Înapoi la editare"
+
+msgid "thread.enter_a_message_to_start_the_conversatio"
+msgstr "Introdu un mesaj pentru a începe conversația!"
+
+msgid "thread.exit"
+msgstr "Ieși"
+
+msgid "thread.new_thread"
+msgstr "Fir nou"
+
+msgid "thread.only_people_you_invite_and_moderators_ca"
+msgstr "Numai moderatorii și invitații pot vedea"
+
+msgid "thread.private_thread"
+msgstr "Fir privat"
+
+msgid "timeline.view.jump_to_original_message"
+msgstr "Sari la mesajul original"
+
+msgid "timeline.view.jump_to_present"
+msgstr "Sari la prezent"
+
+msgid "timeline.view.this_is_the_beginning_of_this_server"
+msgstr "Acesta este începutul serverului."
+
+msgid "timeline.view.you_are_viewing_a_reply"
+msgstr "Vizualizezi un răspuns."
+
+msgid "timeline.view.you_re_viewing_older_messages"
+msgstr "Acum vezi mesaje vechi"
+
 msgid "uploads.got_it"
 msgstr "Am înțeles"
+
+msgid "uploads.you_can_add_comments_before_uploading"
+msgstr "Poți adăuga comentarii înainte de încărcare."
+
+msgid "window_bar.help"
+msgstr "Ajutor"
+
+msgid "window_bar.inbox"
+msgstr "Inbox"
+
+msgid "window_bar.jump_to_message"
+msgstr "Sari la mesaj"
+
+msgid "window_bar.mark_all_as_read"
+msgstr "Marchează tot ca citit"
+
+msgid "window_bar.unreads"
+msgstr "Necitite"

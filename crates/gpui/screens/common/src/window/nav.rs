@@ -3,7 +3,7 @@ use gpui::{
     SharedString, StatefulInteractiveElement, Styled, div, prelude::FluentBuilder, px,
 };
 use selixyyap_gpui_kit::{
-    NavItem, NavRail, NavSub, Scroller, Scrollbar, Separator, color, metrics, plain_theme,
+    NavItem, NavRail, NavSub, Scrollbar, Scroller, Separator, color, metrics, plain_theme,
 };
 
 use super::{NavGroup, NavSection};
@@ -13,6 +13,7 @@ use crate::{
 };
 
 const GROUP_GAP: f32 = 8.0;
+const SEPARATOR_BOTTOM: f32 = GROUP_GAP - metrics::SPACE_XXS;
 const TITLE_TOP: f32 = 8.0;
 const TITLE_BOTTOM: f32 = 4.0;
 
@@ -39,12 +40,15 @@ fn section(section: NavSection) -> AnyElement {
     let item = NavItem::new(section.id, section.label)
         .icon(section.icon)
         .selected(section.selected)
+        .danger(section.danger)
         .on_click(move |event, window, cx| press(event, window, cx));
     div()
         .id(SharedString::from(format!("nav-entry-{}", section.id)))
         .flex()
         .flex_col()
-        .when_some(section.anchor, |entry, anchor| entry.anchor_scroll(Some(anchor)))
+        .when_some(section.anchor, |entry, anchor| {
+            entry.anchor_scroll(Some(anchor))
+        })
         .child(item)
         .when(section.selected && !section.subs.is_empty(), |entry| {
             entry.child(subs(section.subs))
@@ -70,7 +74,7 @@ fn group<S>(ui: Ui<'_, S>, index: usize, group: NavGroup) -> AnyElement {
         .gap(px(metrics::SPACE_XXS))
         .pb(px(GROUP_GAP))
         .when(index > 0, |column| {
-            column.child(Separator::horizontal().mb(px(GROUP_GAP)))
+            column.child(Separator::horizontal().subtle().mb(px(SEPARATOR_BOTTOM)))
         })
         .children(title)
         .children(group.sections.into_iter().map(section))
@@ -79,9 +83,9 @@ fn group<S>(ui: Ui<'_, S>, index: usize, group: NavGroup) -> AnyElement {
 
 pub(super) fn column<S>(
     ui: Ui<'_, S>,
-    header: AnyElement,
-    search: AnyElement,
+    (header, search): (AnyElement, AnyElement),
     groups: Vec<NavGroup>,
+    footer: Option<AnyElement>,
     nav: &ScrollHandle,
 ) -> AnyElement {
     let ground = color(plain_theme(ui.cx).chat);
@@ -115,7 +119,8 @@ pub(super) fn column<S>(
                                 .into_iter()
                                 .enumerate()
                                 .map(|(index, entry)| group(ui, index, entry)),
-                        ),
+                        )
+                        .children(footer),
                 ),
         )
         .into_any_element()

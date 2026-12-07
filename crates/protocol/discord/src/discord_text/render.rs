@@ -1,4 +1,4 @@
-use super::{channels::SharedPreviews, *};
+use super::{channels::SharedPreviews, mutual_servers::mutual_servers, source::kept_source, *};
 use selixyyap_discord::message::MentionTarget;
 use selixyyap_discord::ready::Access;
 
@@ -98,6 +98,7 @@ pub(super) fn found(
             .map(|style| Arc::new(style.into())),
         color: server.and_then(|server| discord.color(server, &message.author_id)),
         bot: message.bot,
+        source: kept_source(&message.content, &body),
         body,
         author,
         formatted: ordinary,
@@ -109,12 +110,14 @@ pub(super) fn found(
             .iter()
             .filter(|attachment| attachment.shown == Shown::Message)
             .map(|attachment| Attachment {
+                id: attachment.id.clone(),
                 name: attachment.name.clone(),
                 size: attachment.size,
                 image: attachment.image,
                 dimensions: attachment.dimensions,
                 preview: None,
                 preview_failed: false,
+                text: Default::default(),
                 fetch: Default::default(),
                 placement: Placement::Message,
                 spoiler: attachment.spoiler,
@@ -187,15 +190,35 @@ pub(super) fn chat_voice(message: &Message) -> Option<selixyyap_model::chat::Voi
         })
 }
 
+fn poll_card(
+    outcome: &selixyyap_discord::message::PollOutcome,
+) -> Option<selixyyap_model::chat::PollCard> {
+    use selixyyap_model::chat::PollCard;
+    if outcome.unvoted {
+        return Some(PollCard::NoVotes);
+    }
+    let victor = |(text, percent): &(String, u64)| PollCard::Victor {
+        text: text.clone(),
+        percent: *percent,
+        emoji: outcome.emoji.as_ref().map(|(key, _)| key.clone()),
+    };
+    let won = outcome.winner.as_ref().map(victor);
+    won.or(outcome.tie.map(PollCard::Tie))
+}
+
 pub(super) fn chat_notice(message: &Message) -> Option<selixyyap_model::chat::Notice> {
-    use selixyyap_model::chat::NoticeKind;
+    use selixyyap_model::chat::{NoticeKind, PollOutcome};
     use selixyyap_discord::message::Notice;
     let kind = match message.notice.as_ref()? {
         Notice::Pinned(id) => NoticeKind::Pinned(id.as_ref().map(|id| format!("d:{id}"))),
         Notice::Joined => NoticeKind::Joined,
         Notice::ThreadStarted => NoticeKind::ThreadStarted,
         Notice::Call => NoticeKind::Call,
-        Notice::PollResult => NoticeKind::PollResult,
+        Notice::PollResult(outcome) => NoticeKind::PollResult(PollOutcome {
+            question: outcome.question.clone(),
+            item: outcome.message.as_ref().map(|id| format!("d:{id}")),
+            card: poll_card(outcome),
+        }),
     };
     Some(selixyyap_model::chat::Notice {
         kind,
@@ -343,13 +366,23 @@ pub(super) fn hits_in(discord: &Discord, guild: &str, messages: &[Message]) -> V
 
 pub(super) fn custom_emoji(message: &Message) -> Vec<CustomEmoji> {
     let mut found = emoji_in(&message.content);
-    for card in &message.components {
-        for text in card.texts().chain(card.rows.iter().flat_map(button_emoji)) {
-            for emoji in emoji_in(text) {
-                if !found.iter().any(|known| known.id == emoji.id) {
-                    found.push(emoji);
-                }
-            }
+    let cards = message
+        .components
+        .iter()
+        .flat_map(|card| card.texts().chain(card.rows.iter().flat_map(button_emoji)));
+    let embeds = message.embeds.iter().flat_map(|embed| {
+        let fields = embed
+            .fields
+            .iter()
+            .flat_map(|field| [field.name.as_str(), field.value.as_str()]);
+        [&embed.title, &embed.description]
+            .into_iter()
+            .filter_map(Option::as_deref)
+            .chain(fields)
+    });
+    for emoji in cards.chain(embeds).flat_map(emoji_in) {
+        if !found.iter().any(|known| known.id == emoji.id) {
+            found.push(emoji);
         }
     }
     let reactions = message.reactions.iter().filter_map(|reaction| {
@@ -364,7 +397,12 @@ pub(super) fn custom_emoji(message: &Message) -> Vec<CustomEmoji> {
             let (key, id) = answer.emoji.as_ref()?;
             Some((key, id.as_deref()?))
         });
-    for (key, id) in reactions.chain(answers) {
+    let victor = match &message.notice {
+        Some(selixyyap_discord::message::Notice::PollResult(outcome)) => outcome.emoji.as_ref(),
+        _ => None,
+    };
+    let victor = victor.and_then(|(key, id)| Some((key, id.as_deref()?)));
+    for (key, id) in reactions.chain(answers).chain(victor) {
         if !found.iter().any(|known| known.id == id) {
             found.push(CustomEmoji {
                 text: key.clone(),
@@ -610,25 +648,7 @@ pub(super) fn chat_profile(
         server_icon: server
             .filter(|_| profile.joined.is_some())
             .and_then(|server| server.icon.clone()),
-        servers: profile
-            .mutual_servers
-            .into_iter()
-            .filter_map(|mutual| {
-                let server = snapshot
-                    .servers
-                    .iter()
-                    .find(|server| server.id == mutual.id)?;
-                Some(ProfileServer {
-                    id: discord::server_id(&server.id),
-                    name: server.name.clone(),
-                    icon: server.icon.clone(),
-                    banner: server.banner.clone(),
-                    members: server.member_count,
-                    channels: server.text_channels.len() + server.voice_channels.len(),
-                    nick: mutual.nick,
-                })
-            })
-            .collect(),
+        servers: mutual_servers(&snapshot.servers, profile.mutual_servers),
         friends: profile
             .mutual_friends
             .into_iter()
@@ -667,6 +687,8 @@ pub(super) fn chat_profile(
                         id: game.id,
                         name: game.name,
                         icon: game.icon,
+                        cover: game.cover,
+                        tags: game.tags,
                         comment: game.comment,
                     })
                     .collect(),
@@ -719,12 +741,8 @@ pub(super) fn chat_card(
 ) -> Card {
     use selixyyap_discord::components::{Beside as DiscordBeside, Row, Style};
     let button = |button: &selixyyap_discord::components::Button| CardButton {
-        label: match &button.emoji {
-            Some(emoji) => format!("{} {}", discord.render(server, emoji), button.label)
-                .trim_end()
-                .to_owned(),
-            None => button.label.clone(),
-        },
+        label: button.label.clone(),
+        emoji: button.emoji.as_ref().map(|emoji| discord.render(server, emoji)),
         style: match button.style {
             Style::Primary => ButtonStyle::Primary,
             Style::Secondary => ButtonStyle::Secondary,
@@ -797,40 +815,10 @@ pub(super) fn chat_card(
     }
 }
 
-pub(super) fn chat_embed(
-    discord: &Discord,
-    server: Option<&selixyyap_discord::ready::Server>,
-    embed: &selixyyap_discord::embed::Embed,
-) -> Embed {
-    let text = |text: &Option<String>| text.clone().unwrap_or_default();
-    Embed {
-        color: embed.color,
-        provider: text(&embed.provider),
-        author: text(&embed.author),
-        title: text(&embed.title),
-        url: text(&embed.url),
-        description: embed
-            .description
-            .as_deref()
-            .map(|description| discord.render(server, description))
-            .unwrap_or_default(),
-        fields: embed
-            .fields
-            .iter()
-            .map(|field| EmbedField {
-                name: field.name.clone(),
-                value: discord.render(server, &field.value),
-                inline: field.inline,
-            })
-            .collect(),
-        footer: text(&embed.footer),
-        video: embed.video,
-    }
-}
-
 pub(super) fn chat_member(member: ListedMember) -> ChatMember {
     ChatMember {
         bot: member.bot,
+        verified_app: member.verified_app,
         id: member.user_id,
         name: member.name,
         username: member.username,
@@ -878,11 +866,33 @@ mod tests {
     use super::*;
 
     #[test]
-    fn an_animated_emoji_is_asked_for_as_a_gif() {
+    fn the_emoji_of_an_embed_are_pictured() {
+        let message = selixyyap_discord::message::parse(&serde_json::json!({
+            "id": "1",
+            "channel_id": "2",
+            "type": 0,
+            "content": "",
+            "author": {"id": "3", "username": "ann"},
+            "embeds": [{
+                "title": "<:title:11>",
+                "description": "<:text:12>",
+                "fields": [{"name": "<:name:13>", "value": "<a:value:14>"}],
+            }],
+        }))
+        .expect("a message");
+        let ids: Vec<String> = custom_emoji(&message)
+            .into_iter()
+            .map(|emoji| emoji.id)
+            .collect();
+        assert_eq!(ids, ["11", "12", "13", "14"]);
+    }
+
+    #[test]
+    fn an_animated_emoji_is_asked_for_as_an_animated_webp() {
         let moving = emoji_in("hi <a:party:7>");
         assert!(moving[0].animated);
         assert!(
-            moving[0].picture.contains("/emojis/7.gif"),
+            moving[0].picture.contains("/emojis/7.webp?") && moving[0].picture.ends_with("&animated=true"),
             "{}",
             moving[0].picture
         );

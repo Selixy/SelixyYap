@@ -28,5 +28,6 @@ cx.new(|cx| Viewer::new(session, window, cx))
 largeur. `Members::set_hidden` masque la liste. `Results` et `ThreadPanel` prennent la droite
 tant que le cœur montre une recherche ou un fil. `Forum` prend la place des messages d'un salon
 forum. `Pinned`, `Threads`, `PersonCard` et `Viewer` ne prennent aucune place et se posent en
-derniers enfants de la racine de la fenêtre, dans cet ordre ; `Pinned::set_top` et
-`Threads::set_top` disent ce qui est au-dessus de l'en-tête.
+derniers enfants de la racine de la fenêtre, dans cet ordre ; `Pinned::set_place` et
+`Threads::set_place` disent ce qui est au-dessus de l'en-tête et donnent le coin que retient leur
+bouton de l'en-tête (`HeaderAnchors` de la conversation), où le popout s'aligne à l'ouverture.

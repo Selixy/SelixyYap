@@ -26,6 +26,19 @@ impl Texture {
         self.image()
     }
 
+    pub fn show_made(
+        &mut self,
+        key: String,
+        make: impl FnOnce() -> Picture,
+        window: &mut Window,
+    ) -> Option<Arc<RenderImage>> {
+        if self.key.as_ref() != Some(&key) {
+            self.replace(&make(), window);
+            self.key = Some(key);
+        }
+        self.image()
+    }
+
     pub fn replace(&mut self, picture: &Picture, window: &mut Window) {
         self.clear(window);
         let cache = Pictures::default();

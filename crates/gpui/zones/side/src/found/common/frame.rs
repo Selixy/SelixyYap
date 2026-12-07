@@ -1,5 +1,8 @@
-use gpui::{App, Div, FontWeight, ParentElement, SharedString, Styled, div, px};
-use selixyyap_gpui_kit::{Glyph, Icon, Spinner, color, metrics, theme};
+use gpui::{
+    App, Div, FontWeight, ParentElement, SharedString, Styled, div, prelude::FluentBuilder, px,
+};
+use selixyyap_core::i18n::tr;
+use selixyyap_gpui_kit::{Glyph, Icon, Spinner, color, metrics, positive_text_color, theme};
 
 const NOTE_ICON: f32 = 40.;
 
@@ -43,7 +46,7 @@ fn centered(words: String, cx: &App) -> Div {
         .child(div().w_full().child(words))
 }
 
-pub fn note(icon: Option<Icon>, words: impl Into<String>, cx: &App) -> Div {
+pub fn note(icon: Option<Icon>, words: impl Into<String>, loud: bool, cx: &App) -> Div {
     let glyph = icon.map(|icon| {
         Glyph::new(icon)
             .size(NOTE_ICON)
@@ -56,7 +59,13 @@ pub fn note(icon: Option<Icon>, words: impl Into<String>, cx: &App) -> Div {
         .w_full()
         .pt(px(metrics::SPACE_MD))
         .children(glyph)
-        .child(centered(words.into(), cx))
+        .child(centered(words.into(), cx).when(loud, |words| {
+            words
+                .text_size(px(metrics::TEXT_SIZE))
+                .line_height(px(metrics::NAV_LINE_HEIGHT))
+                .font_weight(FontWeight::MEDIUM)
+                .text_color(color(theme(cx).text))
+        }))
 }
 
 pub fn waiting(words: &'static str, cx: &App) -> Div {
@@ -68,4 +77,33 @@ pub fn waiting(words: &'static str, cx: &App) -> Div {
         .pt(px(metrics::SPACE_LG))
         .child(Spinner::new("found-waiting"))
         .child(centered(words.to_owned(), cx))
+}
+
+pub fn tip(words: &'static str, cx: &App) -> Div {
+    let theme = theme(cx);
+    let pro = div()
+        .font_weight(FontWeight::SEMIBOLD)
+        .line_height(px(metrics::SMALL_LINE_HEIGHT))
+        .text_color(positive_text_color(cx))
+        .child(tr("header_popovers.protip"));
+    let body = div()
+        .line_height(px(metrics::TINY_LINE_HEIGHT))
+        .text_color(color(theme.secondary))
+        .child(words);
+    div()
+        .flex()
+        .flex_none()
+        .flex_col()
+        .items_center()
+        .w_full()
+        .p(px(metrics::SPACE_MD))
+        .bg(color(theme.button_default))
+        .text_center()
+        .text_size(px(metrics::SMALL_TEXT_SIZE))
+        .child(
+            div()
+                .py(px(metrics::PROTIP_PADDING))
+                .child(pro)
+                .child(body),
+        )
 }

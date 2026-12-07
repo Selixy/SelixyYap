@@ -3,11 +3,464 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language: nl\n"
 
+msgid "Add Reactions"
+msgstr "Reacties toevoegen"
+
+msgid "Administrator"
+msgstr "Beheerder"
+
+msgid "Advanced Permissions"
+msgstr "Geavanceerde machtigingen"
+
+msgid "Allow members to change this server's name, switch regions, view all invites, add apps to this server and create and update AutoMod rules."
+msgstr "Leden kunnen de naam van deze server wijzigen, een andere regio kiezen, alle uitnodigingen bekijken, apps toevoegen in deze server en AutoMod-regels opstellen en updaten."
+
+msgid "Allow members to create invite-only threads in this channel."
+msgstr "Leden toestaan om op dit kanaal threads te creëren alleen voor genodigden."
+
+msgid "Allow members to create invite-only threads."
+msgstr "Leden toestaan om threads alleen voor genodigden te creëren."
+
+msgid "Allow members to create threads that everyone in a channel can view."
+msgstr "Leden toestaan om threads te creëren die iedereen op een kanaal kan zien."
+
+msgid "Allow members to create threads that everyone in this channel can view."
+msgstr "Leden toestaan om threads te creëren die iedereen op dit kanaal kan zien."
+
+msgid "Allow members to send messages in text channels and create posts in forum channels."
+msgstr "Leden kunnen berichten versturen in tekstkanalen en posts maken op forumkanalen."
+
+msgid "Allow members to send messages in threads and in posts on forum channels."
+msgstr "Leden kunnen berichten sturen in threads en posts op forumkanalen."
+
+msgid "Allow members to send messages in threads under this channel."
+msgstr "Leden toestaan om berichten te sturen in threads onder dit kanaal."
+
+msgid "Allows apps that members have added to their account to post messages in this channel. When disabled, the messages will be private."
+msgstr "Maakt het mogelijk voor apps die door leden aan hun accounts zijn toegevoegd om berichten te posten in dit kanaal. Als je geen toestemming geeft, zijn de berichten privé."
+
+msgid "Allows apps that members have added to their account to post messages. When disabled, the messages will be private."
+msgstr "Maakt het mogelijk voor apps die door leden aan hun accounts zijn toegevoegd om berichten te posten. Als je geen toestemming geeft, zijn de berichten privé."
+
+msgid "Allows links that members share to show embedded content in text channels."
+msgstr "Staat links toe waarmee leden ingesloten content kunnen delen in tekstkanalen."
+
+msgid "Allows links that members share to show embedded content in this channel."
+msgstr "Staat links toe waarmee leden ingesloten content kunnen delen in dit kanaal."
+
+msgid "Allows members to add custom emoji, stickers, and sounds in this server."
+msgstr "Leden kunnen gepersonaliseerde emoji's, stickers en geluiden toevoegen aan deze server."
+
+msgid "Allows members to add new emoji reactions to a message in this channel. If this permission is disabled, members can still react using any existing reactions on a message."
+msgstr "Leden kunnen nieuwe emojireacties toevoegen aan berichten in dit kanaal. Als deze machtiging is uitgeschakeld, kunnen leden nog steeds reageren op de bestaande manieren."
+
+msgid "Allows members to add new emoji reactions to a message. If this permission is disabled, members can still react using any existing reactions on a message."
+msgstr "Leden kunnen nieuwe emojireacties toevoegen aan berichten. Als deze machtiging is uitgeschakeld, kunnen leden nog steeds reageren op de bestaande manieren."
+
+msgid "Allows members to change the nicknames of other members."
+msgstr "Leden kunnen de bijnaam van andere leden wijzigen."
+
+msgid "Allows members to change their own nickname, a custom name for just this server."
+msgstr "Leden kunnen hun bijnaam wijzigen, een persoonlijke naam voor alleen deze server."
+
+msgid "Allows members to change this channel’s name, description, and text settings. They can also delete the channel."
+msgstr "Leden kunnen de naam, beschrijving en tekstinstellingen van dit kanaal aanpassen. Ze kunnen het kanaal ook verwijderen."
+
+msgid "Allows members to change this channel’s permissions."
+msgstr "Leden kunnen de machtigingen voor dit kanaal aanpassen."
+
+msgid "Allows members to create and edit voice channel status."
+msgstr "Leden kunnen de status van een spraakkanaal creëren en bewerken."
+
+msgid "Allows members to create new roles and edit or delete roles lower than their highest role. Also allows members to change permissions of individual channels that they have access to."
+msgstr "Leden kunnen nieuwe rollen aanmaken en rollen die lager zijn dan hun hoogste rol aanpassen of verwijderen. Daarnaast kunnen leden rechten aanpassen van afzonderlijke kanalen waartoe ze toegang hebben."
+
+msgid "Allows members to create polls in this channel."
+msgstr "Leden kunnen peilingen aanmaken in dit kanaal"
+
+msgid "Allows members to create, edit, or delete channels."
+msgstr "Leden kunnen kanalen aanmaken, aanpassen of verwijderen."
+
+msgid "Allows members to create, edit, or delete webhooks in this channel, which can post messages from other apps or sites."
+msgstr "Leden kunnen webhooks in dit kanaal aanmaken, aanpassen of verwijderen, waarmee berichten van andere apps of sites kunnen worden gepost in deze server."
+
+msgid "Allows members to create, edit, or delete webhooks, which can post messages from other apps or sites into this server."
+msgstr "Leden kunnen webhooks aanmaken, aanpassen of verwijderen, waarmee berichten van andere apps of sites kunnen worden gepost in deze server."
+
+msgid "Allows members to deafen other members in voice channels, which means they won’t be able to speak or hear others."
+msgstr "Leden kunnen ervoor zorgen dat andere leden op spraakkanalen niet kunnen praten of anderen kunnen horen."
+
+msgid "Allows members to delete or remove embeds from messages by other members in this channel."
+msgstr "Hiermee kunnen leden embeds verwijderen uit berichten van andere leden in dit kanaal."
+
+msgid "Allows members to delete or remove embeds from messages by other members."
+msgstr "Hiermee kunnen leden embeds verwijderen uit berichten van andere leden."
+
+msgid "Allows members to disconnect or move other members between voice channels that the member with this permission has access to."
+msgstr "Leden kunnen de verbinding met andere leden verbreken of andere leden verplaatsen tussen spraakkanalen waar de gebruiker met deze machtiging toegang tot heeft."
+
+msgid "Allows members to edit and cancel events."
+msgstr "Leden kunnen evenementen aanpassen en annuleren."
+
+msgid "Allows members to edit or remove custom emoji, stickers, and sounds in this server."
+msgstr "Leden kunnen gepersonaliseerde emoji's, stickers en geluiden bewerken of verwijderen op deze server."
+
+msgid "Allows members to invite new people to this server via a direct invite link to this channel."
+msgstr "Leden kunnen nieuwe mensen uitnodigen voor deze server via een directe uitnodigingslink voor dit kanaal."
+
+msgid "Allows members to invite new people to this server."
+msgstr "Leden kunnen nieuwe mensen uitnodigen voor deze server."
+
+msgid "Allows members to join voice channels and hear others."
+msgstr "Leden hebben toegang tot spraakkanalen, waar ze anderen kunnen horen."
+
+msgid "Allows members to mute other members in voice channels for everyone."
+msgstr "Leden kunnen andere leden voor iedereen dempen in spraakkanalen."
+
+msgid "Allows members to permanently ban and delete the message history of other members from this server."
+msgstr "Leden mogen andere leden van deze server permanent verbannen en hun berichtgeschiedenis wissen."
+
+msgid "Allows members to pin or unpin any message in this channel."
+msgstr "Leden kunnen elk bericht vastpinnen of vastpinnen ongedaan maken in dit kanaal."
+
+msgid "Allows members to pin or unpin any message."
+msgstr "Leden kunnen elk bericht vastpinnen of vastpinnen ongedaan maken."
+
+msgid "Allows members to read previous messages sent in channels. If this permission is disabled, members only see messages sent when they are online. This does not fully apply to threads and forum posts."
+msgstr "Leden kunnen berichten bekijken die eerder zijn verstuurd in kanalen. Als deze machtiging is uitgeschakeld, zien leden alleen berichten als ze online zijn. Dit geldt niet volledig voor threads en forumberichten."
+
+msgid "Allows members to read previous messages sent in this channel. If this permission is disabled, members only see messages sent when they are online."
+msgstr "Leden kunnen berichten bekijken die eerder zijn verstuurd in dit kanaal. Als deze machtiging is uitgeschakeld, zien leden alleen berichten als ze online zijn."
+
+msgid "Allows members to rename, delete, close, and turn on slow mode for threads and posts. They can also view private threads."
+msgstr "Leden kunnen threads en posts hernoemen, verwijderen en sluiten en de langzame modus voor threads en posts aanzetten. Ze kunnen ook privéthreads bekijken."
+
+msgid "Allows members to rename, delete, close, and turn on slow mode for threads in this channel. They can also view private threads."
+msgstr "Leden kunnen threads en posts hernoemen, verwijderen en sluiten en de langzame modus voor threads in dit kanaal aanzetten. Ze kunnen ook privéthreads bekijken."
+
+msgid "Allows members to send messages in this channel without being affected by slowmode."
+msgstr "Stelt leden in staat berichten te versturen in dit kanaal zonder dat ze worden beïnvloed door de slow-modus."
+
+msgid "Allows members to send messages in this channel."
+msgstr "Leden kunnen berichten versturen in dit kanaal."
+
+msgid "Allows members to send messages without being affected by slowmode."
+msgstr "Stelt leden in staat berichten te versturen zonder dat ze worden beïnvloed door de slow-modus."
+
+msgid "Allows members to send sounds from server soundboard."
+msgstr "Leden kunnen geluiden versturen van het Soundboard op de server."
+
+msgid "Allows members to send text-to-speech messages by starting a message with /tts. These messages can be heard by anyone focused on the channel."
+msgstr "Leden kunnen tekst-naar-spraakberichten verzenden door een bericht te beginnen met /tts. Deze berichten kunnen door iedereen worden beluisterd die op het kanaal is afgestemd."
+
+msgid "Allows members to send text-to-speech messages in this channel by starting a message with /tts. These messages can be heard by anyone focused on this channel."
+msgstr "Leden kunnen tekst-naar-spraakberichten verzenden in dit kanaal door een bericht te beginnen met /tts. Deze berichten kunnen door iedereen worden beluisterd die op dit kanaal is afgestemd."
+
+msgid "Allows members to send voice messages in this channel. Requires the \"Attach Files\" permission as well."
+msgstr "Leden kunnen spraakberichten versturen in dit kanaal. Hiervoor is ook de machtiging 'Bestanden bijvoegen' vereist."
+
+msgid "Allows members to send voice messages."
+msgstr "Leden kunnen spraakberichten versturen."
+
+msgid "Allows members to share their video, screen share, or stream a game in this server."
+msgstr "Leden kunnen hun video delen, schermdelen, of een game streamen in deze server."
+
+msgid "Allows members to speak in voice channels by simply talking. If this permission is disabled, members are required to use Push-to-talk. Good for controlling background noise or noisy members."
+msgstr "Leden kunnen praten in spraakkanalen door simpelweg te beginnen met praten. Als deze machtiging is uitgeschakeld, moeten leden gebruikmaken van push-to-talk. Zeer geschikt bij achtergrondgeluid of lawaaierige leden."
+
+msgid "Allows members to talk in voice channels. If this permission is disabled, members are default muted until somebody with the “Mute Members” permission un-mutes them."
+msgstr "Leden kunnen praten in spraakkanalen. Als deze machtiging is uitgeschakeld, worden leden automatisch gedempt tot iemand die hiertoe gemachtigd is dit ongedaan maakt."
+
+msgid "Allows members to upload files or media in text channels."
+msgstr "Leden kunnen bestanden of media uploaden in tekstkanalen."
+
+msgid "Allows members to upload files or media in this channel."
+msgstr "Leden kunnen bestanden of media uploaden in dit kanaal."
+
+msgid "Allows members to use @everyone (everyone in the server) or @here (only online members in that channel). They can also @mention all roles, even if the role’s “Allow anyone to mention this role” permission is disabled."
+msgstr "Leden kunnen @everyone (iedereen in de server) of @here (alleen online leden in het kanaal) gebruiken. Ze kunnen ook alle rollen vermelden met @mention, zelfs als dat voor een rol is uitgeschakeld."
+
+msgid "Allows members to use @everyone or @here (only online members) in this channel. They can also @mention all roles in this channel, even if the role’s “Allow anyone to mention this role” permission is disabled."
+msgstr "Leden kunnen @everyone of @here (alleen online leden) gebruiken in dit kanaal. Ze kunnen ook alle rollen vermelden met @mention, zelfs als dat voor een rol is uitgeschakeld."
+
+msgid "Allows members to use Activities in this channel."
+msgstr "Leden mogen activiteiten gebruiken in dit kanaal."
+
+msgid "Allows members to use commands from applications in this channel, including slash commands and context menu commands."
+msgstr "Staat leden toe om machtigingen van opdrachten te gebruiken op dit kanaal, inclusief slashopdrachten en contextmenuopdrachten."
+
+msgid "Allows members to use commands from applications, including slash commands and context menu commands."
+msgstr "Staat leden toe om machtigingen van opdrachten te gebruiken, inclusief slashopdrachten en contextmenuopdrachten."
+
+msgid "Allows members to use emoji from other servers in this channel, if they’re a Discord Nitro member."
+msgstr "Leden kunnen emoji van andere servers in dit kanaal gebruiken als ze een Discord Nitro-abonnement hebben."
+
+msgid "Allows members to use emoji from other servers, if they’re a Discord Nitro member."
+msgstr "Leden kunnen emoji van andere servers gebruiken als ze een Discord Nitro-abonnement hebben."
+
+msgid "Allows members to use sounds from other servers, if they're a Discord Nitro member."
+msgstr "Leden kunnen geluiden van andere servers gebruiken als ze een Discord Nitro-abonnement hebben."
+
+msgid "Allows members to use stickers from other servers in this channel, if they’re a Discord Nitro member."
+msgstr "Leden kunnen stickers van andere servers in dit kanaal gebruiken als ze een Discord Nitro-abonnement hebben."
+
+msgid "Allows members to use stickers from other servers, if they’re a Discord Nitro member."
+msgstr "Leden kunnen stickers van andere servers gebruiken als ze een Discord Nitro-abonnement hebben."
+
+msgid "Allows members to view a record of who made which changes in this server."
+msgstr "Leden kunnen zien wie iets heeft aangepast in deze server."
+
+msgid "Allows members to view channels by default (excluding private channels)."
+msgstr "Leden kunnen standaard kanalen bekijken (exclusief privékanalen)."
+
+msgid "Allows members to view this channel by default."
+msgstr "Leden kunnen standaard dit kanaal bekijken."
+
+msgid "Allows members to view this channel by default. Disabling this for @everyone will make this channel private."
+msgstr "Leden kunnen standaard dit kanaal bekijken. Door dit uit te schakelen voor @everyone wordt dit een privékanaal."
+
+msgid "Apps Permissions"
+msgstr "Appstoestemming"
+
+msgid "Ban Members"
+msgstr "Leden verbannen"
+
+msgid "Bypass Slowmode"
+msgstr "Slow-modus omzeilen"
+
+msgid "Change Nickname"
+msgstr "Verander gebruikersnaam"
+
+msgid "Connect"
+msgstr "Verbinden"
+
+msgid "Create Expressions"
+msgstr "Uitdrukkingen creëren"
+
+msgid "Create Polls"
+msgstr "Peilingen aanmaken"
+
+msgid "Create Private Threads"
+msgstr "Privéthreads creëren"
+
+msgid "Create Public Threads"
+msgstr "Openbare threads creëren"
+
+msgid "Deafen Members"
+msgstr "Geluid van leden onhoorbaar maken"
+
+msgid "Embed Links"
+msgstr "Ingesloten links"
+
+msgid "Events Permissions"
+msgstr "Evenementrechten"
+
+msgid "General Channel Permissions"
+msgstr "Algemene kanaalmachtigingen"
+
+msgid "General Server Permissions"
+msgstr "Algemene servermachtigingen"
+
+msgid "Joined Discord (Newest first)"
+msgstr "Lid geworden van Discord (nieuwste eerst)"
+
+msgid "Joined Discord (Oldest first)"
+msgstr "Lid geworden van Discord (oudste eerst)"
+
+msgid "Kick will remove other members from this server. Kicked members will be able to rejoin if they have another invite. If the server enables Member Requirements, this permission enables the ability to approve or reject members who request to join."
+msgstr "Als je leden verwijdert, verdwijnen ze van deze server. Verwijderde leden kunnen zich opnieuw aansluiten als ze een nieuwe uitnodiging hebben ontvangen. Als de optie 'Vereisten voor leden' is ingeschakeld op de server, stelt deze machtiging je in staat om leden die willen meedoen goed of af te keuren."
+
+msgid "Kick, Approve, and Reject Members"
+msgstr "Leden verwijderen, goedkeuren en afwijzen"
+
+msgid "Manage Channel"
+msgstr "Kanaal beheren"
+
+msgid "Manage Channels"
+msgstr "Kanalen beheren"
+
+msgid "Manage Events"
+msgstr "Evenementen beheren"
+
+msgid "Manage Expressions"
+msgstr "Uitdrukkingen beheren"
+
+msgid "Manage Nicknames"
+msgstr "Gebruikersnamen beheren"
+
+msgid "Manage Permissions"
+msgstr "Rechten beheren"
+
+msgid "Manage Server"
+msgstr "Server beheren"
+
+msgid "Manage Threads"
+msgstr "Threads beheren"
+
+msgid "Manage Threads and Posts"
+msgstr "Threads en posts beheren"
+
+msgid "Manage Webhooks"
+msgstr "Webhooks beheren"
+
+msgid "Member Since (Newest first)"
+msgstr "Lid sinds (nieuwste eerst)"
+
+msgid "Member Since (Oldest first)"
+msgstr "Lid sinds (oudste eerst)"
+
+msgid "Membership Permissions"
+msgstr "Lidmaatschapsmachtigingen"
+
+msgid "Move Members"
+msgstr "Leden verplaatsen"
+
+msgid "Mute Members"
+msgstr "Microfoon van leden dempen"
+
+msgid "Pin Messages"
+msgstr "Bericht vastpinnen"
+
+msgid "Read Message History"
+msgstr "Berichtgeschiedenis lezen"
+
+msgid "Send Messages"
+msgstr "Berichten verzenden"
+
+msgid "Send Messages and Create Posts"
+msgstr "Berichten sturen en posts maken"
+
+msgid "Send Messages in Threads"
+msgstr "Berichten sturen in threads"
+
+msgid "Send Messages in Threads and Posts"
+msgstr "Berichten sturen in threads en posts"
+
+msgid "Send Text-to-Speech Messages"
+msgstr "Tekst-naar-spraakberichten verzenden"
+
+msgid "Send Voice Messages"
+msgstr "Spraakberichten versturen"
+
+msgid "Set Voice Channel Status"
+msgstr "Stel de status van een spraakkanaal in"
+
+msgid "Speak"
+msgstr "Spreken"
+
+msgid "Text Channel Permissions"
+msgstr "Tekstkanaalmachtigingen"
+
+msgid "Timeout Members"
+msgstr "Leden time-out geven"
+
+msgid "Use Activities"
+msgstr "Activiteiten gebruiken"
+
+msgid "Use External Apps"
+msgstr "Gebruik externe apps"
+
+msgid "Use External Emoji"
+msgstr "Externe emoji gebruiken"
+
+msgid "Use External Sounds"
+msgstr "Externe geluiden gebruiken"
+
+msgid "Use Soundboard"
+msgstr "Soundboard gebruiken"
+
+msgid "Use Voice Activity"
+msgstr "Spraakactivatie gebruiken"
+
+msgid "View Audit Log"
+msgstr "Audit-logboek weergeven"
+
+msgid "View Channel"
+msgstr "Kanaal bekijken"
+
+msgid "View Channels"
+msgstr "Kanalen bekijken"
+
+msgid "Voice Channel Permissions"
+msgstr "Spraakkanaalmachtigingen"
+
+msgid "When you put a user in timeout they will not be able to send messages in chat, reply within threads, react to messages, or speak in voice or Stage channels."
+msgstr "Wanneer je een gebruiker een time-out geeft, kan diegene geen berichten versturen in de chat, reageren binnen threads, reageren op berichten, of spreken in spraak- of podiumkanalen."
+
+msgid "account.active_account"
+msgstr "Actief account"
+
+msgid "account.add_an_account"
+msgstr "Voeg een account toe"
+
+msgid "account.log_out"
+msgstr "Afmelden"
+
+msgid "account.manage_accounts"
+msgstr "Accounts beheren"
+
 msgid "account.settings"
 msgstr "Instellingen"
 
+msgid "account.switch_accounts"
+msgstr "Van account wisselen"
+
+msgid "active_now.in_a_voice_channel"
+msgstr "Op een spraakkanaal"
+
+msgid "active_now.it_s_quiet_for_now"
+msgstr "Het is nog stil..."
+
+msgid "app.screens.manage_privacy"
+msgstr "Privacy beheren"
+
+msgid "app.screens.view_all_activity"
+msgstr "Alle activiteiten bekijken"
+
 msgid "bot_modal.choose_files"
 msgstr "Bestanden kiezen"
+
+msgid "bot_modal.make_a_selection"
+msgstr "Maak een selectie"
+
+msgid "browse_channels.search_channels"
+msgstr "Kanalen zoeken"
+
+msgid "browse_channels.you_must_unfollow_this_category_to_add_o"
+msgstr "Stop met het volgen van deze categorie om specifieke kanalen toe te voegen of te verwijderen."
+
+msgid "call.details.end_to_end_encrypted"
+msgstr "End-to-end-versleuteld"
+
+msgid "call.details.voice_privacy_code"
+msgstr "Spraakprivacycode"
+
+msgid "call.device.input"
+msgstr "Invoerapparaat"
+
+msgid "call.device.output"
+msgstr "Uitvoerapparaat"
+
+msgid "call.device.voice_settings"
+msgstr "Spraakinstellingen"
+
+msgid "call.dm.join_the_call"
+msgstr "Doe mee met het gesprek"
+
+msgid "call.dock.joining_voice"
+msgstr "Bezig met RTC-koppelen"
+
+msgid "call.dock.reconnecting_voice"
+msgstr "Bezig met RTC-koppelen"
+
+msgid "call.dock.voice_connected"
+msgstr "Spraak gekoppeld"
+
+msgid "call.dock.voice_disconnected"
+msgstr "Spraak ontkoppeld"
+
+msgid "call.layout.listening"
+msgstr "Aan het luisteren"
 
 msgid "call.layout.live"
 msgstr "LIVE"
@@ -15,23 +468,152 @@ msgstr "LIVE"
 msgid "call.layout.muted"
 msgstr "Geluid uit"
 
+msgid "call.person.user_volume"
+msgstr "Gebruikersvolume"
+
+msgid "call.share.source"
+msgstr "Bron"
+
 msgid "call.share.switch"
 msgstr "schakelaar"
+
+msgid "call.soundboard.soundboard_disabled_when_deafened"
+msgstr "Soundboard uitgeschakeld indien gedempt"
+
+msgid "call.soundboard.soundboard_disabled_when_server_muted"
+msgstr "Soundboard uitgeschakeld op gedempte server"
+
+msgid "channel_settings.add"
+msgstr "Toevoegen:"
+
+msgid "channel_settings.age_restricted_channel"
+msgstr "Leeftijdsgebonden kanaal"
+
+msgid "channel_settings.by_making_a_category_private_only_select"
+msgstr "Door een categorie privé te maken, zorg je ervoor dat alleen geselecteerde leden en rollen deze categorie kunnen bekijken. Gekoppelde kanalen in deze categorie worden automatisch gekoppeld aan deze instelling."
+
+msgid "channel_settings.by_making_a_channel_private_only_select"
+msgstr "Door een kanaal privé te maken, zorg je ervoor dat alleen geselecteerde leden en rollen dit kanaal kunnen bekijken."
+
+msgid "channel_settings.by_making_a_channel_private_only_select_2"
+msgstr "Door een kanaal privé te maken, zorg je ervoor dat alleen geselecteerde leden en rollen dit kanaal kunnen bekijken of er verbinding mee maken."
+
+msgid "channel_settings.category_settings"
+msgstr "Categorie-instellingen"
+
+msgid "channel_settings.channel_permissions"
+msgstr "Kanaalmachtigingen"
+
+msgid "channel_settings.delete_category"
+msgstr "Categorie verwijderen"
+
+msgid "channel_settings.delete_permission_settings"
+msgstr "Toestemmingsinstellingen verwijderen"
+
+msgid "channel_settings.let_everyone_know_how_to_use_this_channe"
+msgstr "Laat iedereen weten hoe je dit kanaal gebruikt!"
+
+msgid "channel_settings.okay"
+msgstr "Oké"
+
+msgid "channel_settings.pretty_sure_you_don_t_want_to_do_this"
+msgstr "Ik weet vrij zeker dat je dit niet wilt doen"
+
+msgid "channel_settings.private_category"
+msgstr "Privécategorie"
+
+msgid "channel_settings.private_channel"
+msgstr "Privékanaal"
+
+msgid "channel_settings.role_member"
+msgstr "Rol/Lid"
+
+msgid "channel_settings.slowmode_1h"
+msgstr "1 uur"
+
+msgid "channel_settings.slowmode_2h"
+msgstr "2 uur"
+
+msgid "channel_settings.slowmode_6h"
+msgstr "6 uur"
+
+msgid "channel_settings.sync_now"
+msgstr "Nu synchroniseren"
+
+msgid "channel_settings.use_permissions_to_customize_who_can_do"
+msgstr "Gebruik machtigingen om in te stellen wie wat kan doen in deze categorie."
+
+msgid "channel_settings.use_permissions_to_customize_who_can_do_2"
+msgstr "Gebruik machtigingen om in te stellen wie wat kan doen in dit kanaal."
+
+msgid "common.1_hour"
+msgstr "1 uur"
+
+msgid "common.4_hours"
+msgstr "4 uur"
+
+msgid "common.add_reaction"
+msgstr "Een reactie toevoegen"
 
 msgid "common.advanced"
 msgstr "Geavanceerd"
 
+msgid "common.appearance"
+msgstr "Weergave"
+
 msgid "common.block"
 msgstr "Blokkeren"
+
+msgid "common.boost_perks"
+msgstr "Boostvoordelen"
 
 msgid "common.cancel"
 msgstr "Annuleren"
 
+msgid "common.category_name"
+msgstr "Categorienaam"
+
+msgid "common.change_banner"
+msgstr "Banner wijzigen"
+
+msgid "common.change_custom_status"
+msgstr "Gepersonaliseerde status wijzigen"
+
+msgid "common.change_server_icon"
+msgstr "Serverpictogram wijzigen"
+
+msgid "common.channel"
+msgstr "Kanaal"
+
+msgid "common.channel_name"
+msgstr "Kanaalnaam"
+
+msgid "common.click_to_add_a_note"
+msgstr "Klik om een notitie toe te voegen"
+
 msgid "common.close"
 msgstr "Sluiten"
 
+msgid "common.connecting"
+msgstr "Verbinding maken…"
+
+msgid "common.copied"
+msgstr "Gekopieerd"
+
 msgid "common.copy"
 msgstr "Kopiëren"
+
+msgid "common.copy_link"
+msgstr "Kopieer link"
+
+msgid "common.copy_user_id"
+msgstr "Gebruiker-ID kopiëren"
+
+msgid "common.create_thread"
+msgstr "Thread creëren"
+
+msgid "common.custom_theme"
+msgstr "Aangepast thema"
 
 msgid "common.dark"
 msgstr "Donker"
@@ -39,8 +621,17 @@ msgstr "Donker"
 msgid "common.default"
 msgstr "Standaard"
 
+msgid "common.default_permissions"
+msgstr "Standaardrechten"
+
 msgid "common.delete"
 msgstr "Verwijderen"
+
+msgid "common.delete_message"
+msgstr "Bericht verwijderen"
+
+msgid "common.delete_server"
+msgstr "Server verwijderen"
 
 msgid "common.edit"
 msgstr "Bewerken"
@@ -48,8 +639,26 @@ msgstr "Bewerken"
 msgid "common.emoji"
 msgstr "Emoji's"
 
+msgid "common.end_poll_now"
+msgstr "Peiling nu beëindigen"
+
+msgid "common.engagement"
+msgstr "Betrokkenheid"
+
 msgid "common.exit_full_screen"
 msgstr "volledig scherm sluiten"
+
+msgid "common.forward"
+msgstr "Doorsturen"
+
+msgid "common.full_screen"
+msgstr "Volledig scherm"
+
+msgid "common.keep_current_permissions"
+msgstr "Huidige machtigingen behouden"
+
+msgid "common.leave_voice"
+msgstr "Spraakchat verlaten"
 
 msgid "common.light"
 msgstr "Licht"
@@ -57,8 +666,14 @@ msgstr "Licht"
 msgid "common.link"
 msgstr "link"
 
+msgid "common.mark_unread"
+msgstr "Markeren als ongelezen"
+
 msgid "common.medium"
 msgstr "Gemiddeld"
+
+msgid "common.member_since"
+msgstr "Lid sinds"
 
 msgid "common.mute"
 msgstr "geluid uitzetten"
@@ -81,23 +696,80 @@ msgstr "Volgende"
 msgid "common.none"
 msgstr "Geen"
 
+msgid "common.note_only_visible_to_you"
+msgstr "Opmerking (alleen zichtbaar voor jou)"
+
 msgid "common.off"
 msgstr "Uit"
+
+msgid "common.only_mentions"
+msgstr "Alleen @mentions"
 
 msgid "common.open"
 msgstr "openen"
 
+msgid "common.password"
+msgstr "Wachtwoord"
+
 msgid "common.preview"
 msgstr "VOORBEELD"
+
+msgid "common.reconnect"
+msgstr "Opnieuw verbinden"
+
+msgid "common.reply"
+msgstr "Antwoorden"
+
+msgid "common.roles_2"
+msgstr "Rollen"
+
+msgid "common.safety_setup"
+msgstr "Veiligheidsset-up"
 
 msgid "common.search"
 msgstr "zoeken"
 
+msgid "common.searching"
+msgstr "Bezig met zoeken…"
+
 msgid "common.send"
 msgstr "Verzenden"
 
+msgid "common.sending"
+msgstr "Bezig met versturen..."
+
+msgid "common.server_profile"
+msgstr "Serverprofiel"
+
+msgid "common.server_settings"
+msgstr "Serverinstellingen"
+
+msgid "common.set_a_custom_status"
+msgstr "Gepersonaliseerde status instellen"
+
 msgid "common.show_more"
 msgstr "Meer bekijken"
+
+msgid "common.soundboard"
+msgstr "Soundboard"
+
+msgid "common.sounds"
+msgstr "Geluiden"
+
+msgid "common.stop_watching"
+msgstr "Stoppen met kijken"
+
+msgid "common.sync_permissions"
+msgstr "Machtigingen synchroniseren"
+
+msgid "common.sync_permissions_2"
+msgstr "Machtigingen synchroniseren?"
+
+msgid "common.threads"
+msgstr "Threads"
+
+msgid "common.transfer_ownership"
+msgstr "Eigenaarschap overdragen"
 
 msgid "common.turn_off_camera"
 msgstr "Camera uitzetten"
@@ -111,20 +783,230 @@ msgstr "Onbekend"
 msgid "common.unmute"
 msgstr "geluid aanzetten"
 
+msgid "common.upload_emoji"
+msgstr "Emoji uploaden"
+
+msgid "common.upload_sticker"
+msgstr "Sticker uploaden"
+
+msgid "common.watch_stream"
+msgstr "Stream bekijken"
+
+msgid "common.wishlist"
+msgstr "Verlanglijst"
+
+msgid "common.you_cannot_modify_this_permission_becaus"
+msgstr "Je kunt deze machtiging niet wijzigen omdat geen van jouw rollen deze heeft."
+
+msgid "composer.cancel_reply"
+msgstr "Reactie annuleren"
+
+msgid "composer.create_poll"
+msgstr "Peiling aanmaken"
+
 msgid "composer.cut"
 msgstr "Knippen"
 
+msgid "composer.more_message_options"
+msgstr "Meer berichtopties"
+
 msgid "composer.more_options"
-msgstr "meer opties"
+msgstr "Meer opties"
+
+msgid "composer.open_gif_picker"
+msgstr "GIF-kiezer openen"
+
+msgid "composer.open_sticker_picker"
+msgstr "Stickerkiezer openen"
 
 msgid "composer.paste"
 msgstr "Plakken"
 
+msgid "composer.paste_plain"
+msgstr "Plakken als platte tekst"
+
 msgid "composer.select_all"
 msgstr "Alles selecteren"
 
+msgid "composer.send_message_button"
+msgstr "Knop 'Berichten verzenden'"
+
+msgid "composer.slash_commands"
+msgstr "Slashopdrachten"
+
+msgid "composer.spell_languages"
+msgstr "Talen"
+
+msgid "composer.spellcheck"
+msgstr "Spellingscontrole"
+
+msgid "composer.upload_a_file"
+msgstr "Een bestand uploaden"
+
+msgid "composer.use_apps"
+msgstr "Apps gebruiken"
+
+msgid "composer.you_do_not_have_permission_to_send_messa"
+msgstr "Je bent niet gemachtigd om berichten in dit kanaal te sturen."
+
+msgid "connecting.connection_problems_let_us_know"
+msgstr "Verbindingsproblemen? Laat het ons weten!"
+
+msgid "connecting.did_you_know"
+msgstr "Wist je dat..."
+
+msgid "connecting.tip.a_red_mic_icon_means_that"
+msgstr "Een rode microfoon betekent dat die persoon is gedempt door een serverbeheerder."
+
+msgid "connecting.tip.adjust_color_saturation_in_accessibility_settings"
+msgstr "Pas de kleurverzadiging aan in de toegankelijkheidsinstellingen."
+
+msgid "connecting.tip.change_each_participants_volume_by_right"
+msgstr "Wijzig het volume van individuele deelnemers door rechts op ze te klikken tijdens een oproep."
+
+msgid "connecting.tip.change_text_to_speech_speed_in"
+msgstr "Verander de tekst-naar-spraak-snelheid in de toegankelijkheidsinstellingen."
+
+msgid "connecting.tip.characters_like_and_will_narrow_quick"
+msgstr "Tekens zoals @, #, ! en * helpen met het vinden van Quick Switcher-opties."
+
+msgid "connecting.tip.click_a_server_name_in_the"
+msgstr "Klik op een servernaam in de emojikiezer om de emoji's van die server te verbergen."
+
+msgid "connecting.tip.click_the_compass_in_your_server"
+msgstr "Klik op het kompas in je serverlijst om nieuwe servers te vinden."
+
+msgid "connecting.tip.click_your_avatar_in_the_lower"
+msgstr "Klik op je avatar linksonder om een gepersonaliseerde status in te stellen."
+
+msgid "connecting.tip.customize_discords_appearance_in_the_user"
+msgstr "Pas het uiterlijk van Discord aan in het menu Gebruikersinstellingen."
+
+msgid "connecting.tip.discord_started_as_a_game_company"
+msgstr "Discords eerste schreden als gameontwikkelaar werden gezet met de mobiele game Fates Forever."
+
+msgid "connecting.tip.discord_was_almost_called_bonfire_before"
+msgstr "Discord was bijna door het leven gegaan als Bonfire, voordat we onze naam definitief kozen. Dat klonk lekker warm en gezellig."
+
+msgid "connecting.tip.discord_was_almost_called_wyvern_before"
+msgstr "Discord was bijna door het leven gegaan als Wyvern, voordat we onze naam definitief kozen. We zijn er niet trots op."
+
+msgid "connecting.tip.discords_official_birthday_is_may_13"
+msgstr "Discords officiële verjaardag is 13 mei 2015."
+
+msgid "connecting.tip.drag_and_drop_servers_on_top"
+msgstr "Versleep servers naar andere servers om servermappen te maken."
+
+msgid "connecting.tip.group_dms_can_have_up_to"
+msgstr "Groeps-pb's kunnen tot tien leden hebben."
+
+msgid "connecting.tip.hide_muted_channels_in_a_server"
+msgstr "Verberg gedempte kanalen in een server door met rechts op de servernaam te klikken."
+
+msgid "connecting.tip.highlight_text_in_your_chat_bar"
+msgstr "Licht tekst uit in de chatbalk door woorden bijvoorbeeld vet of schuingedrukt te maken."
+
+msgid "connecting.tip.hover_a_gif_and_click_the"
+msgstr "Ga op een gifje staan en klik op de ster om hem toe te voegen aan je favorieten."
+
+msgid "connecting.tip.in_discords_early_days_light_theme"
+msgstr "In den beginne van Discord was het lichte thema het enige thema. Het donkere thema kwam pas in augustus 2015 ter wereld."
+
+msgid "connecting.tip.in_the_ancient_days_discord_started"
+msgstr "In de oude tijd begon Discord als browserapp."
+
+msgid "connecting.tip.link_your_favorite_social_media_accounts"
+msgstr "Link naar je favoriete socialmedia-accounts via de instellingen onder Verbindingen."
+
+msgid "connecting.tip.make_images_accessible_to_everyone_add"
+msgstr "Maak afbeeldingen toegankelijk voor iedereen. Voeg een beschrijving toe aan uploads."
+
+msgid "connecting.tip.make_roles_with_unique_colors_easier"
+msgstr "Maak rollen met unieke kleuren leesbaarder in de toegankelijkheidsinstellingen."
+
+msgid "connecting.tip.no_keyboard_enable_the_send_message"
+msgstr "Geen toetsenbord? Ga naar de weergave-instellingen en schakel de knop 'Berichten verzenden' in om te chatten."
+
+msgid "connecting.tip.our_mascot_wumpus_was_originally_created"
+msgstr "Onze mascotte, Wumpus, is oorspronkelijk gecreëerd als personage zonder vrienden :("
+
+msgid "connecting.tip.our_old_partner_mascot_was_an"
+msgstr "Onze oude partnermascotte was Springle de elf. Hij is onlangs met pensioen gegaan."
+
+msgid "connecting.tip.pick_light_or_dark_theme_in"
+msgstr "Kies voor het lichte of donkere thema in de weergave-instellingen."
+
+msgid "connecting.tip.right_click_to_pin_messages_in"
+msgstr "Klik met rechts om berichten vast te pinnen in een kanaal of pb om ze voor later te bewaren."
+
+msgid "connecting.tip.scale_chat_font_size_in_accessibility"
+msgstr "Ga naar de toegankelijkheidsinstellingen om het chatlettertype te schalen."
+
+msgid "connecting.tip.share_what_youre_playing_by_using"
+msgstr "Deel wat je speelt via de instellingen onder Game-activiteiten."
+
+msgid "connecting.tip.the_character_on_our_404_page"
+msgstr "Het personage op onze 404-pagina is een robothamster die luistert naar de naam Nelly."
+
+msgid "connecting.tip.the_top_most_role_for_a"
+msgstr "De bovenste rol van een gebruiker bepaalt de kleur van die gebruiker."
+
+msgid "connecting.tip.there_are_a_bunch_of_hidden"
+msgstr "Er zijn allerlei verborgen geheimpjes in de app die je activeert door op bepaalde dingen te klikken..."
+
+msgid "connecting.tip.theres_a_very_small_and_we"
+msgstr "Er is een heel kleine — en dan bedoelen we ook echt een HEEL kleine — kans dat je een geheime ringtone krijgt als je iemand belt. Succes!"
+
+msgid "connecting.tip.turn_off_animations_with_reduced_motion"
+msgstr "Schakel animaties uit onder Bewegingsvermindering in de toegankelijkheidsinstellingen."
+
+msgid "connecting.tip.type_a_plus_sign_before_an"
+msgstr "Typ een plusteken voor een emojinaam om er een reactie van te maken."
+
+msgid "connecting.tip.type_gif_anything_to_find_a"
+msgstr "Typ /gif + wat dan ook om een gifje voor dat onderwerp te vinden!"
+
+msgid "connecting.tip.we_came_up_with_the_idea"
+msgstr "Tijdens een heerlijk ontbijtje verzonnen we Discord Nitro."
+
+msgid "connecting.tip.you_can_create_channel_categories_to"
+msgstr "Maak kanaalcategorieën om je kanalen te groeperen en organiseren."
+
+msgid "connecting.tip.you_can_drag_and_drop_files"
+msgstr "Je kunt bestanden slepen en laten vallen op Discord om ze te uploaden."
+
+msgid "connecting.tip.you_can_join_up_to_100"
+msgstr "Je kunt lid worden van maximaal 100 servers, en met Nitro van maximaal 200 servers."
+
+msgid "connecting.tip.you_can_temporarily_mute_a_server"
+msgstr "Je kunt een server of kanaal tijdelijk dempen door er met rechts op te klikken."
+
+msgid "connecting.tip.you_can_type_nick_to_quickly"
+msgstr "Typ /nick om snel van bijnaam te veranderen in een server."
+
+msgid "connecting.tip.you_can_type_tableflip_and_unflip"
+msgstr "Typ /tableflip en /unflip om je berichten wat extra's te geven."
+
+msgid "connecting.tip.you_can_type_to_view_bot"
+msgstr "Typ / om botopdrachten en andere ingebouwde opdrachten te bekijken"
+
+msgid "connecting.tip.you_can_use_streamer_mode_to"
+msgstr "Gebruik de Streamer-modus om persoonlijke gegevens te verbergen als je aan het streamen bent."
+
+msgid "connecting.tweet_us"
+msgstr "Stuur een tweet"
+
+msgid "contacts.add.description"
+msgstr "Je kunt vrienden toevoegen met hun Discord-gebruikersnaam."
+
+msgid "contacts.header.new_group_dm"
+msgstr "Nieuw groeps-pb"
+
 msgid "contacts.requests.new"
 msgstr "NIEUW"
+
+msgid "dialogs.are_you_sure_you_want_to_delete_this_mes"
+msgstr "Weet je zeker dat je dit bericht wilt verwijderen?"
 
 msgid "dialogs.go_back"
 msgstr "Terug"
@@ -132,26 +1014,449 @@ msgstr "Terug"
 msgid "edit.cancel"
 msgstr "Annuleren"
 
+msgid "emoji.flags"
+msgstr "Vlaggen"
+
 msgid "emoji.food_drink"
 msgstr "Eten en drinken"
+
+msgid "emoji.objects"
+msgstr "Voorwerpen"
+
+msgid "emoji.symbols"
+msgstr "Symbolen"
+
+msgid "forum.add_tags"
+msgstr "Tags toevoegen"
+
+msgid "forum.date_posted"
+msgstr "Postdatum"
+
+msgid "forum.enter_a_message"
+msgstr "Schrijf een bericht..."
+
+msgid "forum.new_post"
+msgstr "Nieuwe post"
+
+msgid "forum.original_message_was_deleted"
+msgstr "Oorspronkelijk bericht verwijderd"
+
+msgid "forum.post_guidelines"
+msgstr "Postrichtlijnen"
+
+msgid "forum.sort_and_view"
+msgstr "Sorteren en bekijken"
+
+msgid "forum.sort_by"
+msgstr "Sorteren op"
+
+msgid "forum.title"
+msgstr "Titel"
+
+msgid "forward.add_an_optional_message"
+msgstr "Voeg een optioneel bericht toe..."
+
+msgid "forward.forward_to"
+msgstr "Doorsturen naar"
+
+msgid "forward.select_where_you_want_to_share_this_mess"
+msgstr "Bepaal waar je dit bericht wilt delen."
+
+msgid "forward.we_searched_far_and_wide_unfortunately_n"
+msgstr "We hebben overal gezocht. Helaas zijn er geen resultaten gevonden."
 
 msgid "found.jump"
 msgstr "Gaan naar"
 
+msgid "gradient.aurora"
+msgstr "Aurora"
+
+msgid "gradient.blurple_twilight"
+msgstr "Blurple schemer"
+
+msgid "gradient.chroma_glow"
+msgstr "Chromagloed"
+
+msgid "gradient.citrus_sherbert"
+msgstr "Citrussorbet"
+
+msgid "gradient.cotton_candy"
+msgstr "Suikerspin"
+
+msgid "gradient.crimson_moon"
+msgstr "Karmozijnrode maan"
+
+msgid "gradient.desert_khaki"
+msgstr "Woestijnkaki"
+
+msgid "gradient.forest"
+msgstr "Bos"
+
+msgid "gradient.hanami"
+msgstr "Hanami"
+
+msgid "gradient.lofi_vibes"
+msgstr "LoFi-vibes"
+
+msgid "gradient.mars"
+msgstr "Mars"
+
+msgid "gradient.memory_lane"
+msgstr "Nostalgie"
+
+msgid "gradient.midnight_blurple"
+msgstr "Middernachtsblurple"
+
+msgid "gradient.mint_apple"
+msgstr "Mintappel"
+
+msgid "gradient.neon_nights"
+msgstr "Neonnachten"
+
+msgid "gradient.retro_raincloud"
+msgstr "Retroregenwolk"
+
+msgid "gradient.retro_storm"
+msgstr "Retrostorm"
+
 msgid "gradient.sepia"
 msgstr "Sepia"
+
+msgid "gradient.strawberry_lemonade"
+msgstr "Aardbeienlimonade"
+
+msgid "gradient.under_the_sea"
+msgstr "Onder de zee"
+
+msgid "gradient.vice_city_theme"
+msgstr "Vice City-thema"
+
+msgid "header.join_voice_call"
+msgstr "Meedoen met spraakoproep"
+
+msgid "header.start_video_call"
+msgstr "Videogesprek starten"
+
+msgid "header.start_voice_call"
+msgstr "Spraakoproep starten"
+
+msgid "header_popovers.add_to_group"
+msgstr "Toevoegen aan groep"
+
+msgid "header_popovers.no_recent_messages"
+msgstr "Geen recente berichten"
+
+msgid "header_popovers.pinned_messages"
+msgstr "Vastgepinde berichten"
+
+msgid "header_popovers.protip"
+msgstr "Protip:"
+
+msgid "header_popovers.search_for_thread_name"
+msgstr "Zoek naar threadnaam"
+
+msgid "header_popovers.stay_focused_on_a_conversation_with_a_th"
+msgstr "Blijf gefocust op een gesprek met een thread - een tijdelijk tekstkanaal."
+
+msgid "header_popovers.there_are_no_threads"
+msgstr "Er zijn geen threads."
+
+msgid "header_popovers.this_channel_doesn_t_have_any_pinned_mes"
+msgstr "Dit kanaal heeft geen\nvastgepinde berichten, althans nog niet."
+
+msgid "header_popovers.this_conversation_doesn_t_have_any_pinne"
+msgstr "Dit privébericht heeft geen\nvastgepinde berichten, althans nog niet."
+
+msgid "header_popovers.users_with_pin_messages_can_pin_from_menu"
+msgstr "Gebruikers met de machtiging 'Berichten vastpinnen' kunnen een bericht vastpinnen via het contextmenu."
+
+msgid "image_viewer.save_video"
+msgstr "Video opslaan"
+
+msgid "keybinds.any_key"
+msgstr "Willekeurige toets"
+
+msgid "keybinds.escape"
+msgstr "Esc"
+
+msgid "keybinds.hold_to_temporarily_disable_your_microph"
+msgstr "Houd ingedrukt om je microfoon tijdelijk uit te schakelen in de modus Spraakactiviteit."
+
+msgid "keybinds.hold_to_temporarily_enable_your_micropho"
+msgstr "Houd ingedrukt om je microfoon tijdelijk in te schakelen in de Push-to-Talk-modus."
+
+msgid "keybinds.push_to_mute"
+msgstr "Push to Mute"
+
+msgid "keybinds.push_to_talk_normal"
+msgstr "Push to Talk (Normaal)"
+
+msgid "keybinds.this_action_doesn_t_do_anything_please_c"
+msgstr "Deze actie doet niets! Kies er een uit de vervolgkeuzelijst."
+
+msgid "keybinds.toggle_deafen"
+msgstr "Onhoorbaar maken wisselen"
+
+msgid "keybinds.toggle_mute"
+msgstr "Dempen wisselen"
+
+msgid "keybinds.toggle_to_switch_between_push_to_talk_an"
+msgstr "Wissel om te schakelen tussen de modus Push To Talk en de modus Voice Activity."
+
+msgid "keybinds.toggle_vad"
+msgstr "VAD wisselen"
+
+msgid "keybinds.toggle_your_microphone_s_transmission_on"
+msgstr "Schakel de transmissie van je microfoon in en uit."
+
+msgid "keybinds.toggle_your_speaker_s_playback_on_and_of"
+msgstr "Schakel het hoorbaar zijn van je spreker aan en uit. Schakelt ook je microfoon uit als de spreker onhoorbaar gemaakt is."
+
+msgid "keybinds.unassigned"
+msgstr "Niet toegewezen"
+
+msgid "looks.app"
+msgstr "APP"
+
+msgid "members.hide_activity_cards"
+msgstr "Activiteitenkaarten verbergen"
+
+msgid "menus.copy_message_id"
+msgstr "Bericht-ID kopiëren"
+
+msgid "menus.copy_message_link"
+msgstr "Kopieer berichtenlink"
+
+msgid "menus.create_thread"
+msgstr "Thread creëren"
+
+msgid "menus.delete_message"
+msgstr "Bericht verwijderen"
+
+msgid "menus.edit_message"
+msgstr "Bericht bewerken"
+
+msgid "menus.forward"
+msgstr "Doorsturen"
+
+msgid "menus.pin_message"
+msgstr "Bericht vastpinnen"
+
+msgid "menus.report_message"
+msgstr "Bericht rapporteren"
+
+msgid "menus.view_reactions"
+msgstr "Reacties bekijken"
+
+msgid "menus.view_thread"
+msgstr "Thread bekijken"
 
 msgid "message.attachments.download"
 msgstr "Downloaden"
 
+msgid "message.cancel_upload"
+msgstr "Upload annuleren"
+
+msgid "message.forwarded"
+msgstr "Doorgestuurd"
+
+msgid "message.op"
+msgstr "OP"
+
 msgid "message.show_less"
 msgstr "Minder bekijken"
+
+msgid "message.the_application_did_not_respond"
+msgstr "De applicatie heeft niet gereageerd"
 
 msgid "mfa.confirm"
 msgstr "Bevestigen"
 
+msgid "mfa.multi_factor_authentication"
+msgstr "Multifactor-authenticatie"
+
+msgid "mfa.resend_code"
+msgstr "Code opnieuw sturen"
+
+msgid "mfa.slow_down_are_you_sure"
+msgstr "Rustig aan! Weet je het zeker?"
+
+msgid "mfa.use_a_backup_code"
+msgstr "Gebruik een back-upcode"
+
+msgid "mfa.use_a_code_sent_to_your_phone"
+msgstr "Een naar je mobiel verstuurde code gebruiken"
+
+msgid "mfa.use_a_passkey_or_security_key"
+msgstr "Gebruik een passkey of beveiligingscode"
+
+msgid "mfa.use_your_authenticator_app"
+msgstr "Gebruik je authenticator-app"
+
+msgid "mfa.use_your_password"
+msgstr "Je wachtwoord gebruiken"
+
+msgid "mfa.verify_with_something_else"
+msgstr "Ergens anders mee verifiëren"
+
+msgid "new_dm.create_dm"
+msgstr "Pb maken"
+
+msgid "notice.voice_disconnected_elsewhere"
+msgstr "Je stem is verbroken omdat je op een andere locatie bent verbonden."
+
+msgid "person_menu.don_t_ask_again"
+msgstr "Niet opnieuw vragen"
+
+msgid "person_menu.enjoy_this_moment_then_jump_in_when_you"
+msgstr "Geniet van dit moment. En begin als je er klaar voor bent."
+
 msgid "person_menu.note"
 msgstr "opmerking"
+
+msgid "person_menu.only_visible_to_you"
+msgstr "Alleen zichtbaar voor jou"
+
+msgid "person_menu.ready_to_start_a_call"
+msgstr "Ben je klaar om een gesprek te starten?"
+
+msgid "person_menu.start_call"
+msgstr "Oproep starten"
+
+msgid "picker.emoji.find_the_perfect_emoji"
+msgstr "Zoek de perfecte emoji"
+
+msgid "picker.emoji.find_the_perfect_reaction"
+msgstr "Zoek de perfecte reactie"
+
+msgid "picker.gifs.no_favorite_gifs_match_your_search"
+msgstr "Er komen geen favoriete gifjes overeen met je zoekopdracht."
+
+msgid "picker.gifs.no_gifs_match_your_search"
+msgstr "Er komen geen GIF's overeen met je zoekopdracht."
+
+msgid "picker.gifs.search_klipy"
+msgstr "Zoeken in Klipy"
+
+msgid "picker.gifs.trending_gifs"
+msgstr "Trending GIF's"
+
+msgid "picker.gifs.your_perfect_gif_is_in_another_castle_tr"
+msgstr "Je perfecte gifje is in een ander kasteel. Probeer de hieronder voorgestelde sleuteltermen!"
+
+msgid "picker.kit.gifs"
+msgstr "Gifs"
+
+msgid "picker.stickers.find_the_perfect_sticker"
+msgstr "Vind de perfecte sticker"
+
+msgid "place_menus.all_messages"
+msgstr "Alle berichten"
+
+msgid "place_menus.close_all_folders"
+msgstr "Alle mappen sluiten"
+
+msgid "place_menus.close_dm"
+msgstr "Pb sluiten"
+
+msgid "place_menus.collapse_all_categories"
+msgstr "Alle categorieën invouwen"
+
+msgid "place_menus.collapse_category"
+msgstr "Categorie invouwen"
+
+msgid "place_menus.copy_category_id"
+msgstr "Categorie-ID kopiëren"
+
+msgid "place_menus.copy_channel_id"
+msgstr "Kanaal-ID kopiëren"
+
+msgid "place_menus.copy_link"
+msgstr "Link kopiëren"
+
+msgid "place_menus.copy_server_icon_link"
+msgstr "Afbeeldingslink serverpictogram kopiëren"
+
+msgid "place_menus.copy_server_id"
+msgstr "Server-ID kopiëren"
+
+msgid "place_menus.copy_server_info"
+msgstr "Serverinfo kopiëren"
+
+msgid "place_menus.copy_user_id"
+msgstr "Gebruiker-ID kopiëren"
+
+msgid "place_menus.create_event"
+msgstr "Evenement aanmaken"
+
+msgid "place_menus.edit_channel"
+msgstr "Kanaal bewerken"
+
+msgid "place_menus.for_15_minutes"
+msgstr "Gedurende 15 minuten"
+
+msgid "place_menus.for_1_hour"
+msgstr "Gedurende 1 uur"
+
+msgid "place_menus.hide_muted_channels"
+msgstr "Gedempte kanalen verbergen"
+
+msgid "place_menus.mark_folder_as_read"
+msgstr "Map als gelezen markeren"
+
+msgid "place_menus.mention"
+msgstr "Vermelding"
+
+msgid "place_menus.move_to"
+msgstr "Verplaatsen naar"
+
+msgid "place_menus.mute_category"
+msgstr "Categorie dempen"
+
+msgid "place_menus.mute_channel"
+msgstr "Kanaal dempen"
+
+msgid "place_menus.mute_conversation"
+msgstr "Gesprek dempen"
+
+msgid "place_menus.mute_server"
+msgstr "Server dempen"
+
+msgid "place_menus.mute_soundboard"
+msgstr "Soundboard dempen"
+
+msgid "place_menus.nothing"
+msgstr "Niets"
+
+msgid "place_menus.privacy_settings"
+msgstr "Privacy-instellingen"
+
+msgid "place_menus.profile"
+msgstr "Profiel"
+
+msgid "place_menus.start_call"
+msgstr "Oproep starten"
+
+msgid "place_menus.unmute_category"
+msgstr "Categorie dempen opheffen"
+
+msgid "place_menus.unmute_channel"
+msgstr "Kanaal dempen opheffen"
+
+msgid "place_menus.unmute_conversation"
+msgstr "Dempen gesprek opheffen"
+
+msgid "place_menus.unmute_server"
+msgstr "Server dempen opheffen"
+
+msgid "place_menus.until_i_turn_it_back_on"
+msgstr "Tot ik het dempen ophef"
+
+msgid "place_menus.use_category_default"
+msgstr "Standaardcategorie gebruiken"
+
+msgid "place_menus.use_server_default"
+msgstr "Serverstandaard gebruiken"
 
 msgid "playback.pause"
 msgstr "onderbreken"
@@ -159,56 +1464,1505 @@ msgstr "onderbreken"
 msgid "playback.play"
 msgstr "afspelen"
 
+msgid "polls.go_back_to_vote"
+msgstr "Terug naar stemmen"
+
+msgid "polls.poll_closed"
+msgstr "Peiling gesloten"
+
+msgid "polls.remove_vote"
+msgstr "Stem verwijderen"
+
+msgid "polls.select_one_answer"
+msgstr "Kies één antwoord"
+
+msgid "polls.select_one_or_more_answers"
+msgstr "Kies een of meerdere antwoorden"
+
+msgid "polls.show_results"
+msgstr "Uitslag tonen"
+
+msgid "polls.view_original_message_to_interact"
+msgstr "Bekijk het oorspronkelijke bericht voor interactie"
+
+msgid "polls.vote"
+msgstr "Stemmen"
+
+msgid "preview.channel.announcements"
+msgstr "aankondigingen"
+
+msgid "preview.channel.games"
+msgstr "games"
+
+msgid "preview.channel.general"
+msgstr "algemeen"
+
+msgid "preview.poll.racing"
+msgstr "Racen"
+
+msgid "preview.you"
+msgstr "Jij"
+
+msgid "profile.body.last_seen"
+msgstr "Laatst gezien"
+
 msgid "profile.body.more_actions"
 msgstr "Meer acties"
+
+msgid "profile.card.add_pronouns"
+msgstr "Persoonlijke voornaamwoorden toevoegen"
+
+msgid "profile.card.add_your_pronouns"
+msgstr "Voeg je persoonlijke voornaamwoorden toe"
+
+msgid "profile.card.bio"
+msgstr "Over mij"
+
+msgid "profile.card.customize_your_profile_for_every_server"
+msgstr "Pas je profiel aan voor elke server, van avatarversieringen tot biografieën. Alleen met Nitro."
+
+msgid "profile.card.don_t_forget_to_save_your_changes"
+msgstr "Vergeet niet om je wijzigingen op te slaan!"
+
+msgid "profile.card.make_unique_profiles_for_each_server"
+msgstr "Maak unieke profielen aan voor elke server"
+
+msgid "profile.card.upgrade_nitro"
+msgstr "Upgraden naar Nitro"
+
+msgid "profile.editor.avatar_decoration"
+msgstr "Avatar en versiering"
+
+msgid "profile.editor.effect_frame"
+msgstr "Profieleffect en lijst"
+
+msgid "profile.editor.main_profile"
+msgstr "Hoofdprofiel"
+
+msgid "profile.editor.unsaved_changes"
+msgstr "Pas op - je hebt niet-opgeslagen wijzigingen!"
+
+msgid "profile.face.game_collection"
+msgstr "Gameverzameling"
 
 msgid "profile.full.application"
 msgstr "app"
 
+msgid "profile.full.clips_gallery"
+msgstr "Clipsgalerij"
+
+msgid "profile.full.connect_your_accounts_to_share_your_in_g"
+msgstr "Verbind je accounts om je in-game status en activiteit te delen. Je bepaalt zelf wat je deelt."
+
+msgid "profile.full.current_activity"
+msgstr "Huidige activiteit"
+
+msgid "profile.full.favorite_game"
+msgstr "Favoriete game"
+
+msgid "profile.full.games_i_like"
+msgstr "Games die ik leuk vind"
+
+msgid "profile.full.games_in_rotation"
+msgstr "Games in roulatie"
+
+msgid "profile.full.looks_like_this_profile_is_still_a_work"
+msgstr "Zo te zien is dit profiel nog steeds in ontwikkeling. Stuur een bericht om gedag te zeggen!"
+
+msgid "profile.full.no_mutual_friends_yet_perfect_time_to_ma"
+msgstr "Nog geen gemeenschappelijke vrienden. De ideale situatie om eens contact te zoeken"
+
+msgid "profile.full.recent_activity"
+msgstr "Recente activiteit"
+
+msgid "profile.full.time_to_impress_them_with_your_taste_dro"
+msgstr "Tijd om indruk te maken met je smaak. Drop een uitnodigingslink naar je favoriete server"
+
+msgid "profile.full.unknown_game"
+msgstr "Onbekende game"
+
+msgid "profile.full.want_to_play"
+msgstr "Wil ik spelen"
+
+msgid "profile.full.you_don_t_have_any_activity_here"
+msgstr "Je hebt hier geen activiteit"
+
+msgid "profile.full.you_don_t_have_any_friends_in_common"
+msgstr "Jullie hebben geen gemeenschappelijke vrienden"
+
+msgid "profile.full.you_don_t_have_any_servers_in_common"
+msgstr "Jullie hebben geen gemeenschappelijke servers"
+
+msgid "profile.full.your_widgets"
+msgstr "Je widgets"
+
+msgid "profile.look.accept_friend_request"
+msgstr "Vriendschapsverzoek accepteren"
+
+msgid "profile.look.just_now"
+msgstr "Zojuist"
+
+msgid "profile.look.mutual_friends"
+msgstr "Gemeenschappelijke vrienden"
+
+msgid "profile.look.mutual_servers"
+msgstr "Gemeenschappelijke servers"
+
+msgid "profile.look.no_mutual_friends"
+msgstr "Geen gemeenschappelijke vrienden"
+
+msgid "profile.look.no_mutual_servers"
+msgstr "Geen gemeenschappelijke servers"
+
+msgid "profile.menus.no_server_tag"
+msgstr "Geen servertag"
+
+msgid "profile.menus.remove_avatar"
+msgstr "Avatar verwijderen"
+
+msgid "profile.menus.remove_banner"
+msgstr "Banner verwijderen"
+
+msgid "profile.menus.reset_avatar"
+msgstr "Avatar resetten"
+
+msgid "profile.menus.reset_banner"
+msgstr "Banner resetten"
+
+msgid "profile.menus.server_tag"
+msgstr "Servertag"
+
+msgid "profile.name_style.8bit"
+msgstr "8-bit"
+
+msgid "profile.name_style.effect"
+msgstr "Effect"
+
 msgid "profile.name_style.font"
 msgstr "Lettertype"
+
+msgid "profile.name_style.gummy"
+msgstr "Gummy"
+
+msgid "profile.name_style.headbang"
+msgstr "Headbang"
+
+msgid "profile.name_style.jellybean"
+msgstr "Jellybean"
+
+msgid "profile.name_style.journal"
+msgstr "Journal"
+
+msgid "profile.name_style.medieval"
+msgstr "Middeleeuws"
+
+msgid "profile.name_style.modern"
+msgstr "Modern"
+
+msgid "profile.name_style.monkey_bars"
+msgstr "Monkey Bars"
+
+msgid "profile.name_style.neon"
+msgstr "Neon"
+
+msgid "profile.name_style.pop"
+msgstr "Pop"
+
+msgid "profile.name_style.surprise_me"
+msgstr "Verras me"
+
+msgid "profile.name_style.tempo"
+msgstr "Tempo"
+
+msgid "profile.name_style.toon"
+msgstr "Toon"
+
+msgid "profile.name_style.vampyre"
+msgstr "Vampyre"
+
+msgid "profile.styles.display_name_style"
+msgstr "Weergavenaamstijl"
+
+msgid "profile.styles.hide_styles"
+msgstr "Stijlen verbergen"
+
+msgid "profile.styles.main_profile"
+msgstr "Gebruikersprofiel"
+
+msgid "profile.styles.show_styles"
+msgstr "Stijlen tonen"
+
+msgid "profile.styles.theme_banner"
+msgstr "Thema en banner"
+
+msgid "profile.view_full_profile"
+msgstr "Volledig profiel bekijken"
+
+msgid "rail.direct_messages"
+msgstr "Privéberichten"
+
+msgid "reactions.remove_reaction"
+msgstr "Reactie verwijderen"
+
+msgid "reactions.votes"
+msgstr "Stemmen"
+
+msgid "search.clear_search"
+msgstr "Zoekopdracht wissen"
+
+msgid "search.from_user"
+msgstr "Van een specifieke gebruiker"
+
+msgid "search.has_type"
+msgstr "Omvat een bepaald soort gegevens"
+
+msgid "search.in_channel"
+msgstr "Verstuurd in een specifiek kanaal"
+
+msgid "search.mentions_user"
+msgstr "Vermeldt een specifieke gebruiker"
+
+msgid "server_dialogs.channel"
+msgstr "kanaal"
+
+msgid "server_dialogs.channel_type"
+msgstr "Kanaaltype"
+
+msgid "server_dialogs.community"
+msgstr "community"
+
+msgid "server_dialogs.create_a_server"
+msgstr "Maak een server aan"
+
+msgid "server_dialogs.create_category"
+msgstr "Categorie maken"
+
+msgid "server_dialogs.create_my_own"
+msgstr "Zelf één creëren"
+
+msgid "server_dialogs.for_a_club"
+msgstr "Voor een club of community"
+
+msgid "server_dialogs.for_me_and_my_friends"
+msgstr "Voor mij en mijn vrienden"
+
+msgid "server_dialogs.forum"
+msgstr "Forum"
+
+msgid "server_dialogs.generate_a_new_link"
+msgstr "Een nieuwe link genereren"
+
+msgid "server_dialogs.invite_link"
+msgstr "Uitnodigingslink"
+
+msgid "server_dialogs.invites_should_look_like"
+msgstr "Uitnodigingen horen er als volgt uit te zien:"
+
+msgid "server_dialogs.leave_without_notifying_other_members"
+msgstr "Vertrek zonder andere leden op de hoogte te stellen"
+
+msgid "server_dialogs.link_expires_in_30_minutes"
+msgstr "Je uitnodigingslink vervalt over 30 minuten."
+
+msgid "server_dialogs.max_number_of_uses"
+msgstr "Max aantal keren gebruik"
+
+msgid "server_dialogs.new_category"
+msgstr "Nieuwe categorie"
+
+msgid "server_dialogs.new_channel"
+msgstr "nieuw-kanaal"
+
+msgid "server_dialogs.paste_an_invite_link_or_code_to_join_a_s"
+msgstr "Voer hieronder een uitnodiging in om je aan te sluiten bij een bestaande server"
+
+msgid "server_dialogs.search_friends"
+msgstr "Zoek vrienden"
+
+msgid "server_dialogs.text_channel_detail"
+msgstr "Stuur berichten, afbeeldingen, gifjes, emoji, meningen en woordgrappen"
+
+msgid "server_dialogs.voice_channel_detail"
+msgstr "Breng samen tijd door via spraakchat, videochat en scherm delen"
+
+msgid "server_dialogs.you_ve_been_invited_to_join_a_server"
+msgstr "Je bent uitgenodigd om mee te doen aan een server"
+
+msgid "server_settings.audit_log.unknown_integration"
+msgstr "Onbekende integratie"
+
+msgid "server_settings.audit_log.unknown_user"
+msgstr "Onbekende gebruiker"
+
+msgid "server_settings.bans"
+msgstr "Verbanningen"
+
+msgid "server_settings.editor.choose_image"
+msgstr "Afbeelding kiezen"
+
+msgid "server_settings.editor.clear_permissions"
+msgstr "Machtigingen wissen"
+
+msgid "server_settings.editor.display_role_members_separately_from_onl"
+msgstr "Geef de rolleden afzonderlijk weer van online leden"
+
+msgid "server_settings.editor.members_use_the_color_of_the_highest_rol"
+msgstr "Leden gebruiken de kleur van de hoogste rol die ze op de rollenlijst hebben."
+
+msgid "server_settings.editor.no_permissions_found"
+msgstr "Geen machtigingen gevonden"
+
+msgid "server_settings.editor.note_members_with_the_mention_everyone_h"
+msgstr "Let op: leden met de machtiging 'Vermeld @everyone, @here en alle rollen' kunnen deze rol altijd pingen."
+
+msgid "server_settings.editor.search_permissions"
+msgstr "Machtigingen zoeken"
+
+msgid "server_settings.editor.this_role_is_automatically_managed_by_di"
+msgstr "Deze rol wordt automatisch beheerd door Discord voor serverboosting. Hij kan niet handmatig aan leden worden toegewezen of worden verwijderd."
+
+msgid "server_settings.editor.you_cannot_clear_permissions_because_it"
+msgstr "Je kunt geen machtigingen wissen, omdat je dan een of meerdere machtigingen van jezelf zou verwijderen."
+
+msgid "server_settings.editor.you_cannot_modify_this_permission_becaus"
+msgstr "Je kunt deze toestemming niet wijzigen, omdat het verwijderen ervan die van jou zou verwijderen."
+
+msgid "server_settings.engagement.system_messages"
+msgstr "Systeemberichten"
+
+msgid "server_settings.expressions.animated_emoji"
+msgstr "Geanimeerde emoji"
+
+msgid "server_settings.expressions.free_slots"
+msgstr "Gratis vakken"
+
+msgid "server_settings.expressions.get_the_party_started_by_uploading_an_em"
+msgstr "Start het feest met het uploaden van een emoji"
 
 msgid "server_settings.expressions.upload"
 msgstr "Uploaden"
 
+msgid "server_settings.expressions.uploading"
+msgstr "Bezig met uploaden..."
+
+msgid "server_settings.list.copy_role_id"
+msgstr "Rol-ID kopiëren"
+
+msgid "server_settings.list.duplicate_role"
+msgstr "Rol dupliceren"
+
+msgid "server_settings.list.members_use_the_color_of_the_highest_rol"
+msgstr "Leden gebruiken de kleur van de hoogste rol die ze op deze lijst hebben. Sleep de rollen om ze opnieuw te ordenen."
+
+msgid "server_settings.list.need_help_with_permissions"
+msgstr "Hulp nodig met machtigingen?"
+
+msgid "server_settings.list.no_roles"
+msgstr "Geen rollen"
+
+msgid "server_settings.list.organize_your_members"
+msgstr "Organiseer je leden"
+
+msgid "server_settings.list.search_roles"
+msgstr "Rollen zoeken"
+
+msgid "server_settings.members.add_members"
+msgstr "Leden toevoegen"
+
+msgid "server_settings.members.add_members_2"
+msgstr "Leden toevoegen"
+
+msgid "server_settings.members.members_cannot_be_manually_added_or_remo"
+msgstr "Leden kunnen niet handmatig aan deze rol worden toegevoegd of verwijderd"
+
+msgid "server_settings.members.not_all_members_are_shown_use_search_to"
+msgstr "Niet alle leden worden getoond, gebruik Zoeken om specifieke leden te zoeken"
+
+msgid "server_settings.members.search_members_2"
+msgstr "Leden zoeken"
+
+msgid "server_settings.moderation.all_actions"
+msgstr "Alle acties"
+
+msgid "server_settings.moderation.all_messages_will_be_filtered_for_sensit"
+msgstr "Alle berichten worden gefilterd op gevoelig beeldmateriaal."
+
+msgid "server_settings.moderation.all_users"
+msgstr "Alle gebruikers"
+
+msgid "server_settings.moderation.ban_reason"
+msgstr "Banreden"
+
+msgid "server_settings.moderation.filter_by_action"
+msgstr "Filteren op actie"
+
+msgid "server_settings.moderation.filter_by_user"
+msgstr "Filteren op gebruiker"
+
+msgid "server_settings.moderation.filter_messages_from_all_members"
+msgstr "Berichten van alle leden filteren"
+
+msgid "server_settings.moderation.filter_messages_from_server_members_with"
+msgstr "Berichten van serverleden zonder rollen filteren"
+
+msgid "server_settings.moderation.high"
+msgstr "Hoog"
+
+msgid "server_settings.moderation.highest"
+msgstr "Hoogste"
+
+msgid "server_settings.moderation.load_more"
+msgstr "Meer laden"
+
+msgid "server_settings.moderation.low"
+msgstr "Laag"
+
+msgid "server_settings.moderation.members_of_the_server_must_meet_the_foll_2"
+msgstr "Serverleden moeten aan de volgende criteria voldoen voordat ze berichten kunnen versturen. Dit is niet van toepassing als een lid een rol toegewezen heeft gekregen en het onboarden voor servers is uitgeschakeld."
+
+msgid "server_settings.moderation.messages_from_server_members_without_a_r"
+msgstr "Berichten van serverleden zonder rol worden gefilterd op gevoelig beeldmateriaal."
+
+msgid "server_settings.moderation.messages_will_not_be_filtered_for_sensit"
+msgstr "Berichten worden niet gefilterd op gevoelig beeldmateriaal."
+
+msgid "server_settings.moderation.moderators_must_have_two_factor_authenti"
+msgstr "Moderators moeten tweefactor-authenticatie hebben ingeschakeld om leden te verbannen, te verwijderen of een time-out te geven, en om berichten te verwijderen."
+
+msgid "server_settings.moderation.must_have_a_verified_email_on_their_disc"
+msgstr "Moet een geverifieerde e-mail hebben voor hun Discord-account."
+
+msgid "server_settings.moderation.must_have_a_verified_phone_on_their_disc"
+msgstr "Moet een geverifieerd telefoonnummer hebben voor hun Discord-account."
+
+msgid "server_settings.moderation.no_bans"
+msgstr "Geen verbanningen"
+
+msgid "server_settings.moderation.no_logs_yet"
+msgstr "Nog geen logboeken"
+
+msgid "server_settings.moderation.no_reason_provided"
+msgstr "Geen reden aangegeven"
+
+msgid "server_settings.moderation.once_moderators_begin_moderating_you_can"
+msgstr "Zodra moderators beginnen te modereren, kun je de moderatie hier modereren."
+
+msgid "server_settings.moderation.previous"
+msgstr "Vorige"
+
+msgid "server_settings.moderation.require_2fa_for_moderator_actions"
+msgstr "2FA vereist voor moderatoracties"
+
+msgid "server_settings.moderation.revoke_ban"
+msgstr "Verbanning intrekken"
+
+msgid "server_settings.moderation.search_bans_by_user_id_or_username"
+msgstr "Zoek verbanningen op gebruikers-ID of gebruikersnaam"
+
+msgid "server_settings.moderation.server_ban_list"
+msgstr "Overzicht serververbanningen"
+
+msgid "server_settings.moderation.this_is_awkward"
+msgstr "Dit is een beetje gênant"
+
+msgid "server_settings.moderation.this_option_is_not_available_for_communi"
+msgstr "Deze optie is niet beschikbaar voor communityservers."
+
+msgid "server_settings.moderation.unrestricted"
+msgstr "Onbeperkt"
+
+msgid "server_settings.moderation.we_broke_something_come_back_later"
+msgstr "We hebben iets stuk gemaakt. Kom later terug."
+
+msgid "server_settings.moderation.you_haven_t_banned_anybody_nbut_if_and_w"
+msgstr "Je hebt nog niemand verbannen...\nmaar als en wanneer het moet, moet je niet aarzelen!"
+
+msgid "server_settings.ownership.check_your_email_we_sent_you_a_verificat"
+msgstr "Check je mail: we hebben je een verificatiecode gestuurd. Voer de code hier in om te verifiëren dat jij het echt bent."
+
+msgid "server_settings.ownership.didn_t_receive_a_code_or_it_expired_rese"
+msgstr "Heb je geen code of is de code niet meer geldig? Vraag om een nieuwe."
+
+msgid "server_settings.ownership.partnered_or_verified_servers_must_reach"
+msgstr "Partnerservers of geverifieerde servers moeten contact opnemen met het communityteam voor verzoeken met betrekking tot eigendomsoverdracht. Momenteel zijn onze programma's voor partnerservers en geverifieerde servers echter gepauzeerd en kun je geen verzoeken indienen."
+
+msgid "server_settings.ownership.verification_code_sent"
+msgstr "Verificatiecode verstuurd."
+
+msgid "server_settings.ownership.you_didn_t_enter_the_server_name_correct"
+msgstr "Je hebt de servernaam niet correct ingevoerd"
+
+msgid "server_settings.people.12_hours"
+msgstr "12 uur"
+
+msgid "server_settings.people.24_hours"
+msgstr "24 uur"
+
+msgid "server_settings.people.2_hours"
+msgstr "2 uur"
+
+msgid "server_settings.people.6_hours"
+msgstr "6 uur"
+
+msgid "server_settings.people.before_searching_we_need_to_index_this_s"
+msgstr "Voordat we gaan zoeken, moeten we deze server indexeren. Geef ons een minuutje."
+
+msgid "server_settings.people.bot_invite"
+msgstr "Bot-uitnodiging"
+
+msgid "server_settings.people.create_an_invite_link_anyone_can_use_to"
+msgstr "Creëer een uitnodigingslink die iedereen kan gebruiken om lid te worden, of nodig vrienden rechtstreeks uit."
+
+msgid "server_settings.people.create_invite_link"
+msgstr "Uitnodigingslink maken"
+
+msgid "server_settings.people.enable_invites"
+msgstr "Uitnodigingen inschakelen"
+
+msgid "server_settings.people.engaged_in_suspected_spam_activity"
+msgstr "Mogelijk betrokken bij spammen"
+
+msgid "server_settings.people.integration"
+msgstr "Integratie"
+
+msgid "server_settings.people.just_now"
+msgstr "zojuist"
+
+msgid "server_settings.people.manual_verification"
+msgstr "Handmatige verificatie"
+
 msgid "server_settings.people.more_options"
-msgstr "meer opties"
+msgstr "Meer opties"
+
+msgid "server_settings.people.no_members_match_these_search_results"
+msgstr "Er zijn geen leden gevonden die voldoen aan de zoekopdracht."
+
+msgid "server_settings.people.pause_dms"
+msgstr "Pb's pauzeren"
+
+msgid "server_settings.people.pause_invites"
+msgstr "Uitnodigingen pauzeren"
+
+msgid "server_settings.people.recent_members"
+msgstr "Nieuwe leden"
+
+msgid "server_settings.people.search_by_username_or_id"
+msgstr "Zoeken op gebruikersnamen of ID"
+
+msgid "server_settings.people.security_actions"
+msgstr "Beveiligingsacties"
+
+msgid "server_settings.people.sent_excessive_dms_to_non_friend_server"
+msgstr "Heeft de afgelopen 24 uur te veel privéberichten verstuurd naar niet-bevriende serverleden"
+
+msgid "server_settings.people.sort"
+msgstr "Sorteren"
+
+msgid "server_settings.people.student_hub"
+msgstr "Studentenhub"
+
+msgid "server_settings.people.temporarily_stop_new_direct_messages_fro"
+msgstr "Zorg ervoor dat de leden van je server tijdelijk onderling geen nieuwe privéberichten kunnen versturen. Vrienden kunnen elkaar nog wel privéberichten sturen, moderators kunnen leden nog wel privéberichten sturen en je apps kunnen nog privéberichten versturen naar leden."
+
+msgid "server_settings.people.temporarily_stop_new_members_from_joinin"
+msgstr "Laat nieuwe leden tijdelijk niet naar deze server gaan via uitnodigingen of persoonlijke links."
+
+msgid "server_settings.people.twitch_integration"
+msgstr "Twitch (integratie)"
+
+msgid "server_settings.people.user_can_t_talk_in_server_until_they_cha"
+msgstr "Gebruiker mag niet praten in de server tot hij of zij een andere gebruikersnaam heeft"
+
+msgid "server_settings.people.youtube_integration"
+msgstr "YouTube (integratie)"
+
+msgid "server_settings.profile.no_inactive_channel"
+msgstr "Geen inactiviteitkanaal"
+
+msgid "server_settings.profile.no_level"
+msgstr "Geen niveau"
+
+msgid "server_settings.profile.no_system_messages"
+msgstr "Geen systeemberichten"
+
+msgid "server_settings.profile.prompt_members_to_reply_to_welcome_messa"
+msgstr "Zet leden aan om met een sticker te reageren op welkomstberichten."
+
+msgid "server_settings.profile.remove_background"
+msgstr "Achtergrond verwijderen"
+
+msgid "server_settings.profile.send_a_message_when_someone_boosts_this"
+msgstr "Stuur een bericht als deze server een boost geeft."
+
+msgid "server_settings.profile.send_a_random_welcome_message_when_someo"
+msgstr "Stuur een willekeurig welkomstbericht als iemand lid wordt van deze server."
+
+msgid "server_settings.profile.send_helpful_tips_for_server_setup"
+msgstr "Stuur nuttige tips voor het instellen van je server."
+
+msgid "server_settings.profile.server_invite_background"
+msgstr "Achtergrond serveruitnodiging"
+
+msgid "server_settings.profile.show_boost_progress_bar"
+msgstr "Boostvoortgangsbalk tonen"
+
+msgid "server_settings.profile.this_will_determine_whether_members_who"
+msgstr "Hiermee wordt bepaald of leden die hun meldingsinstellingen niet expliciet hebben ingesteld, een melding ontvangen voor elk bericht dat op deze server wordt verstuurd of niet."
+
+msgid "server_settings.profile.upload_background"
+msgstr "Achtergrond uploaden"
+
+msgid "server_settings.profile.we_recommend_an_image_of_at_least_512x51"
+msgstr "We raden een afbeelding aan van minimaal 512 x 512."
+
+msgid "server_settings.role_is_locked_because_it_is_a_higher_ra"
+msgstr "De rol is vergrendeld omdat deze hoger is dan jouw hoogste rol."
+
+msgid "server_settings.role_is_locked_because_it_is_your_highes"
+msgstr "De rol is vergrendeld omdat het je hoogste rol is. Vraag een hogere rang of servereigenaar om hulp."
+
+msgid "settings.accessibility"
+msgstr "Toegankelijkheid"
 
 msgid "settings.account"
 msgstr "Account"
 
+msgid "settings.account.account_info"
+msgstr "Accountinfo"
+
+msgid "settings.account.close_your_account"
+msgstr "Account opheffen"
+
+msgid "settings.account.delete_account"
+msgstr "Verwijder account"
+
+msgid "settings.account.disable_account"
+msgstr "Account uitschakelen"
+
+msgid "settings.account.disable_your_account"
+msgstr "Schakel je account uit"
+
+msgid "settings.account.hide"
+msgstr "Verbergen"
+
+msgid "settings.account.multi_factor_authentication"
+msgstr "Multifactor-authenticatie"
+
+msgid "settings.account.password_and_security"
+msgstr "Wachtwoord en beveiliging"
+
+msgid "settings.account.permanently_close_your_account"
+msgstr "Hef je account permanent op."
+
+msgid "settings.account.reveal"
+msgstr "Onthullen"
+
+msgid "settings.account.status"
+msgstr "Accountstatus"
+
+msgid "settings.account.temporarily_disable_your_account"
+msgstr "Schakel je account tijdelijk uit."
+
+msgid "settings.activity.allow_friends_to_receive_a_push_notifica"
+msgstr "Sta vrienden toe om een melding te ontvangen wanneer je online komt."
+
+msgid "settings.activity.allow_members_that_you_interact_with_the"
+msgstr "Leden waar je het meest mee omgaat toestaan om een melding te krijgen als je begint te streamen in kleine servers."
+
+msgid "settings.activity.automatically_share_my_activity_when_joi"
+msgstr "Mijn activiteit automatisch delen als ik lid word van een server"
+
+msgid "settings.activity.do_not_share_in_any_servers"
+msgstr "Niet delen in servers"
+
+msgid "settings.activity.server_settings_ignored_when_not_sharing"
+msgstr "Serverinstellingen niet van toepassing als je niks deelt"
+
+msgid "settings.activity.share_activity_information_from_games_an"
+msgstr "Activiteitsinformatie delen over games en verbonden apps die ik gebruik, inclusief wanneer en hoe ik ze gebruik."
+
+msgid "settings.activity.share_in_all_servers"
+msgstr "Delen in alle servers"
+
+msgid "settings.activity.share_in_servers_with_200_or_fewer_membe"
+msgstr "Delen in servers met 200 of minder leden"
+
+msgid "settings.activity.share_my_activity"
+msgstr "Mijn activiteit delen"
+
+msgid "settings.activity.share_when_i_come_online"
+msgstr "Delen wanneer ik online kom"
+
+msgid "settings.activity.share_when_i_start_streaming"
+msgstr "Delen wanneer ik begin te streamen"
+
+msgid "settings.activity.show_fewer_servers"
+msgstr "Minder servers tonen"
+
+msgid "settings.activity.toggle_all_off"
+msgstr "Alles uitschakelen"
+
+msgid "settings.activity.toggle_all_on"
+msgstr "Alles inschakelen"
+
+msgid "settings.activity.what_activity_i_share"
+msgstr "Welke activiteit ik deel"
+
+msgid "settings.activity.where_i_share_activity"
+msgstr "Waar ik activiteit deel"
+
+msgid "settings.activity.your_activity_is_always_shared_with_your"
+msgstr "Je activiteit wordt altijd gedeeld met je vrienden."
+
+msgid "settings.activity_privacy"
+msgstr "Activiteitenprivacy"
+
+msgid "settings.advanced.show_diagnostic_settings"
+msgstr "Diagnostische instellingen weergeven"
+
+msgid "settings.appearance.app_icon"
+msgstr "Applicatiepictogram"
+
+msgid "settings.appearance.chat_box"
+msgstr "Tekstvak"
+
+msgid "settings.appearance.colours"
+msgstr "Kleuren"
+
+msgid "settings.appearance.default_themes"
+msgstr "Standaardthema's"
+
+msgid "settings.appearance.select_a_language"
+msgstr "Selecteer een taal"
+
+msgid "settings.appearance.show_send_message_button"
+msgstr "De knop 'Berichten verzenden' tonen"
+
+msgid "settings.appearance.streamer_mode"
+msgstr "Streamer-modus"
+
+msgid "settings.billing"
+msgstr "Facturatie"
+
+msgid "settings.billing.payment_methods"
+msgstr "Betalingsmethoden"
+
+msgid "settings.blocked.blocked_accounts"
+msgstr "Geblokkeerde accounts"
+
+msgid "settings.blocked.ignore_block"
+msgstr "Negeren en blokkeren"
+
+msgid "settings.blocked.ignored_accounts"
+msgstr "Genegeerde accounts"
+
 msgid "settings.camera.camera"
 msgstr "Camera"
 
+msgid "settings.camera.test_video"
+msgstr "Testvideo"
+
+msgid "settings.connected_apps"
+msgstr "Gekoppelde apps"
+
+msgid "settings.data_privacy"
+msgstr "Data en privacy"
+
+msgid "settings.data_privacy.how_discord_uses_data"
+msgstr "Hoe Discord mijn gegevens gebruikt"
+
+msgid "settings.default_keybinds.add_reaction"
+msgstr "Voeg reactie toe"
+
+msgid "settings.default_keybinds.default_keybinds"
+msgstr "Standaard toetsencombinaties"
+
+msgid "settings.default_keybinds.drag_and_drop"
+msgstr "Slepen en neerzetten"
+
+msgid "settings.default_keybinds.edit_message"
+msgstr "Bericht bewerken"
+
+msgid "settings.default_keybinds.miscellaneous"
+msgstr "Overig"
+
+msgid "settings.default_keybinds.navigate_forward_and_backward_in_page_hi"
+msgstr "Verder en terug in paginageschiedenis"
+
 msgid "settings.default_keybinds.navigation"
-msgstr "navigatie"
+msgstr "Navigatie"
+
+msgid "settings.default_keybinds.open_context_menu"
+msgstr "Contextmenu openen"
+
+msgid "settings.default_keybinds.show_keyboard_shortcuts_list"
+msgstr "Sneltoetsen toetsenbord tonen"
+
+msgid "settings.default_keybinds.start_drag_and_drop"
+msgstr "Beginnen met slepen en neerzetten"
+
+msgid "settings.default_keybinds.these_shortcuts_work_when_focused_on_a_m"
+msgstr "Deze snelkoppelingen werken als je bezig bent met een bericht."
+
+msgid "settings.default_keybinds.toggle_emoji_picker"
+msgstr "Emoji-picker wisselen"
+
+msgid "settings.default_keybinds.toggle_gif_picker"
+msgstr "GIF-kiezer wisselen"
+
+msgid "settings.default_keybinds.toggle_mute"
+msgstr "Dempen wisselen"
+
+msgid "settings.default_keybinds.toggle_quickswitcher"
+msgstr "Wissel QuickSwitcher"
+
+msgid "settings.default_keybinds.upload_a_file"
+msgstr "Een bestand uploaden"
+
+msgid "settings.default_keybinds.voice_and_video"
+msgstr "Spraak en video"
+
+msgid "settings.developer.developer_mode"
+msgstr "Developer Mode"
+
+msgid "settings.devices.mic_test"
+msgstr "Microfoontest"
 
 msgid "settings.devices.microphone"
 msgstr "Microfoon"
 
+msgid "settings.devices.microphone_volume"
+msgstr "Microfoonvolume"
+
+msgid "settings.devices.playing_back_your_beautiful_voice"
+msgstr "We spelen je prachtige stem af"
+
+msgid "settings.devices.speaker_volume"
+msgstr "Speakervolume"
+
+msgid "settings.devices.stop_testing"
+msgstr "Test stoppen"
+
+msgid "settings.edit_profiles"
+msgstr "Profielen bewerken"
+
+msgid "settings.editor.back_to_settings"
+msgstr "Terug naar instellingen"
+
+msgid "settings.editor.color_intensity"
+msgstr "Kleurintensiteit"
+
+msgid "settings.editor.dark_mode"
+msgstr "Donkere modus"
+
+msgid "settings.editor.gradient_direction"
+msgstr "Verlooprichting"
+
+msgid "settings.editor.light_mode"
+msgstr "Lichte modus"
+
 msgid "settings.editor.reset"
 msgstr "Resetten"
+
+msgid "settings.experience"
+msgstr "Ervaring"
+
+msgid "settings.footer.whats_new"
+msgstr "Wat is nieuw?"
+
+msgid "settings.games.add_game"
+msgstr "Game toevoegen"
+
+msgid "settings.games.added_games"
+msgstr "Games toegevoegd"
+
+msgid "settings.games.current_game"
+msgstr "Huidige game"
+
+msgid "settings.games.no_games_added"
+msgstr "Geen games toegevoegd"
+
+msgid "settings.games.now_playing"
+msgstr "Speelt nu!"
+
+msgid "settings.games_apps"
+msgstr "Games en apps"
+
+msgid "settings.general.enable_hardware_acceleration"
+msgstr "Hardwareversnelling inschakelen"
+
+msgid "settings.general.hardware_acceleration_is_disabled_which"
+msgstr "Hardwareversnelling is uitgeschakeld. Dit vermindert de systeemprestaties en visuele kwaliteit."
+
+msgid "settings.gift_inventory.redeem_codes"
+msgstr "Wissel codes in"
+
+msgid "settings.keybinds.add_a_keybind"
+msgstr "Voeg een toetsencombinatie  toe"
+
+msgid "settings.keybinds.custom_keybinds"
+msgstr "Aangepaste sneltoetsen"
+
+msgid "settings.keybinds.disable_keybind"
+msgstr "Sneltoets uitschakelen"
+
+msgid "settings.keybinds.edit_keybind"
+msgstr "Sneltoets bewerken"
+
+msgid "settings.keybinds.enable_keybind"
+msgstr "Sneltoets inschakelen"
+
+msgid "settings.keybinds.keybind"
+msgstr "Toetsencombinatie"
+
+msgid "settings.keybinds.keybind_action"
+msgstr "Sneltoets-actie"
+
+msgid "settings.keybinds.keybinds_are_custom_keyboard_shortcuts_t"
+msgstr "Sneltoetsen zijn persoonlijke snelkoppelingen waarmee je specifieke acties in Discord kunt uitvoeren zonder door menu's te hoeven klikken."
+
+msgid "settings.keybinds.remove_keybind"
+msgstr "Toetsencombinatie verwijderen"
+
+msgid "settings.keybinds.you_haven_t_added_any_custom_keybinds_ye"
+msgstr "Je hebt nog geen persoonlijke sneltoetsen toegevoegd."
+
+msgid "settings.language_time"
+msgstr "Taal en tijd"
+
+msgid "settings.log_out_question"
+msgstr "Weet je zeker dat je wilt uitloggen?"
+
+msgid "settings.messages.12_hour"
+msgstr "12 uur"
+
+msgid "settings.messages.24_hour"
+msgstr "24 uur"
+
+msgid "settings.messages.adjust_the_size_of_the_chat_font"
+msgstr "Pas de grootte van het chatlettertype aan."
+
+msgid "settings.messages.adjust_the_spacing_between_message_group"
+msgstr "Pas de afstand tussen berichtgroepen aan."
+
+msgid "settings.messages.always_animate"
+msgstr "Altijd animeren"
+
+msgid "settings.messages.always_underline_links"
+msgstr "Links altijd onderstrepen"
+
+msgid "settings.messages.animate_on_interaction"
+msgstr "Animeren bij interactie"
+
+msgid "settings.messages.apply_saturation_setting_to_custom_color"
+msgstr "Verzadiging toepassen op persoonlijke kleuren"
+
+msgid "settings.messages.enable_reduced_motion"
+msgstr "Bewegingsvermindering inschakelen"
+
+msgid "settings.messages.faster"
+msgstr "Sneller"
+
+msgid "settings.messages.in_names"
+msgstr "In namen"
+
+msgid "settings.messages.make_links_stand_out_more"
+msgstr "Laat links meer opvallen."
+
+msgid "settings.messages.minimum_notification_duration"
+msgstr "Minimale duur melding"
+
+msgid "settings.messages.never_animate"
+msgstr "Nooit animeren"
+
+msgid "settings.messages.play_animated_emoji"
+msgstr "Speel geanimeerde emoji"
+
+msgid "settings.messages.play_sticker_animations"
+msgstr "Stickeranimaties afspelen"
+
+msgid "settings.messages.reduced_motion"
+msgstr "Bewegingsvermindering"
+
+msgid "settings.messages.saturation"
+msgstr "Verzadiging"
+
+msgid "settings.messages.show_embeds_and_link_previews"
+msgstr "Voorbeelden van insluitingen en links tonen"
+
+msgid "settings.messages.show_emoji_reactions"
+msgstr "Emoji-reacties tonen"
+
+msgid "settings.messages.show_image_descriptions"
+msgstr "Beschrijvingen van afbeeldingen tonen"
+
+msgid "settings.messages.show_on_off_indicators"
+msgstr "Aan/uit-indicatoren tonen"
+
+msgid "settings.messages.slower"
+msgstr "Langzamer"
+
+msgid "settings.messages.space_between_message_groups"
+msgstr "Ruimte tussen berichtgroepen"
+
+msgid "settings.messages.spacious"
+msgstr "Ruim"
+
+msgid "settings.messages.text_readability"
+msgstr "Tekstleesbaarheid"
+
+msgid "settings.messages.text_size_in_chat"
+msgstr "Tekstgrootte in de chat"
+
+msgid "settings.messages.time_format"
+msgstr "Tijdnotatie"
+
+msgid "settings.messages.visual_density"
+msgstr "Visuele dichtheid"
+
+msgid "settings.messages.what_happened_to_all_the_beans"
+msgstr "Wat is er met alle bonen gebeurd?"
 
 msgid "settings.messages.zoom_level"
 msgstr "Zoomniveau"
 
+msgid "settings.messaging.all_servers"
+msgstr "Alle servers"
+
+msgid "settings.messaging.allow_dms_and_friend_requests_from_other"
+msgstr "Sta pb's en vriendschapsverzoeken toe van andere leden in deze server"
+
+msgid "settings.messaging.allow_dms_and_friend_requests_from_other_2"
+msgstr "Privéberichten en vriendschapsverzoeken van andere serverleden toestaan"
+
+msgid "settings.messaging.allow_dms_from_other_members_in_this_ser"
+msgstr "Privéberichten toestaan van andere leden in deze server"
+
+msgid "settings.messaging.allow_friend_requests_from"
+msgstr "Vriendschapsverzoeken toestaan van..."
+
+msgid "settings.messaging.authorised_apps"
+msgstr "Goedgekeurde apps"
+
+msgid "settings.messaging.automatically_filter_suspected_spam_mess"
+msgstr "Verdachte spamberichten automatisch filteren"
+
+msgid "settings.messaging.connected_games"
+msgstr "Verbonden games"
+
+msgid "settings.messaging.content_filters"
+msgstr "Contentfilters"
+
+msgid "settings.messaging.control_who_can_send_you_friend_requests"
+msgstr "Bepaal wie je vriendschapsverzoeken kan sturen en hoe ze eruitzien."
+
+msgid "settings.messaging.direct_message_dm_permissions"
+msgstr "Privébericht (pb)-machtigingen"
+
+msgid "settings.messaging.direct_messages_and_friend_requests"
+msgstr "Privéberichten en vriendschapsverzoeken"
+
+msgid "settings.messaging.discord_can_filter_out_some_messages_tha"
+msgstr "Discord kan berichten filteren die spam bevatten. Deze berichten gaan naar je spam-inbox."
+
+msgid "settings.messaging.do_you_want_to_also_apply_this_change_to"
+msgstr "Wil je deze wijziging ook toepassen op al je bestaande servers? Je kunt privéberichten ook op individuele servers uitschakelen via de instellingenpagina van de betreffende server."
+
+msgid "settings.messaging.do_you_want_to_also_apply_this_change_to_2"
+msgstr "Wil je deze wijziging ook toepassen op al je bestaande servers? Je kunt berichtverzoeken ook op individuele servers uitschakelen via de instellingenpagina van de betreffende server."
+
+msgid "settings.messaging.don_t_filter_spam"
+msgstr "Filter geen spam"
+
+msgid "settings.messaging.everyone"
+msgstr "Iedereen"
+
+msgid "settings.messaging.filter_all_spam"
+msgstr "Filter alle spam"
+
+msgid "settings.messaging.filter_messages_from_non_friends_recomme"
+msgstr "Filter berichten van niet-vrienden (aanbevolen)"
+
+msgid "settings.messaging.filter_messages_from_server_members_you"
+msgstr "Filter berichten van serverleden die je mogelijk niet kent."
+
+msgid "settings.messaging.friend_of_friends"
+msgstr "Vriend(in) van vrienden"
+
+msgid "settings.messaging.friend_request_permissions"
+msgstr "Vriendschapsverzoekmachtigingen"
+
+msgid "settings.messaging.manage_your_games_in_authorised_apps"
+msgstr "Beheer je games in 'Goedgekeurde apps'"
+
+msgid "settings.messaging.message_requests_2"
+msgstr "Berichtenverzoeken"
+
+msgid "settings.messaging.messaging_in_connected_games"
+msgstr "Berichten in verbonden games"
+
 msgid "settings.messaging.no"
 msgstr "Nee"
+
+msgid "settings.messaging.server_members"
+msgstr "Serverleden"
+
+msgid "settings.messaging.server_members_can_only_send_you_friend"
+msgstr "Serverleden kunnen je alleen vriendschapsverzoeken sturen vanaf servers waarin je ook privéberichten toestaat."
+
+msgid "settings.messaging.server_privacy"
+msgstr "Serverprivacy"
+
+msgid "settings.messaging.spam_filters"
+msgstr "Spamfilters"
 
 msgid "settings.messaging.yes"
 msgstr "Ja"
 
+msgid "settings.messaging_permissions"
+msgstr "Berichtmachtigingen"
+
 msgid "settings.messengers.code"
 msgstr "code"
+
+msgid "settings.nitro"
+msgstr "Nitro"
 
 msgid "settings.notifications"
 msgstr "meldingen"
 
+msgid "settings.notifications.badges"
+msgstr "Badges"
+
+msgid "settings.notifications.enable_desktop_notifications"
+msgstr "Bureaubladmeldingen inschakelen"
+
+msgid "settings.notifications.enable_taskbar_flashing"
+msgstr "Taakbalk knipperen inschakelen"
+
+msgid "settings.notifications.enable_unread_message_badge"
+msgstr "Schakel ongelezen berichtenbadge in"
+
+msgid "settings.notifications.friends_come_online"
+msgstr "Er komen vrienden online"
+
+msgid "settings.notifications.hide_advanced_notification_settings"
+msgstr "Geavanceerde meldinginstellingen verbergen"
+
+msgid "settings.notifications.mobile_notification_delay"
+msgstr "Vertraging mobiele melding"
+
+msgid "settings.notifications.show_advanced_notification_settings"
+msgstr "Geavanceerde meldinginstellingen tonen"
+
+msgid "settings.notifications.shows_a_red_badge_on_the_app_icon_when_y"
+msgstr "Toont een rode badge op het app-pictogram als er ongelezen berichten zijn."
+
+msgid "settings.plugins.installed"
+msgstr "Geïnstalleerd"
+
+msgid "settings.profile.advanced_mode_give_me_all_the_buttons_an"
+msgstr "Geavanceerde modus: laat mij maar zelf aan alle knoppen draaien!"
+
+msgid "settings.profile.automatic_gain_control"
+msgstr "Automatic Gain Control"
+
+msgid "settings.profile.automatically_adjust_microphone_volume_t"
+msgstr "Pas het volume van de microfoon automatisch aan om het signaal duidelijk en consistent te houden."
+
+msgid "settings.profile.bypass_system_audio_input_processing"
+msgstr "Systeemaudio-invoerverwerking omzeilen"
+
+msgid "settings.profile.controls_how_much_sound_discord_transmits"
+msgstr "Bepaalt hoeveel geluid Discord doorstuurt van je microfoon."
+
+msgid "settings.profile.echo_cancellation"
+msgstr "Echoreductie"
+
+msgid "settings.profile.hide_advanced_voice_settings"
+msgstr "Geavanceerde spraakinstellingen verbergen"
+
+msgid "settings.profile.input_profile"
+msgstr "Invoerprofiel"
+
+msgid "settings.profile.input_sensitivity"
+msgstr "Invoergevoeligheid"
+
+msgid "settings.profile.noise_suppression"
+msgstr "Ruisonderdrukking"
+
+msgid "settings.profile.pure_audio_open_mic_with_no_processing"
+msgstr "Pure audio: open microfoon zonder bewerking"
+
+msgid "settings.profile.push_to_talk_keybind"
+msgstr "Push to talk-sneltoets"
+
+msgid "settings.profile.show_advanced_voice_settings"
+msgstr "Geavanceerde spraakinstellingen tonen"
+
+msgid "settings.profile.studio"
+msgstr "Studio"
+
+msgid "settings.profile.voice_isolation"
+msgstr "Spraakisolatie"
+
+msgid "settings.registered_games"
+msgstr "Geregistreerde games"
+
+msgid "settings.soundboard.choose_a_server"
+msgstr "Kies een server"
+
+msgid "settings.soundboard.soundboard_volume"
+msgstr "Soundboardvolume"
+
+msgid "settings.soundboard.the_sound_used_has_been_removed_from_the"
+msgstr "Het gebruikte geluid is verwijderd van de server waar het vandaan kwam. Kies een ander geluid."
+
+msgid "settings.sounds.disable_all_notification_sounds"
+msgstr "Alle meldingsgeluiden uitschakelen"
+
+msgid "settings.sounds.enable_disable_sounds_for_new_messages_a"
+msgstr "Schakel geluiden voor het ontvangen van berichten en oproepen in of uit."
+
+msgid "settings.sounds.incoming_ring"
+msgstr "Inkomend belsignaal"
+
+msgid "settings.sounds.new_message"
+msgstr "Nieuw bericht"
+
+msgid "settings.sounds.stream_started"
+msgstr "Stream gestart"
+
+msgid "settings.sounds.stream_stopped"
+msgstr "Stream gestopt"
+
+msgid "settings.sounds.user_join"
+msgstr "Gebruiker deelnemen"
+
+msgid "settings.sounds.user_leave"
+msgstr "Gebruiker verlaten"
+
+msgid "settings.sounds.viewer_join"
+msgstr "Kijker neemt deel"
+
+msgid "settings.sounds.viewer_leave"
+msgstr "Kijker heeft verlaten"
+
+msgid "settings.sounds.volume"
+msgstr "Volume"
+
+msgid "settings.streaming.allows_others_to_see_a_preview_of_your_s"
+msgstr "Geef anderen een voorbeeld van je stream te zien voordat ze deelnemen."
+
+msgid "settings.streaming.show_stream_previews"
+msgstr "Streamvoorbeelden tonen"
+
 msgid "settings.system"
 msgstr "Systeem"
 
+msgid "settings.view.make_discord_yours_only_with_nitro"
+msgstr "Geef Discord een persoonlijk tintje. Alleen met Nitro."
+
+msgid "settings.view.preview_theme"
+msgstr "Themavoorbeeld"
+
+msgid "settings.voice_video"
+msgstr "Spraak en video"
+
+msgid "sidebar.dms.official"
+msgstr "OFFICIEEL"
+
+msgid "sidebar.top.boost_goal"
+msgstr "Boostdoel"
+
+msgid "sidebar.top.channels_and_roles"
+msgstr "Kanalen en rollen"
+
+msgid "sidebar.voice.connected_on_another_client"
+msgstr "Verbonden met andere client"
+
+msgid "signin.account_disabled"
+msgstr "Account uitgeschakeld"
+
+msgid "signin.account_scheduled_for_deletion"
+msgstr "Account ingepland voor verwijdering"
+
+msgid "signin.check_your_phone"
+msgstr "Check je telefoon!"
+
+msgid "signin.email_or_phone"
+msgstr "E-mail of telefoonnummer"
+
+msgid "signin.enter_2fa_verification_code"
+msgstr "2FA-verificatiecode invoeren"
+
+msgid "signin.field_required"
+msgstr "Dit veld is vereist."
+
+msgid "signin.forgot_your_password"
+msgstr "Wachtwoord vergeten?"
+
+msgid "signin.log_in_with_qr_code"
+msgstr "Log in met QR-code"
+
+msgid "signin.multi_factor_authentication"
+msgstr "Multifactor-authenticatie"
+
+msgid "signin.need_an_account"
+msgstr "Heb je een account nodig?"
+
+msgid "signin.not_me_start_over"
+msgstr "Dat ben ik niet, begin opnieuw"
+
+msgid "signin.or_sign_in_with_a_passkey"
+msgstr "Of meld je aan met een passkey"
+
+msgid "signin.password"
+msgstr "Wachtwoord"
+
+msgid "signin.register"
+msgstr "Registreren"
+
+msgid "signin.restore_account"
+msgstr "Account herstellen"
+
+msgid "signin.so_excited_to_see_you_again"
+msgstr "We zijn erg blij om je weer te zien!"
+
+msgid "signin.use_a_backup_code"
+msgstr "Gebruik een back-upcode"
+
+msgid "signin.use_a_code_sent_to_your_phone"
+msgstr "Een naar je mobiel verstuurde code gebruiken"
+
+msgid "signin.welcome_back"
+msgstr "Welkom terug!"
+
+msgid "spelling.add_to_dictionary"
+msgstr "Toevoegen aan bibliotheek"
+
+msgid "standard_theme.ash"
+msgstr "As"
+
+msgid "status.dnd_description"
+msgstr "Je ontvangt geen bureaubladmeldingen"
+
+msgid "status.do_not_disturb"
+msgstr "Niet storen"
+
+msgid "status.for_15_minutes"
+msgstr "Gedurende 15 minuten"
+
+msgid "status.for_1_hour"
+msgstr "Gedurende 1 uur"
+
+msgid "status.for_24_hours"
+msgstr "Gedurende 24 uur"
+
+msgid "status.for_3_days"
+msgstr "3 dagen lang"
+
+msgid "status.for_8_hours"
+msgstr "Gedurende 8 uur"
+
+msgid "status.forever"
+msgstr "Voor altijd"
+
+msgid "status.idle"
+msgstr "Inactief"
+
+msgid "status.invisible"
+msgstr "Onzichtbaar"
+
+msgid "status.invisible_description"
+msgstr "Je status verandert in 'Offline'"
+
+msgid "status.playing"
+msgstr "Speelt"
+
 msgid "status.today"
 msgstr "Vandaag"
+
+msgid "status.user_settings"
+msgstr "Gebruikersinstellingen"
+
+msgid "switcher.1_week"
+msgstr "1 week"
+
+msgid "switcher.2_weeks"
+msgstr "2 weken"
+
+msgid "switcher.3_days"
+msgstr "3 dagen"
+
+msgid "switcher.add_another_answer"
+msgstr "Voeg nog een antwoord toe"
+
+msgid "switcher.allow_multiple_answers"
+msgstr "Meerdere antwoorden toestaan"
+
+msgid "switcher.create_a_poll"
+msgstr "Maak een peiling aan"
+
+msgid "switcher.previous_channels"
+msgstr "Eerdere kanalen"
+
+msgid "switcher.what_question_do_you_want_to_ask"
+msgstr "Welke vraag wil je stellen?"
+
+msgid "switcher.where_would_you_like_to_go"
+msgstr "Waar wil je heen?"
+
+msgid "tag_card.private_server"
+msgstr "Privéserver"
+
+msgid "tag_card.the_server_has_limited_who_can_see_this"
+msgstr "Op deze server kan niet iedereen dit profiel bekijken."
+
+msgid "tag_card.unable_to_load_server_profile"
+msgstr "Kan serverprofiel niet laden"
+
+msgid "tag_card.unknown_server"
+msgstr "Onbekende server"
+
+msgid "thread.any_changes_you_made_will_be_lost_if_you"
+msgstr "Alle wijzigingen die je hebt gemaakt, gaan verloren als je nu afsluit."
+
+msgid "thread.are_you_sure_you_want_to_go"
+msgstr "Weet je zeker dat je wilt vertrekken?"
+
+msgid "thread.back_to_editing"
+msgstr "Terug naar bewerken"
+
+msgid "thread.enter_a_message_to_start_the_conversatio"
+msgstr "Voer een bericht in om het gesprek te beginnen."
+
+msgid "thread.exit"
+msgstr "Afsluiten"
+
+msgid "thread.new_thread"
+msgstr "Nieuwe thread"
+
+msgid "thread.only_people_you_invite_and_moderators_ca"
+msgstr "Alleen mensen die je uitnodigt en moderators kunnen het zien"
+
+msgid "thread.private_thread"
+msgstr "Privéthread"
+
+msgid "timeline.view.jump_to_original_message"
+msgstr "Spring naar het originele bericht"
+
+msgid "timeline.view.jump_to_present"
+msgstr "Naar Nu springen"
+
+msgid "timeline.view.this_is_the_beginning_of_this_server"
+msgstr "Dit is het begin van deze server."
+
+msgid "timeline.view.you_are_viewing_a_reply"
+msgstr "Je bekijkt een antwoord."
+
+msgid "timeline.view.you_re_viewing_older_messages"
+msgstr "Je bekijkt oudere berichten"
 
 msgid "uploads.got_it"
 msgstr "Begrepen"
@@ -225,3 +2979,21 @@ msgstr "{0}, {1} en {2} zijn aan het typen..."
 
 msgid "typing.several"
 msgstr "Meerdere mensen zijn aan het typen..."
+
+msgid "uploads.you_can_add_comments_before_uploading"
+msgstr "Je kunt opmerkingen toevoegen vóór het uploaden."
+
+msgid "window_bar.help"
+msgstr "Hulp"
+
+msgid "window_bar.inbox"
+msgstr "Inbox"
+
+msgid "window_bar.jump_to_message"
+msgstr "Spring naar bericht"
+
+msgid "window_bar.mark_all_as_read"
+msgstr "Alles als ‘gelezen’ markeren"
+
+msgid "window_bar.unreads"
+msgstr "Ongelezen"

@@ -5,7 +5,7 @@ use gpui::{
     SharedString, Styled, Window, div, px,
 };
 
-use crate::{RichText, color, floating_shadow, metrics, theme};
+use crate::{color, floating_shadow, metrics, theme};
 
 type Content = Rc<dyn Fn(&mut Window, &mut App) -> AnyElement>;
 
@@ -16,7 +16,7 @@ pub struct Tooltip {
 impl Tooltip {
     pub fn text(label: impl Into<SharedString>) -> impl Fn(&mut Window, &mut App) -> AnyView {
         let label = label.into();
-        Self::build(move |_, _| RichText::new(label.clone()).into_any_element())
+        Self::build(move |_, _| label.clone().into_any_element())
     }
 
     pub fn build(

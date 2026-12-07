@@ -1,9 +1,9 @@
 use gpui::{App, Div, FontWeight, ImageSource, ParentElement, Styled, div, img, px};
 use selixyyap_chat::{
     ChatContext,
-    people::{Name, rich},
+    people::Name,
 };
-use selixyyap_core::{chat::Profile, selixyyap_discord::activity};
+use selixyyap_core::chat::Profile;
 use selixyyap_gpui_kit::{color, metrics, theme};
 
 use crate::people::profile::SheetLook;
@@ -83,31 +83,6 @@ fn handle_line(profile: &Profile, chat: &ChatContext, cx: &App) -> Option<Div> {
             .children(server_tag(profile, chat, cx))
             .children(badges(profile, chat, cx))
     })
-}
-
-pub fn custom_status(profile: &Profile, look: &SheetLook) -> Option<Div> {
-    let line = profile.activity.as_deref()?;
-    if activity::subline(&profile.activities, Some(line))
-        .name
-        .is_some()
-    {
-        return None;
-    }
-    Some(
-        div()
-            .flex()
-            .items_start()
-            .gap(px(metrics::SPACE_XXS))
-            .text_size(px(metrics::SMALL_TEXT_SIZE))
-            .line_height(px(metrics::SMALL_LINE_HEIGHT))
-            .child(
-                div()
-                    .flex()
-                    .flex_1()
-                    .min_w_0()
-                    .child(rich(&look.chat, line.to_owned())),
-            ),
-    )
 }
 
 pub fn identity(profile: &Profile, look: &SheetLook, cx: &App) -> Div {

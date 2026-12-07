@@ -49,6 +49,7 @@ fn a_discord_profile_opens_from_the_member_list_then_loads() {
         room: "general".into(),
         members: Ok(vec![ChatMember {
             bot: false,
+            verified_app: false,
             id: "55".into(),
             name: "Bob".into(),
             username: None,
@@ -978,13 +979,24 @@ fn a_profile_coming_after_a_tab_opened_keeps_what_it_asked_and_asks_what_it_didn
 
 #[cfg(feature = "discord")]
 #[test]
+fn a_full_profile_asks_for_a_public_wishlist_to_know_whether_to_show_its_tab() {
+    let mut app = full_profile_with_tabs(true);
+    let asked = app.dispatch(Action::OpenProfileTab(ProfileTab::Activity));
+    assert!(asked.iter().any(|effect| matches!(
+        effect,
+        Effect::Backend(Command::Discord(DiscordCommand::Wishlist { id })) if id == "90"
+    )));
+}
+
+#[cfg(feature = "discord")]
+#[test]
 fn recent_activity_is_asked_for_once_when_the_activity_tab_opens() {
     let mut app = full_profile_with_tabs(true);
     let asked = app.dispatch(Action::OpenProfileTab(ProfileTab::Activity));
-    assert!(matches!(
-        asked.as_slice(),
-        [Effect::Backend(Command::Discord(DiscordCommand::ProfileRecent { user }))] if user == "2"
-    ));
+    assert!(asked.iter().any(|effect| matches!(
+        effect,
+        Effect::Backend(Command::Discord(DiscordCommand::ProfileRecent { user })) if user == "2"
+    )));
     assert!(
         app.dispatch(Action::OpenProfileTab(ProfileTab::Activity))
             .is_empty()
@@ -1023,22 +1035,25 @@ fn a_profile_without_a_wishlist_has_an_empty_one() {
 
 #[cfg(feature = "discord")]
 #[test]
-fn the_account_card_asks_for_the_games_its_collection_shows() {
-    let mut app = full_profile_with_tabs(false);
-    let profile = app.state.profile.as_ref().unwrap().profile.clone();
-    {
-        let view = app.state.profile.as_mut().map(Arc::make_mut).unwrap();
-        view.account = true;
-        view.loading = true;
+fn a_card_asks_for_the_games_its_collection_shows() {
+    for account in [true, false] {
+        let mut app = full_profile_with_tabs(false);
+        let profile = app.state.profile.as_ref().unwrap().profile.clone();
+        {
+            let view = app.state.profile.as_mut().map(Arc::make_mut).unwrap();
+            view.account = account;
+            view.loading = true;
+        }
+        let asked = app.apply(Event::Profile {
+            user: "2".into(),
+            result: Ok(profile),
+        });
+        assert!(matches!(
+            asked.as_slice(),
+            [Effect::Backend(Command::Discord(DiscordCommand::ProfileBoard { user, .. }))]
+                if user == "2"
+        ));
     }
-    let asked = app.apply(Event::Profile {
-        user: "2".into(),
-        result: Ok(profile),
-    });
-    assert!(matches!(
-        asked.as_slice(),
-        [Effect::Backend(Command::Discord(DiscordCommand::ProfileBoard { user, .. }))] if user == "2"
-    ));
 }
 
 #[test]

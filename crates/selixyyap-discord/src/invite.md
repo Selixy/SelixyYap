@@ -54,6 +54,10 @@ SelixyYap doesn't join.
 
 Whether joining lands in a voice or stage channel.
 
+## `is_voice_channel`
+
+Whether a Discord channel `type` number is a voice or stage channel.
+
 ## `Preview::context`
 
 The X-Context-Properties of joining by this invite from `from`, as

@@ -6,12 +6,12 @@ use std::time::Duration;
 pub const SETTLE: Duration = Duration::from_millis(300);
 
 pub const MEMBER_COLUMNS: [(&str, u16); 6] = [
-    (later("common.name"), 8),
-    (later("server_settings.people.member_since"), 4),
-    (later("server_settings.people.joined_discord"), 4),
-    (later("server_settings.people.join_method"), 4),
-    (later("common.roles"), 4),
-    (later("server_settings.people.signals"), 3),
+    (later("common.name"), 117),
+    (later("server_settings.people.member_since"), 86),
+    (later("server_settings.people.joined_discord"), 83),
+    (later("server_settings.people.join_method"), 104),
+    (later("common.roles"), 141),
+    (later("server_settings.people.signals"), 116),
 ];
 
 pub const JOIN_COLUMN: usize = 3;

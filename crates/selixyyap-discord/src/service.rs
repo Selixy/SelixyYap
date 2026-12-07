@@ -10,6 +10,7 @@ use tokio::sync::{broadcast, mpsc, oneshot, watch};
 
 use crate::{
     activity, activity_feed, afk,
+    api::FileHead,
     api::{self, Api, PAGE, Span},
     cache, commands,
     display_settings::{self, Edit, Part},
@@ -30,6 +31,7 @@ use crate::{
     upload_progress::UploadProgress,
 };
 
+mod emails;
 mod live;
 mod marks;
 mod member_lists;
@@ -288,7 +290,7 @@ pub struct Snapshot {
     #[serde(skip)]
     pub voice_started: Arc<HashMap<String, u64>>,
     #[serde(skip)]
-    pub voice_places: Arc<HashMap<String, Arc<str>>>,
+    pub voice_places: Arc<HashMap<String, (Arc<str>, bool)>>,
     #[serde(skip)]
     pub listed: Option<(String, u64)>,
     #[serde(skip)]
@@ -655,7 +657,7 @@ const NOTES: usize = 256;
 
 type Notes = Arc<Mutex<HashMap<String, String>>>;
 
-type Frames = Arc<Mutex<HashMap<String, Option<Arc<[profile::FrameLayer]>>>>>;
+type Frames = Arc<Mutex<HashMap<String, Option<Arc<profile::Frame>>>>>;
 
 fn keep_note(notes: &Notes, user: &str, note: &str) {
     let mut notes = notes
@@ -937,7 +939,15 @@ impl Discord {
         limit: u32,
     ) -> Result<Vec<Reactor>> {
         let users = self.api.voters(channel, id, answer, after, limit).await?;
-        Ok(self.people(guild, &users).await)
+        let mut voters = self.people(guild, &users).await;
+        if let Some(guild) = server(guild) {
+            let names = self.read_names();
+            for voter in &mut voters {
+                let name = names.server_name(guild, &voter.id);
+                voter.name = name.unwrap_or(&voter.username).to_owned();
+            }
+        }
+        Ok(voters)
     }
 
     pub async fn vote(&self, channel: &str, id: &str, answers: &[u64]) -> Result<()> {
@@ -1700,6 +1710,15 @@ impl Discord {
         Ok(parse_bans(&bans))
     }
 
+    pub(crate) fn api(&self) -> &Api {
+        &self.api
+    }
+
+    pub(crate) fn premium_type(&self) -> u8 {
+        let snapshot = self.snapshots.borrow();
+        snapshot.account.as_ref().map_or(0, |account| account.premium_type)
+    }
+
     pub async fn audit_log(
         &self,
         guild: &str,
@@ -1949,7 +1968,7 @@ impl Discord {
         });
     }
 
-    pub fn kept_frame(&self, sku: &str) -> Option<Option<Arc<[profile::FrameLayer]>>> {
+    pub fn kept_frame(&self, sku: &str) -> Option<Option<Arc<profile::Frame>>> {
         self.frames
             .lock()
             .unwrap_or_else(|poisoned| poisoned.into_inner())
@@ -1957,7 +1976,7 @@ impl Discord {
             .cloned()
     }
 
-    pub async fn profile_frame(&self, sku: &str) -> Result<Option<Arc<[profile::FrameLayer]>>> {
+    pub async fn profile_frame(&self, sku: &str) -> Result<Option<Arc<profile::Frame>>> {
         if let Some(kept) = self.kept_frame(sku) {
             return Ok(kept);
         }
@@ -2126,10 +2145,7 @@ impl Discord {
         )
     }
 
-    pub fn set_display(
-        &self,
-        edit: Edit,
-    ) -> impl Future<Output = Result<()>> + Send + 'static {
+    pub fn set_display(&self, edit: Edit) -> impl Future<Output = Result<()>> + Send + 'static {
         self.change_part(edit.part(), move |current| {
             display_settings::write(current, edit)
         })
@@ -2151,10 +2167,9 @@ impl Discord {
                     &self.appearance_writes,
                     snapshot.appearance_settings.clone().or(empty),
                 ),
-                Part::TextAndImages => (
-                    &self.text_writes,
-                    snapshot.text_settings.clone().or(empty),
-                ),
+                Part::TextAndImages => {
+                    (&self.text_writes, snapshot.text_settings.clone().or(empty))
+                }
             }
         };
         self.change_settings(
@@ -2703,7 +2718,8 @@ impl Discord {
         } else {
             json!([])
         };
-        let mut body = json!({"name": settings.name, "type": kind, "permission_overwrites": overwrites});
+        let mut body =
+            json!({"name": settings.name, "type": kind, "permission_overwrites": overwrites});
         if let Some(source) = copy_of {
             let source = self.api.channel(source).await?;
             for key in [
@@ -2736,7 +2752,11 @@ impl Discord {
             .ok_or_else(|| anyhow!("Discord made no channel."))
     }
 
-    pub async fn create_server(&self, template: Option<&str>, body: &Value) -> Result<(String, String)> {
+    pub async fn create_server(
+        &self,
+        template: Option<&str>,
+        body: &Value,
+    ) -> Result<(String, String)> {
         let guild = self.api.create_guild(template, body).await?;
         let id = guild["id"]
             .as_str()
@@ -3221,6 +3241,10 @@ impl Discord {
         self.fetch(url, limit, true).await
     }
 
+    pub async fn download_head(&self, url: &str, last_byte: u64) -> Result<FileHead> {
+        self.api.download_head(url, last_byte).await
+    }
+
     pub async fn download_now(&self, url: &str, limit: usize) -> Result<Vec<u8>> {
         self.fetch(url, limit, false).await
     }
@@ -3573,6 +3597,14 @@ impl Discord {
         self.change_part(Part::Appearance, move |current| {
             crate::client_theme::write(current, standard, client.as_ref())
         })
+    }
+
+    pub async fn device_count(&self) -> Result<usize> {
+        crate::devices::count(&self.api.auth_sessions().await?)
+    }
+
+    pub async fn account_standing(&self) -> Result<u32> {
+        crate::standing::state(&self.api.safety_hub().await?)
     }
 
     pub fn set_developer_mode(

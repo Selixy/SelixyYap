@@ -1,8 +1,8 @@
 // La page Amis : l'onglet montré, la recherche, la liste de l'onglet et l'ajout d'ami.
 
 use gpui::{
-    AppContext, Context, Entity, Focusable, IntoElement, ParentElement, Render, Styled, Window,
-    div, px,
+    AppContext, Context, Entity, FocusHandle, Focusable, IntoElement, ParentElement, Render,
+    Styled, Window, div, px,
 };
 use selixyyap_core::{application::Action, i18n::tr};
 use selixyyap_gpui_kit::{Page, Scrollbar, Scroller, TextInput, metrics};
@@ -30,6 +30,7 @@ pub(in crate::pages) struct Friends {
     pub(in crate::pages::friends) name: Entity<TextInput>,
     pub(in crate::pages::friends) tab: Tab,
     pub(in crate::pages::friends) menu: Option<Opened>,
+    pub(in crate::pages::friends) focus: FocusHandle,
 }
 
 impl Friends {
@@ -54,6 +55,7 @@ impl Friends {
             name,
             tab: Tab::default(),
             menu: None,
+            focus: cx.focus_handle(),
         }
     }
 

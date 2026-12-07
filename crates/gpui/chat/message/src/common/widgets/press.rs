@@ -1,11 +1,14 @@
 use gpui::{
-    App, Div, ElementId, InteractiveElement, Pixels, Point, Stateful, StatefulInteractiveElement,
-    Styled, Window, div,
+    App, Corner, Div, ElementId, Hsla, InteractiveElement, ParentElement, Pixels, Point,
+    SharedString, Stateful, StatefulInteractiveElement, Styled, Window, div, px,
 };
 use selixyyap_chat_core::{ChatContext, ChatEvent, Surface};
 use selixyyap_core::chat::ChatMessage;
+use selixyyap_gpui_kit::metrics;
 
 use crate::common::FILE_REVEAL;
+
+const UNDERLINED: &str = "underlined-on-hover";
 
 pub(crate) fn pressable(
     id: impl Into<ElementId>,
@@ -23,6 +26,27 @@ pub(crate) fn pressable(
     })
 }
 
+pub(crate) fn underlined_on_hover(
+    button: Stateful<Div>,
+    words: impl Into<SharedString>,
+    ink: Hsla,
+) -> Stateful<Div> {
+    let rule = div()
+        .absolute()
+        .left_0()
+        .right_0()
+        .bottom_0()
+        .h(px(metrics::BORDER))
+        .bg(ink)
+        .invisible()
+        .group_hover(UNDERLINED, |style| style.visible());
+    button
+        .relative()
+        .group(UNDERLINED)
+        .child(words.into())
+        .child(rule)
+}
+
 pub(crate) fn open_menu(
     ctx: &ChatContext,
     item: &str,
@@ -34,6 +58,7 @@ pub(crate) fn open_menu(
     let event = ChatEvent::Menu {
         item: item.to_owned(),
         position,
+        anchor: Corner::TopLeft,
     };
     ctx.emit(&event, window, cx);
 }

@@ -1,4 +1,4 @@
-use std::rc::Rc;
+use std::{cell::Cell, rc::Rc};
 
 use gpui::{Context, Entity, ListAlignment, ListState, Pixels, Point, SharedString, Window, px};
 use selixyyap_core::{
@@ -11,7 +11,7 @@ use selixyyap_gpui_session::Session;
 use selixyyap_side::{thread_headings, thread_note};
 
 use crate::{
-    overlay::{Hold, under_header},
+    overlay::Hold,
     threads::common::{Query, near_end, refill},
 };
 
@@ -28,6 +28,7 @@ pub struct Threads {
     pub(super) hold: Hold,
     pub(super) anchor: Point<Pixels>,
     pub(super) top: Pixels,
+    corner: Rc<Cell<Point<Pixels>>>,
     pub(super) room: Option<String>,
     pub(super) query: Query,
     pub(super) list: ListState,
@@ -85,6 +86,7 @@ impl Threads {
             hold: Hold::new(cx),
             anchor: Point::default(),
             top: Pixels::ZERO,
+            corner: Rc::default(),
             room: None,
             query,
             list,
@@ -93,8 +95,9 @@ impl Threads {
         }
     }
 
-    pub fn set_top(&mut self, top: Pixels) {
+    pub fn set_place(&mut self, top: Pixels, corner: Rc<Cell<Point<Pixels>>>) {
         self.top = top;
+        self.corner = corner;
     }
 
     fn sync(&mut self, session: Entity<Session>, window: &mut Window, cx: &mut Context<'_, Self>) {
@@ -117,7 +120,7 @@ impl Threads {
             refill(&self.list, rows, same);
         }
         if !same {
-            self.anchor = under_header(window, self.top);
+            self.anchor = self.corner.get();
             self.room = Some(room);
             self.query.reset(cx);
             self.hold.take(window, cx);

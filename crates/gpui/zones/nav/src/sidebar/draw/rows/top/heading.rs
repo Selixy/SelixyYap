@@ -2,7 +2,9 @@
 
 use gpui::{AnyElement, App, Entity, FontWeight, IntoElement, ParentElement, Styled, div, px};
 use selixyyap_core::{application::Action, i18n::tr};
-use selixyyap_gpui_kit::{ButtonSize, Icon, IconButton, Separator, color, metrics, theme};
+use selixyyap_gpui_kit::{
+    ButtonSize, Icon, IconButton, Separator, channel_text, color, metrics, theme,
+};
 use selixyyap_gpui_session::Session;
 
 use crate::common::dispatch;
@@ -34,11 +36,10 @@ pub(crate) fn dm_heading(session: &Entity<Session>, cx: &App) -> AnyElement {
         .pr(px(metrics::SPACE_XXS + metrics::SCROLLBAR_WIDTH))
         .child(
             div()
-                .mt(px(metrics::SMALL_TEXT_DROP))
                 .text_size(px(metrics::SMALL_TEXT_SIZE))
                 .line_height(px(metrics::SMALL_LINE_HEIGHT))
                 .font_weight(FontWeight::MEDIUM)
-                .text_color(color(colors.muted))
+                .text_color(color(channel_text(cx)))
                 .child(tr("common.direct_messages_2")),
         )
         .child(new);

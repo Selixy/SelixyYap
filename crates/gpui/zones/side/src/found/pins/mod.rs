@@ -1,3 +1,5 @@
+mod empty;
+mod picture;
 mod pinned;
 mod view;
 

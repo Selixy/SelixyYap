@@ -18,6 +18,7 @@ use selixyyap_model::network::Network;
 
 use selixyyap_model::voice::{self, JoinSound, Phase};
 
+mod account_style;
 mod activity_panel;
 mod archive_folder;
 mod archives;
@@ -36,6 +37,7 @@ mod compose;
 mod contacts;
 mod cosmetics;
 mod discord_account;
+mod email_settings;
 mod dm_line;
 mod ephemeral;
 mod forum;
@@ -67,10 +69,12 @@ mod privacy;
 mod profile_editor;
 mod profiles;
 mod reactions;
+mod voter_tips;
 mod rooms;
 mod saved_accounts;
 mod scheduled_event;
 mod server;
+mod server_moves;
 mod server_order;
 mod server_create;
 mod server_settings;
@@ -80,6 +84,7 @@ mod sign_in;
 mod slash;
 mod stickers;
 mod threads;
+mod user_settings_page;
 
 pub use archives::{ArchivedItem, ArchivedKind};
 pub use arrange::{Landing, MoveSync};
@@ -93,7 +98,7 @@ pub use contacts::ContactEdit;
 pub use cosmetics::Cosmetics;
 pub use forum::{ForumInfo, ForumPost, ForumPosts, ForumView};
 pub use gifs::{AskedPicture, GifPicker, GifPicture, GifView};
-pub use gift::GiftDialog;
+pub use gift::{GiftDialog, GiftShop, GiftShopInput};
 pub use group_servers::GroupPlace;
 pub use interactions::{InteractionModal, Interactions, ModalField, SelectChoice, SelectMenu};
 pub use join::JoinDialog;
@@ -109,6 +114,7 @@ pub use oauth::OAuthDialog;
 pub use place_search::Place;
 pub use saved_accounts::MAX_ACCOUNTS;
 pub use sign_in::{DiscordSignIn, SignInStep};
+pub use user_settings_page::UserSettingsPage;
 pub use server_create::{NewServer, ServerPurpose, ServerStep, TEMPLATES};
 pub use places::{
     ChannelAsk, ChannelDialog, INVITE_AGES, INVITE_USES, InviteDialog, LeaveDialog, ListedCategory,
@@ -116,15 +122,18 @@ pub use places::{
 };
 pub use polls::{
     ANSWER_LIMIT, DraftAnswer, POLL_ANSWERS, POLL_HOURS, PollDraft, PollEdit, QUESTION_LIMIT,
+    VoteRefusal,
 };
 pub use profile_editor::{
     BIO_LIMIT, NAME_LIMIT, NotAColour, PRONOUNS_LIMIT, PictureEdit, ProfileEditor, ProfileText,
     parse_colour,
 };
 pub use reactions::{ReactionTip, ReactionsWindow, TIP_PEOPLE};
+pub use voter_tips::voter_key;
 pub use inbox::{Inbox, InboxTab, Mention};
 pub use rooms::{MUTE_TIMES, MenuChoice, network_id, network_link};
 pub use scheduled_event::EventDialog;
+pub use server_moves::ServerMoves;
 pub use server_order::ServerDrop;
 pub use server_settings::{
     ADD_MEMBERS_LIMIT, AFK_TIMEOUTS, AUDIT_ACTIONS, AUDIT_PAGE, AddMembers, AuditInput, AuditKind,
@@ -137,7 +146,7 @@ pub use server_settings::{
     ProfilePage, ROLE_COLORS, ROLE_NAME_LIMIT, ROLE_PERMISSIONS, RoleConfirm, RoleDraft, RoleInput,
     RoleLock, RoleRules, RoleTab, RolesPage, SETUP_TIPS, STICKER_DESCRIPTION_LIMIT,
     STICKER_NAME_LIMIT, SafetyChoice, SafetyPage, SecurityDraft, ServerSettings, SettingsChoice,
-    SettingsText, SettingsToggle, StickerCard, StickerDraft, StickerInput, StickersPage,
+    SettingsText, SettingsToggle, TemplateInput, TemplatePage, StickerCard, StickerDraft, StickerInput, StickersPage,
     TransferAsk, WELCOME, WELCOME_STICKER, emoji_name,
 };
 pub use slash::{CommandDraft, CommandRow, OptionDraft};
@@ -416,6 +425,7 @@ pub struct AppState {
     pub oauth: Option<OAuthDialog>,
     pub scheduled_event: Option<EventDialog>,
     pub gift: Option<GiftDialog>,
+    pub gift_shop: Option<GiftShop>,
     pub redeeming_gifts: Vec<String>,
     pub channel_dialog: Option<ChannelDialog>,
     pub leave: Option<LeaveDialog>,
@@ -475,6 +485,8 @@ pub struct AppState {
     pub activity_feed: Arc<[selixyyap_model::chat::FeedEntry]>,
     pub activity_people: Option<(String, Arc<[selixyyap_model::chat::FeedPerson]>)>,
     pub activity_cards_hidden: bool,
+    pub activity_about: bool,
+    pub user_settings_page: Option<UserSettingsPage>,
     pub cosmetics: Cosmetics,
     pub switch_voice: Option<String>,
     pub pending_watch: Option<(String, String)>,
@@ -488,6 +500,10 @@ pub struct AppState {
     pub account_email: Option<Arc<str>>,
     pub account_phone: Option<Arc<str>>,
     pub account_mfa: bool,
+    pub account_devices: Option<usize>,
+    pub account_standing: Option<u32>,
+    pub account_emails: Vec<(String, bool)>,
+    pub account_adult: bool,
     pub account_avatar: Option<String>,
     pub account_decoration: Option<Arc<str>>,
     pub profile_effects: Vec<Arc<selixyyap_model::chat::ProfileEffect>>,
@@ -501,12 +517,13 @@ pub struct AppState {
     pub online: bool,
     pub storage: Option<&'static str>,
     pub notice: Option<String>,
+    pub toast: Option<String>,
     pub rooms: Vec<Arc<ChatRoom>>,
     pub servers: Vec<Arc<ChatServer>>,
     pub server_previews: HashMap<String, chat::ServerPreview>,
     pub tag_server: Option<(String, chat::TagServerAnswer)>,
     pub typing: HashMap<String, Vec<String>>,
-    pub voice_places: Arc<HashMap<String, Arc<str>>>,
+    pub voice_places: Arc<HashMap<String, (Arc<str>, bool)>>,
     pub mention_query: Option<(char, String)>,
     pub mention_groups: Vec<MentionGroup>,
     pub found_members: Vec<ChatMember>,
@@ -537,6 +554,7 @@ pub struct AppState {
     pub caught_up: bool,
     pub sending: Option<String>,
     pub confirm_delete: Option<String>,
+    pub vote_refused: Option<VoteRefusal>,
     pub confirm_end_poll: Option<String>,
     pub poll_draft: Option<PollDraft>,
     pub forwarding: Option<Forwarding>,
@@ -755,6 +773,7 @@ impl AppState {
             || self.oauth.is_some()
             || self.scheduled_event.is_some()
             || self.gift.is_some()
+            || self.gift_shop.is_some()
             || self.channel_dialog.is_some()
             || self.leave.is_some()
             || self.move_sync.is_some()
@@ -763,6 +782,7 @@ impl AppState {
             || self.channel_settings.is_some()
             || self.poll_draft.is_some()
             || self.confirm_delete.is_some()
+            || self.vote_refused.is_some()
             || self.confirm_end_poll.is_some()
             || self.reactions.is_some()
             || self.add_people.is_some()
@@ -932,6 +952,7 @@ impl AppState {
         if let Some(message) = self.messages.iter().rev().find(sender) {
             return Some(ChatMember {
                 bot: false,
+                verified_app: false,
                 id: user.to_owned(),
                 name: message.author.clone(),
                 username: None,
@@ -962,6 +983,7 @@ impl AppState {
         {
             return Some(ChatMember {
                 bot: false,
+                verified_app: false,
                 id: user.to_owned(),
                 name: person.name.clone(),
                 username: None,
@@ -993,6 +1015,7 @@ impl AppState {
         let name = mentioned?;
         Some(ChatMember {
             bot: false,
+            verified_app: false,
             id: user.to_owned(),
             name,
             username: None,
@@ -1405,6 +1428,7 @@ pub enum Action {
     CloseSwitcher,
     ConfirmDelete,
     CancelDelete,
+    DismissVoteRefusal,
     Retry(String),
     CancelSend(String),
     Stage(Vec<PathBuf>),
@@ -1447,6 +1471,7 @@ pub enum Action {
     StepImage(isize),
     CloseImage,
     DismissNotice,
+    DismissToast,
     Earlier,
     VisibleMessages {
         room: String,
@@ -1678,6 +1703,7 @@ pub enum Action {
     RedeemGift,
     OpenGiftInBrowser,
     CloseGift,
+    GiftShop(GiftShopInput),
     NewChannel {
         place: String,
         kind: chat::ChannelKind,
@@ -1732,6 +1758,9 @@ pub enum Action {
     Stickers(StickerInput),
     Members(MemberInput),
     Ownership(OwnershipInput),
+    ReadBoostOffer,
+    ServerTemplate(TemplateInput),
+    DropEmojis(Vec<std::path::PathBuf>),
     Invites(InviteInput),
     Bans(BanInput),
     AuditLog(AuditInput),
@@ -1813,6 +1842,10 @@ pub enum Action {
     Display(selixyyap_discord::display_settings::Edit),
     StreamPreviews(bool),
     DeveloperMode(bool),
+    CountDevices,
+    ReadStanding,
+    ReadEmails,
+    SetEmails(Vec<(String, bool)>),
     ChangePrivacy(selixyyap_discord::privacy::Change),
     SoundboardVolume(f32),
     AfkTimeout(u64),
@@ -1853,6 +1886,8 @@ pub enum Action {
     SkipCallPrompt(bool),
     WindowFocused(bool),
     ActivityCardsHidden(bool),
+    ActivityAbout(bool),
+    ShowUserSettingsPage(Option<UserSettingsPage>),
     OpenProfileTab(ProfileTab),
     LoadOwnProfile,
     ChooseServerTag(String),
@@ -2109,7 +2144,8 @@ fn pictures_on_screen<'a>(
                     | server_settings::Page::Invites(_)
                     | server_settings::Page::Safety(_)
                     | server_settings::Page::AuditLog(_)
-                    | server_settings::Page::Bans(_),
+                    | server_settings::Page::Bans(_)
+                    | server_settings::Page::Template(_),
                 )
                 | None => (None, None),
             };
@@ -2231,9 +2267,11 @@ fn pictures_on_screen<'a>(
                         .chain(tag_badge(cosmetics, &profile.tag))
                         .chain(
                             cosmetics
-                                .frame(Some(&profile.frame))
+                                .frame(profile.frame.as_deref())
                                 .into_iter()
-                                .flat_map(|frame| frame.iter().map(|layer| layer.src.as_str())),
+                                .flat_map(|frame| {
+                                    frame.layers.iter().map(|layer| layer.src.as_str())
+                                }),
                         )
                         .chain(profile.bio_emoji.iter().map(|emoji| emoji.picture.as_str()))
                         .chain(effect.into_iter().flat_map(move |effect| {
@@ -2380,6 +2418,7 @@ impl Application {
 
     pub fn apply(&mut self, event: Event) -> Vec<Effect> {
         let mut effects = self.apply_event(event);
+        effects.extend(self.advance_emoji_drop());
         if let Some(room) = self
             .pending_open
             .take_if(|room| self.state.rooms.iter().any(|listed| &listed.id == room))
@@ -2420,7 +2459,9 @@ impl Application {
             .flat_map(|effect| effect.pictures())
             .collect();
         shown.extend(
-            views().flat_map(|view| view.profile.frame.iter().map(|layer| layer.src.as_str())),
+            views()
+                .filter_map(|view| view.profile.frame.as_deref())
+                .flat_map(|frame| frame.layers.iter().map(|layer| layer.src.as_str())),
         );
         let banners: Vec<String> = views()
             .map(|view| &view.profile)
@@ -2835,6 +2876,10 @@ impl Application {
                 self.state.switcher = None;
                 vec![]
             }
+            Action::DismissVoteRefusal => {
+                self.state.vote_refused = None;
+                vec![]
+            }
             Action::CancelDelete => {
                 self.state.confirm_delete = None;
                 vec![]
@@ -2912,6 +2957,10 @@ impl Application {
             }
             Action::DismissNotice => {
                 self.state.notice = None;
+                vec![]
+            }
+            Action::DismissToast => {
+                self.state.toast = None;
                 vec![]
             }
             Action::Jump(item) => self.jump(item, false),
@@ -3172,6 +3221,7 @@ impl Application {
             Action::OpenGiftLink(code) => self.open_gift_link(code),
             Action::RedeemGift => self.redeem_gift(),
             Action::OpenGiftInBrowser => self.open_gift_in_browser(),
+            Action::GiftShop(input) => self.gift_shop_input(input),
             Action::CloseGift => {
                 self.state.gift = None;
                 vec![]
@@ -3262,6 +3312,9 @@ impl Application {
             Action::Stickers(input) => self.sticker_input(input),
             Action::Members(input) => self.member_input(input),
             Action::Ownership(input) => self.ownership_input(input),
+            Action::ReadBoostOffer => self.read_boost_offer(),
+            Action::ServerTemplate(input) => self.template_input(input),
+            Action::DropEmojis(paths) => self.drop_emojis(paths),
             Action::Invites(input) => self.invite_input(input),
             Action::Bans(input) => self.ban_input(input),
             Action::AuditLog(input) => self.audit_log_input(input),
@@ -3461,6 +3514,16 @@ impl Application {
                     DiscordCommand::StreamPreviews(shown),
                 ))]
             }
+            Action::CountDevices => vec![Effect::Backend(Command::Discord(
+                DiscordCommand::CountDevices,
+            ))],
+            Action::ReadStanding => vec![Effect::Backend(Command::Discord(
+                DiscordCommand::ReadStanding,
+            ))],
+            Action::ReadEmails => vec![Effect::Backend(Command::Discord(
+                DiscordCommand::ReadEmails,
+            ))],
+            Action::SetEmails(changes) => self.set_emails(changes),
             Action::DeveloperMode(on) => {
                 if self.state.preview
                     || self.state.discord_user.is_none()
@@ -3613,6 +3676,11 @@ impl Application {
             }
             Action::WindowFocused(focused) => self.window_focused(focused),
             Action::ActivityCardsHidden(hidden) => self.set_activity_cards_hidden(hidden),
+            Action::ActivityAbout(open) => {
+                self.state.activity_about = open;
+                vec![]
+            }
+            Action::ShowUserSettingsPage(page) => self.show_user_settings_page(page),
             Action::SkipCallPrompt(skip) => {
                 self.state.skip_call_prompt = skip;
                 vec![]
@@ -3847,6 +3915,9 @@ impl Application {
                     self.state.notice = Some(message);
                 }
             }
+            Event::VoteRefused { reason } => {
+                self.state.vote_refused = Some(VoteRefusal { reason });
+            }
             Event::Profile { user, result } => return self.show_fetched_profile(user, result),
             Event::ActivityFeed(entries) => return self.show_activity_feed(entries),
             Event::ActivityFeedDue => return self.activity_feed_due(),
@@ -3857,6 +3928,7 @@ impl Application {
             Event::ProfileRecent { user, recent } => self.profile_recent_came(&user, recent),
             Event::BadgeLevels { user, badges } => self.show_badge_levels(&user, badges),
             Event::ProfileFrame { user, frame } => self.show_profile_frame(&user, &frame),
+            Event::ProfileTheme { user, theme } => self.show_profile_theme(&user, theme),
             Event::ProfileEffect(effect) => {
                 let profile_effects = &mut self.state.profile_effects;
                 profile_effects.retain(|kept| kept.sku != effect.sku);
@@ -4023,6 +4095,8 @@ impl Application {
                 user,
                 result,
             } => self.unbanned(server, user, result),
+            Event::BoostOfferLoaded(result) => self.boost_offer_loaded(result),
+            Event::GiftOfferLoaded(result) => self.gift_offer_loaded(result),
             Event::AuditLogLoaded {
                 server,
                 query,
@@ -4206,6 +4280,15 @@ impl Application {
                         Some(crate::notice::said("notice.couldn_t_change_this_setting_on_your_account", &[&error]));
                 }
             }
+            Event::DevicesCounted(count) => {
+                self.state.account_devices = Some(count);
+            }
+            Event::EmailsRead(categories) => {
+                self.state.account_emails = categories;
+            }
+            Event::StandingRead(state) => {
+                self.state.account_standing = Some(state);
+            }
             Event::DeveloperModeSet(result) => {
                 if let Err(error) = result {
                     self.state.discord_developer_mode =
@@ -4341,10 +4424,12 @@ impl Application {
             }
             Event::Saved { room, name, result } => {
                 if self.state.selected.as_ref() == Some(&room) {
-                    self.state.notice = Some(match result {
-                        Ok(()) => crate::notice::said("notice.saved", &[&name]),
-                        Err(error) => error.into(),
-                    });
+                    match result {
+                        Ok(()) => {
+                            self.state.toast = Some(crate::notice::said("notice.saved", &[&name]));
+                        }
+                        Err(error) => self.state.notice = Some(error.into()),
+                    }
                 }
             }
             Event::Copied(picture) => match picture {

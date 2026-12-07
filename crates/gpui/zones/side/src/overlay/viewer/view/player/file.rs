@@ -8,7 +8,7 @@ use selixyyap_gpui_kit::{Button, ButtonKind, Glyph, Icon, color, metrics, theme}
 
 use crate::overlay::viewer::{
     state::{Shown, Viewer},
-    view::bar::surface,
+    view::chrome::surface,
 };
 
 const CARD_WIDTH: f32 = metrics::MODAL_SMALL_WIDTH;
@@ -43,12 +43,16 @@ impl Viewer {
                 .icon(Icon::Download)
                 .on_click(cx.listener(|viewer, _, _, cx| viewer.save(cx)))
         });
-        let open = attachment.url.clone().filter(|url| openable(url)).map(|url| {
-            Button::new("viewer-file-open", tr("common.open_link"))
-                .kind(ButtonKind::Secondary)
-                .icon(Icon::ExternalLink)
-                .on_click(move |_, _, cx| cx.open_url(&url))
-        });
+        let open = attachment
+            .url
+            .clone()
+            .filter(|url| openable(url))
+            .map(|url| {
+                Button::new("viewer-file-open", tr("common.open_link"))
+                    .kind(ButtonKind::Secondary)
+                    .icon(Icon::ExternalLink)
+                    .on_click(move |_, _, cx| cx.open_url(&url))
+            });
         let card = surface(cx)
             .w(px(CARD_WIDTH))
             .child(Glyph::new(Icon::File).color(color(theme.secondary)))

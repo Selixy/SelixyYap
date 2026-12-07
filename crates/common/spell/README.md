@@ -4,7 +4,7 @@ Vérification orthographique : trouve les mots mal orthographiés d'un texte.
 
 ## Qui fait quoi
 
-- `lib.rs` : `configure` (réglages), `epoch` (change à chaque réglage), `misspellings`.
+- `lib.rs` : `configure` (réglages), `epoch` (change à chaque réglage), `languages` (les langues choisies), `misspellings`.
 - `checker.rs` : les dictionnaires chargés et les réglages ; un mot est juste si une langue choisie le connaît, ou un mot propre.
 - `files.rs` : cherche les dictionnaires hunspell (`SELIXYYAP_DICTIONARIES`, puis `hunspell`, `myspell` sous `XDG_DATA_DIRS`, `~/.local/share/hunspell`).
 - `words.rs` : découpe un texte en mots ; ignore liens, mentions, `:emoji:`, `#salons`, `/commandes`, code entre accents graves, mots collés à un chiffre ou en capitales.

@@ -140,7 +140,7 @@ fn live_events_echoes_and_failed_sends() {
     }
     assert!(!open.cancel("n:100"), "still sending");
     assert_eq!(
-        open.sent("100", Err("refused".into())),
+        open.sent("100", Err("refused".to_owned().into())),
         Some("refused".into())
     );
     assert!(open.cancel("n:100"));
@@ -245,6 +245,7 @@ fn closed_channels_keep_metadata_without_pinning_previews() {
     let mut open = OpenChannel::new("discord:10:11").unwrap();
     let with_image = |id: u64| Message {
         attachments: vec![selixyyap_discord::message::Attachment {
+            id: None,
             name: "a.png".into(),
             size: None,
             url: "".into(),
@@ -294,6 +295,7 @@ fn changes_render_again_only_the_messages_they_change() {
     let mut open = OpenChannel::new("discord:10:11").unwrap();
     let with_image = Message {
         attachments: vec![selixyyap_discord::message::Attachment {
+            id: None,
             name: "a.png".into(),
             size: None,
             url: "".into(),
@@ -399,6 +401,85 @@ fn votes_count_live_and_last_through_an_update_without_them() {
     assert_eq!(votes(&open), [(0, false), (1, true)]);
     assert!(open.live(&Live::Updated(asked(poll(true, [4, 2])))));
     assert_eq!(votes(&open), [(4, false), (2, false)]);
+}
+
+#[test]
+fn a_vote_shows_before_discord_answers_and_its_echo_counts_once() {
+    use selixyyap_discord::message::{Poll, PollAnswer};
+    let answer = |id, votes| PollAnswer {
+        id,
+        votes,
+        ..Default::default()
+    };
+    let asked = Message {
+        poll: Some(Poll {
+            answers: vec![answer(1, 1), answer(2, 0)],
+            counted: true,
+            ..Default::default()
+        }),
+        ..message("5", None)
+    };
+    let votes = |open: &OpenChannel| -> Vec<(usize, bool)> {
+        let poll = open.shown.messages[&5].poll.as_ref().unwrap();
+        let answers = poll.answers.iter();
+        answers.map(|answer| (answer.votes, answer.me)).collect()
+    };
+    let mut open = OpenChannel::new("discord:10:11").unwrap();
+    open.loaded(Load::Latest, shown(vec![asked]));
+    open.vote_shown("5", &[2]);
+    assert_eq!(votes(&open), [(1, false), (1, true)]);
+    open.live(&Live::Vote {
+        channel: "11".into(),
+        message: "5".into(),
+        answer: 2,
+        me: true,
+        added: true,
+    });
+    assert_eq!(votes(&open), [(1, false), (1, true)]);
+    open.vote_shown("5", &[]);
+    assert_eq!(votes(&open), [(1, false), (0, false)]);
+}
+
+#[test]
+fn a_refused_vote_takes_itself_back_and_says_why() {
+    use selixyyap_discord::message::{Poll, PollAnswer};
+    let asked = Message {
+        poll: Some(Poll {
+            answers: vec![PollAnswer {
+                id: 1,
+                ..Default::default()
+            }],
+            counted: true,
+            ..Default::default()
+        }),
+        ..message("5", None)
+    };
+    let mut channels = Channels::default();
+    let mut open = OpenChannel::new("discord:10:11").unwrap();
+    open.loaded(Load::Latest, shown(vec![asked]));
+    open.vote_shown("5", &[1]);
+    channels.open = Some(open);
+    let (done, _) = tokio::sync::mpsc::unbounded_channel();
+    let (events, mut received) = tokio::sync::mpsc::unbounded_channel();
+    finished(
+        Done::VoteRefused {
+            room: "discord:10:11".into(),
+            id: "5".into(),
+            before: vec![],
+            reason: Some("Poll has expired".into()),
+        },
+        None,
+        &mut channels,
+        &done,
+        &events,
+    );
+    let open = channels.open.as_ref().unwrap();
+    let poll = open.shown.messages[&5].poll.as_ref().unwrap();
+    assert_eq!((poll.answers[0].votes, poll.answers[0].me), (0, false));
+    assert!(matches!(
+        received.try_recv(),
+        Ok(Event::VoteRefused { reason: Some(reason) }) if reason == "Poll has expired"
+    ));
 }
 
 #[test]
@@ -845,6 +926,7 @@ fn changing_the_view_drops_old_previews_and_ignores_late_downloads() {
         shown(vec![
             Message {
                 attachments: vec![selixyyap_discord::message::Attachment {
+                    id: None,
                     name: "a.png".into(),
                     size: None,
                     url: "image".into(),

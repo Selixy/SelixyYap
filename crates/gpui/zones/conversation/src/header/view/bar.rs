@@ -3,7 +3,7 @@ use gpui::{
     div, prelude::FluentBuilder, px,
 };
 use selixyyap_chat::{
-    people::{Avatar, Status, rich},
+    people::{Avatar, Status},
     text::{Look, RichText},
 };
 use selixyyap_gpui_call::call_buttons;
@@ -78,7 +78,6 @@ impl Render for Header {
             bar = bar.subtitle(topic);
         } else if let Some(status) = facts.status.clone() {
             let ink = color(theme(cx).text);
-            let status = rich(&self.context, status);
             bar = bar.status(
                 div()
                     .flex()

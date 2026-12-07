@@ -503,3 +503,34 @@ fn stickers_changed_elsewhere_keep_who_uploaded_them() {
     assert_eq!(page.stickers[0].user_id.as_deref(), Some("2"));
     assert!(page.stickers[0].user.is_some() && page.stickers[1].user.is_none());
 }
+
+#[test]
+fn dropped_files_are_uploaded_one_after_another_without_the_editor() {
+    let mut app = granting(permission::CREATE_GUILD_EXPRESSIONS);
+    open(
+        &mut app,
+        SettingsSection::Emoji,
+        ServerSettingsPage::Emoji {
+            emojis: vec![],
+            settings: settings(0, &[]),
+        },
+    );
+    app.dispatch(Action::DropEmojis(vec![
+        "/tmp/one.png".into(),
+        "/tmp/two.png".into(),
+    ]));
+    for name in ["one", "two"] {
+        let effects = app.apply(Event::ServerPicture {
+            kind: ServerPicture::Emoji,
+            path: format!("/tmp/{name}.png").into(),
+            result: Ok(picked("image/png")),
+        });
+        assert!(emojis(&app).skips_editor());
+        let Some(EmojiAction::Upload { name: sent, .. }) = emoji_asked(effects) else {
+            panic!("an upload");
+        };
+        assert_eq!(sent, name);
+        emojis_now(&mut app, true, vec![]);
+    }
+    assert!(emojis(&app).upload.is_none());
+}

@@ -54,6 +54,7 @@ mod tests {
             spans: Vec::new(),
             insets,
             bind: None,
+            found: Vec::new(),
         }
     }
 

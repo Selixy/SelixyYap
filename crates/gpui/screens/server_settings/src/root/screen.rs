@@ -1,7 +1,8 @@
 use std::collections::BTreeSet;
 
-use gpui::{Context, Entity, FocusHandle, Task, Window};
+use gpui::{Context, Entity, FocusHandle, Pixels, Point, ScrollHandle, Task, Window};
 use selixyyap_chat::Pictures;
+use selixyyap_core::chat::ServerPicture;
 use selixyyap_gpui_session::Session;
 
 use crate::{
@@ -15,6 +16,7 @@ pub(crate) struct Local {
     pub nudge: u32,
     pub warned: Option<Task<()>>,
     pub hex: Option<(String, String)>,
+    pub colour_at: Option<Point<Pixels>>,
     pub emoji: String,
     pub settle: Option<Task<()>>,
     pub renaming: Option<(String, String)>,
@@ -22,6 +24,11 @@ pub(crate) struct Local {
     pub audit: AuditList,
     pub scale: Option<SafetyScale>,
     pub checked: BTreeSet<String>,
+    pub perks: Option<ServerPicture>,
+    pub learn: bool,
+    pub learn_scroll: ScrollHandle,
+    pub learn_question: Option<usize>,
+    pub checkout: Option<usize>,
 }
 
 pub struct ServerSettings {

@@ -2,6 +2,7 @@ use gpui::{App, Div, ParentElement, Styled, div, px};
 use selixyyap_core::chat::NoticeKind;
 use selixyyap_gpui_kit::{Glyph, Icon, color, metrics, theme};
 
+use super::outcome;
 use crate::{
     common::*,
     message::{parts::stack, row::Message},
@@ -14,7 +15,7 @@ fn sign(view: &Message, cx: &App) -> Option<Glyph> {
         NoticeKind::Joined => (Icon::UserPlus, theme.live),
         NoticeKind::ThreadStarted => (Icon::Thread, theme.muted),
         NoticeKind::Call => (Icon::Phone, theme.live),
-        NoticeKind::PollResult => (Icon::ChartBar, theme.muted),
+        NoticeKind::PollResult(_) => (Icon::ChartBar, theme.muted),
     };
     Some(Glyph::new(icon).size(metrics::ICON_SMALL).color(color(ink)))
 }
@@ -35,6 +36,11 @@ pub(crate) fn system(view: &Message, cx: &App) -> Div {
         .w_full()
         .pl(px(metrics::MESSAGE_CONTENT_LEFT))
         .pr(px(metrics::MESSAGE_END_PADDING))
-        .child(column().w_full().children(stack(view, cx)))
+        .child(
+            column()
+                .w_full()
+                .children(stack(view, cx))
+                .children(outcome(view, cx)),
+        )
         .child(gutter)
 }

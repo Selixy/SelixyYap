@@ -6,18 +6,20 @@ use gpui::{
 };
 use selixyyap_core::{
     application::Action,
-    chat::{ListedMember, ServerRole},
+    chat::{JoinMethod, ListedMember, ServerRole},
 };
-use selixyyap_gpui_kit::{Glyph, Icon, Tooltip, metrics};
+use selixyyap_gpui_kit::{Glyph, Icon, Tooltip, border_subtle, color, metrics};
 use selixyyap_server_settings::{
     DISCORD_EPOCH, JOIN_COLUMN, MEMBER_COLUMNS, Signal, ago, join_method, name_colour, signals,
 };
 
 use crate::common::{Ui, avatar, line};
 use super::check::member_check;
-use crate::pages::server::people::table::{ROW, column, columns, role_chip, text_cell};
+use crate::pages::server::people::table::{code_chip, columns, fixed_column, role_chip, text_cell};
 
 const FACE: f32 = 32.0;
+const ROW_HEIGHT: f32 = 43.0;
+const ROW_PADDING: f32 = 3.0;
 const SIGNAL_SLOTS: usize = 4;
 
 fn name_cell(ui: Ui<'_>, index: usize, listed: &ListedMember, roles: &[ServerRole]) -> AnyElement {
@@ -36,7 +38,7 @@ fn name_cell(ui: Ui<'_>, index: usize, listed: &ListedMember, roles: &[ServerRol
         div()
             .truncate()
             .text_size(px(metrics::TIME_TEXT_SIZE))
-            .text_color(ui.ink(|theme| theme.secondary))
+            .text_color(ui.ink(|theme| theme.text))
             .child(username.clone())
     });
     let names = div()
@@ -45,14 +47,15 @@ fn name_cell(ui: Ui<'_>, index: usize, listed: &ListedMember, roles: &[ServerRol
         .min_w_0()
         .child(
             div()
-                .truncate()
-                .text_size(px(metrics::TEXT_SIZE))
-                .font_weight(FontWeight::SEMIBOLD)
+                .text_size(px(metrics::SMALL_TEXT_SIZE))
+                .line_height(px(metrics::TINY_LINE_HEIGHT))
+                .font_weight(FontWeight::MEDIUM)
                 .text_color(ink)
                 .child(person.name.clone()),
         )
         .children(username);
-    column(MEMBER_COLUMNS[0].1)
+    fixed_column(MEMBER_COLUMNS[0].1)
+        .px(px(metrics::SPACE_XXS))
         .child(line().child(face).child(names))
         .into_any_element()
 }
@@ -73,10 +76,28 @@ fn signal_cell(ui: Ui<'_>, index: usize, listed: &ListedMember, now: u64) -> Any
                 .child(Glyph::new(icon).size(metrics::ICON_SMALL).color(ink))
                 .tooltip(Tooltip::text(tip))
         });
-    column(MEMBER_COLUMNS[5].1)
+    fixed_column(MEMBER_COLUMNS[5].1)
+        .px(px(metrics::SPACE_XXS))
         .gap(px(metrics::SPACE_XXS))
         .children(marks)
         .into_any_element()
+}
+
+fn join_cell(ui: Ui<'_>, joined: &JoinMethod) -> AnyElement {
+    let share = MEMBER_COLUMNS[JOIN_COLUMN].1;
+    if let JoinMethod::Invite(code) | JoinMethod::Vanity(code) = joined {
+        return fixed_column(share)
+            .px(px(metrics::SPACE_XXS))
+            .child(code_chip(ui, code))
+            .into_any_element();
+    }
+    let (words, unknown) = join_method(joined);
+    let ink = if unknown {
+        ui.ink(|theme| theme.muted)
+    } else {
+        ui.ink(|theme| theme.text)
+    };
+    text_cell(words, (metrics::SMALL_TEXT_SIZE, ink), share)
 }
 
 pub(super) fn member_row(
@@ -90,32 +111,27 @@ pub(super) fn member_row(
         .id
         .parse::<u64>()
         .map_or(now, |id| (id >> 22) + DISCORD_EPOCH);
-    let (size, secondary) = (metrics::SMALL_TEXT_SIZE, ui.ink(|theme| theme.secondary));
+    let (size, plain) = (metrics::SMALL_TEXT_SIZE, ui.ink(|theme| theme.text));
     let mut cells = vec![
         member_check(ui, index, &person.id),
         name_cell(ui, index, listed, roles),
         text_cell(
             ago(now.saturating_sub(listed.joined) / 1000, false),
-            (size, secondary),
+            (size, plain),
             MEMBER_COLUMNS[1].1,
         ),
         text_cell(
             ago(now.saturating_sub(created) / 1000, true),
-            (size, secondary),
+            (size, plain),
             MEMBER_COLUMNS[2].1,
         ),
     ];
     if join {
-        let (words, unknown) = join_method(&listed.joined_by);
-        let ink = if unknown {
-            ui.ink(|theme| theme.muted)
-        } else {
-            ui.ink(|theme| theme.text)
-        };
-        cells.push(text_cell(words, (size, ink), MEMBER_COLUMNS[JOIN_COLUMN].1));
+        cells.push(join_cell(ui, &listed.joined_by));
     }
     cells.push(
-        column(MEMBER_COLUMNS[4].1)
+        fixed_column(MEMBER_COLUMNS[4].1)
+            .px(px(metrics::SPACE_XXS))
             .children(role_chip(ui, &listed.roles, roles))
             .into_any_element(),
     );
@@ -128,8 +144,11 @@ pub(super) fn member_row(
     let hover = ui.ink(|theme| theme.row_hover);
     columns(cells, None)
         .id(("member", index))
-        .h(px(ROW))
-        .rounded(px(metrics::RADIUS_SM))
+        .w(px(metrics::LAYER_TABLE_PAGE - metrics::SPACE_XS))
+        .min_h(px(ROW_HEIGHT))
+        .py(px(ROW_PADDING))
+        .border_t_1()
+        .border_color(color(border_subtle(ui.cx)))
         .cursor_pointer()
         .hover(move |style| style.bg(hover))
         .on_click(open)

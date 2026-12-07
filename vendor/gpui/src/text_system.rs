@@ -3,12 +3,14 @@ mod font_features;
 mod line;
 mod line_layout;
 mod line_wrapper;
+mod pictures;
 
 pub use font_fallbacks::*;
 pub use font_features::*;
 pub use line::*;
 pub use line_layout::*;
 pub use line_wrapper::*;
+pub use pictures::{InlinePicture, InlinePictures, PictureRoom};
 use schemars::JsonSchema;
 use serde::{Deserialize, Serialize};
 
@@ -43,6 +45,20 @@ pub struct FontFamilyId(pub usize);
 
 pub(crate) const SUBPIXEL_VARIANTS_X: u8 = 4;
 
+/// Baseline of a line box, placed as Blink does: ascent and descent rounded to whole device
+/// pixels, then half the leading floored to a device pixel and added to the ascent.
+pub(crate) fn line_baseline(
+    line_height: Pixels,
+    ascent: Pixels,
+    descent: Pixels,
+    scale_factor: f32,
+) -> Pixels {
+    let ascent = (ascent * scale_factor).round();
+    let descent = (descent * scale_factor).round();
+    let half_leading = ((line_height * scale_factor - ascent - descent) / 2.).floor();
+    (ascent + half_leading) / scale_factor
+}
+
 pub(crate) const SUBPIXEL_VARIANTS_Y: u8 =
     if cfg!(target_os = "windows") || cfg!(target_os = "linux") {
         1
@@ -59,6 +75,7 @@ pub struct TextSystem {
     wrapper_pool: Mutex<FxHashMap<FontIdWithSize, Vec<LineWrapper>>>,
     font_runs_pool: Mutex<Vec<Vec<FontRun>>>,
     fallback_font_stack: SmallVec<[Font; 2]>,
+    pub(crate) pictures: pictures::PictureRule,
 }
 
 impl TextSystem {
@@ -70,6 +87,7 @@ impl TextSystem {
             font_ids_by_font: RwLock::default(),
             wrapper_pool: Mutex::default(),
             font_runs_pool: Mutex::default(),
+            pictures: pictures::PictureRule::default(),
             fallback_font_stack: smallvec![
                 // TODO: Remove this when Linux have implemented setting fallbacks.
                 font(".ZedMono"),
@@ -84,6 +102,11 @@ impl TextSystem {
                 font("Arial"), // macOS, Windows
             ],
         }
+    }
+
+    /// Draws stretches of every text shaped from now on as pictures.
+    pub fn set_inline_pictures(&self, source: Arc<dyn InlinePictures>) {
+        self.pictures.set(source);
     }
 
     /// Get a list of all available font names from the operating system.
@@ -267,11 +290,11 @@ impl TextSystem {
         font_id: FontId,
         font_size: Pixels,
         line_height: Pixels,
+        scale_factor: f32,
     ) -> Pixels {
         let ascent = self.ascent(font_id, font_size);
         let descent = self.descent(font_id, font_size);
-        let padding_top = (line_height - ascent - descent) / 2.;
-        padding_top + ascent
+        line_baseline(line_height, ascent, descent, scale_factor)
     }
 
     fn read_metrics<T>(&self, font_id: FontId, read: impl FnOnce(&FontMetrics) -> T) -> T {
@@ -295,9 +318,10 @@ impl TextSystem {
         let wrappers = lock
             .entry(FontIdWithSize { font_id, font_size })
             .or_default();
-        let wrapper = wrappers.pop().unwrap_or_else(|| {
+        let mut wrapper = wrappers.pop().unwrap_or_else(|| {
             LineWrapper::new(font_id, font_size, self.platform_text_system.clone())
         });
+        wrapper.pictures = self.pictures.source();
 
         LineWrapperHandle {
             wrapper: Some(wrapper),
@@ -339,7 +363,7 @@ pub struct WindowTextSystem {
 impl WindowTextSystem {
     pub(crate) fn new(text_system: Arc<TextSystem>) -> Self {
         Self {
-            line_layout_cache: LineLayoutCache::new(text_system.platform_text_system.clone()),
+            line_layout_cache: LineLayoutCache::new(text_system.clone()),
             text_system,
         }
     }

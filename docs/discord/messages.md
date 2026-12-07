@@ -299,7 +299,7 @@ SelixyYap is back, rather than showing an error.
   an event link shows the scheduled event with its Interested button
   ([Event links](servers.md#event-links)), and a gift link
   (`discord.gift/…`, `/gifts/…`) shows the gift and redeems it on the click,
-  never from opening the link (`link.rs`, `gift.rs`). A gift code drops the
+  never from opening the link (`link.rs`, `gift/link.rs`). A gift code drops the
   dashes that may group it, as Discord's client reads it. A gift that needs
   a payment source, or is from a promotion, offers its link in the browser
   instead, since only Discord redeems those. A dialog closed while its gift
@@ -413,6 +413,10 @@ SelixyYap is back, rather than showing an error.
   one playing. Moved, its thread seeks the
   recording 80 ms early, Opus's pre-roll, and leaves out what's before the
   time.
+- A text or code attachment (by its name's extension, with the web client's
+  list) shows a preview. For a message in view, SelixyYap asks for the file's
+  start once (`Range: bytes=0-50000`) and keeps up to 1 MiB of starts in
+  memory; if it can't, the file card shows.
 - Markdown shows as Discord's client shows it. Bold, italics, strikethrough,
   inline code, lists and links are runs of styled text
   (`crates/ui/base/src/markdown.rs`, which reads them with
@@ -1033,6 +1037,15 @@ message to the inbox's "For Later" list with `PUT
 list to be useful, and Discord's client offers it only where a switch
 Discord controls turns it on.
 
+## The gift button
+
+The composer's first button, in a Discord channel or DM the account can write
+in, opens "Send a gift": Nitro and Nitro Basic with their monthly and yearly
+prices, read on each opening (`gift/shop.rs`, `gift_shop.rs`: the account's
+subscription, then `GET /store/published-listings/skus/{sku}/subscription-plans`).
+A plan opens the channel in the browser, where Discord's client takes the
+payment; SelixyYap sends no purchase request.
+
 ## Stickers
 
 A Stickers tab in the same picker, beside GIFs and Emoji, and a sticker button
@@ -1273,11 +1286,12 @@ The account also keeps, in `text_and_images` (field 6), the switches
 Accessibility's Reduced Motion offers: `gif_auto_play` (11), `animate_emoji`
 (14) and `animate_stickers` (15, a `UInt32Value`: 0 always, 1 on interaction,
 2 never), each defaulting to playing when the settings leave it out. They show
-only with Discord linked. GIFs in messages and embeds, animated emoji in
-message text and stickers hold still, a GIF with its GIF badge, when its
-switch is off; stickers set to animate on interaction play while the pointer
-is on their message. Reduced Motion holds still everything that moves, these
-included.
+only with Discord linked. One rule of the GPUI kit applies them to every
+moving picture: with Play GIFs off, GIFs and banners play only under the
+pointer; with animated emoji off, emoji hold still; stickers set to animate on
+interaction play while the pointer is on them. Reduced Motion does what
+Discord's does: GIFs and banners under the pointer, emoji still, stickers on
+interaction.
 
 `display_settings.rs` reads and writes these fields, and `appearance.ui_density`
 (12), `text_and_images.message_display_compact` (17), `view_image_descriptions`

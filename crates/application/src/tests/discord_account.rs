@@ -416,6 +416,49 @@ fn the_mobile_notification_delay_is_the_accounts_afk_timeout() {
 
 #[test]
 #[cfg(feature = "discord")]
+fn the_account_page_asks_and_keeps_the_number_of_devices() {
+    let mut app = Application::default();
+    assert!(matches!(
+        app.dispatch(Action::CountDevices).as_slice(),
+        [Effect::Backend(Command::Discord(
+            DiscordCommand::CountDevices
+        ))]
+    ));
+    app.apply(Event::DevicesCounted(16));
+    assert_eq!(app.state.account_devices, Some(16));
+}
+
+#[test]
+#[cfg(feature = "discord")]
+fn an_email_category_changes_at_once_and_is_sent() {
+    let mut app = Application::default();
+    app.apply(Event::EmailsRead(vec![("tips".into(), true)]));
+    let change = vec![("tips".to_owned(), false)];
+    assert!(app.dispatch(Action::SetEmails(change.clone())).is_empty());
+    app.state.discord_user = Some("me".into());
+    assert!(matches!(
+        app.dispatch(Action::SetEmails(change.clone())).as_slice(),
+        [Effect::Backend(Command::Discord(DiscordCommand::SetEmails(_)))]
+    ));
+    assert_eq!(app.state.account_emails, change);
+}
+
+#[test]
+#[cfg(feature = "discord")]
+fn the_account_page_asks_and_keeps_the_standing() {
+    let mut app = Application::default();
+    assert!(matches!(
+        app.dispatch(Action::ReadStanding).as_slice(),
+        [Effect::Backend(Command::Discord(
+            DiscordCommand::ReadStanding
+        ))]
+    ));
+    app.apply(Event::StandingRead(100));
+    assert_eq!(app.state.account_standing, Some(100));
+}
+
+#[test]
+#[cfg(feature = "discord")]
 fn developer_mode_follows_the_account_and_goes_back_when_refused() {
     use selixyyap_discord::service::Snapshot;
     let mut app = Application::default();

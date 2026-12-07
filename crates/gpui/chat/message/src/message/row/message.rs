@@ -1,6 +1,6 @@
 use std::sync::Arc;
 
-use gpui::IntoElement;
+use gpui::{AnyView, IntoElement};
 use selixyyap_chat_core::ChatContext;
 use selixyyap_core::chat::ChatMessage;
 
@@ -12,6 +12,7 @@ pub struct Message {
     pub(crate) fresh: bool,
     pub(crate) replying: bool,
     pub(crate) flash: Option<u64>,
+    pub(crate) editor: Option<AnyView>,
 }
 
 impl Message {
@@ -23,6 +24,7 @@ impl Message {
             fresh: false,
             replying: false,
             flash: None,
+            editor: None,
         }
     }
 
@@ -41,8 +43,8 @@ impl Message {
         self
     }
 
-    pub fn flash(mut self, flash: Option<u64>) -> Self {
-        self.flash = flash;
+    pub fn editor(mut self, editor: Option<AnyView>) -> Self {
+        self.editor = editor;
         self
     }
 }

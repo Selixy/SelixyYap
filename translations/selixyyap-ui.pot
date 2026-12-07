@@ -1003,6 +1003,57 @@ msgstr ""
 msgid "chat.the_discord_token_is_stored_in_the_os_cr"
 msgstr ""
 
+msgid "clyde.attachments_too_large"
+msgstr ""
+
+msgid "clyde.explicit_conversation"
+msgstr ""
+
+msgid "clyde.explicit_server"
+msgstr ""
+
+msgid "clyde.friend_request_first"
+msgstr ""
+
+msgid "clyde.game_friend"
+msgstr ""
+
+msgid "clyde.harmful_link"
+msgstr ""
+
+msgid "clyde.harmful_url"
+msgstr ""
+
+msgid "clyde.no_permission"
+msgstr ""
+
+msgid "clyde.not_delivered"
+msgstr ""
+
+msgid "clyde.provisional_offline"
+msgstr ""
+
+msgid "clyde.server_too_busy"
+msgstr ""
+
+msgid "clyde.temporarily_disabled"
+msgstr ""
+
+msgid "clyde.too_many_announcement_threads"
+msgstr ""
+
+msgid "clyde.too_many_direct_messages"
+msgstr ""
+
+msgid "clyde.too_many_threads"
+msgstr ""
+
+msgid "clyde.upload_not_found"
+msgstr ""
+
+msgid "clyde.verification_required"
+msgstr ""
+
 #. Choose a file
 msgid "commands.choose_a_file"
 msgstr ""
@@ -2414,6 +2465,9 @@ msgstr ""
 msgid "emoji.animals_nature"
 msgstr ""
 
+msgid "emoji.click_to_learn_more"
+msgstr ""
+
 #. Flags
 msgid "emoji.flags"
 msgstr ""
@@ -2608,6 +2662,45 @@ msgstr ""
 
 #. Jump
 msgid "found.jump"
+msgstr ""
+
+msgid "gift_shop.basic_badge"
+msgstr ""
+
+msgid "gift_shop.basic_uploads"
+msgstr ""
+
+msgid "gift_shop.boosts"
+msgstr ""
+
+msgid "gift_shop.emoji"
+msgstr ""
+
+msgid "gift_shop.per_month"
+msgstr ""
+
+msgid "gift_shop.per_year"
+msgstr ""
+
+msgid "gift_shop.profiles"
+msgstr ""
+
+msgid "gift_shop.send_a_gift"
+msgstr ""
+
+msgid "gift_shop.streaming"
+msgstr ""
+
+msgid "gift_shop.super_reactions"
+msgstr ""
+
+msgid "gift_shop.tooltip"
+msgstr ""
+
+msgid "gift_shop.trial_activated"
+msgstr ""
+
+msgid "gift_shop.uploads"
 msgstr ""
 
 #. Aurora
@@ -2818,6 +2911,10 @@ msgstr ""
 msgid "header_popovers.pinned_messages"
 msgstr ""
 
+#. Protip:
+msgid "header_popovers.protip"
+msgstr ""
+
 #. Search for Thread Name
 msgid "header_popovers.search_for_thread_name"
 msgstr ""
@@ -2838,7 +2935,7 @@ msgstr ""
 msgid "header_popovers.there_are_no_threads"
 msgstr ""
 
-#. This channel doesn't have any pinned messages yet.
+#. This channel doesn't have any pinned messages... yet.
 msgid "header_popovers.this_channel_doesn_t_have_any_pinned_mes"
 msgstr ""
 
@@ -2854,6 +2951,10 @@ msgstr ""
 msgid "header_popovers.type_the_name_of_a_friend"
 msgstr ""
 
+#. Users with the 'Pin Messages' permission can pin a message from its context menu.
+msgid "header_popovers.users_with_pin_messages_can_pin_from_menu"
+msgstr ""
+
 #. i18n.i18n_day
 msgid "i18n.i18n_i18n_day"
 msgstr ""
@@ -2862,12 +2963,37 @@ msgstr ""
 msgid "i18n.i18n_i18n_month"
 msgstr ""
 
+msgid "image_viewer.copy_attachment_id"
+msgstr ""
+
 #. Copy Image
 msgid "image_viewer.copy_image"
 msgstr ""
 
+#. Copy Media Link
+msgid "image_viewer.copy_media_link"
+msgstr ""
+
+msgid "image_viewer.dimensions"
+msgstr ""
+
+#. Filename
+msgid "image_viewer.filename"
+msgstr ""
+
 #. Loading the full image...
 msgid "image_viewer.loading_the_full_image"
+msgstr ""
+
+msgid "image_viewer.megabytes"
+msgstr ""
+
+#. Open in Browser
+msgid "image_viewer.open_in_browser"
+msgstr ""
+
+#. Previous
+msgid "image_viewer.previous"
 msgstr ""
 
 #. Save attachment
@@ -2880,6 +3006,22 @@ msgstr ""
 
 #. Save Video
 msgid "image_viewer.save_video"
+msgstr ""
+
+#. Size
+msgid "image_viewer.size"
+msgstr ""
+
+#. View Details
+msgid "image_viewer.view_details"
+msgstr ""
+
+#. Zoom In
+msgid "image_viewer.zoom_in"
+msgstr ""
+
+#. Zoom Out
+msgid "image_viewer.zoom_out"
 msgstr ""
 
 #. Go to server
@@ -3000,6 +3142,18 @@ msgstr ""
 msgid "markdown.pinned_to_this_channel_see_all"
 msgstr ""
 
+#. {0}'s poll {1} has closed.
+msgid "markdown.poll_closed_by"
+msgstr ""
+
+#. About Recent Activity
+msgid "members.about_recent_activity"
+msgstr ""
+
+#. Activity Privacy
+msgid "members.activity_privacy"
+msgstr ""
+
 #. Activity \u{2014} {}
 msgid "members.activity_u_2014"
 msgstr ""
@@ -3024,8 +3178,20 @@ msgstr ""
 msgid "members.just_started"
 msgstr ""
 
+#. Keep up with what your friends are doing and easily start a conversation or join them!
+msgid "members.keep_up_with_what_your_friends_are_doing"
+msgstr ""
+
+#. learn more
+msgid "members.learn_more"
+msgstr ""
+
 #. Loading members...
 msgid "members.loading_members"
+msgstr ""
+
+#. Manage your 
+msgid "members.manage_your"
 msgstr ""
 
 #. {}mo ago
@@ -3040,16 +3206,33 @@ msgstr ""
 msgid "members.no_one_else_has_joined_yet"
 msgstr ""
 
-#. Show Activity Cards
-msgid "members.show_activity_cards"
+#.  or 
+msgid "members.or"
 msgstr ""
 
+#. See the activity of people you talk to most
+msgid "members.see_the_activity_of_people_you_talk_to_m"
+msgstr ""
+
+#. Spark a conversation with a reply or emoji
+msgid "members.spark_a_conversation_with_a_reply_or_emo"
+msgstr ""
+
+#. Show Activity Cards
 #. {} tracks this week
 msgid "members.tracks_this_week"
 msgstr ""
 
+#. View and delete your past activity from your profile
+msgid "members.view_and_delete_your_past_activity_from"
+msgstr ""
+
 #. {}w ago
 msgid "members.w_ago"
+msgstr ""
+
+#. What you can do
+msgid "members.what_you_can_do"
 msgstr ""
 
 #. Copy Message ID
@@ -3096,6 +3279,9 @@ msgid "menus.report_message"
 msgstr ""
 
 #. Unpin message
+msgid "menus.resend_message"
+msgstr ""
+
 msgid "menus.unpin_message"
 msgstr ""
 
@@ -3229,6 +3415,18 @@ msgstr ""
 
 #. used
 msgid "message.used"
+msgstr ""
+
+msgid "message_edit.cancel"
+msgstr ""
+
+msgid "message_edit.enter_to"
+msgstr ""
+
+msgid "message_edit.escape_to"
+msgstr ""
+
+msgid "message_edit.save"
 msgstr ""
 
 #. 6-digit code
@@ -3532,6 +3730,10 @@ msgstr ""
 msgid "person_menu.remove_as_a_friend"
 msgstr ""
 
+#. Role
+msgid "person_menu.role"
+msgstr ""
+
 #. Start Call
 msgid "person_menu.start_call"
 msgstr ""
@@ -3684,16 +3886,28 @@ msgstr ""
 msgid "place_menus.change_friend_nickname"
 msgstr ""
 
-#. Change nickname
-msgid "place_menus.change_nickname"
+#. Close All Folders
+msgid "place_menus.close_all_folders"
 msgstr ""
 
 #. Close DM
 msgid "place_menus.close_dm"
 msgstr ""
 
+#. Collapse All Categories
+msgid "place_menus.collapse_all_categories"
+msgstr ""
+
+#. Collapse Category
+msgid "place_menus.collapse_category"
+msgstr ""
+
 #. Context Menu
 msgid "place_menus.context_menu"
+msgstr ""
+
+#. Copy Category ID
+msgid "place_menus.copy_category_id"
 msgstr ""
 
 #. Copy Channel ID
@@ -3708,8 +3922,16 @@ msgstr ""
 msgid "place_menus.copy_link"
 msgstr ""
 
+#. Copy Server Icon Image Link
+msgid "place_menus.copy_server_icon_link"
+msgstr ""
+
 #. Copy Server ID
 msgid "place_menus.copy_server_id"
+msgstr ""
+
+#. Copy Server Info
+msgid "place_menus.copy_server_info"
 msgstr ""
 
 #. Copy User ID
@@ -3755,15 +3977,24 @@ msgstr ""
 msgid "place_menus.edit_server_profile"
 msgstr ""
 
-#. For 15 minutes
+#. For 15 Minutes
+msgid "place_menus.first_in_folder"
+msgstr ""
+
+msgid "place_menus.first_in_list"
+msgstr ""
+
+msgid "place_menus.folder"
+msgstr ""
+
 msgid "place_menus.for_15_minutes"
 msgstr ""
 
-#. For 1 hour
+#. For 1 Hour
 msgid "place_menus.for_1_hour"
 msgstr ""
 
-#. For {} hours
+#. For {} Hours
 msgid "place_menus.for_hours"
 msgstr ""
 
@@ -3792,6 +4023,12 @@ msgid "place_menus.join_thread"
 msgstr ""
 
 #. Leave community
+msgid "place_menus.last_in_folder"
+msgstr ""
+
+msgid "place_menus.last_in_list"
+msgstr ""
+
 msgid "place_menus.leave_community"
 msgstr ""
 
@@ -3811,11 +4048,18 @@ msgstr ""
 msgid "place_menus.mark_as_read"
 msgstr ""
 
+#. Mark Folder As Read
+msgid "place_menus.mark_folder_as_read"
+msgstr ""
+
 #. Mention
 msgid "place_menus.mention"
 msgstr ""
 
 #. Move to
+msgid "place_menus.move_server_to"
+msgstr ""
+
 msgid "place_menus.move_to"
 msgstr ""
 
@@ -3825,6 +4069,10 @@ msgstr ""
 
 #. Mute channel
 msgid "place_menus.mute_channel"
+msgstr ""
+
+#. Mute Conversation
+msgid "place_menus.mute_conversation"
 msgstr ""
 
 #. Mute @{}
@@ -3844,6 +4092,9 @@ msgid "place_menus.muted_until"
 msgstr ""
 
 #. No upcoming events
+msgid "place_menus.no_folder"
+msgstr ""
+
 msgid "place_menus.no_upcoming_events"
 msgstr ""
 
@@ -3921,6 +4172,10 @@ msgstr ""
 msgid "place_menus.unmute_channel"
 msgstr ""
 
+#. Unmute Conversation
+msgid "place_menus.unmute_conversation"
+msgstr ""
+
 #. Unmute @{}
 msgid "place_menus.unmute_person"
 msgstr ""
@@ -3973,14 +4228,6 @@ msgstr ""
 msgid "plugins.import.this_zip_doesn_t_hold_a_known_plugin_s_p"
 msgstr ""
 
-#. Not found. Build the plugin (cargo build --release), then put its binary next to SelixyYap, in the folder below, or on your PATH, and press Add again.
-msgid "plugins.locate.not_found_build_the_plugin_cargo_build_r"
-msgstr ""
-
-#. Word suggestions while you type, offline.
-msgid "plugins.word_suggestions_while_you_type_offline"
-msgstr ""
-
 #. < 1m left
 msgid "polls.1m_left"
 msgstr ""
@@ -4003,6 +4250,10 @@ msgstr ""
 
 #. {}m left
 msgid "polls.m_left"
+msgstr ""
+
+#. There was no winner
+msgid "polls.no_winner"
 msgstr ""
 
 #. {}%
@@ -4029,16 +4280,42 @@ msgstr ""
 msgid "polls.show_results"
 msgstr ""
 
+#. The results were tied
+msgid "polls.tied"
+msgstr ""
+
 #. \u{00b7}  Poll closed
 msgid "polls.u_00b7_poll_closed"
+msgstr ""
+
+#. An unexpected error occurred.
+msgid "polls.unexpected_error"
 msgstr ""
 
 #. View original message to interact
 msgid "polls.view_original_message_to_interact"
 msgstr ""
 
+#. View Poll
+msgid "polls.view_poll"
+msgstr ""
+
 #. Vote
 msgid "polls.vote"
+msgstr ""
+
+#. Oh no! Something went wrong.
+msgid "polls.vote_failed"
+msgstr ""
+
+msgid "polls.voters_more"
+msgstr ""
+
+msgid "polls.voters_three"
+msgstr ""
+
+#. Winning answer • {}%
+msgid "polls.winning_answer"
 msgstr ""
 
 #. announcements
@@ -4305,16 +4582,8 @@ msgstr ""
 msgid "profile.face.message_user"
 msgstr ""
 
-#. {} Mutual Friend
-msgid "profile.face.mutual_friend"
-msgstr ""
-
 #. {} Mutual Friends
 msgid "profile.face.mutual_friends"
-msgstr ""
-
-#. {} Mutual Server
-msgid "profile.face.mutual_server"
 msgstr ""
 
 #. {} Mutual Servers
@@ -4431,6 +4700,48 @@ msgstr ""
 
 #. Your Widgets
 msgid "profile.full.your_widgets"
+msgstr ""
+
+msgid "profile.game_tag.better_than_you"
+msgstr ""
+
+msgid "profile.game_tag.casual"
+msgstr ""
+
+msgid "profile.game_tag.expert"
+msgstr ""
+
+msgid "profile.game_tag.intermediate"
+msgstr ""
+
+msgid "profile.game_tag.kind_of_hate_it"
+msgstr ""
+
+msgid "profile.game_tag.kind_of_love_it"
+msgstr ""
+
+msgid "profile.game_tag.looking_for_group"
+msgstr ""
+
+msgid "profile.game_tag.looking_for_tips"
+msgstr ""
+
+msgid "profile.game_tag.looking_to_discuss"
+msgstr ""
+
+msgid "profile.game_tag.love_it"
+msgstr ""
+
+msgid "profile.game_tag.obsessed"
+msgstr ""
+
+msgid "profile.game_tag.open_to_play"
+msgstr ""
+
+msgid "profile.game_tag.open_to_teach"
+msgstr ""
+
+msgid "profile.game_tag.rage_quitting"
 msgstr ""
 
 #. Accept Friend Request
@@ -4643,6 +4954,21 @@ msgstr ""
 
 #. Vampyre
 msgid "profile.name_style.vampyre"
+msgstr ""
+
+msgid "profile.recent.d_ago"
+msgstr ""
+
+msgid "profile.recent.h_ago"
+msgstr ""
+
+msgid "profile.recent.m_ago"
+msgstr ""
+
+msgid "profile.recent.mo_ago"
+msgstr ""
+
+msgid "profile.recent.s_ago"
 msgstr ""
 
 #. Avatar & Decoration
@@ -5092,6 +5418,446 @@ msgstr ""
 msgid "server_settings.are_you_sure_you_want_to_delete_the_role"
 msgstr ""
 
+#. {0} accepted terms for monetization
+msgid "server_settings.audit_log.accepted_monetization"
+msgstr ""
+
+#. {0} added an integration for {1}
+msgid "server_settings.audit_log.added_integration"
+msgstr ""
+
+#. {0} added {1} to the server
+msgid "server_settings.audit_log.added_to_server"
+msgstr ""
+
+#. {0} applied for monetization
+msgid "server_settings.audit_log.applied_monetization"
+msgstr ""
+
+#. AutoMod blocked a message sent by {1} in {2}
+msgid "server_settings.audit_log.automod_blocked"
+msgstr ""
+
+#. AutoMod flagged a message sent by {1} in {2}
+msgid "server_settings.audit_log.automod_flagged"
+msgstr ""
+
+#. AutoMod flagged {0} for violating content in their user profile
+msgid "server_settings.audit_log.automod_flagged_profile"
+msgstr ""
+
+#. AutoMod quarantined {0} for violating content in their user profile
+msgid "server_settings.audit_log.automod_quarantined_profile"
+msgstr ""
+
+#. AutoMod timed out {1} for a message posted in {2}
+msgid "server_settings.audit_log.automod_timed_out"
+msgstr ""
+
+#. {0} banned {1}
+msgid "server_settings.audit_log.banned"
+msgstr ""
+
+#. {0} canceled the scheduled event {1}
+msgid "server_settings.audit_log.canceled_event"
+msgstr ""
+
+#. {0} made changes to the thread {1}
+msgid "server_settings.audit_log.changed_thread"
+msgstr ""
+
+#. {n} action
+msgid "server_settings.audit_log.count_actions_one"
+msgstr ""
+
+#. {n} actions
+msgid "server_settings.audit_log.count_actions_other"
+msgstr ""
+
+#. a channel
+msgid "server_settings.audit_log.count_channels_one"
+msgstr ""
+
+#. {n} channels
+msgid "server_settings.audit_log.count_channels_other"
+msgstr ""
+
+#. a member
+msgid "server_settings.audit_log.count_members_one"
+msgstr ""
+
+#. {n} members
+msgid "server_settings.audit_log.count_members_other"
+msgstr ""
+
+#. a message
+msgid "server_settings.audit_log.count_messages_one"
+msgstr ""
+
+#. {n} messages
+msgid "server_settings.audit_log.count_messages_other"
+msgstr ""
+
+#. a role
+msgid "server_settings.audit_log.count_roles_one"
+msgstr ""
+
+#. {n} roles
+msgid "server_settings.audit_log.count_roles_other"
+msgstr ""
+
+#. {n} user
+msgid "server_settings.audit_log.count_some_users_one"
+msgstr ""
+
+#. {n} users
+msgid "server_settings.audit_log.count_some_users_other"
+msgstr ""
+
+#. a user
+msgid "server_settings.audit_log.count_users_one"
+msgstr ""
+
+#. {n} users
+msgid "server_settings.audit_log.count_users_other"
+msgstr ""
+
+#. {n}+ users
+msgid "server_settings.audit_log.count_users_over"
+msgstr ""
+
+#. {0} created an announcement channel {1}
+msgid "server_settings.audit_log.created_announcement_channel"
+msgstr ""
+
+#. {0} created an announcement thread {1}
+msgid "server_settings.audit_log.created_announcement_thread"
+msgstr ""
+
+#. {0} created AutoMod rule {1}
+msgid "server_settings.audit_log.created_automod_rule"
+msgstr ""
+
+#. {0} created a category {1}
+msgid "server_settings.audit_log.created_category"
+msgstr ""
+
+#. {0} created channel overrides for {1}
+msgid "server_settings.audit_log.created_channel_overrides"
+msgstr ""
+
+#. {0} created the emoji {1}
+msgid "server_settings.audit_log.created_emoji"
+msgstr ""
+
+#. {0} created a forum channel {1}
+msgid "server_settings.audit_log.created_forum_channel"
+msgstr ""
+
+#. {0} created an invite {1}
+msgid "server_settings.audit_log.created_invite"
+msgstr ""
+
+#. {0} created a media channel {1}
+msgid "server_settings.audit_log.created_media_channel"
+msgstr ""
+
+#. {0} created a private thread {1}
+msgid "server_settings.audit_log.created_private_thread"
+msgstr ""
+
+#. {0} created a new customization question
+msgid "server_settings.audit_log.created_question"
+msgstr ""
+
+#. {0} created the role {1}
+msgid "server_settings.audit_log.created_role"
+msgstr ""
+
+#. {0} created the Server Guide for this server
+msgid "server_settings.audit_log.created_server_guide"
+msgstr ""
+
+#. {0} created a stage channel {1}
+msgid "server_settings.audit_log.created_stage_channel"
+msgstr ""
+
+#. {0} created the sticker {1}
+msgid "server_settings.audit_log.created_sticker"
+msgstr ""
+
+#. {0} created a text channel {1}
+msgid "server_settings.audit_log.created_text_channel"
+msgstr ""
+
+#. {0} created a thread {1}
+msgid "server_settings.audit_log.created_thread"
+msgstr ""
+
+#. {0} created a voice channel {1}
+msgid "server_settings.audit_log.created_voice_channel"
+msgstr ""
+
+#. {0} created the webhook {1}
+msgid "server_settings.audit_log.created_webhook"
+msgstr ""
+
+#. {0} deleted AutoMod rule {1}
+msgid "server_settings.audit_log.deleted_automod_rule"
+msgstr ""
+
+#. {0} deleted the emoji {1}
+msgid "server_settings.audit_log.deleted_emoji"
+msgstr ""
+
+#. {0} deleted the integration for {1}
+msgid "server_settings.audit_log.deleted_integration"
+msgstr ""
+
+#. {0} deleted an invite {1}
+msgid "server_settings.audit_log.deleted_invite"
+msgstr ""
+
+#. {0} deleted {4} by {1} in {2}
+msgid "server_settings.audit_log.deleted_messages_by"
+msgstr ""
+
+#. {0} deleted {4} in {1}
+msgid "server_settings.audit_log.deleted_messages_in"
+msgstr ""
+
+#. {0} deleted the customization question {1}
+msgid "server_settings.audit_log.deleted_question"
+msgstr ""
+
+#. {0} deleted the role {1}
+msgid "server_settings.audit_log.deleted_role"
+msgstr ""
+
+#. {0} deleted a Soundboard sound
+msgid "server_settings.audit_log.deleted_sound"
+msgstr ""
+
+#. {0} deleted the sticker {1}
+msgid "server_settings.audit_log.deleted_sticker"
+msgstr ""
+
+#. {0} deleted the thread {1}
+msgid "server_settings.audit_log.deleted_thread"
+msgstr ""
+
+#. {0} deleted the webhook {1}
+msgid "server_settings.audit_log.deleted_webhook"
+msgstr ""
+
+#. {0} disconnected {4} from voice ({5})
+msgid "server_settings.audit_log.disconnected_some"
+msgstr ""
+
+#. {0} disconnected {4} from voice
+msgid "server_settings.audit_log.disconnected_users"
+msgstr ""
+
+#. {0} ended the stage for {2}
+msgid "server_settings.audit_log.ended_stage"
+msgstr ""
+
+#. {0} featured a forum post on Home
+msgid "server_settings.audit_log.featured_forum_post"
+msgstr ""
+
+#. {0} featured a message on Home
+msgid "server_settings.audit_log.featured_message"
+msgstr ""
+
+#. {0} featured something on Home
+msgid "server_settings.audit_log.featured_something"
+msgstr ""
+
+#. {0} kicked {1}
+msgid "server_settings.audit_log.kicked"
+msgstr ""
+
+#. {0} made changes
+msgid "server_settings.audit_log.made_changes"
+msgstr ""
+
+#. {0} made changes to {1}
+msgid "server_settings.audit_log.made_changes_to"
+msgstr ""
+
+#. {0} moved {4}
+msgid "server_settings.audit_log.moved_channels"
+msgstr ""
+
+#. {0} moved {4}
+msgid "server_settings.audit_log.moved_roles"
+msgstr ""
+
+#. {0} moved {4} to {2} ({5})
+msgid "server_settings.audit_log.moved_some"
+msgstr ""
+
+#. {0} moved {4} to {2}
+msgid "server_settings.audit_log.moved_users"
+msgstr ""
+
+#. {0} pinned a message by {1} in {2}
+msgid "server_settings.audit_log.pinned_message"
+msgstr ""
+
+#. {0} pruned {4}
+msgid "server_settings.audit_log.pruned"
+msgstr ""
+
+#. {0} removed {1}
+msgid "server_settings.audit_log.removed"
+msgstr ""
+
+#. {0} removed the ban for {1}
+msgid "server_settings.audit_log.removed_ban"
+msgstr ""
+
+#. {0} removed channel overrides for {1}
+msgid "server_settings.audit_log.removed_channel_overrides"
+msgstr ""
+
+#. {0} removed an item from Home
+msgid "server_settings.audit_log.removed_from_home"
+msgstr ""
+
+#. {0} removed a Voice Channel Status in {2}
+msgid "server_settings.audit_log.removed_voice_status"
+msgstr ""
+
+#. {0} reset an event recurrence for {1} at {3}
+msgid "server_settings.audit_log.reset_recurrence"
+msgstr ""
+
+#. {0} scheduled the event {1}
+msgid "server_settings.audit_log.scheduled_event"
+msgstr ""
+
+#. {0} set a Voice Channel Status in {2}
+msgid "server_settings.audit_log.set_voice_status"
+msgstr ""
+
+#. Discord ended the stage for {2} due to inactivity.
+msgid "server_settings.audit_log.stage_ended_inactive"
+msgstr ""
+
+#. {0} started onboarding for this server
+msgid "server_settings.audit_log.started_onboarding"
+msgstr ""
+
+#. {0} started the stage for {2}
+msgid "server_settings.audit_log.started_stage"
+msgstr ""
+
+#. Unknown Integration
+msgid "server_settings.audit_log.unknown_integration"
+msgstr ""
+
+#. Unknown User
+msgid "server_settings.audit_log.unknown_user"
+msgstr ""
+
+#. {0} unpinned a message by {1} in {2}
+msgid "server_settings.audit_log.unpinned_message"
+msgstr ""
+
+#. {0} updated member application settings
+msgid "server_settings.audit_log.updated_application_settings"
+msgstr ""
+
+#. {0} updated AutoMod rule {1}
+msgid "server_settings.audit_log.updated_automod_rule"
+msgstr ""
+
+#. {0} updated channel overrides for {1}
+msgid "server_settings.audit_log.updated_channel_overrides"
+msgstr ""
+
+#. {0} updated the emoji {1}
+msgid "server_settings.audit_log.updated_emoji"
+msgstr ""
+
+#. {0} updated the scheduled event {1}
+msgid "server_settings.audit_log.updated_event"
+msgstr ""
+
+#. {0} updated the integration for {1}
+msgid "server_settings.audit_log.updated_integration"
+msgstr ""
+
+#. {0} updated an invite {1}
+msgid "server_settings.audit_log.updated_invite"
+msgstr ""
+
+#. {0} updated {1}
+msgid "server_settings.audit_log.updated_member"
+msgstr ""
+
+#. {0} updated onboarding for this server
+msgid "server_settings.audit_log.updated_onboarding"
+msgstr ""
+
+#. {0} updated permissions for {1}
+msgid "server_settings.audit_log.updated_permissions"
+msgstr ""
+
+#. {0} updated Pin Messages permission
+msgid "server_settings.audit_log.updated_pin_permission"
+msgstr ""
+
+#. {0} updated server profile settings
+msgid "server_settings.audit_log.updated_profile_settings"
+msgstr ""
+
+#. {0} updated the customization question {1}
+msgid "server_settings.audit_log.updated_question"
+msgstr ""
+
+#. {0} updated an event recurrence for {1} at {3}
+msgid "server_settings.audit_log.updated_recurrence"
+msgstr ""
+
+#. {0} updated the role {1}
+msgid "server_settings.audit_log.updated_role"
+msgstr ""
+
+#. {0} updated roles for {1}
+msgid "server_settings.audit_log.updated_roles"
+msgstr ""
+
+#. {0} updated the Server Guide for this server
+msgid "server_settings.audit_log.updated_server_guide"
+msgstr ""
+
+#. {0} updated Bypass Slowmode permission
+msgid "server_settings.audit_log.updated_slowmode_permission"
+msgstr ""
+
+#. {0} updated a Soundboard sound
+msgid "server_settings.audit_log.updated_sound"
+msgstr ""
+
+#. {0} updated the stage for {2}
+msgid "server_settings.audit_log.updated_stage"
+msgstr ""
+
+#. {0} updated the sticker {1}
+msgid "server_settings.audit_log.updated_sticker"
+msgstr ""
+
+#. {0} updated the webhook {1}
+msgid "server_settings.audit_log.updated_webhook"
+msgstr ""
+
+#. {0} uploaded a Soundboard sound
+msgid "server_settings.audit_log.uploaded_sound"
+msgstr ""
+
 #. Bans
 msgid "server_settings.bans"
 msgstr ""
@@ -5103,8 +5869,239 @@ msgstr ""
 msgid "server_settings.boost.boost_server"
 msgstr ""
 
+msgid "server_settings.boost.boost_this_server"
+msgstr ""
+
+msgid "server_settings.boost.faq_additional"
+msgstr ""
+
+msgid "server_settings.boost.faq_additional_answer"
+msgstr ""
+
+msgid "server_settings.boost.faq_after_max"
+msgstr ""
+
+msgid "server_settings.boost.faq_after_max_answer"
+msgstr ""
+
+msgid "server_settings.boost.faq_cost"
+msgstr ""
+
+msgid "server_settings.boost.faq_cost_answer"
+msgstr ""
+
+msgid "server_settings.boost.faq_how"
+msgstr ""
+
+msgid "server_settings.boost.faq_how_answer"
+msgstr ""
+
+msgid "server_settings.boost.faq_how_link"
+msgstr ""
+
+msgid "server_settings.boost.faq_ongoing"
+msgstr ""
+
+msgid "server_settings.boost.faq_ongoing_answer"
+msgstr ""
+
+msgid "server_settings.boost.faq_replace"
+msgstr ""
+
+msgid "server_settings.boost.faq_replace_answer"
+msgstr ""
+
+msgid "server_settings.boost.faq_separate"
+msgstr ""
+
+msgid "server_settings.boost.faq_separate_answer"
+msgstr ""
+
+msgid "server_settings.boost.faq_several"
+msgstr ""
+
+msgid "server_settings.boost.faq_several_answer"
+msgstr ""
+
+msgid "server_settings.boost.faq_title"
+msgstr ""
+
+msgid "server_settings.boost.faq_what"
+msgstr ""
+
+msgid "server_settings.boost.faq_what_answer"
+msgstr ""
+
 #. This image will display when your server invite is viewed in a browser, as well as in invite confirmation and server onboarding screens.
 msgid "server_settings.boost.invite_background_shown_when_viewed"
+msgstr ""
+
+#. And more!
+msgid "server_settings.boost.learn_and_more"
+msgstr ""
+
+#. Animated
+msgid "server_settings.boost.learn_animated"
+msgstr ""
+
+#. Animated Server Banner
+msgid "server_settings.boost.learn_animated_banner"
+msgstr ""
+
+#. Animated Server Icon
+msgid "server_settings.boost.learn_animated_icon"
+msgstr ""
+
+#. Server Banner
+msgid "server_settings.boost.learn_banner"
+msgstr ""
+
+#. Highest Quality Audio
+msgid "server_settings.boost.learn_best_audio"
+msgstr ""
+
+#. Better Quality Audio
+msgid "server_settings.boost.learn_better_audio"
+msgstr ""
+
+#. Get an exclusive Booster role
+msgid "server_settings.boost.learn_booster_role"
+msgstr ""
+
+#. {} Boosts
+msgid "server_settings.boost.learn_boosts"
+msgstr ""
+
+#. Give your community a Boost & be recognized
+msgid "server_settings.boost.learn_community_title"
+msgstr ""
+
+#. Uplevel this server with the best perks
+msgid "server_settings.boost.learn_compare_title"
+msgstr ""
+
+#. 100 emoji slots
+msgid "server_settings.boost.learn_emoji_slots"
+msgstr ""
+
+#. HD Streaming
+msgid "server_settings.boost.learn_hd_streaming"
+msgstr ""
+
+#. Custom Server Invite Link
+msgid "server_settings.boost.learn_invite_link"
+msgstr ""
+
+#. {} kbps
+msgid "server_settings.boost.learn_kbps"
+msgstr ""
+
+#. Level 1
+msgid "server_settings.boost.learn_level_1"
+msgstr ""
+
+#. Level 2
+msgid "server_settings.boost.learn_level_2"
+msgstr ""
+
+#. Level 3
+msgid "server_settings.boost.learn_level_3"
+msgstr ""
+
+#. {} MB
+msgid "server_settings.boost.learn_megabytes"
+msgstr ""
+
+#. Display your support with a Member List icon
+msgid "server_settings.boost.learn_member_icon"
+msgstr ""
+
+#. No Boosts
+msgid "server_settings.boost.learn_no_boosts"
+msgstr ""
+
+#. Unlock a profile badge that evolves over time
+msgid "server_settings.boost.learn_profile_badge"
+msgstr ""
+
+#. Recommended
+msgid "server_settings.boost.learn_recommended"
+msgstr ""
+
+#. Custom Role Icons
+msgid "server_settings.boost.learn_role_icons"
+msgstr ""
+
+#. Audio Quality
+msgid "server_settings.boost.learn_row_audio"
+msgstr ""
+
+#. Emoji Slots
+msgid "server_settings.boost.learn_row_emoji"
+msgstr ""
+
+#. Perks
+msgid "server_settings.boost.learn_row_perks"
+msgstr ""
+
+#. Video Stage Seats
+msgid "server_settings.boost.learn_row_seats"
+msgstr ""
+
+#. Stream Quality
+msgid "server_settings.boost.learn_row_share"
+msgstr ""
+
+#. Soundboard Slots
+msgid "server_settings.boost.learn_row_soundboard"
+msgstr ""
+
+#. Server Invite Background
+msgid "server_settings.boost.learn_row_splash"
+msgstr ""
+
+#. Sticker Slots
+msgid "server_settings.boost.learn_row_stickers"
+msgstr ""
+
+#. Upload Size Limit
+msgid "server_settings.boost.learn_row_upload"
+msgstr ""
+
+#. Custom Invite Link
+msgid "server_settings.boost.learn_row_vanity"
+msgstr ""
+
+#. {}p and {}fps
+msgid "server_settings.boost.learn_share"
+msgstr ""
+
+#. Show support for your community
+msgid "server_settings.boost.learn_show_support"
+msgstr ""
+
+#. 24 Soundboard Slots
+msgid "server_settings.boost.learn_soundboard_slots"
+msgstr ""
+
+#. Static
+msgid "server_settings.boost.learn_static"
+msgstr ""
+
+#. Boost this server & unlock perks for everyone
+msgid "server_settings.boost.learn_title"
+msgstr ""
+
+#. Unboosted
+msgid "server_settings.boost.learn_unboosted"
+msgstr ""
+
+#. 100 MB File Uploads
+msgid "server_settings.boost.learn_uploads_100"
+msgstr ""
+
+#. 50 MB File Uploads
+msgid "server_settings.boost.learn_uploads_50"
 msgstr ""
 
 #. LVL {}
@@ -5117,6 +6114,30 @@ msgstr ""
 msgid "server_settings.boost.no_boost_yet_text"
 msgstr ""
 
+msgid "server_settings.boost.perk_animated_icon"
+msgstr ""
+
+msgid "server_settings.boost.perk_custom_stickers"
+msgstr ""
+
+msgid "server_settings.boost.perk_invite_background"
+msgstr ""
+
+msgid "server_settings.boost.perk_role_icons"
+msgstr ""
+
+msgid "server_settings.boost.perk_screen_share"
+msgstr ""
+
+msgid "server_settings.boost.perk_stickers_and_emoji"
+msgstr ""
+
+msgid "server_settings.boost.perk_upgrades"
+msgstr ""
+
+msgid "server_settings.boost.perks_title"
+msgstr ""
+
 msgid "server_settings.boost.take_a_boost"
 msgstr ""
 
@@ -5125,6 +6146,66 @@ msgstr ""
 
 #. Unlock with Boost
 msgid "server_settings.boost.unlock_with_boost"
+msgstr ""
+
+#. Server Boost(s)
+msgid "server_settings.checkout.boosts"
+msgstr ""
+
+#. Continue
+msgid "server_settings.checkout.continue"
+msgstr ""
+
+#. You get a discount as part of your Nitro subscription!
+msgid "server_settings.checkout.discount"
+msgstr ""
+
+#. Help a server unlock great perks with Server Boosts. Purchase at any time — we'll do the math and prorate it.
+msgid "server_settings.checkout.intro"
+msgstr ""
+
+#. {price} / Month
+msgid "server_settings.checkout.month"
+msgstr ""
+
+#. {price} / Month each
+msgid "server_settings.checkout.month_each"
+msgstr ""
+
+#. Boosts are a recurring subscription. Cancel anytime in your settings.
+msgid "server_settings.checkout.recurring"
+msgstr ""
+
+#. Review
+msgid "server_settings.checkout.review"
+msgstr ""
+
+#. Select Plan
+msgid "server_settings.checkout.select_plan"
+msgstr ""
+
+#. Subtotal
+msgid "server_settings.checkout.subtotal"
+msgstr ""
+
+#. Checkout
+msgid "server_settings.checkout.title"
+msgstr ""
+
+#. Looks like you have {count} unused Boost. We'll add 'em to this server for you.
+msgid "server_settings.checkout.unused_one"
+msgstr ""
+
+#. Looks like you have {count} unused Boosts. We'll add 'em to this server for you.
+msgid "server_settings.checkout.unused_other"
+msgstr ""
+
+#. {price} / Year
+msgid "server_settings.checkout.year"
+msgstr ""
+
+#. {price} / Year each
+msgid "server_settings.checkout.year_each"
 msgstr ""
 
 #. Choose Role Icon
@@ -5271,6 +6352,9 @@ msgstr ""
 msgid "server_settings.expressions.descriptions_are_optional_but_must_be_mo"
 msgstr ""
 
+msgid "server_settings.expressions.drop_hint"
+msgstr ""
+
 #. e.g.: cat hug
 msgid "server_settings.expressions.e_g_cat_hug"
 msgstr ""
@@ -5305,6 +6389,9 @@ msgstr ""
 
 #. no slots available
 msgid "server_settings.expressions.no_slots_available"
+msgstr ""
+
+msgid "server_settings.expressions.none"
 msgstr ""
 
 #. RELATED EMOJI
@@ -5349,12 +6436,8 @@ msgstr ""
 msgid "server_settings.list.applies_to_all_server_members"
 msgstr ""
 
-#. BOOSTER
-msgid "server_settings.list.booster"
-msgstr ""
-
-#. BOT
-msgid "server_settings.list.bot"
+#. Copy Role ID
+msgid "server_settings.list.copy_role_id"
 msgstr ""
 
 #. Create a role
@@ -5369,20 +6452,12 @@ msgstr ""
 msgid "server_settings.list.duplicate_role"
 msgstr ""
 
-#. INTEGRATION
-msgid "server_settings.list.integration"
-msgstr ""
-
 #. Members use the color of the highest role they have on this list. Drag roles to reorder them.
 msgid "server_settings.list.members_use_the_color_of_the_highest_rol"
 msgstr ""
 
-#. Move Down
-msgid "server_settings.list.move_down"
-msgstr ""
-
-#. Move Up
-msgid "server_settings.list.move_up"
+#. Need help with permissions?
+msgid "server_settings.list.need_help_with_permissions"
 msgstr ""
 
 #. No roles
@@ -5627,6 +6702,14 @@ msgstr ""
 msgid "server_settings.moderation.you_haven_t_banned_anybody_nbut_if_and_w"
 msgstr ""
 
+#. App Directory
+msgid "server_settings.nav.app_directory"
+msgstr ""
+
+#. Apps
+msgid "server_settings.nav.applications"
+msgstr ""
+
 #. Are you sure you want to delete {}? This action cannot be undone.
 msgid "server_settings.ownership.are_you_sure_you_want_to_delete_this_act"
 msgstr ""
@@ -5715,6 +6798,9 @@ msgstr ""
 msgid "server_settings.people.bot_invite"
 msgstr ""
 
+msgid "server_settings.people.clear_selection"
+msgstr ""
+
 #. Create an invite link anyone can use to join, or invite friends directly.
 msgid "server_settings.people.create_an_invite_link_anyone_can_use_to"
 msgstr ""
@@ -5771,12 +6857,18 @@ msgstr ""
 msgid "server_settings.people.manual_verification_2"
 msgstr ""
 
+msgid "server_settings.people.member_selected"
+msgstr ""
+
 #. MEMBER SINCE
 msgid "server_settings.people.member_since"
 msgstr ""
 
 #. members of {}
 msgid "server_settings.people.members_of"
+msgstr ""
+
+msgid "server_settings.people.members_selected"
 msgstr ""
 
 #. More Options
@@ -5910,6 +7002,9 @@ msgstr ""
 msgid "server_settings.profile.default_notification_settings"
 msgstr ""
 
+msgid "server_settings.profile.established"
+msgstr ""
+
 #. ICON
 msgid "server_settings.profile.icon"
 msgstr ""
@@ -6018,6 +7113,78 @@ msgstr ""
 msgid "server_settings.role_is_locked_because_it_is_your_highes"
 msgstr ""
 
+msgid "server_settings.template.about"
+msgstr ""
+
+msgid "server_settings.template.about_hint"
+msgstr ""
+
+msgid "server_settings.template.channels"
+msgstr ""
+
+msgid "server_settings.template.defaults"
+msgstr ""
+
+msgid "server_settings.template.delete"
+msgstr ""
+
+msgid "server_settings.template.delete_ask"
+msgstr ""
+
+msgid "server_settings.template.generate"
+msgstr ""
+
+msgid "server_settings.template.intro"
+msgstr ""
+
+msgid "server_settings.template.intro_link"
+msgstr ""
+
+msgid "server_settings.template.last_sync"
+msgstr ""
+
+msgid "server_settings.template.link"
+msgstr ""
+
+msgid "server_settings.template.members"
+msgstr ""
+
+msgid "server_settings.template.messages"
+msgstr ""
+
+msgid "server_settings.template.name"
+msgstr ""
+
+msgid "server_settings.template.name_hint"
+msgstr ""
+
+msgid "server_settings.template.name_short"
+msgstr ""
+
+msgid "server_settings.template.perks"
+msgstr ""
+
+msgid "server_settings.template.preview"
+msgstr ""
+
+msgid "server_settings.template.roles"
+msgstr ""
+
+msgid "server_settings.template.sync"
+msgstr ""
+
+msgid "server_settings.template.title"
+msgstr ""
+
+msgid "server_settings.template.unsynced"
+msgstr ""
+
+msgid "server_settings.template.will_copy"
+msgstr ""
+
+msgid "server_settings.template.will_not_copy"
+msgstr ""
+
 #. Upload Invite Background
 msgid "server_settings.upload_invite_background"
 msgstr ""
@@ -6084,8 +7251,56 @@ msgstr ""
 msgid "settings.account.account_info"
 msgstr ""
 
+#. Account Standing
+msgid "settings.account.account_standing"
+msgstr ""
+
+#. Thank you for upholding Discord's Terms of Service and Community Guidelines. If you have a violation, it will appear here.
+msgid "settings.account.account_standing_about"
+msgstr ""
+
+#. Adult
+msgid "settings.account.adult"
+msgstr ""
+
+#. You’re in the adult age group (18+) and have access to age-restricted content, spaces, and settings.
+msgid "settings.account.adult_age_group_about"
+msgstr ""
+
+#. Age Group
+msgid "settings.account.age_group"
+msgstr ""
+
+#. Age groups determine if you can access content and settings meant for adults. You’re in the adult age group (18+), so nothing changes for you. Learn more on our blog
+msgid "settings.account.age_groups_about"
+msgstr ""
+
+#. age-restricted content, spaces, and settings
+msgid "settings.account.age_restricted_content"
+msgstr ""
+
+#. All good!
+msgid "settings.account.all_good"
+msgstr ""
+
 #. Back to sign in
 msgid "settings.account.back_to_sign_in"
+msgstr ""
+
+msgid "settings.account.close_your_account"
+msgstr ""
+
+#. Community Guidelines
+msgid "settings.account.community_guidelines"
+msgstr ""
+
+msgid "settings.account.delete_account"
+msgstr ""
+
+msgid "settings.account.disable_account"
+msgstr ""
+
+msgid "settings.account.disable_your_account"
 msgstr ""
 
 #. Disabled
@@ -6103,8 +7318,20 @@ msgstr ""
 msgid "settings.account.family_center"
 msgstr ""
 
+#. Stay informed about your teen’s experience on Discord. See their activity, manage key safety settings, and start better conversations together.
+msgid "settings.account.family_center_about"
+msgstr ""
+
 #. Hide
 msgid "settings.account.hide"
+msgstr ""
+
+#. Learn more on our blog
+msgid "settings.account.learn_more_on_our_blog"
+msgstr ""
+
+#. Logged-in Devices
+msgid "settings.account.logged_in_devices"
 msgstr ""
 
 #. Multi-Factor Authentication
@@ -6115,6 +7342,9 @@ msgstr ""
 msgid "settings.account.password_and_security"
 msgstr ""
 
+msgid "settings.account.permanently_close_your_account"
+msgstr ""
+
 #. Phone number
 msgid "settings.account.phone_number"
 msgstr ""
@@ -6123,11 +7353,38 @@ msgstr ""
 msgid "settings.account.reveal"
 msgstr ""
 
+#. Set up Family Center
+msgid "settings.account.set_up_family_center"
+msgstr ""
+
 msgid "settings.account.status"
+msgstr ""
+
+msgid "settings.account.temporarily_disable_your_account"
+msgstr ""
+
+#. Terms of Service
+msgid "settings.account.terms_of_service"
 msgstr ""
 
 #. Username
 msgid "settings.account.username"
+msgstr ""
+
+#. Activity Joining
+msgid "settings.activity.activity_joining"
+msgstr ""
+
+#. Some games allow users to join the game you're playing when viewing your activity.
+msgid "settings.activity.activity_joining_about"
+msgstr ""
+
+#. Allow friends to join my game
+msgid "settings.activity.allow_friends_to_join"
+msgstr ""
+
+#. Allows friends to join without sending a request.
+msgid "settings.activity.allow_friends_to_join_about"
 msgstr ""
 
 #. Allow friends to receive a push notification when you come online.
@@ -6138,8 +7395,20 @@ msgstr ""
 msgid "settings.activity.allow_members_that_you_interact_with_the"
 msgstr ""
 
+#. Allow voice channel participants to join my game
+msgid "settings.activity.allow_voice_to_join"
+msgstr ""
+
+#. Allow anyone in a shared voice channel to join my game without sending a request. This feature only works in non-Community enabled servers.
+msgid "settings.activity.allow_voice_to_join_about"
+msgstr ""
+
 #. Automatically share my activity when joining a server
 msgid "settings.activity.automatically_share_my_activity_when_joi"
+msgstr ""
+
+#. Control who can see your profile info — like your bio and connected accounts.
+msgid "settings.activity.data_privacy_about"
 msgstr ""
 
 #. Do not share in any servers
@@ -6147,6 +7416,14 @@ msgid "settings.activity.do_not_share_in_any_servers"
 msgstr ""
 
 msgid "settings.activity.participation"
+msgstr ""
+
+#. Looking for per-server controls? Navigate to the server, select the dropdown menu next to the server name, then select Privacy Settings. From there, you can toggle on or off Activity Joining for just that server.
+msgid "settings.activity.per_server_controls"
+msgstr ""
+
+#. Privacy Settings
+msgid "settings.activity.privacy_settings"
 msgstr ""
 
 #. Server settings ignored when not sharing
@@ -6364,6 +7641,9 @@ msgstr ""
 
 #. Show profile frames
 msgid "settings.appearance.show_profile_frames"
+msgstr ""
+
+msgid "settings.appearance.show_send_message_button"
 msgstr ""
 
 #. Show server tags
@@ -6698,6 +7978,10 @@ msgstr ""
 msgid "settings.developer.developer_mode_exposes_context_menu_item"
 msgstr ""
 
+#. Discord API
+msgid "settings.developer.discord_api"
+msgstr ""
+
 #. Check that it's connected, or choose another.
 msgid "settings.devices.check_that_it_s_connected_or_choose_anot"
 msgstr ""
@@ -6842,6 +8126,21 @@ msgstr ""
 
 #. Experience
 msgid "settings.experience"
+msgstr ""
+
+msgid "settings.footer.acknowledgements"
+msgstr ""
+
+msgid "settings.footer.privacy_policy"
+msgstr ""
+
+msgid "settings.footer.support"
+msgstr ""
+
+msgid "settings.footer.terms_of_service"
+msgstr ""
+
+msgid "settings.footer.whats_new"
 msgstr ""
 
 #. Add game
@@ -7001,6 +8300,9 @@ msgid "settings.language_time"
 msgstr ""
 
 msgid "settings.language_time.choose_language"
+msgstr ""
+
+msgid "settings.log_out_question"
 msgstr ""
 
 #. 12-hour
@@ -7371,6 +8673,22 @@ msgstr ""
 msgid "settings.messages.zoom_level"
 msgstr ""
 
+#. Allow access to age-restricted commands from apps in DMs
+msgid "settings.messaging.age_restricted_commands"
+msgstr ""
+
+#. Allows people 18+ to access commands marked as age-restricted in DMs. Applies to all apps.
+msgid "settings.messaging.age_restricted_commands_about"
+msgstr ""
+
+#. Allow access to age-restricted servers on iOS
+msgid "settings.messaging.age_restricted_servers"
+msgstr ""
+
+#. Allows people 18+ to join and access age-restricted servers on iOS devices
+msgid "settings.messaging.age_restricted_servers_about"
+msgstr ""
+
 #. All servers
 msgid "settings.messaging.all_servers"
 msgstr ""
@@ -7418,6 +8736,10 @@ msgstr ""
 msgid "settings.messaging.content_filters"
 msgstr ""
 
+#. Show/hide media in chat, spoiler content
+msgid "settings.messaging.content_related_appearance"
+msgstr ""
+
 #. Control who can send you friend requests and how they appear.
 msgid "settings.messaging.control_who_can_send_you_friend_requests"
 msgstr ""
@@ -7462,12 +8784,36 @@ msgstr ""
 msgid "settings.messaging.filter_all_spam"
 msgstr ""
 
+#. Block
+msgid "settings.messaging.filter_block"
+msgstr ""
+
+#. Blur
+msgid "settings.messaging.filter_blur"
+msgstr ""
+
+#. Direct messages from friends
+msgid "settings.messaging.filter_friend_dms"
+msgstr ""
+
 #. Filter messages from non-friends (Recommended)
 msgid "settings.messaging.filter_messages_from_non_friends_recomme"
 msgstr ""
 
 #. Filter messages from server members you may not know.
 msgid "settings.messaging.filter_messages_from_server_members_you"
+msgstr ""
+
+#. Direct messages from others
+msgid "settings.messaging.filter_other_dms"
+msgstr ""
+
+#. Messages in server channels
+msgid "settings.messaging.filter_server_channels"
+msgstr ""
+
+#. Show
+msgid "settings.messaging.filter_show"
 msgstr ""
 
 #. Friend of friends
@@ -7482,12 +8828,28 @@ msgstr ""
 msgid "settings.messaging.friend_requests"
 msgstr ""
 
+#. Graphic media
+msgid "settings.messaging.graphic_media"
+msgstr ""
+
+#. Helps detect image-based media that may contain violent or potentially disturbing visual content.
+msgid "settings.messaging.graphic_media_about"
+msgstr ""
+
 #. Learn more
 msgid "settings.messaging.learn_more"
 msgstr ""
 
 #. Manage your games in Authorized Apps
 msgid "settings.messaging.manage_your_games_in_authorised_apps"
+msgstr ""
+
+#. Mature Sexual Media
+msgid "settings.messaging.mature_media"
+msgstr ""
+
+#. Helps detect image-based media that may contain sexually explicit or suggestive material involving adults.
+msgid "settings.messaging.mature_media_about"
 msgstr ""
 
 #. Message Requests
@@ -7508,6 +8870,14 @@ msgstr ""
 
 #. No connected games
 msgid "settings.messaging.no_connected_game"
+msgstr ""
+
+#. Sensitive content filters
+msgid "settings.messaging.sensitive_filters"
+msgstr ""
+
+#. Choose how you want to see image-based media detected by Discord’s sensitive content filters.
+msgid "settings.messaging.sensitive_filters_about"
 msgstr ""
 
 #. Server members
@@ -7632,6 +9002,62 @@ msgstr ""
 msgid "settings.notifications.each_discord_server_s_notification_setti_2"
 msgstr ""
 
+#. Email
+msgid "settings.notifications.email"
+msgstr ""
+
+#. We track email opens and clicks to see what’s useful and improve the emails we send.
+msgid "settings.notifications.email_about"
+msgstr ""
+
+#. Communication Emails
+msgid "settings.notifications.email_communication"
+msgstr ""
+
+#. Receive emails for missed calls, messages, and message digests.
+msgid "settings.notifications.email_communication_about"
+msgstr ""
+
+#. Recommendations Emails
+msgid "settings.notifications.email_recommendations"
+msgstr ""
+
+#. Receive emails with recommended servers and suggested events.
+msgid "settings.notifications.email_recommendations_about"
+msgstr ""
+
+#. Social Emails
+msgid "settings.notifications.email_social"
+msgstr ""
+
+#. Receive emails for friend requests, new friend suggestions, and events in your server.
+msgid "settings.notifications.email_social_about"
+msgstr ""
+
+#. Tip Emails
+msgid "settings.notifications.email_tips"
+msgstr ""
+
+#. Receive emails with helpful advice on how to use Discord and information on lesser known features.
+msgid "settings.notifications.email_tips_about"
+msgstr ""
+
+#. Unsubscribe
+msgid "settings.notifications.email_unsubscribe"
+msgstr ""
+
+#. Unsubscribe from all marketing emails
+msgid "settings.notifications.email_unsubscribe_all"
+msgstr ""
+
+#. Announcements and Update Emails
+msgid "settings.notifications.email_updates"
+msgstr ""
+
+#. Receive emails about product updates, our newest features, improvements and bug fixes.
+msgid "settings.notifications.email_updates_about"
+msgstr ""
+
 #. Enable Desktop Notifications
 msgid "settings.notifications.enable_desktop_notifications"
 msgstr ""
@@ -7656,8 +9082,20 @@ msgstr ""
 msgid "settings.notifications.friends_come_online"
 msgstr ""
 
+#. Friends update their profile
+msgid "settings.notifications.friends_update_profile"
+msgstr ""
+
+#. A friend and I reach a friendship anniversary
+msgid "settings.notifications.friendship_anniversary"
+msgstr ""
+
 #. Hide Advanced Notification Settings
 msgid "settings.notifications.hide_advanced_notification_settings"
+msgstr ""
+
+#. Discord won’t send push notifications to your mobile device while you’re active on your computer. Use this setting to choose how long you need to be inactive on desktop before mobile notifications start again.
+msgid "settings.notifications.mobile_delay_about"
 msgstr ""
 
 #. Mobile Notification Delay
@@ -7666,6 +9104,10 @@ msgstr ""
 
 #. Off shows only who wrote and where, for a screen others can see.
 msgid "settings.notifications.off_shows_only_who_wrote_and_where_for_a"
+msgstr ""
+
+#. Only Direct Messages
+msgid "settings.notifications.only_direct_messages"
 msgstr ""
 
 #. People I know start live streaming in small servers
@@ -7688,8 +9130,12 @@ msgstr ""
 msgid "settings.notifications.shows_a_red_badge_on_the_app_icon_when_y"
 msgstr ""
 
-#. Other
-msgid "settings.other"
+#. Someone reacts to my messages
+msgid "settings.notifications.someone_reacts"
+msgstr ""
+
+#. A server has an upcoming event
+msgid "settings.notifications.upcoming_event"
 msgstr ""
 
 #. Available
@@ -7746,6 +9192,9 @@ msgstr ""
 
 #. Bypass System Audio Input Processing
 msgid "settings.profile.bypass_system_audio_input_processing"
+msgstr ""
+
+msgid "settings.profile.controls_how_much_sound_discord_transmits"
 msgstr ""
 
 #. Custom
@@ -7964,6 +9413,10 @@ msgstr ""
 
 #. Preview Sound
 msgid "settings.sounds.preview_sound"
+msgstr ""
+
+#. Enable/disable sounds that play when you’re in a call, like Mute, Unmute, Deafen, and more.
+msgid "settings.sounds.related_voice"
 msgstr ""
 
 #. Show fewer sounds
@@ -8614,6 +10067,42 @@ msgstr ""
 msgid "tag_card.unknown_server"
 msgstr ""
 
+msgid "text_preview.bytes_left"
+msgstr ""
+
+msgid "text_preview.collapse"
+msgstr ""
+
+msgid "text_preview.download"
+msgstr ""
+
+msgid "text_preview.expand"
+msgstr ""
+
+msgid "text_preview.gigabytes"
+msgstr ""
+
+msgid "text_preview.kilobytes"
+msgstr ""
+
+msgid "text_preview.megabytes"
+msgstr ""
+
+msgid "text_preview.more"
+msgstr ""
+
+msgid "text_preview.more_than"
+msgstr ""
+
+msgid "text_preview.render_markdown"
+msgstr ""
+
+msgid "text_preview.view_whole_file"
+msgstr ""
+
+msgid "text_preview.wrap"
+msgstr ""
+
 #. Any changes you made will be lost if you exit now.
 msgid "thread.any_changes_you_made_will_be_lost_if_you"
 msgstr ""
@@ -8889,6 +10378,11 @@ msgctxt "short date"
 msgid "{month}/{day}/{year}"
 msgstr ""
 
+msgid "{n} gift until you get the {tier} badge!"
+msgid_plural "{n} gifts until you get the {tier} badge!"
+msgstr[0] ""
+msgstr[1] ""
+
 #. {n} Result
 msgid "{n} Result"
 msgid_plural "{n} Results"
@@ -8900,9 +10394,21 @@ msgid_plural "Uploading {n} Files"
 msgstr[0] ""
 msgstr[1] ""
 
+#. {n} device
+msgid "{n} device"
+msgid_plural "{n} devices"
+msgstr[0] ""
+msgstr[1] ""
+
 #. {n} message
 msgid "{n} message"
 msgid_plural "{n} messages"
+msgstr[0] ""
+msgstr[1] ""
+
+#. {n} minute
+msgid "{n} minute"
+msgid_plural "{n} minutes"
 msgstr[0] ""
 msgstr[1] ""
 
@@ -9372,3 +10878,12 @@ msgstr ""
 msgid "Create Polls"
 msgstr ""
 
+msgid "{n} line"
+msgid_plural "{n} lines"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "({n} line left)"
+msgid_plural "({n} lines left)"
+msgstr[0] ""
+msgstr[1] ""

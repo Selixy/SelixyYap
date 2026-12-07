@@ -3,8 +3,8 @@ use selixyyap_core::i18n::tr;
 use selixyyap_gpui_kit::{Icon, metrics};
 
 use crate::common::{
-    Ui, link, note, open_account, open_support, page_section_about, related_heading, related_row,
-    setting_label, stack,
+    Ui, link, note, open_account, open_support, page_section_about, related_block, setting_label,
+    stack,
 };
 
 fn empty(ui: Ui<'_>) -> AnyElement {
@@ -37,8 +37,7 @@ fn empty(ui: Ui<'_>) -> AnyElement {
 pub(crate) fn games_section(ui: Ui<'_>) -> AnyElement {
     let rows = vec![
         empty(ui),
-        related_heading(ui, tr("settings.related_settings")),
-        related_row(
+        related_block(
             ui,
             "games-authorised-apps",
             (

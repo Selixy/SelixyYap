@@ -1,5 +1,5 @@
 use gpui::{Context, Entity, Window};
-use selixyyap_chat::ChatEvent;
+use selixyyap_chat::{ChatEvent, Surface};
 use selixyyap_core::{
     application::Action,
     chat::{ChatMessage, Fetch},
@@ -8,6 +8,7 @@ use selixyyap_gpui_session::Session;
 use selixyyap_side::gallery;
 
 use super::{Kind, Shown, Viewer};
+use crate::overlay::viewer::media::Zoom;
 
 fn kind(message: &ChatMessage, index: usize) -> Option<Kind> {
     let attachment = message.attachments.get(index)?;
@@ -30,12 +31,16 @@ impl Viewer {
         window: &mut Window,
         cx: &mut Context<'_, Self>,
     ) {
-        if let ChatEvent::Attachment { item, index } = event {
-            self.request(item.clone(), *index, window, cx);
+        match event {
+            ChatEvent::Attachment { item, index } => {
+                self.request(item.clone(), *index, window, cx);
+            }
+            ChatEvent::Save { item, index } => self.save_file(item.clone(), *index, cx),
+            _ => {}
         }
     }
 
-    fn request(
+    pub(in crate::overlay::viewer) fn request(
         &mut self,
         item: String,
         index: usize,
@@ -58,7 +63,13 @@ impl Viewer {
 
     fn show(&mut self, shown: Shown, window: &mut Window, cx: &mut Context<'_, Self>) {
         self.leave(Some(shown.kind), cx);
-        self.zoom = Default::default();
+        let still = Session::chat(&self.session, Surface::Timeline, cx).reduced_motion;
+        if self.shown.is_none() || self.zoom.closing {
+            self.zoom = Zoom::open(still);
+        } else {
+            self.zoom.set_zoomed(false);
+        }
+        self.menu = false;
         self.texture.clear(window);
         self.time = 0;
         self.hold.take(window, cx);

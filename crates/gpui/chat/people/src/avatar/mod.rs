@@ -2,5 +2,5 @@ mod draw;
 mod mark;
 mod model;
 
-pub use mark::{presence_glyph, set_logos};
+pub use mark::presence_glyph;
 pub use model::*;

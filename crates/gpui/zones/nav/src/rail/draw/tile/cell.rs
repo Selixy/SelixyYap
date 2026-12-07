@@ -9,21 +9,24 @@ use selixyyap_look::count_badge;
 
 const POINTED_PILL: f32 = 20.0;
 const BADGE_OVERHANG: f32 = -4.0;
-const TIP_LEFT: f32 = 68.0;
 
 pub(super) struct Cell {
     pub(super) id: SharedString,
     pub(super) tip: SharedString,
+    pub(super) rows: Vec<AnyElement>,
     pub(super) side: f32,
     pub(super) inset: f32,
     pub(super) marks: Marks,
     pub(super) face: AnyElement,
     pub(super) hovered: bool,
+    pub(super) points: bool,
 }
 
-fn pill(group: SharedString, marks: &Marks, (side, inset): (f32, f32), cx: &App) -> Div {
+fn pill(marks: &Marks, pointed: bool, (side, inset): (f32, f32), cx: &App) -> Div {
     let height = if marks.selected {
         metrics::RAIL_ICON
+    } else if pointed {
+        POINTED_PILL
     } else if marks.unread {
         metrics::UNREAD_PILL_HEIGHT
     } else {
@@ -37,13 +40,6 @@ fn pill(group: SharedString, marks: &Marks, (side, inset): (f32, f32), cx: &App)
         .h(px(height))
         .rounded_r(px(metrics::UNREAD_PILL_WIDTH))
         .bg(color(theme(cx).text))
-        .when(!marks.selected, |pill| {
-            pill.group_hover(group, move |style| {
-                style
-                    .h(px(POINTED_PILL))
-                    .top(px(inset + (side - POINTED_PILL) / 2.0))
-            })
-        })
 }
 
 pub(super) fn cell(cell: Cell, cx: &App) -> Stateful<Div> {
@@ -60,7 +56,6 @@ pub(super) fn cell(cell: Cell, cx: &App) -> Stateful<Div> {
         .child(Badge::new(count_badge(cell.marks.mentions)).ring(color(theme(cx).sidebar)));
     div()
         .id(ElementId::Name(cell.id.clone()))
-        .group(cell.id.clone())
         .relative()
         .flex()
         .justify_center()
@@ -69,8 +64,8 @@ pub(super) fn cell(cell: Cell, cx: &App) -> Stateful<Div> {
         .h(px(row))
         .cursor_pointer()
         .child(pill(
-            cell.id.clone(),
             &cell.marks,
+            cell.hovered && cell.points,
             (cell.side, cell.inset),
             cx,
         ))
@@ -78,7 +73,8 @@ pub(super) fn cell(cell: Cell, cx: &App) -> Stateful<Div> {
             row.child(side_tip(
                 SideTip {
                     label: cell.tip,
-                    left: TIP_LEFT,
+                    rows: cell.rows,
+                    left: (metrics::RAIL_WIDTH + cell.side) / 2.0 + metrics::SIDE_TOOLTIP_GAP,
                     middle: cell.inset + cell.side / 2.0,
                 },
                 cx,

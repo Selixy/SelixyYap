@@ -1059,6 +1059,7 @@ mod tests {
                     ids.iter()
                         .map(|id| chat::CardButton {
                             label: id.to_string(),
+                            emoji: None,
                             style: chat::ButtonStyle::Primary,
                             url: None,
                             custom_id: Some(id.to_string()),
@@ -1258,6 +1259,7 @@ mod tests {
             cards: vec![chat::Card {
                 rows: vec![chat::CardRow::Buttons(vec![chat::CardButton {
                     label: "Approve".into(),
+                    emoji: None,
                     style: chat::ButtonStyle::Success,
                     url: None,
                     custom_id: Some("approve".into()),

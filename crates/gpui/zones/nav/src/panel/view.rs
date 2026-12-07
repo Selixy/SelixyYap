@@ -5,11 +5,11 @@ use gpui::{
 };
 use selixyyap_chat::{
     ChatContext, Surface,
-    people::{Avatar, Name, PlateLook, plate, plate_color, rich},
+    people::{Avatar, Name, PlateLook, plate, plate_color},
 };
 use selixyyap_core::{application::Action, chat::NameStyle};
 use selixyyap_gpui_call::{PopupHost, Popups, VoiceDock, dock_height, observe_prefs, popup_layer};
-use selixyyap_gpui_kit::{Level, RichText, Separator, Theme, color, framed_ground, metrics, theme};
+use selixyyap_gpui_kit::{Level, Separator, Theme, color, framed_ground, metrics, theme};
 use selixyyap_gpui_session::Session;
 
 use super::account::{Account, account};
@@ -47,7 +47,7 @@ fn title(
         None => div()
             .truncate()
             .font_weight(FontWeight::MEDIUM)
-            .child(RichText::new(shown.name.clone()))
+            .child(shown.name.clone())
             .into_any_element(),
     }
 }
@@ -79,7 +79,7 @@ fn names(
                 .text_color(color(colors.muted))
                 .child(match shown.handle.filter(|_| hovered) {
                     Some(handle) => handle.into_any_element(),
-                    None => rich(chat, shown.words).into_any_element(),
+                    None => shown.words.into_any_element(),
                 }),
         )
 }
@@ -111,15 +111,7 @@ impl Render for AccountPanel {
         let calling = dock_height(state) > 0.0;
         let shown = account(state);
         let active = self.hovered || state.profile.as_ref().is_some_and(|view| view.account);
-        let style = state
-            .cosmetics
-            .style(
-                state
-                    .account_profile
-                    .as_ref()
-                    .and_then(|profile| profile.style.as_deref()),
-            )
-            .cloned();
+        let style = state.account_style().cloned();
         let behind = state
             .account_nameplate
             .as_ref()

@@ -11,18 +11,22 @@ use selixyyap_core::{
     clock,
     i18n::tr,
 };
-use selixyyap_gpui_kit::{ScrolledList, metrics};
+use selixyyap_gpui_kit::{HuggingList, border_subtle, color, metrics};
 use selixyyap_server_settings::{JOIN_COLUMN, MEMBER_COLUMNS};
 
 use super::{
     bars::{head, members_footer},
-    check::all_check,
+    check::{all_check, selection_bar},
     row::member_row,
 };
 use crate::{
     common::{Env, Ui, note, stack, title},
     pages::server::people::table::headings_with,
 };
+
+const HEAD_HEIGHT: f32 = 48.0;
+const FOOT_HEIGHT: f32 = 45.0;
+const HEAD_TITLE: f32 = 40.0;
 
 fn open(app: &Application) -> Option<(&ServerSettings, &MembersPage)> {
     let core = app.state.server_settings.as_ref()?;
@@ -57,8 +61,10 @@ fn list(ui: Ui<'_>, page: &MembersPage) -> AnyElement {
         "members-rows {} {} {} {}",
         page.page, page.page_size, page.sort, page.text
     ));
-    ScrolledList::new(id, page.on_page().len(), move |range, _, cx| {
-        rows(&env, range, cx)
+    HuggingList::new(id, page.on_page().len(), move |index, _, cx| {
+        rows(&env, index..index + 1, cx)
+            .pop()
+            .unwrap_or_else(|| div().into_any_element())
     })
     .into_any_element()
 }
@@ -76,13 +82,19 @@ pub(crate) fn members_page(ui: Ui<'_>, core: &ServerSettings, page: &MembersPage
         .map(|listed| listed.person.id.clone())
         .collect();
     let mut table = stack()
-        .flex_1()
         .min_h_0()
         .gap(px(0.0))
         .overflow_hidden()
         .rounded(px(metrics::TABLE_RADIUS))
-        .bg(ui.ink(|theme| theme.raised))
-        .child(div().px(px(metrics::SPACE_SM)).py(px(metrics::SPACE_XS)).child(head(ui, page)))
+        .bg(ui.ink(|theme| theme.chat))
+        .child(
+            div()
+                .h(px(HEAD_HEIGHT))
+                .px(px(metrics::SPACE_SM))
+                .flex()
+                .items_center()
+                .child(head(ui, page)),
+        )
         .child(headings_with(ui, Some(all_check(ui, users)), titles));
     if page.indexing {
         table = table.child(note(
@@ -92,11 +104,10 @@ pub(crate) fn members_page(ui: Ui<'_>, core: &ServerSettings, page: &MembersPage
     }
     let middle = if page.on_page().is_empty() && page.fetching() {
         let loading = (!page.indexing).then(|| note(ui, tr("common.loading")));
-        div().flex_1().children(loading).into_any_element()
+        div().children(loading).into_any_element()
     } else if page.on_page().is_empty() {
         div()
             .flex()
-            .flex_1()
             .items_center()
             .justify_center()
             .child(note(
@@ -108,15 +119,27 @@ pub(crate) fn members_page(ui: Ui<'_>, core: &ServerSettings, page: &MembersPage
         list(ui, page)
     };
     let footer = div()
-        .px(px(metrics::SPACE_SM))
-        .py(px(metrics::SPACE_XS))
+        .h(px(FOOT_HEIGHT))
+        .border_t_1()
+        .border_color(color(border_subtle(ui.cx)))
+        .px(px(metrics::SPACE_MD))
+        .flex()
+        .items_center()
         .child(members_footer(ui, page));
-    let head_line = title(ui, tr("server_settings.people.server_members"));
+    let head_line = div()
+        .h(px(HEAD_TITLE))
+        .flex()
+        .items_center()
+        .child(title(ui, tr("server_settings.people.server_members")));
     stack()
-        .flex_1()
+        .flex_none()
+        .w(px(metrics::LAYER_TABLE_PAGE))
+        .h_full()
         .min_h_0()
+        .pl(px(metrics::SPACE_XS))
         .gap(px(metrics::SPACE_SM))
         .child(head_line)
         .child(table.child(middle).child(footer))
+        .children(selection_bar(ui))
         .into_any_element()
 }

@@ -20,5 +20,7 @@ selixyyap-dialogs = { path = "../../../common/dialogs" }
 selixyyap-gpui-kit = { path = "../../kit" }
 selixyyap-gpui-nav = { path = "../../zones/nav" }
 selixyyap-gpui-session = { path = "../../zones/session" }
+selixyyap-gpui-words = { path = "../../zones/words" }
 selixyyap-look = { path = "../../../common/look" }
 selixyyap-nav = { path = "../../../common/nav" }
+selixyyap-theme = { path = "../../../common/theme" }

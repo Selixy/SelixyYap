@@ -5,9 +5,7 @@
 - `layout/` : la découpe de la mosaïque.
 - `size.rs` : la taille d'un média avant son chargement, tirée des dimensions de l'API.
 - `gallery.rs` : la galerie des images et vidéos d'un emplacement, et la vignette.
-- `cell.rs` : une case : aperçu, cache de spoiler, téléchargement, aperçu indisponible,
-  signe de lecture d'une vidéo. La case d'un message en cours d'envoi montre l'aperçu lu dans le
-  fichier local et ne réagit pas au clic.
+- `cell/` : une case : aperçu, caches et étoile de favori d'un GIF.
 
 ## Comment
 

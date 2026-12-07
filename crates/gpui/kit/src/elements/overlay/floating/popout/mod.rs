@@ -1,5 +1,5 @@
 mod builder;
-mod priority;
+mod options;
 mod view;
 
 pub use builder::*;

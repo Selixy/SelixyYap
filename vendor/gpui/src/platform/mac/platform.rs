@@ -1004,6 +1004,9 @@ impl Platform for MacPlatform {
                 CursorStyle::DragLink => msg_send![class!(NSCursor), dragLinkCursor],
                 CursorStyle::DragCopy => msg_send![class!(NSCursor), dragCopyCursor],
                 CursorStyle::ContextualMenu => msg_send![class!(NSCursor), contextualMenuCursor],
+                CursorStyle::ZoomIn | CursorStyle::ZoomOut => {
+                    msg_send![class!(NSCursor), pointingHandCursor]
+                }
                 CursorStyle::None => unreachable!(),
             };
 

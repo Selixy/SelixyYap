@@ -1,8 +1,9 @@
 use std::rc::Rc;
 
+use super::logout_entry;
 use crate::{
     common::{NavGroup, NavSection, NavSubSection},
-    pages::{GROUPS, Section, has_page},
+    pages::{GROUPS, Section},
     root::Settings,
 };
 use gpui::{Context, Window};
@@ -42,6 +43,7 @@ fn entry(screen: &Settings, section: Section, cx: &mut Context<'_, Settings>) ->
         label: section.title().into(),
         icon: section.icon(),
         selected,
+        danger: false,
         press: Rc::new(cx.listener(move |screen, _, _, cx| {
             screen.select(section, cx);
         })),
@@ -56,12 +58,13 @@ pub(crate) fn groups(
     cx: &mut Context<'_, Settings>,
 ) -> Vec<NavGroup> {
     let query = query.trim().to_lowercase();
-    GROUPS
+    let logout = logout_entry(&query, cx);
+    let mut groups: Vec<NavGroup> = GROUPS
         .iter()
         .filter_map(|&(title, sections)| {
             let sections: Vec<NavSection> = sections
                 .iter()
-                .filter(|&&section| has_page(section) && matches(section, &query))
+                .filter(|&&section| matches(section, &query))
                 .map(|&section| entry(screen, section, cx))
                 .collect();
             (!sections.is_empty()).then(|| NavGroup {
@@ -69,5 +72,15 @@ pub(crate) fn groups(
                 sections,
             })
         })
-        .collect()
+        .collect();
+    if let Some(logout) = logout {
+        match groups.last_mut() {
+            Some(last) => last.sections.push(logout),
+            None => groups.push(NavGroup {
+                title: None,
+                sections: vec![logout],
+            }),
+        }
+    }
+    groups
 }

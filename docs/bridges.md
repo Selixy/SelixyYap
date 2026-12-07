@@ -180,6 +180,24 @@ The `bridges` Cargo feature (on by default) builds the client side.
   their owners' and are used under their brand guidelines; each person runs the
   script themselves.
 
+## Discord's own pictures
+
+Discord's icons and illustrations follow the same rule as the logos: none is in
+the repository, `scripts/fetch-logos [FOLDER]` downloads them into
+`<data dir>/logos`, and the window reads them at run time. The addresses are
+those of one build of the web client, named in `scripts/discord_assets.py`
+(the file list is `scripts/discord-assets.tsv`). When Discord stops serving that
+build, both files are updated from a newer one.
+
+- `connections/<type>.png`: the platforms of a profile's Connections, `<type>`
+  being the account's `type`. A missing one shows a link glyph.
+- `icons/<name>.svg`: takes the place of the program's own icon of that name,
+  everywhere it is drawn. `trash-2` is Discord's trash can, `arrow-up-right` the
+  arrow of a connection's link and `volume-2-lock` the speaker of a private voice
+  channel; all are cut out of the web client's script.
+- `illustrations/`: the audit log's target icons (`audit-*`), the stickers
+  banner and the French flag of the language list. No screen draws them yet.
+
 ## Large groups as servers
 
 A group of a bridged messenger with more than `network::LARGE_GROUP` (50)

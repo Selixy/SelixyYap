@@ -1,3 +1,5 @@
+use std::collections::HashSet;
+
 use gpui::{
     AnyElement, Context, InteractiveElement, IntoElement, ParentElement,
     StatefulInteractiveElement, Styled, div, prelude::FluentBuilder, px,
@@ -5,14 +7,11 @@ use gpui::{
 use selixyyap_expressions::{EMOJI_GLYPH, EmojiBoard, EmojiItem, Face, Rect, Scroll};
 use selixyyap_gpui_kit::{Glyph, Icon, color, metrics, theme};
 
-use super::{
-    face::{emoji_mark, face},
-    heading::section_title,
-};
+use super::face::{emoji_mark, face, previewed};
 use crate::conversation::overlay::picker::{
     Picker,
     pictures::Draw,
-    tabs::grid::{MARGIN, placed},
+    tabs::grid::{MARGIN, heading, placed},
 };
 
 struct Cell<'a> {
@@ -20,6 +19,7 @@ struct Cell<'a> {
     at: Rect,
     face: &'a Face,
     usable: bool,
+    active: bool,
 }
 
 fn cell(shown: Cell<'_>, draw: &mut Draw<'_>, cx: &Context<'_, Picker>) -> AnyElement {
@@ -28,9 +28,10 @@ fn cell(shown: Cell<'_>, draw: &mut Draw<'_>, cx: &Context<'_, Picker>) -> AnyEl
         at,
         face: emoji,
         usable,
+        active,
     } = shown;
     let theme = theme(cx);
-    let hover = color(theme.hover);
+    let ground = color(theme.active);
     let lock = (!usable).then(|| {
         let glyph = Glyph::new(Icon::Lock).size(metrics::ICON_SMALL);
         div().absolute().bottom_0().right_0().child(glyph)
@@ -41,7 +42,7 @@ fn cell(shown: Cell<'_>, draw: &mut Draw<'_>, cx: &Context<'_, Picker>) -> AnyEl
         .items_center()
         .justify_center()
         .rounded(px(metrics::RADIUS_XS))
-        .hover(move |style| style.bg(hover))
+        .when(active, |cell| cell.bg(ground))
         .when(usable, |cell| cell.cursor_pointer())
         .child(
             div()
@@ -60,9 +61,10 @@ pub(in crate::conversation::overlay::picker) fn emoji_tiles(
     board: &EmojiBoard,
     draw: &mut Draw<'_>,
     scroll: Scroll,
+    folded: &HashSet<String>,
     cx: &Context<'_, Picker>,
 ) -> Vec<AnyElement> {
-    let ink = color(theme(cx).text);
+    let active = previewed(board, draw.hover);
     board
         .grid
         .in_sight(scroll, MARGIN)
@@ -72,7 +74,8 @@ pub(in crate::conversation::overlay::picker) fn emoji_tiles(
                 let section = section.and_then(|section| board.grid.sections.get(*section));
                 let mark =
                     section.map(|section| emoji_mark(&section.mark, draw, metrics::ICON_SMALL));
-                section_title(tile.at, mark, name.clone(), ink).into_any_element()
+                let folded = folded.contains(name);
+                heading(tile.at, mark, name.clone(), folded, cx)
             }
             EmojiItem::Cell { face, usable, .. } => {
                 let shown = Cell {
@@ -80,6 +83,7 @@ pub(in crate::conversation::overlay::picker) fn emoji_tiles(
                     at: tile.at,
                     face,
                     usable: *usable,
+                    active: Some(index) == active,
                 };
                 cell(shown, draw, cx)
             }

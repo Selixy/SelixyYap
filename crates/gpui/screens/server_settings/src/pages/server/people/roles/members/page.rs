@@ -4,7 +4,7 @@ use selixyyap_core::{
     application::{Application, RoleInput, RolesPage, SettingsPage},
     i18n::tr,
 };
-use selixyyap_gpui_kit::{ButtonKind, ScrolledList, color, metrics, theme};
+use selixyyap_gpui_kit::{ButtonKind, ScrolledList, color, metrics, plain_theme};
 
 use super::row::member_row;
 use crate::{
@@ -23,8 +23,9 @@ fn list(ui: Ui<'_>, count: usize, removable: bool) -> AnyElement {
     let session = ui.handle.session().clone();
     let chat: ChatContext = ui.chat.clone();
     ScrolledList::new("role-members", count, move |range, _, cx| {
-        let colours = theme(cx);
-        let inks = (color(colours.text), color(colours.muted));
+        let colours = plain_theme(cx);
+        let inks = (color(colours.text), color(colours.secondary));
+        let hover = color(colours.row_hover);
         let Some(page) = page_of(session.read(cx).app()) else {
             return Vec::new();
         };
@@ -36,7 +37,7 @@ fn list(ui: Ui<'_>, count: usize, removable: bool) -> AnyElement {
                     (&session, &chat),
                     (index, member),
                     removable,
-                    inks,
+                    (inks, hover),
                 ))
             })
             .collect()
@@ -83,8 +84,13 @@ pub(crate) fn role_members(ui: Ui<'_>, edit: &Edit<'_>) -> AnyElement {
         .flex_col()
         .flex_1()
         .min_h_0()
-        .gap(px(metrics::SPACE_SM))
-        .child(line().child(div().flex_1().children(search)).child(add))
+        .gap(px(metrics::SPACE_LG))
+        .child(
+            line()
+                .gap(px(metrics::SPACE_MD))
+                .child(div().flex_1().children(search))
+                .child(add),
+        )
         .children(notes(ui, edit, shown))
         .child(list(ui, shown, ready && may_add))
         .into_any_element()

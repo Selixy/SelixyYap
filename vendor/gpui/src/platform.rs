@@ -1501,6 +1501,12 @@ pub enum CursorStyle {
     /// corresponds to the CSS cursor value `context-menu`
     ContextualMenu,
 
+    /// corresponds to the CSS cursor value `zoom-in`
+    ZoomIn,
+
+    /// corresponds to the CSS cursor value `zoom-out`
+    ZoomOut,
+
     /// Hide the cursor
     None,
 }

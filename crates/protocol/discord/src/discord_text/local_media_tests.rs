@@ -8,6 +8,7 @@ use super::{
 
 fn attachment(url: &str) -> selixyyap_discord::message::Attachment {
     selixyyap_discord::message::Attachment {
+        id: None,
         name: "a.png".into(),
         size: Some(4),
         url: url.into(),

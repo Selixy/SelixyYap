@@ -12,7 +12,7 @@ use crate::common::Ui;
 pub(super) fn words(ui: Ui<'_>, words: &AuditWords, size: f32, ink: Hsla, now: u64) -> AnyElement {
     let twelve_hour = ui.handle.session().read(ui.cx).twelve_hour();
     let bold = HighlightStyle {
-        font_weight: Some(FontWeight::BOLD),
+        font_weight: Some(FontWeight::MEDIUM),
         color: Some(ui.ink(|theme| theme.text)),
         ..Default::default()
     };

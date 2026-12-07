@@ -24,6 +24,11 @@ Where the sign-in page's Register link goes.
 
 Discord's shop.
 
+## `PERMISSIONS_HELP`
+
+Discord's help article on roles and permissions, linked under the roles
+list of the server settings.
+
 ## `linkify`
 
 Turns bare web addresses in Markdown into links, leaving code, existing

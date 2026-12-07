@@ -1,14 +1,13 @@
 use std::{sync::Arc, time::Duration};
 
 use gpui::{
-    Animation, AnimationExt, Context, Entity, InteractiveElement, IntoElement, ParentElement,
-    Render, RenderImage, Styled, Task, Window, div, ease_out_quint, px,
+    Animation, AnimationExt, Context, Entity, InteractiveElement, IntoElement, MouseButton,
+    ParentElement, Render, RenderImage, Styled, Task, Window, div, ease_out_quint,
 };
 use selixyyap_gpui_kit::{Level, ground, theme};
 use selixyyap_gpui_session::Session;
 
 use super::{problems::problems, spinner, tip};
-use crate::window::frame::TITLE_BAR_HEIGHT;
 
 const FADE: Duration = Duration::from_millis(200);
 const PROBLEMS_AFTER: Duration = Duration::from_secs(10);
@@ -98,14 +97,19 @@ impl Render for Connecting {
             .id("connecting")
             .occlude()
             .absolute()
-            .left_0()
-            .right_0()
-            .bottom_0()
-            .top(px(TITLE_BAR_HEIGHT))
+            .inset_0()
             .flex()
             .items_center()
             .justify_center()
             .overflow_hidden()
+            .on_mouse_move(|event, window, _| {
+                if event.pressed_button == Some(MouseButton::Left) {
+                    window.start_window_move();
+                }
+            })
+            .on_mouse_down(MouseButton::Right, |event, window, _| {
+                window.show_window_menu(event.position);
+            })
             .child(content)
             .children(self.problems.then(|| problems(cx)));
         if self.turns == 1 {

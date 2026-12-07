@@ -2,10 +2,13 @@ use gpui::{
     Font, FontStyle, FontWeight, Hsla, SharedString, StrikethroughStyle, TextRun, px,
     transparent_black,
 };
-use selixyyap_gpui_kit::{Theme, color};
+use selixyyap_gpui_kit::{MentionColors, Theme, color};
 use selixyyap_markdown::{Class, Ink, Run};
 
-use crate::inline::{mention_weight, own_ink};
+use crate::{
+    Tone,
+    inline::{mention_weight, own_ink},
+};
 
 const STRIKE_THICKNESS: f32 = 1.0;
 
@@ -16,6 +19,7 @@ pub(crate) struct Pen {
     pub(crate) size: f32,
     pub(crate) ink: Hsla,
     pub(crate) theme: Theme,
+    pub(crate) mention: MentionColors,
 }
 
 impl Pen {
@@ -38,6 +42,7 @@ impl Pen {
         match Class::of(run).spec().ink {
             Ink::Text => self.ink,
             Ink::Link => color(self.theme.link),
+            Ink::Own if run.color == Some(Tone::Mention.rgb()) => self.mention.ink,
             Ink::Own => own_ink(run, self.ink, &self.theme),
             Ink::Cover => color(self.theme.sunken),
         }

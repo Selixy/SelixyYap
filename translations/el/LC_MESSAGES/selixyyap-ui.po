@@ -3,14 +3,467 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language: el\n"
 
+msgid "Add Reactions"
+msgstr "Προσθήκη Αντιδράσεων"
+
+msgid "Administrator"
+msgstr "Διαχειριστές"
+
+msgid "Advanced Permissions"
+msgstr "Προηγμένες άδειες"
+
+msgid "Allow members to change this server's name, switch regions, view all invites, add apps to this server and create and update AutoMod rules."
+msgstr "Να επιτρέπεται τα μέλη να αλλάζουν το όνομα αυτού του διακομιστή και την περιοχή, να βλέπουν όλες τις προσκλήσεις, να προσθέτουν εφαρμογές σε αυτόν τον διακομιστή, καθώς και να δημιουργούν και να ενημερώνουν κανόνες του AutoMod."
+
+msgid "Allow members to create invite-only threads in this channel."
+msgstr "Επιτρέπει στα μέλη να δημιουργούν νήματα μόνο με πρόσκληση σε αυτό το κανάλι."
+
+msgid "Allow members to create invite-only threads."
+msgstr "Επιτρέπει στα μέλη να δημιουργούν νήματα μόνο με πρόσκληση."
+
+msgid "Allow members to create threads that everyone in a channel can view."
+msgstr "Επιτρέπει στα μέλη να δημιουργούν νήματα που μπορούν να δουν όλα τα άτομα σε ένα κανάλι."
+
+msgid "Allow members to create threads that everyone in this channel can view."
+msgstr "Επιτρέπει στα μέλη να δημιουργούν νήματα που μπορούν να δουν όλα τα άτομα σε αυτό το κανάλι."
+
+msgid "Allow members to send messages in text channels and create posts in forum channels."
+msgstr "Να επιτρέπεται τα μέλη να στέλνουν μηνύματα σε κανάλια κειμένου και να δημιουργούν δημοσιεύσεις σε κανάλια φόρουμ."
+
+msgid "Allow members to send messages in threads and in posts on forum channels."
+msgstr "Να επιτρέπεται τα μέλη να στέλνουν μηνύματα σε νήματα και σε δημοσιεύσεις σε κανάλια φόρουμ."
+
+msgid "Allow members to send messages in threads under this channel."
+msgstr "Επιτρέπει στα μέλη να στέλνουν μηνύματα σε νήματα σε αυτό το κανάλι."
+
+msgid "Allows apps that members have added to their account to post messages in this channel. When disabled, the messages will be private."
+msgstr "Επιτρέπει στις εφαρμογές που έχουν προσθέσει τα μέλη στον λογαριασμό τους να δημοσιεύουν μηνύματα σε αυτό το κανάλι. Όταν είναι απενεργοποιημένο, τα μηνύματα θα είναι ιδιωτικά."
+
+msgid "Allows apps that members have added to their account to post messages. When disabled, the messages will be private."
+msgstr "Επιτρέπει στις εφαρμογές που έχουν προσθέσει τα μέλη στον λογαριασμό τους να δημοσιεύουν μηνύματα. Όταν είναι απενεργοποιημένο, τα μηνύματα θα είναι ιδιωτικά."
+
+msgid "Allows links that members share to show embedded content in text channels."
+msgstr "Επιτρέπει στους συνδέσμους που μοιράζονται τα μέλη να εμφανίζουν ενσωματωμένο περιεχόμενο σε κανάλια κειμένου."
+
+msgid "Allows links that members share to show embedded content in this channel."
+msgstr "Επιτρέπει στους συνδέσμους που μοιράζονται τα μέλη να εμφανίζουν ενσωματωμένο περιεχόμενο σε αυτό το κανάλι."
+
+msgid "Allows members to add custom emoji, stickers, and sounds in this server."
+msgstr "Επιτρέπει στα μέλη να προσθέτουν προσαρμοσμένα emoji, αυτοκόλλητα και ήχους σε αυτόν τον διακομιστή."
+
+msgid "Allows members to add new emoji reactions to a message in this channel. If this permission is disabled, members can still react using any existing reactions on a message."
+msgstr "Επιτρέπει στα μέλη να προσθέσουν νέες αντιδράσεις emoji σε ένα μήνυμα σε αυτό το κανάλι. Αν η άδεια αυτή απενεργοποιηθεί, τα μέλη θα συνεχίσουν να μπορούν να αντιδρούν χρησιμοποιώντας τις υπάρχουσες αντιδράσεις σε ένα μήνυμα."
+
+msgid "Allows members to add new emoji reactions to a message. If this permission is disabled, members can still react using any existing reactions on a message."
+msgstr "Επιτρέπει στα μέλη να προσθέσουν νέες αντιδράσεις emoji σε ένα μήνυμα. Αν η άδεια αυτή απενεργοποιηθεί, τα μέλη θα εξακολουθούν να μπορούν να αντιδρούν χρησιμοποιώντας τις υπάρχουσες αντιδράσεις σε ένα μήνυμα."
+
+msgid "Allows members to change the nicknames of other members."
+msgstr "Επιτρέπει στα μέλη να αλλάζουν το ψευδώνυμο άλλων μελών."
+
+msgid "Allows members to change their own nickname, a custom name for just this server."
+msgstr "Επιτρέπει στα μέλη να αλλάξουν το δικό τους ψευδώνυμο, ένα προσαρμοσμένο όνομα μόνο για αυτόν τον διακομιστή."
+
+msgid "Allows members to change this channel’s name, description, and text settings. They can also delete the channel."
+msgstr "Επιτρέπει στα μέλη να αλλάξουν το όνομα, την περιγραφή, και τις ρυθμίσεις κειμένου αυτού του καναλιού. Μπορούν, επίσης, να διαγράψουν το κανάλι."
+
+msgid "Allows members to change this channel’s permissions."
+msgstr "Επιτρέπει στα μέλη να αλλάξουν τις άδειες αυτού του καναλιού."
+
+msgid "Allows members to create and edit voice channel status."
+msgstr "Επιτρέπει στα μέλη να δημιουργούν και να επεξεργάζονται την κατάσταση των καναλιών ομιλίας."
+
+msgid "Allows members to create new roles and edit or delete roles lower than their highest role. Also allows members to change permissions of individual channels that they have access to."
+msgstr "Επιτρέπει στα μέλη να δημιουργούν νέους ρόλους και να επεξεργάζονται ή να σβήνουν ρόλους χαμηλότερους από τον υψηλότερο ρόλο τους. Επιτρέπει, επίσης, στα μέλη να αλλάζουν τις άδειες σε μεμονωμένα κανάλια, στα οποία έχουν πρόσβαση."
+
+msgid "Allows members to create polls in this channel."
+msgstr "Επιτρέπει στα μέλη να δημιουργούν δημοσκοπήσεις σε αυτό το κανάλι."
+
+msgid "Allows members to create, edit, or delete channels."
+msgstr "Επιτρέπει στα μέλη να δημιουργήσουν, να επεξεργαστούν ή να σβήσουν κανάλια."
+
+msgid "Allows members to create, edit, or delete webhooks in this channel, which can post messages from other apps or sites."
+msgstr "Επιτρέπει στα μέλη να δημιουργήσουν, να επεξεργαστούν ή να σβήσουν webhooks σε αυτό το κανάλι, τα οποία μπορούν να δημοσιεύσουν μηνύματα από άλλες εφαρμογές ή σελίδες."
+
+msgid "Allows members to create, edit, or delete webhooks, which can post messages from other apps or sites into this server."
+msgstr "Επιτρέπει στα μέλη να δημιουργήσουν, να επεξεργαστούν ή να σβήσουν webhooks, τα οποία μπορούν να δημοσιεύσουν μηνύματα από άλλες εφαρμογές ή σελίδες σε αυτόν τον διακομιστή."
+
+msgid "Allows members to deafen other members in voice channels, which means they won’t be able to speak or hear others."
+msgstr "Επιτρέπει στα μέλη να εφαρμόζουν σίγαση ακουστικών άλλων μελών σε κανάλια ομιλίας, που σημαίνει ότι δεν θα μπορούν να μιλήσουν ή να ακούσουν τους υπόλοιπους."
+
+msgid "Allows members to delete or remove embeds from messages by other members in this channel."
+msgstr "Επιτρέπει στα μέλη να διαγράφουν ή να αφαιρούν ενσωματώσεις από μηνύματα άλλων μελών σε αυτό το κανάλι."
+
+msgid "Allows members to delete or remove embeds from messages by other members."
+msgstr "Επιτρέπει στα μέλη να διαγράφουν ή να αφαιρούν ενσωματώσεις από μηνύματα άλλων μελών."
+
+msgid "Allows members to disconnect or move other members between voice channels that the member with this permission has access to."
+msgstr "Επιτρέπει στα μέλη να αποσυνδέουν ή να μετακινούν άλλα μέλη μεταξύ των καναλιών ομιλίας στα οποία έχει πρόσβαση το μέλος με αυτή την άδεια."
+
+msgid "Allows members to edit and cancel events."
+msgstr "Επιτρέπει στα μέλη να επεξεργάζονται και να ακυρώνουν εκδηλώσεις."
+
+msgid "Allows members to edit or remove custom emoji, stickers, and sounds in this server."
+msgstr "Επιτρέπει στα μέλη να επεξεργάζονται ή να αφαιρούν προσαρμοσμένα emoji, αυτοκόλλητα και ήχους σε αυτόν τον διακομιστή."
+
+msgid "Allows members to invite new people to this server via a direct invite link to this channel."
+msgstr "Επιτρέπει στα μέλη να προσκαλέσουν νέα άτομα στον διακομιστή, μέσω ενός συνδέσμου άμεσης πρόσκλησης σε αυτό το κανάλι."
+
+msgid "Allows members to invite new people to this server."
+msgstr "Επιτρέπει στα μέλη να προσκαλέσουν νέα άτομα σε αυτόν τον διακομιστή."
+
+msgid "Allows members to join voice channels and hear others."
+msgstr "Επιτρέπει στα μέλη να συμμετέχουν σε κανάλια ομιλίας και να ακούν τους άλλους."
+
+msgid "Allows members to mute other members in voice channels for everyone."
+msgstr "Επιτρέπει στα μέλη να εφαρμόζουν σίγαση σε άλλα μέλη σε κανάλια ομιλίας για όλους."
+
+msgid "Allows members to permanently ban and delete the message history of other members from this server."
+msgstr "Επιτρέπει στα μέλη να αποκλείουν μόνιμα και να διαγράφουν το ιστορικό μηνυμάτων άλλων μελών από αυτόν τον διακομιστή."
+
+msgid "Allows members to pin or unpin any message in this channel."
+msgstr "Επιτρέπει στα μέλη να καρφιτσώνουν ή να ξεκαρφιτσώνουν οποιοδήποτε μήνυμα σε αυτό το κανάλι."
+
+msgid "Allows members to pin or unpin any message."
+msgstr "Επιτρέπει στα μέλη να καρφιτσώνουν ή να ξεκαρφιτσώνουν οποιοδήποτε μήνυμα."
+
+msgid "Allows members to read previous messages sent in channels. If this permission is disabled, members only see messages sent when they are online. This does not fully apply to threads and forum posts."
+msgstr "Επιτρέπει στα μέλη να διαβάζουν προηγούμενα μηνύματα που έχουν σταλεί στα κανάλια. Αν αυτή η άδεια απενεργοποιηθεί, τα μέλη θα βλέπουν μόνο τα μηνύματα που στέλνονται όταν είναι σε σύνδεση. Αυτό δεν ισχύει πλήρως για τα νήματα και τις δημοσιεύσεις φόρουμ."
+
+msgid "Allows members to read previous messages sent in this channel. If this permission is disabled, members only see messages sent when they are online."
+msgstr "Επιτρέπει στα μέλη να διαβάζουν προηγούμενα μηνύματα που έχουν σταλεί σε αυτό το κανάλι. Αν αυτή η άδεια απενεργοποιηθεί, τα μέλη θα βλέπουν μόνο τα μηνύματα που στέλνονται όταν είναι σε σύνδεση."
+
+msgid "Allows members to rename, delete, close, and turn on slow mode for threads and posts. They can also view private threads."
+msgstr "Επιτρέπει στα μέλη να μετονομάζουν, να διαγράφουν, να κλείνουν και να ενεργοποιούν την αργή λειτουργία για τα νήματα και τις δημοσιεύσεις. Μπορούν επίσης να προβάλλουν ιδιωτικά νήματα."
+
+msgid "Allows members to rename, delete, close, and turn on slow mode for threads in this channel. They can also view private threads."
+msgstr "Επιτρέπει στα μέλη να μετονομάζουν, να διαγράφουν, να κλείνουν και να ενεργοποιούν την αργή λειτουργία για τα νήματα σε αυτό το κανάλι. Μπορούν επίσης να προβάλλουν ιδιωτικά νήματα."
+
+msgid "Allows members to send messages in this channel without being affected by slowmode."
+msgstr "Επιτρέπει στα μέλη να στέλνουν μηνύματα σε αυτό το κανάλι χωρίς να επηρεάζονται από την αργή λειτουργία."
+
+msgid "Allows members to send messages in this channel."
+msgstr "Επιτρέπει στα μέλη να στέλνουν μηνύματα σε αυτό το κανάλι."
+
+msgid "Allows members to send messages without being affected by slowmode."
+msgstr "Επιτρέπει στα μέλη να στέλνουν μηνύματα χωρίς να επηρεάζονται από την αργή λειτουργία."
+
+msgid "Allows members to send sounds from server soundboard."
+msgstr "Επιτρέπει στα μέλη να στέλνουν ήχους από το soundboard του διακομιστή."
+
+msgid "Allows members to send text-to-speech messages by starting a message with /tts. These messages can be heard by anyone focused on the channel."
+msgstr "Επιτρέπει στα μέλη να στέλνουν μηνύματα κειμένου σε ομιλία (Text-to-speech) ξεκινώντας ένα μήνυμα με /tts. Αυτά τα μηνύματα μπορούν να ακουστούν από όλους τους χρήστες που έχουν εστιάσει στο κανάλι."
+
+msgid "Allows members to send text-to-speech messages in this channel by starting a message with /tts. These messages can be heard by anyone focused on this channel."
+msgstr "Επιτρέπει στα μέλη να στέλνουν μηνύματα κειμένου σε ομιλία (Text-to-speech) σε αυτά τα κανάλια ξεκινώντας ένα μήνυμα με /tts. Αυτά τα μηνύματα μπορούν να ακουστούν από όλους τους χρήστες που έχουν εστιάσει στο κανάλι."
+
+msgid "Allows members to send voice messages in this channel. Requires the \"Attach Files\" permission as well."
+msgstr "Επιτρέπει στα μέλη να στέλνουν ηχητικά μηνύματα σε αυτό το κανάλι. Απαιτεί επίσης την άδεια \"Επισύναψη αρχείων\"."
+
+msgid "Allows members to send voice messages."
+msgstr "Επιτρέπει στα μέλη να στέλνουν ηχητικά μηνύματα."
+
+msgid "Allows members to share their video, screen share, or stream a game in this server."
+msgstr "Επιτρέπει στα μέλη να μοιράζονται βίντεο, να κάνουν κοινή χρήση οθόνης, ή να στριμάρουν ένα παιχνίδι σε αυτόν τον διακομιστή."
+
+msgid "Allows members to speak in voice channels by simply talking. If this permission is disabled, members are required to use Push-to-talk. Good for controlling background noise or noisy members."
+msgstr "Επιτρέπει στα μέλη να μιλούν σε κανάλια ομιλίας απλά μιλώντας. Αν η άδεια αυτή απενεργοποιηθεί, τα μέλη θα χρειάζεται να χρησιμοποιούν Push-to-talk. Αυτή η λειτουργία είναι αποτελεσματική για τη μείωση του θορύβου στο παρασκήνιο ή για θορυβώδη μέλη."
+
+msgid "Allows members to talk in voice channels. If this permission is disabled, members are default muted until somebody with the “Mute Members” permission un-mutes them."
+msgstr "Επιτρέπει στα μέλη να μιλάνε σε κανάλια ομιλίας. Αν η άδεια αυτή απενεργοποιηθεί, τα μέλη θα είναι σε σίγαση από προεπιλογή μέχρι να αφαιρεθεί η σίγαση από κάποιον με άδεια για «Σίγαση μελών»."
+
+msgid "Allows members to upload files or media in text channels."
+msgstr "Επιτρέπει στα μέλη να μεταφορτώνουν αρχεία ή πολυμέσα σε κανάλια κειμένου."
+
+msgid "Allows members to upload files or media in this channel."
+msgstr "Επιτρέπει στα μέλη να ανεβάζουν αρχεία ή πολυμέσα σε αυτό το κανάλι."
+
+msgid "Allows members to use @everyone (everyone in the server) or @here (only online members in that channel). They can also @mention all roles, even if the role’s “Allow anyone to mention this role” permission is disabled."
+msgstr "Επιτρέπει στα μέλη να χρησιμοποιούν το @everyone (όλοι στον διακομιστή) ή το @here (μόνο συνδεδεμένα μέλη σε αυτό το κανάλι). Μπορούν, επίσης, να κάνουν @mention όλους τους ρόλους, ακόμα κι αν η άδεια «Να επιτρέπεται σε όλους να κάνουν mention αυτόν τον ρόλο» του ρόλου έχει απενεργοποιηθεί."
+
+msgid "Allows members to use @everyone or @here (only online members) in this channel. They can also @mention all roles in this channel, even if the role’s “Allow anyone to mention this role” permission is disabled."
+msgstr "Επιτρέπει στα μέλη να χρησιμοποιούν το @everyone ή @here (μόνο συνδεδεμένα μέλη) σε αυτό το κανάλι. Μπορούν, επίσης, να κάνουν @mention όλους τους ρόλους σε αυτό το κανάλι, ακόμα κι αν η άδεια «Να επιτρέπεται σε όλους να κάνουν mention αυτόν τον ρόλο» του ρόλου έχει απενεργοποιηθεί."
+
+msgid "Allows members to use Activities in this channel."
+msgstr "Επιτρέπει στα μέλη να χρησιμοποιούν Δραστηριότητες σε αυτό το κανάλι."
+
+msgid "Allows members to use commands from applications in this channel, including slash commands and context menu commands."
+msgstr "Επιτρέπει στα μέλη να χρησιμοποιούν εντολές από εφαρμογές σε αυτό το κανάλι, όπως εντολές με κάθετο και εντολές σχετικού μενού."
+
+msgid "Allows members to use commands from applications, including slash commands and context menu commands."
+msgstr "Επιτρέπει στα μέλη να χρησιμοποιούν εντολές από εφαρμογές, όπως εντολές με κάθετο και εντολές σχετικού μενού."
+
+msgid "Allows members to use emoji from other servers in this channel, if they’re a Discord Nitro member."
+msgstr "Επιτρέπει στα μέλη να χρησιμοποιούν emoji από άλλους διακομιστές σε αυτό το κανάλι, αν έχουν συνδρομή Discord Nitro."
+
+msgid "Allows members to use emoji from other servers, if they’re a Discord Nitro member."
+msgstr "Επιτρέπει στα μέλη να χρησιμοποιούν emoji από άλλους διακομιστές, αν έχουν συνδρομή Discord Nitro."
+
+msgid "Allows members to use sounds from other servers, if they're a Discord Nitro member."
+msgstr "Επιτρέπει στα μέλη να χρησιμοποιούν ήχους από άλλους διακομιστές, εφόσον είναι μέλη του Discord Nitro."
+
+msgid "Allows members to use stickers from other servers in this channel, if they’re a Discord Nitro member."
+msgstr "Επιτρέπει στα μέλη να χρησιμοποιούν αυτοκόλλητα από άλλους διακομιστές σε αυτό το κανάλι, εφόσον έχουν συνδρομή Discord Nitro."
+
+msgid "Allows members to use stickers from other servers, if they’re a Discord Nitro member."
+msgstr "Επιτρέπει στα μέλη να χρησιμοποιούν αυτοκόλλητα από άλλους διακομιστές, εφόσον είναι μέλη του Discord Nitro."
+
+msgid "Allows members to view a record of who made which changes in this server."
+msgstr "Επιτρέπει στα μέλη να δουν το ιστορικό των αλλαγών σε αυτόν τον διακομιστή."
+
+msgid "Allows members to view channels by default (excluding private channels)."
+msgstr "Επιτρέπει στα μέλη να βλέπουν κανάλια από προεπιλογή (εκτός από ιδιωτικά κανάλια)."
+
+msgid "Allows members to view this channel by default."
+msgstr "Επιτρέπει στα μέλη να βλέπουν αυτό το κανάλι από προεπιλογή."
+
+msgid "Allows members to view this channel by default. Disabling this for @everyone will make this channel private."
+msgstr "Επιτρέπει στα μέλη να βλέπουν αυτό το κανάλι από προεπιλογή. Αν απενεργοποιήσεις αυτή τη λειτουργία για @everyone, το κανάλι θα γίνει ιδιωτικό."
+
+msgid "Apps Permissions"
+msgstr "Άδειες εφαρμογών"
+
+msgid "Ban Members"
+msgstr "Αποκλεισμός Μελών"
+
+msgid "Bypass Slowmode"
+msgstr "Παράκαμψη Αργής λειτουργίας"
+
+msgid "Change Nickname"
+msgstr "Αλλαγή Ψευδώνυμου"
+
+msgid "Connect"
+msgstr "Σύνδεση"
+
+msgid "Create Expressions"
+msgstr "Δημιουργία εκφράσεων"
+
+msgid "Create Polls"
+msgstr "Δημιουργία δημοσκοπήσεων"
+
+msgid "Create Private Threads"
+msgstr "Δημιουργία ιδιωτικών νημάτων"
+
+msgid "Create Public Threads"
+msgstr "Δημιουργία δημόσιων νημάτων"
+
+msgid "Deafen Members"
+msgstr "Κώφωση Μελών"
+
+msgid "Embed Links"
+msgstr "Ενσωμάτωση Συνδέσμων"
+
+msgid "Events Permissions"
+msgstr "Άδειες εκδηλώσεων"
+
+msgid "General Channel Permissions"
+msgstr "Άδειες γενικού καναλιού"
+
+msgid "General Server Permissions"
+msgstr "Άδειες γενικού διακομιστή"
+
+msgid "Joined Discord (Newest first)"
+msgstr "Έγινε μέλος στο Discord (τα νεότερα πρώτα)"
+
+msgid "Joined Discord (Oldest first)"
+msgstr "Έγινε μέλος στο Discord (τα παλαιότερα πρώτα)"
+
+msgid "Kick will remove other members from this server. Kicked members will be able to rejoin if they have another invite. If the server enables Member Requirements, this permission enables the ability to approve or reject members who request to join."
+msgstr "Η εκδίωξη θα αφαιρέσει άλλα μέλη από αυτόν τον διακομιστή. Τα μέλη που εκδιώκονται θα μπορούν να συνδεθούν ξανά αν λάβουν άλλη πρόσκληση. Εάν ο διακομιστής έχει ενεργοποιημένες απαιτήσεις μελών, αυτή η άδεια επιτρέπει την ικανότητα έγκρισης ή απόρριψης μελών που κάνουν αίτηση μέλους."
+
+msgid "Kick, Approve, and Reject Members"
+msgstr "Εκδίωξε, έγκρινε και απόρριψε μέλη"
+
+msgid "Manage Channel"
+msgstr "Διαχείριση καναλιού"
+
+msgid "Manage Channels"
+msgstr "Διαχείριση Καναλιών"
+
+msgid "Manage Events"
+msgstr "Διαχείριση εκδηλώσεων"
+
+msgid "Manage Expressions"
+msgstr "Διαχείριση εκφράσεων"
+
+msgid "Manage Nicknames"
+msgstr "Διαχείριση Ψευδωνύμων"
+
+msgid "Manage Permissions"
+msgstr "Διαχείριση αδειών"
+
+msgid "Manage Server"
+msgstr "Διαχείριση Διακομιστή"
+
+msgid "Manage Threads"
+msgstr "Διαχείριση νημάτων"
+
+msgid "Manage Threads and Posts"
+msgstr "Διαχείριση νημάτων και δημοσιεύσεων"
+
+msgid "Manage Webhooks"
+msgstr "Διαχείριση Webhooks"
+
+msgid "Member Since (Newest first)"
+msgstr "Μέλος από (τα νεότερα πρώτα)"
+
+msgid "Member Since (Oldest first)"
+msgstr "Μέλος από (τα παλαιότερα πρώτα)"
+
+msgid "Membership Permissions"
+msgstr "Άδειες μελών"
+
+msgid "Move Members"
+msgstr "Μετακίνηση μελών"
+
+msgid "Mute Members"
+msgstr "Σίγαση Μελών"
+
+msgid "Pin Messages"
+msgstr "Καρφίτσωμα μηνυμάτων"
+
+msgid "Read Message History"
+msgstr "Ανάγνωση Ιστορικού Μηνυμάτων"
+
+msgid "Send Messages"
+msgstr "Αποστολή Μηνυμάτων"
+
+msgid "Send Messages and Create Posts"
+msgstr "Αποστολή μηνυμάτων και δημιουργία δημοσιεύσεων"
+
+msgid "Send Messages in Threads"
+msgstr "Αποστολή Μηνυμάτων σε νήματα"
+
+msgid "Send Messages in Threads and Posts"
+msgstr "Αποστολή μηνυμάτων σε νήματα και δημοσιεύσεις"
+
+msgid "Send Text-to-Speech Messages"
+msgstr "Αποστολή μηνυμάτων Κειμένου σε ομιλία (Text-to-Speech)"
+
+msgid "Send Voice Messages"
+msgstr "Αποστολή ηχητικών μηνυμάτων"
+
+msgid "Set Voice Channel Status"
+msgstr "Ορισμός κατάστασης καναλιού ομιλίας"
+
+msgid "Speak"
+msgstr "Ομιλία"
+
+msgid "Text Channel Permissions"
+msgstr "Άδειες καναλιού κειμένου"
+
+msgid "Timeout Members"
+msgstr "Διάλειμμα για τα μέλη"
+
+msgid "Use Activities"
+msgstr "Χρήση δραστηριοτήτων"
+
+msgid "Use External Apps"
+msgstr "Χρήση εξωτερικών εφαρμογών"
+
+msgid "Use External Emoji"
+msgstr "Χρήση εξωτερικών emoji"
+
+msgid "Use External Sounds"
+msgstr "Χρήση εξωτερικών ήχων"
+
+msgid "Use Soundboard"
+msgstr "Χρήση Soundboard"
+
+msgid "Use Voice Activity"
+msgstr "Χρήση Ανίχνευσης Ομιλίας"
+
+msgid "View Audit Log"
+msgstr "Προβολή Ημερολογίων Ελέγχου"
+
+msgid "View Channel"
+msgstr "Προβολή καναλιού"
+
+msgid "View Channels"
+msgstr "Παρακολούθηση Καναλιών"
+
+msgid "Voice Channel Permissions"
+msgstr "Άδειες καναλιού ομιλίας"
+
+msgid "When you put a user in timeout they will not be able to send messages in chat, reply within threads, react to messages, or speak in voice or Stage channels."
+msgstr "Όταν βάζεις έναν χρήστη σε διάλειμμα δεν θα μπορεί να στέλνει μηνύματα στη συνομιλία, να απαντά εντός των νημάτων, να αντιδρά στα μηνύματα ή να μιλά σε κανάλια ομιλίας ή Σκηνής."
+
+msgid "account.active_account"
+msgstr "Ενεργός λογαριασμός"
+
+msgid "account.add_an_account"
+msgstr "Προσθήκη λογαριασμού"
+
+msgid "account.log_out"
+msgstr "Αποσύνδεση"
+
+msgid "account.manage_accounts"
+msgstr "Διαχείριση λογαριασμών"
+
 msgid "account.settings"
 msgstr "Ρυθμίσεις"
+
+msgid "account.switch_accounts"
+msgstr "Αλλαγή λογαριασμών"
+
+msgid "active_now.in_a_voice_channel"
+msgstr "Σε κανάλι ομιλίας"
+
+msgid "active_now.it_s_quiet_for_now"
+msgstr "Έχει ησυχία προς το παρόν..."
+
+msgid "app.screens.manage_privacy"
+msgstr "Διαχείριση απορρήτου"
+
+msgid "app.screens.view_all_activity"
+msgstr "Προβολή όλης της δραστηριότητας"
 
 msgid "bot_modal.choose_files"
 msgstr "Επιλογή αρχείων"
 
+msgid "bot_modal.make_a_selection"
+msgstr "Κάνε μια επιλογή"
+
 msgid "bot_modal.submit"
 msgstr "Υποβολή"
+
+msgid "browse_channels.search_channels"
+msgstr "Αναζήτηση καναλιών"
+
+msgid "browse_channels.you_must_unfollow_this_category_to_add_o"
+msgstr "Πρέπει να σταματήσεις να ακολουθείς αυτή την κατηγορία για να προσθέσεις ή να αφαιρέσεις συγκεκριμένα κανάλια."
+
+msgid "call.details.end_to_end_encrypted"
+msgstr "Κρυπτογραφημένο από άκρο σε άκρο"
+
+msgid "call.details.voice_privacy_code"
+msgstr "Κωδικός απορρήτου ομιλίας"
+
+msgid "call.device.input"
+msgstr "Συσκευή εισόδου"
+
+msgid "call.device.output"
+msgstr "Συσκευή εξόδου"
+
+msgid "call.device.voice_settings"
+msgstr "Ρυθμίσεις φωνής"
+
+msgid "call.dm.join_the_call"
+msgstr "Συμμετοχή στην κλήση"
+
+msgid "call.dock.joining_voice"
+msgstr "Γίνεται σύνδεση RTC"
+
+msgid "call.dock.reconnecting_voice"
+msgstr "Γίνεται σύνδεση RTC"
+
+msgid "call.dock.voice_connected"
+msgstr "Η φωνή συνδέθηκε"
+
+msgid "call.dock.voice_disconnected"
+msgstr "Έγινε αποσύνδεση ομιλίας"
+
+msgid "call.layout.listening"
+msgstr "Ακούει"
 
 msgid "call.layout.live"
 msgstr "ΖΩΝΤΑΝΑ"
@@ -18,23 +471,152 @@ msgstr "ΖΩΝΤΑΝΑ"
 msgid "call.layout.muted"
 msgstr "Σε σίγαση"
 
+msgid "call.person.user_volume"
+msgstr "Ένταση ήχου χρήστη"
+
+msgid "call.share.source"
+msgstr "Πηγή"
+
 msgid "call.share.switch"
 msgstr "εναλλαγή"
+
+msgid "call.soundboard.soundboard_disabled_when_deafened"
+msgstr "Το Soundboard απενεργοποιείται σε σίγαση ακουστικών"
+
+msgid "call.soundboard.soundboard_disabled_when_server_muted"
+msgstr "Το Soundboard απενεργοποιείται όταν ο διακομιστής είναι σε σίγαση"
+
+msgid "channel_settings.add"
+msgstr "Προσθήκη:"
+
+msgid "channel_settings.age_restricted_channel"
+msgstr "Κανάλι με ηλικιακό περιορισμό"
+
+msgid "channel_settings.by_making_a_category_private_only_select"
+msgstr "Κάνοντας μια κατηγορία ιδιωτική, μόνο επιλεγμένα μέλη και ρόλοι θα μπορούν να δουν αυτή την κατηγορία. Τα συνδεδεμένα κανάλια σε αυτή την κατηγορία θα προσαρμοστούν αυτόματα σε αυτή τη ρύθμιση."
+
+msgid "channel_settings.by_making_a_channel_private_only_select"
+msgstr "Κάνοντας ένα κανάλι ιδιωτικό, μόνο επιλεγμένα μέλη και ρόλοι θα μπορούν να δουν αυτό το κανάλι."
+
+msgid "channel_settings.by_making_a_channel_private_only_select_2"
+msgstr "Κάνοντας ένα κανάλι ιδιωτικό, μόνο επιλεγμένα μέλη και ρόλοι θα έχουν πρόσβαση για προβολή ή σύνδεση σε αυτό το κανάλι."
+
+msgid "channel_settings.category_settings"
+msgstr "Ρυθμίσεις κατηγορίας"
+
+msgid "channel_settings.channel_permissions"
+msgstr "Άδειες καναλιού"
+
+msgid "channel_settings.delete_category"
+msgstr "Διαγραφή κατηγορίας"
+
+msgid "channel_settings.delete_permission_settings"
+msgstr "Διαγραφή ρυθμίσεων αδειών"
+
+msgid "channel_settings.let_everyone_know_how_to_use_this_channe"
+msgstr "Δείξε σε όλους πώς να χρησιμοποιούν αυτό το κανάλι!"
+
+msgid "channel_settings.okay"
+msgstr "Εντάξει"
+
+msgid "channel_settings.pretty_sure_you_don_t_want_to_do_this"
+msgstr "Πίστεψέ με, δεν θες να το κάνεις αυτό"
+
+msgid "channel_settings.private_category"
+msgstr "Ιδιωτική κατηγορία"
+
+msgid "channel_settings.private_channel"
+msgstr "Ιδιωτικό κανάλι"
+
+msgid "channel_settings.role_member"
+msgstr "Ρόλος/Μέλος"
+
+msgid "channel_settings.slowmode_1h"
+msgstr "1 ώρα"
+
+msgid "channel_settings.slowmode_2h"
+msgstr "2 ώρες"
+
+msgid "channel_settings.slowmode_6h"
+msgstr "6 ώρες"
+
+msgid "channel_settings.sync_now"
+msgstr "Συγχρονισμός τώρα"
+
+msgid "channel_settings.use_permissions_to_customize_who_can_do"
+msgstr "Χρησιμοποίησε άδειες για να προσαρμόσεις ποιος μπορεί να κάνει συγκεκριμένες ενέργειες σε αυτήν την κατηγορία."
+
+msgid "channel_settings.use_permissions_to_customize_who_can_do_2"
+msgstr "Χρησιμοποίησε άδειες για να προσαρμόσεις ποιος μπορεί να κάνει συγκεκριμένες ενέργειες σε αυτό το κανάλι."
+
+msgid "common.1_hour"
+msgstr "1 ώρα"
+
+msgid "common.4_hours"
+msgstr "4 ώρες"
+
+msgid "common.add_reaction"
+msgstr "Προσθήκη αντίδρασης"
 
 msgid "common.advanced"
 msgstr "Σύνθετες"
 
+msgid "common.appearance"
+msgstr "Εμφάνιση"
+
 msgid "common.block"
 msgstr "Αποκλεισμός"
+
+msgid "common.boost_perks"
+msgstr "Προνόμια Ενίσχυσης"
 
 msgid "common.cancel"
 msgstr "Ακύρωση"
 
+msgid "common.category_name"
+msgstr "Όνομα κατηγορίας"
+
+msgid "common.change_banner"
+msgstr "Αλλαγή banner"
+
+msgid "common.change_custom_status"
+msgstr "Αλλαγή προσαρμοσμένης κατάστασης"
+
+msgid "common.change_server_icon"
+msgstr "Αλλαγή εικονιδίου διακομιστή"
+
+msgid "common.channel"
+msgstr "Κανάλι"
+
+msgid "common.channel_name"
+msgstr "Όνομα καναλιού"
+
+msgid "common.click_to_add_a_note"
+msgstr "Κάνε κλικ για να προσθέσεις μια σημείωση"
+
 msgid "common.close"
 msgstr "Κλείσιμο"
 
+msgid "common.connecting"
+msgstr "Γίνεται σύνδεση..."
+
+msgid "common.copied"
+msgstr "Αντιγράφηκε"
+
 msgid "common.copy"
 msgstr "Αντιγραφή"
+
+msgid "common.copy_link"
+msgstr "Αντιγραφή συνδέσμου"
+
+msgid "common.copy_user_id"
+msgstr "Αντιγραφή αναγνωριστικού χρήστη"
+
+msgid "common.create_thread"
+msgstr "Δημιουργία νήματος"
+
+msgid "common.custom_theme"
+msgstr "Προσαρμοσμένο θέμα"
 
 msgid "common.dark"
 msgstr "Σκοτεινή"
@@ -42,8 +624,17 @@ msgstr "Σκοτεινή"
 msgid "common.default"
 msgstr "Προεπιλογή"
 
+msgid "common.default_permissions"
+msgstr "Προεπιλεγμένες άδειες"
+
 msgid "common.delete"
 msgstr "Διαγραφή"
+
+msgid "common.delete_message"
+msgstr "Διαγραφή μηνύματος"
+
+msgid "common.delete_server"
+msgstr "Διαγραφή διακομιστή"
 
 msgid "common.edit"
 msgstr "Επεξεργασία"
@@ -51,17 +642,41 @@ msgstr "Επεξεργασία"
 msgid "common.emoji"
 msgstr "Emoji"
 
+msgid "common.end_poll_now"
+msgstr "Λήξη ψηφοφορίας τώρα"
+
+msgid "common.engagement"
+msgstr "Συμμετοχή"
+
 msgid "common.exit_full_screen"
 msgstr "έξοδος από πλήρη οθόνη"
 
+msgid "common.forward"
+msgstr "Προώθηση"
+
+msgid "common.full_screen"
+msgstr "Πλήρης οθόνη"
+
+msgid "common.keep_current_permissions"
+msgstr "Διατηρήστε τις τρέχουσες άδειες"
+
+msgid "common.leave_voice"
+msgstr "Αποχώρηση από την ομιλία"
+
 msgid "common.light"
-msgstr "Ανοιχτόχρωμο"
+msgstr "Φωτεινό"
 
 msgid "common.link"
 msgstr "σύνδεσμος"
 
+msgid "common.mark_unread"
+msgstr "Επισήμανση ως μη αναγνωσμένο"
+
 msgid "common.medium"
 msgstr "Μέτριο"
+
+msgid "common.member_since"
+msgstr "Μέλος από"
 
 msgid "common.mute"
 msgstr "σίγαση"
@@ -84,23 +699,80 @@ msgstr "Επόμενο"
 msgid "common.none"
 msgstr "Καμία"
 
+msgid "common.note_only_visible_to_you"
+msgstr "Σημείωση (ορατή μόνο σε εσένα)"
+
 msgid "common.off"
 msgstr "Απενεργοποιημένο"
+
+msgid "common.only_mentions"
+msgstr "Μόνο @mentions"
 
 msgid "common.open"
 msgstr "ανοίγω"
 
+msgid "common.password"
+msgstr "Κωδικός πρόσβασης"
+
 msgid "common.preview"
 msgstr "ΠΡΟΕΠΙΣΚΟΠΗΣΗ"
+
+msgid "common.reconnect"
+msgstr "Επανασύνδεση"
+
+msgid "common.reply"
+msgstr "Απάντηση"
+
+msgid "common.roles_2"
+msgstr "Ρόλοι"
+
+msgid "common.safety_setup"
+msgstr "Ρυθμίσεις ασφαλείας"
 
 msgid "common.search"
 msgstr "search"
 
+msgid "common.searching"
+msgstr "Αναζήτηση…"
+
 msgid "common.send"
 msgstr "Αποστολή"
 
+msgid "common.sending"
+msgstr "Αποστολή..."
+
+msgid "common.server_profile"
+msgstr "Προφίλ διακομιστή"
+
+msgid "common.server_settings"
+msgstr "Ρυθμίσεις διακομιστή"
+
+msgid "common.set_a_custom_status"
+msgstr "Ορισμός προσαρμοσμένης κατάστασης"
+
 msgid "common.show_more"
 msgstr "Εμφάνιση περισσότερων"
+
+msgid "common.soundboard"
+msgstr "Soundboard"
+
+msgid "common.sounds"
+msgstr "Ήχοι"
+
+msgid "common.stop_watching"
+msgstr "Διακοπή παρακολούθησης"
+
+msgid "common.sync_permissions"
+msgstr "Συγχρονισμός αδειών"
+
+msgid "common.sync_permissions_2"
+msgstr "Συγχρονισμός αδειών;"
+
+msgid "common.threads"
+msgstr "Νήματα"
+
+msgid "common.transfer_ownership"
+msgstr "Μεταφορά ιδιοκτησίας"
 
 msgid "common.turn_off_camera"
 msgstr "Απενεργοποίηση κάμερας"
@@ -114,20 +786,230 @@ msgstr "Άγνωστο"
 msgid "common.unmute"
 msgstr "κατάργηση σίγασης"
 
+msgid "common.upload_emoji"
+msgstr "Ανεβάστε Emoji"
+
+msgid "common.upload_sticker"
+msgstr "Μεταφόρτωση αυτοκόλλητου"
+
+msgid "common.watch_stream"
+msgstr "Παρακολούθηση ζωντανής μετάδοσης"
+
+msgid "common.wishlist"
+msgstr "Λίστα επιθυμιών"
+
+msgid "common.you_cannot_modify_this_permission_becaus"
+msgstr "Δεν μπορείς να τροποποιήσεις αυτήν την άδεια, επειδή κανένας από τους ρόλους σου δεν την έχει."
+
+msgid "composer.cancel_reply"
+msgstr "Ακύρωση απάντησης"
+
+msgid "composer.create_poll"
+msgstr "Δημιουργία ψηφοφορίας"
+
 msgid "composer.cut"
 msgstr "Αποκοπή"
 
+msgid "composer.more_message_options"
+msgstr "Περισσότερες επιλογές μηνυμάτων"
+
 msgid "composer.more_options"
-msgstr "περισσότερες επιλογές"
+msgstr "Περισσότερες επιλογές"
+
+msgid "composer.open_gif_picker"
+msgstr "Άνοιγμα επιλογέα GIF"
+
+msgid "composer.open_sticker_picker"
+msgstr "Άνοιγμα επιλογέα αυτοκόλλητων"
 
 msgid "composer.paste"
 msgstr "Επικόλληση"
 
+msgid "composer.paste_plain"
+msgstr "Επικόλληση ως απλό κείμενο"
+
 msgid "composer.select_all"
 msgstr "Επιλογή όλων"
 
+msgid "composer.send_message_button"
+msgstr "Κουμπί αποστολής μηνύματος"
+
+msgid "composer.slash_commands"
+msgstr "Εντολές με κάθετο"
+
+msgid "composer.spell_languages"
+msgstr "Γλώσσες"
+
+msgid "composer.spellcheck"
+msgstr "Ορθογραφικός έλεγχος"
+
+msgid "composer.upload_a_file"
+msgstr "Μεταφόρτωση αρχείου"
+
+msgid "composer.use_apps"
+msgstr "Χρήση εφαρμογών"
+
+msgid "composer.you_do_not_have_permission_to_send_messa"
+msgstr "Δεν έχεις άδεια αποστολής μηνυμάτων σε αυτό το κανάλι."
+
+msgid "connecting.connection_problems_let_us_know"
+msgstr "Προβλήματα σύνδεσης; Ενημέρωσέ μας!"
+
+msgid "connecting.did_you_know"
+msgstr "Ήξερες ότι"
+
+msgid "connecting.tip.a_red_mic_icon_means_that"
+msgstr "Το εικονίδιο του κόκκινου μικροφώνου σημαίνει ότι ο διαχειριστής διακομιστή έχει βάλει σε σίγαση αυτό το άτομο."
+
+msgid "connecting.tip.adjust_color_saturation_in_accessibility_settings"
+msgstr "Ρύθμισε τον κορεσμό χρώματος στις Ρυθμίσεις προσβασιμότητας."
+
+msgid "connecting.tip.change_each_participants_volume_by_right"
+msgstr "Άλλαξε την ένταση κάθε συμμετέχοντα κάνοντας δεξί κλικ επάνω του ενώ βρίσκεσαι σε κλήση."
+
+msgid "connecting.tip.change_text_to_speech_speed_in"
+msgstr "Άλλαξε την ταχύτητα του κειμένου σε ομιλία στις Ρυθμίσεις προσβασιμότητας."
+
+msgid "connecting.tip.characters_like_and_will_narrow_quick"
+msgstr "Χαρακτήρες όπως @, #, !, και * θα περιορίσουν τα αποτελέσματα Quick Switcher."
+
+msgid "connecting.tip.click_a_server_name_in_the"
+msgstr "Κάνε κλικ σε ένα όνομα διακομιστή στον επιλογέα emoji για να αποκρύψεις το emoji αυτού του διακομιστή."
+
+msgid "connecting.tip.click_the_compass_in_your_server"
+msgstr "Κάνε κλικ στην πυξίδα στη λίστα διακομιστών σου για να βρεις νέους διακομιστές."
+
+msgid "connecting.tip.click_your_avatar_in_the_lower"
+msgstr "Κάνε κλικ στο άβατάρ σου στην κάτω αριστερή γωνία για να ορίσεις μια προσαρμοσμένη κατάσταση."
+
+msgid "connecting.tip.customize_discords_appearance_in_the_user"
+msgstr "Προσάρμοσε την εμφάνιση της Discord στο μενού με τις ρυθμίσεις χρήστη."
+
+msgid "connecting.tip.discord_started_as_a_game_company"
+msgstr "Το Discord ξεκίνησε ως εταιρεία δημιουργίας παιχνιδιών και έφτιαξε ένα mobile game που λέγεται Fates Forever."
+
+msgid "connecting.tip.discord_was_almost_called_bonfire_before"
+msgstr "Πριν καταλήξουμε στο όνομά μας, παραλίγο ονομάσαμε τη Discord ως Bonfire. Σκοπός μας ήταν να είναι ωραίο κι άνετο."
+
+msgid "connecting.tip.discord_was_almost_called_wyvern_before"
+msgstr "Πριν καταλήξουμε στο όνομά μας, παραλίγο ονομάσαμε τη Discord ως Wyvern. Δεν είμαστε πολύ περήφανοι για αυτό."
+
+msgid "connecting.tip.discords_official_birthday_is_may_13"
+msgstr "Τα επίσημα γενέθλια της Discord είναι στις 13 Μαΐου 2015."
+
+msgid "connecting.tip.drag_and_drop_servers_on_top"
+msgstr "Σύρε τους διακομιστές τον έναν πάνω στον άλλον για να δημιουργήσεις φακέλους διακομιστών."
+
+msgid "connecting.tip.group_dms_can_have_up_to"
+msgstr "Τα ομαδικά Άμεσα Μηνύματα μπορούν να περιλαμβάνουν έως δέκα μέλη."
+
+msgid "connecting.tip.hide_muted_channels_in_a_server"
+msgstr "Απόκρυψε κανάλια διακομιστή σε σίγαση, κάνοντας δεξί κλικ στο όνομα του διακομιστή."
+
+msgid "connecting.tip.highlight_text_in_your_chat_bar"
+msgstr "Επίλεξε κείμενο στη μπάρα της συνομιλίας σου για να χρησιμοποιήσεις έντονη ή πλάγια γραφή, και άλλα."
+
+msgid "connecting.tip.hover_a_gif_and_click_the"
+msgstr "Τοποθέτησε το ποντίκι σου πάνω από ένα GIF και κλίκαρε το αστέρι για να το αποθηκεύσεις στα αγαπημένα σου."
+
+msgid "connecting.tip.in_discords_early_days_light_theme"
+msgstr "Στο ξεκίνημα του Discord το φωτεινό θέμα ήταν το μόνο που υπήρχε. Το σκούρο θέμα έκανε την εμφάνισή του τον Αύγουστο του 2015."
+
+msgid "connecting.tip.in_the_ancient_days_discord_started"
+msgstr "Τα παλιά χρόνια, η Discord ξεκίνησε μόνο ως εφαρμογή περιηγητή."
+
+msgid "connecting.tip.link_your_favorite_social_media_accounts"
+msgstr "Σύνδεσε τους λογαριασμούς σου στα αγαπημένα σου μέσα κοινωνικής δικτύωσης στις ρυθμίσεις συνδέσεων."
+
+msgid "connecting.tip.make_images_accessible_to_everyone_add"
+msgstr "Κάνε τις εικόνες προσβάσιμες σε όλους. Πρόσθεσε περιγραφή κατά τη μεταφόρτωση."
+
+msgid "connecting.tip.make_roles_with_unique_colors_easier"
+msgstr "Κάνε τους ρόλους με μοναδικά χρώματα πιο ευανάγνωστους στις Ρυθμίσεις προσβασιμότητας."
+
+msgid "connecting.tip.no_keyboard_enable_the_send_message"
+msgstr "Δεν έχεις πληκτρολόγιο; Ενεργοποίησε το κουμπί Αποστολή μηνύματος στις ρυθμίσεις Εμφάνισης για γραπτή συνομιλία."
+
+msgid "connecting.tip.our_mascot_wumpus_was_originally_created"
+msgstr "Η μασκότ μας, ο Wumpus, δημιουργήθηκε αρχικά ως χαρακτήρας χωρίς φίλους :("
+
+msgid "connecting.tip.our_old_partner_mascot_was_an"
+msgstr "Η παλιά μας μασκότ ήταν ο Springle, το ξωτικό. Πρόσφατα πήρε σύνταξη."
+
+msgid "connecting.tip.pick_light_or_dark_theme_in"
+msgstr "Επίλεξε φωτεινό ή σκοτεινό θέμα στις Ρυθμίσεις εμφάνισης."
+
+msgid "connecting.tip.right_click_to_pin_messages_in"
+msgstr "Κάνε δεξί κλικ στα καρφιτσωμένα μηνύματα σε ένα κανάλι ή άμεσο μήνυμα για να τα αποθηκεύσεις για αργότερα."
+
+msgid "connecting.tip.scale_chat_font_size_in_accessibility"
+msgstr "Ρύθμισε το μέγεθος της γραμματοσειράς της συνομιλίας στις Ρυθμίσεις προσβασιμότητας."
+
+msgid "connecting.tip.share_what_youre_playing_by_using"
+msgstr "Μοιράσου ό,τι παίζεις χρησιμοποιώντας τις ρυθμίσεις δραστηριότητας παιχνιδιού."
+
+msgid "connecting.tip.the_character_on_our_404_page"
+msgstr "Ο χαρακτήρας στη σελίδα 404 είναι ο Nelly, το ρομποτικό χάμστερ."
+
+msgid "connecting.tip.the_top_most_role_for_a"
+msgstr "Ο κορυφαίος ρόλος ενός χρήστη καθορίζει το χρώμα του."
+
+msgid "connecting.tip.there_are_a_bunch_of_hidden"
+msgstr "Έχουμε πολλές κρυμμένες μυστικές εκπλήξεις για εσένα μέσα στην εφαρμογή που θα εμφανιστούν όταν κάνεις κλικ σε συγκεκριμένα πράγματα..."
+
+msgid "connecting.tip.theres_a_very_small_and_we"
+msgstr "Υπάρχει μια μικρή – πραγματικά μικρή – πιθανότητα να πάρεις έναν μυστικό ήχο κλήσης όταν καλείς κάποιον. Καλή τύχη!"
+
+msgid "connecting.tip.turn_off_animations_with_reduced_motion"
+msgstr "Απενεργοποίησε τα animation με Μειωμένη κίνηση στις Ρυθμίσεις προσβασιμότητας."
+
+msgid "connecting.tip.type_a_plus_sign_before_an"
+msgstr "Γράψε ένα συν πριν από το όνομα του emoji για να το μετατρέψεις σε αντίδραση."
+
+msgid "connecting.tip.type_gif_anything_to_find_a"
+msgstr "Πληκτρολόγησε /gif + οτιδήποτε για να βρεις ένα GIF σχετικά με αυτό το θέμα!"
+
+msgid "connecting.tip.we_came_up_with_the_idea"
+msgstr "Η ιδέα για τη Discord Nitro μάς ήρθε τρώγοντας πατάτες για πρωινό."
+
+msgid "connecting.tip.you_can_create_channel_categories_to"
+msgstr "Μπορείς να δημιουργήσεις κατηγορίες καναλιών για να ομαδοποιήσεις και να οργανώσεις τα κανάλια σου."
+
+msgid "connecting.tip.you_can_drag_and_drop_files"
+msgstr "Μπορείς να σύρεις αρχεία στη Discord για να τα μεταφορτώσεις."
+
+msgid "connecting.tip.you_can_join_up_to_100"
+msgstr "Μπορείς να γίνεις μέλος σε έως και 100 διακομιστές, και έως και 200 με το Nitro!"
+
+msgid "connecting.tip.you_can_temporarily_mute_a_server"
+msgstr "Μπορείς να ρυθμίσεις προσωρινά έναν διακομιστή ή κανάλι σε σίγαση, κάνοντας δεξί κλικ πάνω του."
+
+msgid "connecting.tip.you_can_type_nick_to_quickly"
+msgstr "Μπορείς να πληκτρολογήσεις /nick για να αλλάξεις γρήγορα το ψευδώνυμό σου σε έναν διακομιστή."
+
+msgid "connecting.tip.you_can_type_tableflip_and_unflip"
+msgstr "Μπορείς να πληκτρολογήσεις /tableflip και /unflip για να κάνεις τα μηνύματά σου πιο πικάντικα."
+
+msgid "connecting.tip.you_can_type_to_view_bot"
+msgstr "Μπορείς να πληκτρολογήσεις / για να προβάλεις εντολές bot και άλλες ενσωματωμένες εντολές"
+
+msgid "connecting.tip.you_can_use_streamer_mode_to"
+msgstr "Μπορείς να χρησιμοποιήσεις τη Λειτουργία Ζωντανής Ροής για να αποκρύψεις τα προσωπικά σου στοιχεία ενώ στριμάρεις."
+
+msgid "connecting.tweet_us"
+msgstr "Κάνε μας tweet"
+
+msgid "contacts.add.description"
+msgstr "Μπορείς να προσθέσεις φίλους με το όνομα χρήστη του Discord τους."
+
+msgid "contacts.header.new_group_dm"
+msgstr "Νέα ομάδα άμεσων μηνυμάτων"
+
 msgid "contacts.requests.new"
 msgstr "ΝΕΟ"
+
+msgid "dialogs.are_you_sure_you_want_to_delete_this_mes"
+msgstr "Είσαι βέβαιος ότι θέλεις να διαγράψεις αυτό το μήνυμα;"
 
 msgid "dialogs.go_back"
 msgstr "Επιστροφή"
@@ -135,26 +1017,449 @@ msgstr "Επιστροφή"
 msgid "edit.cancel"
 msgstr "Ακύρωση"
 
+msgid "emoji.flags"
+msgstr "Σημαίες"
+
 msgid "emoji.food_drink"
 msgstr "Τρόφιμα και ποτά"
+
+msgid "emoji.objects"
+msgstr "Αντικείμενα"
+
+msgid "emoji.symbols"
+msgstr "Σύμβολα"
+
+msgid "forum.add_tags"
+msgstr "Προσθήκη tag"
+
+msgid "forum.date_posted"
+msgstr "Ημερομηνία δημοσίευσης"
+
+msgid "forum.enter_a_message"
+msgstr "Γράψε ένα μήνυμα..."
+
+msgid "forum.new_post"
+msgstr "Νέα δημοσίευση"
+
+msgid "forum.original_message_was_deleted"
+msgstr "Το αρχικό μήνυμα διαγράφηκε"
+
+msgid "forum.post_guidelines"
+msgstr "Οδηγίες δημοσίευσης"
+
+msgid "forum.sort_and_view"
+msgstr "Ταξινόμηση & Προβολή"
+
+msgid "forum.sort_by"
+msgstr "Ταξινόμηση βάσει"
+
+msgid "forum.title"
+msgstr "Τίτλος"
+
+msgid "forward.add_an_optional_message"
+msgstr "Πρόσθεσε ένα προαιρετικό μήνυμα..."
+
+msgid "forward.forward_to"
+msgstr "Προώθησε σε"
+
+msgid "forward.select_where_you_want_to_share_this_mess"
+msgstr "Επίλεξε πού θες να μοιραστείς αυτό το μήνυμα."
+
+msgid "forward.we_searched_far_and_wide_unfortunately_n"
+msgstr "Ψάξαμε σε κάθε γωνιά και, δυστυχώς, δεν βρέθηκαν αποτελέσματα."
 
 msgid "found.jump"
 msgstr "μεταπήδηση"
 
+msgid "gradient.aurora"
+msgstr "Σέλας"
+
+msgid "gradient.blurple_twilight"
+msgstr "Μπλε-μωβ Λυκόφως"
+
+msgid "gradient.chroma_glow"
+msgstr "Λυκόφως"
+
+msgid "gradient.citrus_sherbert"
+msgstr "Σορμπέ"
+
+msgid "gradient.cotton_candy"
+msgstr "Ζαχαρωτό"
+
+msgid "gradient.crimson_moon"
+msgstr "Κόκκινο φεγγάρι"
+
+msgid "gradient.desert_khaki"
+msgstr "Έρημος"
+
+msgid "gradient.forest"
+msgstr "Δάσος"
+
+msgid "gradient.hanami"
+msgstr "Χανάμι"
+
+msgid "gradient.lofi_vibes"
+msgstr "LoFi Vibes"
+
+msgid "gradient.mars"
+msgstr "Άρης"
+
+msgid "gradient.memory_lane"
+msgstr "Αναπόληση"
+
+msgid "gradient.midnight_blurple"
+msgstr "Μεσάνυχτα"
+
+msgid "gradient.mint_apple"
+msgstr "Πράσινο μήλο"
+
+msgid "gradient.neon_nights"
+msgstr "Βραδιές neon"
+
+msgid "gradient.retro_raincloud"
+msgstr "Σύννεφο βροχής"
+
+msgid "gradient.retro_storm"
+msgstr "Ρετρό καταιγίδα"
+
 msgid "gradient.sepia"
 msgstr "Σέπια"
+
+msgid "gradient.strawberry_lemonade"
+msgstr "Λεμονάδα φράουλα"
+
+msgid "gradient.under_the_sea"
+msgstr "Βυθός"
+
+msgid "gradient.vice_city_theme"
+msgstr "Θέμα Vice City"
+
+msgid "header.join_voice_call"
+msgstr "Συμμετοχή στη φωνητική κλήση"
+
+msgid "header.start_video_call"
+msgstr "Έναρξη βιντεοκλήσης"
+
+msgid "header.start_voice_call"
+msgstr "Έναρξη φωνητικής κλήσης"
+
+msgid "header_popovers.add_to_group"
+msgstr "Προσθήκη στην ομάδα"
+
+msgid "header_popovers.no_recent_messages"
+msgstr "Δεν υπάρχουν πρόσφατα μηνύματα"
+
+msgid "header_popovers.pinned_messages"
+msgstr "Καρφιτσωμένα μηνύματα"
+
+msgid "header_popovers.protip"
+msgstr "Συμβουλή:"
+
+msgid "header_popovers.search_for_thread_name"
+msgstr "Αναζήτηση για όνομα νήματος"
+
+msgid "header_popovers.stay_focused_on_a_conversation_with_a_th"
+msgstr "Εστίασε σε μια συζήτηση με ένα νήμα - ένα προσωρινό κανάλι κειμένου."
+
+msgid "header_popovers.there_are_no_threads"
+msgstr "Δεν υπάρχουν νήματα."
+
+msgid "header_popovers.this_channel_doesn_t_have_any_pinned_mes"
+msgstr "Αυτό το κανάλι δεν έχει\nκαρφιτσωμένα μηνύματα... ακόμα."
+
+msgid "header_popovers.this_conversation_doesn_t_have_any_pinne"
+msgstr "Αυτό το άμεσο μήνυμα δεν έχει\nκαρφιτσωμένα μηνύματα... ακόμα."
+
+msgid "header_popovers.users_with_pin_messages_can_pin_from_menu"
+msgstr "Οι χρήστες με την άδεια 'Καρφίτσωμα μηνυμάτων' μπορούν να καρφιτσώσουν ένα μήνυμα από το σχετικό μενού."
+
+msgid "image_viewer.save_video"
+msgstr "Αποθήκευση βίντεο"
+
+msgid "keybinds.any_key"
+msgstr "Οποιοδήποτε πλήκτρο"
+
+msgid "keybinds.escape"
+msgstr "Esc"
+
+msgid "keybinds.hold_to_temporarily_disable_your_microph"
+msgstr "Κράτα πατημένο για να απενεργοποιήσεις προσωρινά το μικρόφωνό σου σε λειτουργία ανίχνευσης ομιλίας."
+
+msgid "keybinds.hold_to_temporarily_enable_your_micropho"
+msgstr "Κράτα πατημένο για να ενεργοποιήσεις προσωρινά το μικρόφωνό σου σε λειτουργία Push-to-Talk."
+
+msgid "keybinds.push_to_mute"
+msgstr "Πίεσε για σίγαση"
+
+msgid "keybinds.push_to_talk_normal"
+msgstr "Push to Talk (κανονική)"
+
+msgid "keybinds.this_action_doesn_t_do_anything_please_c"
+msgstr "Αυτή η ενέργεια δεν κάνει τίποτα! Διάλεξε μια από τη λίστα."
+
+msgid "keybinds.toggle_deafen"
+msgstr "Εναλλαγή κώφωσης"
+
+msgid "keybinds.toggle_mute"
+msgstr "Εναλλαγή σίγασης"
+
+msgid "keybinds.toggle_to_switch_between_push_to_talk_an"
+msgstr "Εναλλαγή μεταξύ λειτουργίας Push-to-Talk και ανίχνευσης φωνής."
+
+msgid "keybinds.toggle_vad"
+msgstr "Εναλλαγή VAD"
+
+msgid "keybinds.toggle_your_microphone_s_transmission_on"
+msgstr "Εναλλαγή μεταξύ μετάδοσης ή σίγασης ήχου από το μικρόφωνο."
+
+msgid "keybinds.toggle_your_speaker_s_playback_on_and_of"
+msgstr "Εναλλαγή μεταξύ χρήσης ή σίγασης των ηχείων. Επιπλέον, απενεργοποιείται το μικρόφωνο όταν βρίσκεσαι σε κώφωση."
+
+msgid "keybinds.unassigned"
+msgstr "Μη προσδιορισμένο"
+
+msgid "looks.app"
+msgstr "ΕΦΑΡΜ"
+
+msgid "members.hide_activity_cards"
+msgstr "Απόκρυψη Καρτών δραστηριοτήτων"
+
+msgid "menus.copy_message_id"
+msgstr "Αντιγραφή αναγνωριστικού μηνύματος"
+
+msgid "menus.copy_message_link"
+msgstr "Αντιγραφή συνδέσμου μηνύματος"
+
+msgid "menus.create_thread"
+msgstr "Δημιουργία νήματος"
+
+msgid "menus.delete_message"
+msgstr "Διαγραφή μηνύματος"
+
+msgid "menus.edit_message"
+msgstr "Επεξεργασία μηνύματος"
+
+msgid "menus.forward"
+msgstr "Προώθηση"
+
+msgid "menus.pin_message"
+msgstr "Καρφίτσωμα μηνύματος"
+
+msgid "menus.report_message"
+msgstr "Αναφορά μηνύματος"
+
+msgid "menus.view_reactions"
+msgstr "Προβολή αντιδράσεων"
+
+msgid "menus.view_thread"
+msgstr "Προβολή νήματος"
 
 msgid "message.attachments.download"
 msgstr "Λήψη"
 
+msgid "message.cancel_upload"
+msgstr "Ακύρωση μεταφόρτωσης"
+
+msgid "message.forwarded"
+msgstr "Προωθήθηκε"
+
+msgid "message.op"
+msgstr "ΑΣ"
+
 msgid "message.show_less"
 msgstr "Εμφάνιση λιγότερων"
+
+msgid "message.the_application_did_not_respond"
+msgstr "Η εφαρμογή δεν ανταποκρίθηκε"
 
 msgid "mfa.confirm"
 msgstr "Επιβεβαίωση"
 
+msgid "mfa.multi_factor_authentication"
+msgstr "Έλεγχος ταυτότητας πολλών παραγόντων"
+
+msgid "mfa.resend_code"
+msgstr "Επανάληψη αποστολής κωδικού"
+
+msgid "mfa.slow_down_are_you_sure"
+msgstr "Πιο αργά! Είσαι σίγουρος;"
+
+msgid "mfa.use_a_backup_code"
+msgstr "Χρήση εφεδρικού κωδικού"
+
+msgid "mfa.use_a_code_sent_to_your_phone"
+msgstr "Χρησιμοποίησε έναν κωδικό που στάλθηκε στο κινητό σου"
+
+msgid "mfa.use_a_passkey_or_security_key"
+msgstr "Χρησιμοποίησε ένα passkey ή ένα κλειδί ασφαλείας"
+
+msgid "mfa.use_your_authenticator_app"
+msgstr "Χρήση της εφαρμογής επαλήθευσης ταυτότητας"
+
+msgid "mfa.use_your_password"
+msgstr "Χρησιμοποίησε τον κωδικό πρόσβασής σου"
+
+msgid "mfa.verify_with_something_else"
+msgstr "Επαλήθευση με κάτι άλλο"
+
+msgid "new_dm.create_dm"
+msgstr "Δημιουργία Άμεσου Μηνύματος"
+
+msgid "notice.voice_disconnected_elsewhere"
+msgstr "Η φωνή σου αποσυνδέθηκε επειδή έχεις συνδεθεί από άλλη τοποθεσία."
+
+msgid "person_menu.don_t_ask_again"
+msgstr "Να μην ερωτηθώ ξανά"
+
+msgid "person_menu.enjoy_this_moment_then_jump_in_when_you"
+msgstr "Απόλαυσε αυτή τη στιγμή. Και μετά ξεκίνα όταν είσαι έτοιμος."
+
 msgid "person_menu.note"
 msgstr "σημείωση"
+
+msgid "person_menu.only_visible_to_you"
+msgstr "Ορατό μόνο σε εσένα"
+
+msgid "person_menu.ready_to_start_a_call"
+msgstr "Έτοιμος να ξεκινήσεις μια κλήση;"
+
+msgid "person_menu.start_call"
+msgstr "Έναρξη κλήσης"
+
+msgid "picker.emoji.find_the_perfect_emoji"
+msgstr "Βρες το τέλειο emoji"
+
+msgid "picker.emoji.find_the_perfect_reaction"
+msgstr "Βρες την τέλεια αντίδραση"
+
+msgid "picker.gifs.no_favorite_gifs_match_your_search"
+msgstr "Κανένα αγαπημένο GIF δεν ταιριάζει με την αναζήτησή σου."
+
+msgid "picker.gifs.no_gifs_match_your_search"
+msgstr "Δεν υπάρχουν GIFs που να ταιριάζουν στην αναζήτησή σας."
+
+msgid "picker.gifs.search_klipy"
+msgstr "Αναζήτηση Klipy"
+
+msgid "picker.gifs.trending_gifs"
+msgstr "Τάσεις στα GIFs"
+
+msgid "picker.gifs.your_perfect_gif_is_in_another_castle_tr"
+msgstr "Το τέλειο GIF σου βρίσκεται αλλού. Δοκίμασε τις λέξεις-κλειδιά που σου προτείνουμε παρακάτω!"
+
+msgid "picker.kit.gifs"
+msgstr "GIF"
+
+msgid "picker.stickers.find_the_perfect_sticker"
+msgstr "Βρες το τέλειο αυτοκόλλητο"
+
+msgid "place_menus.all_messages"
+msgstr "Όλα τα μηνύματα"
+
+msgid "place_menus.close_all_folders"
+msgstr "Κλείσιμο όλων των φακέλων"
+
+msgid "place_menus.close_dm"
+msgstr "Κλείσιμο ΠΜ"
+
+msgid "place_menus.collapse_all_categories"
+msgstr "Σύμπτυξη όλων των κατηγοριών"
+
+msgid "place_menus.collapse_category"
+msgstr "Σύμπτυξη κατηγορίας"
+
+msgid "place_menus.copy_category_id"
+msgstr "Αντιγραφή αναγνωριστικού κατηγορίας"
+
+msgid "place_menus.copy_channel_id"
+msgstr "Αντιγραφή αναγνωριστικού καναλιού"
+
+msgid "place_menus.copy_link"
+msgstr "Αντιγραφή συνδέσμου"
+
+msgid "place_menus.copy_server_icon_link"
+msgstr "Αντιγραφή συνδέσμου εικόνας εικονιδίου διακομιστή"
+
+msgid "place_menus.copy_server_id"
+msgstr "Αντιγραφή αναγνωριστικού διακομιστή"
+
+msgid "place_menus.copy_server_info"
+msgstr "Αντιγραφή πληροφοριών διακομιστή"
+
+msgid "place_menus.copy_user_id"
+msgstr "Αντιγραφή αναγνωριστικού χρήστη"
+
+msgid "place_menus.create_event"
+msgstr "Δημιουργία εκδήλωσης"
+
+msgid "place_menus.edit_channel"
+msgstr "Επεξεργασία καναλιού"
+
+msgid "place_menus.for_15_minutes"
+msgstr "Για 15 λεπτά"
+
+msgid "place_menus.for_1_hour"
+msgstr "Για 1 ώρα"
+
+msgid "place_menus.hide_muted_channels"
+msgstr "Απόκρυψη καναλιών σε σίγαση"
+
+msgid "place_menus.mark_folder_as_read"
+msgstr "Επισήμανση φακέλου ως αναγνωσμένου"
+
+msgid "place_menus.mention"
+msgstr "Αναφορά"
+
+msgid "place_menus.move_to"
+msgstr "Μετακίνηση σε"
+
+msgid "place_menus.mute_category"
+msgstr "Σίγαση κατηγορίας"
+
+msgid "place_menus.mute_channel"
+msgstr "Σίγαση καναλιού"
+
+msgid "place_menus.mute_conversation"
+msgstr "Σίγαση συνομιλίας"
+
+msgid "place_menus.mute_server"
+msgstr "Σίγαση διακομιστή"
+
+msgid "place_menus.mute_soundboard"
+msgstr "Σίγαση Soundboard"
+
+msgid "place_menus.nothing"
+msgstr "Τίποτα"
+
+msgid "place_menus.privacy_settings"
+msgstr "Ρυθμίσεις απορρήτου"
+
+msgid "place_menus.profile"
+msgstr "Προφίλ"
+
+msgid "place_menus.start_call"
+msgstr "Έναρξη κλήσης"
+
+msgid "place_menus.unmute_category"
+msgstr "Κατάργηση σίγασης κατηγορίας"
+
+msgid "place_menus.unmute_channel"
+msgstr "Κατάργηση σίγασης καναλιού"
+
+msgid "place_menus.unmute_conversation"
+msgstr "Κατάργηση σίγασης συνομιλίας"
+
+msgid "place_menus.unmute_server"
+msgstr "Κατάργηση σίγασης διακομιστή"
+
+msgid "place_menus.until_i_turn_it_back_on"
+msgstr "Μέχρι να το ενεργοποιήσω ξανά"
+
+msgid "place_menus.use_category_default"
+msgstr "Χρήση προεπιλογής κατηγορίας"
+
+msgid "place_menus.use_server_default"
+msgstr "Εφαρμογή προεπιλογής διακομιστή"
 
 msgid "playback.pause"
 msgstr "παύση"
@@ -162,56 +1467,1523 @@ msgstr "παύση"
 msgid "playback.play"
 msgstr "αναπαραγωγή"
 
+msgid "polls.go_back_to_vote"
+msgstr "Επιστροφή στην ψηφοφορία"
+
+msgid "polls.poll_closed"
+msgstr "Η ψηφοφορία έκλεισε"
+
+msgid "polls.remove_vote"
+msgstr "Αφαίρεση ψήφου"
+
+msgid "polls.select_one_answer"
+msgstr "Επίλεξε μια απάντηση"
+
+msgid "polls.select_one_or_more_answers"
+msgstr "Επίλεξε μία ή περισσότερες απαντήσεις"
+
+msgid "polls.show_results"
+msgstr "Εμφάνιση αποτελεσμάτων"
+
+msgid "polls.view_original_message_to_interact"
+msgstr "Δες το αρχικό μήνυμα για να αλληλεπιδράσεις"
+
+msgid "polls.vote"
+msgstr "Ψήφος"
+
+msgid "preview.channel.announcements"
+msgstr "ανακοινώσεις"
+
+msgid "preview.channel.games"
+msgstr "παιχνίδια"
+
+msgid "preview.channel.general"
+msgstr "γενικά"
+
+msgid "preview.poll.racing"
+msgstr "Αγώνες ταχύτητας"
+
+msgid "preview.you"
+msgstr "Εσύ"
+
+msgid "profile.body.last_seen"
+msgstr "Τελευταία εμφάνιση"
+
 msgid "profile.body.more_actions"
 msgstr "Περισσότερες ενέργειες"
+
+msgid "profile.card.add_pronouns"
+msgstr "Προσθήκη αντωνυμιών"
+
+msgid "profile.card.add_your_pronouns"
+msgstr "Πρόσθεσε τις αντωνυμίες με τις οποίες θέλεις να σε προσφωνούν"
+
+msgid "profile.card.bio"
+msgstr "Σχετικά με εμένα"
+
+msgid "profile.card.customize_your_profile_for_every_server"
+msgstr "Προσάρμοσε το προφίλ σου για κάθε διακομιστή, από διακοσμήσεις άβαταρ μέχρι βιογραφικά. Μόνο με το Nitro."
+
+msgid "profile.card.don_t_forget_to_save_your_changes"
+msgstr "Μην ξεχάσεις να αποθηκεύσεις τις αλλαγές σου!"
+
+msgid "profile.card.make_unique_profiles_for_each_server"
+msgstr "Φτιάξε μοναδικά προφίλ για κάθε διακομιστή"
+
+msgid "profile.card.upgrade_nitro"
+msgstr "Αναβάθμιση σε Nitro"
+
+msgid "profile.editor.avatar_decoration"
+msgstr "Άβαταρ και Διακόσμηση"
+
+msgid "profile.editor.effect_frame"
+msgstr "Εφέ προφίλ και Πλαίσιο"
+
+msgid "profile.editor.main_profile"
+msgstr "Βασικό προφίλ"
+
+msgid "profile.editor.unsaved_changes"
+msgstr "Προσοχή — έχεις μη αποθηκευμένες αλλαγές!"
+
+msgid "profile.face.game_collection"
+msgstr "Συλλογή παιχνιδιών"
 
 msgid "profile.full.application"
 msgstr "εφαρμογή"
 
+msgid "profile.full.clips_gallery"
+msgstr "Συλλογή κλιπ"
+
+msgid "profile.full.connect_your_accounts_to_share_your_in_g"
+msgstr "Σύνδεσε τους λογαριασμούς σου για να κοινοποιείς την κατάσταση και τη δραστηριότητά σου στο παιχνίδι. Έχεις τον έλεγχο του τι μοιράζεσαι."
+
+msgid "profile.full.current_activity"
+msgstr "Τρέχουσα δραστηριότητα"
+
+msgid "profile.full.favorite_game"
+msgstr "Αγαπημένο παιχνίδι"
+
+msgid "profile.full.games_i_like"
+msgstr "Παιχνίδια που μου αρέσουν"
+
+msgid "profile.full.games_in_rotation"
+msgstr "Παιχνίδια σε εναλλαγή"
+
+msgid "profile.full.looks_like_this_profile_is_still_a_work"
+msgstr "Φαίνεται ότι αυτό το προφίλ είναι ακόμα υπό κατασκευή - στείλε μήνυμα και πες ένα γεια!"
+
+msgid "profile.full.no_mutual_friends_yet_perfect_time_to_ma"
+msgstr "Δεν υπάρχουν ακόμα κοινοί φίλοι - ιδανική στιγμή για να κάνεις μια νέα γνωριμία"
+
+msgid "profile.full.recent_activity"
+msgstr "Πρόσφατη δραστηριότητα"
+
+msgid "profile.full.time_to_impress_them_with_your_taste_dro"
+msgstr "Ώρα να εντυπωσιάσεις με το γούστο σου... στείλε έναν σύνδεσμο πρόσκλησης στον αγαπημένο σου διακομιστή"
+
+msgid "profile.full.unknown_game"
+msgstr "Άγνωστο παιχνίδι"
+
+msgid "profile.full.want_to_play"
+msgstr "Θέλω να παίξω"
+
+msgid "profile.full.you_don_t_have_any_activity_here"
+msgstr "Δεν έχεις δραστηριότητα εδώ"
+
+msgid "profile.full.you_don_t_have_any_friends_in_common"
+msgstr "Δεν έχετε κοινούς φίλους"
+
+msgid "profile.full.you_don_t_have_any_servers_in_common"
+msgstr "Δεν έχετε κοινούς διακομιστές"
+
+msgid "profile.full.your_widgets"
+msgstr "Τα widget σου"
+
+msgid "profile.look.accept_friend_request"
+msgstr "Αποδοχή αιτήματος φιλίας"
+
+msgid "profile.look.just_now"
+msgstr "Μόλις τώρα"
+
+msgid "profile.look.mutual_friends"
+msgstr "Κοινοί φίλοι"
+
+msgid "profile.look.mutual_servers"
+msgstr "Κοινοί διακομιστές"
+
+msgid "profile.look.no_mutual_friends"
+msgstr "Κανένας κοινός φίλος"
+
+msgid "profile.look.no_mutual_servers"
+msgstr "Κανένας κοινός διακομιστής"
+
+msgid "profile.menus.no_server_tag"
+msgstr "Κανένα tag διακομιστή"
+
+msgid "profile.menus.remove_avatar"
+msgstr "Αφαίρεση άβαταρ"
+
+msgid "profile.menus.remove_banner"
+msgstr "Αφαίρεση banner"
+
+msgid "profile.menus.reset_avatar"
+msgstr "Επαναφορά άβαταρ"
+
+msgid "profile.menus.reset_banner"
+msgstr "Επαναφορά banner"
+
+msgid "profile.menus.server_tag"
+msgstr "Tag διακομιστή"
+
+msgid "profile.name_style.8bit"
+msgstr "8Bit"
+
+msgid "profile.name_style.effect"
+msgstr "Εφέ"
+
 msgid "profile.name_style.font"
 msgstr "Γραμματοσειρά"
+
+msgid "profile.name_style.gummy"
+msgstr "Gummy"
+
+msgid "profile.name_style.headbang"
+msgstr "Headbang"
+
+msgid "profile.name_style.jellybean"
+msgstr "Ζελεδάκι"
+
+msgid "profile.name_style.journal"
+msgstr "Ημερολόγιο"
+
+msgid "profile.name_style.medieval"
+msgstr "Μεσαιωνικό"
+
+msgid "profile.name_style.modern"
+msgstr "Μοντέρνο"
+
+msgid "profile.name_style.monkey_bars"
+msgstr "Μονόζυγο"
+
+msgid "profile.name_style.neon"
+msgstr "Νέον"
+
+msgid "profile.name_style.pop"
+msgstr "Ποπ"
+
+msgid "profile.name_style.surprise_me"
+msgstr "Κάνε μου έκπληξη"
+
+msgid "profile.name_style.tempo"
+msgstr "Ρυθμός"
+
+msgid "profile.name_style.toon"
+msgstr "Καρτούν"
+
+msgid "profile.name_style.vampyre"
+msgstr "Βαμπίρ"
+
+msgid "profile.styles.display_name_style"
+msgstr "Στυλ εμφανιζόμενου ονόματος"
+
+msgid "profile.styles.hide_styles"
+msgstr "Απόκρυψη στυλ"
+
+msgid "profile.styles.main_profile"
+msgstr "Προφίλ χρήστη"
+
+msgid "profile.styles.show_styles"
+msgstr "Εμφάνιση στυλ"
+
+msgid "profile.styles.theme_banner"
+msgstr "Θέμα και Banner"
+
+msgid "profile.view_full_profile"
+msgstr "Προβολή πλήρους προφίλ"
+
+msgid "rail.direct_messages"
+msgstr "Άμεσα μηνύματα"
+
+msgid "reactions.remove_reaction"
+msgstr "Αφαίρεση αντίδρασης"
+
+msgid "reactions.votes"
+msgstr "Ψήφοι"
+
+msgid "search.clear_search"
+msgstr "Διαγραφή αναζήτησης"
+
+msgid "search.from_user"
+msgstr "Από συγκεκριμένο χρήστη"
+
+msgid "search.has_type"
+msgstr "Περιλαμβάνει έναν συγκεκριμένο τύπο δεδομένων"
+
+msgid "search.in_channel"
+msgstr "Στάλθηκε σε συγκεκριμένο κανάλι"
+
+msgid "search.mentions_user"
+msgstr "Αναφέρει με mention έναν συγκεκριμένο χρήστη"
+
+msgid "server_dialogs.channel"
+msgstr "κανάλι"
+
+msgid "server_dialogs.channel_type"
+msgstr "Είδος καναλιού"
+
+msgid "server_dialogs.community"
+msgstr "κοινότητα"
+
+msgid "server_dialogs.create_a_server"
+msgstr "Δημιούργησε έναν διακομιστή"
+
+msgid "server_dialogs.create_category"
+msgstr "Δημιουργία κατηγορίας"
+
+msgid "server_dialogs.create_my_own"
+msgstr "Δημιουργία του δικού μου"
+
+msgid "server_dialogs.for_a_club"
+msgstr "Για μια ομάδα ή κοινότητα"
+
+msgid "server_dialogs.for_me_and_my_friends"
+msgstr "Για εμένα και τους φίλους μου"
+
+msgid "server_dialogs.forum"
+msgstr "Φόρουμ"
+
+msgid "server_dialogs.generate_a_new_link"
+msgstr "Δημιούργησε έναν νέο σύνδεσμο"
+
+msgid "server_dialogs.invite_link"
+msgstr "Σύνδεσμος πρόσκλησης"
+
+msgid "server_dialogs.invites_should_look_like"
+msgstr "Οι προσκλήσεις πρέπει να είναι κάπως έτσι"
+
+msgid "server_dialogs.leave_without_notifying_other_members"
+msgstr "Έξοδος χωρίς να ειδοποιηθούν τα άλλα μέλη"
+
+msgid "server_dialogs.link_expires_in_30_minutes"
+msgstr "Ο σύνδεσμος πρόσκλησης λήγει σε 30 λεπτά."
+
+msgid "server_dialogs.max_number_of_uses"
+msgstr "Μέγιστος αριθμός χρήσεων"
+
+msgid "server_dialogs.new_category"
+msgstr "Νέα κατηγορία"
+
+msgid "server_dialogs.new_channel"
+msgstr "νέο-κανάλι"
+
+msgid "server_dialogs.paste_an_invite_link_or_code_to_join_a_s"
+msgstr "Καταχώρισε παρακάτω μια πρόσκληση για να συνδεθείς σε έναν υπάρχοντα διακομιστή"
+
+msgid "server_dialogs.search_friends"
+msgstr "Αναζήτησε φίλους"
+
+msgid "server_dialogs.text_channel_detail"
+msgstr "Στείλε μηνύματα, εικόνες, GIF, emoji, απόψεις και λογοπαίγνια"
+
+msgid "server_dialogs.voice_channel_detail"
+msgstr "Αράξτε μαζί και επικοινωνήστε μέσω ομιλίας, βίντεο και κοινής χρήσης οθόνης"
+
+msgid "server_dialogs.you_ve_been_invited_to_join_a_server"
+msgstr "Προσκλήθηκες να συμμετάσχεις σε έναν διακομιστή"
+
+msgid "server_settings.audit_log.unknown_integration"
+msgstr "Άγνωστη ενσωμάτωση"
+
+msgid "server_settings.audit_log.unknown_user"
+msgstr "Άγνωστος χρήστης"
+
+msgid "server_settings.bans"
+msgstr "Αποκλεισμοί"
+
+msgid "server_settings.editor.choose_image"
+msgstr "Επιλογή εικόνας"
+
+msgid "server_settings.editor.clear_permissions"
+msgstr "Εκκαθάριση αδειών"
+
+msgid "server_settings.editor.display_role_members_separately_from_onl"
+msgstr "Να φαίνεται ο ρόλος των μελών ξεχωριστά στη λίστα των συνδεδεμένων μελών"
+
+msgid "server_settings.editor.members_use_the_color_of_the_highest_rol"
+msgstr "Τα μέλη χρησιμοποιούν το χρώμα του ανώτατου ρόλου που έχουν στον κατάλογο ρόλων."
+
+msgid "server_settings.editor.no_permissions_found"
+msgstr "Δεν βρέθηκαν άδειες"
+
+msgid "server_settings.editor.note_members_with_the_mention_everyone_h"
+msgstr "Σημείωση: Μέλη με την άδεια «Αναφορά @everyone, @here, και όλους τους ρόλους» θα μπορούν πάντα να ελέγχουν τη διαθεσιμότητα αυτού του ρόλου."
+
+msgid "server_settings.editor.search_permissions"
+msgstr "Αναζήτηση αδειών"
+
+msgid "server_settings.editor.this_role_is_automatically_managed_by_di"
+msgstr "Ο χειρισμός αυτού του ρόλου γίνεται αυτόματα από τη Discord για την Ενίσχυση Διακομιστή. Δεν μπορεί να ανατεθεί χειροκίνητα στα μέλη ή να διαγραφεί."
+
+msgid "server_settings.editor.you_cannot_clear_permissions_because_it"
+msgstr "Δεν μπορείς να διαγράψεις άδειες γιατί θα διαγραφούν μία ή περισσότερες άδειές σου."
+
+msgid "server_settings.editor.you_cannot_modify_this_permission_becaus"
+msgstr "Δεν μπορείς να τροποποιήσεις αυτήν την άδεια, επειδή η κατάργησή της θα την αφαιρέσει από εσένα."
+
+msgid "server_settings.engagement.system_messages"
+msgstr "Μηνύματα συστήματος"
+
+msgid "server_settings.expressions.animated_emoji"
+msgstr "Κινούμενα Emoji"
+
+msgid "server_settings.expressions.free_slots"
+msgstr "Δωρεάν θέσεις"
+
+msgid "server_settings.expressions.get_the_party_started_by_uploading_an_em"
+msgstr "Ξεκίνα το πάρτι ανεβάζοντας ένα emoji"
 
 msgid "server_settings.expressions.upload"
 msgstr "Μεταφόρτωση"
 
+msgid "server_settings.expressions.uploading"
+msgstr "Μεταφόρτωση..."
+
+msgid "server_settings.list.copy_role_id"
+msgstr "Αντιγραφή αναγνωριστικού ρόλου"
+
+msgid "server_settings.list.duplicate_role"
+msgstr "Αντιγραφή ρόλου"
+
+msgid "server_settings.list.members_use_the_color_of_the_highest_rol"
+msgstr "Τα μέλη χρησιμοποιούν το χρώμα του ανώτατου ρόλου που έχουν σε αυτόν τον κατάλογο. Σύρε τους ρόλους για να τους αλλάξεις σειρά."
+
+msgid "server_settings.list.need_help_with_permissions"
+msgstr "Χρειάζεσαι βοήθεια με τις άδειες;"
+
+msgid "server_settings.list.no_roles"
+msgstr "Κανένας ρόλος"
+
+msgid "server_settings.list.organize_your_members"
+msgstr "Οργάνωσε τα μέλη σου"
+
+msgid "server_settings.list.search_roles"
+msgstr "Αναζήτηση ρόλων"
+
+msgid "server_settings.members.add_members"
+msgstr "Προσθήκη μελών"
+
+msgid "server_settings.members.add_members_2"
+msgstr "Προσθήκη μελών"
+
+msgid "server_settings.members.members_cannot_be_manually_added_or_remo"
+msgstr "Δεν είναι δυνατή η χειροκίνητη προσθήκη ή αφαίρεση μελών από αυτόν τον ρόλο"
+
+msgid "server_settings.members.not_all_members_are_shown_use_search_to"
+msgstr "Δεν εμφανίζονται όλα τα μέλη. Χρησιμοποίησε την Αναζήτηση για να βρεις συγκεκριμένα μέλη"
+
+msgid "server_settings.members.search_members_2"
+msgstr "Αναζήτηση μελών"
+
+msgid "server_settings.moderation.all_actions"
+msgstr "Όλες οι ενέργειες"
+
+msgid "server_settings.moderation.all_messages_will_be_filtered_for_sensit"
+msgstr "Όλα τα μηνύματα θα φιλτράρονται για ευαίσθητα πολυμέσα με εικόνες."
+
+msgid "server_settings.moderation.all_users"
+msgstr "Όλοι οι χρήστες"
+
+msgid "server_settings.moderation.ban_reason"
+msgstr "Αιτία αποκλεισμού"
+
+msgid "server_settings.moderation.filter_by_action"
+msgstr "Φιλτράρισμα ανά Ενέργεια"
+
+msgid "server_settings.moderation.filter_by_user"
+msgstr "Φιλτράρισμα ανά Χρήστη"
+
+msgid "server_settings.moderation.filter_messages_from_all_members"
+msgstr "Φιλτράρισμα μηνυμάτων από όλα τα μέλη"
+
+msgid "server_settings.moderation.filter_messages_from_server_members_with"
+msgstr "Φιλτράρισμα μηνυμάτων από μέλη του διακομιστή χωρίς ρόλο"
+
+msgid "server_settings.moderation.high"
+msgstr "Υψηλό"
+
+msgid "server_settings.moderation.highest"
+msgstr "Υψηλότερο"
+
+msgid "server_settings.moderation.load_more"
+msgstr "Φόρτωση περισσότερων"
+
+msgid "server_settings.moderation.low"
+msgstr "Χαμηλό"
+
+msgid "server_settings.moderation.members_of_the_server_must_meet_the_foll_2"
+msgstr "Τα μέλη του διακομιστή πρέπει να πληρούν τα ακόλουθα κριτήρια προτού μπορέσουν να στείλουν μηνύματα. Αν ένα μέλος έχει έναν ανατεθειμένο ρόλο και η είσοδος στον διακομιστή δεν είναι ενεργοποιημένη, αυτό δεν ισχύει."
+
+msgid "server_settings.moderation.messages_from_server_members_without_a_r"
+msgstr "Τα μηνύματα από μέλη του διακομιστή χωρίς ρόλο θα φιλτράρονται για ευαίσθητα πολυμέσα με εικόνες."
+
+msgid "server_settings.moderation.messages_will_not_be_filtered_for_sensit"
+msgstr "Τα μηνύματα δεν θα φιλτράρονται για ευαίσθητα πολυμέσα με εικόνες."
+
+msgid "server_settings.moderation.moderators_must_have_two_factor_authenti"
+msgstr "Οι συντονιστές πρέπει να έχουν ενεργοποιημένο τον έλεγχο ταυτότητας δύο παραγόντων για να αποκλείσουν, να εκδιώξουν ή να θέσουν σε διάλειμμα μέλη και για να διαγράψουν μηνύματα."
+
+msgid "server_settings.moderation.must_have_a_verified_email_on_their_disc"
+msgstr "Πρέπει να έχουν επαληθευμένο email στον λογαριασμό τους στο Discord."
+
+msgid "server_settings.moderation.must_have_a_verified_phone_on_their_disc"
+msgstr "Πρέπει να έχουν επαληθευμένο αριθμό τηλεφώνου στον λογαριασμό τους στο Discord."
+
+msgid "server_settings.moderation.no_bans"
+msgstr "Κανένας αποκλεισμός"
+
+msgid "server_settings.moderation.no_logs_yet"
+msgstr "Καμία καταγραφή ακόμα"
+
+msgid "server_settings.moderation.no_reason_provided"
+msgstr "Δε δόθηκε αιτία"
+
+msgid "server_settings.moderation.once_moderators_begin_moderating_you_can"
+msgstr "Μόλις οι διαχειριστές αρχίσουν να διαχειρίζονται, εδώ θα μπορείς να διαχειρίζεσαι τη διαχείριση."
+
+msgid "server_settings.moderation.previous"
+msgstr "Προηγούμενο"
+
+msgid "server_settings.moderation.require_2fa_for_moderator_actions"
+msgstr "Να απαιτείται έλεγχος ταυτότητας δύο παραγόντων (2FA) για ενέργειες συντονιστή"
+
+msgid "server_settings.moderation.revoke_ban"
+msgstr "Ανάκληση αποκλεισμού"
+
+msgid "server_settings.moderation.search_bans_by_user_id_or_username"
+msgstr "Αναζήτηση αποκλεισμών κατά αναγνωριστικό χρήστη ή όνομα χρήστη"
+
+msgid "server_settings.moderation.server_ban_list"
+msgstr "Λίστα αποκλεισμένων χρηστών διακομιστή"
+
+msgid "server_settings.moderation.this_is_awkward"
+msgstr "Αυτή είναι μια στιγμή αμηχανίας"
+
+msgid "server_settings.moderation.this_option_is_not_available_for_communi"
+msgstr "Αυτή η επιλογή δεν είναι διαθέσιμη για διακομιστές κοινότητας."
+
+msgid "server_settings.moderation.unrestricted"
+msgstr "Χωρίς περιορισμούς"
+
+msgid "server_settings.moderation.we_broke_something_come_back_later"
+msgstr "Κάποια πατάτα κάναμε. Πέρνα πάλι αργότερα."
+
+msgid "server_settings.moderation.you_haven_t_banned_anybody_nbut_if_and_w"
+msgstr "Δεν έχεις αποκλείσει κανέναν ακόμα...\nαλλά αν και όταν χρειαστεί, μην διστάσεις."
+
+msgid "server_settings.ownership.check_your_email_we_sent_you_a_verificat"
+msgstr "Έλεγξε το email σου: σου στείλαμε έναν κωδικό επαλήθευσης. Συμπλήρωσέ τον εδώ για να επιβεβαιώσεις ότι είσαι εσύ."
+
+msgid "server_settings.ownership.didn_t_receive_a_code_or_it_expired_rese"
+msgstr "Δεν έλαβες κωδικό ή έληξε; Επανάληψη αποστολής."
+
+msgid "server_settings.ownership.partnered_or_verified_servers_must_reach"
+msgstr "Οι Συνεργαζόμενοι ή οι Επαληθευμένοι διακομιστές πρέπει να επικοινωνήσουν με την ομάδα κοινότητας για τα αιτήματα μεταφοράς ιδιοκτησίας. Ωστόσο, τα προγράμματα Συνεργαζόμενων και Επαληθευμένων διακομιστών έχουν σταματήσει προσωρινά και δεν μπορούν να δεχτούν νέα αιτήματα."
+
+msgid "server_settings.ownership.verification_code_sent"
+msgstr "Ο κωδικός επαλήθευσης εστάλη."
+
+msgid "server_settings.ownership.you_didn_t_enter_the_server_name_correct"
+msgstr "Δεν καταχώρισες σωστά το όνομα του διακομιστή"
+
+msgid "server_settings.people.12_hours"
+msgstr "12 ώρες"
+
+msgid "server_settings.people.24_hours"
+msgstr "24 ώρες"
+
+msgid "server_settings.people.2_hours"
+msgstr "2 ώρες"
+
+msgid "server_settings.people.6_hours"
+msgstr "6 ώρες"
+
+msgid "server_settings.people.before_searching_we_need_to_index_this_s"
+msgstr "Πριν από την αναζήτηση, θα πρέπει να δημιουργήσουμε ευρετήριο σε αυτόν το διακομιστή. Δώσε μας λίγο χρόνο."
+
+msgid "server_settings.people.bot_invite"
+msgstr "Πρόσκληση bot"
+
+msgid "server_settings.people.create_an_invite_link_anyone_can_use_to"
+msgstr "Δημιούργησε έναν σύνδεσμο πρόσκλησης που μπορεί να χρησιμοποιήσει οποιοσδήποτε για να συμμετάσχει ή προκάλεσε φίλους απευθείας."
+
+msgid "server_settings.people.create_invite_link"
+msgstr "Δημιουργία συνδέσμου πρόσκλησης"
+
+msgid "server_settings.people.enable_invites"
+msgstr "Ενεργοποίηση προσκλήσεων"
+
+msgid "server_settings.people.engaged_in_suspected_spam_activity"
+msgstr "Συμμετείχε σε ύποπτη δραστηριότητα ανεπιθύμητων μηνυμάτων"
+
+msgid "server_settings.people.integration"
+msgstr "Ενσωμάτωση"
+
+msgid "server_settings.people.just_now"
+msgstr "μόλις τώρα"
+
+msgid "server_settings.people.manual_verification"
+msgstr "Χειροκίνητη επαλήθευση"
+
 msgid "server_settings.people.more_options"
-msgstr "περισσότερες επιλογές"
+msgstr "Περισσότερες επιλογές"
+
+msgid "server_settings.people.no_members_match_these_search_results"
+msgstr "Κανένα μέλος δεν ταιριάζει με αυτά τα αποτελέσματα αναζήτησης."
+
+msgid "server_settings.people.pause_dms"
+msgstr "Παύση άμεσων μηνυμάτων"
+
+msgid "server_settings.people.pause_invites"
+msgstr "Παύση προσκλήσεων"
+
+msgid "server_settings.people.recent_members"
+msgstr "Πρόσφατα μέλη"
+
+msgid "server_settings.people.search_by_username_or_id"
+msgstr "Αναζήτηση με όνομα χρήστη ή αναγνωριστικό"
+
+msgid "server_settings.people.security_actions"
+msgstr "Ενέργειες ασφαλείας"
+
+msgid "server_settings.people.sent_excessive_dms_to_non_friend_server"
+msgstr "Έστειλε υπερβολικά πολλά ΑΜ σε μέλη διακομιστή που δεν είναι φίλοι τις τελευταίες 24 ώρες"
+
+msgid "server_settings.people.sort"
+msgstr "Ταξινόμηση"
+
+msgid "server_settings.people.student_hub"
+msgstr "Φοιτητικό Hub"
+
+msgid "server_settings.people.temporarily_stop_new_direct_messages_fro"
+msgstr "Σταματάει προσωρινά την αποστολή νέων άμεσων μηνυμάτων μεταξύ των μελών στον διακομιστή σου. Οι φίλοι εξακολουθούν να μπορούν να ανταλλάσσουν ΑΜ μεταξύ τους, οι συντονιστές εξακολουθούν να μπορούν να στέλνουν ΑΜ στα μέλη και οι εφαρμογές σου εξακολουθούν να μπορούν να στέλνουν ΑΜ στα μέλη."
+
+msgid "server_settings.people.temporarily_stop_new_members_from_joinin"
+msgstr "Σταματάει προσωρινά τα νέα μέλη από το να συνδέονται σε αυτόν τον διακομιστή μέσω πρόσκλησης ή συνδέσμων vanity."
+
+msgid "server_settings.people.twitch_integration"
+msgstr "Twitch (Ενσωμάτωση)"
+
+msgid "server_settings.people.user_can_t_talk_in_server_until_they_cha"
+msgstr "Ο χρήστης δεν μπορεί να μιλήσει στον διακομιστή μέχρι να αλλάξει το όνομα μέλους του"
+
+msgid "server_settings.people.youtube_integration"
+msgstr "YouTube (Ενσωμάτωση)"
+
+msgid "server_settings.profile.no_inactive_channel"
+msgstr "Δεν υπάρχει κανάλι αδράνειας"
+
+msgid "server_settings.profile.no_level"
+msgstr "Κανένα Επίπεδο"
+
+msgid "server_settings.profile.no_system_messages"
+msgstr "Δεν υπάρχουν μηνύματα συστήματος"
+
+msgid "server_settings.profile.prompt_members_to_reply_to_welcome_messa"
+msgstr "Πρότρεψε τα μέλη να απαντούν στα μηνύματα καλωσορίσματος με ένα αυτοκόλλητο."
+
+msgid "server_settings.profile.remove_background"
+msgstr "Αφαίρεση φόντου"
+
+msgid "server_settings.profile.send_a_message_when_someone_boosts_this"
+msgstr "Στείλτε ένα μήνυμα όταν κάποιος ενισχύει αυτόν τον διακομιστή."
+
+msgid "server_settings.profile.send_a_random_welcome_message_when_someo"
+msgstr "Στείλτε έναν τυχαίο χαιρετισμό όταν κάποιος συνδεθεί στον διακομιστή."
+
+msgid "server_settings.profile.send_helpful_tips_for_server_setup"
+msgstr "Αποστολή βοηθητικών συμβουλών για τη ρύθμιση διακομιστή."
+
+msgid "server_settings.profile.server_invite_background"
+msgstr "Φόντο πρόσκλησης διακομιστή"
+
+msgid "server_settings.profile.show_boost_progress_bar"
+msgstr "Εμφάνιση μπάρας προόδου Ενισχύσεων"
+
+msgid "server_settings.profile.this_will_determine_whether_members_who"
+msgstr "Αυτό θα καθορίσει αν τα μέλη που δεν έχουν ορίσει ρητά τις ρυθμίσεις ειδοποιήσεών τους θα λαμβάνουν ειδοποιήσεις για κάθε μήνυμα αυτού του διακομιστή ή όχι."
+
+msgid "server_settings.profile.upload_background"
+msgstr "Φόντο μεταφόρτωσης"
+
+msgid "server_settings.profile.we_recommend_an_image_of_at_least_512x51"
+msgstr "Προτείνουμε μια εικόνα με μέγεθος τουλάχιστον 512x512."
+
+msgid "server_settings.role_is_locked_because_it_is_a_higher_ra"
+msgstr "Ο ρόλος είναι κλειδωμένος επειδή έχει υψηλότερη βαθμίδα από τον δικό σου."
+
+msgid "server_settings.role_is_locked_because_it_is_your_highes"
+msgstr "Ο ρόλος είναι κλειδωμένος επειδή είναι ο δικός σου ανώτατος ρόλος. Ζήτησε βοήθεια από ένα άτομο με υψηλότερο ρόλο ή από τον ιδιοκτήτη του διακομιστή."
+
+msgid "settings.accessibility"
+msgstr "Προσβασιμότητα"
 
 msgid "settings.account"
-msgstr "Account"
+msgstr "Λογαριασμός"
+
+msgid "settings.account.account_info"
+msgstr "Πληροφορίες λογαριασμού"
+
+msgid "settings.account.close_your_account"
+msgstr "Κλείσε τον λογαριασμό σου"
+
+msgid "settings.account.delete_account"
+msgstr "Διαγραφή λογαριασμού"
+
+msgid "settings.account.disable_account"
+msgstr "Απενεργοποίηση λογαριασμού"
+
+msgid "settings.account.disable_your_account"
+msgstr "Απενεργοποίησε τον λογαριασμό σου"
+
+msgid "settings.account.hide"
+msgstr "Απόκρυψη"
+
+msgid "settings.account.multi_factor_authentication"
+msgstr "Έλεγχος ταυτότητας πολλών παραγόντων"
+
+msgid "settings.account.password_and_security"
+msgstr "Κωδικός πρόσβασης και Ασφάλεια"
+
+msgid "settings.account.permanently_close_your_account"
+msgstr "Κλείσε μόνιμα τον λογαριασμό σου."
+
+msgid "settings.account.reveal"
+msgstr "Εμφάνιση"
+
+msgid "settings.account.status"
+msgstr "Κατάσταση λογαριασμού"
+
+msgid "settings.account.temporarily_disable_your_account"
+msgstr "Απενεργοποίησε προσωρινά τον λογαριασμό σου."
+
+msgid "settings.activity.allow_friends_to_receive_a_push_notifica"
+msgstr "Να επιτρέπεται σε φίλους να λαμβάνουν ειδοποίηση push όταν συνδέεσαι."
+
+msgid "settings.activity.allow_members_that_you_interact_with_the"
+msgstr "Επίτρεψε στα μέλη με τα οποία αλληλεπιδράς περισσότερο να λαμβάνουν μια ειδοποίηση όταν ξεκινάς ζωντανή μετάδοση σε μικρούς διακομιστές."
+
+msgid "settings.activity.automatically_share_my_activity_when_joi"
+msgstr "Αυτόματη κοινοποίηση της δραστηριότητάς μου όταν συμμετέχω σε έναν διακομιστή"
+
+msgid "settings.activity.do_not_share_in_any_servers"
+msgstr "Να μην γίνεται κοινοποίηση σε κανέναν διακομιστή"
+
+msgid "settings.activity.server_settings_ignored_when_not_sharing"
+msgstr "Οι ρυθμίσεις διακομιστή αγνοούνται όταν δεν γίνεται κοινοποίηση"
+
+msgid "settings.activity.share_activity_information_from_games_an"
+msgstr "Κοινοποίηση δεδομένων δραστηριότητας από παιχνίδια και συνδεδεμένες εφαρμογές που χρησιμοποιώ, συμπεριλαμβανομένου του πότε και πώς συμμετέχω."
+
+msgid "settings.activity.share_in_all_servers"
+msgstr "Κοινοποίηση σε όλους τους διακομιστές"
+
+msgid "settings.activity.share_in_servers_with_200_or_fewer_membe"
+msgstr "Κοινοποίηση σε διακομιστές με 200 ή λιγότερα μέλη"
+
+msgid "settings.activity.share_my_activity"
+msgstr "Κοινοποίηση της δραστηριότητάς μου"
+
+msgid "settings.activity.share_when_i_come_online"
+msgstr "Κοινοποίηση όταν συνδέομαι"
+
+msgid "settings.activity.share_when_i_start_streaming"
+msgstr "Κοινοποίηση όταν ξεκινώ ζωντανή μετάδοση"
+
+msgid "settings.activity.show_fewer_servers"
+msgstr "Εμφάνιση λιγότερων διακομιστών"
+
+msgid "settings.activity.toggle_all_off"
+msgstr "Απενεργοποίηση όλων"
+
+msgid "settings.activity.toggle_all_on"
+msgstr "Ενεργοποίηση όλων"
+
+msgid "settings.activity.what_activity_i_share"
+msgstr "Ποια δραστηριότητα κοινοποιώ"
+
+msgid "settings.activity.where_i_share_activity"
+msgstr "Πού κοινοποιώ δραστηριότητα"
+
+msgid "settings.activity.your_activity_is_always_shared_with_your"
+msgstr "Η δραστηριότητά σου κοινοποιείται πάντα στους φίλους σου."
+
+msgid "settings.activity_privacy"
+msgstr "Απόρρητο δραστηριότητας"
+
+msgid "settings.advanced.show_diagnostic_settings"
+msgstr "Εμφάνιση ρυθμίσεων διαγνωστικών"
+
+msgid "settings.appearance.app_icon"
+msgstr "Εικονίδιο εφαρμογής"
+
+msgid "settings.appearance.chat_box"
+msgstr "Πλαίσιο συνομιλίας"
+
+msgid "settings.appearance.colours"
+msgstr "Χρώματα"
+
+msgid "settings.appearance.default_themes"
+msgstr "Προεπιλεγμένα θέματα"
+
+msgid "settings.appearance.select_a_language"
+msgstr "Επιλέξτε Γλώσσα"
+
+msgid "settings.appearance.show_send_message_button"
+msgstr "Εμφάνιση κουμπιού αποστολής μηνύματος"
+
+msgid "settings.appearance.streamer_mode"
+msgstr "Λειτουργία ζωντανής ροής"
+
+msgid "settings.billing"
+msgstr "Τιμολόγηση"
+
+msgid "settings.billing.payment_methods"
+msgstr "Μέθοδοι Πληρωμής"
+
+msgid "settings.blocked.blocked_accounts"
+msgstr "Αποκλεισμένοι λογαριασμοί"
+
+msgid "settings.blocked.ignore_block"
+msgstr "Αγνόηση και αποκλεισμός"
+
+msgid "settings.blocked.ignored_accounts"
+msgstr "Αγνοημένοι λογαριασμοί"
 
 msgid "settings.camera.camera"
 msgstr "Κάμερα"
 
+msgid "settings.camera.test_video"
+msgstr "Δοκιμή βίντεο"
+
+msgid "settings.connected_apps"
+msgstr "Συνδεδεμένες εφαρμογές"
+
+msgid "settings.data_privacy"
+msgstr "Δεδομένα και Απόρρητο"
+
+msgid "settings.data_privacy.how_discord_uses_data"
+msgstr "Πώς χρησιμοποιεί το Discord τα δεδομένα μου"
+
+msgid "settings.default_keybinds.add_reaction"
+msgstr "Προσθήκη αντίδρασης"
+
+msgid "settings.default_keybinds.default_keybinds"
+msgstr "Προεπιλεγμένες συντομεύσεις"
+
+msgid "settings.default_keybinds.drag_and_drop"
+msgstr "Σύρε και Άφησε"
+
+msgid "settings.default_keybinds.edit_message"
+msgstr "Επεξεργασία μηνύματος"
+
+msgid "settings.default_keybinds.miscellaneous"
+msgstr "Διάφορα"
+
+msgid "settings.default_keybinds.navigate_forward_and_backward_in_page_hi"
+msgstr "Πλοήγηση προς τα εμπρός και προς τα πίσω στο ιστορικό σελίδων"
+
 msgid "settings.default_keybinds.navigation"
-msgstr "πλοήγηση"
+msgstr "Πλοήγηση"
+
+msgid "settings.default_keybinds.open_context_menu"
+msgstr "Άνοιγμα σχετικού μενού"
+
+msgid "settings.default_keybinds.show_keyboard_shortcuts_list"
+msgstr "Εμφάνιση λίστας συντομεύσεων πληκτρολογίου"
+
+msgid "settings.default_keybinds.start_drag_and_drop"
+msgstr "Ξεκίνα να σύρεις και να αφήνεις"
+
+msgid "settings.default_keybinds.these_shortcuts_work_when_focused_on_a_m"
+msgstr "Αυτές οι συντομεύσεις λειτουργούν όταν βρίσκεσαι σε ένα μήνυμα."
+
+msgid "settings.default_keybinds.toggle_emoji_picker"
+msgstr "Εναλλαγή επιλογέα emoji"
+
+msgid "settings.default_keybinds.toggle_gif_picker"
+msgstr "Εναλλαγή επιλογέα GIF"
+
+msgid "settings.default_keybinds.toggle_mute"
+msgstr "Εναλλαγή σίγασης"
+
+msgid "settings.default_keybinds.toggle_quickswitcher"
+msgstr "Εναλλαγή QuickSwitcher"
+
+msgid "settings.default_keybinds.upload_a_file"
+msgstr "Μεταφόρτωση αρχείου"
+
+msgid "settings.default_keybinds.voice_and_video"
+msgstr "Φωνή και Βίντεο"
+
+msgid "settings.developer.developer_mode"
+msgstr "Λειτουργία προγραμματιστή"
+
+msgid "settings.devices.mic_test"
+msgstr "Δοκιμή μικροφώνου"
 
 msgid "settings.devices.microphone"
 msgstr "Μικρόφωνο"
 
+msgid "settings.devices.microphone_volume"
+msgstr "Ένταση μικροφώνου"
+
+msgid "settings.devices.playing_back_your_beautiful_voice"
+msgstr "Αναπαράγουμε τη μαγευτική φωνή σας"
+
+msgid "settings.devices.speaker_volume"
+msgstr "Ένταση ηχείου"
+
+msgid "settings.devices.stop_testing"
+msgstr "Διακοπή Δοκιμής"
+
+msgid "settings.edit_profiles"
+msgstr "Επεξεργασία προφίλ"
+
+msgid "settings.editor.back_to_settings"
+msgstr "Επιστροφή στις ρυθμίσεις"
+
+msgid "settings.editor.color_intensity"
+msgstr "Ένταση χρώματος"
+
+msgid "settings.editor.dark_mode"
+msgstr "Σκοτεινή λειτουργία"
+
+msgid "settings.editor.gradient_direction"
+msgstr "Κατεύθυνση διαβάθμισης"
+
+msgid "settings.editor.light_mode"
+msgstr "Φωτεινή λειτουργία"
+
 msgid "settings.editor.reset"
 msgstr "Επαναφορά"
+
+msgid "settings.experience"
+msgstr "Εμπειρία"
+
+msgid "settings.footer.whats_new"
+msgstr "Τι νέα;"
+
+msgid "settings.games.add_game"
+msgstr "Προσθήκη παιχνιδιού"
+
+msgid "settings.games.added_games"
+msgstr "Προστιθέμενα παιχνίδια"
+
+msgid "settings.games.current_game"
+msgstr "Τρέχον παιχνίδι"
+
+msgid "settings.games.no_games_added"
+msgstr "Κανένα προστιθέμενο παιχνίδι"
+
+msgid "settings.games.now_playing"
+msgstr "Τώρα παίζει!"
+
+msgid "settings.games_apps"
+msgstr "Παιχνίδια και Εφαρμογές"
+
+msgid "settings.general.enable_hardware_acceleration"
+msgstr "Ενεργοποίηση Hardware Acceleration (επιτάχυνση υλικού)"
+
+msgid "settings.general.hardware_acceleration_is_disabled_which"
+msgstr "Η επιτάχυνση υλικού είναι απενεργοποιημένη, γεγονός που υποβαθμίζει την απόδοση του συστήματος και την ποιότητα εικόνας."
+
+msgid "settings.gift_inventory.redeem_codes"
+msgstr "Εξαργύρωση Κωδικών"
+
+msgid "settings.keybinds.add_a_keybind"
+msgstr "Προσθήκη συντόμευσης"
+
+msgid "settings.keybinds.custom_keybinds"
+msgstr "Προσαρμοσμένες συντομεύσεις"
+
+msgid "settings.keybinds.disable_keybind"
+msgstr "Απενεργοποίηση συντόμευσης"
+
+msgid "settings.keybinds.edit_keybind"
+msgstr "Επεξεργασία συντόμευσης"
+
+msgid "settings.keybinds.enable_keybind"
+msgstr "Ενεργοποίηση συντόμευσης"
+
+msgid "settings.keybinds.keybind"
+msgstr "Συντόμευση"
+
+msgid "settings.keybinds.keybind_action"
+msgstr "Ενέργεια συντόμευσης"
+
+msgid "settings.keybinds.keybinds_are_custom_keyboard_shortcuts_t"
+msgstr "Οι συντομεύσεις είναι προσαρμοσμένες συντομεύσεις πληκτρολογίου που σου επιτρέπουν να εκτελείς συγκεκριμένες ενέργειες στο Discord χωρίς να χρειάζεται να κάνεις κλικ μέσα από τα μενού."
+
+msgid "settings.keybinds.remove_keybind"
+msgstr "Αφαίρεση συντόμευσης"
+
+msgid "settings.keybinds.you_haven_t_added_any_custom_keybinds_ye"
+msgstr "Δεν έχεις προσθέσει ακόμη καμία προσαρμοσμένη συντόμευση."
+
+msgid "settings.language_time"
+msgstr "Γλώσσα και Ώρα"
+
+msgid "settings.log_out_question"
+msgstr "Είσαι σίγουρος ότι θες να αποσυνδεθείς;"
+
+msgid "settings.messages.12_hour"
+msgstr "12ωρο"
+
+msgid "settings.messages.24_hour"
+msgstr "24ωρο"
+
+msgid "settings.messages.adjust_the_size_of_the_chat_font"
+msgstr "Ρύθμισε το μέγεθος της γραμματοσειράς της συνομιλίας."
+
+msgid "settings.messages.adjust_the_spacing_between_message_group"
+msgstr "Ρύθμισε την απόσταση μεταξύ των ομάδων μηνυμάτων."
+
+msgid "settings.messages.always_animate"
+msgstr "Να εμφανίζεται πάντα κίνηση"
+
+msgid "settings.messages.always_underline_links"
+msgstr "Πάντα να υπογραμμίζεις τους συνδέσμους"
+
+msgid "settings.messages.animate_on_interaction"
+msgstr "Κίνηση μετά από αλληλεπίδραση"
+
+msgid "settings.messages.apply_saturation_setting_to_custom_color"
+msgstr "Εφαρμογή της ρύθμισης κορεσμού στα προσαρμοσμένα χρώματα"
+
+msgid "settings.messages.enable_reduced_motion"
+msgstr "Ενεργοποίηση μειωμένης κίνησης"
+
+msgid "settings.messages.faster"
+msgstr "Πιο γρήγορα"
+
+msgid "settings.messages.in_names"
+msgstr "Στα ονόματα"
+
+msgid "settings.messages.make_links_stand_out_more"
+msgstr "Κάνε τους συνδέσμους να ξεχωρίζουν περισσότερο."
+
+msgid "settings.messages.minimum_notification_duration"
+msgstr "Ελάχιστη διάρκεια ειδοποίησης"
+
+msgid "settings.messages.never_animate"
+msgstr "Να μην εμφανίζεται ποτέ η κίνηση"
+
+msgid "settings.messages.play_animated_emoji"
+msgstr "Αναπαραγωγή κινούμενων emoji"
+
+msgid "settings.messages.play_sticker_animations"
+msgstr "Αναπαραγωγή κινούμενων αυτοκόλλητων"
+
+msgid "settings.messages.reduced_motion"
+msgstr "Μειωμένη κίνηση"
+
+msgid "settings.messages.saturation"
+msgstr "Κορεσμός"
+
+msgid "settings.messages.show_embeds_and_link_previews"
+msgstr "Εμφάνιση ενσωματώσεων και προεπισκοπήσεων συνδέσμων"
+
+msgid "settings.messages.show_emoji_reactions"
+msgstr "Εμφάνιση αντιδράσεων emoji"
+
+msgid "settings.messages.show_image_descriptions"
+msgstr "Εμφάνιση περιγραφών εικόνας"
+
+msgid "settings.messages.show_on_off_indicators"
+msgstr "Εμφάνιση δεικτών ενεργοποίησης/απενεργοποίησης"
+
+msgid "settings.messages.slower"
+msgstr "Πιο αργά"
+
+msgid "settings.messages.space_between_message_groups"
+msgstr "Κενό ανάμεσα στις ομάδες μηνύματος"
+
+msgid "settings.messages.spacious"
+msgstr "Ευρύχωρη"
+
+msgid "settings.messages.text_readability"
+msgstr "Αναγνωσιμότητα κειμένου"
+
+msgid "settings.messages.text_size_in_chat"
+msgstr "Μέγεθος κειμένου στη συνομιλία"
+
+msgid "settings.messages.time_format"
+msgstr "Μορφή ώρας"
+
+msgid "settings.messages.visual_density"
+msgstr "Οπτική πυκνότητα"
+
+msgid "settings.messages.what_happened_to_all_the_beans"
+msgstr "τι συνέβη σε όλα τα φασόλια"
 
 msgid "settings.messages.zoom_level"
 msgstr "Επίπεδο εστίασης"
 
+msgid "settings.messaging.all_servers"
+msgstr "Όλοι οι διακομιστές"
+
+msgid "settings.messaging.allow_dms_and_friend_requests_from_other"
+msgstr "Να επιτρέπονται τα ΑΜ και τα αιτήματα φιλίας από άλλα μέλη σε αυτόν τον διακομιστή"
+
+msgid "settings.messaging.allow_dms_and_friend_requests_from_other_2"
+msgstr "Να επιτρέπονται τα ΑΜ και τα αιτήματα φιλίας από άλλα μέλη του διακομιστή"
+
+msgid "settings.messaging.allow_dms_from_other_members_in_this_ser"
+msgstr "Να επιτρέπονται τα ΑΜ από άλλα μέλη σε αυτόν τον διακομιστή"
+
+msgid "settings.messaging.allow_friend_requests_from"
+msgstr "Αποδοχή αιτημάτων φιλίας από..."
+
+msgid "settings.messaging.authorised_apps"
+msgstr "Εξουσιοδοτημένες εφαρμογές"
+
+msgid "settings.messaging.automatically_filter_suspected_spam_mess"
+msgstr "Αυτόματο φιλτράρισμα πιθανών ανεπιθύμητων μηνυμάτων"
+
+msgid "settings.messaging.connected_games"
+msgstr "Συνδεδεμένα παιχνίδια"
+
+msgid "settings.messaging.content_filters"
+msgstr "Φίλτρα περιεχομένου"
+
+msgid "settings.messaging.control_who_can_send_you_friend_requests"
+msgstr "Έλεγξε ποιος μπορεί να σου στείλει αιτήματα φιλίας και πώς εμφανίζονται."
+
+msgid "settings.messaging.direct_message_dm_permissions"
+msgstr "Άδειες άμεσων μηνυμάτων (ΑΜ)"
+
+msgid "settings.messaging.direct_messages_and_friend_requests"
+msgstr "Άμεσα μηνύματα και Αιτήματα φιλίας"
+
+msgid "settings.messaging.discord_can_filter_out_some_messages_tha"
+msgstr "Το Discord μπορεί να φιλτράρει ορισμένα μηνύματα που ενδέχεται να είναι ανεπιθύμητα. Αυτά τα μηνύματα μεταφέρονται στα εισερχόμενα ανεπιθύμητης αλληλογραφίας σου."
+
+msgid "settings.messaging.do_you_want_to_also_apply_this_change_to"
+msgstr "Θέλεις να εφαρμόσεις αυτή την αλλαγή και σε όλους τους υπάρχοντες διακομιστές σου; Μπορείς επίσης να απενεργοποιήσεις τα άμεσα μηνύματα σε μεμονωμένους διακομιστές μεταβαίνοντας στη σελίδα ρυθμίσεων του κάθε διακομιστή."
+
+msgid "settings.messaging.do_you_want_to_also_apply_this_change_to_2"
+msgstr "Θέλεις να εφαρμόσεις αυτή την αλλαγή και σε όλους τους υπάρχοντες διακομιστές σου; Μπορείς επίσης να απενεργοποιήσεις τα αιτήματα μηνυμάτων σε μεμονωμένους διακομιστές μεταβαίνοντας στη σελίδα ρυθμίσεων του κάθε διακομιστή."
+
+msgid "settings.messaging.don_t_filter_spam"
+msgstr "Χωρίς φιλτράρισμα των ανεπιθύμητων μηνυμάτων"
+
+msgid "settings.messaging.everyone"
+msgstr "Όλοι"
+
+msgid "settings.messaging.filter_all_spam"
+msgstr "Φιλτράρισμα όλων των ανεπιθύμητων μηνυμάτων"
+
+msgid "settings.messaging.filter_messages_from_non_friends_recomme"
+msgstr "Φιλτράρισμα μηνυμάτων από άτομα που δεν είναι φίλοι (προτεινόμενο)"
+
+msgid "settings.messaging.filter_messages_from_server_members_you"
+msgstr "Να φιλτράρονται τα μηνύματα από μέλη του διακομιστή που ενδέχεται να μην γνωρίζεις."
+
+msgid "settings.messaging.friend_of_friends"
+msgstr "Φίλος φίλων"
+
+msgid "settings.messaging.friend_request_permissions"
+msgstr "Άδειες αιτημάτων φιλίας"
+
+msgid "settings.messaging.manage_your_games_in_authorised_apps"
+msgstr "Διαχειρίσου τα παιχνίδια σου στις Εξουσιοδοτημένες εφαρμογές"
+
+msgid "settings.messaging.message_requests_2"
+msgstr "Αιτήματα μηνυμάτων"
+
+msgid "settings.messaging.messaging_in_connected_games"
+msgstr "Μηνύματα σε συνδεδεμένα παιχνίδια"
+
 msgid "settings.messaging.no"
 msgstr "Όχι"
+
+msgid "settings.messaging.server_members"
+msgstr "Μέλη διακομιστή"
+
+msgid "settings.messaging.server_members_can_only_send_you_friend"
+msgstr "Τα μέλη διακομιστή μπορούν να σου στέλνουν αιτήματα φιλίας μόνο από διακομιστές όπου επιτρέπεις επίσης Άμεσα Μηνύματα."
+
+msgid "settings.messaging.server_privacy"
+msgstr "Απόρρητο διακομιστή"
+
+msgid "settings.messaging.spam_filters"
+msgstr "Φίλτρα ανεπιθύμητων μηνυμάτων"
 
 msgid "settings.messaging.yes"
 msgstr "Ναι"
 
+msgid "settings.messaging_permissions"
+msgstr "Άδειες μηνυμάτων"
+
 msgid "settings.messengers.code"
 msgstr "κώδικας"
+
+msgid "settings.nitro"
+msgstr "Nitro"
 
 msgid "settings.notifications"
 msgstr "ειδοποιήσεις"
 
+msgid "settings.notifications.badges"
+msgstr "Εμβλήματα"
+
+msgid "settings.notifications.enable_desktop_notifications"
+msgstr "Ενεργοποίηση ειδοποιήσεων επιφάνειας εργασίας"
+
+msgid "settings.notifications.enable_taskbar_flashing"
+msgstr "Ενεργοποίηση γραμμής εργασιών που αναβοσβήνει"
+
+msgid "settings.notifications.enable_unread_message_badge"
+msgstr "Ενεργοποίηση σήματος μη αναγνωσμένων μηνυμάτων"
+
+msgid "settings.notifications.friends_come_online"
+msgstr "Φίλοι συνδέονται"
+
+msgid "settings.notifications.hide_advanced_notification_settings"
+msgstr "Απόκρυψη προχωρημένων ρυθμίσεων ειδοποιήσεων"
+
+msgid "settings.notifications.mobile_notification_delay"
+msgstr "Καθυστέρηση ειδοποιήσεων κινητού"
+
+msgid "settings.notifications.show_advanced_notification_settings"
+msgstr "Εμφάνιση προχωρημένων ρυθμίσεων ειδοποιήσεων"
+
+msgid "settings.notifications.shows_a_red_badge_on_the_app_icon_when_y"
+msgstr "Εμφανίζει ένα κόκκινο σήμα στο εικονίδιο της εφαρμογής όταν έχεις αδιάβαστα μηνύματα."
+
+msgid "settings.plugins.installed"
+msgstr "Εγκαταστάθηκε"
+
+msgid "settings.profile.advanced_mode_give_me_all_the_buttons_an"
+msgstr "Λειτουργία για προχωρημένους: δώσε μου όλα τα κουμπάκια!"
+
+msgid "settings.profile.automatic_gain_control"
+msgstr "Αυτόματος έλεγχος ενίσχυσης"
+
+msgid "settings.profile.automatically_adjust_microphone_volume_t"
+msgstr "Ρύθμισε αυτόματα την ένταση του μικροφώνου ώστε ο ήχος να είναι καθαρός και σταθερός."
+
+msgid "settings.profile.bypass_system_audio_input_processing"
+msgstr "Παράκαμψη της επεξεργασίας εισόδου ήχου του συστήματος"
+
+msgid "settings.profile.controls_how_much_sound_discord_transmits"
+msgstr "Ελέγχει πόσο ήχο μεταδίδει το Discord από το μικρόφωνό σου."
+
+msgid "settings.profile.echo_cancellation"
+msgstr "Ακύρωση ηχούς"
+
+msgid "settings.profile.hide_advanced_voice_settings"
+msgstr "Απόκρυψη προχωρημένων ρυθμίσεων ομιλίας"
+
+msgid "settings.profile.input_profile"
+msgstr "Προφίλ εισόδου"
+
+msgid "settings.profile.input_sensitivity"
+msgstr "Ευαισθησία εισόδου"
+
+msgid "settings.profile.noise_suppression"
+msgstr "Καταστολή θορύβου"
+
+msgid "settings.profile.pure_audio_open_mic_with_no_processing"
+msgstr "Καθαρός ήχος: ανοιχτό μικρόφωνο χωρίς επεξεργασία"
+
+msgid "settings.profile.push_to_talk_keybind"
+msgstr "Συντόμευση Push-to-Talk"
+
+msgid "settings.profile.show_advanced_voice_settings"
+msgstr "Εμφάνιση προχωρημένων ρυθμίσεων ομιλίας"
+
+msgid "settings.profile.studio"
+msgstr "Στούντιο"
+
+msgid "settings.profile.voice_isolation"
+msgstr "Απομόνωση φωνής"
+
+msgid "settings.registered_games"
+msgstr "Καταχωρημένα παιχνίδια"
+
+msgid "settings.soundboard.choose_a_server"
+msgstr "Επιλογή διακομιστή"
+
+msgid "settings.soundboard.soundboard_volume"
+msgstr "Ένταση soundboard"
+
+msgid "settings.soundboard.the_sound_used_has_been_removed_from_the"
+msgstr "Ο ήχος που χρησιμοποιήθηκε αφαιρέθηκε από τον διακομιστή από τον οποίο προήλθε. Επίλεξε άλλον ήχο."
+
+msgid "settings.sounds.disable_all_notification_sounds"
+msgstr "Απενεργοποίηση όλων των ήχων ειδοποιήσεων"
+
+msgid "settings.sounds.enable_disable_sounds_for_new_messages_a"
+msgstr "Ενεργοποίησε/απενεργοποίησε τους ήχους για νέα μηνύματα και εισερχόμενες κλήσεις."
+
+msgid "settings.sounds.incoming_ring"
+msgstr "Εισερχόμενη κλήση"
+
+msgid "settings.sounds.new_message"
+msgstr "Νέο μήνυμα"
+
+msgid "settings.sounds.stream_started"
+msgstr "Η ζωντανή μετάδοση ξεκίνησε"
+
+msgid "settings.sounds.stream_stopped"
+msgstr "Η ζωντανή μετάδοση σταμάτησε"
+
+msgid "settings.sounds.user_join"
+msgstr "Σύνδεση χρήστη"
+
+msgid "settings.sounds.user_leave"
+msgstr "Αποσύνδεση χρήστη"
+
+msgid "settings.sounds.viewer_join"
+msgstr "Ένας θεατής προστέθηκε"
+
+msgid "settings.sounds.viewer_leave"
+msgstr "Ένας θεατής αποχώρησε"
+
+msgid "settings.sounds.volume"
+msgstr "Ένταση ήχου"
+
+msgid "settings.streaming.allows_others_to_see_a_preview_of_your_s"
+msgstr "Επιτρέπει στους άλλους να δουν μια προεπισκόπηση της ζωντανής μετάδοσής σου πριν συνδεθούν."
+
+msgid "settings.streaming.show_stream_previews"
+msgstr "Εμφάνιση προεπισκοπήσεων ζωντανής μετάδοσης"
+
 msgid "settings.system"
 msgstr "Σύστημα"
+
+msgid "settings.view.make_discord_yours_only_with_nitro"
+msgstr "Κάνε το Discord δικό σου. Μόνο με το Nitro."
+
+msgid "settings.view.preview_theme"
+msgstr "Προεπισκόπηση θέματος"
+
+msgid "settings.voice_video"
+msgstr "Φωνή & Βίντεο"
+
+msgid "sidebar.dms.official"
+msgstr "ΕΠΙΣΗΜΟ"
+
+msgid "sidebar.top.boost_goal"
+msgstr "Στόχος Ενίσχυσης"
+
+msgid "sidebar.top.channels_and_roles"
+msgstr "Κανάλια και ρόλοι"
+
+msgid "sidebar.voice.connected_on_another_client"
+msgstr "Σύνδεση σε άλλο πρόγραμμα-πελάτη"
+
+msgid "signin.account_disabled"
+msgstr "Ο λογαριασμός απενεργοποιήθηκε"
+
+msgid "signin.account_scheduled_for_deletion"
+msgstr "Ο λογαριασμός έχει προγραμματιστεί για διαγραφή"
+
+msgid "signin.check_your_phone"
+msgstr "Τσέκαρε το κινητό σου!"
+
+msgid "signin.email_or_phone"
+msgstr "Email ή αριθμός τηλεφώνου"
+
+msgid "signin.enter_2fa_verification_code"
+msgstr "Καταχώρισε τον κωδικό επαλήθευσης ελέγχου ταυτότητας δύο παραγόντων"
+
+msgid "signin.field_required"
+msgstr "Αυτό το πεδίο είναι υποχρεωτικό."
+
+msgid "signin.forgot_your_password"
+msgstr "Ξέχασες τον κωδικό σου;"
+
+msgid "signin.log_in_with_qr_code"
+msgstr "Σύνδεση με κωδικό QR"
+
+msgid "signin.multi_factor_authentication"
+msgstr "Έλεγχος ταυτότητας πολλών παραγόντων"
+
+msgid "signin.need_an_account"
+msgstr "Χρειάζεσαι λογαριασμό;"
+
+msgid "signin.not_me_start_over"
+msgstr "Δεν είμαι εγώ, ξεκίνα από την αρχή"
+
+msgid "signin.or_sign_in_with_a_passkey"
+msgstr "Ή συνδέσου με passkey"
+
+msgid "signin.password"
+msgstr "Κωδικός πρόσβασης"
+
+msgid "signin.register"
+msgstr "Εγγραφή"
+
+msgid "signin.restore_account"
+msgstr "Επαναφορά λογαριασμού"
+
+msgid "signin.so_excited_to_see_you_again"
+msgstr "Χαιρόμαστε πολύ που σε ξαναβλέπουμε!"
+
+msgid "signin.use_a_backup_code"
+msgstr "Χρήση εφεδρικού κωδικού"
+
+msgid "signin.use_a_code_sent_to_your_phone"
+msgstr "Χρησιμοποίησε έναν κωδικό που στάλθηκε στο κινητό σου"
+
+msgid "signin.welcome_back"
+msgstr "Καλωσόρισες και πάλι!"
+
+msgid "spelling.add_to_dictionary"
+msgstr "Προσθήκη στο λεξικό"
+
+msgid "standard_theme.ash"
+msgstr "Στάχτη"
+
+msgid "status.dnd_description"
+msgstr "Δεν θα λαμβάνεις ειδοποιήσεις στην επιφάνεια εργασίας"
+
+msgid "status.do_not_disturb"
+msgstr "Μην ενοχλείτε"
+
+msgid "status.for_15_minutes"
+msgstr "Για 15 λεπτά"
+
+msgid "status.for_1_hour"
+msgstr "Για 1 ώρα"
+
+msgid "status.for_24_hours"
+msgstr "Για 24 ώρες"
+
+msgid "status.for_3_days"
+msgstr "Για 3 ημέρες"
+
+msgid "status.for_8_hours"
+msgstr "Για 8 ώρες"
+
+msgid "status.forever"
+msgstr "Για πάντα"
+
+msgid "status.idle"
+msgstr "Αδρανής"
+
+msgid "status.invisible"
+msgstr "Αόρατος"
+
+msgid "status.invisible_description"
+msgstr "Θα εμφανίζεσαι αποσυνδεδεμένος"
+
+msgid "status.playing"
+msgstr "Παίζει"
 
 msgid "status.today"
 msgstr "Σήμερα"
 
+msgid "status.user_settings"
+msgstr "Ρυθμίσεις χρήστη"
+
+msgid "switcher.1_week"
+msgstr "1 εβδομάδα"
+
+msgid "switcher.2_weeks"
+msgstr "2 εβδομάδες"
+
+msgid "switcher.3_days"
+msgstr "3 ημέρες"
+
+msgid "switcher.add_another_answer"
+msgstr "Προσθήκη άλλης απάντησης"
+
+msgid "switcher.allow_multiple_answers"
+msgstr "Να επιτρέπονται πολλαπλές απαντήσεις"
+
+msgid "switcher.create_a_poll"
+msgstr "Δημιούργησε μια ψηφοφορία"
+
+msgid "switcher.previous_channels"
+msgstr "Προηγούμενα κανάλια"
+
+msgid "switcher.what_question_do_you_want_to_ask"
+msgstr "Ποια ερώτηση θέλεις να κάνεις;"
+
+msgid "switcher.where_would_you_like_to_go"
+msgstr "Πού θα ήθελες να πας;"
+
+msgid "tag_card.private_server"
+msgstr "Ιδιωτικός διακομιστής"
+
+msgid "tag_card.the_server_has_limited_who_can_see_this"
+msgstr "Ο διακομιστής περιορίζει το ποιος μπορεί να δει αυτό το προφίλ."
+
+msgid "tag_card.unable_to_load_server_profile"
+msgstr "Δεν ήταν δυνατή η φόρτωση του προφίλ διακομιστή"
+
+msgid "tag_card.unknown_server"
+msgstr "Άγνωστος διακομιστής"
+
+msgid "thread.any_changes_you_made_will_be_lost_if_you"
+msgstr "Οι αλλαγές που έκανες θα χαθούν αν φύγεις τώρα."
+
+msgid "thread.are_you_sure_you_want_to_go"
+msgstr "Σίγουρα θέλεις να φύγεις;"
+
+msgid "thread.back_to_editing"
+msgstr "Πίσω στην επεξεργασία"
+
+msgid "thread.enter_a_message_to_start_the_conversatio"
+msgstr "Γράψε ένα μήνυμα για να ξεκινήσεις τη συζήτηση!"
+
+msgid "thread.exit"
+msgstr "Έξοδος"
+
+msgid "thread.new_thread"
+msgstr "Νέο νήμα"
+
+msgid "thread.only_people_you_invite_and_moderators_ca"
+msgstr "Μόνο άτομα που προσκαλείς και συντονιστές μπορούν να δουν"
+
+msgid "thread.private_thread"
+msgstr "Ιδιωτικό νήμα"
+
+msgid "timeline.view.jump_to_original_message"
+msgstr "Μετάβαση στο αρχικό μήνυμα"
+
+msgid "timeline.view.jump_to_present"
+msgstr "Μετάβαση στο παρόν"
+
+msgid "timeline.view.this_is_the_beginning_of_this_server"
+msgstr "Αυτή είναι η αρχή αυτού του διακομιστή."
+
+msgid "timeline.view.you_are_viewing_a_reply"
+msgstr "Βλέπεις μια απάντηση."
+
+msgid "timeline.view.you_re_viewing_older_messages"
+msgstr "Βλέπεις παλαιότερα μηνύματα"
+
 msgid "uploads.got_it"
 msgstr "Κατάλαβα!"
+
+msgid "uploads.you_can_add_comments_before_uploading"
+msgstr "Μπορείς να προσθέσεις σχόλια πριν από τη μεταφόρτωση."
+
+msgid "window_bar.help"
+msgstr "Βοήθεια"
+
+msgid "window_bar.inbox"
+msgstr "Εισερχόμενα"
+
+msgid "window_bar.jump_to_message"
+msgstr "Μετάβαση στο μήνυμα"
+
+msgid "window_bar.mark_all_as_read"
+msgstr "Επισήμανση όλων ως αναγνωσμένων"
+
+msgid "window_bar.unreads"
+msgstr "Μη αναγνωσμένα"

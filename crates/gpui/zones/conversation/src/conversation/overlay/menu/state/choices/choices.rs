@@ -5,6 +5,8 @@ use selixyyap_core::{
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub(in crate::conversation::overlay::menu) enum Choice {
+    Resend,
+    Discard,
     AddReaction,
     ViewReactions,
     Edit,
@@ -57,11 +59,14 @@ impl Choices {
     pub(super) fn allowed(message: &ChatMessage, rights: Rights) -> Option<Self> {
         let sent = message.delivery == Delivery::Sent;
         let writes = rights.writes;
+        let failed = message.delivery == Delivery::Failed;
+        let unsent = failed || message.delivery == Delivery::Waiting;
         let pin = Choice::Pin {
             pinned: message.pinned,
         };
         let reacts = message.can_react && sent && rights.reacts;
         let rows: Vec<Choice> = [
+            (failed, Choice::Resend),
             (reacts, Choice::AddReaction),
             (!message.reactions.is_empty(), Choice::ViewReactions),
             (message.can_edit && writes, Choice::Edit),
@@ -72,8 +77,9 @@ impl Choices {
             (message.can_pin && sent, pin),
             (rights.unread, Choice::MarkUnread),
             (rights.linked, Choice::CopyLink),
-            (rights.report, Choice::Report),
             (message.can_delete && writes, Choice::Delete),
+            (unsent, Choice::Discard),
+            (rights.report, Choice::Report),
             (rights.linked, Choice::CopyId),
         ]
         .into_iter()

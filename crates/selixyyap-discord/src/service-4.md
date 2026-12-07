@@ -135,8 +135,8 @@ Profile effects fetched lately, oldest first.
 
 ## `Discord::frames`
 
-The layers of the profile frames asked for, by SKU; none for one the
-shop has no frame for. They're a few addresses each.
+The profile frames asked for, by SKU; none for one the shop has no
+frame for. They're a few addresses and numbers each.
 
 ## `Discord::listed_threads`
 

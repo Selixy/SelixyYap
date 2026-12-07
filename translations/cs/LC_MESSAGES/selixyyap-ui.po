@@ -3,11 +3,464 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language: cs\n"
 
+msgid "Add Reactions"
+msgstr "Přidat reakce"
+
+msgid "Administrator"
+msgstr "Administrátor"
+
+msgid "Advanced Permissions"
+msgstr "Pokročilá oprávnění"
+
+msgid "Allow members to change this server's name, switch regions, view all invites, add apps to this server and create and update AutoMod rules."
+msgstr "Umožni členům měnit název tohoto serveru, přepínat oblasti, zobrazovat všechny pozvánky, přidávat na tento server aplikace a vytvářet a aktualizovat pravidla funkce AutoMod."
+
+msgid "Allow members to create invite-only threads in this channel."
+msgstr "Umožní členům vytvářet v tomto kanálu vlákna pouze pro zvané."
+
+msgid "Allow members to create invite-only threads."
+msgstr "Umožní členům vytvářet vlákna pouze pro zvané."
+
+msgid "Allow members to create threads that everyone in a channel can view."
+msgstr "Umožní členům vytvářet vlákna viditelná pro všechny v kanálu."
+
+msgid "Allow members to create threads that everyone in this channel can view."
+msgstr "Umožní členům vytvářet vlákna viditelná pro všechny v tomto kanálu."
+
+msgid "Allow members to send messages in text channels and create posts in forum channels."
+msgstr "Umožňuje členům posílat zprávy v textových kanálech a vytvářet příspěvky v kanálech pro fóra."
+
+msgid "Allow members to send messages in threads and in posts on forum channels."
+msgstr "Umožňuje členům posílat zprávy ve vláknech a příspěvcích v rámci kanálů pro fóra."
+
+msgid "Allow members to send messages in threads under this channel."
+msgstr "Umožní členům posílat zprávy ve vláknech pod tímto kanálem."
+
+msgid "Allows apps that members have added to their account to post messages in this channel. When disabled, the messages will be private."
+msgstr "Umožňuje posílat zprávy v tomto kanálu aplikacím, které si členové přidali do svých účtů. Pokud je tato funkce vypnutá, zprávy budou soukromé."
+
+msgid "Allows apps that members have added to their account to post messages. When disabled, the messages will be private."
+msgstr "Umožňuje posílat zprávy aplikacím, které si členové přidali do svých účtů. Pokud je tato funkce vypnutá, zprávy budou soukromé."
+
+msgid "Allows links that members share to show embedded content in text channels."
+msgstr "Odkazy sdílené členy do textových kanálů mohou zobrazovat vložený obsah."
+
+msgid "Allows links that members share to show embedded content in this channel."
+msgstr "Odkazy sdílené členy v tomto kanále mohou zobrazovat vložený obsah."
+
+msgid "Allows members to add custom emoji, stickers, and sounds in this server."
+msgstr "Umožní členům přidávat vlastní smajlíky, samolepky a zvuky na tomto serveru."
+
+msgid "Allows members to add new emoji reactions to a message in this channel. If this permission is disabled, members can still react using any existing reactions on a message."
+msgstr "Umožní členům přidávat nové emoji reakce na zprávy v tomto kanále. Pokud je tato možnost vypnutá, členové stále mohou využívat k reakcím jakékoliv stávající smajlíky."
+
+msgid "Allows members to add new emoji reactions to a message. If this permission is disabled, members can still react using any existing reactions on a message."
+msgstr "Umožní členům přidávat nové emoji reakce na zprávy. Pokud je tato možnost vypnutá, členové stále mohou využívat k reakcím jakékoliv stávající smajlíky."
+
+msgid "Allows members to change the nicknames of other members."
+msgstr "Umožní členům měnit přezdívky ostatních členů."
+
+msgid "Allows members to change their own nickname, a custom name for just this server."
+msgstr "Umožní členům měnit svou přezdívku, jméno přizpůsobené pouze pro tento server."
+
+msgid "Allows members to change this channel’s name, description, and text settings. They can also delete the channel."
+msgstr "Umožní členům měnit název, popis a nastavení textu tohoto kanálu. Také mohou kanál odstranit."
+
+msgid "Allows members to change this channel’s permissions."
+msgstr "Umožní členům měnit oprávnění tohoto kanálu."
+
+msgid "Allows members to create and edit voice channel status."
+msgstr "Umožní členům vytvářet a upravovat stavy hlasových kanálů."
+
+msgid "Allows members to create new roles and edit or delete roles lower than their highest role. Also allows members to change permissions of individual channels that they have access to."
+msgstr "Umožní členům vytvářet nové role a upravovat nebo odstraňovat role nižší než jejich nejvyšší role. Zároveň členům umožní měnit oprávnění jednotlivých kanálů, k nimž mají přístup."
+
+msgid "Allows members to create polls in this channel."
+msgstr "Umožňuje členům vytvářet průzkumy v tomto kanálu."
+
+msgid "Allows members to create, edit, or delete channels."
+msgstr "Umožní členům vytvářet, upravovat nebo odstraňovat kanály."
+
+msgid "Allows members to create, edit, or delete webhooks in this channel, which can post messages from other apps or sites."
+msgstr "Umožní členům v tomto kanále vytvářet, upravovat nebo odstraňovat webhooky, které mohou zveřejňovat zprávy z jiných aplikací nebo stránek."
+
+msgid "Allows members to create, edit, or delete webhooks, which can post messages from other apps or sites into this server."
+msgstr "Umožní členům vytvářet, upravovat nebo odstraňovat webhooky, které mohou na tomto serveru zveřejňovat zprávy z jiných aplikací nebo stránek."
+
+msgid "Allows members to deafen other members in voice channels, which means they won’t be able to speak or hear others."
+msgstr "Umožní členům ztlumit zvuk jiným členům v hlasových kanálech, takže nebudou moci mluvit s ostatními ani je poslouchat."
+
+msgid "Allows members to delete or remove embeds from messages by other members in this channel."
+msgstr "Umožňuje členům mazat nebo odebírat vložený obsah ze zpráv od jiných členů v tomto kanálu."
+
+msgid "Allows members to delete or remove embeds from messages by other members."
+msgstr "Umožňuje členům mazat nebo odebírat vložený obsah ze zpráv od jiných členů."
+
+msgid "Allows members to disconnect or move other members between voice channels that the member with this permission has access to."
+msgstr "Umožní členům odpojovat nebo přesouvat jiné členy mezi hlasovými kanály, k nimž má člen s tímto oprávněním přístup."
+
+msgid "Allows members to edit and cancel events."
+msgstr "Umožní členům upravovat nebo rušit události."
+
+msgid "Allows members to edit or remove custom emoji, stickers, and sounds in this server."
+msgstr "Umožní členům upravovat nebo odebírat vlastní smajlíky, samolepky a zvuky na tomto serveru."
+
+msgid "Allows members to invite new people to this server via a direct invite link to this channel."
+msgstr "Umožní členům zvát na tento server nové lidi pomocí přímého zvacího odkazu na tento kanál."
+
+msgid "Allows members to invite new people to this server."
+msgstr "Umožní členům zvát na tento server nové lidi."
+
+msgid "Allows members to join voice channels and hear others."
+msgstr "Umožní členům přidávat se do hlasových kanálů a poslouchat ostatní."
+
+msgid "Allows members to mute other members in voice channels for everyone."
+msgstr "Umožní členům v hlasových kanálech ztlumit jiné členy pro všechny ostatní."
+
+msgid "Allows members to permanently ban and delete the message history of other members from this server."
+msgstr "Umožňuje členům trvale zabanovat ostatní členy z tohoto serveru a odstranit související historie zpráv."
+
+msgid "Allows members to pin or unpin any message in this channel."
+msgstr "Umožňuje členům připnout nebo odepnout libovolnou zprávu v tomto kanálu."
+
+msgid "Allows members to pin or unpin any message."
+msgstr "Umožňuje členům připnout nebo odepnout libovolnou zprávu."
+
+msgid "Allows members to read previous messages sent in channels. If this permission is disabled, members only see messages sent when they are online. This does not fully apply to threads and forum posts."
+msgstr "Umožňuje členům číst starší zprávy odeslané v kanálech. Pokud je toto oprávnění zakázáno, uvidí členové odeslané zprávy pouze když jsou online. To úplně neplatí pro vlákna a příspěvky na fóru."
+
+msgid "Allows members to read previous messages sent in this channel. If this permission is disabled, members only see messages sent when they are online."
+msgstr "Umožňuje členům číst starší zprávy v tomto kanále. Pokud je tato možnost vypnutá, uvidí členové odeslané zprávy pouze když jsou online."
+
+msgid "Allows members to rename, delete, close, and turn on slow mode for threads and posts. They can also view private threads."
+msgstr "Umožňuje členům přejmenovávat vlákna a příspěvky, odstraňovat je, zavírat a zapínat pro ně pomalý režim. Členové taky můžou zobrazovat soukromá vlákna."
+
+msgid "Allows members to rename, delete, close, and turn on slow mode for threads in this channel. They can also view private threads."
+msgstr "Umožňuje členům na tomto kanálu přejmenovávat vlákna, odstraňovat je, zavírat a zapínat pro ně pomalý režim. Členové taky můžou zobrazovat soukromá vlákna."
+
+msgid "Allows members to send messages in this channel without being affected by slowmode."
+msgstr "Umožňuje členům posílat zprávy v tomto kanálu, aniž by byli ovlivněni pomalým režimem."
+
+msgid "Allows members to send messages in this channel."
+msgstr "Umožní členům posílat v tomto kanále zprávy."
+
+msgid "Allows members to send messages without being affected by slowmode."
+msgstr "Umožňuje členům posílat zprávy, aniž by byli ovlivněni pomalým režimem."
+
+msgid "Allows members to send sounds from server soundboard."
+msgstr "Umožní členům posílat zvuky ze soundboardu serveru."
+
+msgid "Allows members to send text-to-speech messages by starting a message with /tts. These messages can be heard by anyone focused on the channel."
+msgstr "Umožní členům posílat zprávy převedené z textu na řeč pomocí zprávy začínající na /tts. Tyto zprávy uslyší všichni uživatelé, kteří si prohlížejí daný kanál."
+
+msgid "Allows members to send text-to-speech messages in this channel by starting a message with /tts. These messages can be heard by anyone focused on this channel."
+msgstr "Umožní členům posílat v tomto kanále zprávy převedené z textu na řeč pomocí zprávy začínající na /tts. Tyto zprávy uslyší všichni uživatelé, kteří si prohlížejí daný kanál."
+
+msgid "Allows members to send voice messages in this channel. Requires the \"Attach Files\" permission as well."
+msgstr "Umožňuje členům odesílat hlasové zprávy v tomto kanálu. Vyžaduje také oprávnění „Přikládat soubory“."
+
+msgid "Allows members to send voice messages."
+msgstr "Umožňuje členům odesílat hlasové zprávy."
+
+msgid "Allows members to share their video, screen share, or stream a game in this server."
+msgstr "Umožní členům na tomto serveru sdílet video, obrazovku nebo streamovat hru."
+
+msgid "Allows members to speak in voice channels by simply talking. If this permission is disabled, members are required to use Push-to-talk. Good for controlling background noise or noisy members."
+msgstr "Umožní členům hovořit v hlasových kanálech, jakmile začnou mluvit. Pokud je tato možnost vypnutá, musí používat funkci Push-to-talk. Je to dobré k omezení zvuků na pozadí nebo hlučných uživatelů."
+
+msgid "Allows members to talk in voice channels. If this permission is disabled, members are default muted until somebody with the “Mute Members” permission un-mutes them."
+msgstr "Umožní členům hovořit v hlasových kanálech. Pokud je tato možnost vypnutá, jsou členové automaticky ztlumení, dokud jim ztlumení nezruší někdo s oprávněním „Vypnout členům mikrofon“."
+
+msgid "Allows members to upload files or media in text channels."
+msgstr "Umožní členům sdílet do textových kanálů soubory nebo média."
+
+msgid "Allows members to upload files or media in this channel."
+msgstr "Umožní členům sdílet v tomto kanále soubory nebo média."
+
+msgid "Allows members to use @everyone (everyone in the server) or @here (only online members in that channel). They can also @mention all roles, even if the role’s “Allow anyone to mention this role” permission is disabled."
+msgstr "Umožní členům používat @everyone (všichni na serveru) a @here (pouze online členové v daném kanálu). Mohou také @zmiňovat všechny role a to i role s vypnutým povolením, aby je mohl zmínit kdokoliv."
+
+msgid "Allows members to use @everyone or @here (only online members) in this channel. They can also @mention all roles in this channel, even if the role’s “Allow anyone to mention this role” permission is disabled."
+msgstr "Umožní členům používat v tomto kanále @everyone a @here (pouze online členové). Mohou také @zmiňovat všechny role v kanálu a to i role s vypnutým povolením, aby je mohl zmínit kdokoliv."
+
+msgid "Allows members to use Activities in this channel."
+msgstr "Umožní členům používat aktivity v tomto kanálu."
+
+msgid "Allows members to use commands from applications in this channel, including slash commands and context menu commands."
+msgstr "Umožní členům používat v tomto kanále příkazy z aplikací včetně /příkazů a příkazů kontextové nabídky."
+
+msgid "Allows members to use commands from applications, including slash commands and context menu commands."
+msgstr "Umožní členům používat příkazy z aplikací včetně /příkazů a příkazů kontextové nabídky."
+
+msgid "Allows members to use emoji from other servers in this channel, if they’re a Discord Nitro member."
+msgstr "Umožní členům s Discordem Nitro používat v tomto kanále smajlíky z jiných serverů."
+
+msgid "Allows members to use emoji from other servers, if they’re a Discord Nitro member."
+msgstr "Umožní členům s Discordem Nitro používat smajlíky z jiných serverů."
+
+msgid "Allows members to use sounds from other servers, if they're a Discord Nitro member."
+msgstr "Umožní členům s Discordem Nitro používat zvuky z jiných serverů."
+
+msgid "Allows members to use stickers from other servers in this channel, if they’re a Discord Nitro member."
+msgstr "Umožní členům s Discordem Nitro používat v tomto kanále samolepky z jiných serverů."
+
+msgid "Allows members to use stickers from other servers, if they’re a Discord Nitro member."
+msgstr "Umožní členům s Discordem Nitro používat samolepky z jiných serverů."
+
+msgid "Allows members to view a record of who made which changes in this server."
+msgstr "Umožní členům zobrazit záznam toho, kdo na tomto serveru provedl jaké změny."
+
+msgid "Allows members to view channels by default (excluding private channels)."
+msgstr "Umožní členům zobrazovat kanály (kromě soukromých kanálů)."
+
+msgid "Allows members to view this channel by default."
+msgstr "Umožní členům automaticky zobrazit tento kanál."
+
+msgid "Allows members to view this channel by default. Disabling this for @everyone will make this channel private."
+msgstr "Umožní členům automaticky zobrazit tento kanál. Vypnutí této možnosti pro @everyone udělá z kanálu soukromý."
+
+msgid "Apps Permissions"
+msgstr "Oprávnění aplikací"
+
+msgid "Ban Members"
+msgstr "Zabanovat členy"
+
+msgid "Bypass Slowmode"
+msgstr "Obejít pomalý režim"
+
+msgid "Change Nickname"
+msgstr "Změna přezdívky"
+
+msgid "Connect"
+msgstr "Připojit"
+
+msgid "Create Expressions"
+msgstr "Vytvářet výrazy"
+
+msgid "Create Polls"
+msgstr "Vytvářet průzkumy"
+
+msgid "Create Private Threads"
+msgstr "Vytvářet soukromá vlákna"
+
+msgid "Create Public Threads"
+msgstr "Vytvářet veřejná vlákna"
+
+msgid "Deafen Members"
+msgstr "Vypnout členům zvuk"
+
+msgid "Embed Links"
+msgstr "Vkládat odkazy"
+
+msgid "Events Permissions"
+msgstr "Oprávnění pro události"
+
+msgid "General Channel Permissions"
+msgstr "Obecná oprávnění kanálu"
+
+msgid "General Server Permissions"
+msgstr "Obecná oprávnění serveru"
+
+msgid "Joined Discord (Newest first)"
+msgstr "Přidání na Discord (od nejnovějších)"
+
+msgid "Joined Discord (Oldest first)"
+msgstr "Přidání na Discord (od nejstarších)"
+
+msgid "Kick will remove other members from this server. Kicked members will be able to rejoin if they have another invite. If the server enables Member Requirements, this permission enables the ability to approve or reject members who request to join."
+msgstr "Pomocí vyhození můžeš odebrat ostatní členy z tohoto serveru. Vyhození členové se budou moci opět přidat, pokud dostanou novou pozvánku. Pokud server dovoluje používat požadavky na členy, toto oprávnění ti umožní schvalovat nebo zamítat žádosti členů o připojení."
+
+msgid "Kick, Approve, and Reject Members"
+msgstr "Vyhazuj, schvaluj a odmítej členy"
+
+msgid "Manage Channel"
+msgstr "Spravovat kanál"
+
+msgid "Manage Channels"
+msgstr "Správa kanálů"
+
+msgid "Manage Events"
+msgstr "Správa událostí"
+
+msgid "Manage Expressions"
+msgstr "Spravovat výrazy"
+
+msgid "Manage Nicknames"
+msgstr "Správa přezdívek"
+
+msgid "Manage Permissions"
+msgstr "Spravovat oprávnění"
+
+msgid "Manage Server"
+msgstr "Správa serveru"
+
+msgid "Manage Threads"
+msgstr "Správa vlákna"
+
+msgid "Manage Threads and Posts"
+msgstr "Spravovat vlákna a příspěvky"
+
+msgid "Manage Webhooks"
+msgstr "Správa háčků webhook"
+
+msgid "Member Since (Newest first)"
+msgstr "Členem od (od nejnovějších)"
+
+msgid "Member Since (Oldest first)"
+msgstr "Členem od (od nejstarších)"
+
+msgid "Membership Permissions"
+msgstr "Oprávnění členství"
+
+msgid "Move Members"
+msgstr "Přesunout uživatele"
+
+msgid "Mute Members"
+msgstr "Vypnout členům mikrofon"
+
+msgid "Pin Messages"
+msgstr "Připínání zpráv"
+
+msgid "Read Message History"
+msgstr "Číst historii zpráv"
+
+msgid "Send Messages"
+msgstr "Odesílat zprávy"
+
+msgid "Send Messages and Create Posts"
+msgstr "Odesílat zprávy a vytvářet příspěvky"
+
+msgid "Send Messages in Threads"
+msgstr "Odesílat zprávy ve vláknech"
+
+msgid "Send Messages in Threads and Posts"
+msgstr "Posílat zprávy ve vláknech a příspěvcích"
+
+msgid "Send Text-to-Speech Messages"
+msgstr "Odesílat zprávy převodem textu na řeč"
+
+msgid "Send Voice Messages"
+msgstr "Odesílat hlasové zprávy"
+
+msgid "Set Voice Channel Status"
+msgstr "Nastavení stavu hlasového kanálu"
+
+msgid "Speak"
+msgstr "Mluvit"
+
+msgid "Text Channel Permissions"
+msgstr "Oprávnění pro textový kanál"
+
+msgid "Timeout Members"
+msgstr "Dát členům pauzu"
+
+msgid "Use Activities"
+msgstr "Použít aktivity"
+
+msgid "Use External Apps"
+msgstr "Používat externí aplikace"
+
+msgid "Use External Emoji"
+msgstr "Používat externí smajlíky"
+
+msgid "Use External Sounds"
+msgstr "Používat externí zvuky"
+
+msgid "Use Soundboard"
+msgstr "Použít soundboard"
+
+msgid "Use Voice Activity"
+msgstr "Používat hlasovou aktivitu"
+
+msgid "View Audit Log"
+msgstr "Zobrazit Audit Log"
+
+msgid "View Channel"
+msgstr "Zobrazit kanál"
+
+msgid "View Channels"
+msgstr "Zobrazit kanály"
+
+msgid "Voice Channel Permissions"
+msgstr "Oprávnění pro hlasový kanál"
+
+msgid "When you put a user in timeout they will not be able to send messages in chat, reply within threads, react to messages, or speak in voice or Stage channels."
+msgstr "Když uživatele dočasně zablokuješ, nebude moct posílat zprávy v chatu, odpovídat ve vláknech, reagovat na zprávy ani mluvit v hlasových nebo řečnických kanálech."
+
+msgid "account.active_account"
+msgstr "Aktivní účet"
+
+msgid "account.add_an_account"
+msgstr "Přidat účet"
+
+msgid "account.log_out"
+msgstr "Odhlásit se"
+
+msgid "account.manage_accounts"
+msgstr "Správa účtů"
+
 msgid "account.settings"
 msgstr "Nastavení"
 
+msgid "account.switch_accounts"
+msgstr "Přepnout účty"
+
+msgid "active_now.in_a_voice_channel"
+msgstr "V hlasovém kanálu"
+
+msgid "active_now.it_s_quiet_for_now"
+msgstr "Zatím je tu ticho…"
+
+msgid "app.screens.manage_privacy"
+msgstr "Spravovat ochranu osobních údajů"
+
+msgid "app.screens.view_all_activity"
+msgstr "Zobrazit všechnu aktivitu"
+
 msgid "bot_modal.choose_files"
 msgstr "Zvolit soubory"
+
+msgid "bot_modal.make_a_selection"
+msgstr "Vyber"
+
+msgid "browse_channels.search_channels"
+msgstr "Hledat kanály"
+
+msgid "browse_channels.you_must_unfollow_this_category_to_add_o"
+msgstr "Pokud chceš přidat nebo odebrat konkrétní kanály, musíš přestat sledovat tuto kategorii."
+
+msgid "call.details.end_to_end_encrypted"
+msgstr "Koncové šifrování použito"
+
+msgid "call.details.voice_privacy_code"
+msgstr "Kód pro zajištění soukromí hlasové komunikace"
+
+msgid "call.device.input"
+msgstr "Vstupní zařízení"
+
+msgid "call.device.output"
+msgstr "Výstupní zařízení"
+
+msgid "call.device.voice_settings"
+msgstr "Nastavení hlasu"
+
+msgid "call.dm.join_the_call"
+msgstr "Přidat se k hovoru"
+
+msgid "call.dock.joining_voice"
+msgstr "Připojování RTC"
+
+msgid "call.dock.reconnecting_voice"
+msgstr "Připojování RTC"
+
+msgid "call.dock.voice_connected"
+msgstr "Hlas připojen"
+
+msgid "call.dock.voice_disconnected"
+msgstr "Hlas odpojen"
+
+msgid "call.layout.listening"
+msgstr "Poslouchá hudbu"
 
 msgid "call.layout.live"
 msgstr "ŽIVĚ"
@@ -15,20 +468,149 @@ msgstr "ŽIVĚ"
 msgid "call.layout.muted"
 msgstr "Ztlumeno"
 
+msgid "call.person.user_volume"
+msgstr "Hlasitost uživatele"
+
+msgid "call.share.source"
+msgstr "Zdroj"
+
+msgid "call.soundboard.soundboard_disabled_when_deafened"
+msgstr "Při ztlumení je soundboard vypnutý"
+
+msgid "call.soundboard.soundboard_disabled_when_server_muted"
+msgstr "Když je server ztlumený, soundboard je vypnutý"
+
+msgid "channel_settings.add"
+msgstr "Přidat:"
+
+msgid "channel_settings.age_restricted_channel"
+msgstr "Kanál s věkovým omezením"
+
+msgid "channel_settings.by_making_a_category_private_only_select"
+msgstr "Když nastavíš kategorii jako soukromou, budou ji moci zobrazit pouze vybraní členové a role. Propojené kanály v této kategorii toto nastavení automaticky převezmou."
+
+msgid "channel_settings.by_making_a_channel_private_only_select"
+msgstr "Když nastavíš kanál jako soukromý, budou ho moci zobrazit pouze vybraní členové a role."
+
+msgid "channel_settings.by_making_a_channel_private_only_select_2"
+msgstr "Když nastavíš kanál jako soukromý, budou mít přístup k zobrazení nebo připojení jenom vybraní členové a role."
+
+msgid "channel_settings.category_settings"
+msgstr "Nastavení kategorie"
+
+msgid "channel_settings.channel_permissions"
+msgstr "Oprávnění pro kanál"
+
+msgid "channel_settings.delete_category"
+msgstr "Odstranit kategorii"
+
+msgid "channel_settings.delete_permission_settings"
+msgstr "Odstranit nastavení oprávnění"
+
+msgid "channel_settings.let_everyone_know_how_to_use_this_channe"
+msgstr "Řekni všem, jak používat tento kanál!"
+
+msgid "channel_settings.okay"
+msgstr "OK"
+
+msgid "channel_settings.pretty_sure_you_don_t_want_to_do_this"
+msgstr "Toto určitě nechceš udělat"
+
+msgid "channel_settings.private_category"
+msgstr "Soukromá kategorie"
+
+msgid "channel_settings.private_channel"
+msgstr "Soukromý kanál"
+
+msgid "channel_settings.role_member"
+msgstr "Role/Uživatel"
+
+msgid "channel_settings.slowmode_1h"
+msgstr "1 hodina"
+
+msgid "channel_settings.slowmode_2h"
+msgstr "2 hodiny"
+
+msgid "channel_settings.slowmode_6h"
+msgstr "6 hodin"
+
+msgid "channel_settings.sync_now"
+msgstr "Synchronizovat"
+
+msgid "channel_settings.use_permissions_to_customize_who_can_do"
+msgstr "Využij různá oprávnění k vlastnímu nastavení toho, co kdo může v této kategorii dělat."
+
+msgid "channel_settings.use_permissions_to_customize_who_can_do_2"
+msgstr "Využij různá oprávnění k vlastnímu nastavení toho, co kdo může v tomto kanále dělat."
+
+msgid "common.1_hour"
+msgstr "1 hodina"
+
+msgid "common.4_hours"
+msgstr "4 hodiny"
+
+msgid "common.add_reaction"
+msgstr "Přidat reakci"
+
 msgid "common.advanced"
 msgstr "Rozšířená nastavení"
+
+msgid "common.appearance"
+msgstr "Vzhled"
 
 msgid "common.block"
 msgstr "Blokovat"
 
+msgid "common.boost_perks"
+msgstr "Výhody vylepšení"
+
 msgid "common.cancel"
 msgstr "Zrušit"
+
+msgid "common.category_name"
+msgstr "Název kategorie"
+
+msgid "common.change_banner"
+msgstr "Změnit banner"
+
+msgid "common.change_custom_status"
+msgstr "Změnit vlastní stav"
+
+msgid "common.change_server_icon"
+msgstr "Změnit ikonu serveru"
+
+msgid "common.channel"
+msgstr "Kanál"
+
+msgid "common.channel_name"
+msgstr "Název kanálu"
+
+msgid "common.click_to_add_a_note"
+msgstr "Kliknutím přidej poznámku"
 
 msgid "common.close"
 msgstr "Zavřít"
 
+msgid "common.connecting"
+msgstr "Připojování…"
+
+msgid "common.copied"
+msgstr "Zkopírováno"
+
 msgid "common.copy"
 msgstr "Kopírovat"
+
+msgid "common.copy_link"
+msgstr "Kopírovat odkaz"
+
+msgid "common.copy_user_id"
+msgstr "Kopírovat ID uživatele"
+
+msgid "common.create_thread"
+msgstr "Vytvořit vlákno"
+
+msgid "common.custom_theme"
+msgstr "Vlastní motiv"
 
 msgid "common.dark"
 msgstr "Tmavá"
@@ -36,8 +618,17 @@ msgstr "Tmavá"
 msgid "common.default"
 msgstr "Výchozí"
 
+msgid "common.default_permissions"
+msgstr "Výchozí oprávnění"
+
 msgid "common.delete"
 msgstr "Smazat"
+
+msgid "common.delete_message"
+msgstr "Odstranit zprávu"
+
+msgid "common.delete_server"
+msgstr "Odstranit server"
 
 msgid "common.edit"
 msgstr "Upravit"
@@ -45,17 +636,41 @@ msgstr "Upravit"
 msgid "common.emoji"
 msgstr "Emodži"
 
+msgid "common.end_poll_now"
+msgstr "Ukončit průzkum"
+
+msgid "common.engagement"
+msgstr "Zapojení"
+
 msgid "common.exit_full_screen"
 msgstr "ukončit režim celé obrazovky"
 
+msgid "common.forward"
+msgstr "Přeposlat"
+
+msgid "common.full_screen"
+msgstr "Celá obrazovka"
+
+msgid "common.keep_current_permissions"
+msgstr "Ponechat stávající oprávnění"
+
+msgid "common.leave_voice"
+msgstr "Opustit hlasový kanál"
+
 msgid "common.light"
-msgstr "Světlé"
+msgstr "Světlý"
 
 msgid "common.link"
 msgstr "odkaz"
 
+msgid "common.mark_unread"
+msgstr "Označit nepřečtené"
+
 msgid "common.medium"
 msgstr "Střední"
+
+msgid "common.member_since"
+msgstr "Členem od"
 
 msgid "common.mute"
 msgstr "ztlumit"
@@ -78,23 +693,80 @@ msgstr "Další"
 msgid "common.none"
 msgstr "Žádné"
 
+msgid "common.note_only_visible_to_you"
+msgstr "Poznámka (viditelná pouze pro tebe)"
+
 msgid "common.off"
 msgstr "Vypnuto"
+
+msgid "common.only_mentions"
+msgstr "Pouze @zmínky"
 
 msgid "common.open"
 msgstr "otevřít"
 
+msgid "common.password"
+msgstr "Heslo"
+
 msgid "common.preview"
 msgstr "NÁHLED"
+
+msgid "common.reconnect"
+msgstr "Znovu připojit"
+
+msgid "common.reply"
+msgstr "Odpovědět"
+
+msgid "common.roles_2"
+msgstr "Role"
+
+msgid "common.safety_setup"
+msgstr "Nastavení bezpečnosti"
 
 msgid "common.search"
 msgstr "search"
 
+msgid "common.searching"
+msgstr "Hledání…"
+
 msgid "common.send"
 msgstr "Odeslat"
 
+msgid "common.sending"
+msgstr "Odesílání…"
+
+msgid "common.server_profile"
+msgstr "Profil serveru"
+
+msgid "common.server_settings"
+msgstr "Nastavení serveru"
+
+msgid "common.set_a_custom_status"
+msgstr "Nastavit vlastní status"
+
 msgid "common.show_more"
 msgstr "Zobrazit více"
+
+msgid "common.soundboard"
+msgstr "Soundboard"
+
+msgid "common.sounds"
+msgstr "Zvuky"
+
+msgid "common.stop_watching"
+msgstr "Přestat sledovat"
+
+msgid "common.sync_permissions"
+msgstr "Synchronizovat oprávnění"
+
+msgid "common.sync_permissions_2"
+msgstr "Synchronizovat oprávnění?"
+
+msgid "common.threads"
+msgstr "Vlákna"
+
+msgid "common.transfer_ownership"
+msgstr "Převést vlastnictví"
 
 msgid "common.turn_off_camera"
 msgstr "Vypnout kameru"
@@ -108,20 +780,230 @@ msgstr "Neznámé"
 msgid "common.unmute"
 msgstr "zapnout zvuk"
 
+msgid "common.upload_emoji"
+msgstr "Nahrát smajlíka"
+
+msgid "common.upload_sticker"
+msgstr "Nahrát samolepku"
+
+msgid "common.watch_stream"
+msgstr "Sledovat stream"
+
+msgid "common.wishlist"
+msgstr "Seznam přání"
+
+msgid "common.you_cannot_modify_this_permission_becaus"
+msgstr "Nemůžeš upravit toto oprávnění, protože ho neobsahuje žádná z tvých rolí."
+
+msgid "composer.cancel_reply"
+msgstr "Zrušit odpověď"
+
+msgid "composer.create_poll"
+msgstr "Vytvořit průzkum"
+
 msgid "composer.cut"
 msgstr "Vyjmout"
 
+msgid "composer.more_message_options"
+msgstr "Další možnosti zprávy"
+
 msgid "composer.more_options"
-msgstr "další možnosti"
+msgstr "Další možnosti"
+
+msgid "composer.open_gif_picker"
+msgstr "Otevřít okno s GIFy"
+
+msgid "composer.open_sticker_picker"
+msgstr "Otevřít výběr samolepek"
 
 msgid "composer.paste"
 msgstr "Vložit"
 
+msgid "composer.paste_plain"
+msgstr "Vložit jako prostý text"
+
 msgid "composer.select_all"
 msgstr "Vybrat vše"
 
+msgid "composer.send_message_button"
+msgstr "Tlačítko Odeslat zprávu"
+
+msgid "composer.slash_commands"
+msgstr "/příkazy"
+
+msgid "composer.spell_languages"
+msgstr "Jazyky"
+
+msgid "composer.spellcheck"
+msgstr "Kontrola pravopisu"
+
+msgid "composer.upload_a_file"
+msgstr "Nahrát soubor"
+
+msgid "composer.use_apps"
+msgstr "Použít aplikace"
+
+msgid "composer.you_do_not_have_permission_to_send_messa"
+msgstr "Nemáš oprávnění psát do tohoto kanálu."
+
+msgid "connecting.connection_problems_let_us_know"
+msgstr "Problémy s připojením? Dej nám vědět!"
+
+msgid "connecting.did_you_know"
+msgstr "Věděli jste?"
+
+msgid "connecting.tip.a_red_mic_icon_means_that"
+msgstr "Červená ikona mikrofonu znamená, že správce serveru daného člověka ztlumil."
+
+msgid "connecting.tip.adjust_color_saturation_in_accessibility_settings"
+msgstr "V nastavení přístupnosti můžeš upravit sytost barev."
+
+msgid "connecting.tip.change_each_participants_volume_by_right"
+msgstr "Kliknutím pravým tlačítkem na účastníka hovoru můžeš změnit jeho hlasitost."
+
+msgid "connecting.tip.change_text_to_speech_speed_in"
+msgstr "V nastavení přístupnosti můžeš změnit rychlost převodu textu na řeč."
+
+msgid "connecting.tip.characters_like_and_will_narrow_quick"
+msgstr "Pomocí znaků @, #, ! a * omezíš výsledky funkce Quick Switcher."
+
+msgid "connecting.tip.click_a_server_name_in_the"
+msgstr "Kliknutím na název serveru ve výběru smajlíků skryješ smajlíky z daného serveru."
+
+msgid "connecting.tip.click_the_compass_in_your_server"
+msgstr "Kliknutím na kompas ve svém seznamu serverů můžeš najít nové servery."
+
+msgid "connecting.tip.click_your_avatar_in_the_lower"
+msgstr "Kliknutím na svůj avatar v levém dolním rohu můžeš nastavit vlastní stav."
+
+msgid "connecting.tip.customize_discords_appearance_in_the_user"
+msgstr "Přizpůsob si vzhled Discordu v nabídce Uživatelská nastavení."
+
+msgid "connecting.tip.discord_started_as_a_game_company"
+msgstr "Discord začínal jako herní studio, které vyvíjelo mobilní hru Fates Forever."
+
+msgid "connecting.tip.discord_was_almost_called_bonfire_before"
+msgstr "Než jsme se rozhodli pro tohle jméno, Discord se málem jmenoval Bonfire (Táborák). Měl být příjemný a útulný."
+
+msgid "connecting.tip.discord_was_almost_called_wyvern_before"
+msgstr "Než jsme se rozhodli pro tohle jméno, Discord se málem jmenoval Wyvern. Na to moc pyšní nejsme."
+
+msgid "connecting.tip.discords_official_birthday_is_may_13"
+msgstr "Oficiální datum narození Discordu je 13. května 2015."
+
+msgid "connecting.tip.drag_and_drop_servers_on_top"
+msgstr "Přetažením serverů na sebe můžeš vytvořit složky serverů."
+
+msgid "connecting.tip.group_dms_can_have_up_to"
+msgstr "Skupinové PZ mohou mít až 10 členů."
+
+msgid "connecting.tip.hide_muted_channels_in_a_server"
+msgstr "Kliknutím pravým tlačítkem na název serveru můžeš skrýt ztlumené kanály daného serveru."
+
+msgid "connecting.tip.highlight_text_in_your_chat_bar"
+msgstr "Zvýrazni text v panelu chatu tučně, používej kurzivu a další nastavení."
+
+msgid "connecting.tip.hover_a_gif_and_click_the"
+msgstr "Přesuň kurzor na GIF a kliknutím na hvězdičku ho ulož do svých oblíbených."
+
+msgid "connecting.tip.in_discords_early_days_light_theme"
+msgstr "V raných dnech Discordu byl světlý motiv tím jediným motivem. Tmavý motiv dorazil až v srpnu 2015."
+
+msgid "connecting.tip.in_the_ancient_days_discord_started"
+msgstr "Kdysi dávno začínal Discord pouze jako aplikace v prohlížeči."
+
+msgid "connecting.tip.link_your_favorite_social_media_accounts"
+msgstr "Propoj své oblíbené účty na sociálních sítích v Nastavení propojení."
+
+msgid "connecting.tip.make_images_accessible_to_everyone_add"
+msgstr "Postarej se o to, aby obrázky byly přístupné všem. Při nahrávání přidej popis."
+
+msgid "connecting.tip.make_roles_with_unique_colors_easier"
+msgstr "V nastavení přístupnosti můžeš usnadnit čtení popisků rolí využívajících jedinečné barvy."
+
+msgid "connecting.tip.no_keyboard_enable_the_send_message"
+msgstr "Nemáš klávesnici? V nastavení vzhledu povol tlačítko Odeslat zprávu a začni chatovat."
+
+msgid "connecting.tip.our_mascot_wumpus_was_originally_created"
+msgstr "Náš maskot Wumpus byl původně postavičkou bez přátel :("
+
+msgid "connecting.tip.our_old_partner_mascot_was_an"
+msgstr "Náš starý maskot partnerského programu byl skřítek jménem Springle. Nedávno ale odešel do důchodu."
+
+msgid "connecting.tip.pick_light_or_dark_theme_in"
+msgstr "V nastavení vzhledu si můžeš vybrat světlý nebo tmavý motiv."
+
+msgid "connecting.tip.right_click_to_pin_messages_in"
+msgstr "Kliknutím pravým tlačítkem na zprávu v kanálu nebo PZ ji můžeš připnout a uložit na později."
+
+msgid "connecting.tip.scale_chat_font_size_in_accessibility"
+msgstr "V Nastavení přístupnosti můžeš změnit velikost písma v chatu."
+
+msgid "connecting.tip.share_what_youre_playing_by_using"
+msgstr "Pochlub se tím, co právě hraješ. Použij nastavení Herní aktivity."
+
+msgid "connecting.tip.the_character_on_our_404_page"
+msgstr "Postavička na naší stránce 404 je robokřeček jménem Nelly."
+
+msgid "connecting.tip.the_top_most_role_for_a"
+msgstr "Nejvyšší role uživatele definuje barvu uživatele."
+
+msgid "connecting.tip.there_are_a_bunch_of_hidden"
+msgstr "V aplikaci je schováno pár „velikonočních vajec“, která najdeš, když klikneš na jisté věci…"
+
+msgid "connecting.tip.theres_a_very_small_and_we"
+msgstr "Je zde nepatrná šance – a tím máme na mysli velice malá – že když někomu zavoláš, získáš tajné vyzvánění. Hodně štěstí!"
+
+msgid "connecting.tip.turn_off_animations_with_reduced_motion"
+msgstr "V nastavení přístupnosti můžeš pomocí položky redukce animací vypnout animace."
+
+msgid "connecting.tip.type_a_plus_sign_before_an"
+msgstr "Napiš před název smajlíku znaménko plus a proměň ho na reakci."
+
+msgid "connecting.tip.type_gif_anything_to_find_a"
+msgstr "Napiš /gif + cokoliv a najdeš GIF na dané téma!"
+
+msgid "connecting.tip.we_came_up_with_the_idea"
+msgstr "Discord Nitro jsme vymysleli jednou ráno u snídaně."
+
+msgid "connecting.tip.you_can_create_channel_categories_to"
+msgstr "Můžeš taky vytvářet kategorie kanálů a seskupovat a organizovat své kanály."
+
+msgid "connecting.tip.you_can_drag_and_drop_files"
+msgstr "Přetažením souborů na Discord je můžeš jednoduše nahrát."
+
+msgid "connecting.tip.you_can_join_up_to_100"
+msgstr "Můžeš se připojit až ke 100 serverům – a s Nitrem až ke 200!"
+
+msgid "connecting.tip.you_can_temporarily_mute_a_server"
+msgstr "Server nebo kanál můžeš dočasně ztlumit kliknutím pravým tlačítkem."
+
+msgid "connecting.tip.you_can_type_nick_to_quickly"
+msgstr "Pomocí příkazu /nick můžeš rychle změnit svou přezdívku na serveru."
+
+msgid "connecting.tip.you_can_type_tableflip_and_unflip"
+msgstr "Své zprávy můžeš okořenit tím, že napíšeš /tableflip nebo /unflip."
+
+msgid "connecting.tip.you_can_type_to_view_bot"
+msgstr "Když napíšeš lomítko (/), zobrazí se příkazy bota a další integrované příkazy"
+
+msgid "connecting.tip.you_can_use_streamer_mode_to"
+msgstr "Streamovací režim ti umožní skrýt osobní údaje během streamování."
+
+msgid "connecting.tweet_us"
+msgstr "Tweetni nám"
+
+msgid "contacts.add.description"
+msgstr "Přátele můžeš přidávat pomocí jejich uživatelského jména na Discordu."
+
+msgid "contacts.header.new_group_dm"
+msgstr "Nová skupinová přímá zpráva"
+
 msgid "contacts.requests.new"
 msgstr "NOVÉ"
+
+msgid "dialogs.are_you_sure_you_want_to_delete_this_mes"
+msgstr "Opravdu chceš odstranit tuto zprávu?"
 
 msgid "dialogs.go_back"
 msgstr "Zpět"
@@ -129,26 +1011,446 @@ msgstr "Zpět"
 msgid "edit.cancel"
 msgstr "Zrušit"
 
+msgid "emoji.flags"
+msgstr "Vlajky"
+
 msgid "emoji.food_drink"
 msgstr "Jídlo a pití"
+
+msgid "emoji.objects"
+msgstr "Předměty"
+
+msgid "emoji.symbols"
+msgstr "Symboly"
+
+msgid "forum.add_tags"
+msgstr "Přidat štítky"
+
+msgid "forum.date_posted"
+msgstr "Datum zveřejnění"
+
+msgid "forum.enter_a_message"
+msgstr "Napiš zprávu…"
+
+msgid "forum.new_post"
+msgstr "Nový příspěvek"
+
+msgid "forum.original_message_was_deleted"
+msgstr "Původní zpráva byla odstraněna"
+
+msgid "forum.post_guidelines"
+msgstr "Pravidla pro příspěvky"
+
+msgid "forum.sort_and_view"
+msgstr "Seřadit a zobrazit"
+
+msgid "forum.sort_by"
+msgstr "Seřadit podle"
+
+msgid "forum.title"
+msgstr "Název"
+
+msgid "forward.add_an_optional_message"
+msgstr "Napiš volitelnou zprávu…"
+
+msgid "forward.forward_to"
+msgstr "Přeposlat uživateli"
+
+msgid "forward.select_where_you_want_to_share_this_mess"
+msgstr "Vyber, kde chceš sdílet tuto zprávu."
+
+msgid "forward.we_searched_far_and_wide_unfortunately_n"
+msgstr "Hledali jsme široko daleko, ale bohužel nemáme žádné výsledky."
 
 msgid "found.jump"
 msgstr "přejít"
 
+msgid "gradient.aurora"
+msgstr "Polární záře"
+
+msgid "gradient.blurple_twilight"
+msgstr "Modrofialový soumrak"
+
+msgid "gradient.chroma_glow"
+msgstr "Chromatická záře"
+
+msgid "gradient.citrus_sherbert"
+msgstr "Citrusový šerbet"
+
+msgid "gradient.cotton_candy"
+msgstr "Cukrová vata"
+
+msgid "gradient.crimson_moon"
+msgstr "Krvavý měsíc"
+
+msgid "gradient.desert_khaki"
+msgstr "Pouštní khaki"
+
+msgid "gradient.forest"
+msgstr "Les"
+
+msgid "gradient.hanami"
+msgstr "Hanami"
+
+msgid "gradient.lofi_vibes"
+msgstr "Nízké vibrace"
+
+msgid "gradient.mars"
+msgstr "Mars"
+
+msgid "gradient.memory_lane"
+msgstr "Cesta do minulosti"
+
+msgid "gradient.midnight_blurple"
+msgstr "Půlnoční modrofialová"
+
+msgid "gradient.mint_apple"
+msgstr "Zelené jablko"
+
+msgid "gradient.neon_nights"
+msgstr "Neonové noci"
+
+msgid "gradient.retro_raincloud"
+msgstr "Retro dešťový mrak"
+
+msgid "gradient.retro_storm"
+msgstr "Starodávná bouře"
+
 msgid "gradient.sepia"
 msgstr "Sépie"
+
+msgid "gradient.strawberry_lemonade"
+msgstr "Jahodová limonáda"
+
+msgid "gradient.under_the_sea"
+msgstr "Pod hladinou moře"
+
+msgid "gradient.vice_city_theme"
+msgstr "Motiv Vice City"
+
+msgid "header.join_voice_call"
+msgstr "Přidat se k hlasovému hovoru"
+
+msgid "header.start_video_call"
+msgstr "Zahájit videohovor"
+
+msgid "header.start_voice_call"
+msgstr "Zahájit hlasový hovor"
+
+msgid "header_popovers.add_to_group"
+msgstr "Přidat do skupiny"
+
+msgid "header_popovers.no_recent_messages"
+msgstr "Žádné nedávné zprávy"
+
+msgid "header_popovers.pinned_messages"
+msgstr "Připnuté zprávy"
+
+msgid "header_popovers.protip"
+msgstr "Rada:"
+
+msgid "header_popovers.search_for_thread_name"
+msgstr "Hledat název vlákna"
+
+msgid "header_popovers.stay_focused_on_a_conversation_with_a_th"
+msgstr "Udrž si přehled o konverzaci díky vláknům – dočasným textovým kanálům."
+
+msgid "header_popovers.there_are_no_threads"
+msgstr "Nejsou tady žádná vlákna."
+
+msgid "header_popovers.this_channel_doesn_t_have_any_pinned_mes"
+msgstr "Tento kanál nemá žádné\npřipnuté zprávy… zatím."
+
+msgid "header_popovers.this_conversation_doesn_t_have_any_pinne"
+msgstr "Tato zpráva nemá\nžádné připnuté zprávy… zatím."
+
+msgid "header_popovers.users_with_pin_messages_can_pin_from_menu"
+msgstr "Uživatelé s oprávněním „Připínat zprávy“ můžou připnout zprávu z její kontextové nabídky."
+
+msgid "image_viewer.save_video"
+msgstr "Uložit video"
+
+msgid "keybinds.any_key"
+msgstr "Libovolná klávesa"
+
+msgid "keybinds.escape"
+msgstr "Esc"
+
+msgid "keybinds.hold_to_temporarily_disable_your_microph"
+msgstr "Podržením dočasně vypni svůj mikrofon, když máš nastavený režim hlasové aktivity."
+
+msgid "keybinds.hold_to_temporarily_enable_your_micropho"
+msgstr "Podržením dočasně zapni svůj mikrofon, když máš nastavený režim Push to Talk."
+
+msgid "keybinds.push_to_mute"
+msgstr "Push-to-Mute"
+
+msgid "keybinds.push_to_talk_normal"
+msgstr "Push to Talk (Normální)"
+
+msgid "keybinds.this_action_doesn_t_do_anything_please_c"
+msgstr "Tato akce nic nedělá! Prosím vyber jednu z rozbalovací nabídky."
+
+msgid "keybinds.toggle_deafen"
+msgstr "Zapnout / Vypnout zvuk"
+
+msgid "keybinds.toggle_mute"
+msgstr "Ztlumit / Zrušit ztlumení"
+
+msgid "keybinds.toggle_to_switch_between_push_to_talk_an"
+msgstr "Přepni mezi Push to Talk a hlasovou činností."
+
+msgid "keybinds.toggle_vad"
+msgstr "Zapni/vypni automatickou detekci hlasu"
+
+msgid "keybinds.toggle_your_microphone_s_transmission_on"
+msgstr "Zapni/vypni svůj mikrofon."
+
+msgid "keybinds.toggle_your_speaker_s_playback_on_and_of"
+msgstr "Zapni/vypni přehrávání zvuků. Vypneš rovnou i svůj mikrofon."
+
+msgid "keybinds.unassigned"
+msgstr "Nepřiřazené"
+
+msgid "looks.app"
+msgstr "APP"
+
+msgid "members.hide_activity_cards"
+msgstr "Skrýt karty aktivit"
+
+msgid "menus.copy_message_id"
+msgstr "Kopírovat ID zprávy"
+
+msgid "menus.copy_message_link"
+msgstr "Zkopírovat odkaz na zprávu"
+
+msgid "menus.create_thread"
+msgstr "Vytvořit vlákno"
+
+msgid "menus.delete_message"
+msgstr "Odstranit zprávu"
+
+msgid "menus.edit_message"
+msgstr "Upravit zprávu"
+
+msgid "menus.forward"
+msgstr "Přeposlat"
+
+msgid "menus.pin_message"
+msgstr "Připnout zprávu"
+
+msgid "menus.report_message"
+msgstr "Nahlásit zprávu"
+
+msgid "menus.view_reactions"
+msgstr "Zobrazit reakce"
+
+msgid "menus.view_thread"
+msgstr "Zobrazit vlákno"
 
 msgid "message.attachments.download"
 msgstr "Stáhnout"
 
+msgid "message.cancel_upload"
+msgstr "Zrušit nahrávání"
+
+msgid "message.forwarded"
+msgstr "Přeposláno"
+
+msgid "message.op"
+msgstr "APP"
+
 msgid "message.show_less"
 msgstr "Zobrazit méně"
+
+msgid "message.the_application_did_not_respond"
+msgstr "Aplikace neodpovídá"
 
 msgid "mfa.confirm"
 msgstr "Potvrdit"
 
+msgid "mfa.multi_factor_authentication"
+msgstr "Vícefázové ověřování"
+
+msgid "mfa.resend_code"
+msgstr "Poslat kód znovu"
+
+msgid "mfa.slow_down_are_you_sure"
+msgstr "Počkej, počkej. Opravdu to chceš udělat?"
+
+msgid "mfa.use_a_backup_code"
+msgstr "Použít záložní kód"
+
+msgid "mfa.use_a_code_sent_to_your_phone"
+msgstr "Použít kód odeslaný na telefon"
+
+msgid "mfa.use_a_passkey_or_security_key"
+msgstr "Použít přístupový klíč nebo bezpečnostní klíč"
+
+msgid "mfa.use_your_authenticator_app"
+msgstr "Používej svou ověřovací aplikaci"
+
+msgid "mfa.use_your_password"
+msgstr "Použít heslo"
+
+msgid "mfa.verify_with_something_else"
+msgstr "Ověřit se jiným způsobem"
+
+msgid "new_dm.create_dm"
+msgstr "Vytvořit přímou zprávu"
+
+msgid "notice.voice_disconnected_elsewhere"
+msgstr "Tvůj hlas byl odpojen, protože jsi připojen/a na jiném místě."
+
+msgid "person_menu.don_t_ask_again"
+msgstr "Znovu se neptat"
+
+msgid "person_menu.enjoy_this_moment_then_jump_in_when_you"
+msgstr "Užij si tento okamžik a jakmile budeš mít ve všem jasno, vrhni se na to."
+
 msgid "person_menu.note"
 msgstr "pozn"
+
+msgid "person_menu.only_visible_to_you"
+msgstr "Viditelné jen pro tebe"
+
+msgid "person_menu.ready_to_start_a_call"
+msgstr "Chceš zahájit hovor?"
+
+msgid "person_menu.start_call"
+msgstr "Zahájit hovor"
+
+msgid "picker.emoji.find_the_perfect_emoji"
+msgstr "Najít perfektní smajlík"
+
+msgid "picker.emoji.find_the_perfect_reaction"
+msgstr "Najít perfektní reakci"
+
+msgid "picker.gifs.no_favorite_gifs_match_your_search"
+msgstr "Žádné GIFy v oblíbených neodpovídají tvému hledání."
+
+msgid "picker.gifs.no_gifs_match_your_search"
+msgstr "Hledání neodpovídají žádné GIFy."
+
+msgid "picker.gifs.search_klipy"
+msgstr "Hledat v Klipy"
+
+msgid "picker.gifs.trending_gifs"
+msgstr "Populární GIFy"
+
+msgid "picker.gifs.your_perfect_gif_is_in_another_castle_tr"
+msgstr "Tvůj perfektní GIF se schovává jinde. Zkus hledat klíčová slova níže!"
+
+msgid "picker.kit.gifs"
+msgstr "GIFy"
+
+msgid "picker.stickers.find_the_perfect_sticker"
+msgstr "Najdi perfektní samolepku"
+
+msgid "place_menus.close_all_folders"
+msgstr "Zavřít všechny složky"
+
+msgid "place_menus.close_dm"
+msgstr "Zavřít PZ"
+
+msgid "place_menus.collapse_all_categories"
+msgstr "Sbalit všechny kategorie"
+
+msgid "place_menus.collapse_category"
+msgstr "Sbalit kategorii"
+
+msgid "place_menus.copy_category_id"
+msgstr "Kopírovat ID kategorie"
+
+msgid "place_menus.copy_channel_id"
+msgstr "Kopírovat ID kanálu"
+
+msgid "place_menus.copy_link"
+msgstr "Kopírovat odkaz"
+
+msgid "place_menus.copy_server_icon_link"
+msgstr "Kopírovat odkaz na obrázek ikony serveru"
+
+msgid "place_menus.copy_server_id"
+msgstr "Kopírovat ID serveru"
+
+msgid "place_menus.copy_server_info"
+msgstr "Kopírovat informace o serveru"
+
+msgid "place_menus.copy_user_id"
+msgstr "Kopírovat ID uživatele"
+
+msgid "place_menus.create_event"
+msgstr "Vytvořit událost"
+
+msgid "place_menus.edit_channel"
+msgstr "Upravit kanál"
+
+msgid "place_menus.for_15_minutes"
+msgstr "Na 15 minut"
+
+msgid "place_menus.for_1_hour"
+msgstr "Na 1 hodinu"
+
+msgid "place_menus.hide_muted_channels"
+msgstr "Skrýt ztlumené kanály"
+
+msgid "place_menus.mark_folder_as_read"
+msgstr "Označit složku jako přečtenou"
+
+msgid "place_menus.mention"
+msgstr "Zmínka"
+
+msgid "place_menus.move_to"
+msgstr "Přesunout do"
+
+msgid "place_menus.mute_category"
+msgstr "Ztlumit kategorii"
+
+msgid "place_menus.mute_channel"
+msgstr "Ztlumit kanál"
+
+msgid "place_menus.mute_conversation"
+msgstr "Ztlumit konverzaci"
+
+msgid "place_menus.mute_server"
+msgstr "Ztlumit server"
+
+msgid "place_menus.mute_soundboard"
+msgstr "Ztlumit Soundboard"
+
+msgid "place_menus.nothing"
+msgstr "Nic"
+
+msgid "place_menus.privacy_settings"
+msgstr "Nastavení soukromí"
+
+msgid "place_menus.profile"
+msgstr "Profil"
+
+msgid "place_menus.start_call"
+msgstr "Zahájit hovor"
+
+msgid "place_menus.unmute_category"
+msgstr "Zrušit ztlumení kategorie"
+
+msgid "place_menus.unmute_channel"
+msgstr "Zrušit ztlumení kanálu"
+
+msgid "place_menus.unmute_conversation"
+msgstr "Zrušit ztlumení konverzace"
+
+msgid "place_menus.unmute_server"
+msgstr "Zrušit ztlumení serveru"
+
+msgid "place_menus.until_i_turn_it_back_on"
+msgstr "Dokud to zase nezapnu"
+
+msgid "place_menus.use_category_default"
+msgstr "Použít výchozí nastavení kategorie"
+
+msgid "place_menus.use_server_default"
+msgstr "Použít výchozí nastavení serveru"
 
 msgid "playback.pause"
 msgstr "pozastavit"
@@ -156,56 +1458,1523 @@ msgstr "pozastavit"
 msgid "playback.play"
 msgstr "přehrát"
 
+msgid "polls.go_back_to_vote"
+msgstr "Zpět k hlasování"
+
+msgid "polls.poll_closed"
+msgstr "Průzkum uzavřen"
+
+msgid "polls.remove_vote"
+msgstr "Odebrat hlas"
+
+msgid "polls.select_one_answer"
+msgstr "Vyber jednu odpověď"
+
+msgid "polls.select_one_or_more_answers"
+msgstr "Vyber nejméně jednu odpověď"
+
+msgid "polls.show_results"
+msgstr "Zobrazit výsledky"
+
+msgid "polls.view_original_message_to_interact"
+msgstr "Jestli chceš interagovat, zobraz původní zprávu"
+
+msgid "polls.vote"
+msgstr "Hlasovat"
+
+msgid "preview.channel.announcements"
+msgstr "oznámení"
+
+msgid "preview.channel.games"
+msgstr "hry"
+
+msgid "preview.channel.general"
+msgstr "obecné"
+
+msgid "preview.poll.racing"
+msgstr "Závodní"
+
+msgid "preview.you"
+msgstr "Ty"
+
+msgid "profile.body.last_seen"
+msgstr "Naposledy viděn/a"
+
 msgid "profile.body.more_actions"
 msgstr "Další akce"
+
+msgid "profile.card.add_pronouns"
+msgstr "Přidej zájmena"
+
+msgid "profile.card.add_your_pronouns"
+msgstr "Přidej svá zájmena"
+
+msgid "profile.card.bio"
+msgstr "O mně"
+
+msgid "profile.card.customize_your_profile_for_every_server"
+msgstr "Přizpůsob si svůj profil pro každý server – od vzhledu avataru až po informace o tobě. Pouze s Nitrem."
+
+msgid "profile.card.don_t_forget_to_save_your_changes"
+msgstr "Nezapomeň uložit své změny!"
+
+msgid "profile.card.make_unique_profiles_for_each_server"
+msgstr "Vytvoř si jedinečný profil pro každý server"
+
+msgid "profile.card.upgrade_nitro"
+msgstr "Přejít na Nitro"
+
+msgid "profile.editor.avatar_decoration"
+msgstr "Avatar a vzhled"
+
+msgid "profile.editor.effect_frame"
+msgstr "Efekt a rámeček profilu"
+
+msgid "profile.editor.main_profile"
+msgstr "Hlavní profil"
+
+msgid "profile.editor.unsaved_changes"
+msgstr "Opatrně – máš tu neuložené změny!"
+
+msgid "profile.face.game_collection"
+msgstr "Kolekce her"
 
 msgid "profile.full.application"
 msgstr "aplikace"
 
+msgid "profile.full.clips_gallery"
+msgstr "Galerie klipů"
+
+msgid "profile.full.connect_your_accounts_to_share_your_in_g"
+msgstr "Připoj své účty a sdílej svůj herní stav a aktivitu. Máš kontrolu nad tím, co sdílíš."
+
+msgid "profile.full.current_activity"
+msgstr "Aktuální dění"
+
+msgid "profile.full.favorite_game"
+msgstr "Oblíbená hra"
+
+msgid "profile.full.games_i_like"
+msgstr "Hry, které se mi líbí"
+
+msgid "profile.full.games_in_rotation"
+msgstr "Hry, které točím dokola"
+
+msgid "profile.full.looks_like_this_profile_is_still_a_work"
+msgstr "Vypadá to, že tento profil je stále ve vývoji – pošli jeho uživateli zprávu s pozdravem!"
+
+msgid "profile.full.no_mutual_friends_yet_perfect_time_to_ma"
+msgstr "Zatím žádní společní přátelé – ideální čas na nová spojení"
+
+msgid "profile.full.recent_activity"
+msgstr "Nedávná aktivita"
+
+msgid "profile.full.time_to_impress_them_with_your_taste_dro"
+msgstr "Je čas vytasit tvůj vytříbený vkus… sdílej zvací odkaz na svůj oblíbený server"
+
+msgid "profile.full.unknown_game"
+msgstr "Neznámá hra"
+
+msgid "profile.full.want_to_play"
+msgstr "Chci si zahrát"
+
+msgid "profile.full.you_don_t_have_any_activity_here"
+msgstr "Nemáš tady žádnou aktivitu"
+
+msgid "profile.full.you_don_t_have_any_friends_in_common"
+msgstr "Nemáte žádné společné přátele"
+
+msgid "profile.full.you_don_t_have_any_servers_in_common"
+msgstr "Nemáte žádné společné servery"
+
+msgid "profile.full.your_widgets"
+msgstr "Tvoje widgety"
+
+msgid "profile.look.accept_friend_request"
+msgstr "Přijmout žádost o přátelství"
+
+msgid "profile.look.just_now"
+msgstr "Právě teď"
+
+msgid "profile.look.mutual_friends"
+msgstr "Společní přátelé"
+
+msgid "profile.look.mutual_servers"
+msgstr "Společné servery"
+
+msgid "profile.look.no_mutual_friends"
+msgstr "Žádní společní přátelé"
+
+msgid "profile.look.no_mutual_servers"
+msgstr "Žádné společné servery"
+
+msgid "profile.menus.no_server_tag"
+msgstr "Žádný štítek serveru"
+
+msgid "profile.menus.remove_avatar"
+msgstr "Odebrat avatar"
+
+msgid "profile.menus.remove_banner"
+msgstr "Odebrat banner"
+
+msgid "profile.menus.reset_avatar"
+msgstr "Resetovat avatara"
+
+msgid "profile.menus.reset_banner"
+msgstr "Resetovat banner"
+
+msgid "profile.menus.server_tag"
+msgstr "Štítek serveru"
+
+msgid "profile.name_style.8bit"
+msgstr "8bitová"
+
+msgid "profile.name_style.effect"
+msgstr "Efekt"
+
 msgid "profile.name_style.font"
 msgstr "Písmo"
+
+msgid "profile.name_style.gummy"
+msgstr "Lepidlo"
+
+msgid "profile.name_style.headbang"
+msgstr "Headbang"
+
+msgid "profile.name_style.jellybean"
+msgstr "Bonbón"
+
+msgid "profile.name_style.journal"
+msgstr "Journal"
+
+msgid "profile.name_style.medieval"
+msgstr "Středověk"
+
+msgid "profile.name_style.modern"
+msgstr "Moderní"
+
+msgid "profile.name_style.monkey_bars"
+msgstr "Monkey Bars"
+
+msgid "profile.name_style.neon"
+msgstr "Neonový"
+
+msgid "profile.name_style.pop"
+msgstr "Podkreslený"
+
+msgid "profile.name_style.surprise_me"
+msgstr "Překvapte mě"
+
+msgid "profile.name_style.tempo"
+msgstr "Tempo"
+
+msgid "profile.name_style.toon"
+msgstr "Kreslený"
+
+msgid "profile.name_style.vampyre"
+msgstr "Upír"
+
+msgid "profile.styles.display_name_style"
+msgstr "Styl zobrazovaného jména"
+
+msgid "profile.styles.hide_styles"
+msgstr "Skrýt styly"
+
+msgid "profile.styles.main_profile"
+msgstr "Uživatelský profil"
+
+msgid "profile.styles.show_styles"
+msgstr "Zobrazit styly"
+
+msgid "profile.styles.theme_banner"
+msgstr "Motiv a banner"
+
+msgid "profile.view_full_profile"
+msgstr "Zobrazit úplný profil"
+
+msgid "rail.direct_messages"
+msgstr "Přímé zprávy"
+
+msgid "reactions.remove_reaction"
+msgstr "Odebrat reakci"
+
+msgid "reactions.votes"
+msgstr "Hlasy"
+
+msgid "search.clear_search"
+msgstr "Vymazat vyhledávání"
+
+msgid "search.from_user"
+msgstr "Od konkrétního uživatele"
+
+msgid "search.has_type"
+msgstr "Zahrnuje specifický typ dat"
+
+msgid "search.in_channel"
+msgstr "Odesláno v konkrétním kanálu"
+
+msgid "search.mentions_user"
+msgstr "Zmiňuje konkrétního uživatele"
+
+msgid "server_dialogs.channel"
+msgstr "kanál"
+
+msgid "server_dialogs.channel_type"
+msgstr "Typ kanálu"
+
+msgid "server_dialogs.community"
+msgstr "komunita"
+
+msgid "server_dialogs.create_a_server"
+msgstr "Vytvořit server"
+
+msgid "server_dialogs.create_category"
+msgstr "Vytvořit kategorii"
+
+msgid "server_dialogs.create_my_own"
+msgstr "Vytvořit vlastní"
+
+msgid "server_dialogs.for_a_club"
+msgstr "Pro klub nebo komunitu"
+
+msgid "server_dialogs.for_me_and_my_friends"
+msgstr "Pro mě a moje přátele"
+
+msgid "server_dialogs.forum"
+msgstr "Fórum"
+
+msgid "server_dialogs.generate_a_new_link"
+msgstr "Vygenerovat nový odkaz"
+
+msgid "server_dialogs.invite_link"
+msgstr "Zvací odkaz"
+
+msgid "server_dialogs.invites_should_look_like"
+msgstr "Pozvánky by měly vypadat jako"
+
+msgid "server_dialogs.leave_without_notifying_other_members"
+msgstr "Opustit bez upozornění ostatních členů"
+
+msgid "server_dialogs.link_expires_in_30_minutes"
+msgstr "Platnost tvého zvacího odkazu vyprší za 30 minut."
+
+msgid "server_dialogs.max_number_of_uses"
+msgstr "Maximální počet použití"
+
+msgid "server_dialogs.new_category"
+msgstr "Nová kategorie"
+
+msgid "server_dialogs.new_channel"
+msgstr "nový-kanál"
+
+msgid "server_dialogs.paste_an_invite_link_or_code_to_join_a_s"
+msgstr "Pro vstup na stávající server zadej pozvánku"
+
+msgid "server_dialogs.search_friends"
+msgstr "Hledat přátele"
+
+msgid "server_dialogs.text_channel_detail"
+msgstr "Posílej zprávy, obrázky, GIFy, smajlíky, názory a slovní hříčky"
+
+msgid "server_dialogs.voice_channel_detail"
+msgstr "Setkávej se s ostatními prostřednictvím hovorů, videa a sdílení obrazovky"
+
+msgid "server_dialogs.you_ve_been_invited_to_join_a_server"
+msgstr "Dostal/a jsi pozvánku na server"
+
+msgid "server_settings.audit_log.unknown_integration"
+msgstr "Neznámá integrace"
+
+msgid "server_settings.audit_log.unknown_user"
+msgstr "Neznámý uživatel"
+
+msgid "server_settings.bans"
+msgstr "Bany"
+
+msgid "server_settings.editor.choose_image"
+msgstr "Vybrat obrázek"
+
+msgid "server_settings.editor.clear_permissions"
+msgstr "Vymazat oprávnění"
+
+msgid "server_settings.editor.display_role_members_separately_from_onl"
+msgstr "Zobrazit uživatele s rolemi odděleně od online uživatelů"
+
+msgid "server_settings.editor.members_use_the_color_of_the_highest_rol"
+msgstr "Uživatelé používají barvu nejvyšší role ze seznamu rolí, kterou mají."
+
+msgid "server_settings.editor.no_permissions_found"
+msgstr "Nebyla nalezena žádná oprávnění"
+
+msgid "server_settings.editor.note_members_with_the_mention_everyone_h"
+msgstr "Pozn.: Členové s oprávněním „zmínit @everyone, @here a jakoukoliv roli“ budou moci tuto roli kdykoliv označit."
+
+msgid "server_settings.editor.search_permissions"
+msgstr "Hledat oprávnění"
+
+msgid "server_settings.editor.this_role_is_automatically_managed_by_di"
+msgstr "Tuto roli spravuje automaticky Discord v rámci funkce Vylepšování serveru. Nelze ji ručně přiřazovat uživatelům nebo odstranit."
+
+msgid "server_settings.editor.you_cannot_clear_permissions_because_it"
+msgstr "Nemůžeš vymazat oprávnění, protože bys odstranil také minimálně jedno oprávnění od tebe."
+
+msgid "server_settings.editor.you_cannot_modify_this_permission_becaus"
+msgstr "Nemůžeš upravit toto oprávnění, protože jeho odebrání by ho odebralo i tobě."
+
+msgid "server_settings.engagement.system_messages"
+msgstr "Systémové zprávy"
+
+msgid "server_settings.expressions.animated_emoji"
+msgstr "Animovaní smajlíci"
+
+msgid "server_settings.expressions.free_slots"
+msgstr "Volné pozice"
+
+msgid "server_settings.expressions.get_the_party_started_by_uploading_an_em"
+msgstr "Rozjeď párty nahráním smajlíka"
 
 msgid "server_settings.expressions.upload"
 msgstr "Nahrát"
 
+msgid "server_settings.expressions.uploading"
+msgstr "Nahrávání…"
+
+msgid "server_settings.list.copy_role_id"
+msgstr "Kopírovat ID role"
+
+msgid "server_settings.list.duplicate_role"
+msgstr "Duplikovat roli"
+
+msgid "server_settings.list.members_use_the_color_of_the_highest_rol"
+msgstr "Uživatelé používají barvu nejvyšší role, kterou mají na tomto seznamu. Přesunutím rolí je můžete uspořádat."
+
+msgid "server_settings.list.need_help_with_permissions"
+msgstr "Potřebuješ pomoct s oprávněními?"
+
+msgid "server_settings.list.no_roles"
+msgstr "Žádné role"
+
+msgid "server_settings.list.organize_your_members"
+msgstr "Organizuj své členy"
+
+msgid "server_settings.list.search_roles"
+msgstr "Hledat role"
+
+msgid "server_settings.members.add_members"
+msgstr "Přidat členy"
+
+msgid "server_settings.members.add_members_2"
+msgstr "Přidat členy"
+
+msgid "server_settings.members.members_cannot_be_manually_added_or_remo"
+msgstr "U této role nelze ručně přidávat ani odebírat členy"
+
+msgid "server_settings.members.not_all_members_are_shown_use_search_to"
+msgstr "Nejsou zobrazeni všichni členové. Konkrétní členy můžeš najít pomocí vyhledávání"
+
+msgid "server_settings.members.search_members_2"
+msgstr "Hledat členy"
+
+msgid "server_settings.moderation.all_actions"
+msgstr "Všechny akce"
+
+msgid "server_settings.moderation.all_messages_will_be_filtered_for_sensit"
+msgstr "Ve všech zprávách se budou filtrovat obrázky s citlivým obsahem."
+
+msgid "server_settings.moderation.all_users"
+msgstr "Všichni uživatelé"
+
+msgid "server_settings.moderation.ban_reason"
+msgstr "Důvod pro ban"
+
+msgid "server_settings.moderation.filter_by_action"
+msgstr "Řadit podle akce"
+
+msgid "server_settings.moderation.filter_by_user"
+msgstr "Řadit podle uživatele"
+
+msgid "server_settings.moderation.filter_messages_from_all_members"
+msgstr "Filtrovat zprávy od všech členů"
+
+msgid "server_settings.moderation.filter_messages_from_server_members_with"
+msgstr "Filtrovat zprávy od členů serveru bez přidělené role"
+
+msgid "server_settings.moderation.high"
+msgstr "Vysoká"
+
+msgid "server_settings.moderation.highest"
+msgstr "Nejvyšší"
+
+msgid "server_settings.moderation.load_more"
+msgstr "Zobrazit více"
+
+msgid "server_settings.moderation.low"
+msgstr "Nízká"
+
+msgid "server_settings.moderation.members_of_the_server_must_meet_the_foll_2"
+msgstr "Členové tohoto serveru musí splnit následující kritéria ještě předtím, než budou moct posílat zprávy. Pokud má uživatel přiřazenou roli a přijímání nových členů na server není zapnuté, toto omezení neplatí."
+
+msgid "server_settings.moderation.messages_from_server_members_without_a_r"
+msgstr "Ve zprávách od členů serveru bez přidělené role budou filtrovány obrázky s citlivým obsahem."
+
+msgid "server_settings.moderation.messages_will_not_be_filtered_for_sensit"
+msgstr "Ve zprávách se nebudou filtrovat obrázková citlivá média."
+
+msgid "server_settings.moderation.moderators_must_have_two_factor_authenti"
+msgstr "Aby moderátoři mohli vyhazovat, banovat a dočasně blokovat uživatele a odstraňovat zprávy, musí mít zapnuté dvoufázové ověření."
+
+msgid "server_settings.moderation.must_have_a_verified_email_on_their_disc"
+msgstr "Musí mít ověřený e-mail ke svému Discord účtu."
+
+msgid "server_settings.moderation.must_have_a_verified_phone_on_their_disc"
+msgstr "Musí mít ověřený telefon na svém Discord účtu."
+
+msgid "server_settings.moderation.no_bans"
+msgstr "Žádné bany"
+
+msgid "server_settings.moderation.no_logs_yet"
+msgstr "Zatím žádné záznamy"
+
+msgid "server_settings.moderation.no_reason_provided"
+msgstr "Neuveden žádný důvod"
+
+msgid "server_settings.moderation.once_moderators_begin_moderating_you_can"
+msgstr "Jakmile začnou správci správcovat, tady můžeš správcovat jejich správcování."
+
+msgid "server_settings.moderation.previous"
+msgstr "Předchozí"
+
+msgid "server_settings.moderation.require_2fa_for_moderator_actions"
+msgstr "Pro akce moderátora vyžadovat dvoufázové ověření (2FA)"
+
+msgid "server_settings.moderation.revoke_ban"
+msgstr "Odvolat ban"
+
+msgid "server_settings.moderation.search_bans_by_user_id_or_username"
+msgstr "Hledat bany podle ID uživatele nebo uživatelského jména"
+
+msgid "server_settings.moderation.server_ban_list"
+msgstr "Seznam zabanovaných uživatelů na serveru"
+
+msgid "server_settings.moderation.this_is_awkward"
+msgstr "Tohle je trapas"
+
+msgid "server_settings.moderation.this_option_is_not_available_for_communi"
+msgstr "Tato možnost není pro komunitní servery k dispozici."
+
+msgid "server_settings.moderation.unrestricted"
+msgstr "Bez omezení"
+
+msgid "server_settings.moderation.we_broke_something_come_back_later"
+msgstr "Něco jsme rozbili. Vrať se sem později."
+
+msgid "server_settings.moderation.you_haven_t_banned_anybody_nbut_if_and_w"
+msgstr "Ještě jsi nikoho nezabanoval/a… ale pokud musíš, neváhej."
+
+msgid "server_settings.ownership.check_your_email_we_sent_you_a_verificat"
+msgstr "Zkontroluj svůj e-mail – poslali jsme ti ověřovací kód. Zadej ho prosím sem, abychom si ověřili, že jsi to skutečně ty."
+
+msgid "server_settings.ownership.didn_t_receive_a_code_or_it_expired_rese"
+msgstr "Nedostal/a jsi ověřovací kód nebo jeho platnost vypršela? Pošli si ho znovu."
+
+msgid "server_settings.ownership.partnered_or_verified_servers_must_reach"
+msgstr "Žádosti o převod vlastnictví partnerských a ověřených serverů musí projít přes náš tým pro komunitu. Naše programy partnerských a ověřených serverů jsou však aktuálně pozastavené a neumožňují zpracovávání žádných žádostí."
+
+msgid "server_settings.ownership.verification_code_sent"
+msgstr "Ověřovací kód byl odeslán."
+
+msgid "server_settings.ownership.you_didn_t_enter_the_server_name_correct"
+msgstr "Nezadal jsi správně název serveru"
+
+msgid "server_settings.people.12_hours"
+msgstr "12 hodin"
+
+msgid "server_settings.people.24_hours"
+msgstr "24 hodin"
+
+msgid "server_settings.people.2_hours"
+msgstr "2 hodiny"
+
+msgid "server_settings.people.6_hours"
+msgstr "6 hodin"
+
+msgid "server_settings.people.before_searching_we_need_to_index_this_s"
+msgstr "Před vyhledáváním musíme tento server indexovat. Dej nám chvilku."
+
+msgid "server_settings.people.bot_invite"
+msgstr "Pozvánka od bota"
+
+msgid "server_settings.people.create_an_invite_link_anyone_can_use_to"
+msgstr "Vytvoř zvací odkaz, který může kdokoli použít k přidání se, nebo pozvi přátele přímo."
+
+msgid "server_settings.people.create_invite_link"
+msgstr "Vytvořit zvací odkaz"
+
+msgid "server_settings.people.enable_invites"
+msgstr "Povolit pozvánky"
+
+msgid "server_settings.people.engaged_in_suspected_spam_activity"
+msgstr "Zapojení do aktivit s podezřením na spam"
+
+msgid "server_settings.people.integration"
+msgstr "Integrace"
+
+msgid "server_settings.people.just_now"
+msgstr "právě teď"
+
+msgid "server_settings.people.manual_verification"
+msgstr "Ruční ověření"
+
 msgid "server_settings.people.more_options"
-msgstr "další možnosti"
+msgstr "Další možnosti"
+
+msgid "server_settings.people.no_members_match_these_search_results"
+msgstr "Těmto parametrům hledání neodpovídají žádní členové."
+
+msgid "server_settings.people.pause_dms"
+msgstr "Pozastavit přímé zprávy"
+
+msgid "server_settings.people.pause_invites"
+msgstr "Pozastavit pozvánky"
+
+msgid "server_settings.people.recent_members"
+msgstr "Nedávní členové"
+
+msgid "server_settings.people.search_by_username_or_id"
+msgstr "Hledat podle uživatelského jména nebo ID"
+
+msgid "server_settings.people.security_actions"
+msgstr "Bezpečnostní akce"
+
+msgid "server_settings.people.sent_excessive_dms_to_non_friend_server"
+msgstr "Za posledních 24 hodin poslal/a příliš mnoho PZ členům serveru, se kterými nejsou přáteli"
+
+msgid "server_settings.people.sort"
+msgstr "Seřadit"
+
+msgid "server_settings.people.student_hub"
+msgstr "Studentské centrum"
+
+msgid "server_settings.people.temporarily_stop_new_direct_messages_fro"
+msgstr "Dočasně zastaví zasílání nových přímých zpráv mezi členy tvého serveru. Přátelé si budou moct PZ mezi sebou posílat i nadále a také moderátoři a aplikace budou moct členům posílat PZ."
+
+msgid "server_settings.people.temporarily_stop_new_members_from_joinin"
+msgstr "Dočasně zabrání novým členům, aby se připojili na tento server přes zvací nebo vlastní odkazy."
+
+msgid "server_settings.people.twitch_integration"
+msgstr "Twitch (integrace)"
+
+msgid "server_settings.people.user_can_t_talk_in_server_until_they_cha"
+msgstr "Uživatel na serveru nemůže mluvit, dokud si nezmění své jméno člena"
+
+msgid "server_settings.people.youtube_integration"
+msgstr "YouTube (integrace)"
+
+msgid "server_settings.profile.no_inactive_channel"
+msgstr "Žádný kanál pro neaktivní"
+
+msgid "server_settings.profile.no_level"
+msgstr "Žádná úroveň"
+
+msgid "server_settings.profile.no_system_messages"
+msgstr "Žádné systémové zprávy"
+
+msgid "server_settings.profile.prompt_members_to_reply_to_welcome_messa"
+msgstr "Pobídnout uživatele, aby odpovídali na uvítací zprávy samolepkami."
+
+msgid "server_settings.profile.remove_background"
+msgstr "Odebrat pozadí"
+
+msgid "server_settings.profile.send_a_message_when_someone_boosts_this"
+msgstr "Pošli zprávu, když někdo vylepší tento server."
+
+msgid "server_settings.profile.send_a_random_welcome_message_when_someo"
+msgstr "Pošli náhodnou uvítací zprávu vždy, když se někdo připojí k tomuto serveru."
+
+msgid "server_settings.profile.send_helpful_tips_for_server_setup"
+msgstr "Posílat užitečné tipy pro nastavení serveru."
+
+msgid "server_settings.profile.server_invite_background"
+msgstr "Pozadí pozvánky na server"
+
+msgid "server_settings.profile.show_boost_progress_bar"
+msgstr "Zobrazit lištu s průběhem vylepšování"
+
+msgid "server_settings.profile.this_will_determine_whether_members_who"
+msgstr "Toto určuje, zda členové, kteří si neupravili nastavení oznámení, dostanou oznámení o každé zprávě odeslané na tomto serveru nebo ne."
+
+msgid "server_settings.profile.upload_background"
+msgstr "Nahrát pozadí"
+
+msgid "server_settings.profile.we_recommend_an_image_of_at_least_512x51"
+msgstr "Doporučujeme obrázek o velikosti alespoň 512×512 px."
+
+msgid "server_settings.role_is_locked_because_it_is_a_higher_ra"
+msgstr "Role je zamčená protože má vyšší hodnost než tvoje nejvyšší role."
+
+msgid "server_settings.role_is_locked_because_it_is_your_highes"
+msgstr "Role je zamčená protože je to tvoje nejvyšší role. Požádej o pomoc někoho s vyšší hodností nebo Majitele Serveru."
+
+msgid "settings.accessibility"
+msgstr "Dostupnost"
 
 msgid "settings.account"
-msgstr "Account"
+msgstr "Účet"
+
+msgid "settings.account.account_info"
+msgstr "Informace o účtu"
+
+msgid "settings.account.close_your_account"
+msgstr "Zavřít svůj účet"
+
+msgid "settings.account.delete_account"
+msgstr "Odstranit účet"
+
+msgid "settings.account.disable_account"
+msgstr "Vypnout účet"
+
+msgid "settings.account.disable_your_account"
+msgstr "Deaktivovat svůj účet"
+
+msgid "settings.account.hide"
+msgstr "Schovat"
+
+msgid "settings.account.multi_factor_authentication"
+msgstr "Vícefázové ověřování"
+
+msgid "settings.account.password_and_security"
+msgstr "Heslo a bezpečnost"
+
+msgid "settings.account.permanently_close_your_account"
+msgstr "Trvale zavřeš svůj účet."
+
+msgid "settings.account.reveal"
+msgstr "Zobrazit"
+
+msgid "settings.account.status"
+msgstr "Stav účtu"
+
+msgid "settings.account.temporarily_disable_your_account"
+msgstr "Dočasně deaktivuješ svůj účet."
+
+msgid "settings.activity.allow_friends_to_receive_a_push_notifica"
+msgstr "Dovolit přátelům dostávat nabízená oznámení, když se připojíš online."
+
+msgid "settings.activity.allow_members_that_you_interact_with_the"
+msgstr "Umožni uživatelům, se kterými nejvíc komunikuješ, aby dostávali oznámení, když začneš streamovat na malých serverech."
+
+msgid "settings.activity.automatically_share_my_activity_when_joi"
+msgstr "Automaticky sdílet moji aktivitu při připojení k serveru"
+
+msgid "settings.activity.do_not_share_in_any_servers"
+msgstr "Nesdílet na žádných serverech"
+
+msgid "settings.activity.server_settings_ignored_when_not_sharing"
+msgstr "Nastavení serveru se ignorují, když neprobíhá sdílení"
+
+msgid "settings.activity.share_activity_information_from_games_an"
+msgstr "Sdílet informace o aktivitě z her a připojených aplikací, které používám, včetně informací o tom, kdy a jak se zapojuji."
+
+msgid "settings.activity.share_in_all_servers"
+msgstr "Sdílet na všech serverech"
+
+msgid "settings.activity.share_in_servers_with_200_or_fewer_membe"
+msgstr "Sdílet na serverech s 200 nebo méně uživateli"
+
+msgid "settings.activity.share_my_activity"
+msgstr "Sdílet moji aktivitu"
+
+msgid "settings.activity.share_when_i_come_online"
+msgstr "Sdílet, když se objevím online"
+
+msgid "settings.activity.share_when_i_start_streaming"
+msgstr "Sdílet, když začnu streamovat"
+
+msgid "settings.activity.show_fewer_servers"
+msgstr "Zobrazit méně serverů"
+
+msgid "settings.activity.toggle_all_off"
+msgstr "Vypnout vše"
+
+msgid "settings.activity.toggle_all_on"
+msgstr "Zapnout vše"
+
+msgid "settings.activity.what_activity_i_share"
+msgstr "Jakou aktivitu sdílím"
+
+msgid "settings.activity.where_i_share_activity"
+msgstr "Kde sdílím aktivitu"
+
+msgid "settings.activity.your_activity_is_always_shared_with_your"
+msgstr "Tvoje aktivita se vždy sdílí s tvými přáteli."
+
+msgid "settings.activity_privacy"
+msgstr "Ochrana osobních údajů při aktivitách"
+
+msgid "settings.advanced.show_diagnostic_settings"
+msgstr "Zobrazit diagnostická nastavení"
+
+msgid "settings.appearance.app_icon"
+msgstr "Ikona aplikace"
+
+msgid "settings.appearance.chat_box"
+msgstr "Okno chatu"
+
+msgid "settings.appearance.colours"
+msgstr "Barvy"
+
+msgid "settings.appearance.default_themes"
+msgstr "Výchozí motivy"
+
+msgid "settings.appearance.select_a_language"
+msgstr "Vybrat jazyk"
+
+msgid "settings.appearance.show_send_message_button"
+msgstr "Zobrazit tlačítko Odeslat zprávu"
+
+msgid "settings.appearance.streamer_mode"
+msgstr "Streamovací režim"
+
+msgid "settings.billing"
+msgstr "Fakturace"
+
+msgid "settings.billing.payment_methods"
+msgstr "Platební metody"
+
+msgid "settings.blocked.blocked_accounts"
+msgstr "Zablokované účty"
+
+msgid "settings.blocked.ignore_block"
+msgstr "Ignorovat a zablokovat"
+
+msgid "settings.blocked.ignored_accounts"
+msgstr "Ignorované účty"
 
 msgid "settings.camera.camera"
 msgstr "Kamera"
 
+msgid "settings.camera.test_video"
+msgstr "Zkušební video"
+
+msgid "settings.connected_apps"
+msgstr "Propojené aplikace"
+
+msgid "settings.data_privacy"
+msgstr "Data a soukromí"
+
+msgid "settings.data_privacy.how_discord_uses_data"
+msgstr "Jak Discord využívá moje údaje"
+
+msgid "settings.default_keybinds.add_reaction"
+msgstr "Přidat reakci"
+
+msgid "settings.default_keybinds.default_keybinds"
+msgstr "Výchozí klávesové zkratky"
+
+msgid "settings.default_keybinds.drag_and_drop"
+msgstr "Přetahování myší"
+
+msgid "settings.default_keybinds.edit_message"
+msgstr "Upravit zprávu"
+
+msgid "settings.default_keybinds.miscellaneous"
+msgstr "Různé"
+
+msgid "settings.default_keybinds.navigate_forward_and_backward_in_page_hi"
+msgstr "Přecházení dopředu a dozadu v historii stránek"
+
 msgid "settings.default_keybinds.navigation"
-msgstr "navigace"
+msgstr "Navigace"
+
+msgid "settings.default_keybinds.open_context_menu"
+msgstr "Otevřít kontextovou nabídku"
+
+msgid "settings.default_keybinds.show_keyboard_shortcuts_list"
+msgstr "Zobrazit seznam klávesových zkratek"
+
+msgid "settings.default_keybinds.start_drag_and_drop"
+msgstr "Začít přetahovat"
+
+msgid "settings.default_keybinds.these_shortcuts_work_when_focused_on_a_m"
+msgstr "Tyto zkratky fungují s kurzorem nad zprávou."
+
+msgid "settings.default_keybinds.toggle_emoji_picker"
+msgstr "Přepnout okno se smajlíky"
+
+msgid "settings.default_keybinds.toggle_gif_picker"
+msgstr "Přepnout okno s GIFy"
+
+msgid "settings.default_keybinds.toggle_mute"
+msgstr "Ztlumit / Zrušit ztlumení"
+
+msgid "settings.default_keybinds.toggle_quickswitcher"
+msgstr "Přepnout QuickSwitcher"
+
+msgid "settings.default_keybinds.upload_a_file"
+msgstr "Nahrát soubor"
+
+msgid "settings.default_keybinds.voice_and_video"
+msgstr "Hlas a video"
+
+msgid "settings.developer.developer_mode"
+msgstr "Vývojářský režim"
+
+msgid "settings.devices.mic_test"
+msgstr "Otestovat mikrofon"
 
 msgid "settings.devices.microphone"
 msgstr "Mikrofon"
 
+msgid "settings.devices.microphone_volume"
+msgstr "Hlasitost mikrofonu"
+
+msgid "settings.devices.playing_back_your_beautiful_voice"
+msgstr "Poslechni si svůj krásný hlásek"
+
+msgid "settings.devices.speaker_volume"
+msgstr "Hlasitost reproduktoru"
+
+msgid "settings.devices.stop_testing"
+msgstr "Zastavit testování"
+
+msgid "settings.edit_profiles"
+msgstr "Upravit profily"
+
+msgid "settings.editor.back_to_settings"
+msgstr "Zpět do nastavení"
+
+msgid "settings.editor.color_intensity"
+msgstr "Intenzita barvy"
+
+msgid "settings.editor.dark_mode"
+msgstr "Tmavý režim"
+
+msgid "settings.editor.gradient_direction"
+msgstr "Směr přechodu"
+
+msgid "settings.editor.light_mode"
+msgstr "Světlý režim"
+
 msgid "settings.editor.reset"
 msgstr "Resetovat"
+
+msgid "settings.experience"
+msgstr "Prostředí"
+
+msgid "settings.footer.whats_new"
+msgstr "Co je nového?"
+
+msgid "settings.games.add_game"
+msgstr "Přidat hru"
+
+msgid "settings.games.added_games"
+msgstr "Přidané hry"
+
+msgid "settings.games.current_game"
+msgstr "Aktuální hra"
+
+msgid "settings.games.no_games_added"
+msgstr "Žádné hry nebyly přidány"
+
+msgid "settings.games.now_playing"
+msgstr "Právě hraje!"
+
+msgid "settings.games_apps"
+msgstr "Hry a aplikace"
+
+msgid "settings.general.enable_hardware_acceleration"
+msgstr "Zapnout hardwarovou akceleraci"
+
+msgid "settings.general.hardware_acceleration_is_disabled_which"
+msgstr "Hardwarová akcelerace je zakázána, což má za následek nižší výkon systému a kvalitu obrazu."
+
+msgid "settings.gift_inventory.redeem_codes"
+msgstr "Uplatnit kódy"
+
+msgid "settings.keybinds.add_a_keybind"
+msgstr "Přidat klávesovou zkratku"
+
+msgid "settings.keybinds.custom_keybinds"
+msgstr "Vlastní klávesové zkratky"
+
+msgid "settings.keybinds.disable_keybind"
+msgstr "Zakázat klávesovou zkratku"
+
+msgid "settings.keybinds.edit_keybind"
+msgstr "Upravit klávesovou zkratku"
+
+msgid "settings.keybinds.enable_keybind"
+msgstr "Povolit klávesovou zkratku"
+
+msgid "settings.keybinds.keybind"
+msgstr "Klávesová zkratka"
+
+msgid "settings.keybinds.keybind_action"
+msgstr "Akce klávesové zkratky"
+
+msgid "settings.keybinds.keybinds_are_custom_keyboard_shortcuts_t"
+msgstr "Klávesové zkratky jsou vlastní zkratky na klávesnici, které ti umožňují provádět určité akce na Discordu bez nutnosti proklikávat se nabídkami."
+
+msgid "settings.keybinds.remove_keybind"
+msgstr "Odebrat klávesovou zkratku"
+
+msgid "settings.keybinds.you_haven_t_added_any_custom_keybinds_ye"
+msgstr "Zatím nemáš přidané žádné vlastní klávesové zkratky."
+
+msgid "settings.language_time"
+msgstr "Jazyk a čas"
+
+msgid "settings.log_out_question"
+msgstr "Určitě se chceš odhlásit?"
+
+msgid "settings.messages.12_hour"
+msgstr "12 hodin"
+
+msgid "settings.messages.24_hour"
+msgstr "24 hodin"
+
+msgid "settings.messages.adjust_the_size_of_the_chat_font"
+msgstr "Upravit velikost písma chatu."
+
+msgid "settings.messages.adjust_the_spacing_between_message_group"
+msgstr "Uprav mezery mezi skupinami zpráv."
+
+msgid "settings.messages.always_animate"
+msgstr "Animovat vždy"
+
+msgid "settings.messages.always_underline_links"
+msgstr "Vždy podtrhávat odkazy"
+
+msgid "settings.messages.animate_on_interaction"
+msgstr "Animovat při interakci"
+
+msgid "settings.messages.apply_saturation_setting_to_custom_color"
+msgstr "Použít nastavení sytosti na vlastní barvy"
+
+msgid "settings.messages.enable_reduced_motion"
+msgstr "Zapnout redukci animací"
+
+msgid "settings.messages.faster"
+msgstr "Rychlejší"
+
+msgid "settings.messages.in_names"
+msgstr "Ve jménech"
+
+msgid "settings.messages.make_links_stand_out_more"
+msgstr "Zvýraznit odkazy."
+
+msgid "settings.messages.minimum_notification_duration"
+msgstr "Minimální trvání oznámení"
+
+msgid "settings.messages.never_animate"
+msgstr "Nikdy neanimovat"
+
+msgid "settings.messages.play_animated_emoji"
+msgstr "Přehrát animované smajlíky"
+
+msgid "settings.messages.play_sticker_animations"
+msgstr "Přehrát animace samolepek"
+
+msgid "settings.messages.reduced_motion"
+msgstr "Redukce animací"
+
+msgid "settings.messages.saturation"
+msgstr "Sytost"
+
+msgid "settings.messages.show_embeds_and_link_previews"
+msgstr "Zobrazovat náhledy vložného obsahu a odkazů"
+
+msgid "settings.messages.show_emoji_reactions"
+msgstr "Zobrazovat reakce prostřednictvím smajlíků"
+
+msgid "settings.messages.show_image_descriptions"
+msgstr "Zobrazit popisy obrázků"
+
+msgid "settings.messages.show_on_off_indicators"
+msgstr "Zobrazit indikátory zapnuto/vypnuto"
+
+msgid "settings.messages.slower"
+msgstr "Pomalejší"
+
+msgid "settings.messages.space_between_message_groups"
+msgstr "Rozmezí mezi skupinami zpráv"
+
+msgid "settings.messages.spacious"
+msgstr "Prostorný"
+
+msgid "settings.messages.text_readability"
+msgstr "Čitelnost textu"
+
+msgid "settings.messages.text_size_in_chat"
+msgstr "Velikost textu v chatu"
+
+msgid "settings.messages.time_format"
+msgstr "Formát času"
+
+msgid "settings.messages.visual_density"
+msgstr "Vizuální hustota"
+
+msgid "settings.messages.what_happened_to_all_the_beans"
+msgstr "co se stalo se všemi fazolemi"
 
 msgid "settings.messages.zoom_level"
 msgstr "Úroveň přiblížení"
 
+msgid "settings.messaging.all_servers"
+msgstr "Všechny servery"
+
+msgid "settings.messaging.allow_dms_and_friend_requests_from_other"
+msgstr "Povolit PZ a žádosti o přátelství od ostatních členů tohoto serveru"
+
+msgid "settings.messaging.allow_dms_and_friend_requests_from_other_2"
+msgstr "Povolit PZ a žádosti o přátelství od ostatních členů serveru"
+
+msgid "settings.messaging.allow_dms_from_other_members_in_this_ser"
+msgstr "Povolit PZ od ostatních členů tohoto serveru"
+
+msgid "settings.messaging.allow_friend_requests_from"
+msgstr "Povolit žádosti o přátelství od…"
+
+msgid "settings.messaging.authorised_apps"
+msgstr "Autorizované aplikace"
+
+msgid "settings.messaging.automatically_filter_suspected_spam_mess"
+msgstr "Automaticky filtrovat podezřelé zprávy označené jako spam"
+
+msgid "settings.messaging.connected_games"
+msgstr "Propojené hry"
+
+msgid "settings.messaging.content_filters"
+msgstr "Filtry obsahu"
+
+msgid "settings.messaging.control_who_can_send_you_friend_requests"
+msgstr "Kontroluj, kdo ti může posílat žádosti o přátelství a jak se zobrazují."
+
+msgid "settings.messaging.direct_message_dm_permissions"
+msgstr "Oprávnění pro přímé zprávy (PZ)"
+
+msgid "settings.messaging.direct_messages_and_friend_requests"
+msgstr "Přímé zprávy a žádosti o přátelství"
+
+msgid "settings.messaging.discord_can_filter_out_some_messages_tha"
+msgstr "Discord může filtrovat některé zprávy obsahující spam. Tyto zprávy se přesunou do tvé složky Spam."
+
+msgid "settings.messaging.do_you_want_to_also_apply_this_change_to"
+msgstr "Chceš tyto změny použít taky na všechny své stávající servery? Na stránce nastavení příslušných serverů můžeš zakázat přímé zprávy na jednotlivých serverech."
+
+msgid "settings.messaging.do_you_want_to_also_apply_this_change_to_2"
+msgstr "Chceš tyto změny použít taky na všechny své stávající servery? Na stránce nastavení příslušných serverů můžeš zakázat žádosti o zprávy na jednotlivých serverech."
+
+msgid "settings.messaging.don_t_filter_spam"
+msgstr "Nefiltrovat spam"
+
+msgid "settings.messaging.everyone"
+msgstr "Všichni"
+
+msgid "settings.messaging.filter_all_spam"
+msgstr "Filtrovat veškerý spam"
+
+msgid "settings.messaging.filter_messages_from_non_friends_recomme"
+msgstr "Filtrovat zprávy od uživatelů, se kterými nejste přáteli (Doporučeno)"
+
+msgid "settings.messaging.filter_messages_from_server_members_you"
+msgstr "Filtrovat zprávy od členů serveru, které zřejmě neznáš."
+
+msgid "settings.messaging.friend_of_friends"
+msgstr "Přátelé přátel"
+
+msgid "settings.messaging.friend_request_permissions"
+msgstr "Oprávnění pro žádosti o přátelství"
+
+msgid "settings.messaging.manage_your_games_in_authorised_apps"
+msgstr "Spravuj své hry v autorizovaných aplikacích"
+
+msgid "settings.messaging.message_requests_2"
+msgstr "Žádosti o zprávy"
+
+msgid "settings.messaging.messaging_in_connected_games"
+msgstr "Zasílání zpráv v propojených hrách"
+
 msgid "settings.messaging.no"
 msgstr "Ne"
+
+msgid "settings.messaging.server_members"
+msgstr "Členové serveru"
+
+msgid "settings.messaging.server_members_can_only_send_you_friend"
+msgstr "Členové serveru ti můžou posílat žádosti o přátelství pouze ze serverů, kde povolíš také přímé zprávy."
+
+msgid "settings.messaging.server_privacy"
+msgstr "Ochrana osobních údajů na serveru"
+
+msgid "settings.messaging.spam_filters"
+msgstr "Antispamové filtry"
 
 msgid "settings.messaging.yes"
 msgstr "Ano"
 
+msgid "settings.messaging_permissions"
+msgstr "Oprávnění pro zasílání zpráv"
+
 msgid "settings.messengers.code"
 msgstr "kód"
+
+msgid "settings.nitro"
+msgstr "Nitro"
 
 msgid "settings.notifications"
 msgstr "oznámení"
 
+msgid "settings.notifications.badges"
+msgstr "Odznaky"
+
+msgid "settings.notifications.enable_desktop_notifications"
+msgstr "Zapnout oznámení na ploše"
+
+msgid "settings.notifications.enable_taskbar_flashing"
+msgstr "Zapnout blikání hlavního panelu"
+
+msgid "settings.notifications.enable_unread_message_badge"
+msgstr "Zapnout symbol pro nepřečtené zprávy"
+
+msgid "settings.notifications.friends_come_online"
+msgstr "Přátelé se připojují online"
+
+msgid "settings.notifications.hide_advanced_notification_settings"
+msgstr "Skrýt pokročilá nastavení upozornění"
+
+msgid "settings.notifications.mobile_notification_delay"
+msgstr "Zpoždění oznámení na mobil"
+
+msgid "settings.notifications.show_advanced_notification_settings"
+msgstr "Zobrazit pokročilá nastavení upozornění"
+
+msgid "settings.notifications.shows_a_red_badge_on_the_app_icon_when_y"
+msgstr "Zobrazí na ikoně aplikace červený symbol, když budeš mít nepřečtené zprávy."
+
+msgid "settings.plugins.installed"
+msgstr "Nainstalováno"
+
+msgid "settings.profile.advanced_mode_give_me_all_the_buttons_an"
+msgstr "Pokročilý režim: chci všechna tlačítka a číselníky!"
+
+msgid "settings.profile.automatic_gain_control"
+msgstr "Automatická regulace mikrofonu"
+
+msgid "settings.profile.automatically_adjust_microphone_volume_t"
+msgstr "Automaticky nastavit hlasitost mikrofonu tak, aby přenos byl čistý a konzistentní."
+
+msgid "settings.profile.bypass_system_audio_input_processing"
+msgstr "Obejít zpracování vstupu systémových zvuků"
+
+msgid "settings.profile.controls_how_much_sound_discord_transmits"
+msgstr "Určuje, kolik zvuku Discord přenáší z tvého mikrofonu."
+
+msgid "settings.profile.echo_cancellation"
+msgstr "Redukce ozvěny"
+
+msgid "settings.profile.hide_advanced_voice_settings"
+msgstr "Skrýt pokročilá nastavení hlasu"
+
+msgid "settings.profile.input_profile"
+msgstr "Profil vstupu"
+
+msgid "settings.profile.input_sensitivity"
+msgstr "Citlivost vstupu"
+
+msgid "settings.profile.noise_suppression"
+msgstr "Potlačení šumu"
+
+msgid "settings.profile.pure_audio_open_mic_with_no_processing"
+msgstr "Čistý zvuk: otevřený mikrofon bez úprav"
+
+msgid "settings.profile.push_to_talk_keybind"
+msgstr "Klávesová zkratka funkce Push to talk"
+
+msgid "settings.profile.show_advanced_voice_settings"
+msgstr "Zobrazit pokročilá nastavení hlasu"
+
+msgid "settings.profile.studio"
+msgstr "Studio"
+
+msgid "settings.profile.voice_isolation"
+msgstr "Izolace hlasu"
+
+msgid "settings.registered_games"
+msgstr "Registrované hry"
+
+msgid "settings.soundboard.choose_a_server"
+msgstr "Vyber si server"
+
+msgid "settings.soundboard.soundboard_volume"
+msgstr "Hlasitost soundboardu"
+
+msgid "settings.soundboard.the_sound_used_has_been_removed_from_the"
+msgstr "Použitý zvuk byl odebrán ze serveru, ze kterého pocházel. Vyber si jiný zvuk."
+
+msgid "settings.sounds.disable_all_notification_sounds"
+msgstr "Vypnout všechny zvuky oznámení"
+
+msgid "settings.sounds.enable_disable_sounds_for_new_messages_a"
+msgstr "Zapnout/vypnout zvuky pro nové zprávy a příchozí hovory."
+
+msgid "settings.sounds.incoming_ring"
+msgstr "Příchozí zvonění"
+
+msgid "settings.sounds.new_message"
+msgstr "Nová zpráva"
+
+msgid "settings.sounds.stream_started"
+msgstr "Stream zahájen"
+
+msgid "settings.sounds.stream_stopped"
+msgstr "Stream zastaven"
+
+msgid "settings.sounds.user_join"
+msgstr "Připojení uživatele"
+
+msgid "settings.sounds.user_leave"
+msgstr "Odpojení uživatele"
+
+msgid "settings.sounds.viewer_join"
+msgstr "Připojení diváka"
+
+msgid "settings.sounds.viewer_leave"
+msgstr "Odpojení diváka"
+
+msgid "settings.sounds.volume"
+msgstr "Hlasitost"
+
+msgid "settings.streaming.allows_others_to_see_a_preview_of_your_s"
+msgstr "Umožní ostatním zobrazit náhled tvého streamu, než se přidají."
+
+msgid "settings.streaming.show_stream_previews"
+msgstr "Zobrazit náhledy streamů"
+
 msgid "settings.system"
 msgstr "Systém"
+
+msgid "settings.view.make_discord_yours_only_with_nitro"
+msgstr "Uprav si Discord po svém. Pouze s Nitrem."
+
+msgid "settings.view.preview_theme"
+msgstr "Náhled motivu"
+
+msgid "settings.voice_video"
+msgstr "Hlas a video"
+
+msgid "sidebar.dms.official"
+msgstr "OFICIÁLNÍ"
+
+msgid "sidebar.top.boost_goal"
+msgstr "Cíl vylepšení"
+
+msgid "sidebar.top.channels_and_roles"
+msgstr "Kanály a role"
+
+msgid "sidebar.voice.connected_on_another_client"
+msgstr "Připojeno přes jiného klienta"
+
+msgid "signin.account_disabled"
+msgstr "Účet je vypnutý"
+
+msgid "signin.account_scheduled_for_deletion"
+msgstr "Účet má být smazán"
+
+msgid "signin.check_your_phone"
+msgstr "Zkontroluj telefon!"
+
+msgid "signin.email_or_phone"
+msgstr "E-mail nebo telefonní číslo"
+
+msgid "signin.enter_2fa_verification_code"
+msgstr "Zadání ověřovacího kódu 2FA"
+
+msgid "signin.field_required"
+msgstr "Toto pole je povinné."
+
+msgid "signin.forgot_your_password"
+msgstr "Zapomněl/a jsi heslo?"
+
+msgid "signin.log_in_with_qr_code"
+msgstr "Přihlášení s QR kódem"
+
+msgid "signin.multi_factor_authentication"
+msgstr "Vícefázové ověřování"
+
+msgid "signin.need_an_account"
+msgstr "Potřebuješ účet?"
+
+msgid "signin.not_me_start_over"
+msgstr "To nejsem já, začít znovu"
+
+msgid "signin.or_sign_in_with_a_passkey"
+msgstr "Nebo se přihlas pomocí přístupového klíče"
+
+msgid "signin.password"
+msgstr "Heslo"
+
+msgid "signin.register"
+msgstr "Registruj se"
+
+msgid "signin.restore_account"
+msgstr "Obnovit účet"
+
+msgid "signin.so_excited_to_see_you_again"
+msgstr "Moc rádi tě tu zase vidíme!"
+
+msgid "signin.use_a_backup_code"
+msgstr "Použít záložní kód"
+
+msgid "signin.use_a_code_sent_to_your_phone"
+msgstr "Použít kód odeslaný na telefon"
+
+msgid "signin.welcome_back"
+msgstr "Vítej zpět!"
+
+msgid "spelling.add_to_dictionary"
+msgstr "Přidat do slovníku"
+
+msgid "standard_theme.ash"
+msgstr "Popel"
+
+msgid "status.dnd_description"
+msgstr "Nebudeš dostávat oznámení na ploše"
+
+msgid "status.do_not_disturb"
+msgstr "Nerušit"
+
+msgid "status.for_15_minutes"
+msgstr "Na 15 minut"
+
+msgid "status.for_1_hour"
+msgstr "Na 1 hodinu"
+
+msgid "status.for_24_hours"
+msgstr "Na 24 hodin"
+
+msgid "status.for_3_days"
+msgstr "Na 3 dny"
+
+msgid "status.for_8_hours"
+msgstr "Na 8 hodin"
+
+msgid "status.forever"
+msgstr "Napořád"
+
+msgid "status.idle"
+msgstr "Nečinný"
+
+msgid "status.invisible"
+msgstr "Neviditelný"
+
+msgid "status.invisible_description"
+msgstr "Budeš se zobrazovat jako Offline"
+
+msgid "status.playing"
+msgstr "Hraje"
 
 msgid "status.today"
 msgstr "Dnes"
 
+msgid "status.user_settings"
+msgstr "Uživatelská nastavení"
+
+msgid "switcher.1_week"
+msgstr "1 týden"
+
+msgid "switcher.2_weeks"
+msgstr "2 týdny"
+
+msgid "switcher.3_days"
+msgstr "3 dny"
+
+msgid "switcher.add_another_answer"
+msgstr "Přidat další odpověď"
+
+msgid "switcher.allow_multiple_answers"
+msgstr "Povolit více odpovědí"
+
+msgid "switcher.create_a_poll"
+msgstr "Vytvořit průzkum"
+
+msgid "switcher.previous_channels"
+msgstr "Předchozí kanály"
+
+msgid "switcher.what_question_do_you_want_to_ask"
+msgstr "Na co se chceš zeptat?"
+
+msgid "switcher.where_would_you_like_to_go"
+msgstr "Kam bys rád?"
+
+msgid "tag_card.private_server"
+msgstr "Soukromý server"
+
+msgid "tag_card.the_server_has_limited_who_can_see_this"
+msgstr "Server omezil, kdo může vidět tento profil."
+
+msgid "tag_card.unable_to_load_server_profile"
+msgstr "Nelze načíst profil serveru"
+
+msgid "tag_card.unknown_server"
+msgstr "Neznámý server"
+
+msgid "thread.any_changes_you_made_will_be_lost_if_you"
+msgstr "Pokud teď odejdeš, všechny tebou provedené změny budou ztraceny."
+
+msgid "thread.are_you_sure_you_want_to_go"
+msgstr "Opravdu chceš odejít?"
+
+msgid "thread.back_to_editing"
+msgstr "Zpět k úpravám"
+
+msgid "thread.enter_a_message_to_start_the_conversatio"
+msgstr "Napiš zprávu a rozpoutej debatu!"
+
+msgid "thread.exit"
+msgstr "Odejít"
+
+msgid "thread.new_thread"
+msgstr "Nové vlákno"
+
+msgid "thread.only_people_you_invite_and_moderators_ca"
+msgstr "Uvidí pouze moderátoři a pozvaní uživatelé"
+
+msgid "thread.private_thread"
+msgstr "Soukromé vlákno"
+
+msgid "timeline.view.jump_to_original_message"
+msgstr "Přejít na původní zprávu"
+
+msgid "timeline.view.jump_to_present"
+msgstr "Skočit do současnosti"
+
+msgid "timeline.view.this_is_the_beginning_of_this_server"
+msgstr "Tady je počátek tohoto serveru."
+
+msgid "timeline.view.you_are_viewing_a_reply"
+msgstr "Právě prohlížíš odpověď."
+
+msgid "timeline.view.you_re_viewing_older_messages"
+msgstr "Prohlížíš si starší zprávy"
+
 msgid "uploads.got_it"
 msgstr "Hotovo"
+
+msgid "uploads.you_can_add_comments_before_uploading"
+msgstr "Před nahráním můžeš přidat komentář."
+
+msgid "window_bar.help"
+msgstr "Nápověda"
+
+msgid "window_bar.inbox"
+msgstr "Příchozí"
+
+msgid "window_bar.jump_to_message"
+msgstr "Skočit do zprávy"
+
+msgid "window_bar.mark_all_as_read"
+msgstr "Označit vše jako přečtené"
+
+msgid "window_bar.unreads"
+msgstr "Nepřečtené"

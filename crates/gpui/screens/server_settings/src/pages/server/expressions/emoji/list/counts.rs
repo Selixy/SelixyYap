@@ -6,13 +6,15 @@ pub(super) struct Counts {
     animated: usize,
 }
 
+#[derive(Debug, PartialEq, Eq)]
 pub(super) enum Slot {
     Heading(bool),
+    Columns,
     Emoji(bool, usize),
 }
 
 fn section(count: usize) -> usize {
-    if count > 0 { count + 1 } else { 0 }
+    if count > 0 { count + 2 } else { 1 }
 }
 
 impl Counts {
@@ -35,7 +37,26 @@ impl Counts {
         };
         match index {
             0 => Slot::Heading(animated),
-            index => Slot::Emoji(animated, index - 1),
+            1 => Slot::Columns,
+            index => Slot::Emoji(animated, index - 2),
         }
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn an_empty_section_keeps_its_heading_alone() {
+        let counts = Counts {
+            still: 0,
+            animated: 1,
+        };
+        assert_eq!(counts.len(), 4);
+        assert_eq!(counts.at(0), Slot::Heading(false));
+        assert_eq!(counts.at(1), Slot::Heading(true));
+        assert_eq!(counts.at(2), Slot::Columns);
+        assert_eq!(counts.at(3), Slot::Emoji(true, 0));
     }
 }

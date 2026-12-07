@@ -3,13 +3,13 @@ use gpui::{
 };
 use selixyyap_gpui_session::Session;
 
-use super::keys::bind;
+use super::{keys::bind, toast::Toast};
 use crate::{
     common::{Dialog, Host},
     modals::{
-        Accounts, Bot, Channel, CreateEvent, Direct, EndPoll, Event, Forward, Invite, Join,
-        Leave, Mfa, MoveSync, NewPost, NewThread, PersonAsked, Poll, Reactions, Select,
-        ServerPrivacy, Switcher, Unfriend,
+        Accounts, ActivityAbout, Bot, Channel, CreateEvent, Direct, EndPoll, Event, Forward,
+        GiftOffering, Invite, Join, Leave, Mfa, MoveSync, NewPost, NewThread, PersonAsked, Poll,
+        Reactions, Select, ServerPrivacy, Switcher, Unfriend,
     },
 };
 
@@ -29,6 +29,7 @@ fn layer<D: Dialog>(
 impl Dialogs {
     pub fn new(session: Entity<Session>, window: &mut Window, cx: &mut Context<'_, Self>) -> Self {
         bind(&session, cx);
+        let toast = cx.new(|cx| Toast::new(session.clone(), cx));
         let layers = vec![
             layer::<Invite>(&session, window, cx),
             layer::<Join>(&session, window, cx),
@@ -42,6 +43,7 @@ impl Dialogs {
             layer::<NewThread>(&session, window, cx),
             layer::<NewPost>(&session, window, cx),
             layer::<Poll>(&session, window, cx),
+            layer::<GiftOffering>(&session, window, cx),
             layer::<Forward>(&session, window, cx),
             layer::<Event>(&session, window, cx),
             layer::<EndPoll>(&session, window, cx),
@@ -52,6 +54,8 @@ impl Dialogs {
             layer::<Mfa>(&session, window, cx),
             layer::<Reactions>(&session, window, cx),
             layer::<Accounts>(&session, window, cx),
+            layer::<ActivityAbout>(&session, window, cx),
+            toast.into(),
         ];
         Self { layers }
     }

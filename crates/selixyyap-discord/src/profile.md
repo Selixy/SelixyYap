@@ -41,7 +41,8 @@ The servers this account shares with them.
 
 ## `Profile::mutual_friends`
 
-The friends this account shares with them.
+The friends this account shares with them, by username
+(`mutual_friends.rs`).
 
 ## `Profile::tag`
 
@@ -85,7 +86,7 @@ Where their wishlist is, if they have one that's said.
 
 ## `Profile::frame`
 
-The SKU of the profile frame they equip, whose layers
+The SKU of the profile frame they equip, which
 [`crate::service::Discord::profile_frame`] gives.
 
 ## `FrameLayer`
@@ -116,10 +117,10 @@ The SKU of the profile frame a profile's person equips: the item of
 
 ## `frame`
 
-The layers of the profile frame a shop product holds, the back ones first:
-its item's `layers`, `{id, type, order, anchor}`, each a still at
-`/media/v1/collectibles-shop/{sku}/{id}/static`. None for a product
-without one.
+The profile frame a shop product holds: its item's `layers`, `{id, type,
+order, anchor}`, each a still at `/media/v1/collectibles-shop/{sku}/{id}/static`,
+the back ones first, and its measures. None for a product without layers
+or without `inner_width`.
 
 ## `RecentEntry`
 
@@ -141,6 +142,7 @@ When it ended, in milliseconds.
 
 What's in someone's outbox that this shows: music, what they watched and
 games they played, by the client's numbers for `content_type`.
+A game keeps the icon of its application, found when the picture is asked.
 
 ## `Connection`
 

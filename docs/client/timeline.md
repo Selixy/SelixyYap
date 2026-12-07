@@ -8,9 +8,10 @@ someone who isn't a friend, Add Friend, or Accept Friend Request in the
 accent when they asked; calls, threads, notifications, pins, add people,
 the member list, the profile) and the search box.
 
-The header's popovers (`header_popovers.rs`) open under
-their button, its right edge level with theirs (each header button's
-place is noted as it's pressed, `App::header_spot`), and close on Escape, a
+The header's popovers open under
+their button, its right edge level with theirs (the threads and pins
+buttons note their bottom-right corner as they paint, `HeaderAnchors`,
+shared with the side zone's popovers), and close on Escape, a
 click outside or what they're for; a click on a channel's topic shows it
 in full under its line, its left edge level with the line's, with its
 own line breaks, mentions and links, until Escape, a click outside or
@@ -122,7 +123,7 @@ slash command, where one may write, is written in the composer
   tiles two to a row, scaled down to the room there is. A picture's corners are 4 px round. A moving picture (a GIF, a
   Tenor or GIPHY clip) plays in place on the timeline's shared clock while
   it is in view and the window in front, and only under the pointer with
-  Appearance's animations off (`pictures::moving`, `hovering`), under an id made of
+  Reduced Motion or Play GIFs off (`animated`, `Motion::Media`), under an id made of
   its message and its place in it. A frame the GPU atlas refuses is logged once and
   replaced by the first frame, so the tile never goes blank. A moving picture the star
   could favourite wears a "GIF" badge in its top left while it isn't
@@ -139,13 +140,20 @@ slash command, where one may write, is written in the composer
   neither; a video's poster there that doesn't play here (YouTube's) shows
   a play mark and opens the video's page. A thumbnail beside a card's
   text is pressed as a gallery's picture is (`attachments::pressed`). A
-  picture clicked shows large (`image_viewer.rs`):
-  the core's full picture once it
-  comes, the preview until then at the size it opened at, fitted beside
-  its bars; its name and place among the message's pictures, Save and
-  Close above, round buttons and the arrow keys stepping through them, a
-  note while the full one loads or why it can't; Escape, Close or a click
-  outside closes it, and the core lets go of it. A right click on a
+  picture clicked shows large (`overlay/viewer` of `zones/side`), as in
+  Discord's web client: the core's full picture once it comes, the preview
+  until then at the same size; an animated picture plays. The author and
+  the date the message header would give stand above, then Zoom, Forward,
+  Open in Browser and More (the media link, its details, and in developer
+  mode Copy Attachment ID), and Close. The details give the weight in whole
+  megabytes, rounded up. A message with several pictures or videos has
+  arrows, square still thumbnails with all but the one shown dimmed, and
+  the arrow keys and Space stepping through them. A click on the
+  picture zooms it 2.5 times about that point; dragging or the wheel then
+  moves within it and only Close stays beside it; another click goes back.
+  Opening, zooming and closing follow the web client's spring, and nothing
+  redraws once it rests. Escape, Close or a click outside closes it, and
+  the core lets go of it. A right click on a
   picture or video, there or in the timeline, offers Copy Image, Save
   Image or Video, Copy Link and Open Link, after the message's own rows
   (alone when the message has none).
@@ -174,15 +182,21 @@ slash command, where one may write, is written in the composer
   and in the hover bar's and the menu's quick reactions when this
   account may use it there. Text in no timeline row (a bio, a topic, a
   found card) shows its still.
-- A poll (`polls.rs`) lists its answers to pick, one or several, then
-  Vote; once voted or ended it shows each answer's votes and rounded share
-  with a bar, the answer this account voted for outlined in the accent with
-  a check, an ended poll's leading answers outlined in green. While it is
-  open, Remove Vote sends an empty vote. Its foot gives the votes and the
-  time left (days, hours, minutes) or Poll closed. With the
-  shares showing, a click on an answer opens the Reactions window on who
-  voted for it (`reactions.rs`, "Votes", the answers down its left), and
-  one on the votes so far opens it on the first answer. In a found card
+- A poll (`polls.rs`) lists its answers to pick, one or several. Picking
+  only marks them in the window until Vote sends them. Show results peeks at
+  the counts without voting, and Go back to vote returns. Once voted, peeked
+  or ended it shows each answer's votes and rounded share with a bar, the
+  answer this account voted for with a check (outlined in the accent while
+  open), an ended poll's leading answers outlined in green. While it is
+  open, Remove Vote sends an empty vote. Votes show before Discord answers
+  and go back if it refuses; the bars of a vote just sent grow from zero. Its foot gives the votes and the
+  time left (days past one, hours past one, then minutes) or Poll closed.
+  With the shares showing, a click on an answer's votes opens the Reactions
+  window on who voted for it (`reactions.rs`, "Votes", the answers down its
+  left), and one on the votes in the foot opens it on the first answer.
+  When a poll closes, Discord's notice names it and its author; with a
+  winner, a card under it gives the answer and its share, and View Poll
+  jumps to the poll. In a found card
   (`polls::found_view`) the poll is the same card that nothing is done
   in: its shares show once this account voted or it closed, and its foot
   says "View original message to interact", or the votes and "Poll

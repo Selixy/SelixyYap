@@ -33,7 +33,7 @@ pub(crate) fn name(view: &Message) -> Name {
 pub(crate) fn badges(view: &Message) -> Vec<Badge> {
     let message = &view.message;
     let tag = message.tag.clone().map(BadgeKind::Tag);
-    let bot = message.bot.then_some(BadgeKind::Bot);
+    let bot = message.bot.then(|| BadgeKind::app(message.verified_app));
     let new_member = message.new_member.then_some(BadgeKind::NewMember);
     [tag, bot, new_member]
         .into_iter()

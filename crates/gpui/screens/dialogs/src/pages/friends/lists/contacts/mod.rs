@@ -1,14 +1,17 @@
 // Les amis d'un onglet (en ligne ou tous), triés, filtrés, avec le bouton de message.
 
-use gpui::{AnyElement, Context, ElementId, IntoElement, SharedString};
-use selixyyap_chat::{Surface, people::Status};
+use gpui::{AnyElement, Context, ElementId, SharedString};
+use selixyyap_chat::{
+    Surface,
+    people::{FriendLine, Status, friend_line},
+};
 use selixyyap_core::{application::Action, chat::Friend, i18n::tr};
 use selixyyap_gpui_kit::Icon;
 use selixyyap_gpui_session::Session;
 
 mod filter;
 
-use super::parts::{Face, empty, label, more, person, round, status, titled};
+use super::parts::{Face, empty, label, more, on_right, person, round, titled};
 use crate::{common::send_on_click, pages::friends::Friends};
 use filter::{matches, same_name};
 
@@ -65,16 +68,15 @@ pub(in crate::pages::friends) fn contacts(
             friend.presence.map(Status::from),
             label(&name, friend, (&chat, state.cosmetics)),
         );
+        let line = FriendLine {
+            voice: state.voice_places.get(&friend.id),
+            presence: true,
+        };
         let row = person(session, face, shown, cx)
-            .sublabel(status(
-                friend,
-                state.voice_places.contains_key(&friend.id),
-                &chat,
-                cx,
-            ))
+            .sublabel(friend_line(friend, line, cx).unwrap_or_else(gpui::div))
             .action(message)
             .action(more(index, &friend.id, open, cx));
-        rows.push(row.into_any_element());
+        rows.push(on_right(&friend.id, row, cx));
     }
     rows
 }

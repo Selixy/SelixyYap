@@ -1,10 +1,13 @@
-use gpui::{AnyElement};
+use gpui::{AnyElement, IntoElement, ParentElement, Styled, px};
 use selixyyap_core::{
     application::{Action, ChannelInput, SLOWMODES},
     i18n::{later, tr},
 };
+use selixyyap_gpui_kit::metrics;
 
-use crate::common::{Pick, Ui, group, select};
+use crate::common::{Pick, Ui, group, note, select, stack};
+
+const LINES: f32 = 4.0 / 3.0;
 
 const NAMES: [&str; 14] = [
     later("common.off"),
@@ -44,10 +47,12 @@ pub(super) fn slowmode(ui: Ui<'_>, current: u32, ready: bool) -> AnyElement {
         Vec::new()
     };
     let shown = select(ui, "slowmode", tr(NAMES[index.min(NAMES.len() - 1)]), picks);
-    group(
-        ui,
-        tr("channel_settings.slowmode"),
-        Some(tr("channel_settings.members_will_be_restricted_to_sending_on").into()),
-        shown,
-    )
+    let about = note(ui, tr("channel_settings.members_will_be_restricted_to_sending_on"))
+        .text_size(px(metrics::TIME_TEXT_SIZE))
+        .line_height(px(metrics::TIME_TEXT_SIZE * LINES));
+    stack()
+        .gap(px(metrics::SPACE_XXS))
+        .child(group(ui, tr("channel_settings.slowmode"), None, shown))
+        .child(about)
+        .into_any_element()
 }

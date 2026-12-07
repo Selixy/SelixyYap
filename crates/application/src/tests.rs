@@ -116,6 +116,7 @@ fn start(room: &str) -> Event {
 fn member(id: &str, name: &str) -> ChatMember {
     ChatMember {
         bot: false,
+        verified_app: false,
         id: id.into(),
         name: name.into(),
         username: None,
@@ -318,6 +319,7 @@ mod profile_editor;
 mod profiles;
 #[cfg(feature = "discord")]
 mod pinned_order;
+mod server_moves;
 mod server_order;
 #[cfg(feature = "discord")]
 mod server_settings;

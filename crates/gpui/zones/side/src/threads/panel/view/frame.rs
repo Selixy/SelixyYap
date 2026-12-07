@@ -59,8 +59,9 @@ impl ThreadPanel {
         }
         let chat = Session::chat(&self.session, Surface::Thread, cx);
         let (rows, session) = (self.rows.clone(), self.session.clone());
+        let editor = self.editor.clone();
         let messages = list(self.list.clone(), move |index, _, cx| {
-            item(&rows, index, &chat, &session, cx)
+            item(&rows, index, &chat, &session, editor.as_ref(), cx)
         });
         let messages = messages.flex_1().w_full().pb(px(metrics::SPACE_XS));
         ScrollbarOverlay::new("thread-bar", self.list.clone())

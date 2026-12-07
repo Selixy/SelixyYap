@@ -7,8 +7,10 @@ La barre d'actions d'un message, montrée au survol.
 - `pointer.rs` : `Pointer`, où est le pointeur (sur la rangée, sur la barre), gardé par message
   (`pointer`), et `watch`, l'élément qui le tient à jour.
 - `quick.rs` : les trois premiers émojis rapides de la barre (`ChatEvent::React`) et leur séparateur.
-- `actions.rs` : la barre, boutons de 28 px. Fil et conversation : réagir (`ChatEvent::AddReaction`),
-  répondre (`ChatEvent::Reply`), plus (`ChatEvent::Menu`). Recherche, épingles et boîte de
+- `actions.rs` : la barre, boutons de 28 px. Fil et conversation, dans l'ordre du web : réagir
+  (`ChatEvent::AddReaction`), modifier sur son propre message (`ChatEvent::Edit`) ou répondre sur
+  celui d'un autre (`ChatEvent::Reply`), transférer (`ChatEvent::Forward`), plus (`ChatEvent::Menu`,
+  à gauche du bouton, comme sur le web). Recherche, épingles et boîte de
   réception : aller au message (`ChatEvent::Jump`). Aperçu : rien.
 
 ## Comment

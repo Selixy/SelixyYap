@@ -39,7 +39,6 @@ pub(crate) fn channel_screen(ui: Ui<'_>, core: &ChannelSettingsScreen) -> Vec<An
     let name = label(ui, core);
     let loading =
         core.section == ChannelSection::Overview && core.overview.is_none() && core.error.is_none();
-    let filled = !loading && core.section == ChannelSection::Permissions;
     let mut content = Vec::new();
     if loading {
         content.push(note(ui, tr("common.loading")).into_any_element());
@@ -61,11 +60,7 @@ pub(crate) fn channel_screen(ui: Ui<'_>, core: &ChannelSettingsScreen) -> Vec<An
         .handle
         .send(|| Action::ChannelSettings(ChannelInput::Close));
     let bar = unsaved(ui, core);
-    let frame = if filled {
-        sheet.view_filled(ui, close, bar)
-    } else {
-        sheet.view_with_bar(ui, close, bar)
-    };
+    let frame = sheet.view_with_bar(ui, close, bar);
     let mut layers = vec![frame];
     layers.extend(channel_dialogs(ui, core, &name));
     layers

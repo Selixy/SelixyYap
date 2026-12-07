@@ -10,7 +10,9 @@ pub(super) struct Thumb {
 
 pub(super) fn track(kind: Scrollbar, area: Bounds<Pixels>) -> Bounds<Pixels> {
     let width = px(match kind {
-        Scrollbar::Auto | Scrollbar::AutoThemed => metrics::SCROLLBAR_AUTO_WIDTH,
+        Scrollbar::Auto | Scrollbar::AutoThemed | Scrollbar::AutoFade => {
+            metrics::SCROLLBAR_AUTO_WIDTH
+        }
         _ => metrics::SCROLLBAR_WIDTH,
     });
     Bounds::new(
@@ -34,12 +36,11 @@ pub(super) fn thumb(
         .min(length);
     let travelled = (source.travelled() / hidden).clamp(0., 1.);
     let top = track.top() + (length - height) * travelled;
-    let hit = Bounds::new(
-        point(track.left(), top),
-        size(track.size.width, height),
-    );
+    let hit = Bounds::new(point(track.left(), top), size(track.size.width, height));
     let inset = px(match kind {
-        Scrollbar::Auto | Scrollbar::AutoThemed => metrics::SCROLLBAR_AUTO_INSET,
+        Scrollbar::Auto | Scrollbar::AutoThemed | Scrollbar::AutoFade => {
+            metrics::SCROLLBAR_AUTO_INSET
+        }
         _ => metrics::SCROLLBAR_INSET,
     });
     let shown = hit.inset(inset);

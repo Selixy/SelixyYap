@@ -33,6 +33,7 @@ impl Strength {
 const FULL: f32 = 100.0;
 
 pub const DEFAULT_SENSITIVITY: f32 = -60.0;
+pub const LOWEST_SENSITIVITY: f32 = -100.0;
 
 static SUPPRESSOR: AtomicU8 = AtomicU8::new(0);
 static LIMIT: AtomicU32 = AtomicU32::new(Strength::Medium.limit().to_bits());

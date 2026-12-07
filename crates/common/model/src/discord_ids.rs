@@ -1,5 +1,7 @@
 pub const PREFIX: &str = "discord:";
 
+pub const ITEM_PREFIX: &str = "d:";
+
 pub const DM_GUILD: &str = "@me";
 
 pub fn server_id(guild: &str) -> String {
@@ -15,5 +17,5 @@ pub fn sender_id(user: &str) -> String {
 }
 
 pub fn item_order(item: &str) -> Option<u64> {
-    item.strip_prefix("d:")?.parse().ok()
+    item.strip_prefix(ITEM_PREFIX)?.parse().ok()
 }

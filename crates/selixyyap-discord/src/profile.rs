@@ -1,8 +1,9 @@
 use serde_json::Value;
 
 use crate::{
+    mutual_friends::mutual_friends,
     message::{Tag, iso_ms, snowflake_ms},
-    profile_effect, ready,
+    activity, profile_effect, ready,
 };
 
 #[derive(Clone, Debug, Default, PartialEq, Eq, serde::Serialize, serde::Deserialize)]
@@ -50,6 +51,15 @@ pub struct FrameLayer {
     pub front: bool,
 }
 
+#[derive(Clone, Debug, Default, PartialEq, Eq)]
+pub struct Frame {
+    pub layers: Vec<FrameLayer>,
+    pub inner_width: u32,
+    pub overflow_top: u32,
+    pub overflow_bottom: u32,
+    pub overflow_horizontal: u32,
+}
+
 pub fn frame_sku(value: &Value, guild: bool) -> Option<String> {
     let in_profile = |profile: &Value| {
         profile["collectibles"]
@@ -65,7 +75,7 @@ pub fn frame_sku(value: &Value, guild: bool) -> Option<String> {
         .or_else(|| in_profile(&value["user_profile"]))
 }
 
-pub fn frame(product: &Value) -> Option<Vec<FrameLayer>> {
+pub fn frame(product: &Value) -> Option<Frame> {
     let item = product["items"]
         .as_array()?
         .iter()
@@ -88,7 +98,19 @@ pub fn frame(product: &Value) -> Option<Vec<FrameLayer>> {
         })
         .collect();
     layers.sort_by_key(|layer| layer.front);
-    (!layers.is_empty()).then_some(layers)
+    let measure = |key: &str| {
+        item[key]
+            .as_u64()
+            .and_then(|value| u32::try_from(value).ok())
+    };
+    Some(Frame {
+        layers,
+        inner_width: measure("inner_width").filter(|width| *width > 0)?,
+        overflow_top: measure("overflow_top").unwrap_or(0),
+        overflow_bottom: measure("overflow_bottom").unwrap_or(0),
+        overflow_horizontal: measure("overflow_horizontal").unwrap_or(0),
+    })
+    .filter(|frame| !frame.layers.is_empty())
 }
 
 #[derive(Clone, Debug, Default, PartialEq, Eq)]
@@ -136,6 +158,9 @@ pub fn recent_entries(value: &Value) -> Vec<RecentEntry> {
                 }),
                 PLAYED_GAME | TOP_GAME => Some(RecentEntry {
                     title: text(&extra["game_name"])?.to_owned(),
+                    picture: text(&extra["application_id"])
+                        .and_then(activity::application_icon)
+                        .map(String::from),
                     at,
                     ..Default::default()
                 }),
@@ -374,19 +399,7 @@ pub fn parse(value: &Value, guild: Option<&str>) -> Option<Profile> {
                 })
             })
             .collect(),
-        mutual_friends: value["mutual_friends"]
-            .as_array()
-            .into_iter()
-            .flatten()
-            .filter_map(|friend| {
-                let id = friend["id"].as_str()?;
-                Some(MutualFriend {
-                    id: id.to_owned(),
-                    name: ready::display_name(friend)?.to_owned(),
-                    avatar: ready::avatar(id, friend["avatar"].as_str()),
-                })
-            })
-            .collect(),
+        mutual_friends: mutual_friends(&value["mutual_friends"]),
         tag: Tag::parse(&user["primary_guild"]),
         effect: profile_effect::sku(value, guild.is_some()),
         theme: theme_colors(&server["theme_colors"]).or_else(|| theme_colors(&own["theme_colors"])),
@@ -455,13 +468,16 @@ mod tests {
         );
         assert_eq!(frame_sku(&json!({"user_profile": {}}), false), None);
         let layers = frame(&json!({"sku_id": "9", "items": [{
-            "sku_id": "9", "inner_width": 1200, "overflow_top": 304,
+            "sku_id": "9",
+            "inner_width": 1200,
+            "overflow_top": 304,
             "layers": [
                 {"id": "a", "type": "staple", "order": "front", "anchor": "top"},
                 {"id": "b", "type": "border", "order": "back"},
             ],
         }]}))
-        .unwrap();
+        .unwrap()
+        .layers;
         assert_eq!(layers[0].kind, "border");
         assert_eq!(layers[0].anchor, "center");
         assert!(!layers[0].front && layers[1].front);
@@ -477,18 +493,45 @@ mod tests {
     }
 
     #[test]
+    fn a_frame_keeps_its_own_measures() {
+        let product = |width: Value| {
+            json!({"items": [{
+                "sku_id": "9",
+                "inner_width": width,
+                "overflow_top": 304,
+                "overflow_bottom": 212,
+                "overflow_horizontal": 56,
+                "layers": [{"id": "a", "type": "border"}],
+            }]})
+        };
+        let read = frame(&product(json!(1200))).unwrap();
+        assert_eq!(
+            (
+                read.inner_width,
+                read.overflow_top,
+                read.overflow_bottom,
+                read.overflow_horizontal,
+            ),
+            (1200, 304, 212, 56)
+        );
+        assert_eq!(frame(&product(json!(0))), None, "no width, no scale");
+    }
+
+    #[test]
     fn recent_activity_reads_songs_and_games_and_leaves_the_rest() {
         let entries = recent_entries(&json!({"entries": [
             {"content_type": 5, "ended_at": "2026-10-27T00:00:00+00:00", "extra": {"entries": [{"media": {
                 "title": "A song", "artists": [{"name": "A band"}], "image_url": "https://art",
             }}]}},
-            {"content_type": 1, "extra": {"game_name": "A game"}},
+            {"content_type": 1, "extra": {"game_name": "A game", "application_id": "42"}},
             {"content_type": 7, "extra": {}},
         ]}));
         assert_eq!(entries.len(), 2);
         assert_eq!(entries[0].subtitle, "A band");
         assert!(entries[0].music && entries[0].at.is_some());
         assert_eq!(entries[1].title, "A game");
+        let icon = activity::application_icon("42").map(String::from);
+        assert_eq!(entries[1].picture, icon);
     }
 
     #[test]

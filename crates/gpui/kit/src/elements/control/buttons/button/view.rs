@@ -5,7 +5,7 @@ use gpui::{
 };
 
 use super::Button;
-use crate::{Glyph, metrics, theme};
+use crate::{ButtonKind, Glyph, danger_text_color, metrics, theme};
 
 const PRESSED_OPACITY: f32 = 0.85;
 
@@ -27,9 +27,16 @@ impl Styled for Button {
 
 impl RenderOnce for Button {
     fn render(self, _window: &mut Window, cx: &mut App) -> impl IntoElement {
-        let colors = self.kind.colors(&theme(cx));
+        let mut colors = self.kind.colors(&theme(cx));
+        if self.kind == ButtonKind::SecondaryDanger {
+            colors.ink = danger_text_color(cx);
+        }
         let glyph = |icon| Glyph::new(icon).size(metrics::ICON_SMALL).color(colors.ink);
-        let (icon, trailing) = (self.icon.map(glyph), self.trailing.map(glyph));
+        let icon = self.icon.map(glyph);
+        let trailing = self
+            .trailing
+            .map(glyph)
+            .map(|trailing| div().ml(px(metrics::SPACE_XXS)).child(trailing));
         let click = self.click.filter(|_| !self.disabled);
         let mut button = div()
             .id(self.id)
@@ -56,6 +63,7 @@ impl RenderOnce for Button {
                     .active(|style| style.opacity(PRESSED_OPACITY))
             })
             .children(icon)
+            .children(self.emoji)
             .child(div().min_w_0().truncate().child(self.label))
             .children(trailing)
             .when_some(click, |button, click| {

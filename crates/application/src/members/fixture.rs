@@ -128,6 +128,7 @@ pub fn member_server(alice: &[&str]) -> Application {
     app.dispatch(Action::SelectRoom("discord:10:11".into()));
     let listed = |id: &str, name: &str| ChatMember {
         bot: false,
+        verified_app: false,
         id: id.into(),
         name: name.into(),
         username: None,

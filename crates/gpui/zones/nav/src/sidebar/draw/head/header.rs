@@ -1,11 +1,13 @@
+use std::{cell::Cell, rc::Rc};
+
 use gpui::{
-    AnyElement, App, Entity, Hsla, InteractiveElement, IntoElement, ParentElement,
-    StatefulInteractiveElement, Styled, div, prelude::FluentBuilder, px,
+    AnyElement, App, Bounds, Entity, Hsla, InteractiveElement, IntoElement, ParentElement, Pixels,
+    StatefulInteractiveElement, Styled, canvas, div, prelude::FluentBuilder, px,
 };
 use selixyyap_core::{application::Action, i18n::tr};
 use selixyyap_gpui_kit::{
-    Button, ButtonKind, ButtonSize, Glyph, HeaderBar, Icon, IconButton, Level, RichText, color,
-    metrics, notice_shown, theme,
+    Button, ButtonKind, ButtonSize, Glyph, HeaderBar, Icon, IconButton, Level, color, metrics,
+    notice_shown, theme,
 };
 use selixyyap_gpui_session::Session;
 
@@ -30,7 +32,6 @@ fn search(session: &Entity<Session>, outline: Hsla) -> impl IntoElement + use<> 
                 .kind(ButtonKind::Secondary)
                 .size(ButtonSize::Sm)
                 .w_full()
-                .pt(px(metrics::SMALL_TEXT_DROP))
                 .on_click(move |_, _, cx| dispatch(&session, Action::ToggleSwitcher, cx)),
         )
 }
@@ -39,6 +40,7 @@ pub(crate) fn header(
     session: &Entity<Session>,
     server: Option<&str>,
     view: &Entity<Sidebar>,
+    bounds: &Rc<Cell<Bounds<Pixels>>>,
     cx: &App,
 ) -> AnyElement {
     let colors = theme(cx);
@@ -69,7 +71,7 @@ pub(crate) fn header(
         .flex()
         .items_center()
         .gap(px(metrics::SPACE_XXS))
-        .child(div().truncate().child(RichText::new(server.name.clone())))
+        .child(div().truncate().child(server.name.clone()))
         .child(chevron);
     let bar = HeaderBar::new()
         .level(Level::High)
@@ -79,16 +81,22 @@ pub(crate) fn header(
         .pr(px(metrics::SPACE_XS))
         .border_color(outline);
     let (view, place) = (view.clone(), server.id.clone());
+    let bounds = bounds.clone();
+    let measure = canvas(move |bar, _, _| bounds.set(bar), |_, _, _, _| {})
+        .absolute()
+        .size_full();
     div()
         .id(HEADER_ID)
         .flex_none()
         .cursor_pointer()
         .rounded_tl(corner)
         .hover(move |style| style.bg(hover))
+        .relative()
+        .child(measure)
         .child(bar)
-        .on_click(move |event, _, cx| {
+        .on_click(move |_, _, cx| {
             view.update(cx, |sidebar, cx| {
-                sidebar.open_header_menu(&place, event.position(), cx);
+                sidebar.open_header_menu(&place, cx);
             });
         })
         .into_any_element()

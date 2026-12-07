@@ -1,3 +1,4 @@
+mod saved_notice;
 mod sealed;
 
 use std::{
@@ -606,6 +607,8 @@ pub(crate) async fn keep(mut snapshots: watch::Receiver<Arc<Snapshot>>, names: A
         }
     }
 }
+
+pub(crate) use saved_notice::saved_notice;
 
 fn channel_file(channel: &str) -> Option<PathBuf> {
     if channel.is_empty() || !channel.bytes().all(|byte| byte.is_ascii_digit()) {

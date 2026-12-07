@@ -66,7 +66,8 @@ in DMs, as [`found`] shows them, each with its room.
 
 ## `custom_emoji`
 
-The custom emoji in a message's text and reactions.
+The custom emoji a message draws: its text, cards, embeds (title,
+description, field names and values), reactions and poll answers.
 
 ## `emoji_in`
 
@@ -110,15 +111,13 @@ The emoji of a row's buttons and menu options, in Discord's markup.
 A message's components as SelixyYap shows them, their mentions written as
 names.
 
-## `chat_embed`
-
-An embed as SelixyYap shows it, its mentions written as names.
-
 ## `sent_id`
 
 The Discord message id of a sent message's timeline item.
 
-## `tests::an_animated_emoji_is_asked_for_as_a_gif`
+## `tests::an_animated_emoji_is_asked_for_as_an_animated_webp`
 
-Discord serves an animated emoji as a GIF and a still one as a PNG, so
-the address is what gives SelixyYap an animation to draw at all.
+An animated emoji is asked for as `.webp?animated=true` and a still one
+as a PNG. Discord's CDN answers 415 to `.gif` for an emoji that was not
+uploaded as a GIF; the picture then fails for good and a message made of
+that emoji alone looks empty.

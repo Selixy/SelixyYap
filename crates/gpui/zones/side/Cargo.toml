@@ -16,6 +16,8 @@ doctest = false
 selixyyap-call = { path = "../../../common/call" }
 directories.workspace = true
 gpui.workspace = true
+image = { version = "0.25", default-features = false }
+resvg = { version = "0.45", default-features = false }
 tokio.workspace = true
 tracing.workspace = true
 selixyyap-layout = { path = "../../../common/layout" }
@@ -25,5 +27,6 @@ selixyyap-chat = { path = "../../chat/message" }
 selixyyap-core = { path = "../../../selixyyap-core", default-features = false, features = ["discord"] }
 selixyyap-gpui-kit = { path = "../../kit" }
 selixyyap-gpui-session = { path = "../session" }
+selixyyap-gpui-words = { path = "../words" }
 selixyyap-markdown = { path = "../../../common/markdown" }
 selixyyap-profile = { path = "../../../common/profile" }

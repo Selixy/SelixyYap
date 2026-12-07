@@ -11,4 +11,4 @@ Le texte d'un bloc : sa composition, son élément et ses couches dessinées.
 
 ## Comment
 
-GPUI n'a pas d'image dans une ligne : un émoji ou la queue réserve sa place par un texte invisible et insécable, puis se dessine aux positions que donne le `TextLayout`.
+GPUI n'a pas d'image dans une ligne : un émoji ou la queue réserve sa place par un texte invisible et insécable, puis se dessine aux positions que donne le `TextLayout`. La place réservée, faite de glyphes entiers, peut dépasser l’émoji : il se cale à son bord gauche, comme sur le web. Un émoji animé suit la règle des images du kit (`paint_inline`).

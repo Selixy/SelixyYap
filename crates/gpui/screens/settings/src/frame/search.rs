@@ -9,12 +9,11 @@ use crate::{
     root::Settings,
 };
 
-pub(crate) fn make_search(cx: &mut Context<'_, Settings>) -> (Entity<TextInput>, Subscription) {
-    let input = cx.new(|cx| {
-        TextInput::new(cx)
-            .placeholder(tr("settings.search_settings"))
-            .bare()
-    });
+pub(crate) fn make_search(
+    placeholder: &'static str,
+    cx: &mut Context<'_, Settings>,
+) -> (Entity<TextInput>, Subscription) {
+    let input = cx.new(|cx| TextInput::new(cx).placeholder(tr(placeholder)).bare());
     let watch = cx.subscribe(&input, |screen, _, event, cx| match event {
         TextInputEvent::Cancelled => screen.escape(cx),
         _ => cx.notify(),

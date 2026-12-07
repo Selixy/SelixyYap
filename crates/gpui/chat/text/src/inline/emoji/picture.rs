@@ -1,6 +1,4 @@
-use std::sync::Arc;
-
-use gpui::{Bounds, Corners, Pixels, RenderImage, Size, Window, point, px, size};
+use gpui::{Bounds, Pixels, RenderImage, Size, point, px, size};
 use selixyyap_gpui_kit::metrics;
 use selixyyap_markdown::EMOJI_SCALE;
 
@@ -18,25 +16,19 @@ fn fitted(width: f32, height: f32, side: f32) -> Size<Pixels> {
     size(px(side * width / longest), px(side * height / longest))
 }
 
-pub(crate) fn paint_emoji(
-    image: &Arc<RenderImage>,
-    slot: Bounds<Pixels>,
-    side: f32,
-    window: &mut Window,
-) {
+pub(crate) fn emoji_bounds(image: &RenderImage, slot: Bounds<Pixels>, side: f32) -> Bounds<Pixels> {
     let source = image.size(0);
     let shown = fitted(
         i32::from(source.width) as f32,
         i32::from(source.height) as f32,
         side,
     );
-    let center = slot.center();
-    let origin = point(center.x - shown.width / 2.0, center.y - shown.height / 2.0);
-    let bounds = Bounds {
+    let origin = point(
+        slot.origin.x + (px(side) - shown.width) / 2.0,
+        slot.center().y - shown.height / 2.0,
+    );
+    Bounds {
         origin,
         size: shown,
-    };
-    window
-        .paint_image(bounds, Corners::default(), image.clone(), 0, false)
-        .ok();
+    }
 }

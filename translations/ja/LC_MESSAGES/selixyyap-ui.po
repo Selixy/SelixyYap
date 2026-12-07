@@ -3,11 +3,464 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language: ja\n"
 
+msgid "Add Reactions"
+msgstr "リアクションの追加"
+
+msgid "Administrator"
+msgstr "管理者"
+
+msgid "Advanced Permissions"
+msgstr "高度な権限"
+
+msgid "Allow members to change this server's name, switch regions, view all invites, add apps to this server and create and update AutoMod rules."
+msgstr "この権限を持つメンバーは、このサーバーの名前を変更、地域を切り替え、全ての招待を閲覧、このサーバーにアプリを追加、またはAutoModルールを作成しアップデートすることができます。"
+
+msgid "Allow members to create invite-only threads in this channel."
+msgstr "この権限を持つメンバーは、このチャンネル内で招待されたメンバー限定のスレッドを作成できます。"
+
+msgid "Allow members to create invite-only threads."
+msgstr "この権限を持つメンバーは、招待されたメンバー限定のスレッドを作成できます。"
+
+msgid "Allow members to create threads that everyone in a channel can view."
+msgstr "この権限を持つメンバーは、特定のチャンネル内の全員が閲覧可能なスレッドを作成できます。"
+
+msgid "Allow members to create threads that everyone in this channel can view."
+msgstr "この権限を持つメンバーは、このチャンネル内の全員が閲覧可能なスレッドを作成できます。"
+
+msgid "Allow members to send messages in text channels and create posts in forum channels."
+msgstr "この権限を持つメンバーは、テキストチャンネルでメッセージを送ることができ、フォーラムチャンネルで投稿を作成できます。"
+
+msgid "Allow members to send messages in threads and in posts on forum channels."
+msgstr "この権限を持つメンバーは、フォーラムチャンネルのスレッドと投稿でメッセージを送信できます。"
+
+msgid "Allow members to send messages in threads under this channel."
+msgstr "この権限を持つメンバーは、このチャンネル内のスレッドでメッセージを送信できます。"
+
+msgid "Allows apps that members have added to their account to post messages in this channel. When disabled, the messages will be private."
+msgstr "メンバーが自分のアカウントに追加したアプリに対し、このチャンネル内でのメッセージ投稿を許可します。無効にした場合、メッセージはプライベートになります。"
+
+msgid "Allows apps that members have added to their account to post messages. When disabled, the messages will be private."
+msgstr "メンバーが自分のアカウントに追加したアプリに対し、メッセージ投稿を許可します。無効にした場合、メッセージはプライベートになります。"
+
+msgid "Allows links that members share to show embedded content in text channels."
+msgstr "メンバーがテキストチャンネルで共有する、埋め込みコンテンツを表示するリンクを許可します。"
+
+msgid "Allows links that members share to show embedded content in this channel."
+msgstr "メンバーがこのチャンネルで共有する、埋め込みコンテンツを表示するリンクを許可します。"
+
+msgid "Allows members to add custom emoji, stickers, and sounds in this server."
+msgstr "この権限を持つメンバーは、このサーバーにカスタム絵文字・スタンプ・サウンドを追加できます。"
+
+msgid "Allows members to add new emoji reactions to a message in this channel. If this permission is disabled, members can still react using any existing reactions on a message."
+msgstr "この権限を持つメンバーは、このチャンネル内のメッセージに新しい絵文字リアクションを追加できます。この権限を無効にした場合でも、既存のリアクションの使用は可能です。"
+
+msgid "Allows members to add new emoji reactions to a message. If this permission is disabled, members can still react using any existing reactions on a message."
+msgstr "この権限を持つメンバーは、メッセージに新しい絵文字リアクションを追加できます。この権限を無効にした場合でも、既存のリアクションはすべて使用可能です。"
+
+msgid "Allows members to change the nicknames of other members."
+msgstr "この権限を持つメンバーは、他メンバーのニックネームを変更できます。"
+
+msgid "Allows members to change their own nickname, a custom name for just this server."
+msgstr "この権限を持つメンバーは、自分のニックネームを変更し、このサーバーだけで使うカスタムネームにできます。"
+
+msgid "Allows members to change this channel’s name, description, and text settings. They can also delete the channel."
+msgstr "この権限を持つメンバーは、このチャンネルの名前、説明、テキスト設定を変更できます。また、このチャンネルを削除することもできます。"
+
+msgid "Allows members to change this channel’s permissions."
+msgstr "この権限を持つメンバーは、このチャンネルの権限を変更できます。"
+
+msgid "Allows members to create and edit voice channel status."
+msgstr "この権限を持つメンバーは、ボイスチャンネルステータスを作成・編集できます。"
+
+msgid "Allows members to create new roles and edit or delete roles lower than their highest role. Also allows members to change permissions of individual channels that they have access to."
+msgstr "この権限を持つメンバーは、新しいロールを作成できます。また、個々人に割り当てられている最高レベルのロールを基準として、それよりも低レベルのロールを編集・削除できます。さらに、アクセスできる各チャンネルの権限を変更できます。"
+
+msgid "Allows members to create polls in this channel."
+msgstr "メンバーがこのチャンネルで投票を作成できるようにします。"
+
+msgid "Allows members to create, edit, or delete channels."
+msgstr "この権限を持つメンバーは、チャンネルを作成・編集・削除できます。"
+
+msgid "Allows members to create, edit, or delete webhooks in this channel, which can post messages from other apps or sites."
+msgstr "この権限を持つメンバーは、このチャンネル内でウェブフックを作成・編集・削除できます。ウェブフックを使うと、他のアプリやサイトからメッセージを投稿できます。"
+
+msgid "Allows members to create, edit, or delete webhooks, which can post messages from other apps or sites into this server."
+msgstr "この権限を持つメンバーは、ウェブフックを作成・編集・削除できます。ウェブフックを使うと、他のアプリやサイトからこのサーバーにメッセージを投稿できます。"
+
+msgid "Allows members to deafen other members in voice channels, which means they won’t be able to speak or hear others."
+msgstr "この権限を持つメンバーは、ボイスチャンネルで他メンバーをスピーカーミュートにできます。スピーカーミュートされたメンバーは、話したり他メンバーの声を聞いたりできなくなります。"
+
+msgid "Allows members to delete or remove embeds from messages by other members in this channel."
+msgstr "メンバーに対し、このチャンネルで他のメンバーによるメッセージから埋め込みを削除または取り除くことを許可します。"
+
+msgid "Allows members to delete or remove embeds from messages by other members."
+msgstr "メンバーに対し、他のメンバーによるメッセージから埋め込みを削除または取り除くことを許可します。"
+
+msgid "Allows members to disconnect or move other members between voice channels that the member with this permission has access to."
+msgstr "この権限を持つメンバーは、他メンバーを切断または他のボイスチャンネルへ移動させることができます（権限をもつメンバーがアクセスできるボイスチャンネルに限る）。"
+
+msgid "Allows members to edit and cancel events."
+msgstr "この権限を持つメンバーは、イベントを編集またはキャンセルできます。"
+
+msgid "Allows members to edit or remove custom emoji, stickers, and sounds in this server."
+msgstr "この権限を持つメンバーは、このサーバーでカスタム絵文字・スタンプ・サウンドを編集または削除できます。"
+
+msgid "Allows members to invite new people to this server via a direct invite link to this channel."
+msgstr "この権限を持つメンバーは、このチャンネルへの直接招待リンクを介して、このサーバーに新メンバーを招待できます。"
+
+msgid "Allows members to invite new people to this server."
+msgstr "この権限を持つメンバーは、このサーバーに新メンバーを招待できます。"
+
+msgid "Allows members to join voice channels and hear others."
+msgstr "この権限を持つメンバーは、ボイスチャンネルに参加して他の人の会話を聞けます。"
+
+msgid "Allows members to mute other members in voice channels for everyone."
+msgstr "この権限を持つメンバーは、ボイスチャンネルでメンバーをミュートできます。このミュートをされると、誰にも話すことはできません。"
+
+msgid "Allows members to permanently ban and delete the message history of other members from this server."
+msgstr "メンバーは他のメンバーのメッセージ履歴をこのサーバーから恒久的にBANおよび削除できます。"
+
+msgid "Allows members to pin or unpin any message in this channel."
+msgstr "メンバーがこのチャンネルで、任意のメッセージについてピン留めまたはピンを外すことができるようにします。"
+
+msgid "Allows members to pin or unpin any message."
+msgstr "メンバーが任意のメッセージについてピン留めまたはピンを外すことができるようにします。"
+
+msgid "Allows members to read previous messages sent in channels. If this permission is disabled, members only see messages sent when they are online. This does not fully apply to threads and forum posts."
+msgstr "この権限を持つメンバーは、過去にチャンネルで送られたメッセージを読むことができます。この権限を無効にした場合、メンバーが読めるのはオンライン中に送られたメッセージのみとなります。これはスレッドおよびフォーラムの投稿のすべてには適用されません。"
+
+msgid "Allows members to read previous messages sent in this channel. If this permission is disabled, members only see messages sent when they are online."
+msgstr "この権限を持つメンバーは、過去にこのチャンネルで送られたメッセージを読むことができます。この権限を無効にした場合、メンバーが読めるのはオンライン中に送られたメッセージのみとなります。"
+
+msgid "Allows members to rename, delete, close, and turn on slow mode for threads and posts. They can also view private threads."
+msgstr "この権限を持つメンバーは、スレッドと投稿を名称変更したり、削除したり、クローズしたり、低速モードを有効にしたりできます。また、プライベートスレッドを閲覧できます。"
+
+msgid "Allows members to rename, delete, close, and turn on slow mode for threads in this channel. They can also view private threads."
+msgstr "この権限を持つメンバーは、このチャンネルのスレッドを名称変更したり、削除したり、クローズしたり、低速モードを有効にしたりできます。また、プライベートスレッドを閲覧できます。"
+
+msgid "Allows members to send messages in this channel without being affected by slowmode."
+msgstr "メンバーが低速モードの影響を受けずにこのチャンネルでメッセージを送信できるようにします。"
+
+msgid "Allows members to send messages in this channel."
+msgstr "この権限を持つメンバーは、このチャンネルでメッセージを送れます。"
+
+msgid "Allows members to send messages without being affected by slowmode."
+msgstr "メンバーが低速モードの影響を受けずにメッセージを送信できるようにします。"
+
+msgid "Allows members to send sounds from server soundboard."
+msgstr "この権限を持つメンバーは、サーバーサウンドボードからサウンドを送信できます。"
+
+msgid "Allows members to send text-to-speech messages by starting a message with /tts. These messages can be heard by anyone focused on the channel."
+msgstr "この権限を持つメンバーは、/ttsをメッセージの始めに付けることで、テキスト読み上げ機能のメッセージを送れます。これらのメッセージは、チャンネルにフォーカスしていれば誰でも聞くことができます。"
+
+msgid "Allows members to send text-to-speech messages in this channel by starting a message with /tts. These messages can be heard by anyone focused on this channel."
+msgstr "この権限を持つメンバーは、/ttsをメッセージの始めに付けることで、このチャンネルでテキスト読み上げ機能のメッセージを送れます。これらのメッセージは、このチャンネルにフォーカスしていれば誰でも聞くことができます。"
+
+msgid "Allows members to send voice messages in this channel. Requires the \"Attach Files\" permission as well."
+msgstr "この権限を持つメンバーは、このチャンネルでボイスメッセージを送れます。なお「ファイルを添付」の権限も必要となります。"
+
+msgid "Allows members to send voice messages."
+msgstr "この権限を持つメンバーは、ボイスメッセージを送信できます。"
+
+msgid "Allows members to share their video, screen share, or stream a game in this server."
+msgstr "この権限を持つメンバーは、このサーバーで動画を共有したり、画面共有を行ったり、ゲームを配信したりできます。"
+
+msgid "Allows members to speak in voice channels by simply talking. If this permission is disabled, members are required to use Push-to-talk. Good for controlling background noise or noisy members."
+msgstr "この権限を持つメンバーは、ボイスチャンネルで話す際、普通に話し始める以外の操作を必要としません。この権限を無効にした場合、プッシュツートークの使用が求められます。騒音やうるさいメンバーへの対処に便利です。"
+
+msgid "Allows members to talk in voice channels. If this permission is disabled, members are default muted until somebody with the “Mute Members” permission un-mutes them."
+msgstr "この権限を持つメンバーは、ボイスチャンネルで話せます。この権限を無効にした場合、メンバーはデフォルトでミュート状態となり、「メンバーをミュート」権限を持つ他メンバーによってミュート状態を解除されなければ話すことはできません。"
+
+msgid "Allows members to upload files or media in text channels."
+msgstr "この権限を持つメンバーは、テキストチャンネルにファイルやメディアをアップロードできます。"
+
+msgid "Allows members to upload files or media in this channel."
+msgstr "この権限を持つメンバーは、このチャンネルにファイルやメディアをアップロードできます。"
+
+msgid "Allows members to use @everyone (everyone in the server) or @here (only online members in that channel). They can also @mention all roles, even if the role’s “Allow anyone to mention this role” permission is disabled."
+msgstr "この権限を持つメンバーは、@everyone（サーバー内の全員）または @here（チャンネル内のオンラインのメンバーのみ）を使用できます。また全てのロールに @mention できます（ロールの「全員がこのロールにメンションすることを許可する」権限が無効化されている場合でも有効）。"
+
+msgid "Allows members to use @everyone or @here (only online members) in this channel. They can also @mention all roles in this channel, even if the role’s “Allow anyone to mention this role” permission is disabled."
+msgstr "この権限を持つメンバーは、このチャンネル内で @everyone または @here（オンラインのメンバーのみ）を使用できます。また、このチャンネル内で全てのロールに @mention できます（ロールの「全員がこのロールにメンションすることを許可する」権限が無効化されている場合でも有効）。"
+
+msgid "Allows members to use Activities in this channel."
+msgstr "この権限を持つメンバーは、このチャンネルでアクティビティを使用できます。"
+
+msgid "Allows members to use commands from applications in this channel, including slash commands and context menu commands."
+msgstr "この権限を持つメンバーは、スラッシュコマンドやコンテキストメニュー・コマンドなど、このチャンネル内のアプリのコマンドの使用が可能です。"
+
+msgid "Allows members to use commands from applications, including slash commands and context menu commands."
+msgstr "この権限を持つメンバーは、スラッシュコマンドやコンテキストメニュー・コマンドなど、アプリのコマンドの使用が可能です。"
+
+msgid "Allows members to use emoji from other servers in this channel, if they’re a Discord Nitro member."
+msgstr "この権限を持つメンバーは、このチャンネル内で他のサーバーの絵文字を使用できます（Discord Nitroサブスクライバーに限る）。"
+
+msgid "Allows members to use emoji from other servers, if they’re a Discord Nitro member."
+msgstr "この権限を持つメンバーは、他のサーバーの絵文字を使用できます（Discord Nitroサブスクライバーに限る）。"
+
+msgid "Allows members to use sounds from other servers, if they're a Discord Nitro member."
+msgstr "この権限を持つメンバーは、他のサーバーのサウンドを使用できます（Discord Nitroサブスクライバーに限る）。"
+
+msgid "Allows members to use stickers from other servers in this channel, if they’re a Discord Nitro member."
+msgstr "この権限を持つメンバーは、このチャンネル内で他のサーバーのスタンプを使用できます（Discord Nitroサブスクライバーに限る）。"
+
+msgid "Allows members to use stickers from other servers, if they’re a Discord Nitro member."
+msgstr "この権限を持つメンバーは、他のサーバーのスタンプを使用できます（Discord Nitroサブスクライバーに限る）。"
+
+msgid "Allows members to view a record of who made which changes in this server."
+msgstr "この権限を持つメンバーは、このサーバーで誰がどのような変更を行ったかの記録を閲覧できます。"
+
+msgid "Allows members to view channels by default (excluding private channels)."
+msgstr "この権限を持つメンバーは、デフォルトでチャンネルを閲覧できます（プライベートチャンネルを除く）。"
+
+msgid "Allows members to view this channel by default."
+msgstr "この権限を持つメンバーは、デフォルトでこのチャンネルを閲覧できます。"
+
+msgid "Allows members to view this channel by default. Disabling this for @everyone will make this channel private."
+msgstr "この権限を持つメンバーは、デフォルトでこのチャンネルを閲覧できます。この権限を @everyone に対して無効にした場合、このチャンネルはプライベート設定になります。"
+
+msgid "Apps Permissions"
+msgstr "アプリの権限"
+
+msgid "Ban Members"
+msgstr "メンバーをBAN"
+
+msgid "Bypass Slowmode"
+msgstr "低速モードを回避"
+
+msgid "Change Nickname"
+msgstr "ニックネームの変更"
+
+msgid "Connect"
+msgstr "接続"
+
+msgid "Create Expressions"
+msgstr "エクスプレッションを作成"
+
+msgid "Create Polls"
+msgstr "投票の作成"
+
+msgid "Create Private Threads"
+msgstr "プライベートスレッドの作成"
+
+msgid "Create Public Threads"
+msgstr "公開スレッドの作成"
+
+msgid "Deafen Members"
+msgstr "メンバーのスピーカーをミュート"
+
+msgid "Embed Links"
+msgstr "埋め込みリンク"
+
+msgid "Events Permissions"
+msgstr "イベントの権限"
+
+msgid "General Channel Permissions"
+msgstr "チャンネル全般の権限"
+
+msgid "General Server Permissions"
+msgstr "サーバー全般の権限"
+
+msgid "Joined Discord (Newest first)"
+msgstr "Discordに参加（新しい順）"
+
+msgid "Joined Discord (Oldest first)"
+msgstr "Discordに参加（古い順）"
+
+msgid "Kick will remove other members from this server. Kicked members will be able to rejoin if they have another invite. If the server enables Member Requirements, this permission enables the ability to approve or reject members who request to join."
+msgstr "キックすると、他メンバーをこのサーバーから削除できます。キックされたメンバーは、招待があれば再度サーバーに参加できます。サーバーがメンバー要件を有効化していた場合、この権限により参加を希望するメンバーの承認および拒否をする機能が有効になります。"
+
+msgid "Kick, Approve, and Reject Members"
+msgstr "メンバーのキック、承認、拒否"
+
+msgid "Manage Channel"
+msgstr "チャンネルの管理"
+
+msgid "Manage Channels"
+msgstr "チャンネルの管理"
+
+msgid "Manage Events"
+msgstr "イベントの管理"
+
+msgid "Manage Expressions"
+msgstr "絵文字の管理"
+
+msgid "Manage Nicknames"
+msgstr "ニックネームの管理"
+
+msgid "Manage Permissions"
+msgstr "権限の管理"
+
+msgid "Manage Server"
+msgstr "サーバー管理"
+
+msgid "Manage Threads"
+msgstr "スレッドの管理"
+
+msgid "Manage Threads and Posts"
+msgstr "スレッドと投稿の管理"
+
+msgid "Manage Webhooks"
+msgstr "ウェブフックの管理"
+
+msgid "Member Since (Newest first)"
+msgstr "メンバーになった日（新しい順）"
+
+msgid "Member Since (Oldest first)"
+msgstr "メンバーになった日（古い順）"
+
+msgid "Membership Permissions"
+msgstr "メンバーシップ権限"
+
+msgid "Move Members"
+msgstr "メンバーを移動"
+
+msgid "Mute Members"
+msgstr "メンバーをミュート"
+
+msgid "Pin Messages"
+msgstr "メッセージをピン留め"
+
+msgid "Read Message History"
+msgstr "メッセージ履歴を読む"
+
+msgid "Send Messages"
+msgstr "メッセージを送信"
+
+msgid "Send Messages and Create Posts"
+msgstr "メッセージの送信と投稿の作成"
+
+msgid "Send Messages in Threads"
+msgstr "スレッドでメッセージを送信"
+
+msgid "Send Messages in Threads and Posts"
+msgstr "スレッドと投稿でメッセージを送信"
+
+msgid "Send Text-to-Speech Messages"
+msgstr "テキスト読み上げメッセージを送信する"
+
+msgid "Send Voice Messages"
+msgstr "ボイスメッセージを送信"
+
+msgid "Set Voice Channel Status"
+msgstr "ボイスチャンネルステータスを設定"
+
+msgid "Speak"
+msgstr "発言"
+
+msgid "Text Channel Permissions"
+msgstr "テキストチャンネル権限"
+
+msgid "Timeout Members"
+msgstr "メンバーをタイムアウト"
+
+msgid "Use Activities"
+msgstr "ユーザーアクティビティ"
+
+msgid "Use External Apps"
+msgstr "外部のアプリを使用"
+
+msgid "Use External Emoji"
+msgstr "外部の絵文字を使用する"
+
+msgid "Use External Sounds"
+msgstr "外部のサウンドの使用"
+
+msgid "Use Soundboard"
+msgstr "サウンドボードを使用"
+
+msgid "Use Voice Activity"
+msgstr "音声検出を使用"
+
+msgid "View Audit Log"
+msgstr "監査ログを表示"
+
+msgid "View Channel"
+msgstr "チャンネルを見る"
+
+msgid "View Channels"
+msgstr "チャンネルを見る"
+
+msgid "Voice Channel Permissions"
+msgstr "ボイスチャンネル権限"
+
+msgid "When you put a user in timeout they will not be able to send messages in chat, reply within threads, react to messages, or speak in voice or Stage channels."
+msgstr "ユーザーをタイムアウトすると、そのユーザーはチャットでメッセージを送ったり、スレッドで返信したり、メッセージにリアクションしたり、ボイス／ステージチャンネルで話したりできなくなります。"
+
+msgid "account.active_account"
+msgstr "アカウント"
+
+msgid "account.add_an_account"
+msgstr "アカウントを追加"
+
+msgid "account.log_out"
+msgstr "ログアウト"
+
+msgid "account.manage_accounts"
+msgstr "アカウントの管理"
+
 msgid "account.settings"
 msgstr "設定"
 
+msgid "account.switch_accounts"
+msgstr "アカウントの切り替え"
+
+msgid "active_now.in_a_voice_channel"
+msgstr "ボイスチャンネルにて"
+
+msgid "active_now.it_s_quiet_for_now"
+msgstr "今はまだ静かな状態です..."
+
+msgid "app.screens.manage_privacy"
+msgstr "プライバシーを管理"
+
+msgid "app.screens.view_all_activity"
+msgstr "全てのアクティビティを表示"
+
 msgid "bot_modal.choose_files"
 msgstr "ファイル選択"
+
+msgid "bot_modal.make_a_selection"
+msgstr "選択"
+
+msgid "browse_channels.search_channels"
+msgstr "チャンネルを検索"
+
+msgid "browse_channels.you_must_unfollow_this_category_to_add_o"
+msgstr "チャンネルを追加または削除するには、このカテゴリーをアンフォローする必要があります。"
+
+msgid "call.details.end_to_end_encrypted"
+msgstr "エンドツーエンド暗号化済み"
+
+msgid "call.details.voice_privacy_code"
+msgstr "ボイスチャットプライバシーコード"
+
+msgid "call.device.input"
+msgstr "入力デバイス"
+
+msgid "call.device.output"
+msgstr "出力デバイス"
+
+msgid "call.device.voice_settings"
+msgstr "音声設定"
+
+msgid "call.dm.join_the_call"
+msgstr "通話に参加する"
+
+msgid "call.dock.joining_voice"
+msgstr "RTC接続中"
+
+msgid "call.dock.reconnecting_voice"
+msgstr "RTC接続中"
+
+msgid "call.dock.voice_connected"
+msgstr "通話中"
+
+msgid "call.dock.voice_disconnected"
+msgstr "通話切断"
+
+msgid "call.layout.listening"
+msgstr "視聴中"
 
 msgid "call.layout.live"
 msgstr "ライブ"
@@ -15,23 +468,152 @@ msgstr "ライブ"
 msgid "call.layout.muted"
 msgstr "ミュート中"
 
+msgid "call.person.user_volume"
+msgstr "ユーザーの音量"
+
+msgid "call.share.source"
+msgstr "ソース"
+
 msgid "call.share.switch"
 msgstr "切り替え"
+
+msgid "call.soundboard.soundboard_disabled_when_deafened"
+msgstr "スピーカーがミュートの場合、サウンドボードは無効です"
+
+msgid "call.soundboard.soundboard_disabled_when_server_muted"
+msgstr "サーバーがミュートされている場合、サウンドボードは無効です"
+
+msgid "channel_settings.add"
+msgstr "追加："
+
+msgid "channel_settings.age_restricted_channel"
+msgstr "年齢制限のあるチャンネル"
+
+msgid "channel_settings.by_making_a_category_private_only_select"
+msgstr "カテゴリーをプライベートに設定することで、選択したメンバーおよび選択したロールのユーザーのみに、当該カテゴリーの閲覧が許可されます。このカテゴリーにリンクされているチャンネルの設定もこれに合わせて自動調整されます。"
+
+msgid "channel_settings.by_making_a_channel_private_only_select"
+msgstr "チャンネルを「プライベート」に設定すると、選択したメンバーおよびロールの人のみに、当該チャンネルの閲覧が許可されます。"
+
+msgid "channel_settings.by_making_a_channel_private_only_select_2"
+msgstr "チャンネルを「プライベート」に設定すると、選択したメンバーおよびロールの人のみに、当該チャンネルの閲覧や接続が許可されます。"
+
+msgid "channel_settings.category_settings"
+msgstr "カテゴリー設定"
+
+msgid "channel_settings.channel_permissions"
+msgstr "チャンネルの権限"
+
+msgid "channel_settings.delete_category"
+msgstr "カテゴリーを削除"
+
+msgid "channel_settings.delete_permission_settings"
+msgstr "許諾設定を削除する"
+
+msgid "channel_settings.let_everyone_know_how_to_use_this_channe"
+msgstr "皆にこのチャンネルの使い方を教えてあげましょう！"
+
+msgid "channel_settings.okay"
+msgstr "OK"
+
+msgid "channel_settings.pretty_sure_you_don_t_want_to_do_this"
+msgstr "やめておいた方がいいと思いますよ"
+
+msgid "channel_settings.private_category"
+msgstr "プライベートカテゴリー"
+
+msgid "channel_settings.private_channel"
+msgstr "プライベートチャンネル"
+
+msgid "channel_settings.role_member"
+msgstr "ロール／メンバー"
+
+msgid "channel_settings.slowmode_1h"
+msgstr "1時間"
+
+msgid "channel_settings.slowmode_2h"
+msgstr "2時間"
+
+msgid "channel_settings.slowmode_6h"
+msgstr "6時間"
+
+msgid "channel_settings.sync_now"
+msgstr "いますぐ同期する"
+
+msgid "channel_settings.use_permissions_to_customize_who_can_do"
+msgstr "権限を使ってこのカテゴリで誰が何をできるかをカスタマイズしてください。"
+
+msgid "channel_settings.use_permissions_to_customize_who_can_do_2"
+msgstr "権限を使ってこのチャンネルで誰が何をできるかをカスタマイズしてください。"
+
+msgid "common.1_hour"
+msgstr "1時間"
+
+msgid "common.4_hours"
+msgstr "4時間"
+
+msgid "common.add_reaction"
+msgstr "リアクションを付ける"
 
 msgid "common.advanced"
 msgstr "詳細設定"
 
+msgid "common.appearance"
+msgstr "テーマ"
+
 msgid "common.block"
 msgstr "ブロック"
+
+msgid "common.boost_perks"
+msgstr "ブースト特典"
 
 msgid "common.cancel"
 msgstr "キャンセル"
 
+msgid "common.category_name"
+msgstr "カテゴリー名"
+
+msgid "common.change_banner"
+msgstr "バナーを変更"
+
+msgid "common.change_custom_status"
+msgstr "カスタムステータスを変更"
+
+msgid "common.change_server_icon"
+msgstr "サーバーアイコンを変更"
+
+msgid "common.channel"
+msgstr "チャンネル"
+
+msgid "common.channel_name"
+msgstr "チャンネル名"
+
+msgid "common.click_to_add_a_note"
+msgstr "クリックしてメモを追加"
+
 msgid "common.close"
 msgstr "閉じる"
 
+msgid "common.connecting"
+msgstr "接続中…"
+
+msgid "common.copied"
+msgstr "コピーされました"
+
 msgid "common.copy"
-msgstr "コピー(C)"
+msgstr "コピー"
+
+msgid "common.copy_link"
+msgstr "リンクをコピー"
+
+msgid "common.copy_user_id"
+msgstr "ユーザーIDをコピー"
+
+msgid "common.create_thread"
+msgstr "スレッドを作成"
+
+msgid "common.custom_theme"
+msgstr "カスタムテーマ"
 
 msgid "common.dark"
 msgstr "ダーク"
@@ -39,8 +621,17 @@ msgstr "ダーク"
 msgid "common.default"
 msgstr "既定"
 
+msgid "common.default_permissions"
+msgstr "デフォルトの権限"
+
 msgid "common.delete"
 msgstr "削除(D)"
+
+msgid "common.delete_message"
+msgstr "メッセージを削除"
+
+msgid "common.delete_server"
+msgstr "サーバーを削除"
 
 msgid "common.edit"
 msgstr "編集(E)"
@@ -48,14 +639,38 @@ msgstr "編集(E)"
 msgid "common.emoji"
 msgstr "絵文字"
 
+msgid "common.end_poll_now"
+msgstr "投票を終了する"
+
+msgid "common.engagement"
+msgstr "Engagement（エンゲージメント）"
+
+msgid "common.forward"
+msgstr "転送"
+
+msgid "common.full_screen"
+msgstr "フルスクリーン"
+
+msgid "common.keep_current_permissions"
+msgstr "現在の権限を維持"
+
+msgid "common.leave_voice"
+msgstr "ボイスチャンネルを退出"
+
 msgid "common.light"
 msgstr "ライト"
 
 msgid "common.link"
 msgstr "リンク"
 
+msgid "common.mark_unread"
+msgstr "未読にする"
+
 msgid "common.medium"
 msgstr "中"
+
+msgid "common.member_since"
+msgstr "メンバーになった日"
 
 msgid "common.name"
 msgstr "名前"
@@ -67,7 +682,7 @@ msgid "common.never"
 msgstr "使用しない"
 
 msgid "common.new"
-msgstr "新規"
+msgstr "NEW"
 
 msgid "common.next"
 msgstr "次へ"
@@ -75,20 +690,77 @@ msgstr "次へ"
 msgid "common.none"
 msgstr "なし"
 
+msgid "common.note_only_visible_to_you"
+msgstr "メモ（自分だけに表示）"
+
 msgid "common.off"
 msgstr "オフ"
+
+msgid "common.only_mentions"
+msgstr "@mentions のみ"
+
+msgid "common.password"
+msgstr "パスワード"
 
 msgid "common.preview"
 msgstr "プレビュー"
 
+msgid "common.reconnect"
+msgstr "再接続"
+
+msgid "common.reply"
+msgstr "返信"
+
+msgid "common.roles_2"
+msgstr "ロール"
+
+msgid "common.safety_setup"
+msgstr "安全設定"
+
 msgid "common.search"
 msgstr "検索"
+
+msgid "common.searching"
+msgstr "検索中…"
 
 msgid "common.send"
 msgstr "送信"
 
+msgid "common.sending"
+msgstr "送信中..."
+
+msgid "common.server_profile"
+msgstr "サーバープロフィール"
+
+msgid "common.server_settings"
+msgstr "サーバー設定"
+
+msgid "common.set_a_custom_status"
+msgstr "カスタムステータスの設定"
+
 msgid "common.show_more"
 msgstr "もっと見る"
+
+msgid "common.soundboard"
+msgstr "サウンドボード"
+
+msgid "common.sounds"
+msgstr "サウンド"
+
+msgid "common.stop_watching"
+msgstr "視聴を中止"
+
+msgid "common.sync_permissions"
+msgstr "権限を同期"
+
+msgid "common.sync_permissions_2"
+msgstr "権限を同期しますか？"
+
+msgid "common.threads"
+msgstr "スレッド"
+
+msgid "common.transfer_ownership"
+msgstr "所有権の移動"
 
 msgid "common.turn_off_camera"
 msgstr "カメラをオフにする"
@@ -99,20 +771,230 @@ msgstr "カメラをオンにする"
 msgid "common.unknown"
 msgstr "不明"
 
+msgid "common.upload_emoji"
+msgstr "絵文字をアップロード"
+
+msgid "common.upload_sticker"
+msgstr "スタンプをアップロード"
+
+msgid "common.watch_stream"
+msgstr "配信を視聴"
+
+msgid "common.wishlist"
+msgstr "ウィッシュリスト"
+
+msgid "common.you_cannot_modify_this_permission_becaus"
+msgstr "あなたに割り当てられているロールのいずれもこの権限を変更することを許可されていません。"
+
+msgid "composer.cancel_reply"
+msgstr "返信をキャンセル"
+
+msgid "composer.create_poll"
+msgstr "投票の作成"
+
 msgid "composer.cut"
-msgstr "切り取り(T)"
+msgstr "切り取り"
+
+msgid "composer.more_message_options"
+msgstr "他のメッセージオプション"
 
 msgid "composer.more_options"
-msgstr "その他のオプション"
+msgstr "他のオプション"
+
+msgid "composer.open_gif_picker"
+msgstr "GIFピッカーを開く"
+
+msgid "composer.open_sticker_picker"
+msgstr "スタンプピッカーを開く"
 
 msgid "composer.paste"
-msgstr "貼り付け(P)"
+msgstr "貼り付け"
+
+msgid "composer.paste_plain"
+msgstr "プレーンテキストとして貼り付け"
 
 msgid "composer.select_all"
 msgstr "すべて選択(A)"
 
+msgid "composer.send_message_button"
+msgstr "メッセージを送るボタン"
+
+msgid "composer.slash_commands"
+msgstr "スラッシュコマンド"
+
+msgid "composer.spell_languages"
+msgstr "言語"
+
+msgid "composer.spellcheck"
+msgstr "スペルチェック"
+
+msgid "composer.upload_a_file"
+msgstr "ファイルをアップロード"
+
+msgid "composer.use_apps"
+msgstr "アプリを使う"
+
+msgid "composer.you_do_not_have_permission_to_send_messa"
+msgstr "このチャンネルでメッセージを送信する権限がありません。"
+
+msgid "connecting.connection_problems_let_us_know"
+msgstr "接続上の問題ですか？ご連絡ください！"
+
+msgid "connecting.did_you_know"
+msgstr "ワンポイントアドバイス"
+
+msgid "connecting.tip.a_red_mic_icon_means_that"
+msgstr "赤いマイクのアイコンは、サーバー管理者にミュートされていることを示します。"
+
+msgid "connecting.tip.adjust_color_saturation_in_accessibility_settings"
+msgstr "ユーザー補助設定から彩度調整ができますよ。"
+
+msgid "connecting.tip.change_each_participants_volume_by_right"
+msgstr "通話中、参加者を右クリックすると個別に音量調節ができます。"
+
+msgid "connecting.tip.change_text_to_speech_speed_in"
+msgstr "ユーザー補助設定から、テキスト読み上げ速度を変更できます。"
+
+msgid "connecting.tip.characters_like_and_will_narrow_quick"
+msgstr "@、#、!、*などの記号を使用してQuick Switcherの結果の絞り込みができます。"
+
+msgid "connecting.tip.click_a_server_name_in_the"
+msgstr "絵文字ピッカーでサーバー名をクリックすると、そのサーバーの絵文字を非表示にできます。"
+
+msgid "connecting.tip.click_the_compass_in_your_server"
+msgstr "サーバーリストのコンパスをクリックすると、新しいサーバーを探せます。"
+
+msgid "connecting.tip.click_your_avatar_in_the_lower"
+msgstr "左下に表示されている自分のアバターをクリックすると、カスタムステータスが設定できます。"
+
+msgid "connecting.tip.customize_discords_appearance_in_the_user"
+msgstr "ユーザー設定メニューでDiscordの見た目をカスタマイズできます。"
+
+msgid "connecting.tip.discord_started_as_a_game_company"
+msgstr "会社としてのDiscordは、Fates Foreverというモバイルゲームの製作からスタートしました。"
+
+msgid "connecting.tip.discord_was_almost_called_bonfire_before"
+msgstr "Discordのアプリ名の候補には「ボンファイア（焚火）」というのもありました。暖かくて居心地いい感じにしたかったんです。"
+
+msgid "connecting.tip.discord_was_almost_called_wyvern_before"
+msgstr "Discordのアプリ名の候補には「ワイバーン」というのもありました。今思い出すと恥ずかしいですね。"
+
+msgid "connecting.tip.discords_official_birthday_is_may_13"
+msgstr "Discordの正式な誕生日は2015年5月13日です。"
+
+msgid "connecting.tip.drag_and_drop_servers_on_top"
+msgstr "サーバー同士をドラッグ＆ドロップで重ね合わせると、サーバーフォルダが作れます。"
+
+msgid "connecting.tip.group_dms_can_have_up_to"
+msgstr "グループDMのメンバー数は最大10人までです。"
+
+msgid "connecting.tip.hide_muted_channels_in_a_server"
+msgstr "サーバー名を右クリックして、サーバー内で通知オフにしたチャンネルを非表示にできます。"
+
+msgid "connecting.tip.highlight_text_in_your_chat_bar"
+msgstr "チャットバーの文字をハイライトして太字や斜体などを使えます。"
+
+msgid "connecting.tip.hover_a_gif_and_click_the"
+msgstr "GIFの上にカーソルを置き、星をクリックすると、お気に入りとして保存できます。"
+
+msgid "connecting.tip.in_discords_early_days_light_theme"
+msgstr "初期のDiscordには「ライト」テーマしかありませんでした。「ダーク」テーマが登場したのは2015年8月です。"
+
+msgid "connecting.tip.in_the_ancient_days_discord_started"
+msgstr "太古の昔、Discordはブラウザ専用アプリとしてスタートしました。"
+
+msgid "connecting.tip.link_your_favorite_social_media_accounts"
+msgstr "接続設定から、おなじみのSNSアカウントをリンクできますよ。"
+
+msgid "connecting.tip.make_images_accessible_to_everyone_add"
+msgstr "誰でも画像を楽しめるように、アップロード時に代替テキストで説明を追加しましょう。"
+
+msgid "connecting.tip.make_roles_with_unique_colors_easier"
+msgstr "ユーザー補助設定で、ロールにカラーを設定してさらに読みやすく。"
+
+msgid "connecting.tip.no_keyboard_enable_the_send_message"
+msgstr "キーボードがない？テーマ設定で「メッセージを送る」ボタンを有効にすれば、チャットも心配ご無用。"
+
+msgid "connecting.tip.our_mascot_wumpus_was_originally_created"
+msgstr "Discordのマスコットキャラクター・ワンパスくんは、最初は友達がひとりもいない設定でした :("
+
+msgid "connecting.tip.our_old_partner_mascot_was_an"
+msgstr "DiscordパートナーにはSpringle（スプリングル）というエルフのマスコットキャラクターがいましたが、最近引退しました。"
+
+msgid "connecting.tip.pick_light_or_dark_theme_in"
+msgstr "「テーマ」設定でライトテーマかダークテーマを選べます。"
+
+msgid "connecting.tip.right_click_to_pin_messages_in"
+msgstr "チャンネルやDMでメッセージを右クリックすると、後から確認しやすいようにピン留めできます。"
+
+msgid "connecting.tip.scale_chat_font_size_in_accessibility"
+msgstr "アクセシビリティ設定でチャットのフォントサイズを変更できます。"
+
+msgid "connecting.tip.share_what_youre_playing_by_using"
+msgstr "ゲームアクティビティ設定で今プレイ中のゲームを皆とシェアできます。"
+
+msgid "connecting.tip.the_character_on_our_404_page"
+msgstr "Discordの404ページのキャラクターは、Nelly（ネリー）というロボットハムスターです。"
+
+msgid "connecting.tip.the_top_most_role_for_a"
+msgstr "ユーザーのカラーは、ユーザーに割り当てられたロールのうち最も高位のものに応じます。"
+
+msgid "connecting.tip.there_are_a_bunch_of_hidden"
+msgstr "アプリ内には、決まったところをクリックすると見られる「イースターエッグ」がいくつも隠されています……"
+
+msgid "connecting.tip.theres_a_very_small_and_we"
+msgstr "誰かに通話を発信するとき、低確率で（そう、本当に低確率で）シークレット着信音が聞けます。グッドラック！"
+
+msgid "connecting.tip.turn_off_animations_with_reduced_motion"
+msgstr "ユーザー補助の「視差効果を減らす」設定でアニメーションをオフにできます。"
+
+msgid "connecting.tip.type_a_plus_sign_before_an"
+msgstr "絵文字名の前に+（プラス）記号をタイプすると、リアクションとして使えます。"
+
+msgid "connecting.tip.type_gif_anything_to_find_a"
+msgstr "/gif + 任意の言葉を入力して、テーマに合ったGIFを探そう！"
+
+msgid "connecting.tip.we_came_up_with_the_idea"
+msgstr "Discord Nitroサブスクリプションのアイディアを思いついたのは、ブレックファストポテトを食べていたときでした。"
+
+msgid "connecting.tip.you_can_create_channel_categories_to"
+msgstr "チャンネルカテゴリーを作って、チャンネルをグループ化して整理できます。"
+
+msgid "connecting.tip.you_can_drag_and_drop_files"
+msgstr "ファイルをDiscordにドラッグ＆ドロップしてアップロードできます。"
+
+msgid "connecting.tip.you_can_join_up_to_100"
+msgstr "参加できるサーバー数の上限は 100 です。Nitro メンバーの場合は 200 までアップします！"
+
+msgid "connecting.tip.you_can_temporarily_mute_a_server"
+msgstr "右クリックでサーバーやチャンネルを一時的に通知オフにできます。"
+
+msgid "connecting.tip.you_can_type_nick_to_quickly"
+msgstr "サーバーで手早くニックネームを変更したいときは /nick とタイプしてください。"
+
+msgid "connecting.tip.you_can_type_tableflip_and_unflip"
+msgstr "/tableflip または /unflip とタイピングすると、メッセージが刺激的なお茶の間に。"
+
+msgid "connecting.tip.you_can_type_to_view_bot"
+msgstr "/ を入力するとBotコマンドなどのビルトインコマンドを表示できます"
+
+msgid "connecting.tip.you_can_use_streamer_mode_to"
+msgstr "配信モードを使うと、配信中に個人情報を隠せます。"
+
+msgid "connecting.tweet_us"
+msgstr "Discordへツイートする"
+
+msgid "contacts.add.description"
+msgstr "Discordユーザー名でフレンドを追加できます。"
+
+msgid "contacts.header.new_group_dm"
+msgstr "新規グループDM"
+
 msgid "contacts.requests.new"
 msgstr "新規"
+
+msgid "dialogs.are_you_sure_you_want_to_delete_this_mes"
+msgstr "メッセージを削除します。よろしいですか？"
 
 msgid "dialogs.go_back"
 msgstr "戻る"
@@ -120,62 +1002,1934 @@ msgstr "戻る"
 msgid "edit.cancel"
 msgstr "キャンセル"
 
+msgid "emoji.flags"
+msgstr "国旗"
+
 msgid "emoji.food_drink"
 msgstr "食品、飲料"
+
+msgid "emoji.objects"
+msgstr "オブジェクト"
+
+msgid "emoji.symbols"
+msgstr "記号"
+
+msgid "forum.add_tags"
+msgstr "タグを追加"
+
+msgid "forum.date_posted"
+msgstr "投稿日時"
+
+msgid "forum.enter_a_message"
+msgstr "メッセージを入力..."
+
+msgid "forum.new_post"
+msgstr "新しい投稿"
+
+msgid "forum.original_message_was_deleted"
+msgstr "元のメッセージが削除されました"
+
+msgid "forum.post_guidelines"
+msgstr "投稿ガイドライン"
+
+msgid "forum.sort_and_view"
+msgstr "並び替え&表示"
+
+msgid "forum.sort_by"
+msgstr "並べ替え："
+
+msgid "forum.title"
+msgstr "タイトル"
+
+msgid "forward.add_an_optional_message"
+msgstr "オプションのメッセージを追加..."
+
+msgid "forward.forward_to"
+msgstr "転送先"
+
+msgid "forward.select_where_you_want_to_share_this_mess"
+msgstr "このメッセージを共有する場所を選択してください。"
+
+msgid "forward.we_searched_far_and_wide_unfortunately_n"
+msgstr "はるか彼方まで検索したのですが、残念ながら見つかりませんでした。"
 
 msgid "found.jump"
 msgstr "ジャンプ"
 
+msgid "gradient.aurora"
+msgstr "オーロラ"
+
+msgid "gradient.blurple_twilight"
+msgstr "ブループル・トワイライト"
+
+msgid "gradient.chroma_glow"
+msgstr "クロマグロー"
+
+msgid "gradient.citrus_sherbert"
+msgstr "シトラスシャーベット"
+
+msgid "gradient.cotton_candy"
+msgstr "コットンキャンディ"
+
+msgid "gradient.crimson_moon"
+msgstr "クリムゾンムーン"
+
+msgid "gradient.desert_khaki"
+msgstr "デザートカーキ"
+
+msgid "gradient.forest"
+msgstr "フォレスト"
+
+msgid "gradient.hanami"
+msgstr "ハナミ"
+
+msgid "gradient.lofi_vibes"
+msgstr "LoFiヴァイブス"
+
+msgid "gradient.mars"
+msgstr "マルス"
+
+msgid "gradient.memory_lane"
+msgstr "メモリーレーン"
+
+msgid "gradient.midnight_blurple"
+msgstr "ミッドナイトブループル"
+
+msgid "gradient.mint_apple"
+msgstr "ミントアップル"
+
+msgid "gradient.neon_nights"
+msgstr "ネオンナイト"
+
+msgid "gradient.retro_raincloud"
+msgstr "レトロレインクラウド"
+
+msgid "gradient.retro_storm"
+msgstr "レトロストーム"
+
 msgid "gradient.sepia"
 msgstr "セピア"
+
+msgid "gradient.strawberry_lemonade"
+msgstr "ストロベリーレモネード"
+
+msgid "gradient.under_the_sea"
+msgstr "アンダー・ザ・シー"
+
+msgid "gradient.vice_city_theme"
+msgstr "Vice Cityテーマ"
+
+msgid "header.join_voice_call"
+msgstr "音声通話に参加"
+
+msgid "header.start_video_call"
+msgstr "ビデオ通話を開始"
+
+msgid "header.start_voice_call"
+msgstr "音声通話を開始"
+
+msgid "header_popovers.add_to_group"
+msgstr "グループに追加"
+
+msgid "header_popovers.no_recent_messages"
+msgstr "最近のメッセージはありません"
+
+msgid "header_popovers.pinned_messages"
+msgstr "ピン留めされたメッセージ"
+
+msgid "header_popovers.protip"
+msgstr "アドバイス:"
+
+msgid "header_popovers.search_for_thread_name"
+msgstr "スレッドの名前で検索"
+
+msgid "header_popovers.stay_focused_on_a_conversation_with_a_th"
+msgstr "一時的に使えるテキストチャンネル「スレッド」を使えば話の内容を見失う心配はありません。"
+
+msgid "header_popovers.there_are_no_threads"
+msgstr "スレッドはありません。"
+
+msgid "header_popovers.this_channel_doesn_t_have_any_pinned_mes"
+msgstr "このチャンネルに\nピン留めされたメッセージはありません…今はね。"
+
+msgid "header_popovers.this_conversation_doesn_t_have_any_pinne"
+msgstr "このダイレクトメッセージに\nピン留めされたメッセージはありません…今はね。"
+
+msgid "header_popovers.users_with_pin_messages_can_pin_from_menu"
+msgstr "「メッセージをピン留め」の権限を持つユーザーはコンテキストメニューからメッセージをピン留めできます。"
+
+msgid "image_viewer.save_video"
+msgstr "動画を保存"
+
+msgid "keybinds.any_key"
+msgstr "どれかのキー"
+
+msgid "keybinds.escape"
+msgstr "Esc"
+
+msgid "keybinds.hold_to_temporarily_disable_your_microph"
+msgstr "音声検出モード時に押し続けることで一時的にマイクを無効にします。"
+
+msgid "keybinds.hold_to_temporarily_enable_your_micropho"
+msgstr "プッシュトゥトーク時に押し続けることで一時的にマイクを有効にします。"
+
+msgid "keybinds.push_to_mute"
+msgstr "ボタンを押してミュート"
+
+msgid "keybinds.push_to_talk_normal"
+msgstr "プッシュツートーク(標準)"
+
+msgid "keybinds.this_action_doesn_t_do_anything_please_c"
+msgstr "これは何も起きない様です。ドロップダウンリストから選択してください。"
+
+msgid "keybinds.toggle_deafen"
+msgstr "スピーカーミュート切り替え"
+
+msgid "keybinds.toggle_mute"
+msgstr "ミュート切り替え"
+
+msgid "keybinds.toggle_to_switch_between_push_to_talk_an"
+msgstr "プッシュトゥトークと音声検出モードを切り替えます。"
+
+msgid "keybinds.toggle_vad"
+msgstr "VADを切り替える"
+
+msgid "keybinds.toggle_your_microphone_s_transmission_on"
+msgstr "マイクのオン・オフを切り替えます。"
+
+msgid "keybinds.toggle_your_speaker_s_playback_on_and_of"
+msgstr "スピーカーのオン・オフを切り替えます。スピーカーがオフの時、マイク入力も無効になります。"
+
+msgid "keybinds.unassigned"
+msgstr "未割り当て"
+
+msgid "looks.app"
+msgstr "アプリ"
+
+msgid "members.hide_activity_cards"
+msgstr "アクティビティカードを非表示"
+
+msgid "menus.copy_message_id"
+msgstr "メッセージIDをコピー"
+
+msgid "menus.copy_message_link"
+msgstr "メッセージリンクをコピー"
+
+msgid "menus.create_thread"
+msgstr "スレッドを作成"
+
+msgid "menus.delete_message"
+msgstr "メッセージを削除"
+
+msgid "menus.edit_message"
+msgstr "メッセージを編集"
+
+msgid "menus.forward"
+msgstr "転送"
+
+msgid "menus.pin_message"
+msgstr "メッセージをピン留め"
+
+msgid "menus.report_message"
+msgstr "メッセージの通報"
+
+msgid "menus.view_reactions"
+msgstr "リアクションを表示"
+
+msgid "menus.view_thread"
+msgstr "スレッドを表示"
+
+msgid "message.cancel_upload"
+msgstr "アップロードをキャンセル"
+
+msgid "message.forwarded"
+msgstr "転送済み"
+
+msgid "message.op"
+msgstr "スレ主"
 
 msgid "message.show_less"
 msgstr "折りたたむ"
 
+msgid "message.the_application_did_not_respond"
+msgstr "アプリケーションが応答しませんでした"
+
 msgid "mfa.confirm"
 msgstr "確認"
+
+msgid "mfa.multi_factor_authentication"
+msgstr "多要素認証"
+
+msgid "mfa.resend_code"
+msgstr "認証コードを再度送信する"
+
+msgid "mfa.slow_down_are_you_sure"
+msgstr "落ち着きましょう！本当によろしいですか？"
+
+msgid "mfa.use_a_backup_code"
+msgstr "バックアップコードを使用する"
+
+msgid "mfa.use_a_code_sent_to_your_phone"
+msgstr "スマホに送られたコードを使用してください"
+
+msgid "mfa.use_a_passkey_or_security_key"
+msgstr "パスキーまたはセキュリティキーを使用"
+
+msgid "mfa.use_your_authenticator_app"
+msgstr "認証アプリを使用"
+
+msgid "mfa.use_your_password"
+msgstr "パスワードを使用してください"
+
+msgid "mfa.verify_with_something_else"
+msgstr "他の手段で認証"
+
+msgid "new_dm.create_dm"
+msgstr "DMの作成"
+
+msgid "notice.voice_disconnected_elsewhere"
+msgstr "別のデバイスで接続されたため音声チャットの接続が切断されました。"
+
+msgid "person_menu.don_t_ask_again"
+msgstr "今後確認しない"
+
+msgid "person_menu.enjoy_this_moment_then_jump_in_when_you"
+msgstr "しっかり確認して、準備ができたら入りましょう。"
+
+msgid "person_menu.only_visible_to_you"
+msgstr "自分だけに表示"
+
+msgid "person_menu.ready_to_start_a_call"
+msgstr "通話の準備はＯＫ？"
+
+msgid "person_menu.start_call"
+msgstr "通話を開始"
+
+msgid "picker.emoji.find_the_perfect_emoji"
+msgstr "絵文字を検索する"
+
+msgid "picker.emoji.find_the_perfect_reaction"
+msgstr "完璧なリアクションを見つけよう"
+
+msgid "picker.gifs.no_favorite_gifs_match_your_search"
+msgstr "検索に一致するお気に入りのGIFがありません。"
+
+msgid "picker.gifs.no_gifs_match_your_search"
+msgstr "検索に一致するGIFがありません"
+
+msgid "picker.gifs.search_klipy"
+msgstr "Klipyを検索"
+
+msgid "picker.gifs.trending_gifs"
+msgstr "トレンドのGIF"
+
+msgid "picker.gifs.your_perfect_gif_is_in_another_castle_tr"
+msgstr "あなたの求めるGIF姫は別の城に連れ去られました。関連キーワードで検索してみてください！"
+
+msgid "picker.kit.gifs"
+msgstr "GIF"
+
+msgid "picker.stickers.find_the_perfect_sticker"
+msgstr "完璧なスタンプを見つけよう"
+
+msgid "place_menus.all_messages"
+msgstr "すべてのメッセージ"
+
+msgid "place_menus.close_all_folders"
+msgstr "全てのフォルダを閉じる"
+
+msgid "place_menus.close_dm"
+msgstr "DMを閉じる"
+
+msgid "place_menus.collapse_all_categories"
+msgstr "全てのカテゴリーを折りたたむ"
+
+msgid "place_menus.collapse_category"
+msgstr "カテゴリーを折りたたむ"
+
+msgid "place_menus.copy_category_id"
+msgstr "カテゴリーIDをコピー"
+
+msgid "place_menus.copy_channel_id"
+msgstr "チャンネルIDをコピー"
+
+msgid "place_menus.copy_link"
+msgstr "リンクをコピー"
+
+msgid "place_menus.copy_server_icon_link"
+msgstr "サーバーアイコン画像リンクをコピー"
+
+msgid "place_menus.copy_server_id"
+msgstr "サーバーIDをコピー"
+
+msgid "place_menus.copy_server_info"
+msgstr "サーバー情報をコピー"
+
+msgid "place_menus.copy_user_id"
+msgstr "ユーザーIDをコピー"
+
+msgid "place_menus.create_event"
+msgstr "イベントを作成"
+
+msgid "place_menus.edit_channel"
+msgstr "チャンネルの編集"
+
+msgid "place_menus.for_15_minutes"
+msgstr "15分"
+
+msgid "place_menus.for_1_hour"
+msgstr "1時間"
+
+msgid "place_menus.hide_muted_channels"
+msgstr "通知オフのチャンネルを非表示"
+
+msgid "place_menus.mark_folder_as_read"
+msgstr "フォルダを既読にマークする"
+
+msgid "place_menus.mention"
+msgstr "メンション"
+
+msgid "place_menus.move_to"
+msgstr "移動先を指定"
+
+msgid "place_menus.mute_category"
+msgstr "カテゴリーを通知オフ"
+
+msgid "place_menus.mute_channel"
+msgstr "チャンネルを通知オフ"
+
+msgid "place_menus.mute_conversation"
+msgstr "会話を通知オフ"
+
+msgid "place_menus.mute_server"
+msgstr "サーバーを通知オフ"
+
+msgid "place_menus.mute_soundboard"
+msgstr "サウンドボードをミュート"
+
+msgid "place_menus.nothing"
+msgstr "通知しない"
+
+msgid "place_menus.privacy_settings"
+msgstr "プライバシー設定"
+
+msgid "place_menus.profile"
+msgstr "プロフィール"
+
+msgid "place_menus.start_call"
+msgstr "通話を開始"
+
+msgid "place_menus.unmute_category"
+msgstr "カテゴリーを通知オン"
+
+msgid "place_menus.unmute_channel"
+msgstr "チャンネルを通知オン"
+
+msgid "place_menus.unmute_conversation"
+msgstr "会話を通知オン"
+
+msgid "place_menus.unmute_server"
+msgstr "サーバーを通知オン"
+
+msgid "place_menus.until_i_turn_it_back_on"
+msgstr "ミュート解除するまで"
+
+msgid "place_menus.use_category_default"
+msgstr "カテゴリーのデフォルト設定を使用する"
+
+msgid "place_menus.use_server_default"
+msgstr "サーバーのデフォルト設定を使用する"
+
+msgid "polls.go_back_to_vote"
+msgstr "投票に戻る"
+
+msgid "polls.poll_closed"
+msgstr "投票終了"
+
+msgid "polls.remove_vote"
+msgstr "投票を削除"
+
+msgid "polls.select_one_answer"
+msgstr "回答を1件選択"
+
+msgid "polls.select_one_or_more_answers"
+msgstr "回答を1件または複数選択"
+
+msgid "polls.show_results"
+msgstr "結果を表示"
+
+msgid "polls.view_original_message_to_interact"
+msgstr "インタラクトするにはもとのメッセージを表示してください"
+
+msgid "polls.vote"
+msgstr "投票"
+
+msgid "preview.channel.announcements"
+msgstr "アナウンス"
+
+msgid "preview.channel.games"
+msgstr "ゲーム"
+
+msgid "preview.channel.general"
+msgstr "一般"
+
+msgid "preview.poll.racing"
+msgstr "レース"
+
+msgid "preview.you"
+msgstr "あなた"
+
+msgid "profile.body.last_seen"
+msgstr "前回のログイン"
 
 msgid "profile.body.more_actions"
 msgstr "その他の操作"
 
+msgid "profile.card.add_pronouns"
+msgstr "代名詞を追加"
+
+msgid "profile.card.add_your_pronouns"
+msgstr "あなたの代名詞を追加"
+
+msgid "profile.card.bio"
+msgstr "自己紹介"
+
+msgid "profile.card.customize_your_profile_for_every_server"
+msgstr "アバターデコレーションから自己紹介まで、サーバーごとにプロフィールをカスタマイズできます。Nitro限定。"
+
+msgid "profile.card.don_t_forget_to_save_your_changes"
+msgstr "変更の保存をお忘れなく！"
+
+msgid "profile.card.make_unique_profiles_for_each_server"
+msgstr "各サーバーで違うプロフィールを使おう"
+
+msgid "profile.card.upgrade_nitro"
+msgstr "Nitroにアップグレード"
+
+msgid "profile.editor.avatar_decoration"
+msgstr "アバターとデコレーション"
+
+msgid "profile.editor.effect_frame"
+msgstr "プロフィールエフェクトとフレーム"
+
+msgid "profile.editor.main_profile"
+msgstr "メインプロフィール"
+
+msgid "profile.editor.unsaved_changes"
+msgstr "注意：保存していない変更があります！"
+
+msgid "profile.face.game_collection"
+msgstr "ゲームコレクション"
+
 msgid "profile.full.application"
 msgstr "アプリケーション"
+
+msgid "profile.full.clips_gallery"
+msgstr "クリップギャラリー"
+
+msgid "profile.full.connect_your_accounts_to_share_your_in_g"
+msgstr "アカウントを連携して、ゲーム内のステータスとアクティビティを共有しましょう。共有する内容は自由に管理できます。"
+
+msgid "profile.full.current_activity"
+msgstr "現在のアクティビティ"
+
+msgid "profile.full.favorite_game"
+msgstr "お気に入りのゲーム"
+
+msgid "profile.full.games_i_like"
+msgstr "好きなゲーム"
+
+msgid "profile.full.games_in_rotation"
+msgstr "ローテーション中のゲーム"
+
+msgid "profile.full.looks_like_this_profile_is_still_a_work"
+msgstr "このプロフィールはまだ作成中のようです。メッセージであいさつしてみましょう！"
+
+msgid "profile.full.no_mutual_friends_yet_perfect_time_to_ma"
+msgstr "共通のフレンドはまだいません。新しいつながりを築くのに絶好の機会です"
+
+msgid "profile.full.recent_activity"
+msgstr "最近のアクティビティ"
+
+msgid "profile.full.time_to_impress_them_with_your_taste_dro"
+msgstr "あなたのセンスで感服させてやりましょう...お気に入りのサーバーへの招待リンクを送信するのです"
+
+msgid "profile.full.unknown_game"
+msgstr "不明なゲーム"
+
+msgid "profile.full.want_to_play"
+msgstr "プレイしたい"
+
+msgid "profile.full.you_don_t_have_any_activity_here"
+msgstr "ここにはアクティビティがありません"
+
+msgid "profile.full.you_don_t_have_any_friends_in_common"
+msgstr "共通のフレンドがいません"
+
+msgid "profile.full.you_don_t_have_any_servers_in_common"
+msgstr "共通のサーバーがありません"
+
+msgid "profile.full.your_widgets"
+msgstr "あなたのウィジェット"
+
+msgid "profile.look.accept_friend_request"
+msgstr "フレンド申請を受け取りました"
+
+msgid "profile.look.just_now"
+msgstr "たった今"
+
+msgid "profile.look.mutual_friends"
+msgstr "共通のフレンド"
+
+msgid "profile.look.mutual_servers"
+msgstr "共通のサーバー"
+
+msgid "profile.look.no_mutual_friends"
+msgstr "共通のフレンドはいません"
+
+msgid "profile.look.no_mutual_servers"
+msgstr "共通のサーバーはありません"
+
+msgid "profile.menus.no_server_tag"
+msgstr "サーバータグなし"
+
+msgid "profile.menus.remove_avatar"
+msgstr "アバター削除"
+
+msgid "profile.menus.remove_banner"
+msgstr "バナー削除"
+
+msgid "profile.menus.reset_avatar"
+msgstr "アバターをリセット"
+
+msgid "profile.menus.reset_banner"
+msgstr "バナーをリセット"
+
+msgid "profile.menus.server_tag"
+msgstr "サーバータグ"
+
+msgid "profile.name_style.8bit"
+msgstr "8ビット"
+
+msgid "profile.name_style.effect"
+msgstr "エフェクト"
 
 msgid "profile.name_style.font"
 msgstr "フォント"
 
+msgid "profile.name_style.gummy"
+msgstr "グミ"
+
+msgid "profile.name_style.headbang"
+msgstr "ヘドバン"
+
+msgid "profile.name_style.jellybean"
+msgstr "ジェリービーン"
+
+msgid "profile.name_style.journal"
+msgstr "ジャーナル"
+
+msgid "profile.name_style.medieval"
+msgstr "メディエヴァル"
+
+msgid "profile.name_style.modern"
+msgstr "モダン"
+
+msgid "profile.name_style.monkey_bars"
+msgstr "モンキーバー"
+
+msgid "profile.name_style.neon"
+msgstr "ネオン"
+
+msgid "profile.name_style.pop"
+msgstr "ポップ"
+
+msgid "profile.name_style.surprise_me"
+msgstr "おどかしてみて"
+
+msgid "profile.name_style.tempo"
+msgstr "テンポ"
+
+msgid "profile.name_style.toon"
+msgstr "トゥーン"
+
+msgid "profile.name_style.vampyre"
+msgstr "ヴァンパイア"
+
+msgid "profile.styles.display_name_style"
+msgstr "表示名のスタイル"
+
+msgid "profile.styles.hide_styles"
+msgstr "スタイルを非表示にする"
+
+msgid "profile.styles.main_profile"
+msgstr "ユーザープロフィール"
+
+msgid "profile.styles.show_styles"
+msgstr "スタイルを表示"
+
+msgid "profile.styles.theme_banner"
+msgstr "テーマとバナー"
+
+msgid "profile.view_full_profile"
+msgstr "プロフィール全体を表示"
+
+msgid "rail.direct_messages"
+msgstr "ダイレクトメッセージ"
+
+msgid "reactions.remove_reaction"
+msgstr "リアクションを削除"
+
+msgid "reactions.votes"
+msgstr "投票"
+
+msgid "search.clear_search"
+msgstr "検索履歴の消去"
+
+msgid "search.from_user"
+msgstr "特定のユーザーから"
+
+msgid "search.has_type"
+msgstr "指定のタイプのデータを含む"
+
+msgid "search.in_channel"
+msgstr "指定のチャンネルで投稿"
+
+msgid "search.mentions_user"
+msgstr "指定のユーザーをメンション"
+
+msgid "server_dialogs.channel"
+msgstr "指定チャンネル内を検索"
+
+msgid "server_dialogs.channel_type"
+msgstr "チャンネルの種類"
+
+msgid "server_dialogs.community"
+msgstr "コミュニティ"
+
+msgid "server_dialogs.create_a_server"
+msgstr "サーバーを作成"
+
+msgid "server_dialogs.create_category"
+msgstr "カテゴリーを作成"
+
+msgid "server_dialogs.create_my_own"
+msgstr "オリジナルの作成"
+
+msgid "server_dialogs.for_a_club"
+msgstr "クラブやコミュニティのため"
+
+msgid "server_dialogs.for_me_and_my_friends"
+msgstr "自分と友達のため"
+
+msgid "server_dialogs.forum"
+msgstr "フォーラム"
+
+msgid "server_dialogs.generate_a_new_link"
+msgstr "新しいリンクを生成"
+
+msgid "server_dialogs.invite_link"
+msgstr "招待リンク"
+
+msgid "server_dialogs.invites_should_look_like"
+msgstr "招待はこのような形です"
+
+msgid "server_dialogs.leave_without_notifying_other_members"
+msgstr "他のメンバーに通知せず抜ける"
+
+msgid "server_dialogs.link_expires_in_30_minutes"
+msgstr "招待リンクは30分後に期限切れになります。"
+
+msgid "server_dialogs.max_number_of_uses"
+msgstr "最大使用数"
+
+msgid "server_dialogs.new_category"
+msgstr "新カテゴリー"
+
+msgid "server_dialogs.new_channel"
+msgstr "新チャンネル"
+
+msgid "server_dialogs.paste_an_invite_link_or_code_to_join_a_s"
+msgstr "既存のサーバーに加入するには、以下の招待を入力してください"
+
+msgid "server_dialogs.search_friends"
+msgstr "友達を検索"
+
+msgid "server_dialogs.text_channel_detail"
+msgstr "メッセージや画像、GIF、絵文字、意見、ダジャレを送れます"
+
+msgid "server_dialogs.voice_channel_detail"
+msgstr "ボイス、ビデオ、画面共有で楽しめます"
+
+msgid "server_dialogs.you_ve_been_invited_to_join_a_server"
+msgstr "サーバーに参加するよう招待されました"
+
+msgid "server_settings.audit_log.unknown_integration"
+msgstr "不明な連携"
+
+msgid "server_settings.audit_log.unknown_user"
+msgstr "不明なユーザー"
+
+msgid "server_settings.bans"
+msgstr "BANしたユーザー"
+
+msgid "server_settings.editor.choose_image"
+msgstr "画像を選択"
+
+msgid "server_settings.editor.clear_permissions"
+msgstr "権限をクリア"
+
+msgid "server_settings.editor.display_role_members_separately_from_onl"
+msgstr "オンラインメンバーとは別にロールメンバーを表示する"
+
+msgid "server_settings.editor.members_use_the_color_of_the_highest_rol"
+msgstr "メンバーには、ロールリストに割り当てられている最も高いロールの色が適用されます。"
+
+msgid "server_settings.editor.no_permissions_found"
+msgstr "権限はありませんでした"
+
+msgid "server_settings.editor.note_members_with_the_mention_everyone_h"
+msgstr "注: 「@everyone、@here、全てのロールにメンション」権限のあるメンバーは、いつでもこのロールにpingできます。"
+
+msgid "server_settings.editor.search_permissions"
+msgstr "検索の権限"
+
+msgid "server_settings.editor.this_role_is_automatically_managed_by_di"
+msgstr "このロールはサーバーブーストのため、Discordによって自動的に管理されています。手動でメンバーの割り当てや削除はできません。"
+
+msgid "server_settings.editor.you_cannot_clear_permissions_because_it"
+msgstr "あなたの権限が1つ以上剥奪されることになるため、権限をクリアできません。"
+
+msgid "server_settings.editor.you_cannot_modify_this_permission_becaus"
+msgstr "あなたの権限を削除することになるので、この権限を変更することが出来ません。"
+
+msgid "server_settings.engagement.system_messages"
+msgstr "システムメッセージ"
+
+msgid "server_settings.expressions.animated_emoji"
+msgstr "アニメ絵文字"
+
+msgid "server_settings.expressions.free_slots"
+msgstr "無料スロット"
+
+msgid "server_settings.expressions.get_the_party_started_by_uploading_an_em"
+msgstr "絵文字を使ってパーティーを始めよう"
+
 msgid "server_settings.expressions.upload"
 msgstr "アップロード"
 
+msgid "server_settings.expressions.uploading"
+msgstr "アップロード中……"
+
+msgid "server_settings.list.copy_role_id"
+msgstr "ロールIDをコピー"
+
+msgid "server_settings.list.duplicate_role"
+msgstr "ロールを複製"
+
+msgid "server_settings.list.members_use_the_color_of_the_highest_rol"
+msgstr "メンバーには、このリストに割り当てられている最も高いロールの色が適用されます。ドラッグすることでロールの順序を入れ替えられます。"
+
+msgid "server_settings.list.need_help_with_permissions"
+msgstr "アクセス権限についてお困りですか？"
+
+msgid "server_settings.list.no_roles"
+msgstr "ロールがありません"
+
+msgid "server_settings.list.organize_your_members"
+msgstr "メンバー整理"
+
+msgid "server_settings.list.search_roles"
+msgstr "ロールを検索"
+
+msgid "server_settings.members.add_members"
+msgstr "メンバーを追加"
+
+msgid "server_settings.members.add_members_2"
+msgstr "メンバーを追加"
+
+msgid "server_settings.members.members_cannot_be_manually_added_or_remo"
+msgstr "このロールではメンバーを手動で追加・削除できません。"
+
+msgid "server_settings.members.not_all_members_are_shown_use_search_to"
+msgstr "全メンバーが表示されていません。検索を使用して特定メンバーを探しましょう"
+
+msgid "server_settings.members.search_members_2"
+msgstr "メンバーを検索"
+
+msgid "server_settings.moderation.all_actions"
+msgstr "全ての操作"
+
+msgid "server_settings.moderation.all_messages_will_be_filtered_for_sensit"
+msgstr "全てのメッセージはセンシティブな画像ベースのメディアに対してフィルターされます。"
+
+msgid "server_settings.moderation.all_users"
+msgstr "全てのユーザー"
+
+msgid "server_settings.moderation.ban_reason"
+msgstr "BANされた理由"
+
+msgid "server_settings.moderation.filter_by_action"
+msgstr "操作内容でフィルタ"
+
+msgid "server_settings.moderation.filter_by_user"
+msgstr "ユーザーでフィルタ"
+
+msgid "server_settings.moderation.filter_messages_from_all_members"
+msgstr "全てのメンバーからのメッセージに対してフィルターする"
+
+msgid "server_settings.moderation.filter_messages_from_server_members_with"
+msgstr "サーバーのロールのないメンバーからのメッセージに対してフィルターする"
+
+msgid "server_settings.moderation.high"
+msgstr "高"
+
+msgid "server_settings.moderation.highest"
+msgstr "最高"
+
+msgid "server_settings.moderation.load_more"
+msgstr "もっと見る"
+
+msgid "server_settings.moderation.low"
+msgstr "低"
+
+msgid "server_settings.moderation.members_of_the_server_must_meet_the_foll_2"
+msgstr "サーバーのメンバーは、メッセージを送信する前に、以下の基準を満たす必要があります。メンバーに割り当てられたロールがあり、サーバーのオンボーディングが有効ではない場合、これは適用されません。"
+
+msgid "server_settings.moderation.messages_from_server_members_without_a_r"
+msgstr "ロールのないサーバーメンバーからのメッセージは、センシティブな画像ベースのメディアに対してフィルターされます。"
+
+msgid "server_settings.moderation.messages_will_not_be_filtered_for_sensit"
+msgstr "メッセージはセンシティブな画像ベースのメディアに対してフィルターされません。"
+
+msgid "server_settings.moderation.moderators_must_have_two_factor_authenti"
+msgstr "モデレーターがメンバーをBAN、キック、タイムアウト、およびメッセージを削除するには、二要素認証を有効化している必要があります。"
+
+msgid "server_settings.moderation.must_have_a_verified_email_on_their_disc"
+msgstr "メール認証がされているアカウントのみ"
+
+msgid "server_settings.moderation.must_have_a_verified_phone_on_their_disc"
+msgstr "電話認証がされているアカウントのみ"
+
+msgid "server_settings.moderation.no_bans"
+msgstr "誰もBANしていません"
+
+msgid "server_settings.moderation.no_logs_yet"
+msgstr "ログはまだありません。"
+
+msgid "server_settings.moderation.no_reason_provided"
+msgstr "理由が入力されていません"
+
+msgid "server_settings.moderation.once_moderators_begin_moderating_you_can"
+msgstr "モデレーターが管理を開始すると、ここで議論の管理をすることができます。"
+
+msgid "server_settings.moderation.previous"
+msgstr "前へ"
+
+msgid "server_settings.moderation.require_2fa_for_moderator_actions"
+msgstr "モデレーターアクションに二要素認証を要求する"
+
+msgid "server_settings.moderation.revoke_ban"
+msgstr "BANを取り消す"
+
+msgid "server_settings.moderation.search_bans_by_user_id_or_username"
+msgstr "ユーザーIDまたはユーザー名でBANを検索"
+
+msgid "server_settings.moderation.server_ban_list"
+msgstr "サーバーのBANリスト"
+
+msgid "server_settings.moderation.this_is_awkward"
+msgstr "厄介なことになりましたね"
+
+msgid "server_settings.moderation.this_option_is_not_available_for_communi"
+msgstr "このオプションはコミュニティサーバーではご利用いただけません。"
+
+msgid "server_settings.moderation.unrestricted"
+msgstr "無制限"
+
+msgid "server_settings.moderation.we_broke_something_come_back_later"
+msgstr "おや、何かが壊れてしまったみたい。後でもう一度試してみて下さい。"
+
+msgid "server_settings.moderation.you_haven_t_banned_anybody_nbut_if_and_w"
+msgstr "あなたは誰もBANしていないようです...\nしかし必要になった時はためらいなく行いましょう。"
+
+msgid "server_settings.ownership.check_your_email_we_sent_you_a_verificat"
+msgstr "メールをご確認ください。認証コードをお送りしました。こちらに入力して本人確認をお願いします。"
+
+msgid "server_settings.ownership.didn_t_receive_a_code_or_it_expired_rese"
+msgstr "コードが届かなかったり、失効したりした場合は、再送してください。"
+
+msgid "server_settings.ownership.partnered_or_verified_servers_must_reach"
+msgstr "パートナーサーバーまたは認証済みサーバーは、オーナーシップを譲渡する場合、コミュニティチームにご連絡ください。ただし、パートナープログラムならびに認証サーバープログラムは現在停止中であり、リクエストをお受けすることはできません。"
+
+msgid "server_settings.ownership.verification_code_sent"
+msgstr "認証コードを送信しました。"
+
+msgid "server_settings.ownership.you_didn_t_enter_the_server_name_correct"
+msgstr "サーバー名を正しく入力して下さい。"
+
+msgid "server_settings.people.12_hours"
+msgstr "12時間"
+
+msgid "server_settings.people.24_hours"
+msgstr "24時間"
+
+msgid "server_settings.people.2_hours"
+msgstr "2時間"
+
+msgid "server_settings.people.6_hours"
+msgstr "6時間"
+
+msgid "server_settings.people.before_searching_we_need_to_index_this_s"
+msgstr "検索のために、このサーバーのインデックスを作成中です。もう少し時間をください。"
+
+msgid "server_settings.people.bot_invite"
+msgstr "Botを招待"
+
+msgid "server_settings.people.create_an_invite_link_anyone_can_use_to"
+msgstr "誰もが参加に使用できる招待リンクを作成するか、フレンドを直接招待します。"
+
+msgid "server_settings.people.create_invite_link"
+msgstr "招待リンクを作成"
+
+msgid "server_settings.people.enable_invites"
+msgstr "招待を有効化"
+
+msgid "server_settings.people.engaged_in_suspected_spam_activity"
+msgstr "不審なスパムアクティビティを行った"
+
+msgid "server_settings.people.integration"
+msgstr "連携"
+
+msgid "server_settings.people.just_now"
+msgstr "ちょうど今"
+
+msgid "server_settings.people.manual_verification"
+msgstr "手動認証"
+
 msgid "server_settings.people.more_options"
-msgstr "その他のオプション"
+msgstr "他のオプション"
+
+msgid "server_settings.people.no_members_match_these_search_results"
+msgstr "検索結果に合致するメンバーがいません。"
+
+msgid "server_settings.people.pause_dms"
+msgstr "DMを一時停止"
+
+msgid "server_settings.people.pause_invites"
+msgstr "招待を停止"
+
+msgid "server_settings.people.recent_members"
+msgstr "新しいメンバー"
+
+msgid "server_settings.people.search_by_username_or_id"
+msgstr "ユーザー名またはIDで検索"
+
+msgid "server_settings.people.security_actions"
+msgstr "セキュリティ措置"
+
+msgid "server_settings.people.sent_excessive_dms_to_non_friend_server"
+msgstr "過去24時間に、フレンドでないサーバーメンバーに過剰な数のDMを送信した"
+
+msgid "server_settings.people.sort"
+msgstr "並べ替え"
+
+msgid "server_settings.people.student_hub"
+msgstr "Student Hub"
+
+msgid "server_settings.people.temporarily_stop_new_direct_messages_fro"
+msgstr "サーバーのメンバー間の新規ダイレクトメッセージ（DM）送信を一時的に停止します。なおフレンド同士は引き続きDMを送信できるほか、モデレーターも引き続きメンバーにDMを送信でき、アプリからメンバーへのDMも送信されます。"
+
+msgid "server_settings.people.temporarily_stop_new_members_from_joinin"
+msgstr "新しいメンバーが招待またはバニティURLを介してこのサーバーに参加するのを一時的に停止します。"
+
+msgid "server_settings.people.twitch_integration"
+msgstr "Twitch（連携）"
+
+msgid "server_settings.people.user_can_t_talk_in_server_until_they_cha"
+msgstr "メンバー名を変更するまでサーバー内でトークできません"
+
+msgid "server_settings.people.youtube_integration"
+msgstr "YouTube（連携）"
+
+msgid "server_settings.profile.no_inactive_channel"
+msgstr "休止チャンネルはありません"
+
+msgid "server_settings.profile.no_level"
+msgstr "レベルなし"
+
+msgid "server_settings.profile.no_system_messages"
+msgstr "システムのメッセージはありません"
+
+msgid "server_settings.profile.prompt_members_to_reply_to_welcome_messa"
+msgstr "ウェルカムメッセージにスタンプで返信するようメンバーに促します。"
+
+msgid "server_settings.profile.remove_background"
+msgstr "背景を削除"
+
+msgid "server_settings.profile.send_a_message_when_someone_boosts_this"
+msgstr "このサーバーをブーストした人がいたら、メッセージを送信します。"
+
+msgid "server_settings.profile.send_a_random_welcome_message_when_someo"
+msgstr "このサーバーに参加した人がいたら、ウェルカムメッセージをランダムに送信します。"
+
+msgid "server_settings.profile.send_helpful_tips_for_server_setup"
+msgstr "サーバー設定に役立つヒントをお寄せください。"
+
+msgid "server_settings.profile.server_invite_background"
+msgstr "サーバー招待の背景"
+
+msgid "server_settings.profile.show_boost_progress_bar"
+msgstr "ブースト進捗バーを表示"
+
+msgid "server_settings.profile.this_will_determine_whether_members_who"
+msgstr "通知設定を明確にしていないユーザーがこのサーバーでメッセージが送信される度に通知を受け取るかどうかを設定します。"
+
+msgid "server_settings.profile.upload_background"
+msgstr "背景をアップロード"
+
+msgid "server_settings.profile.we_recommend_an_image_of_at_least_512x51"
+msgstr "推奨画像サイズは512x512以上です。"
+
+msgid "server_settings.role_is_locked_because_it_is_a_higher_ra"
+msgstr "あなたにとっての最高ランクのロールより上位にあるため、ロール設定はロックされています。"
+
+msgid "server_settings.role_is_locked_because_it_is_your_highes"
+msgstr "あなたにとって最高ランクのロールなので、ロール設定はロックされています。より高いランクを持っている方かサーバー管理人に問い合わせてください。"
+
+msgid "settings.accessibility"
+msgstr "ユーザー補助"
 
 msgid "settings.account"
-msgstr "Account"
+msgstr "アカウント"
+
+msgid "settings.account.account_info"
+msgstr "アカウント情報"
+
+msgid "settings.account.close_your_account"
+msgstr "アカウントを閉鎖"
+
+msgid "settings.account.delete_account"
+msgstr "アカウントを削除する"
+
+msgid "settings.account.disable_account"
+msgstr "アカウントを無効にする"
+
+msgid "settings.account.disable_your_account"
+msgstr "アカウントを無効にする"
+
+msgid "settings.account.hide"
+msgstr "非表示"
+
+msgid "settings.account.multi_factor_authentication"
+msgstr "多要素認証"
+
+msgid "settings.account.password_and_security"
+msgstr "パスワードとセキュリティ"
+
+msgid "settings.account.permanently_close_your_account"
+msgstr "アカウントを永久に閉鎖します。"
+
+msgid "settings.account.reveal"
+msgstr "表示"
+
+msgid "settings.account.status"
+msgstr "アカウントステータス"
+
+msgid "settings.account.temporarily_disable_your_account"
+msgstr "アカウントを一時的に無効にします。"
+
+msgid "settings.activity.allow_friends_to_receive_a_push_notifica"
+msgstr "自分がオンラインになった時にフレンドがプッシュ通知を受け取れるようにします。"
+
+msgid "settings.activity.allow_members_that_you_interact_with_the"
+msgstr "あなたが小規模サーバーで配信を開始したときに、最も交流の多いメンバーに通知を送信することを許可します。"
+
+msgid "settings.activity.automatically_share_my_activity_when_joi"
+msgstr "サーバー参加時にアクティビティを自動で共有"
+
+msgid "settings.activity.do_not_share_in_any_servers"
+msgstr "すべてのサーバーで共有しない"
+
+msgid "settings.activity.server_settings_ignored_when_not_sharing"
+msgstr "共有しない場合にサーバー設定を無視"
+
+msgid "settings.activity.share_activity_information_from_games_an"
+msgstr "プレイ中のゲームや連携済みアプリのアクティビティ情報を共有します（いつどのように利用しているか等）。"
+
+msgid "settings.activity.share_in_all_servers"
+msgstr "すべてのサーバーで共有"
+
+msgid "settings.activity.share_in_servers_with_200_or_fewer_membe"
+msgstr "メンバー200人以下のサーバーで共有"
+
+msgid "settings.activity.share_my_activity"
+msgstr "アクティビティを共有"
+
+msgid "settings.activity.share_when_i_come_online"
+msgstr "自分のオンライン状態を共有"
+
+msgid "settings.activity.share_when_i_start_streaming"
+msgstr "配信開始時に共有"
+
+msgid "settings.activity.show_fewer_servers"
+msgstr "表示するサーバーを減らす"
+
+msgid "settings.activity.toggle_all_off"
+msgstr "すべてオフに切り替え"
+
+msgid "settings.activity.toggle_all_on"
+msgstr "すべてをオンに切り替え"
+
+msgid "settings.activity.what_activity_i_share"
+msgstr "共有しているアクティビティ"
+
+msgid "settings.activity.where_i_share_activity"
+msgstr "アクティビティを共有する場所"
+
+msgid "settings.activity.your_activity_is_always_shared_with_your"
+msgstr "常にアクティビティをフレンドに共有します。"
+
+msgid "settings.activity_privacy"
+msgstr "アクティビティのプライバシー"
+
+msgid "settings.advanced.show_diagnostic_settings"
+msgstr "診断設定を表示"
+
+msgid "settings.appearance.app_icon"
+msgstr "アプリのアイコン"
+
+msgid "settings.appearance.chat_box"
+msgstr "チャットボックス"
+
+msgid "settings.appearance.colours"
+msgstr "色"
+
+msgid "settings.appearance.default_themes"
+msgstr "デフォルトテーマ"
+
+msgid "settings.appearance.select_a_language"
+msgstr "言語を選択"
+
+msgid "settings.appearance.show_send_message_button"
+msgstr "メッセージを送るボタンを表示"
+
+msgid "settings.appearance.streamer_mode"
+msgstr "配信モード"
+
+msgid "settings.billing"
+msgstr "請求"
+
+msgid "settings.billing.payment_methods"
+msgstr "お支払い方法"
+
+msgid "settings.blocked.blocked_accounts"
+msgstr "ブロックしたアカウント"
+
+msgid "settings.blocked.ignore_block"
+msgstr "無視設定とブロック"
+
+msgid "settings.blocked.ignored_accounts"
+msgstr "無視設定したアカウント"
+
+msgid "settings.camera.test_video"
+msgstr "ビデオをテスト"
+
+msgid "settings.connected_apps"
+msgstr "連携済みアプリ"
+
+msgid "settings.data_privacy"
+msgstr "データ&プライバシー"
+
+msgid "settings.data_privacy.how_discord_uses_data"
+msgstr "Discordによる個人データの利用方法"
+
+msgid "settings.default_keybinds.add_reaction"
+msgstr "リアクションを付ける"
+
+msgid "settings.default_keybinds.default_keybinds"
+msgstr "デフォルトのキー割り当て"
+
+msgid "settings.default_keybinds.drag_and_drop"
+msgstr "ドラッグ＆ドロップ"
+
+msgid "settings.default_keybinds.edit_message"
+msgstr "メッセージを編集"
+
+msgid "settings.default_keybinds.miscellaneous"
+msgstr "その他"
+
+msgid "settings.default_keybinds.navigate_forward_and_backward_in_page_hi"
+msgstr "ページ履歴で前と次に移動"
 
 msgid "settings.default_keybinds.navigation"
 msgstr "ナビゲーション"
 
+msgid "settings.default_keybinds.open_context_menu"
+msgstr "コンテキストメニューを開く"
+
+msgid "settings.default_keybinds.show_keyboard_shortcuts_list"
+msgstr "キーボード・ショートカット・リストを表示"
+
+msgid "settings.default_keybinds.start_drag_and_drop"
+msgstr "ドラッグ＆ドロップ開始"
+
+msgid "settings.default_keybinds.these_shortcuts_work_when_focused_on_a_m"
+msgstr "これらのショートカットは、メッセージにフォーカスした際に機能します。"
+
+msgid "settings.default_keybinds.toggle_emoji_picker"
+msgstr "絵文字リストを表示"
+
+msgid "settings.default_keybinds.toggle_gif_picker"
+msgstr "GIFピッカーを表示"
+
+msgid "settings.default_keybinds.toggle_mute"
+msgstr "ミュート切り替え"
+
+msgid "settings.default_keybinds.toggle_quickswitcher"
+msgstr "Quick Switcherの切り替え"
+
+msgid "settings.default_keybinds.upload_a_file"
+msgstr "ファイルをアップロード"
+
+msgid "settings.default_keybinds.voice_and_video"
+msgstr "音声・ビデオ"
+
+msgid "settings.developer.developer_mode"
+msgstr "開発者モード"
+
+msgid "settings.devices.mic_test"
+msgstr "マイクテスト"
+
+msgid "settings.devices.microphone_volume"
+msgstr "マイク音量"
+
+msgid "settings.devices.playing_back_your_beautiful_voice"
+msgstr "素敵な声を再生中です"
+
+msgid "settings.devices.speaker_volume"
+msgstr "スピーカー音量"
+
+msgid "settings.devices.stop_testing"
+msgstr "テストを中止"
+
+msgid "settings.edit_profiles"
+msgstr "プロフィールを編集"
+
+msgid "settings.editor.back_to_settings"
+msgstr "設定へ戻る"
+
+msgid "settings.editor.color_intensity"
+msgstr "色の強度"
+
+msgid "settings.editor.dark_mode"
+msgstr "ダークモード"
+
+msgid "settings.editor.gradient_direction"
+msgstr "グラデーションの方向"
+
+msgid "settings.editor.light_mode"
+msgstr "ライトモード"
+
 msgid "settings.editor.reset"
 msgstr "リセット"
+
+msgid "settings.experience"
+msgstr "体験"
+
+msgid "settings.footer.whats_new"
+msgstr "最新情報"
+
+msgid "settings.games.add_game"
+msgstr "ゲームを追加"
+
+msgid "settings.games.added_games"
+msgstr "追加済みのゲーム"
+
+msgid "settings.games.current_game"
+msgstr "現在のゲーム"
+
+msgid "settings.games.no_games_added"
+msgstr "ゲームが追加されていません"
+
+msgid "settings.games.now_playing"
+msgstr "プレイ中！"
+
+msgid "settings.games_apps"
+msgstr "ゲームとアプリ"
+
+msgid "settings.general.enable_hardware_acceleration"
+msgstr "ハードウェア アクセラレーションを有効化する"
+
+msgid "settings.general.hardware_acceleration_is_disabled_which"
+msgstr "ハードウェア アクセラレーションが無効になっているため、システムパフォーマンスとビジュアル品質が低下します。"
+
+msgid "settings.gift_inventory.redeem_codes"
+msgstr "コードを引き換える"
+
+msgid "settings.keybinds.add_a_keybind"
+msgstr "キー割り当てを追加"
+
+msgid "settings.keybinds.custom_keybinds"
+msgstr "カスタムキー割り当て"
+
+msgid "settings.keybinds.disable_keybind"
+msgstr "キー割り当てを無効化"
+
+msgid "settings.keybinds.edit_keybind"
+msgstr "キー割り当てを変更"
+
+msgid "settings.keybinds.enable_keybind"
+msgstr "キー割り当てを有効にする"
+
+msgid "settings.keybinds.keybind"
+msgstr "キー割り当て"
+
+msgid "settings.keybinds.keybind_action"
+msgstr "キー割り当てアクション"
+
+msgid "settings.keybinds.keybinds_are_custom_keyboard_shortcuts_t"
+msgstr "キー割り当ては、メニューをクリックせずにDiscordで特定の操作を実行できるカスタムキーボードショートカットです。"
+
+msgid "settings.keybinds.remove_keybind"
+msgstr "キー割り当てを削除"
+
+msgid "settings.keybinds.you_haven_t_added_any_custom_keybinds_ye"
+msgstr "まだカスタムキー割り当てを追加していません。"
+
+msgid "settings.language_time"
+msgstr "言語・時間"
+
+msgid "settings.log_out_question"
+msgstr "本当にログアウトしますか？"
+
+msgid "settings.messages.12_hour"
+msgstr "12時間"
+
+msgid "settings.messages.24_hour"
+msgstr "24時間"
+
+msgid "settings.messages.adjust_the_size_of_the_chat_font"
+msgstr "チャットのフォントサイズを調整します。"
+
+msgid "settings.messages.adjust_the_spacing_between_message_group"
+msgstr "メッセージグループ間の間隔を調整します。"
+
+msgid "settings.messages.always_animate"
+msgstr "常にアニメーションを再生"
+
+msgid "settings.messages.always_underline_links"
+msgstr "常にリンクに下線を表示"
+
+msgid "settings.messages.animate_on_interaction"
+msgstr "スタンプとインタラクト時に再生"
+
+msgid "settings.messages.apply_saturation_setting_to_custom_color"
+msgstr "彩度設定をカスタムカラーに適用"
+
+msgid "settings.messages.enable_reduced_motion"
+msgstr "視差効果を減らす"
+
+msgid "settings.messages.faster"
+msgstr "もっと速く"
+
+msgid "settings.messages.in_names"
+msgstr "名前の中"
+
+msgid "settings.messages.make_links_stand_out_more"
+msgstr "リンクをさらに目立たせます。"
+
+msgid "settings.messages.minimum_notification_duration"
+msgstr "通知の最小表示時間"
+
+msgid "settings.messages.never_animate"
+msgstr "アニメーションを再生しない"
+
+msgid "settings.messages.play_animated_emoji"
+msgstr "アニメ絵文字を再生する"
+
+msgid "settings.messages.play_sticker_animations"
+msgstr "スタンプアニメーションを再生"
+
+msgid "settings.messages.reduced_motion"
+msgstr "視差効果を減らす設定"
+
+msgid "settings.messages.saturation"
+msgstr "彩度"
+
+msgid "settings.messages.show_embeds_and_link_previews"
+msgstr "埋め込みとリンクのプレビューを表示"
+
+msgid "settings.messages.show_emoji_reactions"
+msgstr "絵文字リアクションを表示"
+
+msgid "settings.messages.show_image_descriptions"
+msgstr "画像の概要を表示"
+
+msgid "settings.messages.show_on_off_indicators"
+msgstr "オン/オフマークを表示"
+
+msgid "settings.messages.slower"
+msgstr "もっと遅く"
+
+msgid "settings.messages.space_between_message_groups"
+msgstr "メッセージグループ間のスペース"
+
+msgid "settings.messages.spacious"
+msgstr "広々"
+
+msgid "settings.messages.text_readability"
+msgstr "テキストの読みやすさ"
+
+msgid "settings.messages.text_size_in_chat"
+msgstr "チャットのテキストサイズ"
+
+msgid "settings.messages.time_format"
+msgstr "時間形式"
+
+msgid "settings.messages.visual_density"
+msgstr "ビジュアル密度"
+
+msgid "settings.messages.what_happened_to_all_the_beans"
+msgstr "どうしちゃったのこの豆は"
 
 msgid "settings.messages.zoom_level"
 msgstr "ズームレベル"
 
+msgid "settings.messaging.all_servers"
+msgstr "すべてのサーバー"
+
+msgid "settings.messaging.allow_dms_and_friend_requests_from_other"
+msgstr "このサーバーの他のメンバーからのDMとフレンド申請を許可"
+
+msgid "settings.messaging.allow_dms_and_friend_requests_from_other_2"
+msgstr "他のサーバーのメンバーからのDMとフレンド申請を許可"
+
+msgid "settings.messaging.allow_dms_from_other_members_in_this_ser"
+msgstr "このサーバーのメンバーからのDMを許可"
+
+msgid "settings.messaging.allow_friend_requests_from"
+msgstr "フレンド申請を許可："
+
+msgid "settings.messaging.authorised_apps"
+msgstr "連携済アプリケーション"
+
+msgid "settings.messaging.automatically_filter_suspected_spam_mess"
+msgstr "疑わしいスパムメッセージを自動でフィルター"
+
+msgid "settings.messaging.connected_games"
+msgstr "連携済みのゲーム"
+
+msgid "settings.messaging.content_filters"
+msgstr "コンテンツフィルター"
+
+msgid "settings.messaging.control_who_can_send_you_friend_requests"
+msgstr "あなたにフレンド申請を送信できるユーザーと、その表示方法を管理します。"
+
+msgid "settings.messaging.direct_message_dm_permissions"
+msgstr "ダイレクトメッセージ（DM）権限"
+
+msgid "settings.messaging.direct_messages_and_friend_requests"
+msgstr "ダイレクトメッセージとフレンド申請"
+
+msgid "settings.messaging.discord_can_filter_out_some_messages_tha"
+msgstr "Discordでは、スパムを含む一部のメッセージをフィルターできます。これらのメッセージはスパム受信ボックスに送られます。"
+
+msgid "settings.messaging.do_you_want_to_also_apply_this_change_to"
+msgstr "この変更を参加中の全てのサーバーにも適用しますか？各サーバーの設定ページから、サーバー別にダイレクトメッセージを無効にすることもできます。"
+
+msgid "settings.messaging.do_you_want_to_also_apply_this_change_to_2"
+msgstr "この変更を参加中の全てのサーバーに適用しますか？各サーバーの設定ページから、サーバー別にメッセージリクエストを無効にすることもできます。"
+
+msgid "settings.messaging.don_t_filter_spam"
+msgstr "スパムをフィルターしない"
+
+msgid "settings.messaging.everyone"
+msgstr "全員"
+
+msgid "settings.messaging.filter_all_spam"
+msgstr "すべてのスパムをフィルター"
+
+msgid "settings.messaging.filter_messages_from_non_friends_recomme"
+msgstr "フレンド以外からのメッセージをフィルター（推奨）"
+
+msgid "settings.messaging.filter_messages_from_server_members_you"
+msgstr "知らない可能性のあるサーバーメンバーからのメッセージをフィルターします。"
+
+msgid "settings.messaging.friend_of_friends"
+msgstr "フレンドのフレンド"
+
+msgid "settings.messaging.friend_request_permissions"
+msgstr "フレンド申請の権限"
+
+msgid "settings.messaging.manage_your_games_in_authorised_apps"
+msgstr "「連携済アプリケーション」でゲームを管理"
+
+msgid "settings.messaging.message_requests_2"
+msgstr "メッセージ・リクエスト"
+
+msgid "settings.messaging.messaging_in_connected_games"
+msgstr "連携済みゲーム内でのメッセージ"
+
 msgid "settings.messaging.no"
 msgstr "いいえ"
+
+msgid "settings.messaging.server_members"
+msgstr "サーバーのメンバー"
+
+msgid "settings.messaging.server_members_can_only_send_you_friend"
+msgstr "サーバーメンバーからのフレンド申請は、ダイレクトメッセージを許可しているサーバーのメンバーからのみ受け付ける。"
+
+msgid "settings.messaging.server_privacy"
+msgstr "サーバープライバシー"
+
+msgid "settings.messaging.spam_filters"
+msgstr "スパムフィルター"
 
 msgid "settings.messaging.yes"
 msgstr "はい"
 
+msgid "settings.messaging_permissions"
+msgstr "メッセージの権限"
+
 msgid "settings.messengers.code"
 msgstr "コード"
+
+msgid "settings.nitro"
+msgstr "Nitro"
+
+msgid "settings.notifications.badges"
+msgstr "バッジ"
+
+msgid "settings.notifications.enable_desktop_notifications"
+msgstr "デスクトップ通知を有効にする"
+
+msgid "settings.notifications.enable_taskbar_flashing"
+msgstr "タスクバーの点滅を有効化"
+
+msgid "settings.notifications.enable_unread_message_badge"
+msgstr "未読メッセージのバッジを有効にする"
+
+msgid "settings.notifications.friends_come_online"
+msgstr "フレンドがオンライン"
+
+msgid "settings.notifications.hide_advanced_notification_settings"
+msgstr "詳細通知設定を非表示"
+
+msgid "settings.notifications.mobile_notification_delay"
+msgstr "モバイル通知の一時的な停止"
+
+msgid "settings.notifications.show_advanced_notification_settings"
+msgstr "詳細通知設定を表示"
+
+msgid "settings.notifications.shows_a_red_badge_on_the_app_icon_when_y"
+msgstr "未読のメッセージがある時に、アプリのアイコンに赤いバッジを表示します。"
+
+msgid "settings.plugins.installed"
+msgstr "インストール完了"
+
+msgid "settings.profile.advanced_mode_give_me_all_the_buttons_an"
+msgstr "上級モード：すべてのボタンとダイヤルが必要！"
+
+msgid "settings.profile.automatic_gain_control"
+msgstr "音量調節の自動化"
+
+msgid "settings.profile.automatically_adjust_microphone_volume_t"
+msgstr "マイクのボリュームを自動的に調整して、クリアで安定した音質を保つことができます。"
+
+msgid "settings.profile.bypass_system_audio_input_processing"
+msgstr "システムの音声入力処理を回避"
+
+msgid "settings.profile.controls_how_much_sound_discord_transmits"
+msgstr "Discordがマイクからの音声をどの程度送信するかを制御します。"
+
+msgid "settings.profile.echo_cancellation"
+msgstr "エコー除去"
+
+msgid "settings.profile.hide_advanced_voice_settings"
+msgstr "詳細音声設定を非表示"
+
+msgid "settings.profile.input_profile"
+msgstr "入力プロファイル"
+
+msgid "settings.profile.input_sensitivity"
+msgstr "入力感度"
+
+msgid "settings.profile.noise_suppression"
+msgstr "ノイズ抑制"
+
+msgid "settings.profile.pure_audio_open_mic_with_no_processing"
+msgstr "処理なしのオープンマイクで、そのままの音声になります"
+
+msgid "settings.profile.push_to_talk_keybind"
+msgstr "プッシュトゥトークのキー割り当て"
+
+msgid "settings.profile.show_advanced_voice_settings"
+msgstr "詳細音声設定を表示"
+
+msgid "settings.profile.studio"
+msgstr "スタジオ"
+
+msgid "settings.profile.voice_isolation"
+msgstr "音声の分離"
+
+msgid "settings.registered_games"
+msgstr "登録済みのゲーム"
+
+msgid "settings.soundboard.choose_a_server"
+msgstr "サーバーを選択"
+
+msgid "settings.soundboard.soundboard_volume"
+msgstr "サウンドボードの音量"
+
+msgid "settings.soundboard.the_sound_used_has_been_removed_from_the"
+msgstr "ご利用のサウンドが元のサーバーから削除されました。別のサウンドを選択してください。"
+
+msgid "settings.sounds.disable_all_notification_sounds"
+msgstr "通知音を全て無効にする"
+
+msgid "settings.sounds.enable_disable_sounds_for_new_messages_a"
+msgstr "新着メッセージと着信のサウンドを有効または無効にします。"
+
+msgid "settings.sounds.incoming_ring"
+msgstr "着信音"
+
+msgid "settings.sounds.new_message"
+msgstr "新しいメッセージ"
+
+msgid "settings.sounds.stream_started"
+msgstr "配信開始音"
+
+msgid "settings.sounds.stream_stopped"
+msgstr "配信停止音"
+
+msgid "settings.sounds.user_join"
+msgstr "ユーザー参加音"
+
+msgid "settings.sounds.user_leave"
+msgstr "ユーザー退出音"
+
+msgid "settings.sounds.viewer_join"
+msgstr "視聴者参加音"
+
+msgid "settings.sounds.viewer_leave"
+msgstr "視聴者退室音"
+
+msgid "settings.sounds.volume"
+msgstr "音量"
+
+msgid "settings.streaming.allows_others_to_see_a_preview_of_your_s"
+msgstr "他のユーザーが参加前に配信のプレビューを閲覧できるようにします。"
+
+msgid "settings.streaming.show_stream_previews"
+msgstr "配信プレビューを表示"
 
 msgid "settings.system"
 msgstr "システム"
 
+msgid "settings.view.make_discord_yours_only_with_nitro"
+msgstr "Discordをカスタマイズしよう。Nitro限定。"
+
+msgid "settings.view.preview_theme"
+msgstr "テーマをプレビュー"
+
+msgid "settings.voice_video"
+msgstr "音声・ビデオ"
+
+msgid "sidebar.dms.official"
+msgstr "公式"
+
+msgid "sidebar.top.boost_goal"
+msgstr "ブースト目標"
+
+msgid "sidebar.top.channels_and_roles"
+msgstr "チャンネル&ロール"
+
+msgid "sidebar.voice.connected_on_another_client"
+msgstr "別のクライアントに接続済み"
+
+msgid "signin.account_disabled"
+msgstr "アカウントは無効です"
+
+msgid "signin.account_scheduled_for_deletion"
+msgstr "削除予定のアカウント"
+
+msgid "signin.check_your_phone"
+msgstr "スマートフォンをご確認ください！"
+
+msgid "signin.email_or_phone"
+msgstr "メールアドレスまたは電話番号"
+
+msgid "signin.enter_2fa_verification_code"
+msgstr "二要素認証コードを入力してください"
+
+msgid "signin.field_required"
+msgstr "入力必須項目です。"
+
+msgid "signin.forgot_your_password"
+msgstr "パスワードをお忘れですか？"
+
+msgid "signin.log_in_with_qr_code"
+msgstr "QRコードでログイン"
+
+msgid "signin.multi_factor_authentication"
+msgstr "多要素認証"
+
+msgid "signin.need_an_account"
+msgstr "アカウントが必要ですか？"
+
+msgid "signin.not_me_start_over"
+msgstr "自分ではないのでやり直す"
+
+msgid "signin.or_sign_in_with_a_passkey"
+msgstr "またはパスキーでサインイン"
+
+msgid "signin.password"
+msgstr "パスワード"
+
+msgid "signin.register"
+msgstr "登録"
+
+msgid "signin.restore_account"
+msgstr "アカウントを復元する"
+
+msgid "signin.so_excited_to_see_you_again"
+msgstr "またお会いしましたね！"
+
+msgid "signin.use_a_backup_code"
+msgstr "バックアップコードを使用する"
+
+msgid "signin.use_a_code_sent_to_your_phone"
+msgstr "スマホに送られたコードを使用してください"
+
+msgid "signin.welcome_back"
+msgstr "おかえりなさい！"
+
+msgid "spelling.add_to_dictionary"
+msgstr "辞書に追加"
+
+msgid "standard_theme.ash"
+msgstr "アッシュ"
+
+msgid "status.dnd_description"
+msgstr "デスクトップ通知が届かなくなります"
+
+msgid "status.do_not_disturb"
+msgstr "取り込み中"
+
+msgid "status.for_15_minutes"
+msgstr "15分"
+
+msgid "status.for_1_hour"
+msgstr "1時間"
+
+msgid "status.for_24_hours"
+msgstr "24時間"
+
+msgid "status.for_3_days"
+msgstr "3日間"
+
+msgid "status.for_8_hours"
+msgstr "8時間"
+
+msgid "status.forever"
+msgstr "永続"
+
+msgid "status.idle"
+msgstr "退席中"
+
+msgid "status.invisible"
+msgstr "オンライン状態を隠す"
+
+msgid "status.invisible_description"
+msgstr "オフライン表示になります"
+
+msgid "status.playing"
+msgstr "プレイ中："
+
 msgid "status.today"
 msgstr "今日"
+
+msgid "status.user_settings"
+msgstr "ユーザー設定"
+
+msgid "switcher.1_week"
+msgstr "1 週間"
+
+msgid "switcher.2_weeks"
+msgstr "2週間"
+
+msgid "switcher.3_days"
+msgstr "3日間"
+
+msgid "switcher.add_another_answer"
+msgstr "別の回答を追加"
+
+msgid "switcher.allow_multiple_answers"
+msgstr "複数回答を許可する"
+
+msgid "switcher.create_a_poll"
+msgstr "投票の作成"
+
+msgid "switcher.previous_channels"
+msgstr "前のチャンネル"
+
+msgid "switcher.what_question_do_you_want_to_ask"
+msgstr "質問の内容は？"
+
+msgid "switcher.where_would_you_like_to_go"
+msgstr "どこに行きたいですか？"
+
+msgid "tag_card.private_server"
+msgstr "プライベートサーバー"
+
+msgid "tag_card.the_server_has_limited_who_can_see_this"
+msgstr "このプロフィールを閲覧できるユーザーはサーバーによって制限されています。"
+
+msgid "tag_card.unable_to_load_server_profile"
+msgstr "サーバープロフィールを読み込めません"
+
+msgid "tag_card.unknown_server"
+msgstr "不明なサーバー"
+
+msgid "thread.any_changes_you_made_will_be_lost_if_you"
+msgstr "今中止すると、変更は失われます。"
+
+msgid "thread.are_you_sure_you_want_to_go"
+msgstr "取り止めてもよろしいですか？"
+
+msgid "thread.back_to_editing"
+msgstr "編集に戻る"
+
+msgid "thread.enter_a_message_to_start_the_conversatio"
+msgstr "メッセージを入力して会話を始めましょう！"
+
+msgid "thread.exit"
+msgstr "中止"
+
+msgid "thread.new_thread"
+msgstr "新しいスレッド"
+
+msgid "thread.only_people_you_invite_and_moderators_ca"
+msgstr "閲覧できるのは招待された人とモデレーターのみです"
+
+msgid "thread.private_thread"
+msgstr "プライベートスレッド"
+
+msgid "timeline.view.jump_to_original_message"
+msgstr "元のメッセージへジャンプ"
+
+msgid "timeline.view.jump_to_present"
+msgstr "最新のメッセージへ"
+
+msgid "timeline.view.this_is_the_beginning_of_this_server"
+msgstr "ここが、このサーバーの始まりです。"
+
+msgid "timeline.view.you_are_viewing_a_reply"
+msgstr "返信を表示中。"
+
+msgid "timeline.view.you_re_viewing_older_messages"
+msgstr "古いメッセージを表示中"
 
 msgid "uploads.got_it"
 msgstr "理解しました"
@@ -192,3 +2946,21 @@ msgstr "{0}、{1}、{2}が入力中..."
 
 msgid "typing.several"
 msgstr "複数人が入力中..."
+
+msgid "uploads.you_can_add_comments_before_uploading"
+msgstr "アップロードする前にコメントを追加できます。"
+
+msgid "window_bar.help"
+msgstr "ヘルプ"
+
+msgid "window_bar.inbox"
+msgstr "受信ボックス"
+
+msgid "window_bar.jump_to_message"
+msgstr "メッセージへジャンプ"
+
+msgid "window_bar.mark_all_as_read"
+msgstr "すべて既読にする"
+
+msgid "window_bar.unreads"
+msgstr "未読"

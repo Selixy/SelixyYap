@@ -1,5 +1,7 @@
 pub mod i18n;
 pub mod i18n_plugins;
 pub mod clock;
+pub mod money;
 pub mod keybinds;
-pub mod reaction_words;
+mod words;
+pub use words::{reaction_words, voter_words};

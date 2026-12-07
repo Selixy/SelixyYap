@@ -9,6 +9,7 @@ use selixyyap_chat_core::{ChatContext, ChatEvent};
 use crate::flow::{
     Bind, Composed,
     paint::{Placed, over, under},
+    pick::found_ranges,
 };
 
 pub(crate) fn line(
@@ -19,12 +20,18 @@ pub(crate) fn line(
 ) -> Stateful<Div> {
     let text = SharedString::from(composed.text);
     let styled = StyledText::new(text.clone()).with_runs(composed.runs);
+    let found = ctx
+        .found
+        .as_deref()
+        .map(|words| found_ranges(&text, words))
+        .unwrap_or_default();
     let placed = Rc::new(Placed {
         text,
         layout: styled.layout().clone(),
         spans: composed.spans,
         insets: composed.insets,
         bind,
+        found,
     });
     div()
         .id(id)

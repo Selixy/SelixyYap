@@ -4,28 +4,24 @@ use std::{
     sync::RwLock,
 };
 
-static ROOT: RwLock<Option<PathBuf>> = RwLock::new(None);
+static FOLDERS: RwLock<Vec<PathBuf>> = RwLock::new(Vec::new());
 
 static TEXTS: RwLock<Option<HashMap<String, HashMap<String, &'static str>>>> = RwLock::new(None);
 
-pub fn load(root: &Path) {
-    *ROOT.write().unwrap_or_else(|error| error.into_inner()) = Some(root.to_owned());
-    read(root);
+pub fn load<'a>(root: &Path, active: impl IntoIterator<Item = &'a str>) {
+    let folders = active
+        .into_iter()
+        .map(|id| root.join("plugins").join(id).join("lang"))
+        .collect();
+    *FOLDERS.write().unwrap_or_else(|error| error.into_inner()) = folders;
+    reload();
 }
 
 pub fn reload() {
-    let root = ROOT.read().unwrap_or_else(|error| error.into_inner()).clone();
-    if let Some(root) = root {
-        read(&root);
-    }
-}
-
-fn read(root: &Path) {
+    let folders = FOLDERS.read().unwrap_or_else(|error| error.into_inner());
     let mut by_code: HashMap<String, HashMap<String, &'static str>> = HashMap::new();
-    if let Ok(plugins) = std::fs::read_dir(root.join("plugins")) {
-        for plugin in plugins.flatten() {
-            read_plugin(&plugin.path().join("lang"), &mut by_code);
-        }
+    for folder in folders.iter() {
+        read_plugin(folder, &mut by_code);
     }
     let mut slot = TEXTS.write().unwrap_or_else(|error| error.into_inner());
     *slot = Some(by_code);
@@ -70,14 +66,16 @@ mod tests {
     #[test]
     fn a_plugin_text_reads_in_its_language_and_is_found_by_its_identifier() {
         let root = tempfile::tempdir().unwrap();
-        let folder = root.path().join("plugins/selixy-test/lang/fr/LC_MESSAGES");
+        let folder = root.path().join("plugins/test/lang/fr/LC_MESSAGES");
         std::fs::create_dir_all(&folder).unwrap();
         std::fs::write(
-            folder.join("selixy-test.po"),
+            folder.join("test.po"),
             "msgid \"\"\nmsgstr \"\"\n\nmsgid \"test.hello\"\nmsgstr \"Bonjour\"\n",
         )
         .unwrap();
-        load(root.path());
+        load(root.path(), []);
+        assert_eq!(text("fr", "test.hello"), None);
+        load(root.path(), ["test"]);
         assert_eq!(text("fr", "test.hello"), Some("Bonjour"));
         assert_eq!(text("de", "test.hello"), None);
     }

@@ -1,8 +1,7 @@
 mod click;
-mod rich;
+mod friend;
 mod status;
-mod voice;
 
 pub(crate) use click::*;
-pub use rich::rich;
+pub use friend::{FriendLine, activity_glyph, current_activity, friend_line};
 pub use status::StatusLine;

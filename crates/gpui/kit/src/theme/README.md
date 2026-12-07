@@ -7,7 +7,7 @@ Les couleurs et les mesures de la fenêtre GPUI.
 - `theme.rs` : le thème choisi (`set_theme`), le dégradé du thème client actif (`set_backdrop`,
   `backdrop_gradient`) et le thème montré (`theme`) : le thème choisi sur lequel
   `selixyyap_theme::backdrop::over` applique le dégradé, calculé une fois à chaque changement.
-- `scope.rs` : `standard_light` et `standard_dark` (les thèmes clair et sombre de Discord) et `scoped_theme`, qui pose un thème le temps de construire une zone (la fiche d'un profil clair) ; `theme` le rend tant que la garde `ThemeScope` vit. Ne vaut que pour ce qui se construit pendant ce temps.
+- `scope/` : `standard_light`, `standard_dark` et le thème posé sur une zone (son `README.md`).
 - `color/` : les couleurs du thème en couleurs GPUI et les encres propres au client web (son `README.md`).
 - `ground/` : les fonds par niveau du client web. `Level` nomme les niveaux et leur repli sans thème
   client (`surface`) : `Higher` est le cadre de l'application (rail, barre de titre), `High` les listes de
@@ -24,7 +24,7 @@ Les couleurs et les mesures de la fenêtre GPUI.
   du thème mélangées à la couleur de base, pour les pages qui ne montrent pas le dégradé : réglages, boutons
   ronds) et les peintures ; `input_ground` est le champ de recherche (niveau `Low`, repli : le noir de
   `--input-background-default` sur le chat) ; `pressed_wash` est le gris `--control-secondary-background-active`
-  de l'onglet choisi. `base_theme` rend le thème choisi, sans le dégradé ; `strong_text` rend l'encre des
+  de l'onglet choisi. `base_theme` rend le thème choisi, sans le dégradé ; `channel_text` rend l'encre des salons (`--channels-default` : `#81828a` sous le thème sombre de Discord, `muted` sinon, mêlée au texte du dégradé comme les autres encres) ; `strong_text` rend l'encre des
   titres (`--text-strong`) ; `sheet_ground` rend le fond d'une fiche de profil sans thème de profil
   (`theme-darker` de Discord : le fond `panel` du thème sombre mêlé à la couleur de base du dégradé, le fond
   `panel` sans thème client).

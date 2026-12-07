@@ -3,11 +3,464 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language: zh-CN\n"
 
+msgid "Add Reactions"
+msgstr "添加反应"
+
+msgid "Administrator"
+msgstr "管理员"
+
+msgid "Advanced Permissions"
+msgstr "高级权限"
+
+msgid "Allow members to change this server's name, switch regions, view all invites, add apps to this server and create and update AutoMod rules."
+msgstr "允许成员变更此服务器名称、切换区域、查看所有邀请、添加 APP 至此服务器，以及更新 AutoMod 规则。"
+
+msgid "Allow members to create invite-only threads in this channel."
+msgstr "允许成员在此频道内创建只有受邀者才可以加入的子区。"
+
+msgid "Allow members to create invite-only threads."
+msgstr "允许成员创建只有受邀者才可以加入的子区。"
+
+msgid "Allow members to create threads that everyone in a channel can view."
+msgstr "允许成员创建某频道内所有人均可查看的子区。"
+
+msgid "Allow members to create threads that everyone in this channel can view."
+msgstr "允许成员创建此频道内所有人均可查看的子区。"
+
+msgid "Allow members to send messages in text channels and create posts in forum channels."
+msgstr "允许成员在文字频道发送消息，以及在论坛频道创建帖子。"
+
+msgid "Allow members to send messages in threads and in posts on forum channels."
+msgstr "允许成员在论坛频道的子区和帖子中发送消息。"
+
+msgid "Allow members to send messages in threads under this channel."
+msgstr "允许成员在此频道下的子区内发送消息。"
+
+msgid "Allows apps that members have added to their account to post messages in this channel. When disabled, the messages will be private."
+msgstr "允许已被成员添加至账号的 APP 在此频道发帖。当此功能被禁用时，则消息会转为私密。"
+
+msgid "Allows apps that members have added to their account to post messages. When disabled, the messages will be private."
+msgstr "允许已被成员添加至账号的 APP 发帖。当此功能被禁用时，则消息会转为私密。"
+
+msgid "Allows links that members share to show embedded content in text channels."
+msgstr "在文字频道内，允许成员分享的链接显示内嵌内容。"
+
+msgid "Allows links that members share to show embedded content in this channel."
+msgstr "在此频道内，允许成员分享的链接显示内嵌内容。"
+
+msgid "Allows members to add custom emoji, stickers, and sounds in this server."
+msgstr "允许成员在此服务器内添加自定义表情符号、贴纸和声音。"
+
+msgid "Allows members to add new emoji reactions to a message in this channel. If this permission is disabled, members can still react using any existing reactions on a message."
+msgstr "允许成员在此频道内添加新表情符号反应至消息。如果该权限未开启，成员仍然可以通过任意现有反应来对消息做出反应。"
+
+msgid "Allows members to add new emoji reactions to a message. If this permission is disabled, members can still react using any existing reactions on a message."
+msgstr "允许成员添加新表情符号反应至消息。如果该权限未开启，成员仍然可以通过任意现有反应来对消息做出反应。"
+
+msgid "Allows members to change the nicknames of other members."
+msgstr "允许成员变更其他成员的昵称。"
+
+msgid "Allows members to change their own nickname, a custom name for just this server."
+msgstr "允许成员变更自己的昵称：专为此服务器设置一个自定义名称。"
+
+msgid "Allows members to change this channel’s name, description, and text settings. They can also delete the channel."
+msgstr "允许成员变更此频道的名称、描述，以及文字设定。他们还可以删除此频道。"
+
+msgid "Allows members to change this channel’s permissions."
+msgstr "允许成员变更此频道的权限。"
+
+msgid "Allows members to create and edit voice channel status."
+msgstr "允许成员创建并编辑语音频道状态。"
+
+msgid "Allows members to create new roles and edit or delete roles lower than their highest role. Also allows members to change permissions of individual channels that they have access to."
+msgstr "允许成员创建新身份组，并可以编辑或删除比自身最高身份组权限低的身份组。同时还允许成员变更自己能够访问的个体频道的权限。"
+
+msgid "Allows members to create polls in this channel."
+msgstr "允许成员在此频道内创建投票。"
+
+msgid "Allows members to create, edit, or delete channels."
+msgstr "允许成员创建、编辑，或删除频道。"
+
+msgid "Allows members to create, edit, or delete webhooks in this channel, which can post messages from other apps or sites."
+msgstr "允许成员创建、编辑，或删除此频道内的 webhook（webhook 可以允许你从其他 APP 或者网站发布消息）。"
+
+msgid "Allows members to create, edit, or delete webhooks, which can post messages from other apps or sites into this server."
+msgstr "允许成员创建、编辑，或删除 webhook，利用 webhook 可以从其它 APP 或网站向此服务器发布消息。"
+
+msgid "Allows members to deafen other members in voice channels, which means they won’t be able to speak or hear others."
+msgstr "允许成员在语音频道耳机静音其他成员，如此一来，这些成员的发言将无法被他人听到，同时这些成员也无法听到他人的发言。"
+
+msgid "Allows members to delete or remove embeds from messages by other members in this channel."
+msgstr "允许成员在该频道中删除或移除其他成员消息中的嵌入式内容。"
+
+msgid "Allows members to delete or remove embeds from messages by other members."
+msgstr "允许成员删除或移除其他成员消息中的嵌入式内容。"
+
+msgid "Allows members to disconnect or move other members between voice channels that the member with this permission has access to."
+msgstr "允许成员断开连接或在语音频道之间移动其他成员，可操作的频道需为具有此权限的成员可以访问的频道。"
+
+msgid "Allows members to edit and cancel events."
+msgstr "允许成员编辑和取消活动。"
+
+msgid "Allows members to edit or remove custom emoji, stickers, and sounds in this server."
+msgstr "允许成员在此服务器内编辑或移除自定义表情符号、贴纸和声音。"
+
+msgid "Allows members to invite new people to this server via a direct invite link to this channel."
+msgstr "允许成员通过直接关联此频道的邀请链接来邀请新人加入此服务器。"
+
+msgid "Allows members to invite new people to this server."
+msgstr "允许成员邀请新人加入此服务器。"
+
+msgid "Allows members to join voice channels and hear others."
+msgstr "允许成员加入语音频道，并听到其他成员发言。"
+
+msgid "Allows members to mute other members in voice channels for everyone."
+msgstr "允许成员在语音频道为所有人静音其他成员。"
+
+msgid "Allows members to permanently ban and delete the message history of other members from this server."
+msgstr "允许成员永久封禁并删除此服务器其他成员的历史消息。"
+
+msgid "Allows members to pin or unpin any message in this channel."
+msgstr "允许成员在此频道内标注或移除标注任何消息。"
+
+msgid "Allows members to pin or unpin any message."
+msgstr "允许成员标注或移除标注任何消息。"
+
+msgid "Allows members to read previous messages sent in channels. If this permission is disabled, members only see messages sent when they are online. This does not fully apply to threads and forum posts."
+msgstr "允许成员阅读频道内之前发送的消息。如果该权限未开启，成员将只能浏览自己在线时的消息。此功能不完全适用于子区和论坛帖子。"
+
+msgid "Allows members to read previous messages sent in this channel. If this permission is disabled, members only see messages sent when they are online."
+msgstr "允许成员阅读此频道内之前发送的消息。如果该权限未开启，成员将只能够浏览自己在线时的消息。"
+
+msgid "Allows members to rename, delete, close, and turn on slow mode for threads and posts. They can also view private threads."
+msgstr "允许成员对子区和帖子进行重命名、删除、关闭及开启慢速模式。成员也可以查看私密子区。"
+
+msgid "Allows members to rename, delete, close, and turn on slow mode for threads in this channel. They can also view private threads."
+msgstr "允许成员对此频道的子区进行重命名、删除、关闭及开启慢速模式。成员也可以查看私密子区。"
+
+msgid "Allows members to send messages in this channel without being affected by slowmode."
+msgstr "允许成员在该频道中发送消息时不受慢速模式影响。"
+
+msgid "Allows members to send messages in this channel."
+msgstr "允许成员在此频道中发送消息。"
+
+msgid "Allows members to send messages without being affected by slowmode."
+msgstr "允许成员发送消息时不受慢速模式影响。"
+
+msgid "Allows members to send sounds from server soundboard."
+msgstr "允许成员从服务器声音板发送声音。"
+
+msgid "Allows members to send text-to-speech messages by starting a message with /tts. These messages can be heard by anyone focused on the channel."
+msgstr "允许成员通过 /tts 来发送文字转语音消息。这些信息会被正在频道上的所有其他成员听见。"
+
+msgid "Allows members to send text-to-speech messages in this channel by starting a message with /tts. These messages can be heard by anyone focused on this channel."
+msgstr "允许成员在此频道内通过 /tts 来发送文字转语音消息。正在该频道上的所有其他成员都能听见此消息。"
+
+msgid "Allows members to send voice messages in this channel. Requires the \"Attach Files\" permission as well."
+msgstr "允许成员在此频道中发送语音消息。同时需要允许“添加附件”。"
+
+msgid "Allows members to send voice messages."
+msgstr "允许成员发送语音消息。"
+
+msgid "Allows members to share their video, screen share, or stream a game in this server."
+msgstr "允许成员在此服务器内分享其视频、进行屏幕分享，或者直播游戏。"
+
+msgid "Allows members to speak in voice channels by simply talking. If this permission is disabled, members are required to use Push-to-talk. Good for controlling background noise or noisy members."
+msgstr "允许成员通过直接讲话的方式在语音频道内发言。如果该权限未开启，则成员需要使用按键说话的方式进行发言。关闭此权限可以很好地控制背景噪声或那些吵吵闹闹的成员。"
+
+msgid "Allows members to talk in voice channels. If this permission is disabled, members are default muted until somebody with the “Mute Members” permission un-mutes them."
+msgstr "允许成员在语音频道内发言。如果该权限未开启，则成员默认处于已静音状态，直至具备“静音成员”权限者解除其静音状态为止。"
+
+msgid "Allows members to upload files or media in text channels."
+msgstr "允许成员在文字频道内上传文件或媒体。"
+
+msgid "Allows members to upload files or media in this channel."
+msgstr "允许成员在此频道内上传文件或媒体。"
+
+msgid "Allows members to use @everyone (everyone in the server) or @here (only online members in that channel). They can also @mention all roles, even if the role’s “Allow anyone to mention this role” permission is disabled."
+msgstr "允许成员使用 @everyone（服务器内全体成员）或 @here（仅该频道内在线成员）。他们还可以提及所有身份组，即便目标身份组禁用了“允许任何人提及该身份组”设置也没关系。"
+
+msgid "Allows members to use @everyone or @here (only online members) in this channel. They can also @mention all roles in this channel, even if the role’s “Allow anyone to mention this role” permission is disabled."
+msgstr "允许成员在此频道内使用 @everyone 或 @here（仅在线成员）。他们还可以在此服务器内提及所有身份组，即便目标身份组禁用了“允许任何人提及该身份组”设置也没关系。"
+
+msgid "Allows members to use Activities in this channel."
+msgstr "允许成员在此频道内使用小活动。"
+
+msgid "Allows members to use commands from applications in this channel, including slash commands and context menu commands."
+msgstr "允许成员在此频道使用来自 APP 的命令，包括指令行以及语境菜单命令。"
+
+msgid "Allows members to use commands from applications, including slash commands and context menu commands."
+msgstr "允许成员使用来自 APP 的命令，包括指令行以及语境菜单命令。"
+
+msgid "Allows members to use emoji from other servers in this channel, if they’re a Discord Nitro member."
+msgstr "允许成员在此频道内使用其它服务器的表情符号，前提是该成员是 Discord Nitro 订阅用户。"
+
+msgid "Allows members to use emoji from other servers, if they’re a Discord Nitro member."
+msgstr "允许成员使用其它服务器的表情符号，前提是该成员是 Discord Nitro 订阅用户。"
+
+msgid "Allows members to use sounds from other servers, if they're a Discord Nitro member."
+msgstr "允许 Discord Nitro 用户使用来自其他服务器的贴纸。"
+
+msgid "Allows members to use stickers from other servers in this channel, if they’re a Discord Nitro member."
+msgstr "如果该成员是 Discord Nitro 用户，允许其在此频道中使用来自其他服务器的贴纸。"
+
+msgid "Allows members to use stickers from other servers, if they’re a Discord Nitro member."
+msgstr "如果该成员是 Discord Nitro 用户，允许其使用来自其他服务器的贴纸。"
+
+msgid "Allows members to view a record of who made which changes in this server."
+msgstr "允许成员在此服务器内查看有谁进行了何种变更的记录。"
+
+msgid "Allows members to view channels by default (excluding private channels)."
+msgstr "默认允许成员查看频道（私密频道除外）。"
+
+msgid "Allows members to view this channel by default."
+msgstr "默认允许成员查看此频道。"
+
+msgid "Allows members to view this channel by default. Disabling this for @everyone will make this channel private."
+msgstr "默认允许成员查看此频道。为 @everyone 关闭此权限则会将此频道设为私密。"
+
+msgid "Apps Permissions"
+msgstr "APP 权限"
+
+msgid "Ban Members"
+msgstr "封锁成员"
+
+msgid "Bypass Slowmode"
+msgstr "绕过慢速模式"
+
+msgid "Change Nickname"
+msgstr "修改昵称"
+
+msgid "Connect"
+msgstr "连接"
+
+msgid "Create Expressions"
+msgstr "创建表达"
+
+msgid "Create Polls"
+msgstr "创建投票"
+
+msgid "Create Private Threads"
+msgstr "创建私密子区"
+
+msgid "Create Public Threads"
+msgstr "创建公共子区"
+
+msgid "Deafen Members"
+msgstr "屏蔽成员语音接收"
+
+msgid "Embed Links"
+msgstr "嵌入链接"
+
+msgid "Events Permissions"
+msgstr "活动权限"
+
+msgid "General Channel Permissions"
+msgstr "通用频道权限"
+
+msgid "General Server Permissions"
+msgstr "通用服务器权限"
+
+msgid "Joined Discord (Newest first)"
+msgstr "注册 Discord 时间（时间降序排列）"
+
+msgid "Joined Discord (Oldest first)"
+msgstr "注册 Discord 时间（时间升序排列）"
+
+msgid "Kick will remove other members from this server. Kicked members will be able to rejoin if they have another invite. If the server enables Member Requirements, this permission enables the ability to approve or reject members who request to join."
+msgstr "“踢除”会将其他成员从此服务器移除。被踢除的成员如果获得其它邀请，可再次加入此服务器。如果服务器启用成员要求，则此权限能够批准或拒绝请求加入的成员。"
+
+msgid "Kick, Approve, and Reject Members"
+msgstr "踢除、批准和拒绝成员"
+
+msgid "Manage Channel"
+msgstr "管理频道"
+
+msgid "Manage Channels"
+msgstr "管理频道"
+
+msgid "Manage Events"
+msgstr "管理活动"
+
+msgid "Manage Expressions"
+msgstr "管理表达"
+
+msgid "Manage Nicknames"
+msgstr "管理昵称"
+
+msgid "Manage Permissions"
+msgstr "管理权限"
+
+msgid "Manage Server"
+msgstr "管理服务器"
+
+msgid "Manage Threads"
+msgstr "管理子区"
+
+msgid "Manage Threads and Posts"
+msgstr "管理子区和帖子"
+
+msgid "Manage Webhooks"
+msgstr "管理 webhook"
+
+msgid "Member Since (Newest first)"
+msgstr "成员加入时间（时间降序排列）"
+
+msgid "Member Since (Oldest first)"
+msgstr "成员加入时间（时间升序排列）"
+
+msgid "Membership Permissions"
+msgstr "成员身份权限"
+
+msgid "Move Members"
+msgstr "移动成员"
+
+msgid "Mute Members"
+msgstr "静音成员"
+
+msgid "Pin Messages"
+msgstr "标注消息"
+
+msgid "Read Message History"
+msgstr "阅读消息历史"
+
+msgid "Send Messages"
+msgstr "发送消息"
+
+msgid "Send Messages and Create Posts"
+msgstr "发送消息与创建帖子"
+
+msgid "Send Messages in Threads"
+msgstr "在子区内发送消息"
+
+msgid "Send Messages in Threads and Posts"
+msgstr "在子区和帖子中发送消息"
+
+msgid "Send Text-to-Speech Messages"
+msgstr "发送文字转语音消息"
+
+msgid "Send Voice Messages"
+msgstr "发送语音消息"
+
+msgid "Set Voice Channel Status"
+msgstr "设置语音频道状态"
+
+msgid "Speak"
+msgstr "讲话"
+
+msgid "Text Channel Permissions"
+msgstr "文字频道权限"
+
+msgid "Timeout Members"
+msgstr "暂时禁言成员"
+
+msgid "Use Activities"
+msgstr "使用小活动"
+
+msgid "Use External Apps"
+msgstr "使用外部 APP"
+
+msgid "Use External Emoji"
+msgstr "使用外部表情符号"
+
+msgid "Use External Sounds"
+msgstr "使用外部声音"
+
+msgid "Use Soundboard"
+msgstr "使用声音板"
+
+msgid "Use Voice Activity"
+msgstr "使用语音活动"
+
+msgid "View Audit Log"
+msgstr "查看审核日志"
+
+msgid "View Channel"
+msgstr "查看频道"
+
+msgid "View Channels"
+msgstr "查看频道"
+
+msgid "Voice Channel Permissions"
+msgstr "语音频道权限"
+
+msgid "When you put a user in timeout they will not be able to send messages in chat, reply within threads, react to messages, or speak in voice or Stage channels."
+msgstr "当您对用户进行暂时禁言后，该用户将无法在聊天中发送消息、在子区中进行回复或对消息添加反应，也无法在语音频道或讲堂频道中发言。"
+
+msgid "account.active_account"
+msgstr "激活账号"
+
+msgid "account.add_an_account"
+msgstr "添加一个账户"
+
+msgid "account.log_out"
+msgstr "退出登录"
+
+msgid "account.manage_accounts"
+msgstr "管理账户"
+
 msgid "account.settings"
 msgstr "设置"
 
+msgid "account.switch_accounts"
+msgstr "切换账户"
+
+msgid "active_now.in_a_voice_channel"
+msgstr "正在语音频道中"
+
+msgid "active_now.it_s_quiet_for_now"
+msgstr "现在很安静……"
+
+msgid "app.screens.manage_privacy"
+msgstr "管理隐私"
+
+msgid "app.screens.view_all_activity"
+msgstr "查看所有动态"
+
+msgid "bot_modal.make_a_selection"
+msgstr "请选择"
+
 msgid "bot_modal.submit"
 msgstr "提交"
+
+msgid "browse_channels.search_channels"
+msgstr "搜索频道"
+
+msgid "browse_channels.you_must_unfollow_this_category_to_add_o"
+msgstr "您必须取消对此类别的关注才能添加或删除特定频道。"
+
+msgid "call.details.end_to_end_encrypted"
+msgstr "端对端加密"
+
+msgid "call.details.voice_privacy_code"
+msgstr "语音隐私代码"
+
+msgid "call.device.input"
+msgstr "输入设备"
+
+msgid "call.device.output"
+msgstr "输出设备"
+
+msgid "call.device.voice_settings"
+msgstr "语音设置"
+
+msgid "call.dm.join_the_call"
+msgstr "加入语音通话"
+
+msgid "call.dock.joining_voice"
+msgstr "即时通讯服务器连接中"
+
+msgid "call.dock.reconnecting_voice"
+msgstr "即时通讯服务器连接中"
+
+msgid "call.dock.voice_connected"
+msgstr "语音已连接"
+
+msgid "call.dock.voice_disconnected"
+msgstr "语音连接已断开"
+
+msgid "call.layout.listening"
+msgstr "正在听"
 
 msgid "call.layout.live"
 msgstr "实时"
@@ -15,23 +468,152 @@ msgstr "实时"
 msgid "call.layout.muted"
 msgstr "已静音"
 
+msgid "call.person.user_volume"
+msgstr "用户音量"
+
+msgid "call.share.source"
+msgstr "源"
+
 msgid "call.share.switch"
 msgstr "切换"
+
+msgid "call.soundboard.soundboard_disabled_when_deafened"
+msgstr "耳机静音时声音板禁用"
+
+msgid "call.soundboard.soundboard_disabled_when_server_muted"
+msgstr "服务器静音时声音板禁用"
+
+msgid "channel_settings.add"
+msgstr "添加："
+
+msgid "channel_settings.age_restricted_channel"
+msgstr "有年龄限制的频道"
+
+msgid "channel_settings.by_making_a_category_private_only_select"
+msgstr "将类别设为私密，则只有所选成员以及身份组将能够查看此类别。此类别下的链接频道将会自动与该设置匹配。"
+
+msgid "channel_settings.by_making_a_channel_private_only_select"
+msgstr "将频道设为私密，则只有所选成员以及身份组将能够查看此频道。"
+
+msgid "channel_settings.by_making_a_channel_private_only_select_2"
+msgstr "将频道设为私密，则只有所选成员以及身份组将能够访问或连接此频道。"
+
+msgid "channel_settings.category_settings"
+msgstr "类别设置"
+
+msgid "channel_settings.channel_permissions"
+msgstr "频道权限"
+
+msgid "channel_settings.delete_category"
+msgstr "删除类别"
+
+msgid "channel_settings.delete_permission_settings"
+msgstr "删除权限设置"
+
+msgid "channel_settings.let_everyone_know_how_to_use_this_channe"
+msgstr "告诉大家如何使用该频道吧！"
+
+msgid "channel_settings.okay"
+msgstr "好的"
+
+msgid "channel_settings.pretty_sure_you_don_t_want_to_do_this"
+msgstr "您大概不会想进行此操作"
+
+msgid "channel_settings.private_category"
+msgstr "私密类别"
+
+msgid "channel_settings.private_channel"
+msgstr "私密频道"
+
+msgid "channel_settings.role_member"
+msgstr "身份组/成员"
+
+msgid "channel_settings.slowmode_1h"
+msgstr "1 小时"
+
+msgid "channel_settings.slowmode_2h"
+msgstr "2 小时"
+
+msgid "channel_settings.slowmode_6h"
+msgstr "6 小时"
+
+msgid "channel_settings.sync_now"
+msgstr "立即同步"
+
+msgid "channel_settings.use_permissions_to_customize_who_can_do"
+msgstr "使用权限来自定义谁可以在此类别下做些什么。"
+
+msgid "channel_settings.use_permissions_to_customize_who_can_do_2"
+msgstr "使用权限来自定义谁可以在此频道内做些什么。"
+
+msgid "common.1_hour"
+msgstr "1 小时"
+
+msgid "common.4_hours"
+msgstr "4 小时"
+
+msgid "common.add_reaction"
+msgstr "添加反应"
 
 msgid "common.advanced"
 msgstr "高级"
 
+msgid "common.appearance"
+msgstr "外观"
+
 msgid "common.block"
 msgstr "屏蔽"
+
+msgid "common.boost_perks"
+msgstr "助力特权"
 
 msgid "common.cancel"
 msgstr "取消"
 
+msgid "common.category_name"
+msgstr "类别名称"
+
+msgid "common.change_banner"
+msgstr "更改横幅"
+
+msgid "common.change_custom_status"
+msgstr "变更自定义状态"
+
+msgid "common.change_server_icon"
+msgstr "更改服务器图标"
+
+msgid "common.channel"
+msgstr "频道"
+
+msgid "common.channel_name"
+msgstr "频道名称"
+
+msgid "common.click_to_add_a_note"
+msgstr "点击添加备注"
+
 msgid "common.close"
 msgstr "关闭"
 
+msgid "common.connecting"
+msgstr "正在连接……"
+
+msgid "common.copied"
+msgstr "已复制"
+
 msgid "common.copy"
-msgstr "复制(C)"
+msgstr "复制"
+
+msgid "common.copy_link"
+msgstr "复制链接"
+
+msgid "common.copy_user_id"
+msgstr "复制用户 ID"
+
+msgid "common.create_thread"
+msgstr "创建子区"
+
+msgid "common.custom_theme"
+msgstr "自定义主题"
 
 msgid "common.dark"
 msgstr "深色调"
@@ -39,8 +621,17 @@ msgstr "深色调"
 msgid "common.default"
 msgstr "默认"
 
+msgid "common.default_permissions"
+msgstr "默认权限"
+
 msgid "common.delete"
 msgstr "删除(D)"
+
+msgid "common.delete_message"
+msgstr "删除信息"
+
+msgid "common.delete_server"
+msgstr "删除服务器"
 
 msgid "common.edit"
 msgstr "修改(E)"
@@ -48,14 +639,38 @@ msgstr "修改(E)"
 msgid "common.emoji"
 msgstr "表情符号"
 
+msgid "common.end_poll_now"
+msgstr "立即结束投票"
+
+msgid "common.engagement"
+msgstr "参与"
+
+msgid "common.forward"
+msgstr "转发"
+
+msgid "common.full_screen"
+msgstr "全屏"
+
+msgid "common.keep_current_permissions"
+msgstr "保留当前权限"
+
+msgid "common.leave_voice"
+msgstr "退出语音"
+
 msgid "common.light"
-msgstr "浅色调"
+msgstr "明亮"
 
 msgid "common.link"
 msgstr "链接"
 
+msgid "common.mark_unread"
+msgstr "标记未读"
+
 msgid "common.medium"
 msgstr "中等"
+
+msgid "common.member_since"
+msgstr "成员加入时间"
 
 msgid "common.name"
 msgstr "名称"
@@ -67,7 +682,7 @@ msgid "common.never"
 msgstr "一律不"
 
 msgid "common.new"
-msgstr "新"
+msgstr "新内容"
 
 msgid "common.next"
 msgstr "下一步"
@@ -75,20 +690,77 @@ msgstr "下一步"
 msgid "common.none"
 msgstr "无"
 
+msgid "common.note_only_visible_to_you"
+msgstr "备注（仅对您可见）"
+
 msgid "common.off"
 msgstr "已关闭"
+
+msgid "common.only_mentions"
+msgstr "仅 @被提及"
+
+msgid "common.password"
+msgstr "密码"
 
 msgid "common.preview"
 msgstr "预览版"
 
+msgid "common.reconnect"
+msgstr "重新连接"
+
+msgid "common.reply"
+msgstr "回复"
+
+msgid "common.roles_2"
+msgstr "身份组"
+
+msgid "common.safety_setup"
+msgstr "安全设置"
+
 msgid "common.search"
 msgstr "搜索"
+
+msgid "common.searching"
+msgstr "正在搜索……"
 
 msgid "common.send"
 msgstr "发送"
 
+msgid "common.sending"
+msgstr "发送..."
+
+msgid "common.server_profile"
+msgstr "服务器资料"
+
+msgid "common.server_settings"
+msgstr "服务器设置"
+
+msgid "common.set_a_custom_status"
+msgstr "设置自定义状态"
+
 msgid "common.show_more"
 msgstr "展开"
+
+msgid "common.soundboard"
+msgstr "声音板"
+
+msgid "common.sounds"
+msgstr "声音"
+
+msgid "common.stop_watching"
+msgstr "停止观看"
+
+msgid "common.sync_permissions"
+msgstr "权限同步"
+
+msgid "common.sync_permissions_2"
+msgstr "执行权限同步？"
+
+msgid "common.threads"
+msgstr "子区"
+
+msgid "common.transfer_ownership"
+msgstr "所有权转让"
 
 msgid "common.turn_off_camera"
 msgstr "关闭摄像头"
@@ -99,20 +771,230 @@ msgstr "开启摄像头"
 msgid "common.unknown"
 msgstr "未知"
 
+msgid "common.upload_emoji"
+msgstr "上传表情符号"
+
+msgid "common.upload_sticker"
+msgstr "上传贴纸"
+
+msgid "common.watch_stream"
+msgstr "观看直播"
+
+msgid "common.wishlist"
+msgstr "愿望单"
+
+msgid "common.you_cannot_modify_this_permission_becaus"
+msgstr "您所有的身份组都没有此权限，所以不能修改。"
+
+msgid "composer.cancel_reply"
+msgstr "取消回复"
+
+msgid "composer.create_poll"
+msgstr "创建投票"
+
 msgid "composer.cut"
-msgstr "剪切(T)"
+msgstr "剪切"
+
+msgid "composer.more_message_options"
+msgstr "更多消息选项"
 
 msgid "composer.more_options"
 msgstr "更多选项"
 
+msgid "composer.open_gif_picker"
+msgstr "打开 GIF 选取器"
+
+msgid "composer.open_sticker_picker"
+msgstr "打开贴纸选取器"
+
 msgid "composer.paste"
-msgstr "粘贴(P)"
+msgstr "粘贴"
+
+msgid "composer.paste_plain"
+msgstr "粘贴为纯文本"
 
 msgid "composer.select_all"
 msgstr "全选(A)"
 
+msgid "composer.send_message_button"
+msgstr "发送消息按钮"
+
+msgid "composer.slash_commands"
+msgstr "指令行"
+
+msgid "composer.spell_languages"
+msgstr "语言"
+
+msgid "composer.spellcheck"
+msgstr "错别字检查"
+
+msgid "composer.upload_a_file"
+msgstr "上传文件"
+
+msgid "composer.use_apps"
+msgstr "使用 APP"
+
+msgid "composer.you_do_not_have_permission_to_send_messa"
+msgstr "您没有权限在此频道中发送消息。"
+
+msgid "connecting.connection_problems_let_us_know"
+msgstr "连接时遇到问题？请告诉我们！"
+
+msgid "connecting.did_you_know"
+msgstr "你知道吗"
+
+msgid "connecting.tip.a_red_mic_icon_means_that"
+msgstr "红色麦克风图标代表此人已被服务器管理员静音。"
+
+msgid "connecting.tip.adjust_color_saturation_in_accessibility_settings"
+msgstr "在“辅助功能设置”中调整色彩饱和度。"
+
+msgid "connecting.tip.change_each_participants_volume_by_right"
+msgstr "通话中，右键单击参与者可更改通话音量。"
+
+msgid "connecting.tip.change_text_to_speech_speed_in"
+msgstr "在在“辅助功能设置”中更改“文字转语音”的速度。"
+
+msgid "connecting.tip.characters_like_and_will_narrow_quick"
+msgstr "像 @、#、! 和 * 这样的字符将缩小 Quick Switcher 的结果范围。"
+
+msgid "connecting.tip.click_a_server_name_in_the"
+msgstr "在表情符号选择器中点击服务器名称，可以隐藏该服务器的表情符号。"
+
+msgid "connecting.tip.click_the_compass_in_your_server"
+msgstr "点击服务器列表中的指南针来搜索新服务器。"
+
+msgid "connecting.tip.click_your_avatar_in_the_lower"
+msgstr "点击你的头像左下角来设置自定义状态。"
+
+msgid "connecting.tip.customize_discords_appearance_in_the_user"
+msgstr "在用户设置菜单中自定义 Discord 外观。"
+
+msgid "connecting.tip.discord_started_as_a_game_company"
+msgstr "Discord 最初是一家制作手游《永恒命运》的游戏公司。"
+
+msgid "connecting.tip.discord_was_almost_called_bonfire_before"
+msgstr "在我们选定名称前，Discord 差点被称为 Bonfire。它的本意是美好而舒适。"
+
+msgid "connecting.tip.discord_was_almost_called_wyvern_before"
+msgstr "在我们选定名称前，Discord 差点被称为 Wyvern。黑历史一般的名字啊。"
+
+msgid "connecting.tip.discords_official_birthday_is_may_13"
+msgstr "Discord 的官方生日是 2015 年 5 月 13 日。"
+
+msgid "connecting.tip.drag_and_drop_servers_on_top"
+msgstr "将服务器拖拽叠加，创建服务器文件夹。"
+
+msgid "connecting.tip.group_dms_can_have_up_to"
+msgstr "群组私信最多可添加 10 名成员。"
+
+msgid "connecting.tip.hide_muted_channels_in_a_server"
+msgstr "右键单击服务器名称，可在服务器中隐藏已静音的频道。"
+
+msgid "connecting.tip.highlight_text_in_your_chat_bar"
+msgstr "将聊天栏中的文字突出显示为粗体、斜体等。"
+
+msgid "connecting.tip.hover_a_gif_and_click_the"
+msgstr "悬停在 GIF 上并点击星标，即可将它保存到你的收藏夹。"
+
+msgid "connecting.tip.in_discords_early_days_light_theme"
+msgstr "早期的 Discord 主题只有浅色一种。酷黑主题都是 2015 年 8 月之后的事情了。"
+
+msgid "connecting.tip.in_the_ancient_days_discord_started"
+msgstr "在“古代”，Discord 原本是个仅限网页使用的 APP。"
+
+msgid "connecting.tip.link_your_favorite_social_media_accounts"
+msgstr "在连接设置中链接您最喜欢的社交媒体账号。"
+
+msgid "connecting.tip.make_images_accessible_to_everyone_add"
+msgstr "让图片对所有人来说触手可及。请在上传时添加描述。"
+
+msgid "connecting.tip.make_roles_with_unique_colors_easier"
+msgstr "在“辅助功能设置”中使用独特的颜色区分身份组，使之一目了然。"
+
+msgid "connecting.tip.no_keyboard_enable_the_send_message"
+msgstr "没有键盘？在“外观设置”中开启“发送消息”按钮，就可以聊天啦。"
+
+msgid "connecting.tip.our_mascot_wumpus_was_originally_created"
+msgstr "我们的吉祥物 Wumpus 最初是一个没有朋友的角色 : ("
+
+msgid "connecting.tip.our_old_partner_mascot_was_an"
+msgstr "我们以前的吉祥物伙伴是一只名叫 Springle 的小精灵。他最近光荣退休了。"
+
+msgid "connecting.tip.pick_light_or_dark_theme_in"
+msgstr "在“外观设置”里选择浅色或深色主题。"
+
+msgid "connecting.tip.right_click_to_pin_messages_in"
+msgstr "在频道中单击右键，可标注消息或私信以备日后使用。"
+
+msgid "connecting.tip.scale_chat_font_size_in_accessibility"
+msgstr "在辅助功能设置中调整聊天字体大小。"
+
+msgid "connecting.tip.share_what_youre_playing_by_using"
+msgstr "通过游戏活跃设置，分享你正在玩的游戏。"
+
+msgid "connecting.tip.the_character_on_our_404_page"
+msgstr "我们 404 页面上的角色是一只名叫 Nelly 的机械仓鼠。"
+
+msgid "connecting.tip.the_top_most_role_for_a"
+msgstr "用户的最高身份组决定了该用户的颜色。"
+
+msgid "connecting.tip.there_are_a_bunch_of_hidden"
+msgstr "当你点击某些东西时，APP 里会出现一堆隐藏的“复活节彩蛋”……"
+
+msgid "connecting.tip.theres_a_very_small_and_we"
+msgstr "你有很小——我们的意思较小——的几率获得神秘的去电铃声。祝你好运！"
+
+msgid "connecting.tip.turn_off_animations_with_reduced_motion"
+msgstr "在“辅助功能设置”中关闭“弱化动态效果”即可关闭动画。"
+
+msgid "connecting.tip.type_a_plus_sign_before_an"
+msgstr "在表情符号名称前输入加号，就会产生反应。"
+
+msgid "connecting.tip.type_gif_anything_to_find_a"
+msgstr "输入 /gif + 任意内容，即可搜索对应主题的 GIF！"
+
+msgid "connecting.tip.we_came_up_with_the_idea"
+msgstr "我们在早餐吃土豆的时候想到了 Discord Nitro 这个点子。"
+
+msgid "connecting.tip.you_can_create_channel_categories_to"
+msgstr "您可以通过创建频道类别来分组和组织您的频道。"
+
+msgid "connecting.tip.you_can_drag_and_drop_files"
+msgstr "您可以拖拽文件至 Discord 进行上传。"
+
+msgid "connecting.tip.you_can_join_up_to_100"
+msgstr "您最多可以加入 100 个服务器，订阅 Nitro 后最多可加入 200 个！"
+
+msgid "connecting.tip.you_can_temporarily_mute_a_server"
+msgstr "您可以通过右键暂时静音一个服务器或频道。"
+
+msgid "connecting.tip.you_can_type_nick_to_quickly"
+msgstr "您可以输入 /nick 快速更改您在服务器中的昵称。"
+
+msgid "connecting.tip.you_can_type_tableflip_and_unflip"
+msgstr "您可以输入 /tableflip 和 /unflip 来丰富您的信息。"
+
+msgid "connecting.tip.you_can_type_to_view_bot"
+msgstr "您可输入 / 查看机器人命令及其他内置命令"
+
+msgid "connecting.tip.you_can_use_streamer_mode_to"
+msgstr "直播时，您可以使用主播模式隐藏个人信息。"
+
+msgid "connecting.tweet_us"
+msgstr "给我们发送推文"
+
+msgid "contacts.add.description"
+msgstr "您可以用 Discord 用户名来添加好友。"
+
+msgid "contacts.header.new_group_dm"
+msgstr "创建群组私信"
+
 msgid "contacts.requests.new"
 msgstr "新"
+
+msgid "dialogs.are_you_sure_you_want_to_delete_this_mes"
+msgstr "您确定删除这条信息么？"
 
 msgid "dialogs.go_back"
 msgstr "返回"
@@ -120,62 +1002,1934 @@ msgstr "返回"
 msgid "edit.cancel"
 msgstr "取消"
 
+msgid "emoji.flags"
+msgstr "旗帜"
+
 msgid "emoji.food_drink"
 msgstr "餐饮"
+
+msgid "emoji.objects"
+msgstr "物品"
+
+msgid "emoji.symbols"
+msgstr "符号"
+
+msgid "forum.add_tags"
+msgstr "添加标签"
+
+msgid "forum.date_posted"
+msgstr "发帖日期"
+
+msgid "forum.enter_a_message"
+msgstr "输入消息……"
+
+msgid "forum.new_post"
+msgstr "新帖"
+
+msgid "forum.original_message_was_deleted"
+msgstr "原始消息已删除"
+
+msgid "forum.post_guidelines"
+msgstr "帖子守则"
+
+msgid "forum.sort_and_view"
+msgstr "排序 & 查看"
+
+msgid "forum.sort_by"
+msgstr "排序"
+
+msgid "forum.title"
+msgstr "标题"
+
+msgid "forward.add_an_optional_message"
+msgstr "添加一条可选消息……"
+
+msgid "forward.forward_to"
+msgstr "转发给："
+
+msgid "forward.select_where_you_want_to_share_this_mess"
+msgstr "选择您想在何处分享此消息。"
+
+msgid "forward.we_searched_far_and_wide_unfortunately_n"
+msgstr "我们已掘地三尺，但是一无所获"
 
 msgid "found.jump"
 msgstr "略过"
 
+msgid "gradient.aurora"
+msgstr "极光"
+
+msgid "gradient.blurple_twilight"
+msgstr "Blurple Twilight"
+
+msgid "gradient.chroma_glow"
+msgstr "炫彩荧光"
+
+msgid "gradient.citrus_sherbert"
+msgstr "柑橘雪葩"
+
+msgid "gradient.cotton_candy"
+msgstr "棉花糖"
+
+msgid "gradient.crimson_moon"
+msgstr "绯月"
+
+msgid "gradient.desert_khaki"
+msgstr "沙漠"
+
+msgid "gradient.forest"
+msgstr "森林"
+
+msgid "gradient.hanami"
+msgstr "花见"
+
+msgid "gradient.lofi_vibes"
+msgstr "低音氛围"
+
+msgid "gradient.mars"
+msgstr "火星"
+
+msgid "gradient.memory_lane"
+msgstr "回忆小巷"
+
+msgid "gradient.midnight_blurple"
+msgstr "午夜蓝紫"
+
+msgid "gradient.mint_apple"
+msgstr "薄荷苹果"
+
+msgid "gradient.neon_nights"
+msgstr "霓虹之夜"
+
+msgid "gradient.retro_raincloud"
+msgstr "复古雨云"
+
+msgid "gradient.retro_storm"
+msgstr "复古风暴"
+
 msgid "gradient.sepia"
-msgstr "棕褐色调"
+msgstr "老照片"
+
+msgid "gradient.strawberry_lemonade"
+msgstr "草莓柠檬汁"
+
+msgid "gradient.under_the_sea"
+msgstr "深海"
+
+msgid "gradient.vice_city_theme"
+msgstr "Vice City 主题"
+
+msgid "header.join_voice_call"
+msgstr "加入语音通话"
+
+msgid "header.start_video_call"
+msgstr "开始视频通话"
+
+msgid "header.start_voice_call"
+msgstr "开始语音通话"
+
+msgid "header_popovers.add_to_group"
+msgstr "添加至群组"
+
+msgid "header_popovers.no_recent_messages"
+msgstr "无最近消息"
+
+msgid "header_popovers.pinned_messages"
+msgstr "已标注消息"
+
+msgid "header_popovers.protip"
+msgstr "小贴士："
+
+msgid "header_popovers.search_for_thread_name"
+msgstr "搜索子区名"
+
+msgid "header_popovers.stay_focused_on_a_conversation_with_a_th"
+msgstr "在子区，一个临时的文字频道中，专注于一段对话。"
+
+msgid "header_popovers.there_are_no_threads"
+msgstr "这里没有子区。"
+
+msgid "header_popovers.this_channel_doesn_t_have_any_pinned_mes"
+msgstr "此频道还没有任何的\n标注消息。"
+
+msgid "header_popovers.this_conversation_doesn_t_have_any_pinne"
+msgstr "目前没有任何\n被标注的私信。"
+
+msgid "header_popovers.users_with_pin_messages_can_pin_from_menu"
+msgstr "拥有“标注消息”权限的用户可以从其语境菜单中标注一条消息。"
+
+msgid "image_viewer.save_video"
+msgstr "保存视频"
+
+msgid "keybinds.any_key"
+msgstr "任意键"
+
+msgid "keybinds.escape"
+msgstr "Esc 键"
+
+msgid "keybinds.hold_to_temporarily_disable_your_microph"
+msgstr "语音模式时，按住此键暂时关闭麦克风"
+
+msgid "keybinds.hold_to_temporarily_enable_your_micropho"
+msgstr "语音模式时，按住此按键开启麦克风"
+
+msgid "keybinds.push_to_mute"
+msgstr "按键静音"
+
+msgid "keybinds.push_to_talk_normal"
+msgstr "按键说话（常规）"
+
+msgid "keybinds.this_action_doesn_t_do_anything_please_c"
+msgstr "此操作没用哒! 请从选择栏里设定一个。"
+
+msgid "keybinds.toggle_deafen"
+msgstr "切换静音"
+
+msgid "keybinds.toggle_mute"
+msgstr "切换静音"
+
+msgid "keybinds.toggle_to_switch_between_push_to_talk_an"
+msgstr "在按键说话模式与语音感应之间切换。"
+
+msgid "keybinds.toggle_vad"
+msgstr "切换VAD"
+
+msgid "keybinds.toggle_your_microphone_s_transmission_on"
+msgstr "打开或关闭麦克风传输"
+
+msgid "keybinds.toggle_your_speaker_s_playback_on_and_of"
+msgstr "打开或关闭扬声器。在静音时也将关闭您的麦克风。"
+
+msgid "keybinds.unassigned"
+msgstr "未分配"
+
+msgid "looks.app"
+msgstr "APP"
+
+msgid "members.hide_activity_cards"
+msgstr "隐藏活动卡"
+
+msgid "menus.copy_message_id"
+msgstr "复制消息 ID"
+
+msgid "menus.copy_message_link"
+msgstr "复制消息链接"
+
+msgid "menus.create_thread"
+msgstr "创建子区"
+
+msgid "menus.delete_message"
+msgstr "删除信息"
+
+msgid "menus.edit_message"
+msgstr "编辑消息"
+
+msgid "menus.forward"
+msgstr "转发"
+
+msgid "menus.pin_message"
+msgstr "标注信息"
+
+msgid "menus.report_message"
+msgstr "举报消息"
+
+msgid "menus.view_reactions"
+msgstr "查看反应"
+
+msgid "menus.view_thread"
+msgstr "显示子区"
+
+msgid "message.cancel_upload"
+msgstr "取消上传"
+
+msgid "message.forwarded"
+msgstr "已转发"
+
+msgid "message.op"
+msgstr "LZ"
 
 msgid "message.show_less"
 msgstr "收起"
 
+msgid "message.the_application_did_not_respond"
+msgstr "该应用程序未响应"
+
 msgid "mfa.confirm"
 msgstr "确认"
+
+msgid "mfa.multi_factor_authentication"
+msgstr "多重认证"
+
+msgid "mfa.resend_code"
+msgstr "重新发送验证码"
+
+msgid "mfa.slow_down_are_you_sure"
+msgstr "请三思！确定要这么操作吗？"
+
+msgid "mfa.use_a_backup_code"
+msgstr "使用备用安全码"
+
+msgid "mfa.use_a_code_sent_to_your_phone"
+msgstr "使用发送至您手机的验证码"
+
+msgid "mfa.use_a_passkey_or_security_key"
+msgstr "使用通行密钥或安全密钥"
+
+msgid "mfa.use_your_authenticator_app"
+msgstr "使用验证器"
+
+msgid "mfa.use_your_password"
+msgstr "使用密码"
+
+msgid "mfa.verify_with_something_else"
+msgstr "以其他方式验证"
+
+msgid "new_dm.create_dm"
+msgstr "创建私信"
+
+msgid "notice.voice_disconnected_elsewhere"
+msgstr "您的语音连接已经被断开，因为您已经在另外一个位置连接."
+
+msgid "person_menu.don_t_ask_again"
+msgstr "不再提醒"
+
+msgid "person_menu.enjoy_this_moment_then_jump_in_when_you"
+msgstr "享受此刻。等您准备好就开始。"
+
+msgid "person_menu.only_visible_to_you"
+msgstr "仅您可见"
+
+msgid "person_menu.ready_to_start_a_call"
+msgstr "开始语音通话吗？"
+
+msgid "person_menu.start_call"
+msgstr "开始通话"
+
+msgid "picker.emoji.find_the_perfect_emoji"
+msgstr "探索最适用的表情符号"
+
+msgid "picker.emoji.find_the_perfect_reaction"
+msgstr "找到最完美的反应"
+
+msgid "picker.gifs.no_favorite_gifs_match_your_search"
+msgstr "搜索不到符合的已收藏 GIF。"
+
+msgid "picker.gifs.no_gifs_match_your_search"
+msgstr "搜索不到符合的 GIF。"
+
+msgid "picker.gifs.search_klipy"
+msgstr "搜索 Klipy"
+
+msgid "picker.gifs.trending_gifs"
+msgstr "热门 GIF"
+
+msgid "picker.gifs.your_perfect_gif_is_in_another_castle_tr"
+msgstr "您的完美 GIF 在另一座城堡里。试试下方提议的关键词吧！"
+
+msgid "picker.kit.gifs"
+msgstr "动图"
+
+msgid "picker.stickers.find_the_perfect_sticker"
+msgstr "探索最适用的贴纸"
+
+msgid "place_menus.all_messages"
+msgstr "所有消息"
+
+msgid "place_menus.close_all_folders"
+msgstr "关闭所有文件夹"
+
+msgid "place_menus.close_dm"
+msgstr "关闭私信"
+
+msgid "place_menus.collapse_all_categories"
+msgstr "折叠全部分类"
+
+msgid "place_menus.collapse_category"
+msgstr "折叠类别"
+
+msgid "place_menus.copy_category_id"
+msgstr "复制类别 ID"
+
+msgid "place_menus.copy_channel_id"
+msgstr "复制频道 ID"
+
+msgid "place_menus.copy_link"
+msgstr "复制链接"
+
+msgid "place_menus.copy_server_icon_link"
+msgstr "复制服务器图标图片链接"
+
+msgid "place_menus.copy_server_id"
+msgstr "复制服务器 ID"
+
+msgid "place_menus.copy_server_info"
+msgstr "复制服务器信息"
+
+msgid "place_menus.copy_user_id"
+msgstr "复制用户 ID"
+
+msgid "place_menus.create_event"
+msgstr "创建活动"
+
+msgid "place_menus.edit_channel"
+msgstr "编辑频道"
+
+msgid "place_menus.for_15_minutes"
+msgstr "持续15分钟"
+
+msgid "place_menus.for_1_hour"
+msgstr "持续1小时"
+
+msgid "place_menus.hide_muted_channels"
+msgstr "隐藏已静音的频道"
+
+msgid "place_menus.mark_folder_as_read"
+msgstr "将文件夹标记为已读"
+
+msgid "place_menus.mention"
+msgstr "提及"
+
+msgid "place_menus.move_to"
+msgstr "移动到"
+
+msgid "place_menus.mute_category"
+msgstr "静音类别"
+
+msgid "place_menus.mute_channel"
+msgstr "静音频道"
+
+msgid "place_menus.mute_conversation"
+msgstr "静音对话"
+
+msgid "place_menus.mute_server"
+msgstr "静音服务器"
+
+msgid "place_menus.mute_soundboard"
+msgstr "声音板静音"
+
+msgid "place_menus.nothing"
+msgstr "无通知"
+
+msgid "place_menus.privacy_settings"
+msgstr "隐私设置"
+
+msgid "place_menus.profile"
+msgstr "个人资料"
+
+msgid "place_menus.start_call"
+msgstr "开始通话"
+
+msgid "place_menus.unmute_category"
+msgstr "取消静音类别"
+
+msgid "place_menus.unmute_channel"
+msgstr "取消频道静音"
+
+msgid "place_menus.unmute_conversation"
+msgstr "取消对话静音"
+
+msgid "place_menus.unmute_server"
+msgstr "取消服务器静音"
+
+msgid "place_menus.until_i_turn_it_back_on"
+msgstr "直到我再次开启"
+
+msgid "place_menus.use_category_default"
+msgstr "使用类别默认"
+
+msgid "place_menus.use_server_default"
+msgstr "使用服务器默认设置"
+
+msgid "polls.go_back_to_vote"
+msgstr "返回投票"
+
+msgid "polls.poll_closed"
+msgstr "投票已关闭"
+
+msgid "polls.remove_vote"
+msgstr "移除投票"
+
+msgid "polls.select_one_answer"
+msgstr "请选择一个答案"
+
+msgid "polls.select_one_or_more_answers"
+msgstr "选择一个或多个答案"
+
+msgid "polls.show_results"
+msgstr "显示结果"
+
+msgid "polls.view_original_message_to_interact"
+msgstr "查看原始消息以进行互动"
+
+msgid "polls.vote"
+msgstr "投票"
+
+msgid "preview.channel.announcements"
+msgstr "公告"
+
+msgid "preview.channel.games"
+msgstr "游戏"
+
+msgid "preview.channel.general"
+msgstr "综合"
+
+msgid "preview.poll.racing"
+msgstr "竞技"
+
+msgid "preview.you"
+msgstr "您"
+
+msgid "profile.body.last_seen"
+msgstr "上次在线"
 
 msgid "profile.body.more_actions"
 msgstr "更多操作"
 
+msgid "profile.card.add_pronouns"
+msgstr "添加人称代词"
+
+msgid "profile.card.add_your_pronouns"
+msgstr "添加称谓"
+
+msgid "profile.card.bio"
+msgstr "自我介绍"
+
+msgid "profile.card.customize_your_profile_for_every_server"
+msgstr "从头像装饰到个人简介，在每个服务器打造个性化的个人资料。只在 Nitro。"
+
+msgid "profile.card.don_t_forget_to_save_your_changes"
+msgstr "别忘了保存您的更改！"
+
+msgid "profile.card.make_unique_profiles_for_each_server"
+msgstr "制作服务器专属个人资料"
+
+msgid "profile.card.upgrade_nitro"
+msgstr "升级至 Nitro"
+
+msgid "profile.editor.avatar_decoration"
+msgstr "头像和装饰"
+
+msgid "profile.editor.effect_frame"
+msgstr "个人资料特效和边框"
+
+msgid "profile.editor.main_profile"
+msgstr "主要个人资料"
+
+msgid "profile.editor.unsaved_changes"
+msgstr "注意！您尚未保存更改！"
+
+msgid "profile.face.game_collection"
+msgstr "游戏合集"
+
 msgid "profile.full.application"
 msgstr "应用"
+
+msgid "profile.full.clips_gallery"
+msgstr "剪辑片段库"
+
+msgid "profile.full.connect_your_accounts_to_share_your_in_g"
+msgstr "关联您的账号以共享游戏内状态和动态。共享内容由您自主掌控。"
+
+msgid "profile.full.current_activity"
+msgstr "当前动态"
+
+msgid "profile.full.favorite_game"
+msgstr "收藏的游戏"
+
+msgid "profile.full.games_i_like"
+msgstr "我喜欢的游戏"
+
+msgid "profile.full.games_in_rotation"
+msgstr "游戏轮转"
+
+msgid "profile.full.looks_like_this_profile_is_still_a_work"
+msgstr "个人资料有待完善 - 给对方发个消息打个招呼吧！"
+
+msgid "profile.full.no_mutual_friends_yet_perfect_time_to_ma"
+msgstr "还没有共同好友 - 结交新朋友的绝佳时机"
+
+msgid "profile.full.recent_activity"
+msgstr "最新动态"
+
+msgid "profile.full.time_to_impress_them_with_your_taste_dro"
+msgstr "是时候秀一波您的超绝品味了……直接甩上您最爱的服务器邀请链接"
+
+msgid "profile.full.unknown_game"
+msgstr "未知游戏"
+
+msgid "profile.full.want_to_play"
+msgstr "想玩"
+
+msgid "profile.full.you_don_t_have_any_activity_here"
+msgstr "您在这里没有任何动态"
+
+msgid "profile.full.you_don_t_have_any_friends_in_common"
+msgstr "你们没有任何共同的好友"
+
+msgid "profile.full.you_don_t_have_any_servers_in_common"
+msgstr "你们没有共同服务器"
+
+msgid "profile.full.your_widgets"
+msgstr "您的小工具"
+
+msgid "profile.look.accept_friend_request"
+msgstr "接受好友请求"
+
+msgid "profile.look.just_now"
+msgstr "刚刚"
+
+msgid "profile.look.mutual_friends"
+msgstr "共同的好友"
+
+msgid "profile.look.mutual_servers"
+msgstr "共同的服务器"
+
+msgid "profile.look.no_mutual_friends"
+msgstr "无共同好友"
+
+msgid "profile.look.no_mutual_servers"
+msgstr "无共同服务器"
+
+msgid "profile.menus.no_server_tag"
+msgstr "无服务器标签"
+
+msgid "profile.menus.remove_avatar"
+msgstr "移除头像"
+
+msgid "profile.menus.remove_banner"
+msgstr "移除横幅"
+
+msgid "profile.menus.reset_avatar"
+msgstr "重置头像"
+
+msgid "profile.menus.reset_banner"
+msgstr "重置横幅"
+
+msgid "profile.menus.server_tag"
+msgstr "服务器标签"
+
+msgid "profile.name_style.8bit"
+msgstr "像素"
+
+msgid "profile.name_style.effect"
+msgstr "效果"
 
 msgid "profile.name_style.font"
 msgstr "字体"
 
+msgid "profile.name_style.gummy"
+msgstr "橡皮糖"
+
+msgid "profile.name_style.headbang"
+msgstr "哥特"
+
+msgid "profile.name_style.jellybean"
+msgstr "果冻豆"
+
+msgid "profile.name_style.journal"
+msgstr "手札"
+
+msgid "profile.name_style.medieval"
+msgstr "中世纪"
+
+msgid "profile.name_style.modern"
+msgstr "现代"
+
+msgid "profile.name_style.monkey_bars"
+msgstr "童趣"
+
+msgid "profile.name_style.neon"
+msgstr "霓虹"
+
+msgid "profile.name_style.pop"
+msgstr "流行"
+
+msgid "profile.name_style.surprise_me"
+msgstr "给我一个惊喜"
+
+msgid "profile.name_style.tempo"
+msgstr "印刷"
+
+msgid "profile.name_style.toon"
+msgstr "卡通"
+
+msgid "profile.name_style.vampyre"
+msgstr "吸血鬼"
+
+msgid "profile.styles.display_name_style"
+msgstr "昵称样式"
+
+msgid "profile.styles.hide_styles"
+msgstr "隐藏样式"
+
+msgid "profile.styles.main_profile"
+msgstr "用户个人资料"
+
+msgid "profile.styles.show_styles"
+msgstr "显示样式"
+
+msgid "profile.styles.theme_banner"
+msgstr "主题和横幅"
+
+msgid "profile.view_full_profile"
+msgstr "查看完整个人资料"
+
+msgid "rail.direct_messages"
+msgstr "私信"
+
+msgid "reactions.remove_reaction"
+msgstr "移除反应"
+
+msgid "reactions.votes"
+msgstr "票数"
+
+msgid "search.clear_search"
+msgstr "清空搜索"
+
+msgid "search.from_user"
+msgstr "来自特定用户"
+
+msgid "search.has_type"
+msgstr "包含特定类型的数据流量"
+
+msgid "search.in_channel"
+msgstr "在特定频道中发送"
+
+msgid "search.mentions_user"
+msgstr "提及特定用户"
+
+msgid "server_dialogs.channel"
+msgstr "频道"
+
+msgid "server_dialogs.channel_type"
+msgstr "频道类别"
+
+msgid "server_dialogs.community"
+msgstr "社区"
+
+msgid "server_dialogs.create_a_server"
+msgstr "创建服务器"
+
+msgid "server_dialogs.create_category"
+msgstr "创建类别"
+
+msgid "server_dialogs.create_my_own"
+msgstr "亲自创建"
+
+msgid "server_dialogs.for_a_club"
+msgstr "供俱乐部或社区使用"
+
+msgid "server_dialogs.for_me_and_my_friends"
+msgstr "仅供我和我的朋友使用"
+
+msgid "server_dialogs.forum"
+msgstr "论坛"
+
+msgid "server_dialogs.generate_a_new_link"
+msgstr "生成新的链接"
+
+msgid "server_dialogs.invite_link"
+msgstr "邀请链接"
+
+msgid "server_dialogs.invites_should_look_like"
+msgstr "邀请的格式应为："
+
+msgid "server_dialogs.leave_without_notifying_other_members"
+msgstr "离开而不通知其他成员"
+
+msgid "server_dialogs.link_expires_in_30_minutes"
+msgstr "您的邀请链接在 30 分钟后过期。"
+
+msgid "server_dialogs.max_number_of_uses"
+msgstr "最大使用次数"
+
+msgid "server_dialogs.new_category"
+msgstr "新类别"
+
+msgid "server_dialogs.new_channel"
+msgstr "新-频道"
+
+msgid "server_dialogs.paste_an_invite_link_or_code_to_join_a_s"
+msgstr "在下方输入邀请以加入现有的服务器"
+
+msgid "server_dialogs.search_friends"
+msgstr "搜索好友"
+
+msgid "server_dialogs.text_channel_detail"
+msgstr "发送消息、图片、GIF、表情符号、观点和梗"
+
+msgid "server_dialogs.voice_channel_detail"
+msgstr "一起来语音、视频和屏幕共享"
+
+msgid "server_dialogs.you_ve_been_invited_to_join_a_server"
+msgstr "您已被邀请加入一个服务器"
+
+msgid "server_settings.audit_log.unknown_integration"
+msgstr "未知集成"
+
+msgid "server_settings.audit_log.unknown_user"
+msgstr "未知用户"
+
+msgid "server_settings.bans"
+msgstr "封锁用户"
+
+msgid "server_settings.editor.choose_image"
+msgstr "选择图片"
+
+msgid "server_settings.editor.clear_permissions"
+msgstr "清除权限"
+
+msgid "server_settings.editor.display_role_members_separately_from_onl"
+msgstr "将身份组成员和在线成员分开显示"
+
+msgid "server_settings.editor.members_use_the_color_of_the_highest_rol"
+msgstr "成员将使用身份组列表中最靠前的身份组的颜色。"
+
+msgid "server_settings.editor.no_permissions_found"
+msgstr "未找到权限"
+
+msgid "server_settings.editor.note_members_with_the_mention_everyone_h"
+msgstr "请注意：拥有“提及@everyone，@here和所有身份组”权限的成员总是能够提及该身份组。"
+
+msgid "server_settings.editor.search_permissions"
+msgstr "搜索权限"
+
+msgid "server_settings.editor.this_role_is_automatically_managed_by_di"
+msgstr "此身份组由 Discord 自动管理，其成员均助力过服务器。它不能被手动分配给成员或者删除。"
+
+msgid "server_settings.editor.you_cannot_clear_permissions_because_it"
+msgstr "您不能清除权限，因为这样做会清除您自己的一个或多个权限。"
+
+msgid "server_settings.editor.you_cannot_modify_this_permission_becaus"
+msgstr "您不能修改此权限，因为删除它的同时也会把您移除掉。"
+
+msgid "server_settings.engagement.system_messages"
+msgstr "系统消息"
+
+msgid "server_settings.expressions.animated_emoji"
+msgstr "动画表情符号"
+
+msgid "server_settings.expressions.free_slots"
+msgstr "免费槽位"
+
+msgid "server_settings.expressions.get_the_party_started_by_uploading_an_em"
+msgstr "从上传表情符号开始吧"
+
 msgid "server_settings.expressions.upload"
 msgstr "上传"
+
+msgid "server_settings.expressions.uploading"
+msgstr "上传中……"
+
+msgid "server_settings.list.copy_role_id"
+msgstr "复制身份组 ID"
+
+msgid "server_settings.list.duplicate_role"
+msgstr "重复身份组"
+
+msgid "server_settings.list.members_use_the_color_of_the_highest_rol"
+msgstr "成员将使用列表中最靠前的身份组的颜色。拖拽身份组来重新排列！"
+
+msgid "server_settings.list.need_help_with_permissions"
+msgstr "需要设定权限方面的帮助吗？"
+
+msgid "server_settings.list.no_roles"
+msgstr "无身份组"
+
+msgid "server_settings.list.organize_your_members"
+msgstr "组织成员"
+
+msgid "server_settings.list.search_roles"
+msgstr "搜索身份组"
+
+msgid "server_settings.members.add_members"
+msgstr "添加成员"
+
+msgid "server_settings.members.add_members_2"
+msgstr "添加成员"
+
+msgid "server_settings.members.members_cannot_be_manually_added_or_remo"
+msgstr "无法手动从此身份组中添加或删除成员"
+
+msgid "server_settings.members.not_all_members_are_shown_use_search_to"
+msgstr "未显示出全部成员，请使用“搜索”来查找特定成员"
+
+msgid "server_settings.members.search_members_2"
+msgstr "搜索成员"
+
+msgid "server_settings.moderation.all_actions"
+msgstr "所有操作"
+
+msgid "server_settings.moderation.all_messages_will_be_filtered_for_sensit"
+msgstr "所有消息中图片类敏感媒体内容将被过滤。"
+
+msgid "server_settings.moderation.all_users"
+msgstr "所有用户"
+
+msgid "server_settings.moderation.ban_reason"
+msgstr "封锁原因"
+
+msgid "server_settings.moderation.filter_by_action"
+msgstr "按操作筛选"
+
+msgid "server_settings.moderation.filter_by_user"
+msgstr "按用户筛选"
+
+msgid "server_settings.moderation.filter_messages_from_all_members"
+msgstr "对所有成员的消息进行过滤"
+
+msgid "server_settings.moderation.filter_messages_from_server_members_with"
+msgstr "对无身份组的服务器成员消息进行过滤"
+
+msgid "server_settings.moderation.high"
+msgstr "高"
+
+msgid "server_settings.moderation.highest"
+msgstr "最高"
+
+msgid "server_settings.moderation.load_more"
+msgstr "加载更多"
+
+msgid "server_settings.moderation.low"
+msgstr "低"
+
+msgid "server_settings.moderation.members_of_the_server_must_meet_the_foll_2"
+msgstr "服务器成员必须满足以下条件，才能发送消息。如果成员已被分配身份组，且服务器新手教程未启用，则此规则不适用。"
+
+msgid "server_settings.moderation.messages_from_server_members_without_a_r"
+msgstr "对无身份组的服务器成员发送的消息进行图片类敏感媒体内容过滤。"
+
+msgid "server_settings.moderation.messages_will_not_be_filtered_for_sensit"
+msgstr "消息中的图片类敏感媒体内容将不会被过滤。"
+
+msgid "server_settings.moderation.moderators_must_have_two_factor_authenti"
+msgstr "管理员必须开启双重认证，才可封禁、踢除或禁言成员及删除消息。"
+
+msgid "server_settings.moderation.must_have_a_verified_email_on_their_disc"
+msgstr "他们的Discord账号上必须绑定一个已验证的电子邮件地址。"
+
+msgid "server_settings.moderation.must_have_a_verified_phone_on_their_disc"
+msgstr "他们的 Discord 账号上必须绑定一台已验证的手机。"
+
+msgid "server_settings.moderation.no_bans"
+msgstr "无被封锁用户"
+
+msgid "server_settings.moderation.no_logs_yet"
+msgstr "暂时没有日志"
+
+msgid "server_settings.moderation.no_reason_provided"
+msgstr "未提供原因"
+
+msgid "server_settings.moderation.once_moderators_begin_moderating_you_can"
+msgstr "当服务器管理员开始管控后，您可以在这里监督他们的管控工作。"
+
+msgid "server_settings.moderation.previous"
+msgstr "上一页"
+
+msgid "server_settings.moderation.require_2fa_for_moderator_actions"
+msgstr "管理员行为需要双重认证"
+
+msgid "server_settings.moderation.revoke_ban"
+msgstr "撤销封锁"
+
+msgid "server_settings.moderation.search_bans_by_user_id_or_username"
+msgstr "按用户 ID 或用户名搜索封禁列表"
+
+msgid "server_settings.moderation.server_ban_list"
+msgstr "服务器封禁列表"
+
+msgid "server_settings.moderation.this_is_awkward"
+msgstr "这太尴尬了吧～"
+
+msgid "server_settings.moderation.this_option_is_not_available_for_communi"
+msgstr "该选项不适用于社区服务器。"
+
+msgid "server_settings.moderation.unrestricted"
+msgstr "无限制"
+
+msgid "server_settings.moderation.we_broke_something_come_back_later"
+msgstr "我们好像搞砸了些什么，晚点再来可好？"
+
+msgid "server_settings.moderation.you_haven_t_banned_anybody_nbut_if_and_w"
+msgstr "您还没封锁过任何用户……\n但万不得已之时，不要犹豫，直接行动！"
+
+msgid "server_settings.ownership.check_your_email_we_sent_you_a_verificat"
+msgstr "我们已向您发送了验证码，请进入电子邮箱查看，并在此输入验证码，验证自己的身份。"
+
+msgid "server_settings.ownership.didn_t_receive_a_code_or_it_expired_rese"
+msgstr "没有收到验证码或验证码已过期？重新发送。"
+
+msgid "server_settings.ownership.partnered_or_verified_servers_must_reach"
+msgstr "已成为合作伙伴或经过验证的服务器必须联系社区团队来处理所有权转让请求。但是，我们的合作伙伴和服务器验证项目目前已暂停，无法处理任何请求。"
+
+msgid "server_settings.ownership.verification_code_sent"
+msgstr "验证码已发送。"
+
+msgid "server_settings.ownership.you_didn_t_enter_the_server_name_correct"
+msgstr "服务器名称输入错误"
+
+msgid "server_settings.people.12_hours"
+msgstr "12 小时"
+
+msgid "server_settings.people.24_hours"
+msgstr "24 小时"
+
+msgid "server_settings.people.2_hours"
+msgstr "2 小时"
+
+msgid "server_settings.people.6_hours"
+msgstr "6 小时"
+
+msgid "server_settings.people.before_searching_we_need_to_index_this_s"
+msgstr "在搜索之前，我们需要索引此服务器。请给我们一点时间。"
+
+msgid "server_settings.people.bot_invite"
+msgstr "机器人邀请"
+
+msgid "server_settings.people.create_an_invite_link_anyone_can_use_to"
+msgstr "创建可供任何人加入的邀请链接，或直接邀请好友。"
+
+msgid "server_settings.people.create_invite_link"
+msgstr "创建邀请链接"
+
+msgid "server_settings.people.enable_invites"
+msgstr "开启邀请"
+
+msgid "server_settings.people.engaged_in_suspected_spam_activity"
+msgstr "参与了可疑的垃圾邮件活动"
+
+msgid "server_settings.people.integration"
+msgstr "集成"
+
+msgid "server_settings.people.just_now"
+msgstr "现在"
+
+msgid "server_settings.people.manual_verification"
+msgstr "人工验证"
 
 msgid "server_settings.people.more_options"
 msgstr "更多选项"
 
+msgid "server_settings.people.no_members_match_these_search_results"
+msgstr "没有符合搜索条件的成员。"
+
+msgid "server_settings.people.pause_dms"
+msgstr "暂停私信"
+
+msgid "server_settings.people.pause_invites"
+msgstr "暂停邀请"
+
+msgid "server_settings.people.recent_members"
+msgstr "最新成员"
+
+msgid "server_settings.people.search_by_username_or_id"
+msgstr "按用户名或 ID 搜索"
+
+msgid "server_settings.people.security_actions"
+msgstr "安全措施"
+
+msgid "server_settings.people.sent_excessive_dms_to_non_friend_server"
+msgstr "在过去 24 小时内向服务器成员（非好友）发送过量私信"
+
+msgid "server_settings.people.sort"
+msgstr "排序"
+
+msgid "server_settings.people.student_hub"
+msgstr "Student Hub"
+
+msgid "server_settings.people.temporarily_stop_new_direct_messages_fro"
+msgstr "暂时禁止您的服务器成员之间发送新的私信。好友之间仍可互相发送私信，管理员和 APP 也仍可给成员发送私信。"
+
+msgid "server_settings.people.temporarily_stop_new_members_from_joinin"
+msgstr "暂时禁止新成员通过邀请或虚拟链接加入此服务器。"
+
+msgid "server_settings.people.twitch_integration"
+msgstr "Twitch（集成）"
+
+msgid "server_settings.people.user_can_t_talk_in_server_until_they_cha"
+msgstr "用户在更改他们的成员名称前无法在服务器内发言"
+
+msgid "server_settings.people.youtube_integration"
+msgstr "YouTube（集成）"
+
+msgid "server_settings.profile.no_inactive_channel"
+msgstr "暂无不活跃频道"
+
+msgid "server_settings.profile.no_level"
+msgstr "无等级"
+
+msgid "server_settings.profile.no_system_messages"
+msgstr "无系统消息"
+
+msgid "server_settings.profile.prompt_members_to_reply_to_welcome_messa"
+msgstr "提示成员用贴纸回复欢迎消息。"
+
+msgid "server_settings.profile.remove_background"
+msgstr "移除背景"
+
+msgid "server_settings.profile.send_a_message_when_someone_boosts_this"
+msgstr "当有人为此服务器助力时发送一条消息。"
+
+msgid "server_settings.profile.send_a_random_welcome_message_when_someo"
+msgstr "当有人加入此服务器时发送一条随机欢迎消息。"
+
+msgid "server_settings.profile.send_helpful_tips_for_server_setup"
+msgstr "发送有关服务器设置的有用提示。"
+
+msgid "server_settings.profile.server_invite_background"
+msgstr "服务器邀请背景"
+
+msgid "server_settings.profile.show_boost_progress_bar"
+msgstr "显示助力进度条"
+
+msgid "server_settings.profile.this_will_determine_whether_members_who"
+msgstr "这将决定那些没有明确设置通知设定的用户是否会收到此服务器上的每一条信息的通知。"
+
+msgid "server_settings.profile.upload_background"
+msgstr "上传背景图片"
+
+msgid "server_settings.profile.we_recommend_an_image_of_at_least_512x51"
+msgstr "我们建议使用分辨率至少为 512x512 的图片。"
+
+msgid "server_settings.role_is_locked_because_it_is_a_higher_ra"
+msgstr "此身份组因比您最高的身份组高所以被锁定。"
+
+msgid "server_settings.role_is_locked_because_it_is_your_highes"
+msgstr "此身份组因是您目前最高的身份组而被锁定。请向比此身份组高或服务器所有者请求帮忙。"
+
+msgid "settings.accessibility"
+msgstr "可访问性"
+
 msgid "settings.account"
-msgstr "Account"
+msgstr "帐户"
+
+msgid "settings.account.account_info"
+msgstr "账号信息"
+
+msgid "settings.account.close_your_account"
+msgstr "关闭账号"
+
+msgid "settings.account.delete_account"
+msgstr "删除帐户"
+
+msgid "settings.account.disable_account"
+msgstr "关闭账号"
+
+msgid "settings.account.disable_your_account"
+msgstr "停用您的账号"
+
+msgid "settings.account.hide"
+msgstr "隐藏"
+
+msgid "settings.account.multi_factor_authentication"
+msgstr "多重认证"
+
+msgid "settings.account.password_and_security"
+msgstr "密码和安全中心"
+
+msgid "settings.account.permanently_close_your_account"
+msgstr "永久关闭您的账号。"
+
+msgid "settings.account.reveal"
+msgstr "显示"
+
+msgid "settings.account.status"
+msgstr "账号状态"
+
+msgid "settings.account.temporarily_disable_your_account"
+msgstr "暂时停用您的账号。"
+
+msgid "settings.activity.allow_friends_to_receive_a_push_notifica"
+msgstr "好友可在您上线时收到推送通知。"
+
+msgid "settings.activity.allow_members_that_you_interact_with_the"
+msgstr "在小型服务器中，允许与您互动最多的成员在您开播时收到通知。"
+
+msgid "settings.activity.automatically_share_my_activity_when_joi"
+msgstr "加入服务器时自动分享我的动态"
+
+msgid "settings.activity.do_not_share_in_any_servers"
+msgstr "不在任何服务器中分享"
+
+msgid "settings.activity.server_settings_ignored_when_not_sharing"
+msgstr "未分享时，服务器设置将被忽略"
+
+msgid "settings.activity.share_activity_information_from_games_an"
+msgstr "分享我使用的游戏及关联 APP 的动态信息，包括我的使用时间和方式。"
+
+msgid "settings.activity.share_in_all_servers"
+msgstr "在所有服务器中分享"
+
+msgid "settings.activity.share_in_servers_with_200_or_fewer_membe"
+msgstr "在成员不超过 200 的服务器中分享"
+
+msgid "settings.activity.share_my_activity"
+msgstr "分享我的动态"
+
+msgid "settings.activity.share_when_i_come_online"
+msgstr "当我上线时分享"
+
+msgid "settings.activity.share_when_i_start_streaming"
+msgstr "开始直播时分享"
+
+msgid "settings.activity.show_fewer_servers"
+msgstr "显示更少的服务器"
+
+msgid "settings.activity.toggle_all_off"
+msgstr "全部关闭"
+
+msgid "settings.activity.toggle_all_on"
+msgstr "全部开启"
+
+msgid "settings.activity.what_activity_i_share"
+msgstr "我分享的动态"
+
+msgid "settings.activity.where_i_share_activity"
+msgstr "我分享动态的位置"
+
+msgid "settings.activity.your_activity_is_always_shared_with_your"
+msgstr "您的动态将始终与好友分享。"
+
+msgid "settings.activity_privacy"
+msgstr "当前状态隐私"
+
+msgid "settings.advanced.show_diagnostic_settings"
+msgstr "显示诊断设置"
+
+msgid "settings.appearance.app_icon"
+msgstr "应用图标"
+
+msgid "settings.appearance.chat_box"
+msgstr "聊天框"
+
+msgid "settings.appearance.colours"
+msgstr "颜色"
+
+msgid "settings.appearance.default_themes"
+msgstr "默认主题"
+
+msgid "settings.appearance.select_a_language"
+msgstr "选择一种语言"
+
+msgid "settings.appearance.show_send_message_button"
+msgstr "显示发送消息按钮"
+
+msgid "settings.appearance.streamer_mode"
+msgstr "主播模式"
+
+msgid "settings.billing"
+msgstr "账单"
+
+msgid "settings.billing.payment_methods"
+msgstr "付款方式"
+
+msgid "settings.blocked.blocked_accounts"
+msgstr "已屏蔽账号"
+
+msgid "settings.blocked.ignore_block"
+msgstr "忽略和屏蔽"
+
+msgid "settings.blocked.ignored_accounts"
+msgstr "已忽略的账号"
+
+msgid "settings.camera.test_video"
+msgstr "测试视频"
+
+msgid "settings.connected_apps"
+msgstr "已关联 APP"
+
+msgid "settings.data_privacy"
+msgstr "数据与隐私"
+
+msgid "settings.data_privacy.how_discord_uses_data"
+msgstr "Discord 如何使用我的数据"
+
+msgid "settings.default_keybinds.add_reaction"
+msgstr "添加反应"
+
+msgid "settings.default_keybinds.default_keybinds"
+msgstr "默认热键"
+
+msgid "settings.default_keybinds.drag_and_drop"
+msgstr "拖放"
+
+msgid "settings.default_keybinds.edit_message"
+msgstr "编辑信息"
+
+msgid "settings.default_keybinds.miscellaneous"
+msgstr "其它"
+
+msgid "settings.default_keybinds.navigate_forward_and_backward_in_page_hi"
+msgstr "前进或后退浏览页面历史"
 
 msgid "settings.default_keybinds.navigation"
 msgstr "导航"
 
+msgid "settings.default_keybinds.open_context_menu"
+msgstr "打开语境菜单"
+
+msgid "settings.default_keybinds.show_keyboard_shortcuts_list"
+msgstr "显示键盘快捷键列表"
+
+msgid "settings.default_keybinds.start_drag_and_drop"
+msgstr "开始拖放"
+
+msgid "settings.default_keybinds.these_shortcuts_work_when_focused_on_a_m"
+msgstr "当光标悬停在该信息上时，这些快捷键就会起作用。"
+
+msgid "settings.default_keybinds.toggle_emoji_picker"
+msgstr "切换表情符号选取器"
+
+msgid "settings.default_keybinds.toggle_gif_picker"
+msgstr "切换 GIF 选取器"
+
+msgid "settings.default_keybinds.toggle_mute"
+msgstr "切换静音"
+
+msgid "settings.default_keybinds.toggle_quickswitcher"
+msgstr "快速切换开关"
+
+msgid "settings.default_keybinds.upload_a_file"
+msgstr "上传文件"
+
+msgid "settings.default_keybinds.voice_and_video"
+msgstr "语音和视频"
+
+msgid "settings.developer.developer_mode"
+msgstr "开发者模式"
+
+msgid "settings.devices.mic_test"
+msgstr "麦克风调试"
+
+msgid "settings.devices.microphone_volume"
+msgstr "麦克风音量"
+
+msgid "settings.devices.playing_back_your_beautiful_voice"
+msgstr "正在回放您美妙的声音"
+
+msgid "settings.devices.speaker_volume"
+msgstr "扬声器音量"
+
+msgid "settings.devices.stop_testing"
+msgstr "停止调试"
+
+msgid "settings.edit_profiles"
+msgstr "编辑个人资料"
+
+msgid "settings.editor.back_to_settings"
+msgstr "返回至设置"
+
+msgid "settings.editor.color_intensity"
+msgstr "色彩强度"
+
+msgid "settings.editor.dark_mode"
+msgstr "深色模式"
+
+msgid "settings.editor.gradient_direction"
+msgstr "渐变方向"
+
+msgid "settings.editor.light_mode"
+msgstr "浅色模式"
+
 msgid "settings.editor.reset"
 msgstr "重置"
+
+msgid "settings.experience"
+msgstr "体验"
+
+msgid "settings.footer.whats_new"
+msgstr "新鲜事儿"
+
+msgid "settings.games.add_game"
+msgstr "添加游戏"
+
+msgid "settings.games.added_games"
+msgstr "已添加的游戏"
+
+msgid "settings.games.current_game"
+msgstr "当前游戏"
+
+msgid "settings.games.no_games_added"
+msgstr "没有添加任何游戏"
+
+msgid "settings.games.now_playing"
+msgstr "正在游戏中！"
+
+msgid "settings.games_apps"
+msgstr "游戏和 APP"
+
+msgid "settings.general.enable_hardware_acceleration"
+msgstr "更改硬件加速"
+
+msgid "settings.general.hardware_acceleration_is_disabled_which"
+msgstr "硬件加速已禁用，这会降低系统性能和视觉质量。"
+
+msgid "settings.gift_inventory.redeem_codes"
+msgstr "兑换码"
+
+msgid "settings.keybinds.add_a_keybind"
+msgstr "添加快捷键"
+
+msgid "settings.keybinds.custom_keybinds"
+msgstr "自定义快捷键"
+
+msgid "settings.keybinds.disable_keybind"
+msgstr "禁用快捷键"
+
+msgid "settings.keybinds.edit_keybind"
+msgstr "编辑快捷键"
+
+msgid "settings.keybinds.enable_keybind"
+msgstr "启用快捷键"
+
+msgid "settings.keybinds.keybind"
+msgstr "热键"
+
+msgid "settings.keybinds.keybind_action"
+msgstr "快捷键操作"
+
+msgid "settings.keybinds.keybinds_are_custom_keyboard_shortcuts_t"
+msgstr "快捷键是自定义键盘快捷方式，可让您无需通过菜单点击，即可在 Discord 中执行特定操作。"
+
+msgid "settings.keybinds.remove_keybind"
+msgstr "删除热键"
+
+msgid "settings.keybinds.you_haven_t_added_any_custom_keybinds_ye"
+msgstr "您尚未添加任何自定义快捷键。"
+
+msgid "settings.language_time"
+msgstr "语言和时间"
+
+msgid "settings.log_out_question"
+msgstr "您确定您要退出登录吗？"
+
+msgid "settings.messages.12_hour"
+msgstr "12 小时"
+
+msgid "settings.messages.24_hour"
+msgstr "24 小时"
+
+msgid "settings.messages.adjust_the_size_of_the_chat_font"
+msgstr "调整聊天字体大小。"
+
+msgid "settings.messages.adjust_the_spacing_between_message_group"
+msgstr "调整消息组之间的间距。"
+
+msgid "settings.messages.always_animate"
+msgstr "总是处于动画状态"
+
+msgid "settings.messages.always_underline_links"
+msgstr "总是为链接添加下划线"
+
+msgid "settings.messages.animate_on_interaction"
+msgstr "在交互时进入动画状态"
+
+msgid "settings.messages.apply_saturation_setting_to_custom_color"
+msgstr "将饱和度设置应用于自定义颜色"
+
+msgid "settings.messages.enable_reduced_motion"
+msgstr "开启弱化动态效果功能"
+
+msgid "settings.messages.faster"
+msgstr "更快"
+
+msgid "settings.messages.in_names"
+msgstr "在名称中"
+
+msgid "settings.messages.make_links_stand_out_more"
+msgstr "让链接更加醒目。"
+
+msgid "settings.messages.minimum_notification_duration"
+msgstr "最短通知持续时间"
+
+msgid "settings.messages.never_animate"
+msgstr "永不进入动画状态"
+
+msgid "settings.messages.play_animated_emoji"
+msgstr "播放动画表情符号"
+
+msgid "settings.messages.play_sticker_animations"
+msgstr "播放贴纸动画"
+
+msgid "settings.messages.reduced_motion"
+msgstr "弱化动态效果"
+
+msgid "settings.messages.saturation"
+msgstr "饱和度"
+
+msgid "settings.messages.show_embeds_and_link_previews"
+msgstr "显示嵌入与链接预览"
+
+msgid "settings.messages.show_emoji_reactions"
+msgstr "显示表情符号反应"
+
+msgid "settings.messages.show_image_descriptions"
+msgstr "显示图片描述"
+
+msgid "settings.messages.show_on_off_indicators"
+msgstr "显示/关闭指示灯"
+
+msgid "settings.messages.slower"
+msgstr "更慢"
+
+msgid "settings.messages.space_between_message_groups"
+msgstr "消息组间间距"
+
+msgid "settings.messages.spacious"
+msgstr "宽"
+
+msgid "settings.messages.text_readability"
+msgstr "文字阅读体验"
+
+msgid "settings.messages.text_size_in_chat"
+msgstr "聊天文字大小"
+
+msgid "settings.messages.time_format"
+msgstr "时间格式"
+
+msgid "settings.messages.visual_density"
+msgstr "视觉密度"
+
+msgid "settings.messages.what_happened_to_all_the_beans"
+msgstr "所有的豆子都怎么了"
 
 msgid "settings.messages.zoom_level"
 msgstr "缩放级别"
 
+msgid "settings.messaging.all_servers"
+msgstr "所有服务器"
+
+msgid "settings.messaging.allow_dms_and_friend_requests_from_other"
+msgstr "允许此服务器的其他成员向您发送私信和好友请求"
+
+msgid "settings.messaging.allow_dms_and_friend_requests_from_other_2"
+msgstr "允许其他服务器成员向您发送私信和好友请求"
+
+msgid "settings.messaging.allow_dms_from_other_members_in_this_ser"
+msgstr "允许此服务器的其他成员向您发送私信"
+
+msgid "settings.messaging.allow_friend_requests_from"
+msgstr "允许来自以下对象的好友请求："
+
+msgid "settings.messaging.authorised_apps"
+msgstr "已授权的APP"
+
+msgid "settings.messaging.automatically_filter_suspected_spam_mess"
+msgstr "自动过滤疑似垃圾信息"
+
+msgid "settings.messaging.connected_games"
+msgstr "已关联游戏"
+
+msgid "settings.messaging.content_filters"
+msgstr "内容过滤"
+
+msgid "settings.messaging.control_who_can_send_you_friend_requests"
+msgstr "管控谁可以向您发送好友请求，以及相关展示样式。"
+
+msgid "settings.messaging.direct_message_dm_permissions"
+msgstr "私信（DM）权限"
+
+msgid "settings.messaging.direct_messages_and_friend_requests"
+msgstr "私信和好友请求"
+
+msgid "settings.messaging.discord_can_filter_out_some_messages_tha"
+msgstr "Discord 可过滤部分包含垃圾信息的消息，这些消息会被移至您的垃圾信息收件箱。"
+
+msgid "settings.messaging.do_you_want_to_also_apply_this_change_to"
+msgstr "您也想将此更改应用到所有现有的服务器吗？您还可以访问该服务器的设置页面，以在个别服务器上禁用私信。"
+
+msgid "settings.messaging.do_you_want_to_also_apply_this_change_to_2"
+msgstr "您也想将此更改应用到所有现有的服务器吗？您还可以访问该服务器的设置页面，以在个别服务器上禁用消息请求。"
+
+msgid "settings.messaging.don_t_filter_spam"
+msgstr "请勿过滤垃圾信息"
+
+msgid "settings.messaging.everyone"
+msgstr "所有人"
+
+msgid "settings.messaging.filter_all_spam"
+msgstr "过滤所有垃圾信息"
+
+msgid "settings.messaging.filter_messages_from_non_friends_recomme"
+msgstr "过滤非好友信息（推荐）"
+
+msgid "settings.messaging.filter_messages_from_server_members_you"
+msgstr "过滤来自您可能不认识的服务器成员的消息。"
+
+msgid "settings.messaging.friend_of_friends"
+msgstr "好友的好友"
+
+msgid "settings.messaging.friend_request_permissions"
+msgstr "好友请求权限"
+
+msgid "settings.messaging.manage_your_games_in_authorised_apps"
+msgstr "在已授权的 APP 中管理您的游戏"
+
+msgid "settings.messaging.message_requests_2"
+msgstr "消息请求"
+
+msgid "settings.messaging.messaging_in_connected_games"
+msgstr "关联游戏内消息互通"
+
 msgid "settings.messaging.no"
 msgstr "否"
+
+msgid "settings.messaging.server_members"
+msgstr "服务器成员"
+
+msgid "settings.messaging.server_members_can_only_send_you_friend"
+msgstr "仅在您开启私信权限的服务器内，成员才能向您发送好友请求。"
+
+msgid "settings.messaging.server_privacy"
+msgstr "服务器隐私"
+
+msgid "settings.messaging.spam_filters"
+msgstr "垃圾信息过滤"
 
 msgid "settings.messaging.yes"
 msgstr "是"
 
+msgid "settings.messaging_permissions"
+msgstr "消息权限"
+
 msgid "settings.messengers.code"
 msgstr "代码"
+
+msgid "settings.nitro"
+msgstr "Nitro"
+
+msgid "settings.notifications.badges"
+msgstr "徽章"
+
+msgid "settings.notifications.enable_desktop_notifications"
+msgstr "开启桌面通知"
+
+msgid "settings.notifications.enable_taskbar_flashing"
+msgstr "开启任务栏闪烁"
+
+msgid "settings.notifications.enable_unread_message_badge"
+msgstr "开启未读消息标记"
+
+msgid "settings.notifications.friends_come_online"
+msgstr "好友上线"
+
+msgid "settings.notifications.hide_advanced_notification_settings"
+msgstr "隐藏高级通知设定"
+
+msgid "settings.notifications.mobile_notification_delay"
+msgstr "移动端通知延迟"
+
+msgid "settings.notifications.show_advanced_notification_settings"
+msgstr "显示高级通知设定"
+
+msgid "settings.notifications.shows_a_red_badge_on_the_app_icon_when_y"
+msgstr "有未读消息时，会在APP的图标上显示一个红色的小点。"
+
+msgid "settings.plugins.installed"
+msgstr "已安装"
+
+msgid "settings.profile.advanced_mode_give_me_all_the_buttons_an"
+msgstr "高级模式：把所有的按钮和拨盘都给我！"
+
+msgid "settings.profile.automatic_gain_control"
+msgstr "自动增益控制"
+
+msgid "settings.profile.automatically_adjust_microphone_volume_t"
+msgstr "自动调整麦克风音量，以保持其清晰稳定。"
+
+msgid "settings.profile.bypass_system_audio_input_processing"
+msgstr "绕过系统音频输入处理"
+
+msgid "settings.profile.controls_how_much_sound_discord_transmits"
+msgstr "调节 Discord 从您麦克风中传输声音的音量大小。"
+
+msgid "settings.profile.echo_cancellation"
+msgstr "回音抵消"
+
+msgid "settings.profile.hide_advanced_voice_settings"
+msgstr "隐藏高级语音设置"
+
+msgid "settings.profile.input_profile"
+msgstr "输入配置文件"
+
+msgid "settings.profile.input_sensitivity"
+msgstr "输入灵敏度"
+
+msgid "settings.profile.noise_suppression"
+msgstr "噪音抑制"
+
+msgid "settings.profile.pure_audio_open_mic_with_no_processing"
+msgstr "纯净音质：无处理的开放式麦克风收音"
+
+msgid "settings.profile.push_to_talk_keybind"
+msgstr "按键说话快捷键"
+
+msgid "settings.profile.show_advanced_voice_settings"
+msgstr "显示高级语音设置"
+
+msgid "settings.profile.studio"
+msgstr "工作室"
+
+msgid "settings.profile.voice_isolation"
+msgstr "语音隔离"
+
+msgid "settings.registered_games"
+msgstr "注册游戏"
+
+msgid "settings.soundboard.choose_a_server"
+msgstr "选择一个服务器"
+
+msgid "settings.soundboard.soundboard_volume"
+msgstr "声音板音量"
+
+msgid "settings.soundboard.the_sound_used_has_been_removed_from_the"
+msgstr "所使用的音频已从其来源的服务器中删除。选择其他音频。"
+
+msgid "settings.sounds.disable_all_notification_sounds"
+msgstr "关闭所有通知声音"
+
+msgid "settings.sounds.enable_disable_sounds_for_new_messages_a"
+msgstr "启用/禁用新消息和来电音效。"
+
+msgid "settings.sounds.incoming_ring"
+msgstr "来电铃声"
+
+msgid "settings.sounds.new_message"
+msgstr "新消息"
+
+msgid "settings.sounds.stream_started"
+msgstr "直播已开始"
+
+msgid "settings.sounds.stream_stopped"
+msgstr "直播已停止"
+
+msgid "settings.sounds.user_join"
+msgstr "用户连接"
+
+msgid "settings.sounds.user_leave"
+msgstr "用户离开"
+
+msgid "settings.sounds.viewer_join"
+msgstr "观众加入"
+
+msgid "settings.sounds.viewer_leave"
+msgstr "观众离开"
+
+msgid "settings.sounds.volume"
+msgstr "音量"
+
+msgid "settings.streaming.allows_others_to_see_a_preview_of_your_s"
+msgstr "允许他人在加入前预览您的直播。"
+
+msgid "settings.streaming.show_stream_previews"
+msgstr "显示直播预览"
 
 msgid "settings.system"
 msgstr "系统"
 
+msgid "settings.view.make_discord_yours_only_with_nitro"
+msgstr "定制您的专属 Discord。尽在 Nitro。"
+
+msgid "settings.view.preview_theme"
+msgstr "预览主题"
+
+msgid "settings.voice_video"
+msgstr "语音和视频"
+
+msgid "sidebar.dms.official"
+msgstr "官方"
+
+msgid "sidebar.top.boost_goal"
+msgstr "助力目标"
+
+msgid "sidebar.top.channels_and_roles"
+msgstr "频道和身份组"
+
+msgid "sidebar.voice.connected_on_another_client"
+msgstr "已在另一客户端上连接"
+
+msgid "signin.account_disabled"
+msgstr "帐户已关闭"
+
+msgid "signin.account_scheduled_for_deletion"
+msgstr "帐户已计划删除"
+
+msgid "signin.check_your_phone"
+msgstr "请看看您的手机！"
+
+msgid "signin.email_or_phone"
+msgstr "电子邮箱地址或电话号码"
+
+msgid "signin.enter_2fa_verification_code"
+msgstr "输入双重认证验证码"
+
+msgid "signin.field_required"
+msgstr "这是必填栏。"
+
+msgid "signin.forgot_your_password"
+msgstr "忘记密码？"
+
+msgid "signin.log_in_with_qr_code"
+msgstr "通过二维码登陆"
+
+msgid "signin.multi_factor_authentication"
+msgstr "多重认证"
+
+msgid "signin.need_an_account"
+msgstr "需要新的账号?"
+
+msgid "signin.not_me_start_over"
+msgstr "不是我本人，重新开始"
+
+msgid "signin.or_sign_in_with_a_passkey"
+msgstr "或者使用通行密钥登录"
+
+msgid "signin.password"
+msgstr "密码"
+
+msgid "signin.register"
+msgstr "注册"
+
+msgid "signin.restore_account"
+msgstr "恢复帐户"
+
+msgid "signin.so_excited_to_see_you_again"
+msgstr "很高兴再次见到您！"
+
+msgid "signin.use_a_backup_code"
+msgstr "使用备用安全码"
+
+msgid "signin.use_a_code_sent_to_your_phone"
+msgstr "使用发送至您手机的验证码"
+
+msgid "signin.welcome_back"
+msgstr "欢迎回来！"
+
+msgid "spelling.add_to_dictionary"
+msgstr "添加到词典"
+
+msgid "standard_theme.ash"
+msgstr "灰调"
+
+msgid "status.dnd_description"
+msgstr "您将不会收到桌面通知"
+
+msgid "status.do_not_disturb"
+msgstr "请勿打扰"
+
+msgid "status.for_15_minutes"
+msgstr "持续15分钟"
+
+msgid "status.for_1_hour"
+msgstr "持续1小时"
+
+msgid "status.for_24_hours"
+msgstr "持续24小时"
+
+msgid "status.for_3_days"
+msgstr "持续 3 天"
+
+msgid "status.for_8_hours"
+msgstr "持续8小时"
+
+msgid "status.forever"
+msgstr "永久"
+
+msgid "status.idle"
+msgstr "闲置"
+
+msgid "status.invisible"
+msgstr "隐身"
+
+msgid "status.invisible_description"
+msgstr "您将显示为离线"
+
+msgid "status.playing"
+msgstr "正在玩"
+
 msgid "status.today"
 msgstr "今天"
+
+msgid "status.user_settings"
+msgstr "用户设置"
+
+msgid "switcher.1_week"
+msgstr "1 星期"
+
+msgid "switcher.2_weeks"
+msgstr "2 周"
+
+msgid "switcher.3_days"
+msgstr "3 天"
+
+msgid "switcher.add_another_answer"
+msgstr "添加另一个答案"
+
+msgid "switcher.allow_multiple_answers"
+msgstr "允许多选"
+
+msgid "switcher.create_a_poll"
+msgstr "创建一个投票"
+
+msgid "switcher.previous_channels"
+msgstr "此前的频道"
+
+msgid "switcher.what_question_do_you_want_to_ask"
+msgstr "您想问什么问题？"
+
+msgid "switcher.where_would_you_like_to_go"
+msgstr "想要去哪里？"
+
+msgid "tag_card.private_server"
+msgstr "私人服务器"
+
+msgid "tag_card.the_server_has_limited_who_can_see_this"
+msgstr "该服务器限制了对服务器资料的访问权限。"
+
+msgid "tag_card.unable_to_load_server_profile"
+msgstr "无法加载服务器资料"
+
+msgid "tag_card.unknown_server"
+msgstr "未知服务器"
+
+msgid "thread.any_changes_you_made_will_be_lost_if_you"
+msgstr "若现在退出，您所做的任何更改都将丢失。"
+
+msgid "thread.are_you_sure_you_want_to_go"
+msgstr "您确定要离开吗？"
+
+msgid "thread.back_to_editing"
+msgstr "返回编辑"
+
+msgid "thread.enter_a_message_to_start_the_conversatio"
+msgstr "输入一条消息来开始对话！"
+
+msgid "thread.exit"
+msgstr "退出"
+
+msgid "thread.new_thread"
+msgstr "新子区"
+
+msgid "thread.only_people_you_invite_and_moderators_ca"
+msgstr "只对被您邀请的人员和管理员可见"
+
+msgid "thread.private_thread"
+msgstr "私密子区"
+
+msgid "timeline.view.jump_to_original_message"
+msgstr "跳到原文位置"
+
+msgid "timeline.view.jump_to_present"
+msgstr "跳转至当前"
+
+msgid "timeline.view.this_is_the_beginning_of_this_server"
+msgstr "这个服务器的千里之行，始于这里。"
+
+msgid "timeline.view.you_are_viewing_a_reply"
+msgstr "您正在查看一则回复。"
+
+msgid "timeline.view.you_re_viewing_older_messages"
+msgstr "您正在查看历史消息"
 
 msgid "uploads.got_it"
 msgstr "知道了"
@@ -192,3 +2946,21 @@ msgstr "{0}、{1}和{2}正在输入..."
 
 msgid "typing.several"
 msgstr "多人正在输入..."
+
+msgid "uploads.you_can_add_comments_before_uploading"
+msgstr "您可以在上传前添加注释。"
+
+msgid "window_bar.help"
+msgstr "帮助"
+
+msgid "window_bar.inbox"
+msgstr "收件箱"
+
+msgid "window_bar.jump_to_message"
+msgstr "跳转到消息"
+
+msgid "window_bar.mark_all_as_read"
+msgstr "全部标记为已读"
+
+msgid "window_bar.unreads"
+msgstr "未读信息"

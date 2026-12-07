@@ -1,18 +1,17 @@
 # emoji
 
-Le dessin des émojis Unicode : des images Twemoji, jamais la police du système.
+La règle des émojis : tout texte les montre en images, sans code à chaque endroit.
 
 ## Qui fait quoi
 
-- `twemoji.rs` : `Twemoji`, un émoji en image à un côté donné, le texte à défaut.
-- `rich.rs` : `RichText`, un texte dont chaque émoji (séquences ZWJ, variantes, drapeaux, tons de peau) devient une image alignée sur la ligne ; quand la place manque, les morceaux de texte rétrécissent et se terminent par « … » (`text-overflow: ellipsis` de Discord), les images gardent leur taille. Les émojis personnalisés (`<:nom:id>`, `<a:nom:id>`) passent par `.custom(…)`, qui reçoit l'identifiant et le côté et rend l'image (`rich` de `selixyyap_chat::people` la fournit) ; sans cela le nom s'écrit `:nom:`.
-
-`.flush()` : les émojis se posent au bas de la ligne et sans marge de côté (ligne d'état d'une liste).
+- `rule.rs` : la règle elle-même, ce que le moteur de texte de GPUI demande (voir `vendor/gpui/README.selixyyap.md`).
+- `install.rs` : `set_emoji_sources` pose la règle, avec les sources ajoutées à celle de Discord ; `set_custom_emojis`, par où la session donne les images des émojis personnalisés.
+- `twemoji.rs` : `Twemoji`, un émoji en élément à un côté donné (sélecteur, réactions), et `lone_emoji`, un émoji seul (de n'importe quelle source) à un côté donné.
 
 ## Comment
 
-`RichText` prend la taille de la police héritée, multipliée par `metrics::EMOJI_TEXT_SCALE` ; `.side(…)` la fixe. Un texte sans émoji reste un simple texte. Le découpage et les images viennent de `selixyyap-gpui-constants` : une seule source.
+Un texte s'écrit comme n'importe quel texte. Le côté d'une image est la taille de police multipliée par `metrics::INLINE_EMOJI_SCALE`, sans marge (client web : 18 px à 16 px dans un nom de salon, `img.emoji` de 14 px à 12 px dans un statut ; le web dessine les noms de salon avec une police d'émojis, la demande est des images). Les polices à chasse fixe (`code_family`) gardent les caractères.
 
 ## Pourquoi
 
-Le client web de Discord affiche tous ses émojis de texte par images Twemoji.
+Une règle générale plutôt que des correctifs partout : la demande de Selixy.

@@ -1,10 +1,12 @@
 use gpui::{
-    AnyElement, Context, Hsla, IntoElement, ObjectFit, ParentElement, SharedString, Styled,
-    StyledImage, div, img, px,
+    AnyElement, Context, Corners, Hsla, IntoElement, ObjectFit, ParentElement, SharedString,
+    Styled, div, px,
 };
 use selixyyap_chat::{ChatContext, people::Avatar};
 use selixyyap_core::{emoji::Found, i18n::tr, mention::Candidate};
-use selixyyap_gpui_kit::{Glyph, Icon, ListItem, color, metrics, rgb_color, theme};
+use selixyyap_gpui_kit::{
+    Glyph, Icon, ListItem, Motion, animated, color, metrics, rgb_color, theme,
+};
 
 use crate::composer::suggest::Suggest;
 
@@ -101,11 +103,19 @@ pub(super) fn emoji(
     ctx: &ChatContext,
 ) -> ListItem {
     let face = match picture {
-        Some(url) => div().size(px(EMOJI_FACE)).flex_none().children(
-            ctx.pictures
-                .get(url)
-                .map(|image| img(image).size_full().object_fit(ObjectFit::Contain)),
-        ),
+        Some(url) => div()
+            .size(px(EMOJI_FACE))
+            .flex_none()
+            .children(ctx.pictures.get(url).map(|image| {
+                let id = SharedString::from(url.to_owned());
+                animated(
+                    id,
+                    Motion::Emoji,
+                    image,
+                    ObjectFit::Contain,
+                    Corners::default(),
+                )
+            })),
         None => div()
             .size(px(EMOJI_FACE))
             .flex_none()

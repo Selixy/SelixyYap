@@ -63,6 +63,8 @@ pub struct EmojiPage {
     pub emojis: Vec<ServerEmoji>,
     pub settings: GuildSettings,
     pub upload: Option<EmojiUpload>,
+    pub(super) dropped: std::collections::VecDeque<std::path::PathBuf>,
+    pub(super) dropping: bool,
     pending: usize,
     #[cfg(feature = "discord")]
     pub(super) seen: Option<Arc<Vec<selixyyap_discord::ready::Emoji>>>,
@@ -74,6 +76,8 @@ impl EmojiPage {
             emojis,
             settings,
             upload: None,
+            dropped: Default::default(),
+            dropping: false,
             pending: 0,
             #[cfg(feature = "discord")]
             seen: None,

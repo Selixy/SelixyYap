@@ -27,6 +27,12 @@ pub(crate) struct Group {
     pub(crate) last: bool,
 }
 
+#[derive(Clone, Debug, Default, PartialEq)]
+pub(crate) struct Activity {
+    pub(crate) voice: Vec<Preview>,
+    pub(crate) stream: Vec<Preview>,
+}
+
 #[derive(Clone, Debug, PartialEq)]
 pub(crate) struct Tile {
     pub(crate) id: String,
@@ -36,6 +42,7 @@ pub(crate) struct Tile {
     pub(crate) marks: Marks,
     pub(crate) unavailable: bool,
     pub(crate) group: Option<Group>,
+    pub(crate) activity: Activity,
 }
 
 #[derive(Clone, Debug, PartialEq)]

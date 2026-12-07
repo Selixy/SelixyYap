@@ -8,6 +8,11 @@ pub const QUESTION_LIMIT: usize = 300;
 pub const ANSWER_LIMIT: usize = 55;
 
 #[derive(Clone, Debug, PartialEq, Eq)]
+pub struct VoteRefusal {
+    pub reason: Option<String>,
+}
+
+#[derive(Clone, Debug, PartialEq, Eq)]
 pub struct PollDraft {
     pub room: String,
     pub question: String,

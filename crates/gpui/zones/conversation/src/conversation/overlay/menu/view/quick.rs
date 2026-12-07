@@ -3,7 +3,8 @@ use gpui::{
     StatefulInteractiveElement, Styled, div, px,
 };
 use selixyyap_chat::Surface;
-use selixyyap_gpui_kit::{Twemoji, color, metrics, theme};
+use selixyyap_theme::backdrop::CONTROL_WASH;
+use selixyyap_gpui_kit::{Twemoji, color, metrics, theme, wash_color};
 use selixyyap_gpui_session::Session;
 
 use crate::conversation::overlay::menu::MessageMenu;
@@ -12,7 +13,7 @@ const SHOWN: usize = 4;
 
 fn reaction(key: String, cx: &mut Context<'_, MessageMenu>) -> impl IntoElement + use<> {
     let theme = theme(cx);
-    let (ground, hover) = (color(theme.field), color(theme.hover));
+    let (ground, hover) = (wash_color(CONTROL_WASH), color(theme.hover));
     let sent = key.clone();
     div()
         .id(SharedString::from(key.clone()))
@@ -21,7 +22,7 @@ fn reaction(key: String, cx: &mut Context<'_, MessageMenu>) -> impl IntoElement 
         .items_center()
         .justify_center()
         .size(px(metrics::MENU_QUICK_BUTTON))
-        .rounded(px(metrics::MENU_ITEM_RADIUS))
+        .rounded(px(metrics::RADIUS_SM))
         .bg(ground)
         .cursor_pointer()
         .hover(move |style| style.bg(hover))

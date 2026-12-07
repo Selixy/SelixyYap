@@ -1,3 +1,5 @@
+use std::{cell::Cell, rc::Rc};
+
 use gpui::{Context, Entity, Pixels, Point, Window};
 use selixyyap_chat::ChatEvent;
 use selixyyap_core::application::{Action, AppState, Pins};
@@ -5,7 +7,7 @@ use selixyyap_gpui_session::Session;
 
 use crate::{
     found::common::Feed,
-    overlay::{Hold, under_header},
+    overlay::Hold,
 };
 
 pub struct Pinned {
@@ -14,6 +16,7 @@ pub struct Pinned {
     pub(super) hold: Hold,
     pub(super) anchor: Point<Pixels>,
     pub(super) top: Pixels,
+    corner: Rc<Cell<Point<Pixels>>>,
     open: bool,
     room: Option<String>,
 }
@@ -36,20 +39,22 @@ impl Pinned {
             hold: Hold::new(cx),
             anchor: Point::default(),
             top: Pixels::ZERO,
+            corner: Rc::default(),
             open: false,
             room: None,
         }
     }
 
-    pub fn set_top(&mut self, top: Pixels) {
+    pub fn set_place(&mut self, top: Pixels, corner: Rc<Cell<Point<Pixels>>>) {
         self.top = top;
+        self.corner = corner;
     }
 
     fn sync(&mut self, session: Entity<Session>, window: &mut Window, cx: &mut Context<'_, Self>) {
         let state = session.read(cx).state();
         let room = state.pins.as_ref().map(|pins| pins.room.as_str());
         if room != self.room.as_deref() {
-            self.anchor = under_header(window, self.top);
+            self.anchor = self.corner.get();
             self.room = room.map(str::to_owned);
         }
         let pins = listed(state);

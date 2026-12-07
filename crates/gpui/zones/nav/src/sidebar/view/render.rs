@@ -1,9 +1,7 @@
 use gpui::{App, Context, IntoElement, ParentElement, Render, Styled, Window, list, px};
 use selixyyap_chat::Surface;
 use selixyyap_gpui_call::popup_layer;
-use selixyyap_gpui_kit::{
-    Panel, Scrollbar, ScrollbarOverlay, color, metrics, notice_shown, theme,
-};
+use selixyyap_gpui_kit::{Panel, Scrollbar, ScrollbarOverlay, color, metrics, notice_shown, theme};
 use selixyyap_gpui_session::Session;
 
 use super::Sidebar;
@@ -12,7 +10,7 @@ use crate::{
     sidebar::draw::{header, line},
 };
 
-const SERVER_TOP_PADDING: f32 = 13.0;
+const SERVER_TOP_PADDING: f32 = 12.0;
 
 impl Render for Sidebar {
     fn render(&mut self, window: &mut Window, cx: &mut Context<'_, Self>) -> impl IntoElement {
@@ -30,14 +28,22 @@ impl Render for Sidebar {
             let dismiss = move |_: &mut Window, cx: &mut App| {
                 view.update(cx, Sidebar::close_menu);
             };
-            context_menu(&self.session, opened, &self.focus, dismiss, cx)
+            let folding = self.folding(&opened.place, cx);
+            let focus = &self.focus;
+            context_menu(&self.session, opened, folding.as_ref(), focus, dismiss, cx)
         });
-        let top = header(&self.session, self.server.as_deref(), &view, cx);
+        let top = header(
+            &self.session,
+            self.server.as_deref(),
+            &view,
+            &self.header_bounds,
+            cx,
+        );
         let colors = theme(cx);
-        let top_padding = if self.server.is_some() {
-            SERVER_TOP_PADDING
+        let (top_padding, inset) = if self.server.is_some() {
+            (SERVER_TOP_PADDING, -metrics::BORDER)
         } else {
-            metrics::SPACE_XS
+            (metrics::SPACE_XS, 0.0)
         };
         let corner = if notice_shown(cx) {
             0.0
@@ -54,12 +60,15 @@ impl Render for Sidebar {
             .border_color(color(colors.outline))
             .rounded_tl(px(corner))
             .header(top)
-            .child(viewport.child(bar.on(
-                lines
-                    .size_full()
-                    .pt(px(top_padding))
-                    .pb(px(LIST_BOTTOM_PADDING)),
-            )))
+            .child(
+                viewport.child(
+                    bar.on(lines
+                        .size_full()
+                        .ml(px(inset))
+                        .pt(px(top_padding))
+                        .pb(px(LIST_BOTTOM_PADDING))),
+                ),
+            )
             .children(menu)
             .children(popup)
     }

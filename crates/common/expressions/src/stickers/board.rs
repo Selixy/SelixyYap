@@ -1,5 +1,5 @@
 use std::{
-    collections::HashMap,
+    collections::{HashMap, HashSet},
     hash::{Hash, Hasher},
 };
 
@@ -45,7 +45,13 @@ fn mark(state: &AppState, collection: &Listed<'_>) -> StickerMark {
 }
 
 impl StickerBoard {
-    fn section(&mut self, state: &AppState, collection: &Listed<'_>, width: f32) {
+    fn section(
+        &mut self,
+        state: &AppState,
+        collection: &Listed<'_>,
+        folded: &HashSet<String>,
+        width: f32,
+    ) {
         let cell = STICKER_TILE + 2.0 * STICKER_BORDER;
         let step = cell + STICKER_GAP;
         let inner = width - 2.0 * STICKER_PADDING;
@@ -60,6 +66,7 @@ impl StickerBoard {
         } else {
             collection.name.to_owned()
         };
+        let shut = folded.contains(&name);
         let start = self.grid.height;
         self.headings
             .insert(self.grid.tiles.len(), self.grid.sections.len());
@@ -68,7 +75,8 @@ impl StickerBoard {
             StickerItem::Heading(name.clone()),
         );
         let top = start + STICKER_HEADING;
-        for (index, (sticker, usable)) in collection.stickers.iter().enumerate() {
+        let shown = if shut { 0 } else { collection.stickers.len() };
+        for (index, (sticker, usable)) in collection.stickers.iter().take(shown).enumerate() {
             let (column, line) = (index % across, index / across);
             let x = STICKER_PADDING + column as f32 * (cell + spread);
             let y = top + line as f32 * step;
@@ -83,7 +91,7 @@ impl StickerBoard {
             self.grid
                 .place(Rect::new(x, y, cell, cell), item);
         }
-        let lines = collection.stickers.len().div_ceil(across);
+        let lines = shown.div_ceil(across);
         let end = top + lines as f32 * step + STICKER_SECTION_GAP;
         self.grid.height = end;
         self.grid.sections.push(Section {
@@ -108,7 +116,12 @@ pub fn sticker_signature(state: &AppState, nitro: bool) -> u64 {
     hasher.finish()
 }
 
-pub fn sticker_board(state: &AppState, nitro: bool, width: f32) -> StickerBoard {
+pub fn sticker_board(
+    state: &AppState,
+    nitro: bool,
+    folded: &HashSet<String>,
+    width: f32,
+) -> StickerBoard {
     let mut board = StickerBoard::default();
     for collection in state.stickers.listed(nitro) {
         let listed = Listed {
@@ -116,7 +129,7 @@ pub fn sticker_board(state: &AppState, nitro: bool, width: f32) -> StickerBoard 
             name: collection.name,
             stickers: collection.stickers,
         };
-        board.section(state, &listed, width);
+        board.section(state, &listed, folded, width);
     }
     board
 }

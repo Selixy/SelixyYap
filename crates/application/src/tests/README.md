@@ -40,6 +40,7 @@ Les commentaires de documentation du code, repris tels quels (en anglais).
 - `polls.rs` : [`polls.md`](polls.md).
 - `profile_editor.rs` : [`profile_editor.md`](profile_editor.md).
 - `profiles.rs` : [`profiles.md`](profiles.md).
+- `server_moves.rs` : où le menu d’un serveur ou d’un dossier peut le déplacer.
 - `server_order.rs` : [`server_order.md`](server_order.md).
 - `server_settings.rs` : [`server_settings.md`](server_settings.md).
 - `servers.rs` : [`servers.md`](servers.md).

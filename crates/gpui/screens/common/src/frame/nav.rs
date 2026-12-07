@@ -20,10 +20,10 @@ pub fn nav_heading<S>(ui: Ui<'_, S>, words: impl Into<SharedString>) -> AnyEleme
 }
 
 pub fn nav_line() -> AnyElement {
-    Separator::horizontal()
-        .mx(px(metrics::SPACE_XS))
-        .mt(px(metrics::SPACE_XS))
-        .mb(px(metrics::SPACE_XXS))
+    div()
+        .px(px(metrics::SPACE_XS))
+        .py(px(metrics::SPACE_XS))
+        .child(Separator::horizontal().subtle())
         .into_any_element()
 }
 
@@ -47,8 +47,12 @@ pub fn nav_page_with<S>(
         .selected(selected)
         .danger(danger)
         .on_click(press);
-    match icon {
+    let item = match icon {
         Some(icon) => item.icon(icon).into_any_element(),
         None => item.into_any_element(),
-    }
+    };
+    div()
+        .pb(px(metrics::LAYER_NAV_GAP))
+        .child(item)
+        .into_any_element()
 }

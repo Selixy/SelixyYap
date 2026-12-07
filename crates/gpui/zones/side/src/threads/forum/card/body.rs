@@ -4,7 +4,7 @@ use gpui::{
 };
 use selixyyap_chat::Pictures;
 use selixyyap_core::i18n::tr;
-use selixyyap_gpui_kit::{Badge, RichText, color, metrics, rgb_color, theme};
+use selixyyap_gpui_kit::{Badge, color, metrics, rgb_color, theme};
 use selixyyap_gpui_session::Session;
 use selixyyap_look::one_line;
 use selixyyap_side::Card;
@@ -33,7 +33,7 @@ fn title(card: &Card, cx: &App) -> Div {
                 .truncate()
                 .font_weight(FontWeight::BOLD)
                 .text_color(color(ink))
-                .child(RichText::new(card.name.clone())),
+                .child(card.name.clone()),
         )
         .children(new)
 }

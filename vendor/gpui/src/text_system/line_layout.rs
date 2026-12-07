@@ -1,4 +1,4 @@
-use crate::{FontId, GlyphId, Pixels, PlatformTextSystem, Point, SharedString, Size, point, px};
+use crate::{FontId, GlyphId, Pixels, Point, SharedString, Size, TextSystem, point, px};
 use collections::FxHashMap;
 use parking_lot::{Mutex, RwLock, RwLockUpgradableReadGuard};
 use smallvec::SmallVec;
@@ -6,10 +6,13 @@ use std::{
     borrow::Borrow,
     hash::{Hash, Hasher},
     ops::Range,
-    sync::Arc,
+    sync::{
+        Arc,
+        atomic::{AtomicUsize, Ordering},
+    },
 };
 
-use super::LineWrapper;
+use super::{LineWrapper, pictures::apply};
 
 /// A laid out and styled line of text
 #[derive(Default, Debug)]
@@ -392,7 +395,8 @@ impl WrappedLineLayout {
 pub(crate) struct LineLayoutCache {
     previous_frame: Mutex<FrameCache>,
     current_frame: RwLock<FrameCache>,
-    platform_text_system: Arc<dyn PlatformTextSystem>,
+    text_system: Arc<TextSystem>,
+    seen_pictures: AtomicUsize,
 }
 
 #[derive(Default)]
@@ -410,11 +414,12 @@ pub(crate) struct LineLayoutIndex {
 }
 
 impl LineLayoutCache {
-    pub fn new(platform_text_system: Arc<dyn PlatformTextSystem>) -> Self {
+    pub fn new(text_system: Arc<TextSystem>) -> Self {
         Self {
             previous_frame: Mutex::default(),
             current_frame: RwLock::default(),
-            platform_text_system,
+            seen_pictures: AtomicUsize::new(text_system.pictures.generation()),
+            text_system,
         }
     }
 
@@ -463,6 +468,11 @@ impl LineLayoutCache {
         curr_frame.wrapped_lines.clear();
         curr_frame.used_lines.clear();
         curr_frame.used_wrapped_lines.clear();
+        let generation = self.text_system.pictures.generation();
+        if self.seen_pictures.swap(generation, Ordering::Relaxed) != generation {
+            prev_frame.lines.clear();
+            prev_frame.wrapped_lines.clear();
+        }
     }
 
     pub fn layout_wrapped_line<Text>(
@@ -562,8 +572,12 @@ impl LineLayoutCache {
         } else {
             let text = SharedString::from(text);
             let mut layout = self
+                .text_system
                 .platform_text_system
                 .layout_line(&text, font_size, runs);
+            if force_width.is_none() {
+                apply(&mut layout, &text, runs, &self.text_system);
+            }
 
             if let Some(force_width) = force_width {
                 let mut glyph_pos = 0;

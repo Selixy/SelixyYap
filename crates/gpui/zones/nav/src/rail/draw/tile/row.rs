@@ -18,7 +18,10 @@ use crate::{
     common::dispatch,
     rail::{
         Rail,
-        draw::face::{FOLDER_RADIUS, FOLDER_SIDE, tile_face},
+        draw::{
+            face::{FOLDER_RADIUS, FOLDER_SIDE, tile_face},
+            tip::activity_rows,
+        },
         model::{Group, Kind, Row, Tile},
     },
 };
@@ -65,7 +68,7 @@ fn tile_row(
 ) -> AnyElement {
     let folder = matches!(tile.kind, Kind::Folder { .. });
     let open = matches!(tile.kind, Kind::Folder { open: true, .. });
-    let mut marks = tile.marks.clone();
+    let mut marks = tile.marks;
     if open {
         marks.selected = false;
         marks.mentions = 0;
@@ -80,6 +83,7 @@ fn tile_row(
         hovered: view.read(cx).hovered_id() == Some(id.as_str()) && !view.read(cx).menu_open(),
         id: id.clone().into(),
         tip,
+        rows: activity_rows(&tile.activity, chat, cx),
         side: if folder && tile.group.is_none() {
             FOLDER_SIDE
         } else {
@@ -91,6 +95,7 @@ fn tile_row(
             0.0
         },
         face: tile_face(tile, chat, cx),
+        points: true,
         marks,
     };
     let (session, left, right) = (session.clone(), view.clone(), view.clone());

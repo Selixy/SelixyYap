@@ -121,7 +121,7 @@ impl Application {
                 room,
                 user: person,
                 effect: self.state.cosmetics.effects,
-                frame: false,
+                frame: self.state.cosmetics.frames,
             }))]
         } else {
             vec![]
@@ -421,6 +421,7 @@ impl Application {
             self.state.account_email = account.email.as_ref().map(reveal);
             self.state.account_phone = account.phone.as_ref().map(reveal);
             self.state.account_mfa = account.mfa_enabled;
+            self.state.account_adult = account.nsfw_allowed;
         }
         {
             use selixyyap_discord::service::Status;
@@ -688,6 +689,10 @@ impl Application {
             self.state.discord_standard_pending = None;
         }
         self.state.discord_developer_mode = None;
+        self.state.account_devices = None;
+        self.state.account_standing = None;
+        self.state.account_emails.clear();
+        self.state.account_adult = false;
         self.state.discord_playing = None;
         self.state.discord_activities = Default::default();
         self.state.join_sounds.clear();

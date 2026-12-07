@@ -21,6 +21,7 @@ impl Render for Timeline {
             marks: self.marks.clone(),
             session: self.session.clone(),
             flash: self.flash.clone(),
+            editor: self.editor.clone(),
         };
         let area = div()
             .relative()

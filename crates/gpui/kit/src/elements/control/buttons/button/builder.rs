@@ -1,4 +1,4 @@
-use gpui::{ClickEvent, ElementId, IntoElement, SharedString, StyleRefinement};
+use gpui::{AnyElement, ClickEvent, ElementId, IntoElement, SharedString, StyleRefinement};
 
 use crate::{ButtonKind, ButtonSize, Icon, Listener};
 
@@ -9,6 +9,7 @@ pub struct Button {
     pub(super) kind: ButtonKind,
     pub(super) size: ButtonSize,
     pub(super) icon: Option<Icon>,
+    pub(super) emoji: Option<AnyElement>,
     pub(super) trailing: Option<Icon>,
     pub(super) disabled: bool,
     pub(super) click: Option<Listener<ClickEvent>>,
@@ -23,6 +24,7 @@ impl Button {
             kind: ButtonKind::default(),
             size: ButtonSize::default(),
             icon: None,
+            emoji: None,
             trailing: None,
             disabled: false,
             click: None,
@@ -42,6 +44,11 @@ impl Button {
 
     pub fn icon(mut self, icon: Icon) -> Self {
         self.icon = Some(icon);
+        self
+    }
+
+    pub fn emoji(mut self, emoji: impl IntoElement) -> Self {
+        self.emoji = Some(emoji.into_any_element());
         self
     }
 

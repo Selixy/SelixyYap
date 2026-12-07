@@ -103,11 +103,18 @@ pub struct Invite {
     pub code: String,
     pub inviter: Option<BannedUser>,
     pub channel: Option<(String, String)>,
+    pub channel_type: u64,
     pub uses: u64,
     pub max_uses: u64,
     pub expires: Option<u64>,
     pub roles: Vec<String>,
     pub bypass: bool,
+}
+
+impl Invite {
+    pub fn voice(&self) -> bool {
+        crate::invite::is_voice_channel(self.channel_type)
+    }
 }
 
 pub fn parse_invite(invite: &Value) -> Option<Invite> {
@@ -124,6 +131,7 @@ pub fn parse_invite(invite: &Value) -> Option<Invite> {
             let name = invite["channel"]["name"].as_str().unwrap_or_default();
             (id.to_owned(), name.to_owned())
         }),
+        channel_type: invite["channel"]["type"].as_u64().unwrap_or_default(),
         uses: invite["uses"].as_u64().unwrap_or_default(),
         max_uses: invite["max_uses"].as_u64().unwrap_or_default(),
         expires: (max_age > 0).then_some(created + max_age),
@@ -463,5 +471,21 @@ mod tests {
         assert!(settings.progress_bar && settings.has("BANNER"));
         let update = parse_guild(&json!({"id": "1", "premium_tier": 1, "afk_timeout": 60}));
         assert_eq!((update.premium_tier, update.afk_timeout), (1, 60));
+    }
+
+    #[test]
+    fn an_invite_marks_voice_channels() {
+        let voice = parse_invite(&json!({
+            "code": "v",
+            "channel": {"id": "10", "name": "General", "type": 2},
+        }))
+        .unwrap();
+        let text = parse_invite(&json!({
+            "code": "t",
+            "channel": {"id": "11", "name": "builds", "type": 0},
+        }))
+        .unwrap();
+        assert!(voice.voice());
+        assert!(!text.voice());
     }
 }

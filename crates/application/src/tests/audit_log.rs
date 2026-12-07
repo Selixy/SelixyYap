@@ -166,14 +166,14 @@ fn entries_read_as_discords_sentences_and_lines() {
     assert_eq!(
         titles(&app),
         [
-            "**alice** kicked **mallory**",
-            "**alice** updated the role **Helpers**",
-            "**alice** updated **mallory**",
-            "**alice** created channel overrides for **#general**",
-            "**alice** removed **#old-chat**",
-            "**alice** made changes to **#old-chat**",
-            "**alice** moved **mallory** to **Lounge** (**3 actions**)",
-            "**Unknown User** made changes",
+            "alice kicked mallory",
+            "alice updated the role **Helpers**",
+            "alice updated mallory",
+            "alice created channel overrides for **#general**",
+            "alice removed **#old-chat**",
+            "alice made changes to **#old-chat**",
+            "alice moved mallory to **Lounge** (**3 actions**)",
+            "Unknown User made changes",
         ]
     );
     let rows = &page(&app).rows;

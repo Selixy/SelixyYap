@@ -1,6 +1,6 @@
 use gpui::App;
-pub use selixyyap_theme::theme::{Colour, Theme};
 use selixyyap_theme::gradient::Gradient;
+pub use selixyyap_theme::theme::{Colour, Theme};
 
 use super::{ground::Chosen, scope::scoped};
 

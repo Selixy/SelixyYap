@@ -1,4 +1,5 @@
 mod diff;
+mod guild;
 mod row;
 mod snapshot;
 

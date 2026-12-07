@@ -72,6 +72,8 @@ impl ProfileEditor {
             .child(self.input(ProfileText::Name))
             .into_any_element();
         let acts = Acts {
+            games: None,
+            friends_since: None,
             foot: Foot::Idle,
             enlarge: None,
             fields: Some(Fields {

@@ -48,10 +48,33 @@ pub fn notice_colors(tone: NoticeTone, cx: &App) -> (Hsla, Hsla) {
 }
 
 const WARNING_BUTTON_DARK: u32 = 0x000000;
+const BANNER_INFO_GROUND: u32 = 0x20377e;
+const BANNER_INFO_EDGE: u32 = 0x0b6dd8;
+const BANNER_INFO_GROUND_ALPHA: f32 = 0.0784;
+const BANNER_INFO_EDGE_ALPHA: f32 = 0.5216;
+const BADGE_NEUTRAL: u32 = 0x97979f;
+const BADGE_NEUTRAL_ALPHA: f32 = 0.12;
+const BADGE_POSITIVE: u32 = 0x1c4235;
+const BADGE_POSITIVE_ALPHA: f32 = 0.0784;
 
 pub fn notice_button_color(tone: NoticeTone, cx: &App) -> Hsla {
     match tone {
         NoticeTone::Warning if theme(cx).dark => rgb_color(WARNING_BUTTON_DARK),
         _ => notice_colors(tone, cx).1,
+    }
+}
+
+pub fn info_banner_colors() -> (Hsla, Hsla) {
+    (
+        rgb_color(BANNER_INFO_GROUND).opacity(BANNER_INFO_GROUND_ALPHA),
+        rgb_color(BANNER_INFO_EDGE).opacity(BANNER_INFO_EDGE_ALPHA),
+    )
+}
+
+pub fn badge_ground_color(positive: bool) -> Hsla {
+    if positive {
+        rgb_color(BADGE_POSITIVE).opacity(BADGE_POSITIVE_ALPHA)
+    } else {
+        rgb_color(BADGE_NEUTRAL).opacity(BADGE_NEUTRAL_ALPHA)
     }
 }

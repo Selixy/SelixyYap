@@ -58,8 +58,11 @@ impl Picker {
         };
         let target = open.request.target.clone();
         self.close(window, cx);
-        match target {
-            Target::Composer => cx.emit(Insert(composer_text(&key))),
+        match target.clone() {
+            Target::Composer | Target::Editor => cx.emit(Insert {
+                text: composer_text(&key),
+                editor: target == Target::Editor,
+            }),
             Target::React(item) => self.send(Action::React { item, key }, cx),
         }
     }

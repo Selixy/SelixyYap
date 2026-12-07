@@ -1,4 +1,4 @@
-mod bar;
+mod chrome;
 mod frame;
-mod picture;
 mod player;
+mod stage;

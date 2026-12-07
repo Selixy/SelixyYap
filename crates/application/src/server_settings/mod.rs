@@ -1,13 +1,16 @@
 use super::*;
 use crate::profile_editor::PictureEdit;
+use selixyyap_model::boost::BoostOffer;
 use selixyyap_model::chat::{
         AuditLog, AuditQuery, Ban, BansAction, GuildSettings, Permission, PickedPicture,
         ServerPicture, ServerSettingsChange, ServerSettingsPage, SettingsSection,
     };
 
 mod audit_log;
+mod audit_title;
 mod bans;
 mod boost;
+mod checkout;
 mod engagement;
 mod expressions;
 mod invites;
@@ -44,6 +47,9 @@ pub use roles::{
     ROLE_ICON_LIMIT, ROLE_NAME_LIMIT, RoleConfirm, RoleDraft, RoleLock, RoleRules, RoleTab,
     RolesPage,
 };
+mod emoji_drop;
+mod template;
+pub use template::{TemplateInput, TemplatePage};
 pub use safety::{FILTER_ALL, HIGHEST_VERIFICATION, MfaRule, SafetyChoice, SafetyPage};
 
 #[derive(Clone, Debug)]
@@ -56,6 +62,7 @@ pub struct ServerSettings {
     pub error: Option<String>,
     pub nudge: u32,
     pub ownership: Option<Ownership>,
+    pub boost_offer: Option<Result<BoostOffer, String>>,
 }
 
 #[derive(Clone, Debug)]
@@ -71,6 +78,7 @@ pub enum Page {
     Safety(SafetyPage),
     AuditLog(Box<AuditLogPage>),
     Bans(Box<BansPage>),
+    Template(Box<TemplatePage>),
 }
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
@@ -103,6 +111,7 @@ impl ServerSettings {
             Page::Engagement(page) => page.change(),
             Page::BoostPerks(page) => page.change(),
             Page::Roles(page) => page.change(),
+            Page::Template(page) => page.change(),
             Page::Emoji(_)
             | Page::Stickers(_)
             | Page::Members(_)
@@ -130,6 +139,7 @@ impl ServerSettings {
         match self.page.as_ref()? {
             Page::Profile(page) => page.problem(),
             Page::Roles(page) => page.problem(),
+            Page::Template(page) => page.problem(),
             Page::Engagement(_)
             | Page::BoostPerks(_)
             | Page::Emoji(_)
@@ -191,6 +201,9 @@ impl Application {
         if self.may(server, Permission::Ban) || self.may(server, Permission::ViewAuditLog) {
             sections.push(SettingsSection::Bans);
         }
+        if self.may(server, Permission::ManageServer) {
+            sections.push(SettingsSection::Template);
+        }
         sections
     }
 
@@ -218,6 +231,7 @@ impl Application {
             error: None,
             nudge: 0,
             ownership: None,
+            boost_offer: None,
         });
         load(server, section)
     }
@@ -361,8 +375,10 @@ impl Application {
     }
 
     pub(super) fn write_server_setting(&mut self, field: SettingsText, text: String) {
-        if let Some(Page::Profile(page)) = self.editable_page() {
-            page.write(field, text);
+        match self.editable_page() {
+            Some(Page::Profile(page)) => page.write(field, text),
+            Some(Page::Template(page)) => page.write(field, text),
+            _ => {}
         }
     }
 
@@ -787,6 +803,7 @@ impl Application {
             Some(Page::Engagement(page)) => *page = EngagementPage::new(page.original.clone()),
             Some(Page::BoostPerks(page)) => *page = BoostPage::new(page.original.clone()),
             Some(Page::Roles(page)) => page.undo(),
+            Some(Page::Template(page)) => **page = TemplatePage::new(page.template.take()),
             Some(
                 Page::Emoji(_)
                 | Page::Stickers(_)
@@ -847,6 +864,9 @@ impl Application {
                 };
             }
             Err(error) => {
+                if let Some(Page::Template(page)) = &mut settings.page {
+                    page.busy = false;
+                }
                 if let Some(Page::Safety(page)) = &mut settings.page {
                     page.choosing = None;
                 }
@@ -876,7 +896,8 @@ impl Application {
                 | Page::Members(_)
                 | Page::Roles(_)
                 | Page::AuditLog(_)
-                | Page::Bans(_),
+                | Page::Bans(_)
+                | Page::Template(_),
             )
             | None => {}
         }
@@ -932,6 +953,21 @@ impl Application {
         let _ = (server, voice);
         vec![]
     }
+
+    pub fn settings_category(&self, server: &str, channel: &str) -> Option<String> {
+        #[cfg(feature = "discord")]
+        if let Some((known, _, _)) = self.discord_place(server) {
+            let parent = known
+                .text_channels
+                .iter()
+                .find(|listed| listed.id == channel)?
+                .parent
+                .as_deref()?;
+            return Some(known.categories.get(parent)?.name.clone());
+        }
+        let _ = (server, channel);
+        None
+    }
 }
 
 impl Page {
@@ -966,6 +1002,9 @@ impl Page {
             }
             (SettingsSection::Bans, ServerSettingsPage::Bans(bans)) => {
                 Self::Bans(Box::new(BansPage::new(bans)))
+            }
+            (SettingsSection::Template, ServerSettingsPage::Template(template)) => {
+                Self::Template(Box::new(TemplatePage::new(template)))
             }
             _ => return None,
         })

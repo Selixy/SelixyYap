@@ -1,118 +1,91 @@
 # Plugins
 
-A plugin is a separate program SelixyYap starts and talks to. None is part
-of SelixyYap: nothing of one runs, or is even looked for, until it is added
-and switched on. Settings, Plugins (Other group) has a search over the known
-ones, one line each, under Installed or Available. Add opens a menu: Import a
-ZIP takes a plugin the person picks, when the ZIP holds a known plugin's
-program. The whole plugin comes: its program, the libraries and files beside it
-(the ZIP's top folder is left out), and its translations. They go to
-`<data dir>/plugins/<id>/`, off. Libraries are found beside the program, on
-Windows as on Linux (`LD_LIBRARY_PATH`). Add on a plugin
-that isn't kept looks for its program beside SelixyYap, in the plugins folder
-or on the PATH. No download yet: the catalogue comes later.
+A plugin is a separate program that talks to SelixyYap through the
+[plugin contract](../plugins/writing.md). Three rules hold:
 
-## The messengers
+- Without a plugin added and switched on, SelixyYap is the Discord client and
+  nothing else: no element, setting, key, process or file of a plugin feature.
+- A plugin only talks to the contract, and is given only what the
+  capabilities it declares ask for.
+- SelixyYap's code knows no plugin by name
+  (`crates/common/plugins/tests/vanilla.rs` checks it).
 
-WhatsApp, Messenger, Instagram and LinkedIn are plugins too (`selixy-whatsapp`,
-`selixy-messenger`, `selixy-instagram`, `selixy-linkedin`). Each speaks the
-messenger protocol (`Protocol::Messenger`) and is run by the core
-(`docs/bridges.md`), not by the client; the client only switches it on or off,
-and tells the core (`Action::BridgePluginChanged`). Its data lives in its own
-folder, `plugins/<id>/`, so switching a plugin off keeps its conversations on
-this computer and removes nothing.
+## The page
 
-## The space
+User settings, Other, Plugins. It has a search (name, id, description) over
+the plugins described under `<data folder>/plugins/`, listed under Installed
+or Available, one row each: name, id, description, the program's path once
+added, the state (Not added, Off, On, File missing), then Add or the Enable
+switch. With no description there, both lists are empty.
 
-`crates/selixyyap-iced/src/engine/bridge/plugins/` holds what every plugin shares:
+- **Add** on a row keeps the program beside the description file, off. When it
+  isn't there, the row says where to put it. Nothing is downloaded or built.
+- **Add** at the top opens a menu with Import a ZIP: the ZIP must hold a
+  program and its description file. The folder holding them is copied whole
+  (libraries, files, `lang/`) to `<data folder>/plugins/<id>/`, off. A file
+  may be 512 MiB at most, the whole 2 GiB.
 
-- `Plugin`: id, name, a sentence of description, the binary's name, the
-  protocol it speaks, how to use it. `plugins::known()` lists them; a new
-  plugin is one more entry and, if its protocol is new, one more `Protocol`
-  with its adapter beside `words.rs`.
-- `Kept` (`layout.json`, key `plugins`, by id): the binary found when it was
-  added, and whether it is on. `Status` (not added, added and off, on,
-  binary gone) is derived from it.
-- `Plugins` (a field of `App`): the programs running. Started by the first
-  thing that needs one, never polled, stopped when switched off (the root's
-  `Pref::Plugins`) and dropped with the app.
-- `find`: where a binary is looked for, in this order: next to the
-  executable, `<data folder>/plugins/`, the `PATH`. Nothing is downloaded or
-  built by SelixyYap; when it isn't found, the card says where to put it.
+## What is kept
 
-Settings, Plugins shows a card for each: its name, what it does, its status
-and the binary's path, then **Add** (looks for the binary and keeps it,
-off) and, once added, the **Enable** switch with what the plugin does for
-you. The setting that used to be Messages' Complete words is that switch.
+`layout.json`, key `plugins`, by id: `binary` (the path kept) and `active`.
+The translations of the plugins that are on are read from
+`<data folder>/plugins/<id>/lang/<code>/LC_MESSAGES/*.po`.
 
-## SelixyFastWrite (word prediction)
+Only one plugin of a capability is on: switching one on switches the others
+off.
 
-[SelixyFastWrite](https://github.com/Selixy/SelixyFastWrite) is the word
-prediction, a project of its own (a Rust library and the `selixy-fast-write`
-binary, GPL-3.0-or-later; its lists are CC BY-SA 4.0). To use it, build it
-(`cargo build --release`) and put `target/release/selixy-fast-write` next
-to the SelixyYap executable, in `<data folder>/plugins/` or on the `PATH`,
-then Settings, Plugins, Add, Enable. The data folder given to it is
-`<data folder>/plugins/selixy-fast-write/`, where it keeps what it learns.
+The other messengers (WhatsApp, Messenger, Instagram, LinkedIn) have no
+description file and are not listed: the window does not run their programs
+([bridges](../bridges.md)).
 
-### Protocol
+## Completion while typing
 
-JSON lines on the binary's stdin and stdout (`plugins/words.rs`,
-`plugins/process.rs`); the full protocol is SelixyFastWrite's
-`docs/protocol.md`. SelixyYap sends `hello` (the answer must carry
-`protocol: 1`), `suggest` (text, caret in bytes, the spelling languages, the
-language chosen with Alt+Left and Alt+Right if any) as the caret moves, and
-`learn` (the text) when a message is sent. One reader thread forwards the
-lines, so waiting for an answer blocks and never polls; an answer later
-than 250 ms (3 s for the first, which reads the lists) is let go, and a
-plugin that fails isn't started again for ten seconds. Each request has an
-id; a late answer to an earlier one is dropped.
+With a plugin of capability `words` on, while you write in the composer, a
+message's edit, a thread's composer or the message of a new thread or forum
+post, a small bubble just over the word shows what it proposes. The bubble
+takes at most three words.
 
-### The bubble
+- Tab takes the lit word and puts it in place of the whole typed word, with
+  a space after it. A click takes one too.
+- Alt+Down and Alt+Up light the next or the previous one, going round.
+- Escape closes the bubble until the word changes.
+- With more than one spelling language, Alt+Right and Alt+Left change the
+  language of the words (all of them mixed, then each one, going round),
+  named over the words (`FR`, `EN`, or `FR · EN` when mixed). The choice
+  lasts while the field lives.
+- Every other key keeps its work in the field: Enter sends, the arrows move.
+- The lists of `@` and `#` mentions, `:emoji` and `/` commands come first:
+  the words show only when none of them is open, and Tab then belongs to the
+  list. Nothing is asked while a command is written.
 
-With the plugin on, while you write, a small bubble just over the word
-proposes up to three words: the word being typed, finished or corrected,
-and, right after a space, the words you usually write next. It covers the
-composer, a message's edit, a thread's composer and the New Thread and New
-Post forms, beside [spelling](spelling.md).
+## Learning
 
-- From two letters on, the bubble lists the likeliest words for them,
-  slips and missing accents forgiven.
-- Tab takes the lit word and puts it in place of the whole typed word, the
-  first letter's case kept. Alt+Down and Alt+Up light the next or the
-  previous one, going round; a click takes one; Escape closes the bubble
-  until the word changes. With more than one spelling language chosen,
-  Alt+Right and Alt+Left change the language of the words (all of them
-  mixed, then each one, going round), named over the words (`FR`, `EN`, or
-  `FR · EN` when mixed); the choice lasts for the session. Every other key,
-  the arrows among them, keeps its work in the field (Up in an empty
-  composer still edits the last message; Alt+Up with no bubble still steps
-  into the messages).
-- None of it for a link, a mention, an emoji name, a channel, a command,
-  code between backticks or a word touching a digit, nor while a command is
-  written. The lists of `@` and `#` mentions, `:emoji` and `/` commands come
-  first: the words show only when none of them is open (`suggest.rs`,
-  `Shown::Words`), and Tab, Enter and the arrows then belong to that list.
-- Switched off or absent, there is no bubble and no prediction code runs.
+With a plugin of capability `learn` on, each message sent from the composer or
+a thread is given to it. Commands and edits are not.
 
-`Field::bubble` (`crates/selixyyap-iced-kit/src/bubble.rs`) opens the popup in
-iced's overlay layer, its left edge at the word's start as the field's
-text layout places it, its foot above the line (below it when there is no
-room), as wide as the longest word. The content is built by `suggest.rs`
-(`bubble`): a rounded raised panel with Discord's popout shadow, three
-26 px rows each holding its word centred in a box of the row's height, the
-lit row highlighted and showing `Tab`, the language label over them. The
-words come from `words_moved` (`suggest.rs`), which asks the plugin.
+## Processes
 
-### What it learns
+The calls run on a background thread, never on the window's. A program starts
+at the first request. An answer later than 250 ms (3 s for the first) is
+cancelled, and a plugin that fails isn't started again for ten seconds. It
+stops when switched off, or with SelixyYap: its input closes, and it is killed
+if it is still there 200 ms later.
 
-Each message sent (the composer and the thread's) is sent to the plugin,
-which keeps what it learns in its own folder, on this computer. Nothing
-leaves the machine. Messages of encrypted rooms teach it too, in clear in
-that folder.
+## Where the code is
 
-### Latency
+- `crates/common/plugins`: the contract, the catalogue, the state, finding and
+  importing.
+- `crates/common/words`: the plugins' processes and the bubble's state.
+- `crates/gpui/zones/words`: the bubble and its keys.
+- `crates/gpui/zones/session`: the processes the fields share, and learning.
+- `crates/gpui/screens/settings/src/pages/general/apps/plugins`: the page.
 
-The call is a round trip on two pipes. Measured with the real binary:
-`cargo test -p selixyyap-iced --profile fast plugins -- --ignored --nocapture`
-with `SELIXY_FAST_WRITE_BIN` set (see the commit message for the numbers).
+## Checking a real word predictor
+
+[SelixyFastWrite](https://github.com/Selixy/SelixyFastWrite) is a separate
+project. The test below runs its binary through the host:
+
+```sh
+SELIXY_FAST_WRITE_BIN=/path/to/selixy-fast-write \
+  nix develop path:./nix --command cargo test -p selixyyap-words -- --include-ignored
+```

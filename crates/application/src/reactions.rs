@@ -49,15 +49,15 @@ impl ReactionsWindow {
 }
 
 impl AppState {
-    pub fn reaction_tip(&self) -> Option<(&ReactionTip, &Reaction)> {
+    pub fn reaction_tip(&self) -> Option<(&ReactionTip, usize)> {
         let (item, key) = self.hovered_reaction.as_ref()?;
-        let reaction = self.reaction(item, key)?;
+        let count = self.tip_count(item, key)?;
         let tip = self
             .reaction_tips
             .iter()
             .find(|tip| &tip.item == item && &tip.key == key)?;
         tip.names.as_ref().filter(|names| !names.is_empty())?;
-        Some((tip, reaction))
+        Some((tip, count))
     }
 
     pub fn window_reactions(&self) -> Vec<&Reaction> {
@@ -112,11 +112,7 @@ impl Application {
         let Some(room) = self.state.room_of(&item).cloned() else {
             return vec![];
         };
-        let Some(count) = self
-            .state
-            .reaction(&item, &key)
-            .map(|reaction| reaction.count)
-        else {
+        let Some(count) = self.state.tip_count(&item, &key) else {
             return vec![];
         };
         let tips = &mut self.state.reaction_tips;
@@ -144,13 +140,10 @@ impl Application {
         if self.state.preview {
             return vec![];
         }
-        vec![Effect::Backend(Command::Reactors {
-            room,
-            item,
-            key,
-            after: None,
-            limit: TIP_PEOPLE,
-        })]
+        voter_tips::tip_request(room, item, key)
+            .map(Effect::Backend)
+            .into_iter()
+            .collect()
     }
 
     pub(super) fn show_reactions(&mut self, item: String, key: Option<String>) -> Vec<Effect> {
@@ -292,11 +285,10 @@ impl Application {
         }
         if limit == TIP_PEOPLE
             && after.is_none()
-            && let Some(tip) = self
-                .state
-                .reaction_tips
-                .iter_mut()
-                .find(|tip| tip.item == item && tip.key == key)
+            && let Some(tip) = self.state.reaction_tips.iter_mut().find(|tip| {
+                let asked = voter_tips::voter_answer(&tip.key).unwrap_or(&tip.key);
+                tip.item == item && asked == key
+            })
         {
             tip.names = result.ok().map(|people| {
                 people

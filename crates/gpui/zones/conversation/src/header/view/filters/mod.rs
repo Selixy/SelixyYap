@@ -6,21 +6,27 @@ use gpui::{
     ParentElement, Styled, Window, deferred, div, px,
 };
 use selixyyap_core::{chat::ChatMember, i18n::tr};
-use selixyyap_gpui_kit::{TextInput, color, floating_surface, metrics, theme};
+use selixyyap_gpui_kit::{
+    TextInput, border_subtle, color, floating_surface, metrics, popout_shadow, theme,
+};
 
 const FROM: &str = "de:";
 
 fn panel(title: &str, rows: Vec<AnyElement>, cx: &App) -> AnyElement {
     let theme = theme(cx);
     let title = div()
+        .flex()
+        .items_center()
+        .h(px(metrics::FILTERS_HEADING_HEIGHT))
         .px(px(metrics::SPACE_XS))
-        .pb(px(metrics::SPACE_XS))
         .text_size(px(metrics::TIME_TEXT_SIZE))
         .line_height(px(metrics::TINY_LINE_HEIGHT))
         .font_weight(FontWeight::SEMIBOLD)
         .text_color(color(theme.secondary))
         .child(title.to_owned());
     let surface = floating_surface(cx)
+        .border_color(color(border_subtle(cx)))
+        .shadow(vec![popout_shadow()])
         .occlude()
         .absolute()
         .top(px(metrics::FILTERS_TOP))

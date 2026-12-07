@@ -87,8 +87,6 @@ pub(super) fn game(
                 .child(
                     div()
                         .truncate()
-                        .relative()
-                        .top(px(metrics::ACTIVE_SMALL_TEXT_DROP))
                         .text_size(px(metrics::SMALL_TEXT_SIZE))
                         .line_height(px(metrics::SMALL_LINE_HEIGHT))
                         .font_weight(FontWeight::SEMIBOLD)

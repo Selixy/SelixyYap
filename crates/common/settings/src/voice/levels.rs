@@ -1,6 +1,24 @@
-use selixyyap_core::push_to_talk::MOST_RELEASE_DELAY;
+use selixyyap_core::{noise, push_to_talk::MOST_RELEASE_DELAY};
+use selixyyap_layout::Voice;
 
 use crate::{Desk, VoiceChange, set_volume};
+
+pub const SENSITIVITY_RANGE: u32 = -noise::LOWEST_SENSITIVITY as u32;
+
+pub fn set_sensitivity(voice: &mut Voice, value: u32) -> i32 {
+    let decibels = value.min(SENSITIVITY_RANGE) as i32 - SENSITIVITY_RANGE as i32;
+    voice.input_sensitivity = Some(decibels);
+    noise::set_sensitivity(decibels as f32);
+    decibels
+}
+
+pub fn sensitivity_value(voice: &Voice) -> u32 {
+    let decibels = voice
+        .input_sensitivity
+        .unwrap_or(noise::DEFAULT_SENSITIVITY as i32);
+    let range = SENSITIVITY_RANGE as i32;
+    (decibels + range).clamp(0, range) as u32
+}
 
 impl Desk<'_> {
     pub(super) fn level(&mut self, change: VoiceChange) {
@@ -13,9 +31,7 @@ impl Desk<'_> {
                 }
             }
             VoiceChange::Sensitivity(value, done) => {
-                let decibels = value as i32 - 80;
-                voice.input_sensitivity = Some(decibels);
-                selixyyap_core::noise::set_sensitivity(decibels as f32);
+                let decibels = set_sensitivity(voice, value);
                 if done {
                     self.keep("input_sensitivity", decibels);
                 }
@@ -50,5 +66,20 @@ impl Desk<'_> {
         if let Some(decibels) = voice.input_sensitivity {
             self.keep("input_sensitivity", decibels);
         }
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn the_sensitivity_slider_runs_from_minus_100_to_0_decibels_as_in_discord() {
+        let mut voice = Voice::default();
+        assert_eq!(sensitivity_value(&voice), 40);
+        assert_eq!(set_sensitivity(&mut voice, 0), -100);
+        assert_eq!(set_sensitivity(&mut voice, 40), -60);
+        assert_eq!(set_sensitivity(&mut voice, 100), 0);
+        assert_eq!(sensitivity_value(&voice), 100);
     }
 }

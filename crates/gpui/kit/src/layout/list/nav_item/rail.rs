@@ -1,9 +1,11 @@
-use gpui::{App, IntoElement, ParentElement, RenderOnce, Styled, Window, div, px};
+use gpui::prelude::FluentBuilder;
+use gpui::{App, Div, Hsla, IntoElement, ParentElement, RenderOnce, Styled, Window, div, px};
 
-use super::{NavSub, view::row};
+use super::{
+    NavSub,
+    view::{ROW_PAD, row},
+};
 use crate::{color, metrics, theme};
-
-const TRACK_TOP: f32 = (metrics::NAV_ITEM_HEIGHT - metrics::NAV_LINE_HEIGHT) / 2.0;
 
 #[derive(IntoElement)]
 pub struct NavRail {
@@ -16,36 +18,31 @@ impl NavRail {
     }
 }
 
+fn rule((first, last): (bool, bool), ink: Hsla) -> Div {
+    div()
+        .absolute()
+        .left(px(0.))
+        .top(px(if first { ROW_PAD } else { 0. }))
+        .bottom(px(if last { ROW_PAD } else { 0. }))
+        .w(px(metrics::NAV_SUB_RULE))
+        .bg(ink)
+}
+
 impl RenderOnce for NavRail {
     fn render(self, _window: &mut Window, cx: &mut App) -> impl IntoElement {
         let theme = theme(cx);
-        let count = self.subs.len();
-        let selected = self.subs.iter().position(|sub| sub.is_selected());
-        let track = (count.saturating_sub(1) as f32) * metrics::NAV_ITEM_HEIGHT
-            + metrics::NAV_LINE_HEIGHT;
+        let last = self.subs.len().saturating_sub(1);
+        let (line, mark) = (color(theme.line), color(theme.text));
         div()
-            .relative()
             .flex()
             .flex_col()
             .w_full()
-            .child(
-                div()
-                    .absolute()
-                    .left(px(0.))
-                    .top(px(TRACK_TOP))
-                    .w(px(metrics::NAV_SUB_RULE))
-                    .h(px(track))
-                    .bg(color(theme.line)),
-            )
-            .children(selected.map(|index| {
-                div()
-                    .absolute()
-                    .left(px(0.))
-                    .top(px(TRACK_TOP + index as f32 * metrics::NAV_ITEM_HEIGHT))
-                    .w(px(metrics::NAV_SUB_RULE))
-                    .h(px(metrics::NAV_LINE_HEIGHT))
-                    .bg(color(theme.text))
+            .children(self.subs.into_iter().enumerate().map(|(index, sub)| {
+                let chosen = sub.is_selected();
+                row(sub, cx, false)
+                    .relative()
+                    .child(rule((index == 0, index == last), line))
+                    .when(chosen, |row| row.child(rule((true, true), mark)))
             }))
-            .children(self.subs.into_iter().map(|sub| row(sub, cx, false)))
     }
 }

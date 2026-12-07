@@ -10,6 +10,7 @@ Les zones de la fenêtre GPUI.
 - `conversation/` : l'en-tête, les messages et le composeur.
 - `side/` : les membres, la recherche, les épinglés, la carte d'une personne, les fils, les forums
   et la visionneuse.
+- `words/` : la bulle des mots proposés, partagée par la saisie et les fils.
 
 ## Comment
 

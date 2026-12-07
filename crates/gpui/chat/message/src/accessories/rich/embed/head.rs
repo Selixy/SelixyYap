@@ -8,21 +8,37 @@ use selixyyap_core::{
 };
 use selixyyap_gpui_kit::{color, metrics, theme};
 
-use crate::{accessories::rich::markdown::markdown, common::*};
+use crate::{
+    accessories::rich::{inked, mentioning},
+    common::*,
+};
 
 fn words(text: &str, size: f32) -> Option<gpui::Div> {
     (!text.is_empty()).then(|| div().text_size(px(size)).child(text.to_owned()))
 }
 
-fn title(ctx: &ChatContext, place: usize, embed: &Embed, cx: &App) -> Option<AnyElement> {
-    let title = words(&embed.title, metrics::TEXT_SIZE)?.font_weight(FontWeight::SEMIBOLD);
+fn title(
+    message: &ChatMessage,
+    ctx: &ChatContext,
+    place: usize,
+    embed: &Embed,
+    cx: &App,
+) -> Option<AnyElement> {
+    if embed.title.is_empty() {
+        return None;
+    }
+    let ink = color(match embed.url.is_empty() {
+        true => theme(cx).text,
+        false => theme(cx).link,
+    });
+    let id = SharedString::from(format!("embed-{place}-title"));
+    let words = inked(id, &embed.title, message, ctx, ink, cx);
+    let title = div().font_weight(FontWeight::SEMIBOLD).child(words);
     if embed.url.is_empty() {
         return Some(title.into_any_element());
     }
     let event = ChatEvent::Url(leave(&embed.title, &embed.url).into_owned());
-    let link = pressable(("embed-title", place), ctx, event)
-        .text_color(color(theme(cx).link))
-        .child(title);
+    let link = pressable(("embed-title", place), ctx, event).child(title);
     Some(link.into_any_element())
 }
 
@@ -39,12 +55,13 @@ pub(super) fn head(
     let description = (!embed.description.is_empty()).then(|| {
         let id = SharedString::from(format!("embed-{place}-description"));
         let size = metrics::SMALL_TEXT_SIZE;
-        markdown(id, &embed.description, message, ctx, size, cx).into_any_element()
+        let words = (embed.description.as_str(), &embed.description_mentions[..]);
+        mentioning(id, words, message, ctx, size, cx).into_any_element()
     });
     [
         provider.map(IntoElement::into_any_element),
         author.map(IntoElement::into_any_element),
-        title(ctx, place, embed, cx),
+        title(message, ctx, place, embed, cx),
         description,
     ]
     .into_iter()

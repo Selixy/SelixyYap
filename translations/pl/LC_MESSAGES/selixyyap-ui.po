@@ -3,14 +3,467 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language: pl\n"
 
+msgid "Add Reactions"
+msgstr "Dodawanie reakcji"
+
+msgid "Administrator"
+msgstr "Administrator"
+
+msgid "Advanced Permissions"
+msgstr "Uprawnienia zaawansowane"
+
+msgid "Allow members to change this server's name, switch regions, view all invites, add apps to this server and create and update AutoMod rules."
+msgstr "Pozwala członkom na zmianę nazwy i regionu serwera, wyświetlanie wszystkich zaproszeń, dodawanie aplikacji oraz tworzenie i aktualizowanie zasad systemu AutoMod."
+
+msgid "Allow members to create invite-only threads in this channel."
+msgstr "Pozwól członkom tworzyć na tym kanale wątki dostępne na zaproszenie."
+
+msgid "Allow members to create invite-only threads."
+msgstr "Pozwól członkom tworzyć wątki dostępne na zaproszenie."
+
+msgid "Allow members to create threads that everyone in a channel can view."
+msgstr "Pozwól członkom tworzyć wątki widoczne dla wszystkich na kanale."
+
+msgid "Allow members to create threads that everyone in this channel can view."
+msgstr "Pozwól członkom tworzyć wątki widoczne dla wszystkich na tym kanale."
+
+msgid "Allow members to send messages in text channels and create posts in forum channels."
+msgstr "Pozwala członkom wysyłać wiadomości na kanałach tekstowych i tworzyć posty na kanałach forum."
+
+msgid "Allow members to send messages in threads and in posts on forum channels."
+msgstr "Pozwala członkom wysyłać wiadomości w wątkach i postach na kanałach forum."
+
+msgid "Allow members to send messages in threads under this channel."
+msgstr "Pozwól członkom przesyłać wiadomości w wątkach na tym kanale."
+
+msgid "Allows apps that members have added to their account to post messages in this channel. When disabled, the messages will be private."
+msgstr "Pozwala aplikacjom, które członkowie dodali do swojego konta, na publikowanie wiadomości na tym kanale. Gdy opcja jest wyłączona, wiadomości będą prywatne."
+
+msgid "Allows apps that members have added to their account to post messages. When disabled, the messages will be private."
+msgstr "Pozwala aplikacjom, które członkowie dodali do swojego konta, na publikowanie wiadomości. Gdy opcja jest wyłączona, wiadomości będą prywatne."
+
+msgid "Allows links that members share to show embedded content in text channels."
+msgstr "Pozwala na wyświetlanie na kanałach tekstowych osadzonej zawartości z linków udostępnianych przez członków."
+
+msgid "Allows links that members share to show embedded content in this channel."
+msgstr "Pozwala na wyświetlanie na tym kanale osadzonej zawartości z linków udostępnianych przez członków."
+
+msgid "Allows members to add custom emoji, stickers, and sounds in this server."
+msgstr "Pozwala członkom na dodawanie niestandardowych emoji, naklejek i dźwięków na tym serwerze."
+
+msgid "Allows members to add new emoji reactions to a message in this channel. If this permission is disabled, members can still react using any existing reactions on a message."
+msgstr "Pozwala członkom na dodawanie nowych reakcji emoji w wiadomościach na tym kanale. Jeżeli uprawnienie jest wyłączone, członkowie mogą nadal reagować, ale posługując się wyłącznie dostępnymi reakcjami."
+
+msgid "Allows members to add new emoji reactions to a message. If this permission is disabled, members can still react using any existing reactions on a message."
+msgstr "Pozwala członkom na dodawanie nowych reakcji emoji w wiadomościach. Jeżeli uprawnienie jest wyłączone, członkowie mogą nadal reagować, ale posługując się wyłącznie dostępnymi reakcjami."
+
+msgid "Allows members to change the nicknames of other members."
+msgstr "Pozwala członkom na zmianę pseudonimów pozostałych członków."
+
+msgid "Allows members to change their own nickname, a custom name for just this server."
+msgstr "Pozwala członkom na zmianę własnego pseudonimu na tym serwerze."
+
+msgid "Allows members to change this channel’s name, description, and text settings. They can also delete the channel."
+msgstr "Pozwala członkom na zmianę nazwy, opisu oraz ustawień tekstowych kanału. Osoba mająca to uprawnienie może również usunąć kanał."
+
+msgid "Allows members to change this channel’s permissions."
+msgstr "Pozwala członkom na zmianę uprawnień związanych z tym kanałem."
+
+msgid "Allows members to create and edit voice channel status."
+msgstr "Pozwala członkom na tworzenie i edytowanie statusu kanału głosowego."
+
+msgid "Allows members to create new roles and edit or delete roles lower than their highest role. Also allows members to change permissions of individual channels that they have access to."
+msgstr "Pozwala członkom na tworzenie nowych ról, edytowanie i usuwanie ról niższych rangą od ich najwyższej roli, a także na zmianę uprawnień poszczególnych kanałów, do których mają dostęp."
+
+msgid "Allows members to create polls in this channel."
+msgstr "Pozwala członkom na tworzenie ankiet na tym kanale."
+
+msgid "Allows members to create, edit, or delete channels."
+msgstr "Pozwala członkom na tworzenie, edytowanie i usuwanie kanałów."
+
+msgid "Allows members to create, edit, or delete webhooks in this channel, which can post messages from other apps or sites."
+msgstr "Pozwala członkom na tworzenie, edytowanie i usuwanie webhooków, które mogą zamieszczać wiadomości z innych aplikacji lub stron (na tym kanale)."
+
+msgid "Allows members to create, edit, or delete webhooks, which can post messages from other apps or sites into this server."
+msgstr "Pozwala członkom na tworzenie, edytowanie i usuwanie webhooków, które mogą zamieszczać na tym serwerze wiadomości z innych aplikacji lub stron."
+
+msgid "Allows members to deafen other members in voice channels, which means they won’t be able to speak or hear others."
+msgstr "Pozwala członkom na wyłączanie dźwięku innym członkom na kanałach głosowych, co oznacza, że nie będą oni słyszani przez pozostałe osoby i sami nie będą nikogo słyszeć."
+
+msgid "Allows members to delete or remove embeds from messages by other members in this channel."
+msgstr "Pozwala członkom na usuwanie wiadomości innych członków lub usuwanie z nich osadzonych treści na tym kanale."
+
+msgid "Allows members to delete or remove embeds from messages by other members."
+msgstr "Pozwala członkom na usuwanie wiadomości innych członków lub usuwanie z nich osadzonych treści."
+
+msgid "Allows members to disconnect or move other members between voice channels that the member with this permission has access to."
+msgstr "Pozwala członkowi z tym uprawnieniem na rozłączenie lub przenoszenie pozostałych członków pomiędzy kanałami głosowymi, do których ma dostęp."
+
+msgid "Allows members to edit and cancel events."
+msgstr "Pozwala członkom na edytowanie i anulowanie wydarzeń."
+
+msgid "Allows members to edit or remove custom emoji, stickers, and sounds in this server."
+msgstr "Pozwala członkom na edytowanie lub usuwanie niestandardowych emoji, naklejek i dźwięków na tym serwerze."
+
+msgid "Allows members to invite new people to this server via a direct invite link to this channel."
+msgstr "Pozwala członkom na zapraszanie nowych osób na ten serwer za pośrednictwem bezpośredniego linka z zaproszeniem do tego kanału."
+
+msgid "Allows members to invite new people to this server."
+msgstr "Pozwala członkom na zapraszanie nowych osób na ten serwer."
+
+msgid "Allows members to join voice channels and hear others."
+msgstr "Pozwala członkom na dołączenie do kanałów głosowych i słyszenie pozostałych osób."
+
+msgid "Allows members to mute other members in voice channels for everyone."
+msgstr "Pozwala członkom na wyciszanie innych członków na kanałach głosowych tak, że nie będą słyszani przez nikogo."
+
+msgid "Allows members to permanently ban and delete the message history of other members from this server."
+msgstr "Pozwala członkom trwale banować i usuwać historię wiadomości innych członków z tego serwera."
+
+msgid "Allows members to pin or unpin any message in this channel."
+msgstr "Pozwala członkom przypinać lub odpinać dowolne wiadomości na tym kanale."
+
+msgid "Allows members to pin or unpin any message."
+msgstr "Pozwala członkom przypinać lub odpinać dowolne wiadomości."
+
+msgid "Allows members to read previous messages sent in channels. If this permission is disabled, members only see messages sent when they are online. This does not fully apply to threads and forum posts."
+msgstr "Pozwala członkom na czytanie poprzednich wiadomości wysłanych na kanałach. Jeżeli uprawnienie jest wyłączone, członkowie mogą widzieć tylko wiadomości wysłane w czasie, gdy są online. Nie ma to jednak pełnego zastosowania do wątków i postów na forum."
+
+msgid "Allows members to read previous messages sent in this channel. If this permission is disabled, members only see messages sent when they are online."
+msgstr "Pozwala członkom na czytanie poprzednich wiadomości wysłanych na tym kanale. Jeżeli uprawnienie jest wyłączone, członkowie mogą widzieć tylko wiadomości wysłane w czasie, gdy są online."
+
+msgid "Allows members to rename, delete, close, and turn on slow mode for threads and posts. They can also view private threads."
+msgstr "Pozwala członkom zmieniać nazwy wątków i postów oraz usuwać je i zamykać, a także włączać dla nich tryb wolny. Mogą oni również wyświetlać prywatne wątki."
+
+msgid "Allows members to rename, delete, close, and turn on slow mode for threads in this channel. They can also view private threads."
+msgstr "Pozwala członkom zmieniać nazwy wątków oraz usuwać je i zamykać, a także włączać dla nich tryb wolny na tym kanale. Mogą oni również wyświetlać prywatne wątki."
+
+msgid "Allows members to send messages in this channel without being affected by slowmode."
+msgstr "Pozwala członkom wysyłać wiadomości na tym kanale bez ograniczeń trybu powolnego."
+
+msgid "Allows members to send messages in this channel."
+msgstr "Pozwala członkom na przesyłanie wiadomości na tym kanale."
+
+msgid "Allows members to send messages without being affected by slowmode."
+msgstr "Pozwala członkom wysyłać wiadomości bez ograniczeń trybu powolnego."
+
+msgid "Allows members to send sounds from server soundboard."
+msgstr "Pozwala członkom wysyłać dźwięki z panelu dźwięków serwera."
+
+msgid "Allows members to send text-to-speech messages by starting a message with /tts. These messages can be heard by anyone focused on the channel."
+msgstr "Pozwala członkom na wysyłanie wiadomości TTS (zamiana tekstu na mowę), rozpoczynając wiadomość od /tts. Wiadomość będzie mogła zostać odsłuchana przez każdą osobę z aktywnym kanałem."
+
+msgid "Allows members to send text-to-speech messages in this channel by starting a message with /tts. These messages can be heard by anyone focused on this channel."
+msgstr "Pozwala członkom na wysyłanie wiadomości TTS (zamiana tekstu na mowę) na tym kanale, rozpoczynając wiadomość od /tts. Wiadomość będzie mogła zostać odsłuchana przez każdą osobę mającą aktywny ten kanał."
+
+msgid "Allows members to send voice messages in this channel. Requires the \"Attach Files\" permission as well."
+msgstr "Pozwala członkom na przesyłanie wiadomości głosowych na tym kanale. Wymaga również uprawnienia „Załączanie plików”."
+
+msgid "Allows members to send voice messages."
+msgstr "Pozwala członkom na przesyłanie wiadomości głosowych."
+
+msgid "Allows members to share their video, screen share, or stream a game in this server."
+msgstr "Pozwala członkom na udostępnianie filmów, współdzielenie ekranu lub streamowanie gry na tym serwerze."
+
+msgid "Allows members to speak in voice channels by simply talking. If this permission is disabled, members are required to use Push-to-talk. Good for controlling background noise or noisy members."
+msgstr "Pozwala członkom na wypowiedzi na kanałach głosowych bez konieczności wykonywania żadnych dodatkowych czynności. Jeżeli to uprawnienie jest wyłączone, członkowie muszą użyć funkcji Naciśnij i Mów. Jest to dobry sposób na kontrolowanie odgłosów w tle lub hałaśliwych osób."
+
+msgid "Allows members to talk in voice channels. If this permission is disabled, members are default muted until somebody with the “Mute Members” permission un-mutes them."
+msgstr "Pozwala członkom na rozmowę na kanałach głosowych. Jeżeli to uprawnienie jest wyłączone, członkowie są domyślnie wyciszeni do momentu, gdy jedna z osób mająca uprawnienie „Wyciszanie członków” włączy im głos."
+
+msgid "Allows members to upload files or media in text channels."
+msgstr "Pozwala członkom na przesyłanie plików lub elementów multimedialnych na kanałach tekstowych."
+
+msgid "Allows members to upload files or media in this channel."
+msgstr "Pozwala członkom na przesyłanie plików lub elementów multimedialnych na tym kanale."
+
+msgid "Allows members to use @everyone (everyone in the server) or @here (only online members in that channel). They can also @mention all roles, even if the role’s “Allow anyone to mention this role” permission is disabled."
+msgstr "Pozwala członkom na korzystanie z funkcji @everyone (wszystkie osoby na serwerze) lub @here (tylko członkowie będący online na konkretnym kanale). Można również stosować funkcję @wzmianki w stosunku do wszystkich ról, nawet w sytuacji, gdy wyłączone jest uprawnienie „Zezwól każdemu na wzmiankę o tej roli”."
+
+msgid "Allows members to use @everyone or @here (only online members) in this channel. They can also @mention all roles in this channel, even if the role’s “Allow anyone to mention this role” permission is disabled."
+msgstr "Pozwala członkom na korzystanie z funkcji @everyone lub @here (tylko członkowie będący online) na tym kanale. Można również stosować funkcję @wzmianki w stosunku do wszystkich ról, nawet w sytuacji, gdy na kanale wyłączone jest uprawnienie „Zezwól każdemu na wzmiankę o tej roli”."
+
+msgid "Allows members to use Activities in this channel."
+msgstr "Pozwala członkom na używanie aktywności na tym kanale."
+
+msgid "Allows members to use commands from applications in this channel, including slash commands and context menu commands."
+msgstr "Pozwala członkom używać poleceń aplikacji na tym kanale, w tym poleceń z ukośnikiem i z menu kontekstowego."
+
+msgid "Allows members to use commands from applications, including slash commands and context menu commands."
+msgstr "Pozwala członkom używać poleceń aplikacji, w tym poleceń z ukośnikiem i z menu kontekstowego."
+
+msgid "Allows members to use emoji from other servers in this channel, if they’re a Discord Nitro member."
+msgstr "Pozwala członkom będącym posiadaczami subskrypcji Discord Nitro na używanie na tym kanale emoji z innych serwerów."
+
+msgid "Allows members to use emoji from other servers, if they’re a Discord Nitro member."
+msgstr "Pozwala członkom będącym posiadaczami subskrypcji Discord Nitro na używanie emoji z innych serwerów."
+
+msgid "Allows members to use sounds from other servers, if they're a Discord Nitro member."
+msgstr "Pozwala członkom będącym posiadaczami subskrypcji Discord Nitro na używanie dźwięków z innych serwerów."
+
+msgid "Allows members to use stickers from other servers in this channel, if they’re a Discord Nitro member."
+msgstr "Pozwala członkom będącym posiadaczami subskrypcji Discord Nitro na używanie na tym kanale naklejek z innych serwerów."
+
+msgid "Allows members to use stickers from other servers, if they’re a Discord Nitro member."
+msgstr "Pozwala członkom będącym posiadaczami subskrypcji Discord Nitro na używanie naklejek z innych serwerów."
+
+msgid "Allows members to view a record of who made which changes in this server."
+msgstr "Pozwala członkom na przeglądanie rejestru zmian dokonywanych przez różne osoby na serwerze."
+
+msgid "Allows members to view channels by default (excluding private channels)."
+msgstr "Pozwala członkom na domyślne wyświetlanie kanałów (z wyjątkiem kanałów prywatnych)."
+
+msgid "Allows members to view this channel by default."
+msgstr "Pozwala członkom na domyślne wyświetlanie tego kanału."
+
+msgid "Allows members to view this channel by default. Disabling this for @everyone will make this channel private."
+msgstr "Pozwala członkom na domyślne wyświetlanie tego kanału. Po wyłączeniu opcji dla @everyone kanał stanie się prywatny."
+
+msgid "Apps Permissions"
+msgstr "Uprawnienia aplikacji"
+
+msgid "Ban Members"
+msgstr "Banowanie członków"
+
+msgid "Bypass Slowmode"
+msgstr "Pomiń tryb powolny"
+
+msgid "Change Nickname"
+msgstr "Zmiana pseudonimu"
+
+msgid "Connect"
+msgstr "Połącz"
+
+msgid "Create Expressions"
+msgstr "Twórz ekspresje"
+
+msgid "Create Polls"
+msgstr "Tworzenie ankiet"
+
+msgid "Create Private Threads"
+msgstr "Tworzenie prywatnych wątków"
+
+msgid "Create Public Threads"
+msgstr "Tworzenie publicznych wątków"
+
+msgid "Deafen Members"
+msgstr "Wyłączanie dźwięku członkom"
+
+msgid "Embed Links"
+msgstr "Wyświetlanie podglądu linku"
+
+msgid "Events Permissions"
+msgstr "Uprawnienia dot. wydarzeń"
+
+msgid "General Channel Permissions"
+msgstr "Uprawnienia ogólne kanału"
+
+msgid "General Server Permissions"
+msgstr "Uprawnienia ogólne serwera"
+
+msgid "Joined Discord (Newest first)"
+msgstr "Dołączył do Discorda (zaczynając od najnowszych)"
+
+msgid "Joined Discord (Oldest first)"
+msgstr "Dołączył do Discorda (zaczynając od najstarszych)"
+
+msgid "Kick will remove other members from this server. Kicked members will be able to rejoin if they have another invite. If the server enables Member Requirements, this permission enables the ability to approve or reject members who request to join."
+msgstr "Wyrzucenie usuwa innych członków z serwera. Wyrzuceni członkowie będą mogli dołączyć ponownie, jeżeli otrzymają kolejne zaproszenie. Jeśli na serwerze włączone są wymagania dotyczące członków, to uprawnienie pozwala zatwierdzać lub odrzucać członków, którzy chcą dołączyć."
+
+msgid "Kick, Approve, and Reject Members"
+msgstr "Wyrzucaj, zatwierdzaj i odrzucaj członków"
+
+msgid "Manage Channel"
+msgstr "Zarządzanie kanałem"
+
+msgid "Manage Channels"
+msgstr "Zarządzanie kanałami"
+
+msgid "Manage Events"
+msgstr "Zarządzaj wydarzeniami"
+
+msgid "Manage Expressions"
+msgstr "Zarządzanie wyrażeniami"
+
+msgid "Manage Nicknames"
+msgstr "Zarządzanie pseudonimami"
+
+msgid "Manage Permissions"
+msgstr "Zarządzanie uprawnieniami"
+
+msgid "Manage Server"
+msgstr "Zarządzanie serwerem"
+
+msgid "Manage Threads"
+msgstr "Zarządzaj wątkami"
+
+msgid "Manage Threads and Posts"
+msgstr "Zarządzanie wątkami i postami"
+
+msgid "Manage Webhooks"
+msgstr "Zarządzanie webhookami"
+
+msgid "Member Since (Newest first)"
+msgstr "Członek od (zaczynając od najnowszych)"
+
+msgid "Member Since (Oldest first)"
+msgstr "Członek od (zaczynając od najstarszych)"
+
+msgid "Membership Permissions"
+msgstr "Uprawnienia członkowskie"
+
+msgid "Move Members"
+msgstr "Przenoszenie członków"
+
+msgid "Mute Members"
+msgstr "Wyciszanie członków"
+
+msgid "Pin Messages"
+msgstr "Przypinanie wiadomości"
+
+msgid "Read Message History"
+msgstr "Czytanie historii czatu"
+
+msgid "Send Messages"
+msgstr "Wysyłanie wiadomości"
+
+msgid "Send Messages and Create Posts"
+msgstr "Wysyłanie wiadomości i tworzenie postów"
+
+msgid "Send Messages in Threads"
+msgstr "Wysyłanie wiadomości w wątkach"
+
+msgid "Send Messages in Threads and Posts"
+msgstr "Wysyłanie wiadomości w wątkach i postach"
+
+msgid "Send Text-to-Speech Messages"
+msgstr "Wysyłanie wiadomości TTS"
+
+msgid "Send Voice Messages"
+msgstr "Wyślij wiadomość głosową"
+
+msgid "Set Voice Channel Status"
+msgstr "Ustaw status kanału głosowego"
+
+msgid "Speak"
+msgstr "Mówienie"
+
+msgid "Text Channel Permissions"
+msgstr "Uprawnienia kanału tekstowego"
+
+msgid "Timeout Members"
+msgstr "Nałóż przerwę na członków"
+
+msgid "Use Activities"
+msgstr "Użyj aktywności"
+
+msgid "Use External Apps"
+msgstr "Używaj zewnętrznych aplikacji"
+
+msgid "Use External Emoji"
+msgstr "Używanie zewnętrznych emoji"
+
+msgid "Use External Sounds"
+msgstr "Użyj zewnętrznych dźwięków"
+
+msgid "Use Soundboard"
+msgstr "Użyj panelu dźwięków"
+
+msgid "Use Voice Activity"
+msgstr "Używanie Aktywności Głosowej"
+
+msgid "View Audit Log"
+msgstr "Wyświetlanie dziennika zdarzeń"
+
+msgid "View Channel"
+msgstr "Wyświetlanie kanału"
+
+msgid "View Channels"
+msgstr "Wyświetlanie kanałów"
+
+msgid "Voice Channel Permissions"
+msgstr "Uprawnienia kanału głosowego"
+
+msgid "When you put a user in timeout they will not be able to send messages in chat, reply within threads, react to messages, or speak in voice or Stage channels."
+msgstr "Po zastosowaniu wobec użytkownika przerwy nie będzie on mógł on wysyłać wiadomości na czacie, odpowiadać na wątki, reagować na wiadomości ani odzywać się na kanałach głosowych i kanałach podium."
+
+msgid "account.active_account"
+msgstr "Konto aktywne"
+
+msgid "account.add_an_account"
+msgstr "Dodaj konto"
+
+msgid "account.log_out"
+msgstr "Wyloguj się"
+
+msgid "account.manage_accounts"
+msgstr "Zarządzanie kontami"
+
 msgid "account.settings"
 msgstr "Ustawienia"
+
+msgid "account.switch_accounts"
+msgstr "Przełącz konta"
+
+msgid "active_now.in_a_voice_channel"
+msgstr "Na kanale głosowym"
+
+msgid "active_now.it_s_quiet_for_now"
+msgstr "Na razie jest cicho..."
+
+msgid "app.screens.manage_privacy"
+msgstr "Zarządzaj prywatnością"
+
+msgid "app.screens.view_all_activity"
+msgstr "Zobacz całą aktywność"
 
 msgid "bot_modal.choose_files"
 msgstr "Wybierz pliki"
 
+msgid "bot_modal.make_a_selection"
+msgstr "Dokonaj wyboru"
+
 msgid "bot_modal.submit"
 msgstr "Prześlij"
+
+msgid "browse_channels.search_channels"
+msgstr "Przeszukaj kanały"
+
+msgid "browse_channels.you_must_unfollow_this_category_to_add_o"
+msgstr "Musisz przestać śledzić tę kategorię, aby dodać lub usunąć konkretne kanały."
+
+msgid "call.details.end_to_end_encrypted"
+msgstr "Zabezpieczone szyfrowaniem end-to-end"
+
+msgid "call.details.voice_privacy_code"
+msgstr "Kod prywatności połączenia głosowego"
+
+msgid "call.device.input"
+msgstr "Urządzenie nagrywania"
+
+msgid "call.device.output"
+msgstr "Urządzenie odtwarzania"
+
+msgid "call.device.voice_settings"
+msgstr "Ustawienia głosu"
+
+msgid "call.dm.join_the_call"
+msgstr "Dołącz do rozmowy"
+
+msgid "call.dock.joining_voice"
+msgstr "Łączenie z serwerem RTC"
+
+msgid "call.dock.reconnecting_voice"
+msgstr "Łączenie z serwerem RTC"
+
+msgid "call.dock.voice_connected"
+msgstr "Nawiązano połączenie"
+
+msgid "call.dock.voice_disconnected"
+msgstr "Rozłączenie z kanału głosowego"
+
+msgid "call.layout.listening"
+msgstr "Słucha muzyki"
 
 msgid "call.layout.live"
 msgstr "NA ŻYWO"
@@ -18,23 +471,152 @@ msgstr "NA ŻYWO"
 msgid "call.layout.muted"
 msgstr "Wyciszone"
 
+msgid "call.person.user_volume"
+msgstr "Głośność użytkownika"
+
+msgid "call.share.source"
+msgstr "Źródło"
+
 msgid "call.share.switch"
 msgstr "przełącznik"
+
+msgid "call.soundboard.soundboard_disabled_when_deafened"
+msgstr "Panel dźwięków jest wyłączony po wyłączeniu dźwięku"
+
+msgid "call.soundboard.soundboard_disabled_when_server_muted"
+msgstr "Panel dźwięków jest wyłączony po wyciszeniu serwera"
+
+msgid "channel_settings.add"
+msgstr "Dodaj:"
+
+msgid "channel_settings.age_restricted_channel"
+msgstr "Kanał z ograniczeniami wiekowymi"
+
+msgid "channel_settings.by_making_a_category_private_only_select"
+msgstr "Po ustawieniu kategorii jako prywatnej tylko wybrani członkowie oraz osoby mające określone role będą mogli wyświetlać tę kategorię. Połączone kanały w tej kategorii będą automatycznie dostosowywać się do tego ustawienia."
+
+msgid "channel_settings.by_making_a_channel_private_only_select"
+msgstr "Po ustawieniu kanału jako prywatnego tylko wybrani członkowie oraz osoby mające określone role będą mogli wyświetlać ten kanał."
+
+msgid "channel_settings.by_making_a_channel_private_only_select_2"
+msgstr "Po ustawieniu kanału jako prywatnego tylko wybrani członkowie oraz osoby mające określone role będą mogli wyświetlać ten kanał lub łączyć się z nim."
+
+msgid "channel_settings.category_settings"
+msgstr "Ustawienia kategorii"
+
+msgid "channel_settings.channel_permissions"
+msgstr "Uprawnienia kanału"
+
+msgid "channel_settings.delete_category"
+msgstr "Usuń kategorię"
+
+msgid "channel_settings.delete_permission_settings"
+msgstr "Usuń ustawienia uprawnień"
+
+msgid "channel_settings.let_everyone_know_how_to_use_this_channe"
+msgstr "Daj wszystkim znać, jak korzystać z tego kanału!"
+
+msgid "channel_settings.okay"
+msgstr "OK"
+
+msgid "channel_settings.pretty_sure_you_don_t_want_to_do_this"
+msgstr "Raczej nie chcesz tego zrobić"
+
+msgid "channel_settings.private_category"
+msgstr "Prywatna kategoria"
+
+msgid "channel_settings.private_channel"
+msgstr "Kanał prywatny"
+
+msgid "channel_settings.role_member"
+msgstr "Rola/Członek"
+
+msgid "channel_settings.slowmode_1h"
+msgstr "1 godzina"
+
+msgid "channel_settings.slowmode_2h"
+msgstr "2 godziny"
+
+msgid "channel_settings.slowmode_6h"
+msgstr "6 godzin"
+
+msgid "channel_settings.sync_now"
+msgstr "Zsynchronizuj teraz"
+
+msgid "channel_settings.use_permissions_to_customize_who_can_do"
+msgstr "Użyj uprawnień do określenia co komu wolno w tej kategorii."
+
+msgid "channel_settings.use_permissions_to_customize_who_can_do_2"
+msgstr "Użyj uprawnień do określenia co komu wolno na tym kanale."
+
+msgid "common.1_hour"
+msgstr "1 godzina"
+
+msgid "common.4_hours"
+msgstr "4 godziny"
+
+msgid "common.add_reaction"
+msgstr "Dodaj reakcję"
 
 msgid "common.advanced"
 msgstr "Zaawansowane"
 
+msgid "common.appearance"
+msgstr "Wygląd"
+
 msgid "common.block"
 msgstr "Blokuj"
+
+msgid "common.boost_perks"
+msgstr "Korzyści ze wzmocnień"
 
 msgid "common.cancel"
 msgstr "Anuluj"
 
+msgid "common.category_name"
+msgstr "Nazwa kategorii"
+
+msgid "common.change_banner"
+msgstr "Zmień baner"
+
+msgid "common.change_custom_status"
+msgstr "Zmień status własny"
+
+msgid "common.change_server_icon"
+msgstr "Zmień ikonę serwera"
+
+msgid "common.channel"
+msgstr "Kanał"
+
+msgid "common.channel_name"
+msgstr "Nazwa kanału"
+
+msgid "common.click_to_add_a_note"
+msgstr "Kliknij, aby dodać notkę"
+
 msgid "common.close"
 msgstr "Zamknij"
 
+msgid "common.connecting"
+msgstr "Łączenie..."
+
+msgid "common.copied"
+msgstr "Skopiowano"
+
 msgid "common.copy"
 msgstr "Kopiuj"
+
+msgid "common.copy_link"
+msgstr "Kopiuj link"
+
+msgid "common.copy_user_id"
+msgstr "Kopiuj ID użytkownika"
+
+msgid "common.create_thread"
+msgstr "Utwórz wątek"
+
+msgid "common.custom_theme"
+msgstr "Niestandardowy motyw"
 
 msgid "common.dark"
 msgstr "Ciemny"
@@ -42,8 +624,17 @@ msgstr "Ciemny"
 msgid "common.default"
 msgstr "Domyślny"
 
+msgid "common.default_permissions"
+msgstr "Uprawnienia domyślne"
+
 msgid "common.delete"
 msgstr "Usuń"
+
+msgid "common.delete_message"
+msgstr "Usuń wiadomość"
+
+msgid "common.delete_server"
+msgstr "Usuń serwer"
 
 msgid "common.edit"
 msgstr "Edycja"
@@ -51,8 +642,26 @@ msgstr "Edycja"
 msgid "common.emoji"
 msgstr "Emotikony"
 
+msgid "common.end_poll_now"
+msgstr "Zakończ ankietę teraz"
+
+msgid "common.engagement"
+msgstr "Zaangażowanie"
+
 msgid "common.exit_full_screen"
 msgstr "zamknij pełny ekran"
+
+msgid "common.forward"
+msgstr "Przekaż dalej"
+
+msgid "common.full_screen"
+msgstr "Pełny ekran"
+
+msgid "common.keep_current_permissions"
+msgstr "Zachowaj bieżące uprawnienia"
+
+msgid "common.leave_voice"
+msgstr "Opuść kanał głosowy"
 
 msgid "common.light"
 msgstr "Jasny"
@@ -60,8 +669,14 @@ msgstr "Jasny"
 msgid "common.link"
 msgstr "link"
 
+msgid "common.mark_unread"
+msgstr "Oznacz jako nieprzeczytane"
+
 msgid "common.medium"
 msgstr "Średni"
+
+msgid "common.member_since"
+msgstr "Członek od"
 
 msgid "common.mute"
 msgstr "wyciszenie"
@@ -76,28 +691,85 @@ msgid "common.never"
 msgstr "Nigdy"
 
 msgid "common.new"
-msgstr "NOWE"
+msgstr "NOWOŚĆ"
 
 msgid "common.none"
 msgstr "Brak"
 
+msgid "common.note_only_visible_to_you"
+msgstr "Notka (widoczna wyłącznie dla Ciebie)"
+
 msgid "common.off"
 msgstr "Wyłączono"
+
+msgid "common.only_mentions"
+msgstr "Tylko @wzmianki"
 
 msgid "common.open"
 msgstr "otwórz"
 
+msgid "common.password"
+msgstr "Hasło"
+
 msgid "common.preview"
 msgstr "WERSJA TESTOWA"
+
+msgid "common.reconnect"
+msgstr "Połącz ponownie"
+
+msgid "common.reply"
+msgstr "Odpowiedz"
+
+msgid "common.roles_2"
+msgstr "Role"
+
+msgid "common.safety_setup"
+msgstr "Konfiguracja zabezpieczeń"
 
 msgid "common.search"
 msgstr "search"
 
+msgid "common.searching"
+msgstr "Wyszukiwanie…"
+
 msgid "common.send"
 msgstr "Wyślij"
 
+msgid "common.sending"
+msgstr "Wysyłanie..."
+
+msgid "common.server_profile"
+msgstr "Profil serwerowy"
+
+msgid "common.server_settings"
+msgstr "Ustawienia serwera"
+
+msgid "common.set_a_custom_status"
+msgstr "Ustaw status własny"
+
 msgid "common.show_more"
 msgstr "Pokaż więcej"
+
+msgid "common.soundboard"
+msgstr "Panel dźwięków"
+
+msgid "common.sounds"
+msgstr "Dźwięki"
+
+msgid "common.stop_watching"
+msgstr "Przestań oglądać"
+
+msgid "common.sync_permissions"
+msgstr "Synchronizuj uprawnienia"
+
+msgid "common.sync_permissions_2"
+msgstr "Zsynchronizować uprawnienia?"
+
+msgid "common.threads"
+msgstr "Wątki"
+
+msgid "common.transfer_ownership"
+msgstr "Przenieś własność"
 
 msgid "common.turn_off_camera"
 msgstr "Wyłącz kamerę"
@@ -111,20 +783,230 @@ msgstr "Nieznany"
 msgid "common.unmute"
 msgstr "wyłącz wyciszenie"
 
+msgid "common.upload_emoji"
+msgstr "Przesyłanie emoji"
+
+msgid "common.upload_sticker"
+msgstr "Prześlij naklejkę"
+
+msgid "common.watch_stream"
+msgstr "Oglądaj stream"
+
+msgid "common.wishlist"
+msgstr "Lista życzeń"
+
+msgid "common.you_cannot_modify_this_permission_becaus"
+msgstr "Nie możesz edytować tego uprawnienia, bo żadna z Twoich ról go nie ma."
+
+msgid "composer.cancel_reply"
+msgstr "Anuluj odpowiedź"
+
+msgid "composer.create_poll"
+msgstr "Utwórz ankietę"
+
 msgid "composer.cut"
 msgstr "Wytnij"
 
+msgid "composer.more_message_options"
+msgstr "Więcej opcji wiadomości"
+
 msgid "composer.more_options"
-msgstr "więcej opcji"
+msgstr "Więcej opcji"
+
+msgid "composer.open_gif_picker"
+msgstr "Otwórz wybieranie GIF-ów"
+
+msgid "composer.open_sticker_picker"
+msgstr "Otwórz wybór naklejek"
 
 msgid "composer.paste"
 msgstr "Wklej"
 
+msgid "composer.paste_plain"
+msgstr "Wklej jako zwykły tekst"
+
 msgid "composer.select_all"
 msgstr "Zaznacz wszystko"
 
+msgid "composer.send_message_button"
+msgstr "Przycisk Wyślij wiadomość"
+
+msgid "composer.slash_commands"
+msgstr "Polecenia z ukośnikiem"
+
+msgid "composer.spell_languages"
+msgstr "Języki"
+
+msgid "composer.spellcheck"
+msgstr "Sprawdzanie pisowni"
+
+msgid "composer.upload_a_file"
+msgstr "Prześlij plik"
+
+msgid "composer.use_apps"
+msgstr "Używaj aplikacji"
+
+msgid "composer.you_do_not_have_permission_to_send_messa"
+msgstr "Nie masz uprawnień do wysyłania wiadomości na tym kanale."
+
+msgid "connecting.connection_problems_let_us_know"
+msgstr "Problemy z połączeniem? Powiadom nas!"
+
+msgid "connecting.did_you_know"
+msgstr "Czy wiesz, że..."
+
+msgid "connecting.tip.a_red_mic_icon_means_that"
+msgstr "Czerwona ikona mikrofonu oznacza, że osoba została wyciszona przez administratora serwera."
+
+msgid "connecting.tip.adjust_color_saturation_in_accessibility_settings"
+msgstr "Dostosuj saturację kolorów w ustawieniach dostępności."
+
+msgid "connecting.tip.change_each_participants_volume_by_right"
+msgstr "Zmień głośność każdego z uczestników, klikając ich podczas rozmowy prawym przyciskiem myszy."
+
+msgid "connecting.tip.change_text_to_speech_speed_in"
+msgstr "Zmień prędkość zamiany tekstu na mowę w ustawieniach dostępności."
+
+msgid "connecting.tip.characters_like_and_will_narrow_quick"
+msgstr "Znaki takie jak @, #, ! i * pozwolą zawęzić wyniki szybkiego przełącznika."
+
+msgid "connecting.tip.click_a_server_name_in_the"
+msgstr "Kliknij nazwę serwera przy wybieraniu emoji, by ukryć emoji tego serwera."
+
+msgid "connecting.tip.click_the_compass_in_your_server"
+msgstr "Kliknij kompas na swojej liście serwerów, by znaleźć nowe serwery."
+
+msgid "connecting.tip.click_your_avatar_in_the_lower"
+msgstr "By ustawić status własny, kliknij swój awatar w lewym dolnym rogu."
+
+msgid "connecting.tip.customize_discords_appearance_in_the_user"
+msgstr "Dostosuj wygląd Discorda w menu ustawień użytkownika."
+
+msgid "connecting.tip.discord_started_as_a_game_company"
+msgstr "Założyliśmy Discorda jako studio gier – tworzyliśmy grę mobilną pod tytułem „Fates Forever”."
+
+msgid "connecting.tip.discord_was_almost_called_bonfire_before"
+msgstr "Niewiele brakowało, a nazwalibyśmy Discorda „Bonfire”. Miało być miło i przytulnie, jak przy ognisku."
+
+msgid "connecting.tip.discord_was_almost_called_wyvern_before"
+msgstr "Niewiele brakowało, a nazwalibyśmy Discorda „Wyvern”. Nie jesteśmy z tego szczególnie dumni."
+
+msgid "connecting.tip.discords_official_birthday_is_may_13"
+msgstr "Discord oficjalnie powstał 13 maja 2015 r."
+
+msgid "connecting.tip.drag_and_drop_servers_on_top"
+msgstr "Przeciągnij i upuść serwery jeden na drugi, by tworzyć foldery serwerów."
+
+msgid "connecting.tip.group_dms_can_have_up_to"
+msgstr "Prywatne rozmowy grupowe mogą obejmować do dziesięciorga członków."
+
+msgid "connecting.tip.hide_muted_channels_in_a_server"
+msgstr "Ukryj wyciszone kanały na serwerze, klikając prawym przyciskiem myszy w nazwę serwera."
+
+msgid "connecting.tip.highlight_text_in_your_chat_bar"
+msgstr "Zaznacz tekst w pasku czatu, by użyć pogrubienia, kursywy i nie tylko."
+
+msgid "connecting.tip.hover_a_gif_and_click_the"
+msgstr "Najedź na GIF i kliknij gwiazdkę, by zapisać go w ulubionych."
+
+msgid "connecting.tip.in_discords_early_days_light_theme"
+msgstr "W początkach Discorda dostępny był tylko jasny motyw. Ciemny motyw pojawił się dopiero w sierpniu 2015 r."
+
+msgid "connecting.tip.in_the_ancient_days_discord_started"
+msgstr "W starożytności Discord był tylko aplikacją przeglądarkową."
+
+msgid "connecting.tip.link_your_favorite_social_media_accounts"
+msgstr "Powiąż konta na swoich ulubionych mediach społecznościowych w ustawieniach połączonych kont."
+
+msgid "connecting.tip.make_images_accessible_to_everyone_add"
+msgstr "Spraw, aby obrazy były dostępne dla wszystkich. Dodaj opis podczas przesyłania."
+
+msgid "connecting.tip.make_roles_with_unique_colors_easier"
+msgstr "Utwórz role z własnymi kolorami w ustawieniach dostępności, aby ułatwić czytanie."
+
+msgid "connecting.tip.no_keyboard_enable_the_send_message"
+msgstr "Nie masz klawiatury? Włącz przycisk wysyłania wiadomości w ustawieniach wyglądu, aby rozmawiać."
+
+msgid "connecting.tip.our_mascot_wumpus_was_originally_created"
+msgstr "Nasza maskotka, Wumpus, powstała początkowo jako postać bez znajomych :("
+
+msgid "connecting.tip.our_old_partner_mascot_was_an"
+msgstr "Naszą dawną maskotką partnerów był elf o imieniu Springle. Przeszedł niedawno na emeryturę."
+
+msgid "connecting.tip.pick_light_or_dark_theme_in"
+msgstr "Wybierz ciemny lub jasny motyw w ustawieniach wyglądu."
+
+msgid "connecting.tip.right_click_to_pin_messages_in"
+msgstr "Kliknij wiadomości prawym przyciskiem myszy, by je przypiąć w kanale lub prywatnych wiadomościach w celu zapisania ich na później."
+
+msgid "connecting.tip.scale_chat_font_size_in_accessibility"
+msgstr "Dostosuj rozmiar czcionki czatu w ustawieniach dostępności."
+
+msgid "connecting.tip.share_what_youre_playing_by_using"
+msgstr "Podziel się tym, w co grasz, korzystając z ustawień aktywności w grach."
+
+msgid "connecting.tip.the_character_on_our_404_page"
+msgstr "Postać na naszej stronie 404 to robo-chomik o imieniu Nelly."
+
+msgid "connecting.tip.the_top_most_role_for_a"
+msgstr "Za kolor użytkownika odpowiada jego najwyższa rola."
+
+msgid "connecting.tip.there_are_a_bunch_of_hidden"
+msgstr "Ukryliśmy w aplikacji różne „Easter eggi”, które wyskakują, gdy kliknie się coś konkretnego..."
+
+msgid "connecting.tip.theres_a_very_small_and_we"
+msgstr "Istnieje niewielka – naprawdę bardzo niewielka – szansa, że gdy do kogoś zadzwonisz, usłyszysz tajny sygnał. Powodzenia!"
+
+msgid "connecting.tip.turn_off_animations_with_reduced_motion"
+msgstr "Wyłącz animacje przy pomocy opcji Redukcja ruchu w ustawieniach dostępności."
+
+msgid "connecting.tip.type_a_plus_sign_before_an"
+msgstr "Wpisz znak plus przed emoji, by zamienić je w reakcję."
+
+msgid "connecting.tip.type_gif_anything_to_find_a"
+msgstr "Wpisz /gif i dowolne słowo, aby znaleźć GIF-a na ten temat!"
+
+msgid "connecting.tip.we_came_up_with_the_idea"
+msgstr "Wpadliśmy na pomysł Discord Nitro, jedząc ziemniaczki na śniadanie."
+
+msgid "connecting.tip.you_can_create_channel_categories_to"
+msgstr "Możesz tworzyć kategorie kanałów, by grupować i organizować swoje kanały."
+
+msgid "connecting.tip.you_can_drag_and_drop_files"
+msgstr "Możesz przeciągać i upuszczać pliki na Discorda, by je przesłać."
+
+msgid "connecting.tip.you_can_join_up_to_100"
+msgstr "Możesz dołączyć nawet do 100 serwerów, 200 z Nitro!"
+
+msgid "connecting.tip.you_can_temporarily_mute_a_server"
+msgstr "Możesz tymczasowo wyciszyć serwer lub kanał, klikając prawym przyciskiem myszy."
+
+msgid "connecting.tip.you_can_type_nick_to_quickly"
+msgstr "Możesz wpisać /nick, by szybko zmienić swój pseudonim na serwerze."
+
+msgid "connecting.tip.you_can_type_tableflip_and_unflip"
+msgstr "Możesz wpisać /tableflip i /unflip, by urozmaicić swoje wiadomości."
+
+msgid "connecting.tip.you_can_type_to_view_bot"
+msgstr "Możesz wpisać /, aby wyświetlić komendy dla botów i inne wbudowane komendy"
+
+msgid "connecting.tip.you_can_use_streamer_mode_to"
+msgstr "Możesz skorzystać z trybu streamowania, by ukryć szczegóły osobiste podczas streamowania."
+
+msgid "connecting.tweet_us"
+msgstr "Tweetnij do nas"
+
+msgid "contacts.add.description"
+msgstr "Możesz dodać znajomych za pomocą ich nazwy użytkownika Discorda."
+
+msgid "contacts.header.new_group_dm"
+msgstr "Nowa prywatna rozmowa grupowa"
+
 msgid "contacts.requests.new"
 msgstr "NOWE"
+
+msgid "dialogs.are_you_sure_you_want_to_delete_this_mes"
+msgstr "Na pewno usunąć tę wiadomość?"
 
 msgid "dialogs.go_back"
 msgstr "Wróć"
@@ -132,26 +1014,449 @@ msgstr "Wróć"
 msgid "edit.cancel"
 msgstr "Anuluj"
 
+msgid "emoji.flags"
+msgstr "Flagi"
+
 msgid "emoji.food_drink"
 msgstr "Kulinaria"
+
+msgid "emoji.objects"
+msgstr "Rzeczy"
+
+msgid "emoji.symbols"
+msgstr "Symbole"
+
+msgid "forum.add_tags"
+msgstr "Dodaj tagi"
+
+msgid "forum.date_posted"
+msgstr "Data publikacji"
+
+msgid "forum.enter_a_message"
+msgstr "Wprowadź wiadomość..."
+
+msgid "forum.new_post"
+msgstr "Nowy post"
+
+msgid "forum.original_message_was_deleted"
+msgstr "Oryginalna wiadomość została usunięta"
+
+msgid "forum.post_guidelines"
+msgstr "Wytyczne dotyczące postów"
+
+msgid "forum.sort_and_view"
+msgstr "Sortuj i wyświetl"
+
+msgid "forum.sort_by"
+msgstr "Sortuj według"
+
+msgid "forum.title"
+msgstr "Tytuł"
+
+msgid "forward.add_an_optional_message"
+msgstr "Dodaj opcjonalną wiadomość..."
+
+msgid "forward.forward_to"
+msgstr "Przekaż dalej do"
+
+msgid "forward.select_where_you_want_to_share_this_mess"
+msgstr "Wybierz, gdzie chcesz udostępnić tę wiadomość."
+
+msgid "forward.we_searched_far_and_wide_unfortunately_n"
+msgstr "Szukaliśmy wzdłuż i wszerz. Niestety, nie znaleźliśmy żadnych wyników."
 
 msgid "found.jump"
 msgstr "przejdź"
 
+msgid "gradient.aurora"
+msgstr "Aurora"
+
+msgid "gradient.blurple_twilight"
+msgstr "Niebieskofioletowy zmierzch"
+
+msgid "gradient.chroma_glow"
+msgstr "Chromatyczny blask"
+
+msgid "gradient.citrus_sherbert"
+msgstr "Cytrusowy sorbet"
+
+msgid "gradient.cotton_candy"
+msgstr "Wata cukrowa"
+
+msgid "gradient.crimson_moon"
+msgstr "Karmazynowy księżyc"
+
+msgid "gradient.desert_khaki"
+msgstr "Pustynny kamuflaż"
+
+msgid "gradient.forest"
+msgstr "Las"
+
+msgid "gradient.hanami"
+msgstr "Hanami"
+
+msgid "gradient.lofi_vibes"
+msgstr "Klimat LoFi"
+
+msgid "gradient.mars"
+msgstr "Mars"
+
+msgid "gradient.memory_lane"
+msgstr "Wspomnienie"
+
+msgid "gradient.midnight_blurple"
+msgstr "Ciemny niebieskofioletowy"
+
+msgid "gradient.mint_apple"
+msgstr "Jabłko i mięta"
+
+msgid "gradient.neon_nights"
+msgstr "Neonowe noce"
+
+msgid "gradient.retro_raincloud"
+msgstr "Chmura deszczowa retro"
+
+msgid "gradient.retro_storm"
+msgstr "Burza retro"
+
 msgid "gradient.sepia"
 msgstr "Sepia"
+
+msgid "gradient.strawberry_lemonade"
+msgstr "Truskawkowa lemoniada"
+
+msgid "gradient.under_the_sea"
+msgstr "Pod wodą"
+
+msgid "gradient.vice_city_theme"
+msgstr "Motyw Vice City"
+
+msgid "header.join_voice_call"
+msgstr "Dołącz do rozmowy"
+
+msgid "header.start_video_call"
+msgstr "Rozpocznij rozmowę wideo"
+
+msgid "header.start_voice_call"
+msgstr "Rozpocznij połączenie głosowe"
+
+msgid "header_popovers.add_to_group"
+msgstr "Dodaj do grupy"
+
+msgid "header_popovers.no_recent_messages"
+msgstr "Brak nowych wiadomości"
+
+msgid "header_popovers.pinned_messages"
+msgstr "Przypięte wiadomości"
+
+msgid "header_popovers.protip"
+msgstr "Dobra rada:"
+
+msgid "header_popovers.search_for_thread_name"
+msgstr "Wyszukaj nazwę wątku"
+
+msgid "header_popovers.stay_focused_on_a_conversation_with_a_th"
+msgstr "Skup się na rozmowie dzięki wątkowi, czyli tymczasowemu kanałowi tekstowemu."
+
+msgid "header_popovers.there_are_no_threads"
+msgstr "Brak wątków."
+
+msgid "header_popovers.this_channel_doesn_t_have_any_pinned_mes"
+msgstr "Ten kanał nie ma żadnych\nprzypiętych wiadomości... jeszcze."
+
+msgid "header_popovers.this_conversation_doesn_t_have_any_pinne"
+msgstr "Ta rozmowa prywatna nie ma żadnych\nprzypiętych wiadomości... jeszcze."
+
+msgid "header_popovers.users_with_pin_messages_can_pin_from_menu"
+msgstr "Użytkownicy z uprawnieniem „Przypinanie wiadomości” mogą przypiąć wiadomość z poziomu jej menu kontekstowego."
+
+msgid "image_viewer.save_video"
+msgstr "Zapisz wideo"
+
+msgid "keybinds.any_key"
+msgstr "Dowolny klawisz"
+
+msgid "keybinds.escape"
+msgstr "Esc"
+
+msgid "keybinds.hold_to_temporarily_disable_your_microph"
+msgstr "Przytrzymaj, aby tymczasowo wyłączyć mikrofon, gdy jesteś w trybie Aktywności Głosowej."
+
+msgid "keybinds.hold_to_temporarily_enable_your_micropho"
+msgstr "Przytrzymaj, aby tymczasowo włączyć mikrofon, gdy jesteś w trybie Naciśnij i Mów."
+
+msgid "keybinds.push_to_mute"
+msgstr "Naciśnij i Wycisz"
+
+msgid "keybinds.push_to_talk_normal"
+msgstr "Naciśnij i Mów (Normalne)"
+
+msgid "keybinds.this_action_doesn_t_do_anything_please_c"
+msgstr "Ta pozycja nie ma funkcji! Proszę wybrać jedną z listy."
+
+msgid "keybinds.toggle_deafen"
+msgstr "Przełącz wyłączenie dźwięku"
+
+msgid "keybinds.toggle_mute"
+msgstr "Przełącz wyciszenie"
+
+msgid "keybinds.toggle_to_switch_between_push_to_talk_an"
+msgstr "Przełącz między trybem Naciśnij i Mów a Aktywnością Głosową."
+
+msgid "keybinds.toggle_vad"
+msgstr "Przełącz wykrywanie Aktywności Głosowej"
+
+msgid "keybinds.toggle_your_microphone_s_transmission_on"
+msgstr "Przełącz transmisję swojego mikrofonu."
+
+msgid "keybinds.toggle_your_speaker_s_playback_on_and_of"
+msgstr "Przełącz odtwarzanie z głośników. Również wyłącza mikrofon podczas wyłączenia dźwięku."
+
+msgid "keybinds.unassigned"
+msgstr "Nieprzypisane"
+
+msgid "looks.app"
+msgstr "APL."
+
+msgid "members.hide_activity_cards"
+msgstr "Ukryj karty aktywności"
+
+msgid "menus.copy_message_id"
+msgstr "Kopiuj ID wiadomości"
+
+msgid "menus.copy_message_link"
+msgstr "Kopiuj link z wiadomością"
+
+msgid "menus.create_thread"
+msgstr "Utwórz wątek"
+
+msgid "menus.delete_message"
+msgstr "Usuń wiadomość"
+
+msgid "menus.edit_message"
+msgstr "Edytuj wiadomość"
+
+msgid "menus.forward"
+msgstr "Przekaż dalej"
+
+msgid "menus.pin_message"
+msgstr "Przypnij wiadomość"
+
+msgid "menus.report_message"
+msgstr "Zgłoś wiadomość"
+
+msgid "menus.view_reactions"
+msgstr "Zobacz reakcje"
+
+msgid "menus.view_thread"
+msgstr "Wyświetl wątek"
 
 msgid "message.attachments.download"
 msgstr "Pobierz"
 
+msgid "message.cancel_upload"
+msgstr "Anuluj przesyłanie"
+
+msgid "message.forwarded"
+msgstr "Przekazano dalej"
+
+msgid "message.op"
+msgstr "AP"
+
 msgid "message.show_less"
 msgstr "Pokaż mniej"
+
+msgid "message.the_application_did_not_respond"
+msgstr "Aplikacja nie reaguje"
 
 msgid "mfa.confirm"
 msgstr "Potwierdź"
 
+msgid "mfa.multi_factor_authentication"
+msgstr "Uwierzytelnianie wieloskładnikowe"
+
+msgid "mfa.resend_code"
+msgstr "Wyślij kod ponownie"
+
+msgid "mfa.slow_down_are_you_sure"
+msgstr "Zwolnij! Czy na pewno?"
+
+msgid "mfa.use_a_backup_code"
+msgstr "Użyj kodu zapasowego"
+
+msgid "mfa.use_a_code_sent_to_your_phone"
+msgstr "Użyj kodu przesłanego na Twój telefon"
+
+msgid "mfa.use_a_passkey_or_security_key"
+msgstr "Użyj klucza lub klucza bezpieczeństwa"
+
+msgid "mfa.use_your_authenticator_app"
+msgstr "Użyj aplikacji uwierzytelniającej"
+
+msgid "mfa.use_your_password"
+msgstr "Użyj hasła"
+
+msgid "mfa.verify_with_something_else"
+msgstr "Zweryfikuj w inny sposób"
+
+msgid "new_dm.create_dm"
+msgstr "Utwórz prywatną wiadomość"
+
+msgid "notice.voice_disconnected_elsewhere"
+msgstr "Rozłączono Cię, ponieważ połączyłeś(-łaś) się z innego miejsca."
+
+msgid "person_menu.don_t_ask_again"
+msgstr "Nie pytaj ponownie"
+
+msgid "person_menu.enjoy_this_moment_then_jump_in_when_you"
+msgstr "Ciesz się tą chwilą i wejdź, kiedy zechcesz rozpocząć rozmowę."
+
 msgid "person_menu.note"
 msgstr "note"
+
+msgid "person_menu.only_visible_to_you"
+msgstr "Widoczne tylko dla Ciebie"
+
+msgid "person_menu.ready_to_start_a_call"
+msgstr "Chcesz rozpocząć rozmowę?"
+
+msgid "person_menu.start_call"
+msgstr "Rozpocznij rozmowę"
+
+msgid "picker.emoji.find_the_perfect_emoji"
+msgstr "Znajdź idealne emoji"
+
+msgid "picker.emoji.find_the_perfect_reaction"
+msgstr "Znajdź idealną reakcję"
+
+msgid "picker.gifs.no_favorite_gifs_match_your_search"
+msgstr "Brak ulubionych GIF-ów pasujących do wyszukiwania."
+
+msgid "picker.gifs.no_gifs_match_your_search"
+msgstr "Brak pasujących GIF-ów."
+
+msgid "picker.gifs.search_klipy"
+msgstr "Przeszukaj Klipy"
+
+msgid "picker.gifs.trending_gifs"
+msgstr "Najpopularniejsze GIF-y"
+
+msgid "picker.gifs.your_perfect_gif_is_in_another_castle_tr"
+msgstr "Idealny GIF dla Ciebie jest w innym zamku. Spróbuj sugerowanych słów kluczowych poniżej!"
+
+msgid "picker.kit.gifs"
+msgstr "GIF-y"
+
+msgid "picker.stickers.find_the_perfect_sticker"
+msgstr "Znajdź idealną naklejkę"
+
+msgid "place_menus.all_messages"
+msgstr "Wszystkie wiadomości"
+
+msgid "place_menus.close_all_folders"
+msgstr "Zamknij wszystkie foldery"
+
+msgid "place_menus.close_dm"
+msgstr "Zamknij prywatną rozmowę"
+
+msgid "place_menus.collapse_all_categories"
+msgstr "Zwiń wszystkie kategorie"
+
+msgid "place_menus.collapse_category"
+msgstr "Zwiń kategorię"
+
+msgid "place_menus.copy_category_id"
+msgstr "Kopiuj identyfikator kategorii"
+
+msgid "place_menus.copy_channel_id"
+msgstr "Kopiuj ID kanału"
+
+msgid "place_menus.copy_link"
+msgstr "Kopiuj link"
+
+msgid "place_menus.copy_server_icon_link"
+msgstr "Kopiuj link do ikony serwera"
+
+msgid "place_menus.copy_server_id"
+msgstr "Kopiuj ID serwera"
+
+msgid "place_menus.copy_server_info"
+msgstr "Kopiuj informacje o serwerze"
+
+msgid "place_menus.copy_user_id"
+msgstr "Kopiuj ID użytkownika"
+
+msgid "place_menus.create_event"
+msgstr "Stwórz wydarzenie"
+
+msgid "place_menus.edit_channel"
+msgstr "Edytuj kanał"
+
+msgid "place_menus.for_15_minutes"
+msgstr "Na 15 minut"
+
+msgid "place_menus.for_1_hour"
+msgstr "Na 1 godzinę"
+
+msgid "place_menus.hide_muted_channels"
+msgstr "Ukryj wyciszone kanały"
+
+msgid "place_menus.mark_folder_as_read"
+msgstr "Oznacz folder jako przeczytany"
+
+msgid "place_menus.mention"
+msgstr "Wspominanie"
+
+msgid "place_menus.move_to"
+msgstr "Przenieś do"
+
+msgid "place_menus.mute_category"
+msgstr "Wycisz kategorię"
+
+msgid "place_menus.mute_channel"
+msgstr "Wycisz kanał"
+
+msgid "place_menus.mute_conversation"
+msgstr "Wycisz rozmowę"
+
+msgid "place_menus.mute_server"
+msgstr "Wycisz serwer"
+
+msgid "place_menus.mute_soundboard"
+msgstr "Wycisz panel dźwięków"
+
+msgid "place_menus.nothing"
+msgstr "Nic"
+
+msgid "place_menus.privacy_settings"
+msgstr "Ustawienia prywatności"
+
+msgid "place_menus.profile"
+msgstr "Profil"
+
+msgid "place_menus.start_call"
+msgstr "Rozpocznij rozmowę"
+
+msgid "place_menus.unmute_category"
+msgstr "Wyłącz wyciszenie kategorii"
+
+msgid "place_menus.unmute_channel"
+msgstr "Wyłącz wyciszenie kanału"
+
+msgid "place_menus.unmute_conversation"
+msgstr "Wyłącz wyciszenie rozmowy"
+
+msgid "place_menus.unmute_server"
+msgstr "Wyłącz wyciszenie serwera"
+
+msgid "place_menus.until_i_turn_it_back_on"
+msgstr "Dopóki nie włączę z powrotem"
+
+msgid "place_menus.use_category_default"
+msgstr "Użyj domyślnych dla danej kategorii"
+
+msgid "place_menus.use_server_default"
+msgstr "Użyj domyślnych dla serwera"
 
 msgid "playback.pause"
 msgstr "wstrzymaj"
@@ -159,53 +1464,1502 @@ msgstr "wstrzymaj"
 msgid "playback.play"
 msgstr "odtwórz"
 
+msgid "polls.go_back_to_vote"
+msgstr "Wróć do głosowania"
+
+msgid "polls.poll_closed"
+msgstr "Ankieta zamknięta"
+
+msgid "polls.remove_vote"
+msgstr "Usuń głos"
+
+msgid "polls.select_one_answer"
+msgstr "Wybierz jedną odpowiedź"
+
+msgid "polls.select_one_or_more_answers"
+msgstr "Wybierz jedną lub wiele odpowiedzi"
+
+msgid "polls.show_results"
+msgstr "Pokaż wyniki"
+
+msgid "polls.view_original_message_to_interact"
+msgstr "Wyświetl oryginalną wiadomość, aby wejść w interakcję"
+
+msgid "polls.vote"
+msgstr "Głosuj"
+
+msgid "preview.channel.announcements"
+msgstr "Ogłoszenia"
+
+msgid "preview.channel.games"
+msgstr "Gry"
+
+msgid "preview.channel.general"
+msgstr "Ogólne"
+
+msgid "preview.poll.racing"
+msgstr "Wyścigi"
+
+msgid "preview.you"
+msgstr "Ty"
+
+msgid "profile.body.last_seen"
+msgstr "Ostatnio widziany(-a)"
+
 msgid "profile.body.more_actions"
 msgstr "Więcej czynności"
+
+msgid "profile.card.add_pronouns"
+msgstr "Dodaj zaimki"
+
+msgid "profile.card.add_your_pronouns"
+msgstr "Dodaj swoje zaimki"
+
+msgid "profile.card.bio"
+msgstr "O mnie"
+
+msgid "profile.card.customize_your_profile_for_every_server"
+msgstr "Spersonalizuj swój profil dla każdego serwera – od dekoracji awatara po dane o użytkowniku. Tylko z Nitro."
+
+msgid "profile.card.don_t_forget_to_save_your_changes"
+msgstr "Nie zapomnij zapisać swoich zmian!"
+
+msgid "profile.card.make_unique_profiles_for_each_server"
+msgstr "Twórz unikalne profile dla każdego serwera"
+
+msgid "profile.card.upgrade_nitro"
+msgstr "Ulepsz do Nitro"
+
+msgid "profile.editor.avatar_decoration"
+msgstr "Awatar i dekoracja"
+
+msgid "profile.editor.effect_frame"
+msgstr "Efekt profilu i ramka"
+
+msgid "profile.editor.main_profile"
+msgstr "Główny profil"
+
+msgid "profile.editor.unsaved_changes"
+msgstr "Uważaj – masz niezapisane zmiany!"
+
+msgid "profile.face.game_collection"
+msgstr "Kolekcja gier"
 
 msgid "profile.full.application"
 msgstr "aplikacja"
 
+msgid "profile.full.clips_gallery"
+msgstr "Galeria klipów"
+
+msgid "profile.full.connect_your_accounts_to_share_your_in_g"
+msgstr "Połącz swoje konta, aby udostępniać status i aktywność w grze. Ty kontrolujesz to, co udostępniasz."
+
+msgid "profile.full.current_activity"
+msgstr "Obecna aktywność"
+
+msgid "profile.full.favorite_game"
+msgstr "Ulubiona gra"
+
+msgid "profile.full.games_i_like"
+msgstr "Gry, które lubię"
+
+msgid "profile.full.games_in_rotation"
+msgstr "Gry w rotacji"
+
+msgid "profile.full.looks_like_this_profile_is_still_a_work"
+msgstr "Wygląda na to, że ten profil jest wciąż w trakcie tworzenia – wyślij wiadomość, aby się przywitać!"
+
+msgid "profile.full.no_mutual_friends_yet_perfect_time_to_ma"
+msgstr "Nie macie jeszcze wspólnych znajomych – to znakomita okazja, aby nawiązać nowe znajomości"
+
+msgid "profile.full.recent_activity"
+msgstr "Ostatnia aktywność"
+
+msgid "profile.full.time_to_impress_them_with_your_taste_dro"
+msgstr "Popisz się swoim gustem... udostępnij link z zaproszeniem do swojego ulubionego serwera"
+
+msgid "profile.full.unknown_game"
+msgstr "Nieznana gra"
+
+msgid "profile.full.want_to_play"
+msgstr "Chcę zagrać"
+
+msgid "profile.full.you_don_t_have_any_activity_here"
+msgstr "Nie masz tu żadnej aktywności"
+
+msgid "profile.full.you_don_t_have_any_friends_in_common"
+msgstr "Nie macie wspólnych znajomych"
+
+msgid "profile.full.you_don_t_have_any_servers_in_common"
+msgstr "Nie macie żadnych wspólnych serwerów"
+
+msgid "profile.full.your_widgets"
+msgstr "Twoje widgety"
+
+msgid "profile.look.accept_friend_request"
+msgstr "Zaakceptuj zaproszenie do znajomych"
+
+msgid "profile.look.just_now"
+msgstr "Przed chwilą"
+
+msgid "profile.look.mutual_friends"
+msgstr "Wspólni znajomi"
+
+msgid "profile.look.mutual_servers"
+msgstr "Wspólne serwery"
+
+msgid "profile.look.no_mutual_friends"
+msgstr "Brak wspólnych znajomych"
+
+msgid "profile.look.no_mutual_servers"
+msgstr "Brak wspólnych serwerów"
+
+msgid "profile.menus.no_server_tag"
+msgstr "Brak tagu serwera"
+
+msgid "profile.menus.remove_avatar"
+msgstr "Usuń awatar"
+
+msgid "profile.menus.remove_banner"
+msgstr "Usuń baner"
+
+msgid "profile.menus.reset_avatar"
+msgstr "Resetuj awatar"
+
+msgid "profile.menus.reset_banner"
+msgstr "Resetuj baner"
+
+msgid "profile.menus.server_tag"
+msgstr "Tag serwera"
+
+msgid "profile.name_style.8bit"
+msgstr "8-bitowa"
+
+msgid "profile.name_style.effect"
+msgstr "Efekt"
+
 msgid "profile.name_style.font"
 msgstr "Czcionka"
 
+msgid "profile.name_style.gummy"
+msgstr "Żelki"
+
+msgid "profile.name_style.headbang"
+msgstr "Potrząsanie głową"
+
+msgid "profile.name_style.jellybean"
+msgstr "Żelki"
+
+msgid "profile.name_style.journal"
+msgstr "Dziennik"
+
+msgid "profile.name_style.medieval"
+msgstr "Średniowieczna"
+
+msgid "profile.name_style.modern"
+msgstr "Nowoczesna"
+
+msgid "profile.name_style.monkey_bars"
+msgstr "Drabinki"
+
+msgid "profile.name_style.neon"
+msgstr "Neonowy"
+
+msgid "profile.name_style.pop"
+msgstr "Pop"
+
+msgid "profile.name_style.surprise_me"
+msgstr "Zaskocz mnie"
+
+msgid "profile.name_style.tempo"
+msgstr "Tempo"
+
+msgid "profile.name_style.toon"
+msgstr "Kreskówka"
+
+msgid "profile.name_style.vampyre"
+msgstr "Wampiryczna"
+
+msgid "profile.styles.display_name_style"
+msgstr "Styl wyświetlanej nazwy"
+
+msgid "profile.styles.hide_styles"
+msgstr "Ukryj style"
+
+msgid "profile.styles.main_profile"
+msgstr "Profil użytkownika"
+
+msgid "profile.styles.show_styles"
+msgstr "Pokaż style"
+
+msgid "profile.styles.theme_banner"
+msgstr "Motyw i baner"
+
+msgid "profile.view_full_profile"
+msgstr "Wyświetl pełny profil"
+
+msgid "rail.direct_messages"
+msgstr "Prywatne wiadomości"
+
+msgid "reactions.remove_reaction"
+msgstr "Usuń reakcję"
+
+msgid "reactions.votes"
+msgstr "Głosy"
+
+msgid "search.clear_search"
+msgstr "Wyczyść wyszukiwanie"
+
+msgid "search.from_user"
+msgstr "Od określonego użytkownika"
+
+msgid "search.has_type"
+msgstr "Zawiera określony rodzaj danych"
+
+msgid "search.in_channel"
+msgstr "Wysłana na określonym kanale"
+
+msgid "search.mentions_user"
+msgstr "Zawiera wzmianki dotyczące określonego użytkownika"
+
+msgid "server_dialogs.channel"
+msgstr "kanał"
+
+msgid "server_dialogs.channel_type"
+msgstr "Rodzaj kanału"
+
+msgid "server_dialogs.community"
+msgstr "społeczność"
+
+msgid "server_dialogs.create_a_server"
+msgstr "Utwórz serwer"
+
+msgid "server_dialogs.create_category"
+msgstr "Stwórz kategorię"
+
+msgid "server_dialogs.create_my_own"
+msgstr "Stwórz swój własny"
+
+msgid "server_dialogs.for_a_club"
+msgstr "Dla klubu lub społeczności"
+
+msgid "server_dialogs.for_me_and_my_friends"
+msgstr "Dla mnie i znajomych"
+
+msgid "server_dialogs.forum"
+msgstr "Forum"
+
+msgid "server_dialogs.generate_a_new_link"
+msgstr "Wygeneruj nowy link"
+
+msgid "server_dialogs.invite_link"
+msgstr "Link z zaproszeniem"
+
+msgid "server_dialogs.invites_should_look_like"
+msgstr "Zaproszenia powinny wyglądać w następujący sposób:"
+
+msgid "server_dialogs.leave_without_notifying_other_members"
+msgstr "Opuść grupę bez powiadamiania innych członków"
+
+msgid "server_dialogs.link_expires_in_30_minutes"
+msgstr "Twój link z zaproszeniem wygasa w ciągu 30 minut."
+
+msgid "server_dialogs.max_number_of_uses"
+msgstr "Maksymalna liczba użyć"
+
+msgid "server_dialogs.new_category"
+msgstr "Nowa kategoria"
+
+msgid "server_dialogs.new_channel"
+msgstr "nowy-kanał"
+
+msgid "server_dialogs.paste_an_invite_link_or_code_to_join_a_s"
+msgstr "Wprowadź zaproszenie poniżej, aby dołączyć do istniejącego serwera"
+
+msgid "server_dialogs.search_friends"
+msgstr "Szukaj znajomych"
+
+msgid "server_dialogs.text_channel_detail"
+msgstr "Przesyłaj wiadomości, obrazy, GIF-y, emoji, opinie i żarty"
+
+msgid "server_dialogs.voice_channel_detail"
+msgstr "Spotykaj się z innymi, aby porozmawiać głosowo, na wideo i współdzielić ekran"
+
+msgid "server_dialogs.you_ve_been_invited_to_join_a_server"
+msgstr "Otrzymano zaproszenie do dołączenia do serwera"
+
+msgid "server_settings.audit_log.unknown_integration"
+msgstr "Nieznana integracja"
+
+msgid "server_settings.audit_log.unknown_user"
+msgstr "Nieznany użytkownik"
+
+msgid "server_settings.bans"
+msgstr "Bany"
+
+msgid "server_settings.editor.choose_image"
+msgstr "Wybierz obraz"
+
+msgid "server_settings.editor.clear_permissions"
+msgstr "Wyczyść uprawnienia"
+
+msgid "server_settings.editor.display_role_members_separately_from_onl"
+msgstr "Wyświetl użytkowników tej roli oddzielnie od użytkowników online."
+
+msgid "server_settings.editor.members_use_the_color_of_the_highest_rol"
+msgstr "Członkowie używają koloru najwyższej roli na liście ról."
+
+msgid "server_settings.editor.no_permissions_found"
+msgstr "Nie znaleziono uprawnień"
+
+msgid "server_settings.editor.note_members_with_the_mention_everyone_h"
+msgstr "Uwaga: Osoby mające uprawnienie „wspomnij @everyone, @here i wszystkie role” będą zawsze mogły przesyłać powiadomienia do osób z przydzielonym wspomnianym statusem."
+
+msgid "server_settings.editor.search_permissions"
+msgstr "Szukaj uprawnień"
+
+msgid "server_settings.editor.this_role_is_automatically_managed_by_di"
+msgstr "Ta rola jest automatycznie zarządzana przez Discorda w ramach wzmacniania serwera. Nie może być ręcznie przypisana członkom ani usunięta."
+
+msgid "server_settings.editor.you_cannot_clear_permissions_because_it"
+msgstr "Nie można wyczyścić uprawnień, ponieważ usunęłoby to Twoje uprawnienia."
+
+msgid "server_settings.editor.you_cannot_modify_this_permission_becaus"
+msgstr "Nie możesz usunąć tego uprawnienia, bo usunąłbyś je także sobie."
+
+msgid "server_settings.engagement.system_messages"
+msgstr "Wiadomości systemowe"
+
+msgid "server_settings.expressions.animated_emoji"
+msgstr "Animowane emoji"
+
+msgid "server_settings.expressions.free_slots"
+msgstr "Darmowe sloty"
+
+msgid "server_settings.expressions.get_the_party_started_by_uploading_an_em"
+msgstr "Rozpocznij imprezkę przesyłając emoji"
+
+msgid "server_settings.expressions.uploading"
+msgstr "Przesyłanie..."
+
+msgid "server_settings.list.copy_role_id"
+msgstr "Kopiuj ID roli"
+
+msgid "server_settings.list.duplicate_role"
+msgstr "Duplikuj rolę"
+
+msgid "server_settings.list.members_use_the_color_of_the_highest_rol"
+msgstr "Członkowie używają koloru najwyższej roli. Przeciągnij role, aby zmienić ich kolejność."
+
+msgid "server_settings.list.need_help_with_permissions"
+msgstr "Potrzebujesz pomocy z uprawnieniami?"
+
+msgid "server_settings.list.no_roles"
+msgstr "Brak ról"
+
+msgid "server_settings.list.organize_your_members"
+msgstr "Organizuj członków"
+
+msgid "server_settings.list.search_roles"
+msgstr "Wyszukaj role"
+
+msgid "server_settings.members.add_members"
+msgstr "Dodaj członków"
+
+msgid "server_settings.members.add_members_2"
+msgstr "Dodaj członków"
+
+msgid "server_settings.members.members_cannot_be_manually_added_or_remo"
+msgstr "Nie można ręcznie dodawać członków do tej roli ani ich usuwać z niej"
+
+msgid "server_settings.members.not_all_members_are_shown_use_search_to"
+msgstr "Nie pokazano wszystkich członków. Użyj wyszukiwania, by znaleźć konkretnych członków"
+
+msgid "server_settings.members.search_members_2"
+msgstr "Szukaj członków"
+
+msgid "server_settings.moderation.all_actions"
+msgstr "Wszystkie działania"
+
+msgid "server_settings.moderation.all_messages_will_be_filtered_for_sensit"
+msgstr "Wszystkie wiadomości będą filtrowane pod kątem wrażliwych multimediów opartych na obrazach."
+
+msgid "server_settings.moderation.all_users"
+msgstr "Wszyscy użytkownicy"
+
+msgid "server_settings.moderation.ban_reason"
+msgstr "Powód bana"
+
+msgid "server_settings.moderation.filter_by_action"
+msgstr "Filtruj według działań"
+
+msgid "server_settings.moderation.filter_by_user"
+msgstr "Filtruj według użytkownika"
+
+msgid "server_settings.moderation.filter_messages_from_all_members"
+msgstr "Filtruj wiadomości od wszystkich członków"
+
+msgid "server_settings.moderation.filter_messages_from_server_members_with"
+msgstr "Filtruj wiadomości od członków serwera bez roli"
+
+msgid "server_settings.moderation.high"
+msgstr "Wysoki"
+
+msgid "server_settings.moderation.highest"
+msgstr "Najwyższy"
+
+msgid "server_settings.moderation.load_more"
+msgstr "Załaduj więcej"
+
+msgid "server_settings.moderation.low"
+msgstr "Niski"
+
+msgid "server_settings.moderation.members_of_the_server_must_meet_the_foll_2"
+msgstr "Członkowie serwera muszą spełniać następujące kryteria, zanim będą mogli wysyłać wiadomości. Nie dotyczy użytkowników mających przypisaną rolę i serwerów, na których nie włączono wprowadzenia."
+
+msgid "server_settings.moderation.messages_from_server_members_without_a_r"
+msgstr "Wiadomości od członków serwera bez roli będą filtrowane pod kątem wrażliwych multimediów opartych na obrazach."
+
+msgid "server_settings.moderation.messages_will_not_be_filtered_for_sensit"
+msgstr "Wiadomości nie będą filtrowane pod kątem wrażliwych multimediów opartych na obrazach."
+
+msgid "server_settings.moderation.moderators_must_have_two_factor_authenti"
+msgstr "Moderatorzy muszą mieć włączone uwierzytelnianie dwuskładnikowe, aby banować, wyrzucać lub wysyłać członków na przerwę i usuwać wiadomości."
+
+msgid "server_settings.moderation.must_have_a_verified_email_on_their_disc"
+msgstr "Wymaga potwierdzenia adresu e-mail konta Discorda."
+
+msgid "server_settings.moderation.must_have_a_verified_phone_on_their_disc"
+msgstr "Wymaga potwierdzenia numeru telefonu na koncie Discorda."
+
+msgid "server_settings.moderation.no_bans"
+msgstr "Brak banów"
+
+msgid "server_settings.moderation.no_logs_yet"
+msgstr "Brak dzienników"
+
+msgid "server_settings.moderation.no_reason_provided"
+msgstr "Nie podano powodu"
+
+msgid "server_settings.moderation.once_moderators_begin_moderating_you_can"
+msgstr "Kiedy moderatorzy rozpoczną moderację, możesz moderować moderatorów tutaj."
+
+msgid "server_settings.moderation.previous"
+msgstr "Poprzednie"
+
+msgid "server_settings.moderation.require_2fa_for_moderator_actions"
+msgstr "Wymagaj uwierzytelniania dwuskładnikowego dla działań moderatora"
+
+msgid "server_settings.moderation.revoke_ban"
+msgstr "Cofnij bana"
+
+msgid "server_settings.moderation.search_bans_by_user_id_or_username"
+msgstr "Wyszukaj bany wg ID lub nazwy użytkownika"
+
+msgid "server_settings.moderation.server_ban_list"
+msgstr "Lista banów na serwerze"
+
+msgid "server_settings.moderation.this_is_awkward"
+msgstr "Niezręczna sytuacja"
+
+msgid "server_settings.moderation.this_option_is_not_available_for_communi"
+msgstr "Ta opcja nie jest dostępna dla serwerów społeczności."
+
+msgid "server_settings.moderation.unrestricted"
+msgstr "Bez ograniczeń"
+
+msgid "server_settings.moderation.we_broke_something_come_back_later"
+msgstr "Coś zepsuliśmy. Wróć później."
+
+msgid "server_settings.moderation.you_haven_t_banned_anybody_nbut_if_and_w"
+msgstr "Nikogo nie zbanowałeś...\nale jeżeli zajdzie taka potrzeba, to nie wahaj się!"
+
+msgid "server_settings.ownership.check_your_email_we_sent_you_a_verificat"
+msgstr "Sprawdź swoją pocztę e-mail: wysłaliśmy Ci kod weryfikacji. Wprowadź go tutaj, aby potwierdzić, że to naprawdę Ty."
+
+msgid "server_settings.ownership.didn_t_receive_a_code_or_it_expired_rese"
+msgstr "Nie otrzymałeś(-aś) kodu lub kod wygasł? Poproś o jego ponowne wysłanie."
+
+msgid "server_settings.ownership.partnered_or_verified_servers_must_reach"
+msgstr "Serwery partnerskie i zweryfikowane muszą zwrócić się do Zespołu Społeczności, jeśli chcą złożyć wniosek o przeniesienie własności. Nasz Program Partnerski i Program Zweryfikowanych Serwerów jest jednak obecnie wstrzymany i nie rozpatrujemy żadnych wniosków."
+
+msgid "server_settings.ownership.verification_code_sent"
+msgstr "Wysłano kod weryfikacji."
+
+msgid "server_settings.ownership.you_didn_t_enter_the_server_name_correct"
+msgstr "Wprowadzono nieprawidłową nazwę serwera"
+
+msgid "server_settings.people.12_hours"
+msgstr "12 godzin"
+
+msgid "server_settings.people.24_hours"
+msgstr "24 godz."
+
+msgid "server_settings.people.2_hours"
+msgstr "2 godziny"
+
+msgid "server_settings.people.6_hours"
+msgstr "6 godzin"
+
+msgid "server_settings.people.before_searching_we_need_to_index_this_s"
+msgstr "Przed wyszukiwaniem musimy zindeksować ten serwer. Daj nam chwilkę."
+
+msgid "server_settings.people.bot_invite"
+msgstr "Zaproszenie przez bota"
+
+msgid "server_settings.people.create_an_invite_link_anyone_can_use_to"
+msgstr "Stwórz link z zaproszeniem, przez który każdy może dołączyć, lub zaproś znajomych bezpośrednio."
+
+msgid "server_settings.people.create_invite_link"
+msgstr "Stwórz link z zaproszeniem"
+
+msgid "server_settings.people.enable_invites"
+msgstr "Włącz zaproszenia"
+
+msgid "server_settings.people.engaged_in_suspected_spam_activity"
+msgstr "Użytkownik uczestniczył w podejrzanej aktywności dotyczącej spamowania"
+
+msgid "server_settings.people.integration"
+msgstr "Integracja"
+
+msgid "server_settings.people.just_now"
+msgstr "przed chwilą"
+
+msgid "server_settings.people.manual_verification"
+msgstr "Ręczna weryfikacja"
+
 msgid "server_settings.people.more_options"
-msgstr "więcej opcji"
+msgstr "Więcej opcji"
+
+msgid "server_settings.people.no_members_match_these_search_results"
+msgstr "Brak członków spełniających te kryteria wyszukiwania."
+
+msgid "server_settings.people.pause_dms"
+msgstr "Wstrzymaj prywatną rozmowę"
+
+msgid "server_settings.people.pause_invites"
+msgstr "Wstrzymaj zaproszenia"
+
+msgid "server_settings.people.recent_members"
+msgstr "Ostatni członkowie"
+
+msgid "server_settings.people.search_by_username_or_id"
+msgstr "Wyszukaj wg nazwy użytkownika lub ID"
+
+msgid "server_settings.people.security_actions"
+msgstr "Działania bezpieczeństwa"
+
+msgid "server_settings.people.sent_excessive_dms_to_non_friend_server"
+msgstr "Wysłano zbyt wiele PW do członków serwera niebędących znajomymi w ciągu ostatnich 24 godz."
+
+msgid "server_settings.people.sort"
+msgstr "Sortowanie"
+
+msgid "server_settings.people.student_hub"
+msgstr "Centrum szkolne"
+
+msgid "server_settings.people.temporarily_stop_new_direct_messages_fro"
+msgstr "Tymczasowo wyłącza możliwość przesyłania nowych prywatnych wiadomości pomiędzy członkami Twojego serwera. Znajomi wciąż będą mogli wysyłać sobie PW, a moderatorzy i Twoje aplikacje – wysyłać PW do członków."
+
+msgid "server_settings.people.temporarily_stop_new_members_from_joinin"
+msgstr "Tymczasowo wyłącza możliwość dołączania nowych członków do tego serwera za pośrednictwem zaproszenia lub unikalnego linku."
+
+msgid "server_settings.people.twitch_integration"
+msgstr "Twitch (integracja)"
+
+msgid "server_settings.people.user_can_t_talk_in_server_until_they_cha"
+msgstr "Użytkownik nie może rozmawiać na serwerze, dopóki nie zmieni swojej nazwy członka"
+
+msgid "server_settings.people.youtube_integration"
+msgstr "YouTube (integracja)"
+
+msgid "server_settings.profile.no_inactive_channel"
+msgstr "Brak kanału nieaktywności"
+
+msgid "server_settings.profile.no_level"
+msgstr "Brak poziomu"
+
+msgid "server_settings.profile.no_system_messages"
+msgstr "Brak wiadomości systemowych"
+
+msgid "server_settings.profile.prompt_members_to_reply_to_welcome_messa"
+msgstr "Zachęć członków do przesłania naklejki w odpowiedzi na wiadomość powitalną."
+
+msgid "server_settings.profile.remove_background"
+msgstr "Usuń tło"
+
+msgid "server_settings.profile.send_a_message_when_someone_boosts_this"
+msgstr "Wyślij wiadomość, gdy ktoś wzmocni ten serwer."
+
+msgid "server_settings.profile.send_a_random_welcome_message_when_someo"
+msgstr "Wyślij losową wiadomość powitalną, gdy ktoś dołączy do tego serwera."
+
+msgid "server_settings.profile.send_helpful_tips_for_server_setup"
+msgstr "Wysyła przydatne wskazówki dotyczące konfiguracji serwera."
+
+msgid "server_settings.profile.server_invite_background"
+msgstr "Tło ekranu zapraszania na serwer"
+
+msgid "server_settings.profile.show_boost_progress_bar"
+msgstr "Pokaż pasek postępu wzmocnień"
+
+msgid "server_settings.profile.this_will_determine_whether_members_who"
+msgstr "Pozwala określić, czy członkowie, którzy ręcznie nie ustawili powiadomień, otrzymają je dla każdej wiadomości wysłanej na tym serwerze."
+
+msgid "server_settings.profile.upload_background"
+msgstr "Prześlij tło"
+
+msgid "server_settings.profile.we_recommend_an_image_of_at_least_512x51"
+msgstr "Zalecamy obraz o wymiarach co najmniej 512x512."
+
+msgid "server_settings.role_is_locked_because_it_is_a_higher_ra"
+msgstr "Ta rola jest zablokowana, ponieważ jest wyższa niż Twoja najwyższa rola."
+
+msgid "server_settings.role_is_locked_because_it_is_your_highes"
+msgstr "Ta rola jest zablokowana, gdyż jest Twoją najwyższą rolą. Poproś o pomoc kogoś z jeszcze wyższą rolą lub samego właściciela serwera."
+
+msgid "settings.accessibility"
+msgstr "Dostępność"
 
 msgid "settings.account"
-msgstr "Account"
+msgstr "Konto"
+
+msgid "settings.account.account_info"
+msgstr "Informacje o koncie"
+
+msgid "settings.account.close_your_account"
+msgstr "Zamknij swoje konto"
+
+msgid "settings.account.delete_account"
+msgstr "Usuń konto"
+
+msgid "settings.account.disable_account"
+msgstr "Wyłącz konto"
+
+msgid "settings.account.disable_your_account"
+msgstr "Wyłącz swoje konto"
+
+msgid "settings.account.hide"
+msgstr "Ukryj"
+
+msgid "settings.account.multi_factor_authentication"
+msgstr "Uwierzytelnianie wieloskładnikowe"
+
+msgid "settings.account.password_and_security"
+msgstr "Hasło i bezpieczeństwo"
+
+msgid "settings.account.permanently_close_your_account"
+msgstr "Trwale zamknij swoje konto."
+
+msgid "settings.account.reveal"
+msgstr "Pokaż"
+
+msgid "settings.account.status"
+msgstr "Status konta"
+
+msgid "settings.account.temporarily_disable_your_account"
+msgstr "Tymczasowo wyłącz swoje konto."
+
+msgid "settings.activity.allow_friends_to_receive_a_push_notifica"
+msgstr "Zezwól znajomym na otrzymywanie powiadomień push, gdy pojawisz się online."
+
+msgid "settings.activity.allow_members_that_you_interact_with_the"
+msgstr "Zezwalaj członkom, z którymi najczęściej wchodzisz w interakcje, na otrzymywanie powiadomień, gdy zaczynasz streamować na małych serwerach."
+
+msgid "settings.activity.automatically_share_my_activity_when_joi"
+msgstr "Automatycznie udostępniaj moją aktywność po dołączeniu do serwera"
+
+msgid "settings.activity.do_not_share_in_any_servers"
+msgstr "Nie udostępniaj na żadnych serwerach"
+
+msgid "settings.activity.server_settings_ignored_when_not_sharing"
+msgstr "Ustawienia serwera są ignorowane, gdy nie udostępniasz aktywności"
+
+msgid "settings.activity.share_activity_information_from_games_an"
+msgstr "Udostępniaj informacje o mojej aktywności z gier i połączonych aplikacji. Obejmuje to informacje o tym, kiedy i jak z nich korzystam."
+
+msgid "settings.activity.share_in_all_servers"
+msgstr "Udostępnij na wszystkich serwerach"
+
+msgid "settings.activity.share_in_servers_with_200_or_fewer_membe"
+msgstr "Udostępniaj na serwerach z maksymalnie 200 członkami"
+
+msgid "settings.activity.share_my_activity"
+msgstr "Udostępniaj moją aktywność"
+
+msgid "settings.activity.share_when_i_come_online"
+msgstr "Udostępniaj, gdy pojawiam się online"
+
+msgid "settings.activity.share_when_i_start_streaming"
+msgstr "Powiadamiaj, gdy zaczynam streamować"
+
+msgid "settings.activity.show_fewer_servers"
+msgstr "Pokaż mniej serwerów"
+
+msgid "settings.activity.toggle_all_off"
+msgstr "Wyłącz wszystkie"
+
+msgid "settings.activity.toggle_all_on"
+msgstr "Włącz wszystkie"
+
+msgid "settings.activity.what_activity_i_share"
+msgstr "Jaką aktywność udostępniam"
+
+msgid "settings.activity.where_i_share_activity"
+msgstr "Gdzie udostępniam aktywność"
+
+msgid "settings.activity.your_activity_is_always_shared_with_your"
+msgstr "Twoja aktywność jest zawsze udostępniana znajomym."
+
+msgid "settings.activity_privacy"
+msgstr "Prywatność aktywności"
+
+msgid "settings.advanced.show_diagnostic_settings"
+msgstr "Pokaż ustawienia diagnostyczne"
+
+msgid "settings.appearance.app_icon"
+msgstr "Ikona aplikacji"
+
+msgid "settings.appearance.chat_box"
+msgstr "Okienko czatu"
+
+msgid "settings.appearance.colours"
+msgstr "Kolory"
+
+msgid "settings.appearance.default_themes"
+msgstr "Domyślne motywy"
+
+msgid "settings.appearance.select_a_language"
+msgstr "Wybierz język"
+
+msgid "settings.appearance.show_send_message_button"
+msgstr "Pokazuj przycisk wysyłania wiadomości"
+
+msgid "settings.appearance.streamer_mode"
+msgstr "Tryb streamowania"
+
+msgid "settings.billing"
+msgstr "Płatności"
+
+msgid "settings.billing.payment_methods"
+msgstr "Metody płatności"
+
+msgid "settings.blocked.blocked_accounts"
+msgstr "Zablokowane konta"
+
+msgid "settings.blocked.ignore_block"
+msgstr "Zignoruj i zablokuj"
+
+msgid "settings.blocked.ignored_accounts"
+msgstr "Zignorowane konta"
 
 msgid "settings.camera.camera"
 msgstr "Kamera"
 
+msgid "settings.camera.test_video"
+msgstr "Przetestuj wideo"
+
+msgid "settings.connected_apps"
+msgstr "Połączone aplikacje"
+
+msgid "settings.data_privacy"
+msgstr "Dane i prywatność"
+
+msgid "settings.data_privacy.how_discord_uses_data"
+msgstr "Jak Discord używa Twoich danych"
+
+msgid "settings.default_keybinds.add_reaction"
+msgstr "Dodaj reakcję"
+
+msgid "settings.default_keybinds.default_keybinds"
+msgstr "Domyślne skróty klawiszowe"
+
+msgid "settings.default_keybinds.drag_and_drop"
+msgstr "Przeciągnij i upuść"
+
+msgid "settings.default_keybinds.edit_message"
+msgstr "Edytuj wiadomość"
+
+msgid "settings.default_keybinds.miscellaneous"
+msgstr "Różne"
+
+msgid "settings.default_keybinds.navigate_forward_and_backward_in_page_hi"
+msgstr "Przewijaj historię strony do przodu i do tyłu"
+
 msgid "settings.default_keybinds.navigation"
-msgstr "nawigacja"
+msgstr "Nawigacja"
+
+msgid "settings.default_keybinds.open_context_menu"
+msgstr "Otwórz menu kontekstowe"
+
+msgid "settings.default_keybinds.show_keyboard_shortcuts_list"
+msgstr "Pokaż listę skrótów klawiaturowych"
+
+msgid "settings.default_keybinds.start_drag_and_drop"
+msgstr "Rozpocznij przeciąganie i upuszczanie"
+
+msgid "settings.default_keybinds.these_shortcuts_work_when_focused_on_a_m"
+msgstr "Te skróty działają w trybie aktywnej wiadomości."
+
+msgid "settings.default_keybinds.toggle_emoji_picker"
+msgstr "Przełącz wybieranie emoji"
+
+msgid "settings.default_keybinds.toggle_gif_picker"
+msgstr "Przełącz wybieranie GIF-ów"
+
+msgid "settings.default_keybinds.toggle_mute"
+msgstr "Przełącz wyciszenie"
+
+msgid "settings.default_keybinds.toggle_quickswitcher"
+msgstr "Przełącz QuickSwitcher"
+
+msgid "settings.default_keybinds.upload_a_file"
+msgstr "Prześlij plik"
+
+msgid "settings.default_keybinds.voice_and_video"
+msgstr "Głos i wideo"
+
+msgid "settings.developer.developer_mode"
+msgstr "Tryb dewelopera"
+
+msgid "settings.devices.mic_test"
+msgstr "Test mikrofonu"
 
 msgid "settings.devices.microphone"
 msgstr "Mikrofon"
 
+msgid "settings.devices.microphone_volume"
+msgstr "Głośność mikrofonu"
+
+msgid "settings.devices.playing_back_your_beautiful_voice"
+msgstr "Odtwarzamy Twój piękny głos"
+
+msgid "settings.devices.speaker_volume"
+msgstr "Głośność głośników"
+
+msgid "settings.devices.stop_testing"
+msgstr "Zakończ test"
+
+msgid "settings.edit_profiles"
+msgstr "Edytuj profile"
+
+msgid "settings.editor.back_to_settings"
+msgstr "Wróć do ustawień"
+
+msgid "settings.editor.color_intensity"
+msgstr "Intensywność kolorów"
+
+msgid "settings.editor.dark_mode"
+msgstr "Tryb ciemny"
+
+msgid "settings.editor.gradient_direction"
+msgstr "Kierunek gradientu"
+
+msgid "settings.editor.light_mode"
+msgstr "Tryb jasny"
+
 msgid "settings.editor.reset"
 msgstr "Resetuj"
+
+msgid "settings.experience"
+msgstr "Doświadczenie"
+
+msgid "settings.footer.whats_new"
+msgstr "Co nowego?"
+
+msgid "settings.games.add_game"
+msgstr "Dodaj grę"
+
+msgid "settings.games.added_games"
+msgstr "Dodane gry"
+
+msgid "settings.games.current_game"
+msgstr "Bieżąca gra"
+
+msgid "settings.games.no_games_added"
+msgstr "Nie dodano żadnych gier"
+
+msgid "settings.games.now_playing"
+msgstr "W grze!"
+
+msgid "settings.games_apps"
+msgstr "Gry i aplikacje"
+
+msgid "settings.general.enable_hardware_acceleration"
+msgstr "Włącz akcelerację sprzętową"
+
+msgid "settings.general.hardware_acceleration_is_disabled_which"
+msgstr "Akceleracja sprzętowa jest wyłączona, co pogarsza wydajność systemu i jakość obrazu."
+
+msgid "settings.gift_inventory.redeem_codes"
+msgstr "Zrealizuj kody"
+
+msgid "settings.keybinds.add_a_keybind"
+msgstr "Dodaj skrót klawiszowy"
+
+msgid "settings.keybinds.custom_keybinds"
+msgstr "Niestandardowe skróty klawiszowe"
+
+msgid "settings.keybinds.disable_keybind"
+msgstr "Wyłącz skrót klawiszowy"
+
+msgid "settings.keybinds.edit_keybind"
+msgstr "Edytuj skrót klawiszowy"
+
+msgid "settings.keybinds.enable_keybind"
+msgstr "Włącz skrót klawiszowy"
+
+msgid "settings.keybinds.keybind"
+msgstr "Skrót klawiszowy"
+
+msgid "settings.keybinds.keybind_action"
+msgstr "Działanie skrótu klawiszowego"
+
+msgid "settings.keybinds.keybinds_are_custom_keyboard_shortcuts_t"
+msgstr "Skróty klawiszowe to niestandardowe kombinacje klawiszy pozwalające wykonywać określone czynności na Discordzie bez klikania w menu."
+
+msgid "settings.keybinds.remove_keybind"
+msgstr "Usuń skrót klawiszowy"
+
+msgid "settings.keybinds.you_haven_t_added_any_custom_keybinds_ye"
+msgstr "Nie dodano jeszcze żadnych niestandardowych skrótów klawiszowych."
+
+msgid "settings.language_time"
+msgstr "Język i czas"
+
+msgid "settings.log_out_question"
+msgstr "Na pewno chcesz się wylogować?"
+
+msgid "settings.messages.12_hour"
+msgstr "12-godzinny"
+
+msgid "settings.messages.24_hour"
+msgstr "24-godzinny"
+
+msgid "settings.messages.adjust_the_size_of_the_chat_font"
+msgstr "Zwiększ lub zmniejsz rozmiar czcionki czatu."
+
+msgid "settings.messages.adjust_the_spacing_between_message_group"
+msgstr "Dostosuj przestrzeń pomiędzy grupami wiadomości."
+
+msgid "settings.messages.always_animate"
+msgstr "Zawsze animuj"
+
+msgid "settings.messages.always_underline_links"
+msgstr "Zawsze podkreślaj linki"
+
+msgid "settings.messages.animate_on_interaction"
+msgstr "Animuj podczas interakcji"
+
+msgid "settings.messages.apply_saturation_setting_to_custom_color"
+msgstr "Zastosuj ustawienie nasycenia do niestandardowych kolorów"
+
+msgid "settings.messages.enable_reduced_motion"
+msgstr "Włącz redukcję ruchu"
+
+msgid "settings.messages.faster"
+msgstr "Szybciej"
+
+msgid "settings.messages.in_names"
+msgstr "W nazwach"
+
+msgid "settings.messages.make_links_stand_out_more"
+msgstr "Wyróżnij linki, aby były bardziej widoczne."
+
+msgid "settings.messages.minimum_notification_duration"
+msgstr "Minimalny czas wyświetlania powiadomień"
+
+msgid "settings.messages.never_animate"
+msgstr "Nigdy nie animuj"
+
+msgid "settings.messages.play_animated_emoji"
+msgstr "Odtwarzaj animowane emoji"
+
+msgid "settings.messages.play_sticker_animations"
+msgstr "Odtwarzaj animacje naklejek"
+
+msgid "settings.messages.reduced_motion"
+msgstr "Redukcja ruchu"
+
+msgid "settings.messages.saturation"
+msgstr "Saturacja"
+
+msgid "settings.messages.show_embeds_and_link_previews"
+msgstr "Pokazuj osadzone treści i podglądy linków"
+
+msgid "settings.messages.show_emoji_reactions"
+msgstr "Pokazuj reakcje emoji"
+
+msgid "settings.messages.show_image_descriptions"
+msgstr "Pokazuj opisy obrazów"
+
+msgid "settings.messages.show_on_off_indicators"
+msgstr "Pokaż wskaźniki wł./wył."
+
+msgid "settings.messages.slower"
+msgstr "Wolniej"
+
+msgid "settings.messages.space_between_message_groups"
+msgstr "Odstępy między grupami wiadomości"
+
+msgid "settings.messages.spacious"
+msgstr "Przestrzenny"
+
+msgid "settings.messages.text_readability"
+msgstr "Czytelność tekstu"
+
+msgid "settings.messages.text_size_in_chat"
+msgstr "Rozmiar tekstu na czacie"
+
+msgid "settings.messages.time_format"
+msgstr "Format czasu"
+
+msgid "settings.messages.visual_density"
+msgstr "Gęstość wizualna"
+
+msgid "settings.messages.what_happened_to_all_the_beans"
+msgstr "co się stało z fasolkami"
 
 msgid "settings.messages.zoom_level"
 msgstr "Poziom powiększenia"
 
+msgid "settings.messaging.all_servers"
+msgstr "Wszystkie serwery"
+
+msgid "settings.messaging.allow_dms_and_friend_requests_from_other"
+msgstr "Zezwól na PW i zaproszenia do znajomych od innych członków tego serwera"
+
+msgid "settings.messaging.allow_dms_and_friend_requests_from_other_2"
+msgstr "Zezwól na PW i zaproszenia do znajomych od innych członków serwera"
+
+msgid "settings.messaging.allow_dms_from_other_members_in_this_ser"
+msgstr "Zezwól na PW od innych członków tego serwera"
+
+msgid "settings.messaging.allow_friend_requests_from"
+msgstr "Zezwalaj na zaproszenia do znajomych od..."
+
+msgid "settings.messaging.authorised_apps"
+msgstr "Autoryzowane aplikacje"
+
+msgid "settings.messaging.automatically_filter_suspected_spam_mess"
+msgstr "Automatycznie filtruj wiadomości podejrzane o spam"
+
+msgid "settings.messaging.connected_games"
+msgstr "Połączone gry"
+
+msgid "settings.messaging.content_filters"
+msgstr "Filtry treści"
+
+msgid "settings.messaging.control_who_can_send_you_friend_requests"
+msgstr "Kontroluj, kto może wysyłać Ci zaproszenia do znajomych i jak będą wyświetlane."
+
+msgid "settings.messaging.direct_message_dm_permissions"
+msgstr "Uprawnienia do prywatnych wiadomości (PW)"
+
+msgid "settings.messaging.direct_messages_and_friend_requests"
+msgstr "Prywatne wiadomości i zaproszenia do znajomych"
+
+msgid "settings.messaging.discord_can_filter_out_some_messages_tha"
+msgstr "Discord może odfiltrować niektóre wiadomości zawierające spam. Takie wiadomości trafiają do Twojej skrzynki na spam."
+
+msgid "settings.messaging.do_you_want_to_also_apply_this_change_to"
+msgstr "Czy chcesz również zastosować tę zmianę do wszystkich serwerów, których jesteś członkiem? Możesz również wyłączyć prywatne wiadomości na poszczególnych serwerach, odwiedzając ich strony ustawień."
+
+msgid "settings.messaging.do_you_want_to_also_apply_this_change_to_2"
+msgstr "Czy chcesz również zastosować tę zmianę do wszystkich serwerów, których jesteś członkiem? Możesz również wyłączyć żądania dotyczące wiadomości na poszczególnych serwerach, odwiedzając ich strony ustawień."
+
+msgid "settings.messaging.don_t_filter_spam"
+msgstr "Nie filtruj spamu"
+
+msgid "settings.messaging.everyone"
+msgstr "Wszyscy"
+
+msgid "settings.messaging.filter_all_spam"
+msgstr "Filtruj cały spam"
+
+msgid "settings.messaging.filter_messages_from_non_friends_recomme"
+msgstr "Filtruj wiadomości od osób spoza grona znajomych (zalecane)"
+
+msgid "settings.messaging.filter_messages_from_server_members_you"
+msgstr "Filtruj wiadomości od członków serwera, których możesz nie znać."
+
+msgid "settings.messaging.friend_of_friends"
+msgstr "Znajomy znajomych"
+
+msgid "settings.messaging.friend_request_permissions"
+msgstr "Uprawnienia do zaproszeń do znajomych"
+
+msgid "settings.messaging.manage_your_games_in_authorised_apps"
+msgstr "Zarządzaj swoimi grami w autoryzowanych aplikacjach"
+
+msgid "settings.messaging.message_requests_2"
+msgstr "Żądania dotyczące wiadomości"
+
+msgid "settings.messaging.messaging_in_connected_games"
+msgstr "Wiadomości w połączonych grach"
+
 msgid "settings.messaging.no"
 msgstr "Nie"
+
+msgid "settings.messaging.server_members"
+msgstr "Członkowie serwera"
+
+msgid "settings.messaging.server_members_can_only_send_you_friend"
+msgstr "Członkowie serwera mogą wysyłać Ci zaproszenia do znajomych tylko z serwerów, na których również zezwalasz na prywatne wiadomości."
+
+msgid "settings.messaging.server_privacy"
+msgstr "Prywatność serwera"
+
+msgid "settings.messaging.spam_filters"
+msgstr "Filtry spamu"
 
 msgid "settings.messaging.yes"
 msgstr "Tak"
 
+msgid "settings.messaging_permissions"
+msgstr "Uprawnienia do wiadomości"
+
 msgid "settings.messengers.code"
 msgstr "kod"
+
+msgid "settings.nitro"
+msgstr "Nitro"
 
 msgid "settings.notifications"
 msgstr "powiadomienia"
 
+msgid "settings.notifications.badges"
+msgstr "Odznaki"
+
+msgid "settings.notifications.enable_desktop_notifications"
+msgstr "Włącz powiadomienia na komputerze"
+
+msgid "settings.notifications.enable_taskbar_flashing"
+msgstr "Włącz miganie na pasku zadań"
+
+msgid "settings.notifications.enable_unread_message_badge"
+msgstr "Włącz powiadomienie o nieprzeczytanych wiadomościach"
+
+msgid "settings.notifications.friends_come_online"
+msgstr "Znajomi logują się online"
+
+msgid "settings.notifications.hide_advanced_notification_settings"
+msgstr "Ukryj zaawansowane ustawienia powiadomień"
+
+msgid "settings.notifications.mobile_notification_delay"
+msgstr "Opóźnienie powiadomień mobilnych"
+
+msgid "settings.notifications.show_advanced_notification_settings"
+msgstr "Pokaż zaawansowane ustawienia powiadomień"
+
+msgid "settings.notifications.shows_a_red_badge_on_the_app_icon_when_y"
+msgstr "Wyświetla czerwony znacznik na ikonie aplikacji, kiedy masz nieprzeczytane wiadomości."
+
+msgid "settings.plugins.installed"
+msgstr "Zainstalowano"
+
+msgid "settings.profile.advanced_mode_give_me_all_the_buttons_an"
+msgstr "Tryb zaawansowany: daj mi wszystkie przyciski i pokrętła!"
+
+msgid "settings.profile.automatic_gain_control"
+msgstr "Automatyczna regulacja wzmocnienia"
+
+msgid "settings.profile.automatically_adjust_microphone_volume_t"
+msgstr "Automatycznie dostosuj głośność mikrofonu, aby dźwięk był wyraźny i spójny."
+
+msgid "settings.profile.bypass_system_audio_input_processing"
+msgstr "Pomiń przetwarzanie dźwięku wejściowego przez system"
+
+msgid "settings.profile.controls_how_much_sound_discord_transmits"
+msgstr "Określa, ile dźwięku Discord przesyła z Twojego mikrofonu."
+
+msgid "settings.profile.echo_cancellation"
+msgstr "Usuwanie echa"
+
+msgid "settings.profile.hide_advanced_voice_settings"
+msgstr "Ukryj zaawansowane ustawienia głosu"
+
+msgid "settings.profile.input_profile"
+msgstr "Profil wejścia"
+
+msgid "settings.profile.input_sensitivity"
+msgstr "Czułość wejściowa"
+
+msgid "settings.profile.noise_suppression"
+msgstr "Tłumienie zakłóceń"
+
+msgid "settings.profile.pure_audio_open_mic_with_no_processing"
+msgstr "Czysty dźwięk: otwarty mikrofon bez przetwarzania"
+
+msgid "settings.profile.push_to_talk_keybind"
+msgstr "Skrót klawiszowy Naciśnij i Mów"
+
+msgid "settings.profile.show_advanced_voice_settings"
+msgstr "Pokaż zaawansowane ustawienia głosu"
+
+msgid "settings.profile.studio"
+msgstr "Studio"
+
+msgid "settings.profile.voice_isolation"
+msgstr "Izolacja głosu"
+
+msgid "settings.registered_games"
+msgstr "Zarejestrowane gry"
+
+msgid "settings.soundboard.choose_a_server"
+msgstr "Wybierz serwer"
+
+msgid "settings.soundboard.soundboard_volume"
+msgstr "Głośność panelu dźwięków"
+
+msgid "settings.soundboard.the_sound_used_has_been_removed_from_the"
+msgstr "Użyty dźwięk został usunięty z serwera, z którego pochodzi. Wybierz inny."
+
+msgid "settings.sounds.disable_all_notification_sounds"
+msgstr "Wyłącz wszystkie dźwięki powiadomień"
+
+msgid "settings.sounds.enable_disable_sounds_for_new_messages_a"
+msgstr "Włącz/wyłącz dźwięki dla nowych wiadomości i połączeń przychodzących."
+
+msgid "settings.sounds.incoming_ring"
+msgstr "Połączenie przychodzące"
+
+msgid "settings.sounds.new_message"
+msgstr "Nowa wiadomość"
+
+msgid "settings.sounds.stream_started"
+msgstr "Rozpoczęto stream"
+
+msgid "settings.sounds.stream_stopped"
+msgstr "Przerwano stream"
+
+msgid "settings.sounds.user_join"
+msgstr "Dołączenie użytkownika"
+
+msgid "settings.sounds.user_leave"
+msgstr "Wyjście użytkownika"
+
+msgid "settings.sounds.viewer_join"
+msgstr "Dołączenie widza"
+
+msgid "settings.sounds.viewer_leave"
+msgstr "Wyjście widza"
+
+msgid "settings.sounds.volume"
+msgstr "Głośność"
+
+msgid "settings.streaming.allows_others_to_see_a_preview_of_your_s"
+msgstr "Pozwala innym zobaczyć podgląd Twojego streamu przed dołączeniem."
+
+msgid "settings.streaming.show_stream_previews"
+msgstr "Pokaż podglądy streamów"
+
 msgid "settings.system"
-msgstr "System"
+msgstr "system"
+
+msgid "settings.view.make_discord_yours_only_with_nitro"
+msgstr "Spersonalizuj Discorda. Tylko z Nitro."
+
+msgid "settings.view.preview_theme"
+msgstr "Podejrzyj motyw"
+
+msgid "settings.voice_video"
+msgstr "Głos i wideo"
+
+msgid "sidebar.dms.official"
+msgstr "OFICJALNE"
+
+msgid "sidebar.top.boost_goal"
+msgstr "Cel dot. wzmocnienia"
+
+msgid "sidebar.top.channels_and_roles"
+msgstr "Kanały i role"
+
+msgid "sidebar.voice.connected_on_another_client"
+msgstr "Połączono na innym kliencie"
+
+msgid "signin.account_disabled"
+msgstr "Konto jest wyłączone"
+
+msgid "signin.account_scheduled_for_deletion"
+msgstr "Konto oczekuje na usunięcie"
+
+msgid "signin.check_your_phone"
+msgstr "Sprawdź swój telefon!"
+
+msgid "signin.email_or_phone"
+msgstr "Adres e-mail lub numer telefonu"
+
+msgid "signin.enter_2fa_verification_code"
+msgstr "Wprowadź kod weryfikacji 2FA"
+
+msgid "signin.field_required"
+msgstr "To pole jest obowiązkowe."
+
+msgid "signin.forgot_your_password"
+msgstr "Nie pamiętasz hasła?"
+
+msgid "signin.log_in_with_qr_code"
+msgstr "Zaloguj się kodem QR"
+
+msgid "signin.multi_factor_authentication"
+msgstr "Uwierzytelnianie wieloskładnikowe"
+
+msgid "signin.need_an_account"
+msgstr "Potrzebujesz konta?"
+
+msgid "signin.not_me_start_over"
+msgstr "To nie ja, zacznijmy od początku"
+
+msgid "signin.or_sign_in_with_a_passkey"
+msgstr "Możesz też zalogować się kluczem dostępu"
+
+msgid "signin.password"
+msgstr "Hasło"
+
+msgid "signin.register"
+msgstr "Zarejestruj się"
+
+msgid "signin.restore_account"
+msgstr "Przywróć konto"
+
+msgid "signin.so_excited_to_see_you_again"
+msgstr "Cieszymy się, że znowu z nami jesteś!"
+
+msgid "signin.use_a_backup_code"
+msgstr "Użyj kodu zapasowego"
+
+msgid "signin.use_a_code_sent_to_your_phone"
+msgstr "Użyj kodu przesłanego na Twój telefon"
+
+msgid "signin.welcome_back"
+msgstr "Witamy ponownie!"
+
+msgid "spelling.add_to_dictionary"
+msgstr "Dodaj do słownika"
+
+msgid "standard_theme.ash"
+msgstr "Popielaty"
+
+msgid "status.dnd_description"
+msgstr "Nie będziesz otrzymywać powiadomień na pulpicie"
+
+msgid "status.do_not_disturb"
+msgstr "Nie przeszkadzać"
+
+msgid "status.for_15_minutes"
+msgstr "Na 15 minut"
+
+msgid "status.for_1_hour"
+msgstr "Na 1 godzinę"
+
+msgid "status.for_24_hours"
+msgstr "Na 24 godziny"
+
+msgid "status.for_3_days"
+msgstr "Na 3 dni"
+
+msgid "status.for_8_hours"
+msgstr "Na 8 godzin"
+
+msgid "status.forever"
+msgstr "Na zawsze"
+
+msgid "status.idle"
+msgstr "Zaraz wracam"
+
+msgid "status.invisible"
+msgstr "Niewidoczny"
+
+msgid "status.invisible_description"
+msgstr "Twój status będzie widniał jako offline"
+
+msgid "status.playing"
+msgstr "Gra"
 
 msgid "status.today"
 msgstr "Dzisiaj"
+
+msgid "status.user_settings"
+msgstr "Ustawienia użytkownika"
+
+msgid "switcher.1_week"
+msgstr "1 tydzień"
+
+msgid "switcher.2_weeks"
+msgstr "2 tygodnie"
+
+msgid "switcher.3_days"
+msgstr "3 dni"
+
+msgid "switcher.add_another_answer"
+msgstr "Dodaj kolejną odpowiedź"
+
+msgid "switcher.allow_multiple_answers"
+msgstr "Zezwalaj na zaznaczenie wielu odpowiedzi"
+
+msgid "switcher.create_a_poll"
+msgstr "Utwórz ankietę"
+
+msgid "switcher.previous_channels"
+msgstr "Poprzednie kanały"
+
+msgid "switcher.what_question_do_you_want_to_ask"
+msgstr "Jakie pytanie chcesz zadać?"
+
+msgid "switcher.where_would_you_like_to_go"
+msgstr "Gdzie chcesz się dzisiaj wybrać?"
+
+msgid "tag_card.private_server"
+msgstr "Prywatny serwer"
+
+msgid "tag_card.the_server_has_limited_who_can_see_this"
+msgstr "Serwer wprowadził ograniczenia, kto może zobaczyć ten profil."
+
+msgid "tag_card.unable_to_load_server_profile"
+msgstr "Nie można wczytać profilu serwerowego"
+
+msgid "tag_card.unknown_server"
+msgstr "Nieznany serwer"
+
+msgid "thread.any_changes_you_made_will_be_lost_if_you"
+msgstr "Wszelkie wprowadzone zmiany zostaną utracone, jeśli teraz wyjdziesz."
+
+msgid "thread.are_you_sure_you_want_to_go"
+msgstr "Czy na pewno chcesz wyjść?"
+
+msgid "thread.back_to_editing"
+msgstr "Powrót do edytowania"
+
+msgid "thread.enter_a_message_to_start_the_conversatio"
+msgstr "Wprowadź wiadomość, od której rozpoczniesz rozmowę!"
+
+msgid "thread.exit"
+msgstr "Wyjdź"
+
+msgid "thread.new_thread"
+msgstr "Nowy wątek"
+
+msgid "thread.only_people_you_invite_and_moderators_ca"
+msgstr "Widoczny tylko dla zaproszonych przez Ciebie osób i moderatorów"
+
+msgid "thread.private_thread"
+msgstr "Wątek prywatny"
+
+msgid "timeline.view.jump_to_original_message"
+msgstr "Skocz do oryginalnej wiadomości"
+
+msgid "timeline.view.jump_to_present"
+msgstr "Skocz do najnowszych"
+
+msgid "timeline.view.this_is_the_beginning_of_this_server"
+msgstr "Oto początek tego serwera."
+
+msgid "timeline.view.you_are_viewing_a_reply"
+msgstr "Wyświetlasz odpowiedź."
+
+msgid "timeline.view.you_re_viewing_older_messages"
+msgstr "Przeglądasz starsze wiadomości"
 
 msgid "uploads.got_it"
 msgstr "OK"
@@ -222,3 +2976,21 @@ msgstr "{0}, {1} i {2} piszą..."
 
 msgid "typing.several"
 msgstr "Kilka osób pisze..."
+
+msgid "uploads.you_can_add_comments_before_uploading"
+msgstr "Możesz dodać komentarze przed wysłaniem."
+
+msgid "window_bar.help"
+msgstr "Pomoc"
+
+msgid "window_bar.inbox"
+msgstr "Skrzynka odbiorcza"
+
+msgid "window_bar.jump_to_message"
+msgstr "Skocz do wiadomości"
+
+msgid "window_bar.mark_all_as_read"
+msgstr "Oznacz wszystko jako przeczytane"
+
+msgid "window_bar.unreads"
+msgstr "Nieprzeczytane wiadomości"

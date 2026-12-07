@@ -16,6 +16,11 @@ impl Settings {
     }
 
     pub(crate) fn escape(&mut self, cx: &mut Context<'_, Self>) {
+        if self.logging_out {
+            self.logging_out = false;
+            cx.notify();
+            return;
+        }
         self.close(cx);
     }
 
@@ -26,7 +31,9 @@ impl Settings {
         }
         self.end_preview(cx);
         self.search.update(cx, |search, cx| search.clear(cx));
+        self.plugins.reset(cx);
         self.open = false;
+        self.logging_out = false;
         cx.notify();
     }
 }

@@ -21,3 +21,4 @@ selixyyap-markdown = { path = "../../../common/markdown" }
 selixyyap-chat-people = { path = "../people" }
 selixyyap-chat-text = { path = "../text" }
 selixyyap-look = { path = "../../../common/look" }
+selixyyap-theme = { path = "../../../common/theme" }

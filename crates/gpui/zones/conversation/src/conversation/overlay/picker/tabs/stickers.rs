@@ -1,9 +1,11 @@
+use std::collections::HashSet;
+
 use gpui::{
-    AnyElement, Context, InteractiveElement, IntoElement, ObjectFit, ParentElement,
-    StatefulInteractiveElement, Styled, StyledImage, div, img, prelude::FluentBuilder, px,
+    AnyElement, Context, Corners, InteractiveElement, IntoElement, ObjectFit, ParentElement,
+    SharedString, StatefulInteractiveElement, Styled, div, prelude::FluentBuilder, px,
 };
 use selixyyap_expressions::{STICKER_BORDER, Scroll, StickerBoard, StickerItem, StickerMark};
-use selixyyap_gpui_kit::{Glyph, Icon, color, metrics, theme};
+use selixyyap_gpui_kit::{Glyph, Icon, Motion, animated, color, metrics, theme};
 
 use super::grid::{MARGIN, heading, placed};
 use crate::conversation::overlay::picker::{Picker, pictures::Draw};
@@ -13,45 +15,53 @@ pub(in crate::conversation::overlay::picker) fn sticker_mark(
     draw: &mut Draw<'_>,
     side: f32,
 ) -> AnyElement {
-    let url = match mark {
-        StickerMark::Clock => return Glyph::new(Icon::Clock).size(side).into_any_element(),
-        StickerMark::Icon(url) | StickerMark::Sticker(url) => url,
+    let (url, motion) = match mark {
+        StickerMark::Clock => {
+            return Glyph::new(Icon::Clock)
+                .size(side.min(metrics::ICON))
+                .into_any_element();
+        }
+        StickerMark::Icon(url) => (url, Motion::Listed),
+        StickerMark::Sticker(url) => (url, Motion::StickerChoice),
     };
     div()
         .flex_none()
         .size(px(side))
         .children(draw.picture(url).map(|image| {
-            img(image)
-                .size_full()
-                .rounded(px(metrics::RADIUS_XS))
-                .object_fit(ObjectFit::Contain)
+            let id = SharedString::from(url.clone());
+            let corners = Corners::all(px(metrics::RADIUS_XS));
+            animated(id, motion, image, ObjectFit::Contain, corners)
         }))
         .into_any_element()
 }
 
 fn sticker(
-    index: usize,
+    (index, active): (usize, bool),
     cell: gpui::Div,
     item: &StickerItem,
     draw: &mut Draw<'_>,
     cx: &Context<'_, Picker>,
 ) -> AnyElement {
     let StickerItem::Sticker {
-        picture,
-        usable,
-        ..
+        picture, usable, ..
     } = item
     else {
         return cell.into_any_element();
     };
     let usable = *usable;
-    let theme = theme(cx);
-    let hover = color(theme.hover);
+    let ground = color(theme(cx).active);
     let image = draw.picture(picture).map(|image| {
-        img(image)
+        let art = animated(
+            ("picker-sticker-picture", index),
+            Motion::StickerChoice,
+            image,
+            ObjectFit::Contain,
+            Corners::default(),
+        );
+        div()
             .size_full()
-            .object_fit(ObjectFit::Contain)
-            .when(!usable, |image| image.opacity(metrics::DISABLED_OPACITY))
+            .when(!usable, |room| room.opacity(metrics::DISABLED_OPACITY))
+            .child(art)
     });
     let lock = (!usable).then(|| {
         let glyph = Glyph::new(Icon::Lock).size(metrics::ICON_SMALL);
@@ -59,7 +69,7 @@ fn sticker(
     });
     cell.id(("picker-sticker", index))
         .rounded(px(metrics::RADIUS_SM))
-        .hover(move |style| style.bg(hover))
+        .when(active, |cell| cell.bg(ground))
         .when(usable, |cell| cell.cursor_pointer())
         .p(px(STICKER_BORDER))
         .children(image)
@@ -75,9 +85,10 @@ pub(in crate::conversation::overlay::picker) fn sticker_tiles(
     board: &StickerBoard,
     draw: &mut Draw<'_>,
     scroll: Scroll,
+    folded: &HashSet<String>,
     cx: &Context<'_, Picker>,
 ) -> Vec<AnyElement> {
-    let ink = color(theme(cx).text);
+    let active = sticker_previewed(board, draw.hover);
     board
         .grid
         .in_sight(scroll, MARGIN)
@@ -87,9 +98,13 @@ pub(in crate::conversation::overlay::picker) fn sticker_tiles(
                 let section = section.and_then(|section| board.grid.sections.get(*section));
                 let mark =
                     section.map(|section| sticker_mark(&section.mark, draw, metrics::ICON_SMALL));
-                heading(tile.at, mark, name.clone(), ink).into_any_element()
+                let folded = folded.contains(name);
+                heading(tile.at, mark, name.clone(), folded, cx)
             }
-            item => sticker(index, placed(tile.at), item, draw, cx),
+            item => {
+                let shown = (index, active == Some(index));
+                sticker(shown, placed(tile.at), item, draw, cx)
+            }
         })
         .collect()
 }
@@ -100,17 +115,22 @@ pub(in crate::conversation::overlay::picker) struct StickerNote {
     pub pack: Option<String>,
 }
 
+fn sticker_previewed(board: &StickerBoard, hover: Option<usize>) -> Option<usize> {
+    hover.or_else(|| {
+        board
+            .grid
+            .tiles
+            .iter()
+            .position(|tile| matches!(tile.item, StickerItem::Sticker { .. }))
+    })
+}
+
 pub(in crate::conversation::overlay::picker) fn sticker_preview(
     board: &StickerBoard,
     hover: Option<usize>,
 ) -> Option<StickerNote> {
-    let tiles = &board.grid.tiles;
-    let index = hover.or_else(|| {
-        tiles
-            .iter()
-            .position(|tile| matches!(tile.item, StickerItem::Sticker { .. }))
-    })?;
-    let StickerItem::Sticker { name, picture, .. } = &tiles.get(index)?.item else {
+    let index = sticker_previewed(board, hover)?;
+    let StickerItem::Sticker { name, picture, .. } = &board.grid.tiles.get(index)?.item else {
         return None;
     };
     let section = board

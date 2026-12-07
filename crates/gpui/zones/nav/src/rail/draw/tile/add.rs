@@ -36,11 +36,13 @@ pub(crate) fn add_row(
     let shown = Cell {
         id: ADD_ID.into(),
         tip: tr("rail.add_a_server").into(),
+        rows: Vec::new(),
         side: metrics::RAIL_ICON,
         inset: 0.0,
         marks: Marks::default(),
         face,
         hovered,
+        points: false,
     };
     let (session, watcher) = (session.clone(), view.clone());
     cell(shown, cx)

@@ -1,9 +1,10 @@
-use crate::{FontId, FontRun, Pixels, PlatformTextSystem, SharedString, TextRun, px};
+use crate::{FontId, FontRun, InlinePictures, Pixels, PlatformTextSystem, SharedString, TextRun, px};
 use collections::HashMap;
 use std::{iter, sync::Arc};
 
 /// The GPUI line wrapper, used to wrap lines of text to a given width.
 pub struct LineWrapper {
+    pub(crate) pictures: Option<Arc<dyn InlinePictures>>,
     platform_text_system: Arc<dyn PlatformTextSystem>,
     pub(crate) font_id: FontId,
     pub(crate) font_size: Pixels,
@@ -21,6 +22,7 @@ impl LineWrapper {
         text_system: Arc<dyn PlatformTextSystem>,
     ) -> Self {
         Self {
+            pictures: None,
             platform_text_system: text_system,
             font_id,
             font_size,
@@ -141,14 +143,31 @@ impl LineWrapper {
             .chars()
             .map(|c| self.width_for_char(c))
             .fold(px(0.0), |a, x| a + x);
-        let mut char_indices = line.char_indices();
+        let mut pictures = Vec::new();
+        let mut picture_width = px(0.);
+        if let Some(source) = &self.pictures {
+            source.find(&line, &mut pictures);
+            let room = source.room(self.font_size);
+            picture_width = room.side + room.gap * 2.;
+        }
+        let mut pictures = pictures.into_iter().peekable();
+        let mut covered = 0;
         let mut truncate_ix = 0;
-        for (ix, c) in char_indices {
+        for (ix, c) in line.char_indices() {
+            if ix < covered {
+                continue;
+            }
             if width + suffix_width < truncate_width {
                 truncate_ix = ix;
             }
 
-            let char_width = self.width_for_char(c);
+            let char_width = match pictures.next_if(|picture| picture.range.start <= ix) {
+                Some(picture) => {
+                    covered = picture.range.end;
+                    picture_width
+                }
+                None => self.width_for_char(c),
+            };
             width += char_width;
 
             if width.floor() > truncate_width {

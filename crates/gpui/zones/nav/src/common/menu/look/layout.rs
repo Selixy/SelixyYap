@@ -6,8 +6,10 @@ pub(crate) enum Scope {
     Server,
     Header,
     Category,
+    Folder,
     Channel,
     Direct,
+    Group,
     Person,
 }
 
@@ -23,20 +25,38 @@ const SERVER: Groups = &[
         C::ShowAllChannels,
         C::HideMuted,
     ],
-    &[C::ServerSettings, C::EditServerProfile, C::ServerPrivacy],
+    &[C::ServerSettings, C::ServerPrivacy, C::EditServerProfile],
     &[C::CreateChannel, C::CreateCategory, C::CreateEvent],
+    &[C::MoveRailTile],
     &[C::LeaveServer],
     &[C::CopyId],
 ];
 
-pub(crate) const BELL: Groups = &[&[C::ChannelMute, C::ChannelNotifications]];
+const HEADER: Groups = &[
+    &[
+        C::Invite,
+        C::ServerSettings,
+        C::CreateChannel,
+        C::CreateCategory,
+        C::CreateEvent,
+    ],
+    &[C::ServerNotifications, C::ServerPrivacy],
+    &[C::EditServerProfile, C::ShowAllChannels, C::HideMuted],
+    &[C::LeaveServer],
+    &[C::CopyId],
+];
+
+pub(crate) const BELL: Groups = &[&[C::ChannelMute]];
 
 const CATEGORY: Groups = &[
     &[C::MarkRead],
+    &[C::CollapseCategory, C::CollapseAllCategories],
     &[C::ChannelMute, C::ChannelNotifications],
     &[C::EditChannel, C::CreateChannel, C::DeleteChannel],
     &[C::CopyId],
 ];
+
+const FOLDER: Groups = &[&[C::MarkRead], &[C::MoveRailTile], &[C::CloseAllFolders]];
 
 const CHANNEL: Groups = &[
     &[C::MarkRead],
@@ -49,6 +69,7 @@ const CHANNEL: Groups = &[
         C::RemoveFromChannelList,
         C::CopyLink,
     ],
+    &[C::OpenChat],
     &[C::ChannelMute, C::ChannelNotifications],
     &[
         C::EditChannel,
@@ -61,31 +82,60 @@ const CHANNEL: Groups = &[
 
 const DIRECT: Groups = &[
     &[C::MarkRead],
-    &[C::Profile, C::Call, C::CloseDm],
+    &[C::Pin, C::Unpin],
+    &[
+        C::Profile,
+        C::Call,
+        C::AddNote,
+        C::AddNickname,
+        C::EditNickname,
+        C::CloseDm,
+    ],
     &[
         C::InviteToServer,
-        C::Unfriend,
-        C::Ignore,
-        C::Unignore,
-        C::Unblock,
-    ],
-    &[C::Mute, C::Unmute],
-    &[C::CopyId],
-];
-
-const PERSON: Groups = &[
-    &[C::Profile, C::Mention, C::Message],
-    &[
         C::AddFriend,
         C::AcceptFriend,
         C::CancelFriendRequest,
         C::Unfriend,
         C::Ignore,
         C::Unignore,
+        C::Block,
+        C::Unblock,
     ],
-    &[C::Block, C::Unblock],
-    &[C::AddNote],
-    &[C::AddNickname, C::EditNickname, C::ServerNickname],
+    &[C::Mute, C::Unmute],
+    &[C::CopyId, C::CopyChannelId],
+];
+
+const GROUP: Groups = &[
+    &[C::MarkRead],
+    &[C::Pin, C::Unpin],
+    &[C::Mute, C::Unmute],
+    &[C::LeaveGroup],
+    &[C::CopyId],
+];
+
+const PERSON: Groups = &[
+    &[
+        C::Profile,
+        C::Mention,
+        C::Message,
+        C::Call,
+        C::AddNote,
+        C::AddNickname,
+        C::EditNickname,
+    ],
+    &[
+        C::ServerNickname,
+        C::InviteToServer,
+        C::AddFriend,
+        C::AcceptFriend,
+        C::CancelFriendRequest,
+        C::Unfriend,
+        C::Ignore,
+        C::Unignore,
+        C::Block,
+        C::Unblock,
+    ],
     &[C::Roles],
     &[C::Timeout, C::RemoveTimeout, C::Kick, C::Ban],
     &[C::TransferOwnership],
@@ -99,25 +149,31 @@ pub(crate) fn scope(state: &AppState, place: &str, header: bool) -> Scope {
         Scope::Server
     } else if state.is_category(place) {
         Scope::Category
-    } else if state
-        .rooms
-        .iter()
-        .any(|room| room.id == place && room.direct)
-    {
-        Scope::Direct
+    } else if state.is_folder(place) {
+        Scope::Folder
     } else {
-        Scope::Channel
+        let direct = state
+            .rooms
+            .iter()
+            .find(|room| room.id == place && room.direct);
+        match direct {
+            Some(room) if room.person.is_none() => Scope::Group,
+            Some(_) => Scope::Direct,
+            None => Scope::Channel,
+        }
     }
 }
 
-pub(crate) fn groups(scope: Scope) -> Option<Groups> {
+pub(crate) fn groups(scope: Scope) -> Groups {
     match scope {
-        Scope::Server => Some(SERVER),
-        Scope::Header => None,
-        Scope::Category => Some(CATEGORY),
-        Scope::Channel => Some(CHANNEL),
-        Scope::Direct => Some(DIRECT),
-        Scope::Person => Some(PERSON),
+        Scope::Server => SERVER,
+        Scope::Header => HEADER,
+        Scope::Category => CATEGORY,
+        Scope::Folder => FOLDER,
+        Scope::Channel => CHANNEL,
+        Scope::Direct => DIRECT,
+        Scope::Group => GROUP,
+        Scope::Person => PERSON,
     }
 }
 
@@ -129,7 +185,6 @@ pub(crate) fn danger(choice: C) -> bool {
             | C::LeaveGroup
             | C::LeaveCommunity
             | C::Block
-            | C::Unfriend
             | C::Timeout
             | C::Kick
             | C::Ban

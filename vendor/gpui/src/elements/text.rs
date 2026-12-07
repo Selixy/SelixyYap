@@ -335,7 +335,7 @@ impl TextLayout {
             .line_height
             .to_pixels(font_size.into(), window.rem_size());
 
-        let mut runs = if let Some(runs) = runs {
+        let runs = if let Some(runs) = runs {
             runs
         } else {
             vec![text_style.to_run(text.len())]
@@ -380,15 +380,28 @@ impl TextLayout {
                 }
 
                 let mut line_wrapper = cx.text_system().line_wrapper(text_style.font(), font_size);
-                let text = if let Some(truncate_width) = truncate_width {
-                    line_wrapper.truncate_line(
+                let mut cut_runs;
+                let overflowing = truncate_width.filter(|width| {
+                    let whole = window.text_system().shape_text(
+                        text.clone(),
+                        font_size,
+                        &runs,
+                        None,
+                        None,
+                    );
+                    !whole.is_ok_and(|lines| lines.len() == 1 && lines[0].width() <= *width)
+                });
+                let (text, runs) = if let Some(truncate_width) = overflowing {
+                    cut_runs = runs.clone();
+                    let cut = line_wrapper.truncate_line(
                         text.clone(),
                         truncate_width,
                         &truncation_suffix,
-                        &mut runs,
-                    )
+                        &mut cut_runs,
+                    );
+                    (cut, &cut_runs)
                 } else {
-                    text.clone()
+                    (text.clone(), &runs)
                 };
                 let len = text.len();
 
@@ -397,7 +410,7 @@ impl TextLayout {
                     .shape_text(
                         text,
                         font_size,
-                        &runs,
+                        runs,
                         wrap_width,            // Wrap if we know the width.
                         text_style.line_clamp, // Limit the number of lines if line_clamp is set.
                     )

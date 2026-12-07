@@ -52,7 +52,10 @@ pub(in crate::layout::scroll) fn paint_bar(
 }
 
 fn rests_hidden(kind: Scrollbar) -> bool {
-    matches!(kind, Scrollbar::ThinFade | Scrollbar::AutoThemed)
+    matches!(
+        kind,
+        Scrollbar::ThinFade | Scrollbar::AutoThemed | Scrollbar::AutoFade
+    )
 }
 
 fn watch_hover(hover: Rc<Cell<bool>>, area: Bounds<Pixels>, window: &mut Window) {

@@ -175,8 +175,8 @@ The SKU of the profile effect they equip, which
 
 ## `Profile::frame`
 
-The layers of the frame around their card, the back ones first; none
-without one, or until [`Event::ProfileFrame`] says what it is.
+The frame around their card, its layers and measures; none without one,
+or until [`Event::ProfileFrame`] says what it is.
 
 ## `Profile::theme`
 

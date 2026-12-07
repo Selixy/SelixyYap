@@ -6,10 +6,13 @@ serveurs en commun, la bio, les rôles et le bas de fiche.
 
 ## Qui fait quoi
 
-- `card.rs` : `face`, l'assemblage de la fiche, et les actions qu'elle reçoit (`Acts`, `Foot`).
-- `body.rs` : le pseudonyme, l'identifiant, les pronoms, les badges et les amis et serveurs en commun.
+- `card.rs` : `face`, l'assemblage de la fiche, et les actions qu'elle reçoit (`Acts`).
+- Les « Connexions » (`sheet/sections`) ne sont que dans la modale, après les rôles.
+- `since.rs` : `friends_since`, la date « Ami(e)s depuis le » que la modale montre sous « Membre depuis » ; elle vient de la liste d'amis, absente pour qui n'est pas ami.
+- `body.rs` : le pseudonyme, l'identifiant, les pronoms, les badges et les amis et serveurs en commun (le bloc `mutuals` du panneau).
+- La carte d'une autre personne montre la « Collection de jeux » en 12 px au-dessus du champ de message.
 - `account/` : les blocs d'entrées de la carte du compte et le sous-menu du statut.
-- `card.rs` porte aussi le champ « Envoyer un message à @… » et le bouton « Modifier le profil ».
+- `foot.rs` : le bas de fiche (`Foot`) : champ « Envoyer un message à @… » sur la carte, bouton « Envoyer un message » sous l'identité dans la modale, où les amis et serveurs en commun sont des onglets, et bouton « Modifier le profil ».
 
 ## Comment
 

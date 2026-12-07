@@ -4,11 +4,10 @@ La liste des rôles.
 
 ## Qui fait quoi
 
-- `page.rs` : `roles_list`, le titre, la carte @everyone, la recherche, « Créer un rôle » et le tableau.
-- `row.rs` : une ligne (poignée, marque, cadenas, nom, pastille, nombre de membres, modifier, plus).
-- `menu.rs` : le bouton « Plus » et son menu (monter, descendre, dupliquer, supprimer).
-- `drag.rs` : la poignée, sa pastille de glissement et la cible de dépôt, qui envoient `RoleInput::Move`.
+- `page.rs` : `roles_list`, le titre, la carte @everyone, la recherche, « Créer un rôle », la note avec le lien « Besoin d'aide avec les permissions ? » et le tableau ; `blank` quand le serveur n'a aucun rôle.
+- `everyone.rs` : `everyone_card`, la carte « Permissions par défaut » qui ouvre le rôle @everyone.
+- `table/` : le tableau des rôles (voir son README).
 
 ## Comment
 
-Glisser une poignée sur une ligne la déplace à cette place ; la poignée n'existe que sans recherche, hors verrou et hors enregistrement.
+Les blocs de la page sont espacés de 32 px, comme sur le web : en-tête et carte @everyone (16 px entre eux), recherche et note (8 px), tableau.

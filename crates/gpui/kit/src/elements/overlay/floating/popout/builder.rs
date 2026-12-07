@@ -1,6 +1,6 @@
 use gpui::{AnyElement, App, Corner, ElementId, IntoElement, Pixels, Point, Window};
 
-use crate::Dismiss;
+use crate::{Dismiss, metrics};
 
 #[derive(IntoElement)]
 pub struct Popout {
@@ -12,6 +12,7 @@ pub struct Popout {
     pub(super) dismiss: Option<Dismiss>,
     pub(super) content: Vec<AnyElement>,
     pub(super) priority: usize,
+    pub(super) margin: f32,
 }
 
 impl Popout {
@@ -25,6 +26,7 @@ impl Popout {
             dismiss: None,
             content: Vec::new(),
             priority: 0,
+            margin: metrics::FLOATING_WINDOW_MARGIN,
         }
     }
 

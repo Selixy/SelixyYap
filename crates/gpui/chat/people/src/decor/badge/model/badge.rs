@@ -5,6 +5,7 @@ use selixyyap_core::chat::ServerTag;
 #[derive(Clone)]
 pub enum BadgeKind {
     Bot,
+    VerifiedApp,
     Tag(ServerTag),
     NewMember,
     OriginalPoster,
@@ -13,6 +14,15 @@ pub enum BadgeKind {
     Owner,
     Boosting(SharedString),
     TimedOut,
+}
+
+impl BadgeKind {
+    pub fn app(verified: bool) -> Self {
+        match verified {
+            true => Self::VerifiedApp,
+            false => Self::Bot,
+        }
+    }
 }
 
 #[derive(IntoElement)]

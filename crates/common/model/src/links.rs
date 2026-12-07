@@ -12,11 +12,34 @@ pub const LOGIN: &str = "https://discord.com/login";
 
 pub const REGISTER: &str = "https://discord.com/register";
 
+pub const APP_DIRECTORY: &str = "https://discord.com/discovery/applications";
+
 pub const SHOP: &str = "https://discord.com/shop";
 
 pub const QUESTS: &str = "https://discord.com/quests";
 
 pub const REPORT: &str = "https://support.discord.com/hc/fr/requests/new";
+
+pub const PERMISSIONS_HELP: &str = "https://support.discord.com/hc/fr/articles/206029707";
+
+pub const SERVER_BOOST_HELP: &str = "https://support.discord.com/hc/fr/articles/360028038352";
+
+pub const SERVER_BANNER_HELP: &str = "https://support.discord.com/hc/fr/articles/360028716472";
+
+pub const INVITE_BACKGROUND_HELP: &str = "https://support.discord.com/hc/fr/articles/4415841146391";
+
+pub const DEVELOPER_DOCS: &str = "https://discord.com/developers/docs/intro";
+
+pub const FAMILY_CENTER: &str = "https://discord.com/family-center";
+
+pub const TERMS: &str = "https://discord.com/terms";
+
+pub const GUIDELINES: &str = "https://discord.com/guidelines";
+
+pub const AGE_GROUPS_BLOG: &str =
+    "https://discord.com/blog/safer-for-teens-same-discord-for-adults";
+
+pub const AGE_RESTRICTED_HELP: &str = "https://support.discord.com/hc/fr/articles/30326565624343";
 
 pub fn linkify(markdown: &str) -> String {
     let mut skipped: Vec<Range<usize>> = Vec::new();
@@ -522,3 +545,6 @@ mod tests {
         assert!(started.elapsed() < std::time::Duration::from_secs(1));
     }
 }
+pub const SERVER_TEMPLATE_HOST: &str = "https://discord.new/";
+pub const SENSITIVE_CONTENT_HELP: &str =
+    "https://support.discord.com/hc/fr/articles/18210995019671";

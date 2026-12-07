@@ -16,6 +16,11 @@ pub(crate) fn label(choice: C, scope: Scope) -> Option<&'static str> {
         C::CancelFriendRequest => tr("place_menus.cancel_friend_request"),
         C::Profile => tr("place_menus.profile"),
         C::CloseDm => tr("place_menus.close_dm"),
+        C::LeaveGroup => tr("place_menus.leave_group"),
+        C::Mute => tr("place_menus.mute_conversation"),
+        C::Unmute => tr("place_menus.unmute_conversation"),
+        C::Pin => tr("common.pin"),
+        C::Unpin => tr("common.unpin"),
         C::Unfriend => tr("common.remove_friend"),
         C::Ignore => tr("common.ignore"),
         C::Unignore => tr("place_menus.stop_ignoring"),
@@ -24,7 +29,7 @@ pub(crate) fn label(choice: C, scope: Scope) -> Option<&'static str> {
         C::AddNote => tr("place_menus.add_note"),
         C::AddNickname => tr("place_menus.add_friend_nickname"),
         C::EditNickname => tr("place_menus.change_friend_nickname"),
-        C::ServerNickname => tr("place_menus.change_nickname"),
+        C::ServerNickname => tr("Change Nickname"),
         C::Roles => tr("common.roles_2"),
         C::Timeout => tr("common.time_out"),
         C::RemoveTimeout => tr("place_menus.remove_timeout"),
@@ -37,6 +42,7 @@ pub(crate) fn label(choice: C, scope: Scope) -> Option<&'static str> {
         C::JoinThread => tr("place_menus.join_thread"),
         C::LeaveThread => tr("place_menus.leave_thread"),
         C::CopyLink => tr("place_menus.copy_link"),
+        C::OpenChat => tr("place_menus.open_chat"),
         C::Invite if server => tr("place_menus.invite_to_server"),
         C::Invite => tr("place_menus.invite_to_channel"),
         C::ServerSettings => tr("common.server_settings"),
@@ -61,9 +67,15 @@ pub(crate) fn label(choice: C, scope: Scope) -> Option<&'static str> {
         C::ShowAllChannels => tr("place_menus.show_all_channels"),
         C::MuteServer => tr("place_menus.mute_server"),
         C::UnmuteServer => tr("place_menus.unmute_server"),
+        C::CopyChannelId => tr("place_menus.copy_channel_id"),
+        C::CollapseCategory => tr("place_menus.collapse_category"),
+        C::CollapseAllCategories => tr("place_menus.collapse_all_categories"),
+        C::CloseAllFolders => tr("place_menus.close_all_folders"),
+        C::MoveRailTile => tr("place_menus.move_server_to"),
         C::CopyId => match scope {
-            Scope::Server | Scope::Header => tr("place_menus.copy_server_id"),
-            Scope::Category | Scope::Channel => tr("place_menus.copy_channel_id"),
+            Scope::Server | Scope::Header => tr("place_menus.copy_server_info"),
+            Scope::Category => tr("place_menus.copy_category_id"),
+            Scope::Channel | Scope::Folder | Scope::Group => tr("place_menus.copy_channel_id"),
             Scope::Direct | Scope::Person => tr("place_menus.copy_user_id"),
         },
         _ => return None,
@@ -71,11 +83,16 @@ pub(crate) fn label(choice: C, scope: Scope) -> Option<&'static str> {
 }
 
 pub(crate) fn icon(choice: C, scope: Scope) -> Option<Icon> {
-    if choice == C::CopyId {
+    if matches!(choice, C::CopyId | C::CopyChannelId)
+        && !matches!(scope, Scope::Server | Scope::Header)
+    {
         return Some(Icon::IdFilled);
     }
-    if scope != Scope::Header {
-        return None;
+    match (scope, choice) {
+        (Scope::Direct | Scope::Group, C::Pin) => return Some(Icon::Pin),
+        (Scope::Direct | Scope::Group, C::Unpin) => return Some(Icon::PinOff),
+        (Scope::Header, _) => {}
+        _ => return None,
     }
     Some(match choice {
         C::Invite => Icon::UserPlus,
@@ -84,8 +101,34 @@ pub(crate) fn icon(choice: C, scope: Scope) -> Option<Icon> {
         C::CreateCategory => Icon::FolderPlus,
         C::EditServerProfile => Icon::Pencil,
         C::LeaveServer => Icon::LogOut,
-        C::MuteServer | C::ServerNotifications => Icon::BellOff,
+        C::CreateEvent => Icon::CalendarPlus,
+        C::ServerNotifications => Icon::Bell,
+        C::ServerPrivacy => Icon::Shield,
+        C::MuteServer => Icon::BellOff,
         C::HideMuted => Icon::EyeOff,
+        C::CopyId => Icon::CircleInfoFilled,
         _ => return None,
     })
+}
+
+pub(crate) fn names_level(scope: Scope) -> bool {
+    scope != Scope::Header
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn the_header_menu_copies_the_server_info_behind_an_information_icon() {
+        assert_eq!(icon(C::CopyId, Scope::Header), Some(Icon::CircleInfoFilled));
+        assert_eq!(icon(C::CopyId, Scope::Server), None);
+    }
+
+    #[test]
+    fn only_the_header_menu_leaves_the_notification_level_unnamed() {
+        assert!(!names_level(Scope::Header));
+        assert!(names_level(Scope::Server));
+        assert!(names_level(Scope::Channel));
+    }
 }

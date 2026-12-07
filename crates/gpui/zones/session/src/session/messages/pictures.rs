@@ -1,9 +1,22 @@
 use gpui::{App, Context, Entity, Window};
 use selixyyap_chat::Pictures;
+use selixyyap_core::chat::emoji_picture_by_id;
+use selixyyap_gpui_kit::set_custom_emojis;
 
 use crate::session::Session;
 
 impl Session {
+    pub fn show_custom_emojis(session: &Entity<Self>, cx: &mut App) {
+        let session = session.downgrade();
+        set_custom_emojis(
+            move |id, cx| {
+                let session = session.upgrade()?;
+                session.read(cx).pictures.get(&emoji_picture_by_id(id))
+            },
+            cx,
+        );
+    }
+
     pub fn sync_later(session: &Entity<Self>, window: &mut Window) {
         let session = session.clone();
         window.on_next_frame(move |_, cx| {

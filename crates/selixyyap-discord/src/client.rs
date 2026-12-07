@@ -53,7 +53,7 @@ const CLIENT_BUILD_NUMBER: u64 = 637268;
 static BUILD_NUMBER: AtomicU64 = AtomicU64::new(0);
 static LEARNED: AtomicBool = AtomicBool::new(false);
 
-fn build_number() -> u64 {
+pub fn build_number() -> u64 {
     match BUILD_NUMBER.load(Ordering::Relaxed) {
         0 => CLIENT_BUILD_NUMBER,
         number => number,

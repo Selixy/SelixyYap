@@ -28,7 +28,7 @@ impl RenderOnce for Avatar {
             .relative()
             .flex_none()
             .size(px(self.size))
-            .child(face(&self, theme(cx)))
+            .child(face(&self, theme(cx), cx))
             .children(decoration(&self))
             .children(mark(&self, cx));
         match self.user {

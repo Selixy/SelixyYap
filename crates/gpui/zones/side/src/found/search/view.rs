@@ -22,7 +22,7 @@ const WIDTH: f32 = 418.;
 impl Results {
     fn body(&self, search: &Search, cx: &Context<'_, Self>) -> Div {
         let body = div().flex().flex_col().flex_1().min_h_0();
-        let error = search.error.as_ref().map(|error| note(None, error, cx));
+        let error = search.error.as_ref().map(|error| note(None, error, false, cx));
         if search.results.is_empty() {
             return match error {
                 Some(error) => body.child(error),
@@ -30,16 +30,19 @@ impl Results {
                 None if parse_server(&search.place).is_some() => body.child(note(
                     None,
                     tr("search.nothing_in_this_server_matches_try_other"),
+                    false,
                     cx,
                 )),
                 None => body.child(note(
                     None,
                     tr("search.nothing_in_this_conversation_matches_try"),
+                    false,
                     cx,
                 )),
             };
         }
-        let chat = jumping(&self.session, Surface::Search, jump, cx);
+        let mut chat = jumping(&self.session, Surface::Search, jump, cx);
+        chat.found = Some(search.query.as_str().into());
         let entries = self.feed.entries();
         let found = list(self.list.clone(), move |index, _, cx| {
             let card = entries
@@ -47,7 +50,8 @@ impl Results {
                 .map(|entry| entry_card(entry, chat.clone(), cx));
             div()
                 .w_full()
-                .px(px(metrics::SPACE_MD))
+                .pl(px(metrics::SPACE_MD))
+                .pr(px(metrics::SPACE_MD + metrics::SCROLLBAR_WIDTH))
                 .children(card)
                 .into_any_element()
         });

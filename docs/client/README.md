@@ -21,7 +21,7 @@ How it works, one doc per part:
 | [Header and timeline](timeline.md) | The conversation's header, messages, grouping, Markdown, pictures, reactions, selection |
 | [Writing](writing.md) | The composer, uploads, the expression picker, apps' forms and commands |
 | [Spelling](spelling.md) | Underlining misspelled words in the message fields, the dictionaries, the menu, the settings |
-| [Plugins](plugins.md) | The Plugins space, and the word prediction plugin: the bubble finishing the word being typed, its protocol |
+| [Plugins](plugins.md) | The Plugins settings page, the word prediction bubble and its keys, and [writing a plugin](../plugins/writing.md) |
 | [Forums and threads](threads.md) | Forum channels, threads beside a channel |
 | [People and sign-in](people.md) | The member list, profiles, friends, menus, linking an account |
 | [Calls](calls.md) | Voice channels, DM calls, cameras and streams |

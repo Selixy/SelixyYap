@@ -7,4 +7,4 @@ boutons et les menus s'affichent sans agir.
 
 - `frame.rs` : le cadre et sa barre de couleur.
 - `rows.rs` : texte et ce qui l'accompagne, médias, séparateurs, boutons, menus.
-- `button.rs` : un bouton selon son style.
+- `button.rs` : un bouton selon son style ; l'émoji du bouton se dessine en image (Twemoji ou émoji du serveur), puis le libellé, puis l'icône de lien externe de Discord pour un bouton de lien.

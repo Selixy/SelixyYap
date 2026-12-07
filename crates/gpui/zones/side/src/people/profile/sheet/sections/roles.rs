@@ -3,7 +3,7 @@ use selixyyap_core::{
     chat::{Profile, ProfileRole},
     i18n::tr,
 };
-use selixyyap_gpui_kit::{RichText, color, metrics, rgb_color, theme};
+use selixyyap_gpui_kit::{color, metrics, rgb_color, theme};
 
 use super::titled;
 
@@ -26,12 +26,7 @@ pub(crate) fn chip(role: &ProfileRole, cx: &App) -> Div {
         .text_size(px(metrics::TIME_TEXT_SIZE))
         .line_height(px(metrics::TINY_LINE_HEIGHT))
         .child(div().flex_none().size(px(DOT)).rounded_full().bg(ink))
-        .child(
-            div()
-                .min_w_0()
-                .truncate()
-                .child(RichText::new(role.name.clone())),
-        )
+        .child(div().min_w_0().truncate().child(role.name.clone()))
 }
 
 pub fn role_chips(profile: &Profile, cx: &App) -> Option<Div> {
@@ -48,5 +43,5 @@ pub fn role_chips(profile: &Profile, cx: &App) -> Option<Div> {
 }
 
 pub fn roles(profile: &Profile, cx: &App) -> Option<Div> {
-    role_chips(profile, cx).map(|chips| titled(tr("common.roles_2"), cx).child(chips))
+    role_chips(profile, cx).map(|chips| titled(tr("common.roles_2"), false, cx).child(chips))
 }

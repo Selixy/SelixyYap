@@ -1,6 +1,6 @@
-mod drag;
-mod menu;
+mod everyone;
 mod page;
-mod row;
+mod table;
 
 pub(crate) use page::*;
+pub(crate) use table::role_menu;

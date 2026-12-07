@@ -1,13 +1,13 @@
 use gpui::{
-    AnyElement, Div, FontWeight, IntoElement, ParentElement, SharedString, Styled, div,
-    prelude::FluentBuilder, px,
+    AnyElement, Div, FontWeight, InteractiveElement, IntoElement, ParentElement, SharedString,
+    Stateful, Styled, div, prelude::FluentBuilder, px,
 };
 use selixyyap_gpui_kit::{Separator, metrics};
 
 use super::note;
-use crate::ui::{ROW_MIN_HEIGHT, ROW_PAD, Ui};
+use crate::ui::{CONTROL_ITEM_RADIUS, DESCRIPTION_MAX_WIDTH, ROW_MIN_HEIGHT, ROW_PAD, Ui};
 
-const DIVIDED_GAP: f32 = 16.0;
+const DIVIDED_GAP: f32 = 8.0;
 
 pub fn setting_label<S>(ui: Ui<'_, S>, words: impl Into<SharedString>) -> Div {
     div()
@@ -19,7 +19,11 @@ pub fn setting_label<S>(ui: Ui<'_, S>, words: impl Into<SharedString>) -> Div {
 }
 
 pub fn described<S>(ui: Ui<'_, S>, words: impl Into<SharedString>) -> Vec<AnyElement> {
-    vec![note(ui, words).into_any_element()]
+    vec![
+        note(ui, words)
+            .max_w(px(DESCRIPTION_MAX_WIDTH))
+            .into_any_element(),
+    ]
 }
 
 pub fn setting_row<S>(
@@ -45,10 +49,44 @@ pub fn setting_row<S>(
         .w_full()
         .min_h(px(ROW_MIN_HEIGHT))
         .py(px(ROW_PAD))
-        .gap(px(metrics::SPACE_SM))
+        .gap(px(metrics::SPACE_LG))
         .child(words)
         .children(trailing)
         .into_any_element()
+}
+
+pub fn control_item<S>(
+    ui: Ui<'_, S>,
+    (id, clickable): (&'static str, bool),
+    leading: Option<AnyElement>,
+    label: impl Into<SharedString>,
+    under: Vec<AnyElement>,
+    trailing: AnyElement,
+) -> Stateful<Div> {
+    let words = div()
+        .flex()
+        .flex_col()
+        .flex_1()
+        .min_w_0()
+        .gap(px(metrics::SPACE_XXS))
+        .child(setting_label(ui, label))
+        .children(under);
+    let hover = ui.ink(|theme| theme.hover);
+    div()
+        .id(id)
+        .flex()
+        .items_center()
+        .min_h(px(ROW_MIN_HEIGHT))
+        .mx(px(-metrics::SPACE_SM))
+        .p(px(metrics::SPACE_SM))
+        .gap(px(metrics::SPACE_SM))
+        .rounded(px(CONTROL_ITEM_RADIUS))
+        .when(clickable, |item| {
+            item.cursor_pointer().hover(move |style| style.bg(hover))
+        })
+        .children(leading)
+        .child(words)
+        .child(trailing)
 }
 
 pub fn divided(rows: Vec<AnyElement>) -> AnyElement {

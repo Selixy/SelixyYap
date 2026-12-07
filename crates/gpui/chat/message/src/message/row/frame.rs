@@ -37,7 +37,7 @@ fn backdrop(view: &Message, cx: &App) -> Backdrop {
         marked(theme.accent, EPHEMERAL_ALPHA, EPHEMERAL_HOVER_ALPHA)
     } else {
         Backdrop {
-            rest: None,
+            rest: view.editor.is_some().then(|| color(theme.row_hover)),
             hover: color(theme.row_hover),
             bar: None,
         }
@@ -76,7 +76,11 @@ impl RenderOnce for Message {
         let shown = pointer.read(cx).over();
         self.ctx.enter_message(group.clone());
         let look = backdrop(&self, cx);
-        let spaced = starts(&self) && self.ctx.surface != Surface::Preview;
+        let bare = matches!(
+            self.ctx.surface,
+            Surface::Preview | Surface::Search
+        );
+        let spaced = starts(&self) && !bare;
         let hover = look.hover;
         let ground = if shown { Some(hover) } else { look.rest };
         let mut row = div()

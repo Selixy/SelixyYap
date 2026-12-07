@@ -1,7 +1,8 @@
 use std::sync::Arc;
 
 use gpui::{
-    App, ClickEvent, Div, InteractiveElement, ParentElement, Stateful, Styled, Window, div, px,
+    AnyElement, App, ClickEvent, Div, InteractiveElement, ParentElement, Stateful, Styled, Window,
+    div, px,
 };
 use selixyyap_chat::{
     ChatContext,
@@ -11,14 +12,17 @@ use selixyyap_core::{
     application::{AppState, ProfileView},
     i18n::tr,
 };
+use selixyyap_profile::frame_overflow;
 use selixyyap_gpui_kit::{
     Button, ButtonKind, ButtonSize, Panel, Scroller, color, metrics, sheet_ground, theme,
 };
 
 use super::{
     ProfilePanel,
-    cosmetic::{SHEET, effect_overlay, wrap},
-    sheet::{activities, identity, last_seen, member_since, mutuals, progress, roles, top},
+    cosmetic::{SHEET, effect_overlay, inset, wrap},
+    sheet::{
+        HeaderShape, activities, identity, last_seen, member_since, mutuals, progress, roles, top,
+    },
 };
 
 mod buttons;
@@ -28,6 +32,7 @@ pub use buttons::banner_buttons;
 pub use look::SheetLook;
 
 const WIDTH: f32 = 320.;
+const CARD: f32 = WIDTH - 2. * metrics::SPACE_XS;
 
 pub fn full_profile(
     id: &'static str,
@@ -42,7 +47,13 @@ pub fn full_profile(
 }
 
 impl ProfilePanel {
-    pub fn sheet(&mut self, view: &Arc<ProfileView>, look: &SheetLook, cx: &App) -> Div {
+    pub fn sheet(
+        &mut self,
+        view: &Arc<ProfileView>,
+        look: &SheetLook,
+        games: Option<AnyElement>,
+        cx: &App,
+    ) -> Div {
         let profile = &view.profile;
         let bio = self.bio(view).map(|body| {
             let style = Look {
@@ -53,6 +64,15 @@ impl ProfilePanel {
             RichText::new("profile-bio", body, look.chat.clone(), style)
         });
         let since = look.dated.then(|| member_since(view, cx)).flatten();
+        let played = activities(profile, &look.chat, cx);
+        let cards = (games.is_some() || !played.is_empty()).then(|| {
+            div()
+                .flex()
+                .flex_col()
+                .gap(px(metrics::SPACE_XS))
+                .children(games)
+                .children(played)
+        });
         let body = div()
             .flex()
             .flex_col()
@@ -69,16 +89,16 @@ impl ProfilePanel {
                     .children(mutuals(profile, look, cx)),
             )
             .children(progress(view, cx))
-            .children(activities(profile, &look.chat, cx))
             .children(bio)
             .children(last_seen(view, cx))
             .children(since)
+            .children(cards)
             .children(roles(profile, cx));
         div()
             .flex()
             .flex_col()
             .w_full()
-            .child(top(profile, look, cx))
+            .child(top(profile, look, HeaderShape::PANEL, cx))
             .child(body)
     }
 
@@ -90,7 +110,8 @@ impl ProfilePanel {
         &mut self,
         view: &Arc<ProfileView>,
         state: &AppState,
-        (silent, footer, buttons): (bool, Div, Div),
+        (silent, footer, buttons, games): (bool, Div, Div, Option<AnyElement>),
+        room: f32,
         chat: ChatContext,
         cx: &App,
     ) -> Panel {
@@ -100,7 +121,7 @@ impl ProfilePanel {
         };
         let look = SheetLook::of(state, view, chat, ground, true, silent);
         let effect = self.effect(view, &look);
-        let sheet = self.sheet(view, &look, cx);
+        let sheet = self.sheet(view, &look, games, cx);
         let body = div()
             .relative()
             .group(SHEET)
@@ -124,6 +145,13 @@ impl ProfilePanel {
         } else {
             inner.rounded(px(metrics::RADIUS_SM)).bg(ground)
         };
-        Panel::new(WIDTH).p(px(metrics::SPACE_XS)).child(card)
+        let side = look
+            .cosmetics
+            .frame(view.profile.frame.as_deref())
+            .map_or(0., |frame| frame_overflow(frame, CARD).side);
+        let card = inset(&look, &view.profile, card.flex_1().min_h_0(), CARD, room);
+        Panel::new(WIDTH + 2. * side)
+            .p(px(metrics::SPACE_XS))
+            .child(card)
     }
 }

@@ -1,6 +1,6 @@
 use gpui::{
-    AnyElement, App, Entity, InteractiveElement, IntoElement, ParentElement, SharedString,
-    StatefulInteractiveElement, Styled, div, img, prelude::FluentBuilder, px,
+    AnyElement, App, Corners, Entity, InteractiveElement, IntoElement, ObjectFit, ParentElement,
+    SharedString, StatefulInteractiveElement, Styled, div, prelude::FluentBuilder, px,
 };
 use selixyyap_chat::Pictures;
 use selixyyap_core::{
@@ -8,7 +8,7 @@ use selixyyap_core::{
     i18n::tr,
     voice::{Command, SoundChoice},
 };
-use selixyyap_gpui_kit::{ButtonSize, Icon, IconButton, color, metrics, theme};
+use selixyyap_gpui_kit::{ButtonSize, Icon, IconButton, Motion, animated, color, metrics, theme};
 use selixyyap_gpui_session::Session;
 
 use crate::common::command;
@@ -29,7 +29,16 @@ fn press(
 fn face(sound: &SoundChoice, pictures: &Pictures) -> Option<AnyElement> {
     let picture = sound.picture.as_deref().and_then(|url| pictures.get(url));
     match picture {
-        Some(picture) => Some(img(picture).size(px(EMOJI)).into_any_element()),
+        Some(picture) => {
+            let art = animated(
+                SharedString::from(sound.id.clone()),
+                Motion::Emoji,
+                picture,
+                ObjectFit::Contain,
+                Corners::default(),
+            );
+            Some(div().size(px(EMOJI)).child(art).into_any_element())
+        }
         None => {
             let emoji = SharedString::from(sound.emoji.clone());
             (!emoji.is_empty()).then(|| div().child(emoji).into_any_element())

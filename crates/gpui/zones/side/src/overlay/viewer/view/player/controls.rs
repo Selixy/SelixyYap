@@ -6,7 +6,7 @@ use selixyyap_core::{chat::Video, i18n::tr};
 use selixyyap_gpui_kit::{Icon, IconButton, color, metrics, theme};
 use selixyyap_side::{video_progress, video_time};
 
-use crate::overlay::viewer::{state::Viewer, view::bar::surface};
+use crate::overlay::viewer::{state::Viewer, view::chrome::surface};
 
 const TRACK_WIDTH: f32 = 240.0;
 const TRACK_HEIGHT: f32 = 4.0;

@@ -6,6 +6,7 @@ use gpui::{
 };
 use selixyyap_gpui_kit::{brand_text_color, metrics, theme};
 
+use super::message::Message;
 use crate::common::*;
 
 const RISE_MS: f32 = 200.0;
@@ -56,6 +57,13 @@ fn layer(ms: f32, shade: Hsla, bar: Hsla) -> Div {
         .rounded_r(px(metrics::RADIUS_XS))
         .bg(shade.opacity(ground(ms)))
         .child(top)
+}
+
+impl Message {
+    pub fn flash(mut self, flash: Option<u64>) -> Self {
+        self.flash = flash;
+        self
+    }
 }
 
 pub(super) fn flash(sequence: u64, cx: &App) -> AnyElement {

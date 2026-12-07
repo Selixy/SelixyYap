@@ -1,9 +1,9 @@
 mod block;
 mod layout;
 mod section;
-mod text;
+mod words;
 
 pub use block::*;
 pub use layout::*;
 pub use section::*;
-pub use text::*;
+pub use words::*;

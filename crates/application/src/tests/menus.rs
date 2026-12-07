@@ -66,7 +66,7 @@ fn menus_offer_what_fits_their_conversation_or_server() {
     app.apply(Event::Rooms(RoomIndex { rooms, servers }));
     assert_eq!(
         app.state.menu_choices("dm"),
-        [Profile, Pin, Call, Archive, CopyLink, CopyId]
+        [Profile, Pin, Call, Archive, CopyLink, CopyId, CopyChannelId]
     );
     assert_eq!(
         app.state.menu_choices("general"),
@@ -74,7 +74,7 @@ fn menus_offer_what_fits_their_conversation_or_server() {
     );
     assert_eq!(
         app.state.menu_choices("lounge"),
-        [JoinVoice, OpenChat, Archive, CopyLink, CopyId]
+        [JoinVoice, OpenChat, ChannelMute, Archive, CopyLink, CopyId]
     );
     assert_eq!(
         app.state.menu_choices("friends"),
@@ -106,12 +106,15 @@ fn menus_offer_what_fits_their_conversation_or_server() {
 
     let mut app = Application::default();
     app.dispatch(Action::Preview);
-    assert_eq!(app.state.menu_choices("lounge"), [JoinVoice, OpenChat]);
+    assert_eq!(
+        app.state.menu_choices("lounge"),
+        [JoinVoice, OpenChat, ChannelMute]
+    );
     assert!(app.state.menu_choices("friends").is_empty());
     app.dispatch(Action::RequestJoinVoice("lounge".into()));
     assert_eq!(
         app.state.menu_choices("lounge"),
-        [OpenChat],
+        [OpenChat, ChannelMute],
         "already in it"
     );
 
@@ -450,7 +453,8 @@ fn a_discord_dms_menu_manages_its_person_and_notifications() {
             Mute,
             Archive,
             CopyLink,
-            CopyId
+            CopyId,
+            CopyChannelId
         ]
     );
     assert_eq!(
@@ -461,7 +465,18 @@ fn a_discord_dms_menu_manages_its_person_and_notifications() {
     assert_eq!(
         app.state.menu_choices(dm),
         [
-            Profile, Pin, Call, AddNote, CloseDm, Unignore, Unblock, Unmute, Archive, CopyLink, CopyId
+            Profile,
+            Pin,
+            Call,
+            AddNote,
+            CloseDm,
+            Unignore,
+            Unblock,
+            Unmute,
+            Archive,
+            CopyLink,
+            CopyId,
+            CopyChannelId
         ],
         "no nickname nor unfriending for someone who isn't a friend, nor a request to someone blocked"
     );
@@ -576,7 +591,7 @@ fn a_dms_person_menu_is_its_conversations_and_a_friend_can_be_messaged() {
     app.state.discord_friends = Arc::from(["77".to_owned()]);
     assert_eq!(
         app.state.person_choices("@dm:preview.local"),
-        [Profile, Pin, Call, Archive, CopyId]
+        [Profile, Pin, Call, Archive, CopyId, CopyChannelId]
     );
     assert_eq!(app.state.person_choices("77"), [Message, CopyId]);
     app.dispatch(Action::SelectRoom("general".into()));

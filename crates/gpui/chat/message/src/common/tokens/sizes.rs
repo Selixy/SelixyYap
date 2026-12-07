@@ -3,6 +3,7 @@ pub(crate) const BAR_WIDTH: f32 = 2.0;
 pub(crate) const SMALL_AVATAR: f32 = 16.0;
 pub(crate) const TINY_TEXT_SIZE: f32 = 11.0;
 pub(crate) const EDITED_TEXT_SIZE: f32 = 10.0;
+pub(crate) const EDITED_LINE_HEIGHT: f32 = 20.0;
 pub(crate) const BLOCK_WIDTH: f32 = 432.0;
 pub(crate) const MEDIA_WIDTH: f32 = 550.0;
 pub(crate) const MEDIA_HEIGHT: f32 = 350.0;

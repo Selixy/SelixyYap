@@ -33,9 +33,26 @@ impl Viewer {
         window: &mut Window,
         cx: &mut Context<'_, Self>,
     ) {
+        if self.shown.is_none() || self.zoom.closing {
+            return;
+        }
+        self.zoom.close();
+        self.menu = false;
+        self.hold.release(window);
+        cx.notify();
+    }
+
+    pub(in crate::overlay::viewer) fn finish(
+        &mut self,
+        window: &mut Window,
+        cx: &mut Context<'_, Self>,
+    ) {
         self.leave(None, cx);
         self.shown = None;
         self.texture.clear(window);
+        for mut thumb in self.thumbs.drain(..) {
+            thumb.clear(window);
+        }
         self.hold.release(window);
         cx.notify();
     }
@@ -52,7 +69,7 @@ impl Viewer {
         let state = session.read(cx).state();
         let gone = state.message(&shown.item).is_none();
         if gone || (shown.kind == Kind::Picture && state.viewer.is_none()) {
-            self.close(window, cx);
+            self.finish(window, cx);
         } else {
             cx.notify();
         }

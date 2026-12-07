@@ -31,3 +31,18 @@ pub(crate) fn message_toggles(ui: Ui<'_>) -> Vec<AnyElement> {
         ),
     ]
 }
+
+pub(crate) fn chat_box_toggles(ui: Ui<'_>) -> Vec<AnyElement> {
+    let session = ui.handle.session();
+    let shown = session.read(ui.cx).layout().prefs.send_button.unwrap_or(false);
+    vec![
+        Toggle::new(tr("settings.appearance.show_send_message_button"), shown).row(
+            ui,
+            "toggle-send-button",
+            Some(ui.handle.store("send_button", !shown, |layout, _| {
+                let cur = layout.prefs.send_button.unwrap_or(false);
+                layout.prefs.send_button = Some(!cur);
+            })),
+        ),
+    ]
+}

@@ -1,3 +1,4 @@
+use super::title::poll_title;
 use crate::*;
 
 pub const AUTHOR_LINK: &str = "selixyyap:author/";
@@ -21,6 +22,7 @@ pub fn notice(message: &ChatMessage, notice: &Notice, text: u32, muted: u32) -> 
         profile.as_deref(),
     );
     let what = match &notice.kind {
+        NoticeKind::PollResult(_) => String::new(),
         NoticeKind::Pinned(item) => {
             let jump = item.as_ref().map(|item| format!("{JUMP_LINK}{item}"));
             i18n::fill(
@@ -34,7 +36,15 @@ pub fn notice(message: &ChatMessage, notice: &Notice, text: u32, muted: u32) -> 
         _ if notice.text.starts_with('\'') => links::escape_markdown(&notice.text),
         _ => format!(" {}", links::escape_markdown(&notice.text)),
     };
-    let mut runs = inline(&format!("{author}{what}"));
+    let line = match &notice.kind {
+        NoticeKind::PollResult(outcome) => {
+            let jump = outcome.item.as_ref().map(|item| format!("{JUMP_LINK}{item}"));
+            let title = strong(&poll_title(&outcome.question), text, jump.as_deref());
+            i18n::fill(tr("markdown.poll_closed_by"), &[&author, &title])
+        }
+        _ => format!("{author}{what}"),
+    };
+    let mut runs = inline(&line);
     runs.push(Run {
         text: format!("  {}", message.time),
         color: Some(muted),

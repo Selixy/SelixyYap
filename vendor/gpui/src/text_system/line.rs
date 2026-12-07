@@ -1,7 +1,7 @@
 use crate::{
     App, Bounds, Half, Hsla, LineLayout, Pixels, Point, Result, SharedString, StrikethroughStyle,
-    TextAlign, UnderlineStyle, Window, WrapBoundary, WrappedLineLayout, black, fill, point, px,
-    size,
+    TextAlign, UnderlineStyle, Window, WrapBoundary, WrappedLineLayout, black, fill,
+    line_baseline, point, px, size,
 };
 use derive_more::{Deref, DerefMut};
 use smallvec::SmallVec;
@@ -204,8 +204,13 @@ fn paint_line(
         ),
     );
     window.paint_layer(line_bounds, |window| {
-        let padding_top = (line_height - layout.ascent - layout.descent) / 2.;
-        let baseline_offset = point(px(0.), padding_top + layout.ascent);
+        let baseline = line_baseline(
+            line_height,
+            layout.ascent,
+            layout.descent,
+            window.scale_factor(),
+        );
+        let baseline_offset = point(px(0.), baseline);
         let mut decoration_runs = decoration_runs.iter();
         let mut wraps = wrap_boundaries.iter().peekable();
         let mut run_end = 0;
@@ -369,7 +374,15 @@ fn paint_line(
 
                 let content_mask = window.content_mask();
                 if max_glyph_bounds.intersects(&content_mask.bounds) {
-                    if glyph.is_emoji {
+                    if glyph.id.is_picture() {
+                        window.paint_inline_picture(
+                            glyph.id,
+                            glyph_origin,
+                            line_height,
+                            layout.font_size,
+                            cx,
+                        );
+                    } else if glyph.is_emoji {
                         window.paint_emoji(
                             glyph_origin + baseline_offset,
                             run.font_id,

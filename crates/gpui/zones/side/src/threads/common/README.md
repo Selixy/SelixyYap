@@ -10,6 +10,6 @@ Ce que partagent le fil à côté, la liste des fils et les forums.
   dit où : `InPlace` ouvre en plein salon (`Open`) et Maj à côté (`OpenAside`), `Beside` fait
   l'inverse.
 - `open.rs` donne aussi `prefetching`, le survol d'une carte : resté dessus, il demande `PrefetchHistory` du fil.
-- `query.rs` : `Query`, un champ de recherche : Entrée cherche, le champ vidé ou Échap abandonne.
+- `query.rs` : `Query`, un champ de recherche, avec la loupe en tête quand il est encadré : Entrée cherche, le champ vidé ou Échap abandonne.
 - `scroll.rs` : `near_end`, la fin d'une liste qui approche, et `refill`, une liste remplie à
   nouveau à la même place.

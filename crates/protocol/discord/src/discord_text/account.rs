@@ -70,6 +70,7 @@ pub(super) fn command(
                 .into_iter()
                 .map(|user| ChatMember {
                     bot: false,
+                    verified_app: false,
                     name: discord.name(guild, &user).unwrap_or_else(|| user.clone()),
                     username: discord.username(&user),
                     avatar: Some(discord.avatar(Some(guild), &user)),
@@ -132,6 +133,7 @@ pub(super) fn command(
                     .into_iter()
                     .map(|user| ChatMember {
                         bot: false,
+                        verified_app: false,
                         name: discord.name(&guild, &user).unwrap_or_else(|| user.clone()),
                         username: discord.username(&user),
                         avatar: Some(discord.avatar(Some(&guild), &user)),
@@ -199,15 +201,15 @@ pub(super) fn command(
                 let (discord, events, guild) = (discord.clone(), events.clone(), guild.to_owned());
                 tokio::spawn(async move {
                     let framed = |profile: selixyyap_discord::profile::Profile| {
-                        let layers = profile
+                        let kept = profile
                             .frame
                             .as_deref()
                             .filter(|_| frame)
                             .and_then(|sku| discord.kept_frame(sku))
                             .flatten();
                         let mut shown = chat_profile(&discord, &guild, profile);
-                        if let Some(layers) = layers {
-                            shown.frame = layers.iter().map(Into::into).collect();
+                        if let Some(kept) = kept {
+                            shown.frame = Some(Arc::new((&*kept).into()));
                         }
                         shown
                     };
@@ -234,6 +236,7 @@ pub(super) fn command(
                         .clone()
                         .filter(|sku| frame && discord.kept_frame(sku).is_none());
                     let mut badges = profile.badges.clone();
+                    let palette = palette_avatar(&profile);
                     let _ = events.send(Event::Profile {
                         user: user.clone(),
                         result: Ok(framed(profile)),
@@ -272,10 +275,10 @@ pub(super) fn command(
                     let frame_task = async {
                         let Some(sku) = frame_sku else { return };
                         match discord.profile_frame(&sku).await {
-                            Ok(Some(layers)) => {
+                            Ok(Some(shop)) => {
                                 let _ = events.send(Event::ProfileFrame {
                                     user: user.clone(),
-                                    frame: layers.iter().map(Into::into).collect(),
+                                    frame: Arc::new((&*shop).into()),
                                 });
                             }
                             Ok(None) => {}
@@ -284,7 +287,23 @@ pub(super) fn command(
                             }
                         }
                     };
-                    tokio::join!(effect_task, badges_task, note_task, frame_task);
+                    let theme_task = async {
+                        let Some(url) = palette else { return };
+                        let theme = match discord.download(&url, AVATAR_LIMIT).await {
+                            Ok(bytes) => avatar_theme(&bytes),
+                            Err(error) => {
+                                tracing::warn!(%error, "could not fetch an avatar for its colours");
+                                None
+                            }
+                        };
+                        if let Some(theme) = theme {
+                            let _ = events.send(Event::ProfileTheme {
+                                user: user.clone(),
+                                theme,
+                            });
+                        }
+                    };
+                    tokio::join!(effect_task, badges_task, note_task, frame_task, theme_task);
                 });
             }
             (discord, _) => {
@@ -590,6 +609,42 @@ pub(super) fn command(
             Err(why) => {
                 let _ = events.send(Event::ShowGameSet(Err(why.into())));
             }
+        }
+        return None;
+    }
+    if let Command::Discord(DiscordCommand::CountDevices) = command {
+        if let Ok(discord) = discord {
+            let events = events.clone();
+            let discord = discord.clone();
+            tokio::spawn(async move {
+                match discord.device_count().await {
+                    Ok(count) => {
+                        let _ = events.send(Event::DevicesCounted(count));
+                    }
+                    Err(error) => tracing::warn!(
+                        error = format!("{error:#}"),
+                        "could not count the logged-in devices"
+                    ),
+                }
+            });
+        }
+        return None;
+    }
+    if let Command::Discord(DiscordCommand::ReadStanding) = command {
+        if let Ok(discord) = discord {
+            let events = events.clone();
+            let discord = discord.clone();
+            tokio::spawn(async move {
+                match discord.account_standing().await {
+                    Ok(state) => {
+                        let _ = events.send(Event::StandingRead(state));
+                    }
+                    Err(error) => tracing::warn!(
+                        error = format!("{error:#}"),
+                        "could not read the account standing"
+                    ),
+                }
+            });
         }
         return None;
     }
@@ -1471,6 +1526,30 @@ pub(super) fn command(
         return None;
     }
     Some(command)
+}
+
+const AVATAR_LIMIT: usize = 1 << 20;
+
+fn palette_avatar(profile: &selixyyap_discord::profile::Profile) -> Option<String> {
+    let url = &profile.avatar;
+    let sized = match url.split_once("?size=") {
+        Some((bare, _)) => format!("{bare}?size=80"),
+        None => url.clone(),
+    };
+    (profile.theme.is_none() && profile.premium_type == Some(2)).then_some(sized)
+}
+
+fn avatar_theme(bytes: &[u8]) -> Option<[u32; 2]> {
+    let picture = image::load_from_memory(bytes).ok()?.to_rgba8();
+    let colours = selixyyap_media::colour_palette::palette(
+        picture.as_raw(),
+        selixyyap_media::dominant_colour::Order::Rgba,
+        5,
+    );
+    match colours[..] {
+        [first, second, ..] => Some([first, second]),
+        _ => None,
+    }
 }
 
 fn from_dialog(change: &MemberChange) -> bool {

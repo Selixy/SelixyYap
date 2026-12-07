@@ -1,7 +1,11 @@
 use gpui::AnyElement;
 use selixyyap_core::i18n::tr;
 
-use super::{friends::friend_rows, sounds::notification_sounds};
+use super::{
+    overview::friend_rows,
+    sounds::notification_sounds,
+    tail::{advanced_section, email_section},
+};
 use crate::common::{Toggle, Ui, page_section};
 
 fn desktop(ui: Ui<'_>) -> AnyElement {
@@ -57,5 +61,7 @@ pub(crate) fn notifications_sections(ui: Ui<'_>) -> Vec<AnyElement> {
         page_section(ui, tr("common.overview"), overview(ui)),
         page_section(ui, tr("common.sounds"), notification_sounds(ui)),
         page_section(ui, tr("settings.notifications.badges"), vec![badge(ui)]),
+        email_section(ui),
+        advanced_section(ui),
     ]
 }

@@ -1,15 +1,17 @@
 use std::sync::Arc;
 
 use gpui::{
-    AnyElement, App, Entity, FontWeight, IntoElement, ObjectFit, ParentElement, RenderImage,
-    Styled, StyledImage, div, img, px,
+    AnyElement, App, Corners, Entity, FontWeight, IntoElement, ObjectFit, ParentElement,
+    RenderImage, Styled, div, px,
 };
 use selixyyap_core::{
     application::Action,
     chat::{Staged, file_size},
     i18n::{self, tr},
 };
-use selixyyap_gpui_kit::{ButtonSize, Glyph, Icon, IconButton, color, metrics, theme};
+use selixyyap_gpui_kit::{
+    ButtonSize, Glyph, Icon, IconButton, Motion, animated, color, metrics, theme,
+};
 use selixyyap_gpui_session::Session;
 
 use crate::{composer::files::Files, conversation::common::sends};
@@ -30,11 +32,13 @@ fn face(image: Option<&Arc<RenderImage>>, covered: bool, cx: &App) -> AnyElement
     let icon = if covered { Icon::EyeOff } else { Icon::File };
     match image.filter(|_| !covered) {
         Some(image) => frame
-            .child(
-                img(image.clone())
-                    .size_full()
-                    .object_fit(ObjectFit::Contain),
-            )
+            .child(animated(
+                "upload-picture",
+                Motion::Media,
+                image.clone(),
+                ObjectFit::Contain,
+                Corners::default(),
+            ))
             .into_any_element(),
         None => frame
             .bg(color(theme.sunken))

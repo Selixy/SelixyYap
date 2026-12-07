@@ -4,19 +4,33 @@ use gpui::{
 };
 
 use super::{NavItem, NavSub};
-use crate::{Glyph, RichText, color, metrics, theme};
+use crate::{Glyph, Icon, color, danger_text_color, metrics, nav_active_color, theme};
+
+pub(super) const ROW_PAD: f32 = (metrics::NAV_ITEM_HEIGHT - metrics::NAV_LINE_HEIGHT) / 2.0;
+
+impl NavItem {
+    pub fn external(mut self) -> Self {
+        self.external = true;
+        self
+    }
+}
 
 impl RenderOnce for NavItem {
     fn render(self, _window: &mut Window, cx: &mut App) -> impl IntoElement {
         let theme = theme(cx);
-        let ink = color(if self.danger {
-            theme.danger
+        let ink = if self.danger {
+            danger_text_color(cx)
         } else if self.selected {
-            theme.text
+            color(theme.text)
         } else {
-            theme.secondary
-        });
-        let (active, hover, text) = (color(theme.active), color(theme.row_hover), theme.text);
+            color(theme.secondary)
+        };
+        let icon_ink = if self.danger || self.selected {
+            ink
+        } else {
+            color(theme.muted)
+        };
+        let (active, hover, text) = (nav_active_color(cx), color(theme.row_hover), theme.text);
         div()
             .id(self.id)
             .flex()
@@ -37,9 +51,21 @@ impl RenderOnce for NavItem {
             .when(self.click.is_some(), |row| row.cursor_pointer())
             .children(
                 self.icon
-                    .map(|icon| Glyph::new(icon).size(metrics::ICON_MEDIUM).color(ink)),
+                    .map(|icon| Glyph::new(icon).size(metrics::ICON_MEDIUM).color(icon_ink)),
             )
-            .child(div().flex_1().min_w_0().child(RichText::new(self.label)))
+            .child(
+                div()
+                    .min_w_0()
+                    .when(!self.external, |label| label.flex_1())
+                    .when(self.external, |label| label.flex_none())
+                    .child(self.label),
+            )
+            .when(self.external, |row| {
+                let arrow = Glyph::new(Icon::ExternalLink)
+                    .size(metrics::ICON_SMALL)
+                    .color(ink);
+                row.child(div().ml(px(-metrics::SPACE_XXS)).child(arrow))
+            })
             .when_some(self.click, |row, click| {
                 row.on_click(move |event, window, cx| click(event, window, cx))
             })
@@ -65,7 +91,7 @@ pub(super) fn row(sub: NavSub, cx: &App, rule: bool) -> Stateful<Div> {
         .flex()
         .items_center()
         .w_full()
-        .min_h(px(metrics::NAV_ITEM_HEIGHT))
+        .py(px(ROW_PAD))
         .when(rule, |row| {
             row.pl(px(metrics::NAV_SUB_TEXT_INSET))
                 .border_l(px(metrics::NAV_SUB_RULE))

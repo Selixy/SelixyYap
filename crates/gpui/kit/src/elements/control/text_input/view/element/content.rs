@@ -3,6 +3,7 @@ use gpui::{
     px,
 };
 
+use super::spans::spanned;
 use crate::{
     TextInput, color,
     elements::control::text_input::view::layout::{MASK, TextLayout},
@@ -44,7 +45,13 @@ impl TextElement {
         let Some(marked) = input.marked.clone().filter(|_| !empty && !input.masked) else {
             let wave = color(theme(cx).danger);
             let runs = input.spell_runs(&run, wave).filter(|_| !empty && !input.masked);
-            return (text, runs.unwrap_or_else(|| vec![run]));
+            let runs = runs.unwrap_or_else(|| vec![run]);
+            let spans: &[_] = if empty || input.masked {
+                &[]
+            } else {
+                &input.spans
+            };
+            return (text, spanned(runs, spans, window));
         };
         let underline = Some(UnderlineStyle {
             color: Some(run.color),

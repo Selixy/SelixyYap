@@ -839,6 +839,7 @@ fn a_dm_search_closes_in_another_dm() {
 #[test]
 #[cfg(feature = "discord")]
 fn a_dm_knows_its_person_voice_channel_and_when_they_type() {
+    let lounge = (Arc::<str>::from("Lounge"), false);
     use selixyyap_discord::service::{Conversation, Snapshot, Status};
     let mut app = Application::default();
     app.apply(discord_event(Snapshot {
@@ -850,7 +851,7 @@ fn a_dm_knows_its_person_voice_channel_and_when_they_type() {
             people: 2,
             ..Default::default()
         })],
-        voice_places: Arc::new([("7".to_owned(), Arc::<str>::from("Lounge"))].into()),
+        voice_places: Arc::new([("7".to_owned(), lounge.clone())].into()),
         ..Default::default()
     }));
     let room = app
@@ -860,7 +861,7 @@ fn a_dm_knows_its_person_voice_channel_and_when_they_type() {
         .find(|room| room.direct)
         .unwrap()
         .clone();
-    assert_eq!(app.state.voice_place(&room), Some("Lounge"));
+    assert_eq!(app.state.voice_place(&room), Some(&lounge));
     assert!(!app.state.person_typing(&room));
 
     app.apply(Event::Typing {

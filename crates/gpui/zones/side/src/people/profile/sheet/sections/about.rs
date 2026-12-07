@@ -2,12 +2,17 @@ use gpui::{App, Div, FontWeight, ParentElement, SharedString, Styled, div, px};
 use selixyyap_core::{application::ProfileView, i18n::tr};
 use selixyyap_gpui_kit::{Spinner, color, metrics, theme};
 
-pub fn titled(title: impl Into<SharedString>, cx: &App) -> Div {
+pub fn titled(title: impl Into<SharedString>, large: bool, cx: &App) -> Div {
+    let weight = if large {
+        FontWeight::MEDIUM
+    } else {
+        FontWeight::SEMIBOLD
+    };
     div().flex().flex_col().gap(px(metrics::SPACE_XS)).child(
         div()
             .text_size(px(metrics::TIME_TEXT_SIZE))
             .line_height(px(metrics::TINY_LINE_HEIGHT))
-            .font_weight(FontWeight::SEMIBOLD)
+            .font_weight(weight)
             .text_color(color(theme(cx).text))
             .child(title.into()),
     )
@@ -39,7 +44,7 @@ pub fn progress(view: &ProfileView, cx: &App) -> Option<Div> {
 pub fn last_seen(view: &ProfileView, cx: &App) -> Option<Div> {
     let seen = &view.profile.last_seen;
     (!seen.is_empty())
-        .then(|| titled(tr("profile.body.last_seen"), cx).child(small(seen.clone(), cx)))
+        .then(|| titled(tr("profile.body.last_seen"), view.large, cx).child(small(seen.clone(), cx)))
 }
 
 pub fn member_since(view: &ProfileView, cx: &App) -> Option<Div> {
@@ -53,7 +58,7 @@ pub fn member_since(view: &ProfileView, cx: &App) -> Option<Div> {
         small(parts.join(" \u{2022} "), cx)
     });
     Some(
-        titled(tr("common.member_since"), cx)
+        titled(tr("common.member_since"), view.large, cx)
             .children(
                 profile
                     .created

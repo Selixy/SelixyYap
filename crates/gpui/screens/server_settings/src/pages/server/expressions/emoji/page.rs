@@ -1,16 +1,16 @@
-use gpui::{AnyElement, FontWeight, IntoElement, ParentElement, Styled, div, px};
+use gpui::{
+    AnyElement, App, ExternalPaths, FontWeight, InteractiveElement, IntoElement, ParentElement,
+    Styled, Window, div, px,
+};
 use selixyyap_core::{
-    application::{EmojiPage, ServerSettings},
+    application::{Action, EmojiPage, ServerSettings},
     chat::ServerPicture,
     i18n::{fill, tr},
 };
-use selixyyap_gpui_kit::{ButtonKind, metrics};
+use selixyyap_gpui_kit::{ButtonKind, ButtonSize, metrics};
 
-use super::list::emoji_list;
-use crate::common::{Ui, button, intro, line, note, page as column, title};
-
-const IMAGE_COLUMN: f32 = 48.0;
-const BUTTON_COLUMN: f32 = 32.0;
+use super::{list::emoji_list, uploader::uploader};
+use crate::common::{Ui, button, heading, note, page as column, title};
 
 fn head_parts(ui: Ui<'_>, core: &ServerSettings, page: &EmojiPage) -> Vec<AnyElement> {
     let rules = ui.app.expression_rules(&core.server);
@@ -22,24 +22,26 @@ fn head_parts(ui: Ui<'_>, core: &ServerSettings, page: &EmojiPage) -> Vec<AnyEle
             screen.commit_rename(cx);
             screen.pick(ServerPicture::Emoji, cx);
         });
-        div()
-            .flex()
-            .child(button(
-                "emoji-upload",
-                tr("common.upload_emoji"),
-                ButtonKind::Primary,
-                ready.then_some(press),
-            ))
-            .into_any_element()
+        let button = button(
+            "emoji-upload",
+            tr("common.upload_emoji"),
+            ButtonKind::Primary,
+            ready.then_some(press),
+        )
+        .size(ButtonSize::Md);
+        uploader(ui, div().flex().child(button))
     });
     let about = fill(
         tr("server_settings.expressions.add_up_to_custom_emojis_that_anyone_can"),
         &[&page.slots()],
     );
-    vec![
-        title(ui, tr("common.emoji")).into_any_element(),
-        intro(ui, about).into_any_element(),
-    ]
+    let head = div()
+        .flex()
+        .flex_col()
+        .gap(px(metrics::SPACE_XXS))
+        .child(title(ui, tr("common.emoji")))
+        .child(heading(ui, about).font_weight(FontWeight::NORMAL));
+    vec![head.into_any_element()]
     .into_iter()
     .chain(upload)
     .collect()
@@ -67,35 +69,26 @@ fn empty(ui: Ui<'_>) -> AnyElement {
         .into_any_element()
 }
 
-fn columns(ui: Ui<'_>) -> AnyElement {
-    line()
-        .gap(px(metrics::SPACE_MD))
-        .px(px(metrics::SPACE_XS))
-        .child(div().w(px(IMAGE_COLUMN)).child(
-            note(ui, tr("server_settings.expressions.image")).font_weight(FontWeight::MEDIUM),
-        ))
-        .child(
-            div()
-                .flex_1()
-                .px(px(metrics::SPACE_XS))
-                .child(note(ui, tr("common.name")).font_weight(FontWeight::MEDIUM)),
-        )
-        .child(div().flex_1().child(
-            note(ui, tr("server_settings.expressions.uploaded_by")).font_weight(FontWeight::MEDIUM),
-        ))
-        .child(div().w(px(BUTTON_COLUMN)))
-        .into_any_element()
-}
-
 pub(crate) fn emoji_page(ui: Ui<'_>, core: &ServerSettings, page: &EmojiPage) -> AnyElement {
+    let screen = ui.handle.screen();
+    let drop = move |files: &ExternalPaths, _: &mut Window, cx: &mut App| {
+        let paths = files.paths().to_vec();
+        screen
+            .update(cx, |screen, cx| {
+                screen.dispatch(Action::DropEmojis(paths), cx);
+            })
+            .ok();
+    };
     let mut content = column()
+        .id("emoji-drop")
+        .on_drop(drop)
         .flex_1()
         .min_h_0()
         .children(head_parts(ui, core, page));
     if page.emojis.is_empty() {
         content = content.child(empty(ui));
     } else {
-        content = content.child(columns(ui)).child(emoji_list(ui, page));
+        content = content.child(emoji_list(ui, page));
     }
     content.into_any_element()
 }

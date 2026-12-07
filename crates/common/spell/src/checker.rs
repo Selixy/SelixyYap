@@ -14,7 +14,7 @@ pub struct Settings {
 
 #[derive(Default)]
 pub(crate) struct Checker {
-    settings: Settings,
+    pub(crate) settings: Settings,
     dictionaries: Vec<(String, Dictionary)>,
     missing: HashSet<String>,
     pub(crate) epoch: u64,

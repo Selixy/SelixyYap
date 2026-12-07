@@ -13,7 +13,7 @@ use selixyyap_gpui_kit::{Glyph, Icon, MenuItem, MenuOverlay, color, metrics, the
 use selixyyap_gpui_session::Session;
 
 use super::{
-    games::game_collection,
+    games::card_games,
     status::{STATUSES, StatusMenu, Submenu},
 };
 use crate::overlay::card::{PersonCard, face::{Foot, Press}};
@@ -135,7 +135,7 @@ pub fn account_foot(
     (edit, chat): (Press, &ChatContext),
     cx: &Context<'_, PersonCard>,
 ) -> Foot {
-    let games = game_collection(&view.profile, chat, &card.session, cx);
+    let games = card_games(&card.session, &view.profile, chat, cx);
     let status = card
         .session
         .read(cx)

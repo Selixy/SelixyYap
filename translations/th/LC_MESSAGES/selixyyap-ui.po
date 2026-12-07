@@ -3,29 +3,611 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language: th\n"
 
+msgid "Add Reactions"
+msgstr "เพิ่มรีแอคชั่น"
+
+msgid "Administrator"
+msgstr "ผู้ดูแล"
+
+msgid "Advanced Permissions"
+msgstr "สิทธิ์การอนุญาตขั้นสูง"
+
+msgid "Allow members to change this server's name, switch regions, view all invites, add apps to this server and create and update AutoMod rules."
+msgstr "อนุญาตให้สมาชิกเปลี่ยนชื่อเซิร์ฟเวอร์นี้ เปลี่ยนภูมิภาค ดูคำเชิญทั้งหมด และเพิ่มแอปเข้ามาในเซิร์ฟเวอร์นี้ พร้อมทั้งสร้างและอัปเดตกฎ AutoMod"
+
+msgid "Allow members to create invite-only threads in this channel."
+msgstr "อนุญาตให้สมาชิกสร้างเธรดสำหรับผู้ที่ได้รับคำเชิญเท่านั้นในช่องนี้"
+
+msgid "Allow members to create invite-only threads."
+msgstr "อนุญาตให้สมาชิกสร้างเธรดสำหรับผู้ที่ได้รับคำเชิญเท่านั้น"
+
+msgid "Allow members to create threads that everyone in a channel can view."
+msgstr "อนุญาตให้สมาชิกสร้างเธรดที่ทุกคนในช่องสามารถดูได้"
+
+msgid "Allow members to create threads that everyone in this channel can view."
+msgstr "อนุญาตให้สมาชิกสร้างเธรดที่ทุกคนในช่องนี้สามารถดูได้"
+
+msgid "Allow members to send messages in text channels and create posts in forum channels."
+msgstr "อนุญาตให้สมาชิกส่งข้อความในช่องข้อความและสร้างโพสต์ในช่องฟอรั่ม"
+
+msgid "Allow members to send messages in threads and in posts on forum channels."
+msgstr "อนุญาตให้สมาชิกส่งข้อความในเธรดและในโพสต์ที่ช่องฟอรั่ม"
+
+msgid "Allow members to send messages in threads under this channel."
+msgstr "อนุญาตให้สมาชิกส่งข้อความในเธรดภายในช่องนี้"
+
+msgid "Allows apps that members have added to their account to post messages in this channel. When disabled, the messages will be private."
+msgstr "อนุญาตให้แอปที่สมาชิกเพิ่มลงในบัญชีโพสต์ข้อความในช่องนี้ได้ เมื่อปิดใช้งาน ข้อความจะเป็นแบบส่วนตัว"
+
+msgid "Allows apps that members have added to their account to post messages. When disabled, the messages will be private."
+msgstr "อนุญาตให้แอปที่สมาชิกเพิ่มลงในบัญชีโพสต์ข้อความได้ เมื่อปิดใช้งาน ข้อความจะเป็นแบบส่วนตัว"
+
+msgid "Allows links that members share to show embedded content in text channels."
+msgstr "อนุญาตมีการแสดงเนื้อหาภายในของให้ลิงก์ที่สมาชิกแชร์ในช่องข้อความ"
+
+msgid "Allows links that members share to show embedded content in this channel."
+msgstr "อนุญาตให้สมาชิกแชร์เพื่อแสดงเนื้อหาที่ฝังอยู่ในแชนแนลนี้"
+
+msgid "Allows members to add custom emoji, stickers, and sounds in this server."
+msgstr "อนุญาตให้สมาชิกเพิ่มอีโมจิ สติกเกอร์ และเสียงแบบกำหนดเองในเซิร์ฟเวอร์นี้"
+
+msgid "Allows members to add new emoji reactions to a message in this channel. If this permission is disabled, members can still react using any existing reactions on a message."
+msgstr "อนุญาตให้สมาชิกเพิ่มอีโมจิตอบสนองข้อความในแชนแนลนี้ หากการให้สิทธิ์อนุญาตนี้ปิดอยู่ สมาชิกจะยังสามารถตอบสนองข้อความโดยใช้อีโมจิที่มีอยู่"
+
+msgid "Allows members to add new emoji reactions to a message. If this permission is disabled, members can still react using any existing reactions on a message."
+msgstr "อนุญาตให้สมาชิกเพิ่มอีโมจิใหม่สำหรับตอบสนองต่อข้อความ หากไม่ให้สิทธิ์อนุญาตในส่วนนี้ สมาชิกจะยังสามารถตอบสนองข้อความได้ด้วยอีโมจิที่มีอยู่"
+
+msgid "Allows members to change the nicknames of other members."
+msgstr "อนุญาตให้สมาชิกเปลี่ยนชื่อเล่นของสมาชิกคนอื่นได้"
+
+msgid "Allows members to change their own nickname, a custom name for just this server."
+msgstr "อนุญาตให้สมาชิกเปลี่ยนชื่อเล่นของตน ซึ่งเป็นชื่อที่กำหนดขึ้นเพื่อใช้เฉพาะในเซิร์ฟเวอร์นี้"
+
+msgid "Allows members to change this channel’s name, description, and text settings. They can also delete the channel."
+msgstr "อนุญาตให้สมาชิกเปลี่ยนชื่อ คำอธิบาย และการตั้งค่าข้อความของแชนแนลนี้ สมาชิกยังสามารถลบแชนแนลนี้ได้"
+
+msgid "Allows members to change this channel’s permissions."
+msgstr "อนุญาตให้สมาชิกเปลี่ยนสิทธิ์อนุญาตของแชนแนลนี้"
+
+msgid "Allows members to create and edit voice channel status."
+msgstr "อนุญาตให้สมาชิกสร้างและแก้ไขสถานะช่องสำหรับแชทด้วยเสียง"
+
+msgid "Allows members to create new roles and edit or delete roles lower than their highest role. Also allows members to change permissions of individual channels that they have access to."
+msgstr "อนุญาตให้สมาชิกสร้างตำแหน่งใหม่ และแก้ไขหรือลบตำแหน่งที่อยู่ต่ำกว่าตำแหน่งสูงสุดของตน และยังอนุญาตให้สมาชิกเปลี่ยนสิทธิ์อนุญาตของแต่ละช่องที่ตนมีสิทธิ์เข้าถึง"
+
+msgid "Allows members to create polls in this channel."
+msgstr "อนุญาตให้สมาชิกสร้างโพลล์ในช่องนี้"
+
+msgid "Allows members to create, edit, or delete channels."
+msgstr "อนุญาตให้สมาชิกสร้าง แก้ไข หรือลบแชนแนลได้"
+
+msgid "Allows members to create, edit, or delete webhooks in this channel, which can post messages from other apps or sites."
+msgstr "อนุญาตให้สมาชิกสร้าง แก้ไข หรือลบ webhook ของช่องนี้ ซึ่งสามารถแปะข้อความจากแอปหรือไซต์อื่น ๆ"
+
+msgid "Allows members to create, edit, or delete webhooks, which can post messages from other apps or sites into this server."
+msgstr "อนุญาตให้สมาชิกสร้าง แก้ไข และลบ webhook ซึ่งสามารถแปะข้อความจากแอปหรือไซต์อื่น ๆ ในเซิร์ฟเวอร์นี้ได้"
+
+msgid "Allows members to deafen other members in voice channels, which means they won’t be able to speak or hear others."
+msgstr "อนุญาตให้สมาชิกปิดการได้ยินของสมาชิกคนอื่นในช่องสำหรับพูด ซึ่งหมายความว่าสมาชิกคนนั้นจะไม่สามารถพูดหรือได้ยินเสียงของคนอื่น"
+
+msgid "Allows members to delete or remove embeds from messages by other members in this channel."
+msgstr "อนุญาตให้สมาชิกสามารถลบหรือเอาการฝังออกจากข้อความของสมาชิกคนอื่นในช่องนี้ได้"
+
+msgid "Allows members to delete or remove embeds from messages by other members."
+msgstr "อนุญาตให้สมาชิกสามารถลบหรือเอาการฝังออกจากข้อความของสมาชิกคนอื่นได้"
+
+msgid "Allows members to disconnect or move other members between voice channels that the member with this permission has access to."
+msgstr "อนุญาตให้สมาชิกเลิกเชื่อมต่อหรือย้ายสมาชิกคนอื่นข้ามช่องสำหรับแชทด้วยเสียงที่สมาชิกที่มีสิทธิ์การอนุญาตนี้สามารถเข้าถึงได้"
+
+msgid "Allows members to edit and cancel events."
+msgstr "อนุญาตให้สมาชิกแก้ไขและยกเลิกกิจกรรม"
+
+msgid "Allows members to edit or remove custom emoji, stickers, and sounds in this server."
+msgstr "อนุญาตให้สมาชิกแก้ไขหรือลบอีโมจิ สติกเกอร์ และเสียงแบบกำหนดเองในเซิร์ฟเวอร์นี้"
+
+msgid "Allows members to invite new people to this server via a direct invite link to this channel."
+msgstr "อนุญาตให้สมาชิกชวนคนใหม่ ๆ เข้ามายังเซิร์ฟเวอร์นี้ผ่านลิงก์คำเชิญโดยตรงมายังแชนแนลนี้"
+
+msgid "Allows members to invite new people to this server."
+msgstr "อนุญาตให้สมาชิกชวนคนใหม่ ๆ เข้ามาในเซิร์ฟเวอร์ได้"
+
+msgid "Allows members to join voice channels and hear others."
+msgstr "อนุญาตให้สมาชิกเข้าร่วมช่องสำหรับพูดและฟังเสียงสมาชิกคนอื่น"
+
+msgid "Allows members to mute other members in voice channels for everyone."
+msgstr "อนุญาตให้สมาชิกปิดเสียงไมค์สมาชิกคนอื่นให้กับทุกคนในช่องสำหรับพูด"
+
+msgid "Allows members to permanently ban and delete the message history of other members from this server."
+msgstr "อนุญาตให้สมาชิกแบนถาวรและลบประวัติข้อความของสมาชิกคนอื่นจากเซิร์ฟเวอร์นี้"
+
+msgid "Allows members to pin or unpin any message in this channel."
+msgstr "อนุญาตให้สมาชิกสามารถปักหมุดหรือยกเลิกการปักหมุดข้อความใดก็ได้ในช่องนี้"
+
+msgid "Allows members to pin or unpin any message."
+msgstr "อนุญาตให้สมาชิกสามารถปักหมุดหรือยกเลิกการปักหมุดข้อความใดก็ได้"
+
+msgid "Allows members to read previous messages sent in channels. If this permission is disabled, members only see messages sent when they are online. This does not fully apply to threads and forum posts."
+msgstr "อนุญาตให้สมาชิกอ่านข้อความที่ส่งเข้ามาก่อนหน้าในช่อง หากสิทธิ์การอนุญาตนี้ปิดใช้งานอยู่ สมาชิกจะเห็นข้อความที่ส่งเฉพาะขณะที่ตนเองออนไลน์อยู่ กฎนี้ไม่มีผลกับเธรดและโพสต์ในฟอรัมทั้งหมด"
+
+msgid "Allows members to read previous messages sent in this channel. If this permission is disabled, members only see messages sent when they are online."
+msgstr "อนุญาตให้สมาชิกอ่านข้อความที่ส่งเข้ามาก่อนหน้าในช่องนี้ หากสิทธิ์การอนุญาตนี้ปิดใช้งานอยู่ สมาชิกจะเห็นเพียงข้อความที่ส่งเฉพาะขณะที่ตนเองออนไลน์อยู่"
+
+msgid "Allows members to rename, delete, close, and turn on slow mode for threads and posts. They can also view private threads."
+msgstr "อนุญาตให้สมาชิกเปลี่ยนชื่อ ลบ ปิด และเปิดโหมดช้าสำหรับเธรดและโพสต์ สมาชิกยังสามารถดูเธรดส่วนตัวได้ด้วย"
+
+msgid "Allows members to rename, delete, close, and turn on slow mode for threads in this channel. They can also view private threads."
+msgstr "อนุญาตให้สมาชิกเปลี่ยนชื่อ ลบ ปิด และเปิดโหมดช้าสำหรับเธรดในช่องนี้ สมาชิกยังสามารถดูเธรดส่วนตัวได้ด้วย"
+
+msgid "Allows members to send messages in this channel without being affected by slowmode."
+msgstr "อนุญาตให้สมาชิกส่งข้อความในช่องนี้โดยไม่ได้รับผลกระทบจากโหมดช้า"
+
+msgid "Allows members to send messages in this channel."
+msgstr "อนุญาตให้สมาชิกส่งข้อความในแชนแนลนี้"
+
+msgid "Allows members to send messages without being affected by slowmode."
+msgstr "อนุญาตให้สมาชิกส่งข้อความโดยไม่ได้รับผลกระทบจากโหมดช้า"
+
+msgid "Allows members to send sounds from server soundboard."
+msgstr "อนุญาตให้สมาชิกส่งเสียงจากกระดานเสียงของเซิร์ฟเวอร์"
+
+msgid "Allows members to send text-to-speech messages by starting a message with /tts. These messages can be heard by anyone focused on the channel."
+msgstr "อนุญาตให้สมาชิกส่งข้อความที่แปลงเป็นเสียงโดยเริ่มต้นข้อความด้วย /tts ใครก็ตามที่เปิดแชนแนลนี้อยู่จะได้ยินเสียงข้อความเหล่านี้"
+
+msgid "Allows members to send text-to-speech messages in this channel by starting a message with /tts. These messages can be heard by anyone focused on this channel."
+msgstr "อนุญาตให้สมาชิกส่งข้อความที่แปลงเป็นเสียงในแชนแนลนี้โดยเริ่มต้นข้อความด้วย /tts ใครก็ตามที่เปิดแชนแนลนี้อยู่จะได้ยินเสียงข้อความเหล่านี้"
+
+msgid "Allows members to send voice messages in this channel. Requires the \"Attach Files\" permission as well."
+msgstr "อนุญาตให้สมาชิกส่งข้อความเสียงในช่องนี้และต้องให้สิทธิ \"แนบไฟล์\" ด้วย"
+
+msgid "Allows members to send voice messages."
+msgstr "อนุญาตให้สมาชิกส่งข้อความเสียง"
+
+msgid "Allows members to share their video, screen share, or stream a game in this server."
+msgstr "อนุญาตให้สมาชิกแชร์วิดีโอ แบ่งปันหน้าจอ หรือสตรีมเกมในเซิร์ฟเวอร์นี้"
+
+msgid "Allows members to speak in voice channels by simply talking. If this permission is disabled, members are required to use Push-to-talk. Good for controlling background noise or noisy members."
+msgstr "อนุญาตให้สมาชิกสนทนาในช่องสำหรับพูดด้วยการพูด หากการให้สิทธิ์อนุญาตนี้ปิดอยู่ สมาชิกจะต้องใช้ฟังก์ชันกดเพื่อพูด ซึ่งได้ผลดีสำหรับการควบคุมเสียงในพื้นหลังหรือสมาชิกที่ทำเสียงดังรบกวนผู้อื่น"
+
+msgid "Allows members to talk in voice channels. If this permission is disabled, members are default muted until somebody with the “Mute Members” permission un-mutes them."
+msgstr "อนุญาตให้สมาชิกพูดคุยในช่องสำหรับพูด หากการอนุญาตนี้ปิดอยู่ สมาชิกจะถูกปิดเสียงไมค์ตามค่าเริ่มต้นจนกว่าผู้ที่มีสิทธิ์ในการ “ปิดเสียงไมค์สมาชิก” จะยกเลิกการปิดเสียงไมค์"
+
+msgid "Allows members to upload files or media in text channels."
+msgstr "อนุญาตให้สมาชิกอัปโหลดไฟล์หรือสื่อต่าง ๆ ในช่องข้อความ"
+
+msgid "Allows members to upload files or media in this channel."
+msgstr "อนุญาตให้สมาชิกอัปโหลดไฟล์หรือสื่อต่าง ๆ ในแชนแนลนี้"
+
+msgid "Allows members to use @everyone (everyone in the server) or @here (only online members in that channel). They can also @mention all roles, even if the role’s “Allow anyone to mention this role” permission is disabled."
+msgstr "อนุญาตให้สมาชิกใช้ @everyone (ทุกคนในเซิร์ฟเวอร์) หรือ @here (เฉพาะสมาชิกในแชนแนลที่ออนไลน์อยู่) สมาชิกยังสามารถ @mention ตำแหน่งทั้งหมด ถึงแม้ว่าตัวเลือกให้สิทธิ์ “อนุญาตให้ใครเอ่ยถึงตำแหน่งนี้ก็ได้” จะปิดอยู่"
+
+msgid "Allows members to use @everyone or @here (only online members) in this channel. They can also @mention all roles in this channel, even if the role’s “Allow anyone to mention this role” permission is disabled."
+msgstr "อนุญาตให้สมาชิกใช้ @everyone หรือ @here (เฉพาะสมาชิกที่ออนไลน์) ในแชนแนลนี้ สมาชิกยังสามารถ @mention ทุกตำแหน่งในแชนแนลนี้ได้ แม้ว่าตัวเลือกให้สิทธิ์ “อนุญาตให้ใครเอ่ยถึงตำแหน่งนี้ก็ได้” จะปิดอยู่"
+
+msgid "Allows members to use Activities in this channel."
+msgstr "อนุญาตให้สมาชิกใช้งานกิจกรรมในช่องนี้"
+
+msgid "Allows members to use commands from applications in this channel, including slash commands and context menu commands."
+msgstr "อนุญาตให้สมาชิกใช้คำสั่งจากแอปพลิเคชันในช่องนี้ รวมถึงคำสั่งเครื่องหมายทับและคำสั่งเมนูเฉพาะ"
+
+msgid "Allows members to use commands from applications, including slash commands and context menu commands."
+msgstr "อนุญาตให้สมาชิกใช้คำสั่งจากแอปพลิเคชัน รวมถึงคำสั่งเครื่องหมายทับและคำสั่งเมนูเฉพาะ"
+
+msgid "Allows members to use emoji from other servers in this channel, if they’re a Discord Nitro member."
+msgstr "อนุญาตให้สมาชิกใช้อีโมจิจากเซิร์ฟเวอร์อื่นในแชนแนลนี้ได้หากเป็นสมาชิกของ Discord Nitro"
+
+msgid "Allows members to use emoji from other servers, if they’re a Discord Nitro member."
+msgstr "อนุญาตให้สมาชิกใช้อีโมจิจากเซิร์ฟเวอร์อื่นได้หากเป็นสมาชิกของ Discord Nitro"
+
+msgid "Allows members to use sounds from other servers, if they're a Discord Nitro member."
+msgstr "อนุญาตให้สมาชิกใช้เสียงจากเซิร์ฟเวอร์อื่นได้หากเป็นสมาชิกของ Discord Nitro"
+
+msgid "Allows members to use stickers from other servers in this channel, if they’re a Discord Nitro member."
+msgstr "อนุญาตให้สมาชิกใช้สติกเกอร์จากเซิร์ฟเวอร์อื่นในช่องนี้ได้หากเป็นสมาชิกของ Discord Nitro"
+
+msgid "Allows members to use stickers from other servers, if they’re a Discord Nitro member."
+msgstr "อนุญาตให้สมาชิกใช้สติกเกอร์จากเซิร์ฟเวอร์อื่นได้หากเป็นสมาชิกของ Discord Nitro"
+
+msgid "Allows members to view a record of who made which changes in this server."
+msgstr "อนุญาตให้สมาชิกดูรายการที่บันทึกว่าใครเปลี่ยนแปลงอะไรในเซิร์ฟเวอร์นี้"
+
+msgid "Allows members to view channels by default (excluding private channels)."
+msgstr "อนุญาตให้สมาชิกดูแชนแนลต่าง ๆ ได้ตามค่าเริ่มต้น (ไม่รวมแชนแนลส่วนตัว)"
+
+msgid "Allows members to view this channel by default."
+msgstr "อนุญาตให้สมาชิกดูช่องนี้ได้ตามค่าเริ่มต้น"
+
+msgid "Allows members to view this channel by default. Disabling this for @everyone will make this channel private."
+msgstr "อนุญาตให้สมาชิกดูช่องนี้ได้ตามค่าเริ่มต้น การปิดการให้สิทธิ์อนุญาตนี้กับ @everyone จะทำให้แชนแนลนี้เป็นแชนแนลส่วนตัว"
+
+msgid "Apps Permissions"
+msgstr "การอนุญาตของแอป"
+
+msgid "Ban Members"
+msgstr "แบนสมาชิก"
+
+msgid "Bypass Slowmode"
+msgstr "ข้ามโหมดช้า"
+
+msgid "Change Nickname"
+msgstr "เปลี่ยนชื่อเล่น"
+
+msgid "Connect"
+msgstr "เชื่อมต่อ"
+
+msgid "Create Expressions"
+msgstr "สร้างการแสดงความรู้สึก"
+
+msgid "Create Polls"
+msgstr "สร้างโพลล์"
+
+msgid "Create Private Threads"
+msgstr "สร้างเธรดส่วนตัว"
+
+msgid "Create Public Threads"
+msgstr "สร้างเธรดสาธารณะ"
+
+msgid "Deafen Members"
+msgstr "ปิดการได้ยินสมาชิก"
+
+msgid "Embed Links"
+msgstr "ฝังลิงก์"
+
+msgid "Events Permissions"
+msgstr "การอนุญาตสำหรับกิจกรรม"
+
+msgid "General Channel Permissions"
+msgstr "สิทธิ์อนุญาตทั่วไปในแชนแนล"
+
+msgid "General Server Permissions"
+msgstr "สิทธิ์อนุญาตทั่วไปในเซิร์ฟเวอร์"
+
+msgid "Joined Discord (Newest first)"
+msgstr "ใช้ Discord ตั้งแต่ (แสดงใหม่ที่สุดก่อน)"
+
+msgid "Joined Discord (Oldest first)"
+msgstr "ใช้ Discord ตั้งแต่ (แสดงเก่าที่สุดก่อน)"
+
+msgid "Kick will remove other members from this server. Kicked members will be able to rejoin if they have another invite. If the server enables Member Requirements, this permission enables the ability to approve or reject members who request to join."
+msgstr "การเตะจะลบสมาชิกคนอื่นออกจากเซิร์ฟเวอร์นี้ สมาชิกที่ถูกเตะออกจะเข้าร่วมใหม่ได้หากมีคำเชิญ หากเซิร์ฟเวอร์เปิดใช้งานข้อกำหนดสำหรับสมาชิก การอนุญาตนี้จะเปิดใช้งานความสามารถในการอนุมัติหรือปฏิเสธสมาชิกที่ขอเข้าร่วม"
+
+msgid "Kick, Approve, and Reject Members"
+msgstr "เตะ อนุมัติ และปฏิเสธสมาชิก"
+
+msgid "Manage Channel"
+msgstr "จัดการช่อง"
+
+msgid "Manage Channels"
+msgstr "จัดการแชนแนล"
+
+msgid "Manage Events"
+msgstr "จัดการกิจกรรม"
+
+msgid "Manage Expressions"
+msgstr "จัดการการแสดงความรู้สึก"
+
+msgid "Manage Nicknames"
+msgstr "จัดการชื่อเล่น"
+
+msgid "Manage Permissions"
+msgstr "จัดการสิทธิ"
+
+msgid "Manage Server"
+msgstr "จัดการเซิร์ฟเวอร์"
+
+msgid "Manage Threads"
+msgstr "จัดการเธรด"
+
+msgid "Manage Threads and Posts"
+msgstr "จัดการเธรดและโพสต์"
+
+msgid "Manage Webhooks"
+msgstr "จัดการ Webhook"
+
+msgid "Member Since (Newest first)"
+msgstr "เป็นสมาชิกตั้งแต่ (แสดงใหม่ที่สุดก่อน)"
+
+msgid "Member Since (Oldest first)"
+msgstr "เป็นสมาชิกตั้งแต่ (แสดงเก่าที่สุดก่อน)"
+
+msgid "Membership Permissions"
+msgstr "สิทธิ์อนุญาตสำหรับการเป็นสมาชิก"
+
+msgid "Move Members"
+msgstr "ย้ายสมาชิก"
+
+msgid "Mute Members"
+msgstr "ปิดเสียงไมค์สมาชิก"
+
+msgid "Pin Messages"
+msgstr "ปักหมุดข้อความ"
+
+msgid "Read Message History"
+msgstr "อ่านประวัติข้อความ"
+
+msgid "Send Messages"
+msgstr "ส่งข้อความ"
+
+msgid "Send Messages and Create Posts"
+msgstr "ส่งข้อความและสร้างโพสต์"
+
+msgid "Send Messages in Threads"
+msgstr "ส่งข้อความในเธรด"
+
+msgid "Send Messages in Threads and Posts"
+msgstr "ส่งข้อความในเธรดและโพสต์"
+
+msgid "Send Text-to-Speech Messages"
+msgstr "ส่งข้อความที่แปลงเป็นเสียง"
+
+msgid "Send Voice Messages"
+msgstr "ส่งข้อความเสียง"
+
+msgid "Set Voice Channel Status"
+msgstr "ตั้งสถานะช่องสำหรับแชทด้วยเสียง"
+
+msgid "Speak"
+msgstr "พูด"
+
+msgid "Text Channel Permissions"
+msgstr "สิทธิ์อนุญาตในช่องข้อความ"
+
+msgid "Timeout Members"
+msgstr "สมาชิกที่หมดเวลา"
+
+msgid "Use Activities"
+msgstr "ใช้งานกิจกรรม"
+
+msgid "Use External Apps"
+msgstr "ใช้แอปภายนอก"
+
+msgid "Use External Emoji"
+msgstr "ใช้อีโมจิจากภายนอก"
+
+msgid "Use External Sounds"
+msgstr "ใช้เสียงภายนอก"
+
+msgid "Use Soundboard"
+msgstr "ใช้กระดานเสียง"
+
+msgid "Use Voice Activity"
+msgstr "ใช้กิจกรรมเสียง"
+
+msgid "View Audit Log"
+msgstr "ดูบันทึกการตรวจสอบ"
+
+msgid "View Channel"
+msgstr "ดูช่อง"
+
+msgid "View Channels"
+msgstr "ดูแชนแนล"
+
+msgid "Voice Channel Permissions"
+msgstr "สิทธิ์อนุญาตในช่องสำหรับพูด"
+
+msgid "When you put a user in timeout they will not be able to send messages in chat, reply within threads, react to messages, or speak in voice or Stage channels."
+msgstr "เมื่อคุณกำหนดการหมดเวลาให้ผู้ใช้ ผู้ใช้จะไม่สามารถส่งข้อความในแชท ตอบกลับเธรด แสดงความรู้สึกต่อข้อความ หรือพูดในช่องสำหรับพูดหรือช่องเวทีได้"
+
+msgid "account.active_account"
+msgstr "บัญชีที่ใช้งานอยู่"
+
+msgid "account.add_an_account"
+msgstr "เพิ่มบัญชี"
+
+msgid "account.log_out"
+msgstr "ออกจากระบบ"
+
+msgid "account.manage_accounts"
+msgstr "จัดการบัญชี"
+
 msgid "account.settings"
 msgstr "การตั้งค่า"
+
+msgid "account.switch_accounts"
+msgstr "สลับบัญชี"
+
+msgid "active_now.in_a_voice_channel"
+msgstr "ในช่องสำหรับพูด"
+
+msgid "active_now.it_s_quiet_for_now"
+msgstr "ช่วงนี้เงียบ ๆ นะ..."
+
+msgid "app.screens.manage_privacy"
+msgstr "จัดการความเป็นส่วนตัว"
+
+msgid "app.screens.view_all_activity"
+msgstr "ดูกิจกรรมทั้งหมด"
+
+msgid "bot_modal.make_a_selection"
+msgstr "เลือก"
+
+msgid "browse_channels.search_channels"
+msgstr "ค้นหาช่อง"
+
+msgid "browse_channels.you_must_unfollow_this_category_to_add_o"
+msgstr "คุณต้องยกเลิกการติดตามหมวดหมู่นี้เพื่อเพิ่มหรือลบช่องเฉพาะออก"
+
+msgid "call.details.end_to_end_encrypted"
+msgstr "เข้ารหัสแบบต้นทางถึงปลายทางแล้ว"
+
+msgid "call.details.voice_privacy_code"
+msgstr "รหัสความเป็นส่วนตัวสำหรับการโทรด้วยเสียง"
+
+msgid "call.device.input"
+msgstr "อุปกรณ์รับข้อมูล"
+
+msgid "call.device.output"
+msgstr "อุปกรณ์ส่งข้อมูล"
+
+msgid "call.device.voice_settings"
+msgstr "ตั้งค่าเสียง"
+
+msgid "call.dm.join_the_call"
+msgstr "เข้าร่วมการโทร"
+
+msgid "call.dock.joining_voice"
+msgstr "กำลังเชื่อมต่อ RTC"
+
+msgid "call.dock.reconnecting_voice"
+msgstr "กำลังเชื่อมต่อ RTC"
+
+msgid "call.dock.voice_connected"
+msgstr "เชื่อมต่อเสียงแล้ว"
+
+msgid "call.dock.voice_disconnected"
+msgstr "ตัดการเชื่อมต่อเสียงพูดแล้ว"
+
+msgid "call.layout.listening"
+msgstr "กำลังฟัง"
 
 msgid "call.layout.live"
 msgstr "สด"
 
+msgid "call.person.user_volume"
+msgstr "ระดับเสียงผู้ใช้"
+
+msgid "call.share.source"
+msgstr "แหล่ง"
+
 msgid "call.share.switch"
 msgstr "สวิตช์"
+
+msgid "call.soundboard.soundboard_disabled_when_deafened"
+msgstr "ปิดใช้งานกระดานเสียงเมื่อปิดการได้ยิน"
+
+msgid "call.soundboard.soundboard_disabled_when_server_muted"
+msgstr "ปิดใช้งานกระดานเสียงเมื่อปิดเสียงเซิร์ฟเวอร์"
+
+msgid "channel_settings.add"
+msgstr "เพิ่ม:"
+
+msgid "channel_settings.age_restricted_channel"
+msgstr "ช่องจำกัดอายุ"
+
+msgid "channel_settings.by_making_a_category_private_only_select"
+msgstr "เมื่อเปลี่ยนหมวดหมู่นี้เป็นหมวดหมู่ส่วนตัว จะมีเพียงสมาชิกและตำแหน่งที่เลือกไว้เท่านั้นที่จะดูหมวดหมู่นี้ได้ แชนแนลต่าง ๆ ที่เชื่อมโยงกับหมวดหมู่นี้จะตรงกับการตั้งค่านี้โดยอัตโนมัติ"
+
+msgid "channel_settings.by_making_a_channel_private_only_select"
+msgstr "เมื่อเปลี่ยนแชนแนลนี้เป็นแชนแนลส่วนตัว จะมีเพียงสมาชิกและตำแหน่งที่เลือกไว้เท่านั้นที่จะดูแชนแนลนี้ได้"
+
+msgid "channel_settings.by_making_a_channel_private_only_select_2"
+msgstr "เมื่อเปลี่ยนแชนแนลนี้เป็นแชนแนลส่วนตัว จะมีเพียงสมาชิกและตำแหน่งที่เลือกไว้เท่านั้นที่จะเข้าถึงเพื่อดูหรือเชื่อมต่อกับแชนแนลนี้ได้"
+
+msgid "channel_settings.category_settings"
+msgstr "การตั้งค่าหมวดหมู่"
+
+msgid "channel_settings.channel_permissions"
+msgstr "สิทธิของช่อง"
+
+msgid "channel_settings.delete_category"
+msgstr "ลบหมวดหมู่"
+
+msgid "channel_settings.delete_permission_settings"
+msgstr "ลบการตั้งค่าสิทธิ"
+
+msgid "channel_settings.let_everyone_know_how_to_use_this_channe"
+msgstr "บอกให้ทุกคนรู้วิธีใช้งานช่องนี้!"
+
+msgid "channel_settings.okay"
+msgstr "ตกลง"
+
+msgid "channel_settings.pretty_sure_you_don_t_want_to_do_this"
+msgstr "ค่อนข้างมั่นใจว่าคุณไม่ได้อยากทำแบบนี้นะ"
+
+msgid "channel_settings.private_category"
+msgstr "หมวดหมู่ส่วนตัว"
+
+msgid "channel_settings.private_channel"
+msgstr "ช่องส่วนตัว"
+
+msgid "channel_settings.role_member"
+msgstr "บทบาท/สมาชิก"
+
+msgid "channel_settings.slowmode_1h"
+msgstr "1 ชั่วโมง"
+
+msgid "channel_settings.slowmode_2h"
+msgstr "2 ชั่วโมง"
+
+msgid "channel_settings.slowmode_6h"
+msgstr "6 ชั่วโมง"
+
+msgid "channel_settings.sync_now"
+msgstr "ซิงค์เลย"
+
+msgid "channel_settings.use_permissions_to_customize_who_can_do"
+msgstr "ใช้สิทธิ์การอนุญาตเพื่อกำหนดว่าใครสามารถทำอะไรในหมวดหมู่นี้ได้บ้าง"
+
+msgid "channel_settings.use_permissions_to_customize_who_can_do_2"
+msgstr "ใช้สิทธิ์การอนุญาตเพื่อกำหนดว่าใครสามารถทำอะไรในช่องนี้ได้บ้าง"
+
+msgid "common.1_hour"
+msgstr "1 ชั่วโมง"
+
+msgid "common.4_hours"
+msgstr "4 ชั่วโมง"
+
+msgid "common.add_reaction"
+msgstr "เพิ่มการตอบสนอง"
 
 msgid "common.advanced"
 msgstr "ขั้นสูง"
 
+msgid "common.appearance"
+msgstr "หน้าตา"
+
 msgid "common.block"
 msgstr "บล็อก"
+
+msgid "common.boost_perks"
+msgstr "สิทธิประโยชน์จากบูสต์"
 
 msgid "common.cancel"
 msgstr "ยกเลิก"
 
+msgid "common.category_name"
+msgstr "ชื่อหมวดหมู่"
+
+msgid "common.change_banner"
+msgstr "เปลี่ยนแบนเนอร์"
+
+msgid "common.change_custom_status"
+msgstr "เปลี่ยนสถานะกำหนดเอง"
+
+msgid "common.change_server_icon"
+msgstr "เปลี่ยนไอคอนเซิร์ฟเวอร์"
+
+msgid "common.channel"
+msgstr "ช่อง"
+
+msgid "common.channel_name"
+msgstr "ชื่อของช่อง"
+
+msgid "common.click_to_add_a_note"
+msgstr "คลิกเพื่อเพิ่มหมายเหตุ"
+
 msgid "common.close"
 msgstr "ปิด"
 
+msgid "common.connecting"
+msgstr "กำลังเชื่อมต่อ..."
+
+msgid "common.copied"
+msgstr "คัดลอกแล้ว"
+
 msgid "common.copy"
 msgstr "คัดลอก"
+
+msgid "common.copy_link"
+msgstr "คัดลอกลิงก์"
+
+msgid "common.copy_user_id"
+msgstr "คัดลอก ID ผู้ใช้"
+
+msgid "common.create_thread"
+msgstr "สร้างเธรด"
+
+msgid "common.custom_theme"
+msgstr "ธีมแบบกำหนดเอง"
 
 msgid "common.dark"
 msgstr "มืด"
@@ -33,8 +615,17 @@ msgstr "มืด"
 msgid "common.default"
 msgstr "ค่าเริ่มต้น"
 
+msgid "common.default_permissions"
+msgstr "การอนุญาตตั้งต้น"
+
 msgid "common.delete"
 msgstr "ลบ"
+
+msgid "common.delete_message"
+msgstr "ลบข้อความ"
+
+msgid "common.delete_server"
+msgstr "ลบเซิร์ฟเวอร์"
 
 msgid "common.edit"
 msgstr "แก้ไข"
@@ -42,17 +633,41 @@ msgstr "แก้ไข"
 msgid "common.emoji"
 msgstr "อีโมจิ"
 
+msgid "common.end_poll_now"
+msgstr "ปิดโพลล์เลย"
+
+msgid "common.engagement"
+msgstr "การมีส่วนร่วม"
+
 msgid "common.exit_full_screen"
 msgstr "ออกจากการแสดงแบบเต็มหน้าจอ"
 
+msgid "common.forward"
+msgstr "ส่งต่อ"
+
+msgid "common.full_screen"
+msgstr "เต็มหน้าจอ"
+
+msgid "common.keep_current_permissions"
+msgstr "เก็บสิทธิ์ปัจจุบันไว้"
+
+msgid "common.leave_voice"
+msgstr "ออกจากการแชทด้วยเสียง"
+
 msgid "common.light"
-msgstr "สว่าง"
+msgstr "แบบสว่าง"
 
 msgid "common.link"
 msgstr "ลิงก์"
 
+msgid "common.mark_unread"
+msgstr "ทำเครื่องหมายยังไม่อ่าน"
+
 msgid "common.medium"
 msgstr "ปานกลาง"
+
+msgid "common.member_since"
+msgstr "เป็นสมาชิกตั้งแต่"
 
 msgid "common.name"
 msgstr "ชื่อ"
@@ -72,14 +687,71 @@ msgstr "ถัดไป"
 msgid "common.none"
 msgstr "ไม่มี"
 
+msgid "common.note_only_visible_to_you"
+msgstr "หมายเหตุ (มีเฉพาะคุณที่เห็น)"
+
+msgid "common.only_mentions"
+msgstr "@กล่าวถึง เท่านั้น"
+
+msgid "common.password"
+msgstr "รหัสผ่าน"
+
+msgid "common.reconnect"
+msgstr "เชื่อมต่อใหม่"
+
+msgid "common.reply"
+msgstr "ตอบกลับ"
+
+msgid "common.roles_2"
+msgstr "บทบาท"
+
+msgid "common.safety_setup"
+msgstr "การตั้งค่าความปลอดภัย"
+
 msgid "common.search"
 msgstr "ค้นหา"
+
+msgid "common.searching"
+msgstr "กำลังค้นหา..."
 
 msgid "common.send"
 msgstr "ส่ง"
 
+msgid "common.sending"
+msgstr "กำลังส่ง..."
+
+msgid "common.server_profile"
+msgstr "โปรไฟล์เซิร์ฟเวอร์"
+
+msgid "common.server_settings"
+msgstr "การตั้งค่าเซิร์ฟเวอร์"
+
+msgid "common.set_a_custom_status"
+msgstr "ตั้งสถานะกำหนดเอง"
+
 msgid "common.show_more"
 msgstr "แสดงเพิ่มเติม"
+
+msgid "common.soundboard"
+msgstr "กระดานเสียง"
+
+msgid "common.sounds"
+msgstr "เสียง"
+
+msgid "common.stop_watching"
+msgstr "หยุดดู"
+
+msgid "common.sync_permissions"
+msgstr "สิทธิอนุญาตให้ซิงค์"
+
+msgid "common.sync_permissions_2"
+msgstr "สิทธิอนุญาตให้ซิงค์?"
+
+msgid "common.threads"
+msgstr "เธรด"
+
+msgid "common.transfer_ownership"
+msgstr "โอนความเป็นเจ้าของ"
 
 msgid "common.turn_off_camera"
 msgstr "ปิดกล้อง"
@@ -90,20 +762,230 @@ msgstr "เปิดกล้อง"
 msgid "common.unknown"
 msgstr "ไม่รู้จัก"
 
+msgid "common.upload_emoji"
+msgstr "อัปโหลดอิโมจิ"
+
+msgid "common.upload_sticker"
+msgstr "อัปโหลดสติกเกอร์"
+
+msgid "common.watch_stream"
+msgstr "ดูสตรีม"
+
+msgid "common.wishlist"
+msgstr "รายการที่อยากได้"
+
+msgid "common.you_cannot_modify_this_permission_becaus"
+msgstr "คุณไม่สามารถแก้ไขสิทธิ์นี้ได้เนื่องจากไม่มีบทบาทไหนของคุณที่สามารถทำได้"
+
+msgid "composer.cancel_reply"
+msgstr "ยกเลิกการตอบกลับ"
+
+msgid "composer.create_poll"
+msgstr "สร้างโพลล์"
+
 msgid "composer.cut"
 msgstr "ตัด"
+
+msgid "composer.more_message_options"
+msgstr "ตัวเลือกข้อความเพิ่มเติม"
 
 msgid "composer.more_options"
 msgstr "ตัวเลือกเพิ่มเติม"
 
+msgid "composer.open_gif_picker"
+msgstr "เปิดตัวเลือก GIF"
+
+msgid "composer.open_sticker_picker"
+msgstr "เปิดตัวเลือกสติกเกอร์"
+
 msgid "composer.paste"
 msgstr "วาง"
+
+msgid "composer.paste_plain"
+msgstr "วางเป็นข้อความล้วน"
 
 msgid "composer.select_all"
 msgstr "เลือกทั้งหมด"
 
+msgid "composer.send_message_button"
+msgstr "ปุ่มส่งข้อความ"
+
+msgid "composer.slash_commands"
+msgstr "คำสั่งเครื่องหมายทับ"
+
+msgid "composer.spell_languages"
+msgstr "ภาษา"
+
+msgid "composer.spellcheck"
+msgstr "ตรวจตัวสะกด"
+
+msgid "composer.upload_a_file"
+msgstr "อัปโหลดไฟล์"
+
+msgid "composer.use_apps"
+msgstr "ใช้แอป"
+
+msgid "composer.you_do_not_have_permission_to_send_messa"
+msgstr "คุณไม่มีสิทธิที่จะส่งข้อความในช่องนี้"
+
+msgid "connecting.connection_problems_let_us_know"
+msgstr "มีปัญหาด้านการเชื่อมต่อ? แจ้งให้เราทราบสิ!"
+
+msgid "connecting.did_you_know"
+msgstr "คุณรู้หรือไม่"
+
+msgid "connecting.tip.a_red_mic_icon_means_that"
+msgstr "ไอคอนรูปไมค์สีแดงหมายความว่าคนนั้นถูกปิดเสียงไมค์โดยแอดมินของเซิร์ฟเวอร์"
+
+msgid "connecting.tip.adjust_color_saturation_in_accessibility_settings"
+msgstr "ปรับความอิ่มตัวสีในการตั้งค่าการช่วยสำหรับการเข้าถึง"
+
+msgid "connecting.tip.change_each_participants_volume_by_right"
+msgstr "เปลี่ยนระดับเสียงในการโทรของผู้เข้าร่วมแต่ละคนโดยการคลิกขวาที่ผู้เข้าร่วมในการโทร"
+
+msgid "connecting.tip.change_text_to_speech_speed_in"
+msgstr "เปลี่ยนความเร็วระบบแปลงข้อความเป็นเสียงพูดในการตั้งค่าการช่วยสำหรับการเข้าถึง"
+
+msgid "connecting.tip.characters_like_and_will_narrow_quick"
+msgstr "ตัวอักษร เช่น @, #, !, และ * จะจำกัดผลลัพธ์ของ Quick Switcher"
+
+msgid "connecting.tip.click_a_server_name_in_the"
+msgstr "คลิกชื่อเซิร์ฟเวอร์ในตัวเลือกอีโมจิเพื่อซ่อนอีโมจิของเซิร์ฟเวอร์นั้น"
+
+msgid "connecting.tip.click_the_compass_in_your_server"
+msgstr "คลิกเข็มทิศในรายการเซิร์ฟเวอร์ของคุณเพื่อค้นหาเซิร์ฟเวอร์ใหม่"
+
+msgid "connecting.tip.click_your_avatar_in_the_lower"
+msgstr "คลิกสัญลักษณ์ประจำตัวของคุณที่มุมด้านล่างซ้าย เพื่อตั้งค่าสถานะกำหนดเอง"
+
+msgid "connecting.tip.customize_discords_appearance_in_the_user"
+msgstr "ปรับแต่งรูปลักษณ์ของ Discord ในเมนูตั้งค่าผู้ใช้"
+
+msgid "connecting.tip.discord_started_as_a_game_company"
+msgstr "Discord เริ่มต้นมาจากบริษัทเกมที่สร้างเกมมือถือชื่อว่า Fates Forever"
+
+msgid "connecting.tip.discord_was_almost_called_bonfire_before"
+msgstr "ก่อนที่เราจะใช้ชื่อนี้ Discord เกือบจะได้ชื่อว่า Bonfire แล้ว เราต้องการสื่อถึงความอบอุ่นและแสนดีน่ะ"
+
+msgid "connecting.tip.discord_was_almost_called_wyvern_before"
+msgstr "ก่อนที่เราจะใช้ชื่อนี้ Discord เกือบจะได้ชื่อว่า Wyvern แล้ว เราไม่ค่อยชอบชื่อนั้นเท่าไหร่น่ะ"
+
+msgid "connecting.tip.discords_official_birthday_is_may_13"
+msgstr "วันเกิดอย่างเป็นทางการของ Discord คือวันที่ 13 พฤษภาคม 2015"
+
+msgid "connecting.tip.drag_and_drop_servers_on_top"
+msgstr "ลากและวางเซิร์ฟเวอร์หนึ่งบนเซิร์ฟเวอร์อื่น เพื่อสร้างโฟลเดอร์เซิร์ฟเวอร์"
+
+msgid "connecting.tip.group_dms_can_have_up_to"
+msgstr "DM กลุ่มสามารถมีสมาชิกได้มากถึงสิบคน"
+
+msgid "connecting.tip.hide_muted_channels_in_a_server"
+msgstr "ซ่อนช่องที่ปิดแจ้งเตือนในเซิร์ฟเวอร์ด้วยการคลิกขวาที่ชื่อเซิร์ฟเวอร์"
+
+msgid "connecting.tip.highlight_text_in_your_chat_bar"
+msgstr "ลากคลุมข้อความในแถบแชทของคุณเพื่อทำตัวหนา ใช้ตัวเอียง และอื่น ๆ"
+
+msgid "connecting.tip.hover_a_gif_and_click_the"
+msgstr "วางเมาส์ไว้บน GIF และคลิกที่ดาวเพื่อเก็บไว้ในรายการโปรด"
+
+msgid "connecting.tip.in_discords_early_days_light_theme"
+msgstr "ช่วงที่ Discord เพิ่งเปิดบริการ เรามีธีมสว่างแค่ธีมเดียว ธีมมืดยังไม่ได้ถูกเพิ่มเข้ามาจนกระทั่งเดือนสิงหาคม ปี 2015"
+
+msgid "connecting.tip.in_the_ancient_days_discord_started"
+msgstr "ในอดีต Discord เริ่มต้นจากแอปที่ให้บริการในเบราว์เซอร์เท่านั้น"
+
+msgid "connecting.tip.link_your_favorite_social_media_accounts"
+msgstr "เชื่อมโยงบัญชีโซเชียลมีเดียที่คุณชื่นชอบในการตั้งค่าการเชื่อมต่อ"
+
+msgid "connecting.tip.make_images_accessible_to_everyone_add"
+msgstr "ทำให้ทุกคนเข้าถึงรูปภาพได้ เพิ่มคำอธิบายในการอัปโหลด"
+
+msgid "connecting.tip.make_roles_with_unique_colors_easier"
+msgstr "ช่วยให้ตำแหน่งที่มีสีโดดเด่นอ่านออกได้ง่ายขึ้นในการตั้งค่าการช่วยสำหรับการเข้าถึง"
+
+msgid "connecting.tip.no_keyboard_enable_the_send_message"
+msgstr "ไม่มีแป้นพิมพ์ใช่ไหม เปิดใช้งานปุ่มส่งข้อความในการตั้งค่าการแสดงผลเพื่อเริ่มแชท"
+
+msgid "connecting.tip.our_mascot_wumpus_was_originally_created"
+msgstr "Wumpus มาสคอตของเราเดิมถูกสร้างมาเป็นตัวละครที่ไม่มีใครคบ :("
+
+msgid "connecting.tip.our_old_partner_mascot_was_an"
+msgstr "มาสคอตพันธมิตรเก่าของเราเป็นเอลฟ์ชื่อว่า Springle ตอนนี้เขาเกษียณไปแล้วล่ะ"
+
+msgid "connecting.tip.pick_light_or_dark_theme_in"
+msgstr "เลือกชุดรูปแบบสว่างหรือมืดได้ในการตั้งค่าลักษณะ"
+
+msgid "connecting.tip.right_click_to_pin_messages_in"
+msgstr "คลิกขวาเพื่อปักหมุดข้อความในช่องหรือ DM เพื่อเก็บไว้ภายหลัง"
+
+msgid "connecting.tip.scale_chat_font_size_in_accessibility"
+msgstr "ปรับขนาดฟอนต์ของแชทได้ในการตั้งค่าการช่วยสำหรับการเข้าถึง"
+
+msgid "connecting.tip.share_what_youre_playing_by_using"
+msgstr "แชร์เกมที่คุณกำลังเล่นด้วยการตั้งค่ากิจกรรมเกม"
+
+msgid "connecting.tip.the_character_on_our_404_page"
+msgstr "ตัวละครในหน้า 404 ของเราเป็นหุ่นยนต์แฮมสเตอร์ชื่อว่า Nelly"
+
+msgid "connecting.tip.the_top_most_role_for_a"
+msgstr "ตำแหน่งส่วนใหญ่ของผู้ใช้จะกำหนดสีของผู้ใช้นั้น ๆ"
+
+msgid "connecting.tip.there_are_a_bunch_of_hidden"
+msgstr "มี \"ไข่อีสเตอร์\" ที่เราซ่อนไว้ในแอปเป็นแผงเลย ถ้าคลิกถูกที่ล่ะก็จะปรากฏขึ้นมา..."
+
+msgid "connecting.tip.theres_a_very_small_and_we"
+msgstr "มีโอกาสน้อยมาก ย้ำว่าน้อยมากจริงๆ ที่คุณจะเจอเสียงรอสายลับเมื่อโทรหาใครสักคน ขอให้โชคดี!"
+
+msgid "connecting.tip.turn_off_animations_with_reduced_motion"
+msgstr "ปิดการเคลื่อนไหวด้วยคุณสมบัติการลดการเคลื่อนไหวในการตั้งค่าการช่วยสำหรับการเข้าถึง"
+
+msgid "connecting.tip.type_a_plus_sign_before_an"
+msgstr "พิมพ์เครื่องหมายบวกหน้าชื่ออีโมจิเพื่อเปลี่ยนเป็นการตอบสนอง"
+
+msgid "connecting.tip.type_gif_anything_to_find_a"
+msgstr "พิมพ์ /gif ตามด้วยคำอะไรก็ได้เพื่อค้นหา GIF ในหัวข้อนั้น!"
+
+msgid "connecting.tip.we_came_up_with_the_idea"
+msgstr "เราได้ไอเดีย Discord Nitro ตอนที่เรากำลังกินมันฝรั่งเป็นอาหารเช้า"
+
+msgid "connecting.tip.you_can_create_channel_categories_to"
+msgstr "คุณสามารถสร้างประเภทช่องเพื่อแยกกลุ่มและจัดระเบียบช่องของคุณได้"
+
+msgid "connecting.tip.you_can_drag_and_drop_files"
+msgstr "คุณสามารถอัปโหลดไฟล์ได้โดยการลากและวางไฟล์ลงใน Discord"
+
+msgid "connecting.tip.you_can_join_up_to_100"
+msgstr "คุณสามารถเข้าร่วมได้สูงสุด 100 เซิร์ฟเวอร์ และสูงสุด 200 เซิร์ฟเวอร์หากมี Nitro!"
+
+msgid "connecting.tip.you_can_temporarily_mute_a_server"
+msgstr "คุณสามารถปิดแจ้งเตือนเซิร์ฟเวอร์หรือช่องชั่วคราวด้วยการคลิกขวาที่เซิร์ฟเวอร์หรือช่องนั้น ๆ"
+
+msgid "connecting.tip.you_can_type_nick_to_quickly"
+msgstr "คุณสามารถพิมพ์ /nick เพื่อเปลี่ยนชื่อเล่นในเซิร์ฟเวอร์อย่างรวดเร็ว"
+
+msgid "connecting.tip.you_can_type_tableflip_and_unflip"
+msgstr "คุณสามารถพิมพ์ /tableflip และ /unflip เพื่อเพิ่มลูกเล่นให้กับข้อความของคุณได้"
+
+msgid "connecting.tip.you_can_type_to_view_bot"
+msgstr "คุณสามารถพิมพ์ / เพื่อดูคำสั่งบอทและคำสั่งบิลท์อินอื่น ๆ ได้"
+
+msgid "connecting.tip.you_can_use_streamer_mode_to"
+msgstr "คุณสามารถใช้โหมดสตรีมเมอร์เพื่อซ่อนรายละเอียดส่วนตัวขณะสตรีมได้"
+
+msgid "connecting.tweet_us"
+msgstr "ทวีตหาเรา"
+
+msgid "contacts.add.description"
+msgstr "คุณสามารถเพิ่มเพื่อนๆ โดยใช้ชื่อผู้ใช้ Discord ได้"
+
+msgid "contacts.header.new_group_dm"
+msgstr "กลุ่ม DM ใหม่"
+
 msgid "contacts.requests.new"
 msgstr "ใหม่"
+
+msgid "dialogs.are_you_sure_you_want_to_delete_this_mes"
+msgstr "คุณแน่ใจที่จะลบข้อความนี้หรือไม่?"
 
 msgid "dialogs.go_back"
 msgstr "ย้อนกลับ"
@@ -111,62 +993,1952 @@ msgstr "ย้อนกลับ"
 msgid "edit.cancel"
 msgstr "ยกเลิก"
 
+msgid "emoji.flags"
+msgstr "ธงชาติ"
+
 msgid "emoji.food_drink"
 msgstr "อาหารและเครื่องดื่ม"
+
+msgid "emoji.objects"
+msgstr "สิ่งของ"
+
+msgid "emoji.symbols"
+msgstr "สัญลักษณ์"
+
+msgid "forum.add_tags"
+msgstr "เพิ่มแท็ก"
+
+msgid "forum.date_posted"
+msgstr "วันที่โพสต์"
+
+msgid "forum.enter_a_message"
+msgstr "ป้อนข้อความ..."
+
+msgid "forum.new_post"
+msgstr "โพสต์ใหม่"
+
+msgid "forum.original_message_was_deleted"
+msgstr "ข้อความต้นฉบับถูกลบแล้ว"
+
+msgid "forum.post_guidelines"
+msgstr "Post Guidelines"
+
+msgid "forum.sort_and_view"
+msgstr "การจัดเรียงและมุมมอง"
+
+msgid "forum.sort_by"
+msgstr "เรียงลำดับตาม"
+
+msgid "forum.title"
+msgstr "ชื่อเรื่อง"
+
+msgid "forward.add_an_optional_message"
+msgstr "เพิ่มข้อความเสริม..."
+
+msgid "forward.forward_to"
+msgstr "ส่งต่อให้กับ"
+
+msgid "forward.select_where_you_want_to_share_this_mess"
+msgstr "เลือกว่าคุณต้องการแชร์ข้อความนี้ไปที่ใด"
+
+msgid "forward.we_searched_far_and_wide_unfortunately_n"
+msgstr "เราค้นหาแบบทั้งกว้างและขวางแล้ว แต่ไม่พบผลลัพธ์ใด ๆ"
+
+msgid "gradient.aurora"
+msgstr "ออโรร่า"
+
+msgid "gradient.blurple_twilight"
+msgstr "แสงอาทิตย์ลับขอบฟ้าสีน้ำเงินอมม่วง"
+
+msgid "gradient.chroma_glow"
+msgstr "โครมาโกลว์"
+
+msgid "gradient.citrus_sherbert"
+msgstr "ซิตรัส เชอร์เบิร์ต"
+
+msgid "gradient.cotton_candy"
+msgstr "สายไหม"
+
+msgid "gradient.crimson_moon"
+msgstr "พระจันทร์สีแดงเข้ม"
+
+msgid "gradient.desert_khaki"
+msgstr "สีกากีทะเลทราย"
+
+msgid "gradient.forest"
+msgstr "ป่า"
+
+msgid "gradient.hanami"
+msgstr "ฮานามิ"
+
+msgid "gradient.lofi_vibes"
+msgstr "อารมณ์ LoFi"
+
+msgid "gradient.mars"
+msgstr "ดาวอังคาร"
+
+msgid "gradient.memory_lane"
+msgstr "รำลึกถึงอดีต"
+
+msgid "gradient.midnight_blurple"
+msgstr "น้ำเงินอมม่วงยามเที่ยงคืน"
+
+msgid "gradient.mint_apple"
+msgstr "แอปเปิ้ลมินท์"
+
+msgid "gradient.neon_nights"
+msgstr "นีออนไนท์"
+
+msgid "gradient.retro_raincloud"
+msgstr "เรโทร เรนคลาวด์"
+
+msgid "gradient.retro_storm"
+msgstr "เรโทรสตอร์ม"
 
 msgid "gradient.sepia"
 msgstr "ซีเปีย"
 
+msgid "gradient.strawberry_lemonade"
+msgstr "สตรอเบอร์รีเลมอนเนด"
+
+msgid "gradient.under_the_sea"
+msgstr "ใต้ทะเล"
+
+msgid "gradient.vice_city_theme"
+msgstr "ธีม Vice City"
+
+msgid "header.join_voice_call"
+msgstr "เข้าร่วมการโทรด้วยเสียง"
+
+msgid "header.start_video_call"
+msgstr "เริ่มวิดีโอคอล"
+
+msgid "header.start_voice_call"
+msgstr "เริ่มการโทรด้วยเสียง"
+
+msgid "header_popovers.add_to_group"
+msgstr "เพิ่มไปยังกลุ่ม"
+
+msgid "header_popovers.no_recent_messages"
+msgstr "ไม่มีข้อความล่าสุด"
+
+msgid "header_popovers.pinned_messages"
+msgstr "ข้อความที่ปักหมุด"
+
+msgid "header_popovers.protip"
+msgstr "เคล็ดลับโปรๆ:"
+
+msgid "header_popovers.search_for_thread_name"
+msgstr "ค้นหาชื่อเธรด"
+
+msgid "header_popovers.stay_focused_on_a_conversation_with_a_th"
+msgstr "ไม่พลาดทุกการสนทนาด้วยเธรด ซึ่งเป็นช่องข้อความชั่วคราว"
+
+msgid "header_popovers.there_are_no_threads"
+msgstr "ไม่มีเธรด"
+
+msgid "header_popovers.this_channel_doesn_t_have_any_pinned_mes"
+msgstr "ช่องนี้ยังไม่มี\nข้อความปักไว้... เลย"
+
+msgid "header_popovers.this_conversation_doesn_t_have_any_pinne"
+msgstr "ข้อความโดยตรงนี้ยังไม่มี\nข้อความปักไว้... เลย"
+
+msgid "header_popovers.users_with_pin_messages_can_pin_from_menu"
+msgstr "ผู้ใช้ที่มีสิทธิ์ \"ปักข้อความ\" สามารถปักข้อความได้จากเมนูเฉพาะ"
+
+msgid "image_viewer.save_video"
+msgstr "บันทึกวิดีโอ"
+
+msgid "keybinds.any_key"
+msgstr "ปุ่มใดก็ได้"
+
+msgid "keybinds.escape"
+msgstr "ESC"
+
+msgid "keybinds.hold_to_temporarily_disable_your_microph"
+msgstr "กดค้างไว้เพื่อปิดใช้งานไมโครโฟนคุณขณะอยู่ในโหมดตรวจจับเสียงชั่วคราว"
+
+msgid "keybinds.hold_to_temporarily_enable_your_micropho"
+msgstr "กดค้างไว้เพื่อเปิดใช้งานไมโครโฟนของคุณชั่วคราวขณะอยู่ในโหมดกดเพื่อพูดคุย"
+
+msgid "keybinds.push_to_mute"
+msgstr "กดเพื่อปิดเสียงไมค์"
+
+msgid "keybinds.push_to_talk_normal"
+msgstr "กดเพื่อพูดคุย (ปกติ)"
+
+msgid "keybinds.this_action_doesn_t_do_anything_please_c"
+msgstr "การกระทำนี้ไม่ได้ทำอะไร! โปรดเลือกจากแบบเลื่อนลง"
+
+msgid "keybinds.toggle_deafen"
+msgstr "เปิด/ปิด การได้ยิน"
+
+msgid "keybinds.toggle_mute"
+msgstr "เปิด/ปิดเสียงไมค์"
+
+msgid "keybinds.toggle_to_switch_between_push_to_talk_an"
+msgstr "กดเพื่อเปลี่ยนระหว่างโหมดกดเพื่อพูดคุยและตรวจจับเสียง"
+
+msgid "keybinds.toggle_vad"
+msgstr "ปุ่มปิด/เปิด VAD"
+
+msgid "keybinds.toggle_your_microphone_s_transmission_on"
+msgstr "เปิด/ปิด การสื่อสารไมโครโฟนของคุณ"
+
+msgid "keybinds.toggle_your_speaker_s_playback_on_and_of"
+msgstr "เปิด/ปิดการเล่นเสียงผ่านลำโพง และปิดการใช้งานไมโครโฟนเมื่อถูกปิดการได้ยิน"
+
+msgid "keybinds.unassigned"
+msgstr "ยังไม่ได้ตั้ง"
+
+msgid "looks.app"
+msgstr "แอป"
+
+msgid "members.hide_activity_cards"
+msgstr "ซ่อนการ์ดกิจกรรม"
+
+msgid "menus.copy_message_id"
+msgstr "คัดลอก ID ข้อความ"
+
+msgid "menus.copy_message_link"
+msgstr "คัดลอกลิงก์ข้อความ"
+
+msgid "menus.create_thread"
+msgstr "สร้างเธรด"
+
+msgid "menus.delete_message"
+msgstr "ลบข้อความ"
+
+msgid "menus.edit_message"
+msgstr "แก้ไขข้อความ"
+
+msgid "menus.forward"
+msgstr "ส่งต่อ"
+
+msgid "menus.pin_message"
+msgstr "ตรึงข้อความ"
+
+msgid "menus.report_message"
+msgstr "รายงานข้อความ"
+
+msgid "menus.view_reactions"
+msgstr "ดูรีแอคชั่น"
+
+msgid "menus.view_thread"
+msgstr "ดูเธรด"
+
+msgid "message.cancel_upload"
+msgstr "ยกเลิกการอัปโหลด"
+
+msgid "message.forwarded"
+msgstr "ส่งต่อแล้ว"
+
+msgid "message.op"
+msgstr "จขกท"
+
 msgid "message.show_less"
 msgstr "แสดงน้อยลง"
+
+msgid "message.the_application_did_not_respond"
+msgstr "แอปพลิเคชันไม่ตอบสนอง"
 
 msgid "mfa.confirm"
 msgstr "ยืนยัน"
 
+msgid "mfa.multi_factor_authentication"
+msgstr "การยืนยันแบบหลายขั้นตอน"
+
+msgid "mfa.resend_code"
+msgstr "ส่งรหัสใหม่"
+
+msgid "mfa.slow_down_are_you_sure"
+msgstr "ช้าก่อน! คุณแน่ใจหรือ"
+
+msgid "mfa.use_a_backup_code"
+msgstr "ใช้รหัสสำรอง"
+
+msgid "mfa.use_a_code_sent_to_your_phone"
+msgstr "ใช้รหัสที่ส่งไปยังโทรศัพท์ของคุณ"
+
+msgid "mfa.use_a_passkey_or_security_key"
+msgstr "ใช้พาสคีย์หรือคีย์ความปลอดภัย"
+
+msgid "mfa.use_your_authenticator_app"
+msgstr "ใช้แอปยืนยันตัวตนของคุณ"
+
+msgid "mfa.use_your_password"
+msgstr "ใช้รหัสผ่านของคุณ"
+
+msgid "mfa.verify_with_something_else"
+msgstr "ยืนยันด้วยวิธีอื่น"
+
+msgid "new_dm.create_dm"
+msgstr "สร้าง DM"
+
+msgid "notice.voice_disconnected_elsewhere"
+msgstr "การเชื่อมต่อเสียงของคุณถูกตัดเนื่องจากคุณได้เชื่อมต่อที่ตำแหน่งอื่น"
+
+msgid "person_menu.don_t_ask_again"
+msgstr "อย่าถามอีก"
+
+msgid "person_menu.enjoy_this_moment_then_jump_in_when_you"
+msgstr "ขอให้สนุกกับช่วงเวลานี้ และเข้าร่วมเมื่อคุณพร้อม"
+
+msgid "person_menu.only_visible_to_you"
+msgstr "มีแค่คุณเท่านั้นที่มองเห็นได้"
+
+msgid "person_menu.ready_to_start_a_call"
+msgstr "พร้อมเริ่มการโทรหรือไม่"
+
+msgid "person_menu.start_call"
+msgstr "เริ่มการสนทนา"
+
+msgid "picker.emoji.find_the_perfect_emoji"
+msgstr "ค้นหาอีโมจิที่เหมาะกับคุณ"
+
+msgid "picker.emoji.find_the_perfect_reaction"
+msgstr "ค้นหารีแอ็กชันที่สมบูรณ์แบบ"
+
+msgid "picker.gifs.no_favorite_gifs_match_your_search"
+msgstr "ไม่พบ GIF ที่ชื่นชอบที่ตรงกับการค้นหาของคุณ"
+
+msgid "picker.gifs.no_gifs_match_your_search"
+msgstr "ไม่พบ GIFs ที่ตรงกับคำค้นหา"
+
+msgid "picker.gifs.search_klipy"
+msgstr "ค้นหา Klipy"
+
+msgid "picker.gifs.trending_gifs"
+msgstr "GIFs ที่ได้รับความนิยม"
+
+msgid "picker.gifs.your_perfect_gif_is_in_another_castle_tr"
+msgstr "GIF ที่ใช่สำหรับคุณอยู่ในปราสาทอื่น ลองคำที่แนะนำข้างล่างดูสิ!"
+
+msgid "picker.kit.gifs"
+msgstr "GIF"
+
+msgid "picker.stickers.find_the_perfect_sticker"
+msgstr "ค้นหาสติกเกอร์ที่เหมาะกับคุณ"
+
+msgid "place_menus.all_messages"
+msgstr "ข้อความทั้งหมด"
+
+msgid "place_menus.close_all_folders"
+msgstr "ปิดโฟลเดอร์ทั้งหมด"
+
+msgid "place_menus.close_dm"
+msgstr "ปิด DM"
+
+msgid "place_menus.collapse_all_categories"
+msgstr "ย่อหมวดหมู่ทั้งหมด"
+
+msgid "place_menus.collapse_category"
+msgstr "ยุบหมวดหมู่ลง"
+
+msgid "place_menus.copy_category_id"
+msgstr "คัดลอก ID หมวดหมู่"
+
+msgid "place_menus.copy_channel_id"
+msgstr "คัดลอก ID ช่อง"
+
+msgid "place_menus.copy_link"
+msgstr "คัดลอกลิงก์"
+
+msgid "place_menus.copy_server_icon_link"
+msgstr "คัดลอกลิงก์รูปภาพไอคอนเซิร์ฟเวอร์"
+
+msgid "place_menus.copy_server_id"
+msgstr "คัดลอก ID เซิร์ฟเวอร์"
+
+msgid "place_menus.copy_server_info"
+msgstr "คัดลอกข้อมูลเซิร์ฟเวอร์"
+
+msgid "place_menus.copy_user_id"
+msgstr "คัดลอก ID ผู้ใช้"
+
+msgid "place_menus.create_event"
+msgstr "สร้างกิจกรรม"
+
+msgid "place_menus.edit_channel"
+msgstr "แก้ไขช่อง"
+
+msgid "place_menus.for_15_minutes"
+msgstr "เป็นเวลา 15 นาที"
+
+msgid "place_menus.for_1_hour"
+msgstr "เป็นเวลา 1 ชั่วโมง"
+
+msgid "place_menus.hide_muted_channels"
+msgstr "ซ่อนช่องที่ปิดแจ้งเตือน"
+
+msgid "place_menus.mark_folder_as_read"
+msgstr "ทำเครื่องหมายโฟลเดอร์ว่าอ่านแล้ว"
+
+msgid "place_menus.mention"
+msgstr "กล่าวถึง"
+
+msgid "place_menus.move_to"
+msgstr "ย้ายไปยัง"
+
+msgid "place_menus.mute_category"
+msgstr "ปิดแจ้งเตือนหมวดหมู่"
+
+msgid "place_menus.mute_channel"
+msgstr "ปิดแจ้งเตือนช่อง"
+
+msgid "place_menus.mute_conversation"
+msgstr "ปิดแจ้งเตือนการสนทนา"
+
+msgid "place_menus.mute_server"
+msgstr "ปิดแจ้งเตือนเซิร์ฟเวอร์"
+
+msgid "place_menus.mute_soundboard"
+msgstr "ปิดเสียงกระดานเสียง"
+
+msgid "place_menus.nothing"
+msgstr "ไม่มีอะไร"
+
+msgid "place_menus.privacy_settings"
+msgstr "การตั้งค่าความเป็นส่วนตัว"
+
+msgid "place_menus.profile"
+msgstr "โปรไฟล์"
+
+msgid "place_menus.start_call"
+msgstr "เริ่มการสนทนา"
+
+msgid "place_menus.unmute_category"
+msgstr "เปิดแจ้งเตือนหมวดหมู่"
+
+msgid "place_menus.unmute_channel"
+msgstr "เปิดแจ้งเตือนช่อง"
+
+msgid "place_menus.unmute_conversation"
+msgstr "เปิดแจ้งเตือนการสนทนา"
+
+msgid "place_menus.unmute_server"
+msgstr "เปิดแจ้งเตือนเซิร์ฟเวอร์"
+
+msgid "place_menus.until_i_turn_it_back_on"
+msgstr "จนกว่าฉันจะเปิดแจ้งเตือน"
+
+msgid "place_menus.use_category_default"
+msgstr "ใช้ค่าเริ่มต้นหมวดหมู่"
+
+msgid "place_menus.use_server_default"
+msgstr "ใช้ค่าเริ่มต้นเซิร์ฟเวอร์"
+
+msgid "polls.go_back_to_vote"
+msgstr "กลับไปที่การโหวต"
+
+msgid "polls.poll_closed"
+msgstr "โพลล์ปิดแล้ว"
+
+msgid "polls.remove_vote"
+msgstr "ลบโหวต"
+
+msgid "polls.select_one_answer"
+msgstr "เลือกหนึ่งคำตอบ"
+
+msgid "polls.select_one_or_more_answers"
+msgstr "เลือกอย่างน้อยหนึ่งคำตอบ"
+
+msgid "polls.show_results"
+msgstr "แสดงผลลัพธ์"
+
+msgid "polls.view_original_message_to_interact"
+msgstr "ดูข้อความต้นฉบับเพื่อดำเนินการต่อ"
+
+msgid "polls.vote"
+msgstr "โหวต"
+
+msgid "preview.channel.announcements"
+msgstr "ประกาศ"
+
+msgid "preview.channel.games"
+msgstr "เกม"
+
+msgid "preview.channel.general"
+msgstr "ทั่วไป"
+
+msgid "preview.poll.racing"
+msgstr "แข่งรถ"
+
+msgid "preview.you"
+msgstr "คุณ"
+
+msgid "profile.body.last_seen"
+msgstr "เห็นล่าสุด"
+
 msgid "profile.body.more_actions"
 msgstr "การทำงานเพิ่มเติม"
+
+msgid "profile.card.add_pronouns"
+msgstr "เพิ่มสรรพนาม"
+
+msgid "profile.card.add_your_pronouns"
+msgstr "เพิ่มสรรพนามของคุณ"
+
+msgid "profile.card.bio"
+msgstr "เกี่ยวกับฉัน"
+
+msgid "profile.card.customize_your_profile_for_every_server"
+msgstr "ปรับแต่งโปรไฟล์สำหรับทุกเซิร์ฟเวอร์ ตั้งแต่ของตกแต่งสัญลักษณ์ประจำตัวไปจนถึงประวัติ เฉพาะกับ Nitro"
+
+msgid "profile.card.don_t_forget_to_save_your_changes"
+msgstr "อย่าลืมบันทึกการเปลี่ยนแปลงของคุณ"
+
+msgid "profile.card.make_unique_profiles_for_each_server"
+msgstr "สร้างโปรไฟล์เฉพาะสำหรับแต่ละเซิร์ฟเวอร์"
+
+msgid "profile.card.upgrade_nitro"
+msgstr "อัปเกรดเป็น Nitro"
+
+msgid "profile.editor.avatar_decoration"
+msgstr "สัญลักษณ์ประจำตัวและของตกแต่ง"
+
+msgid "profile.editor.effect_frame"
+msgstr "เอฟเฟกต์โปรไฟล์และกรอบโปรไฟล์"
+
+msgid "profile.editor.main_profile"
+msgstr "โปรไฟล์หลัก"
+
+msgid "profile.editor.unsaved_changes"
+msgstr "ระวัง — คุณมีการเปลี่ยนแปลงที่ไม่ได้บันทึก"
+
+msgid "profile.face.game_collection"
+msgstr "คอลเลกชันเกม"
 
 msgid "profile.full.application"
 msgstr "แอปพลิเคชัน"
 
+msgid "profile.full.clips_gallery"
+msgstr "แกลเลอรีคลิป"
+
+msgid "profile.full.connect_your_accounts_to_share_your_in_g"
+msgstr "เชื่อมต่อบัญชีของคุณเพื่อแชร์สถานะและกิจกรรมในเกม คุณสามารถควบคุมได้ว่าจะแชร์อะไรบ้าง"
+
+msgid "profile.full.current_activity"
+msgstr "กิจกรรมปัจจุบัน"
+
+msgid "profile.full.favorite_game"
+msgstr "เกมโปรด"
+
+msgid "profile.full.games_i_like"
+msgstr "เกมที่ฉันชอบ"
+
+msgid "profile.full.games_in_rotation"
+msgstr "เกมที่เล่นสลับหมุนเวียน"
+
+msgid "profile.full.looks_like_this_profile_is_still_a_work"
+msgstr "ดูเหมือนว่าโปรไฟล์นี้ยังอยู่ระหว่างการดำเนินการ - ส่งข้อความเพื่อทักทายได้เลย!"
+
+msgid "profile.full.no_mutual_friends_yet_perfect_time_to_ma"
+msgstr "ยังไม่มีเพื่อนร่วมกัน นี่แหละคือเวลาที่ดีในการสร้างเพื่อนใหม่"
+
+msgid "profile.full.recent_activity"
+msgstr "กิจกรรมล่าสุด"
+
+msgid "profile.full.time_to_impress_them_with_your_taste_dro"
+msgstr "ถึงเวลาที่จะสร้างความประทับใจให้พวกเขาด้วยรสนิยมของคุณ...วางลิงค์คำเชิญไปยังเซิร์ฟเวอร์ที่คุณชื่นชอบ"
+
+msgid "profile.full.unknown_game"
+msgstr "เกมที่ไม่รู้จัก"
+
+msgid "profile.full.want_to_play"
+msgstr "ต้องการเล่น"
+
+msgid "profile.full.you_don_t_have_any_activity_here"
+msgstr "คุณไม่มีกิจกรรมที่นี่"
+
+msgid "profile.full.you_don_t_have_any_friends_in_common"
+msgstr "คุณไม่มีเพื่อนร่วมกันเลย"
+
+msgid "profile.full.you_don_t_have_any_servers_in_common"
+msgstr "คุณไม่มีเซิร์ฟเวอร์ร่วมกัน"
+
+msgid "profile.full.your_widgets"
+msgstr "วิดเจ็ตของคุณ"
+
+msgid "profile.look.accept_friend_request"
+msgstr "ตอบรับคำขอเป็นเพื่อน"
+
+msgid "profile.look.just_now"
+msgstr "ตอนนี้เลย"
+
+msgid "profile.look.mutual_friends"
+msgstr "เพื่อนร่วมกัน"
+
+msgid "profile.look.mutual_servers"
+msgstr "เซิร์ฟเวอร์ร่วมกัน"
+
+msgid "profile.look.no_mutual_friends"
+msgstr "ไม่มีเพื่อนร่วมกัน"
+
+msgid "profile.look.no_mutual_servers"
+msgstr "ไม่มีเซิร์ฟเวอร์ร่วมกัน"
+
+msgid "profile.menus.no_server_tag"
+msgstr "ไม่มีแท็กเซิร์ฟเวอร์"
+
+msgid "profile.menus.remove_avatar"
+msgstr "ลบสัญลักษณ์ประจำตัว"
+
+msgid "profile.menus.remove_banner"
+msgstr "ลบแบนเนอร์"
+
+msgid "profile.menus.reset_avatar"
+msgstr "รีเซ็ตสัญลักษณ์ประจำตัว"
+
+msgid "profile.menus.reset_banner"
+msgstr "รีเซ็ตแบนเนอร์"
+
+msgid "profile.menus.server_tag"
+msgstr "แท็กเซิร์ฟเวอร์"
+
+msgid "profile.name_style.8bit"
+msgstr "8 บิต"
+
+msgid "profile.name_style.effect"
+msgstr "เอฟเฟกต์"
+
 msgid "profile.name_style.font"
-msgstr "แบบอักษร"
+msgstr "ฟอนต์"
+
+msgid "profile.name_style.gummy"
+msgstr "กัมมี่"
+
+msgid "profile.name_style.headbang"
+msgstr "ส่ายหัว"
+
+msgid "profile.name_style.jellybean"
+msgstr "เจลลี่บีน"
+
+msgid "profile.name_style.journal"
+msgstr "บันทึกประจำวัน"
+
+msgid "profile.name_style.medieval"
+msgstr "ยุคกลาง"
+
+msgid "profile.name_style.modern"
+msgstr "ทันสมัย"
+
+msgid "profile.name_style.monkey_bars"
+msgstr "บาร์โหน"
+
+msgid "profile.name_style.neon"
+msgstr "นีออน"
+
+msgid "profile.name_style.pop"
+msgstr "ป๊อป"
+
+msgid "profile.name_style.surprise_me"
+msgstr "ขอเรื่องเซอร์ไพรส์"
+
+msgid "profile.name_style.tempo"
+msgstr "เทมโป"
+
+msgid "profile.name_style.toon"
+msgstr "การ์ตูน"
+
+msgid "profile.name_style.vampyre"
+msgstr "แวมไพร์"
+
+msgid "profile.styles.display_name_style"
+msgstr "รูปแบบชื่อที่แสดง"
+
+msgid "profile.styles.hide_styles"
+msgstr "ซ่อนสไตล์"
+
+msgid "profile.styles.main_profile"
+msgstr "โปรไฟล์ผู้ใช้"
+
+msgid "profile.styles.show_styles"
+msgstr "แสดงสไตล์"
+
+msgid "profile.styles.theme_banner"
+msgstr "ธีมและแบนเนอร์"
+
+msgid "profile.view_full_profile"
+msgstr "ดูโปรไฟล์เต็ม"
+
+msgid "rail.direct_messages"
+msgstr "ข้อความส่วนตัว"
+
+msgid "reactions.remove_reaction"
+msgstr "ลบรีแอคชั่น"
+
+msgid "reactions.votes"
+msgstr "โหวต"
+
+msgid "search.clear_search"
+msgstr "ล้างการค้นหา"
+
+msgid "search.from_user"
+msgstr "จากผู้ใช้ที่ระบุ"
+
+msgid "search.has_type"
+msgstr "รวมถึงข้อมูลประเภทเฉพาะ"
+
+msgid "search.in_channel"
+msgstr "ส่งแล้วในช่องที่เจาะจง"
+
+msgid "search.mentions_user"
+msgstr "กล่าวถึงผู้ใช้เฉพาะเจาะจง"
+
+msgid "server_dialogs.channel"
+msgstr "ช่อง"
+
+msgid "server_dialogs.channel_type"
+msgstr "ประเภทของช่อง"
+
+msgid "server_dialogs.community"
+msgstr "ชุมชน"
+
+msgid "server_dialogs.create_a_server"
+msgstr "สร้างเซิร์ฟเวอร์"
+
+msgid "server_dialogs.create_category"
+msgstr "สร้างหมวดหมู่"
+
+msgid "server_dialogs.create_my_own"
+msgstr "สร้างของฉันเอง"
+
+msgid "server_dialogs.for_a_club"
+msgstr "สำหรับคลับหรือชุมชน"
+
+msgid "server_dialogs.for_me_and_my_friends"
+msgstr "สำหรับฉันและเพื่อน ๆ"
+
+msgid "server_dialogs.forum"
+msgstr "ฟอรั่ม"
+
+msgid "server_dialogs.generate_a_new_link"
+msgstr "สร้างลิงก์ใหม่"
+
+msgid "server_dialogs.invite_link"
+msgstr "ลิงก์คำเชิญ"
+
+msgid "server_dialogs.invites_should_look_like"
+msgstr "คำเชิญจะมีลักษณะเป็น"
+
+msgid "server_dialogs.leave_without_notifying_other_members"
+msgstr "ออกโดยไม่แจ้งให้สมาชิกรายอื่นทราบ"
+
+msgid "server_dialogs.link_expires_in_30_minutes"
+msgstr "ลิงก์คำเชิญของคุณจะหมดอายุในอีก 30 นาที"
+
+msgid "server_dialogs.max_number_of_uses"
+msgstr "จำนวนสูงสุดของการใช้"
+
+msgid "server_dialogs.new_category"
+msgstr "หมวดหมู่ใหม่"
+
+msgid "server_dialogs.new_channel"
+msgstr "ช่องใหม่"
+
+msgid "server_dialogs.paste_an_invite_link_or_code_to_join_a_s"
+msgstr "ป้อนคำเชิญที่ด้านล่างเพื่อเข้าร่วมเซิร์ฟเวอร์ที่มีอยู่แล้ว"
+
+msgid "server_dialogs.search_friends"
+msgstr "ค้นหาเพื่อน"
+
+msgid "server_dialogs.text_channel_detail"
+msgstr "ส่งข้อความ รูปภาพ GIF อีโมจิ ความคิดเห็น และการเล่นสำนวน"
+
+msgid "server_dialogs.voice_channel_detail"
+msgstr "สังสรรค์กันด้วยเสียง วิดีโอ และการแชร์หน้าจอ"
+
+msgid "server_dialogs.you_ve_been_invited_to_join_a_server"
+msgstr "คุณได้รับเชิญให้เข้าร่วมเซิร์ฟเวอร์"
+
+msgid "server_settings.audit_log.unknown_integration"
+msgstr "การผสานการทำงานที่ไม่รู้จัก"
+
+msgid "server_settings.audit_log.unknown_user"
+msgstr "ผู้ใช้ที่ไม่รู้จัก"
+
+msgid "server_settings.bans"
+msgstr "แบน"
+
+msgid "server_settings.editor.choose_image"
+msgstr "เลือกภาพ"
+
+msgid "server_settings.editor.clear_permissions"
+msgstr "ล้างสิทธิ์อนุญาต"
+
+msgid "server_settings.editor.display_role_members_separately_from_onl"
+msgstr "แสดงสมาชิกที่มีตำแหน่งแยกต่างหากจากสมาชิกที่ออนไลน์"
+
+msgid "server_settings.editor.members_use_the_color_of_the_highest_rol"
+msgstr "สมาชิกจะใช้สีของบทบาทสูงสุดที่ตนมีในรายการบทบาท"
+
+msgid "server_settings.editor.no_permissions_found"
+msgstr "ไม่พบสิทธิ์อนุญาต"
+
+msgid "server_settings.editor.note_members_with_the_mention_everyone_h"
+msgstr "หมายเหตุ: สมาชิกที่ได้รับการอนุญาตให้ \"กล่าวถึง @everyone @here และทุกตำแหน่ง\" จะสามารถเรียกตำแหน่งนี้ได้เสมอ"
+
+msgid "server_settings.editor.search_permissions"
+msgstr "ค้นหาการอนุญาต"
+
+msgid "server_settings.editor.this_role_is_automatically_managed_by_di"
+msgstr "Discord จัดการตำแหน่งนี้โดยอัตโนมัติเพื่อการบูสต์เซิร์ฟเวอร์ โดยไม่สามารถกำหนดตำแหน่งดังกล่าวให้สมาชิกหรือลบด้วยตนเองได้"
+
+msgid "server_settings.editor.you_cannot_clear_permissions_because_it"
+msgstr "คุณไม่สามารถล้างสิทธิ์ได้เนื่องจากมันจะลบสิทธิ์อย่างน้อยหนึ่งสิทธิ์ของคุณ"
+
+msgid "server_settings.editor.you_cannot_modify_this_permission_becaus"
+msgstr "คุณไม่สามารถแก้ไขสิทธิ์นี้ได้เนื่องจากการเอามันออกจะเอามันออกจากคุณด้วย"
+
+msgid "server_settings.engagement.system_messages"
+msgstr "ข้อความของระบบ"
+
+msgid "server_settings.expressions.animated_emoji"
+msgstr "อีโมจิแบบเคลื่อนไหว"
+
+msgid "server_settings.expressions.free_slots"
+msgstr "ช่องฟรี"
+
+msgid "server_settings.expressions.get_the_party_started_by_uploading_an_em"
+msgstr "มาเริ่มปาร์ตี้โดยการอัปโหลดอิโมจิกันเถอะ"
 
 msgid "server_settings.expressions.upload"
 msgstr "อัปโหลด"
 
+msgid "server_settings.expressions.uploading"
+msgstr "กำลังอัปโหลด..."
+
+msgid "server_settings.list.copy_role_id"
+msgstr "คัดลอก ID บทบาท"
+
+msgid "server_settings.list.duplicate_role"
+msgstr "บทบาทซ้ำ"
+
+msgid "server_settings.list.members_use_the_color_of_the_highest_rol"
+msgstr "สมาชิกจะใช้สีของบทบาทที่สูงสุดที่ตนเองมีในรายชื่อนี้ ลากบทบาทเพื่อเปลี่ยนลำดับ"
+
+msgid "server_settings.list.need_help_with_permissions"
+msgstr "ต้องการคำช่วยเหลือเกี่ยวกับสิทธิ?"
+
+msgid "server_settings.list.no_roles"
+msgstr "ไม่มีบทบาท"
+
+msgid "server_settings.list.organize_your_members"
+msgstr "จัดระเบียบสมาชิกของคุณ"
+
+msgid "server_settings.list.search_roles"
+msgstr "ค้นหาบทบาท"
+
+msgid "server_settings.members.add_members"
+msgstr "เพิ่มสมาชิก"
+
+msgid "server_settings.members.add_members_2"
+msgstr "เพิ่มสมาชิก"
+
+msgid "server_settings.members.members_cannot_be_manually_added_or_remo"
+msgstr "ไม่สามารถเพิ่มหรือลบสมาชิกจากตำแหน่งนี้ด้วยตัวเองได้"
+
+msgid "server_settings.members.not_all_members_are_shown_use_search_to"
+msgstr "ไม่ได้แสดงสมาชิกทั้งหมด ใช้ “ค้นหา” เพื่อหาสมาชิกที่ต้องการ"
+
+msgid "server_settings.members.search_members_2"
+msgstr "ค้นหาสมาชิก"
+
+msgid "server_settings.moderation.all_actions"
+msgstr "การกระทำทั้งหมด"
+
+msgid "server_settings.moderation.all_messages_will_be_filtered_for_sensit"
+msgstr "ข้อความทั้งหมดจะถูกกรองสำหรับสื่อประเภทภาพที่มีเนื้อหาละเอียดอ่อน"
+
+msgid "server_settings.moderation.all_users"
+msgstr "ผู้ใช้ทั้งหมด"
+
+msgid "server_settings.moderation.ban_reason"
+msgstr "เหตุผลการแบน"
+
+msgid "server_settings.moderation.filter_by_action"
+msgstr "กรองโดยการกระทำ"
+
+msgid "server_settings.moderation.filter_by_user"
+msgstr "กรองโดยผู้ใช้"
+
+msgid "server_settings.moderation.filter_messages_from_all_members"
+msgstr "กรองข้อความจากสมาชิกทุกคน"
+
+msgid "server_settings.moderation.filter_messages_from_server_members_with"
+msgstr "กรองข้อความจากสมาชิกเซิร์ฟเวอร์ที่ไม่มีบทบาท"
+
+msgid "server_settings.moderation.high"
+msgstr "สูง"
+
+msgid "server_settings.moderation.highest"
+msgstr "สูงที่สุด"
+
+msgid "server_settings.moderation.load_more"
+msgstr "โหลดเพิ่มเติม"
+
+msgid "server_settings.moderation.low"
+msgstr "ต่ำ"
+
+msgid "server_settings.moderation.members_of_the_server_must_meet_the_foll_2"
+msgstr "สมาชิกของเซิร์ฟเวอร์จะต้องมีคุณสมบัติตรงตามเกณฑ์ต่อไปนี้จึงจะสามารถส่งข้อความได้ หากสมาชิกมีบทบาทที่ได้รับมอบหมายและไม่ได้เปิดใช้งานการเตรียมความพร้อมเซิร์ฟเวอร์ ส่วนนี้จะไม่มีผล"
+
+msgid "server_settings.moderation.messages_from_server_members_without_a_r"
+msgstr "ข้อความจากสมาชิกเซิร์ฟเวอร์ที่ไม่มีบทบาทจะถูกกรองสำหรับสื่อแบบภาพที่มีเนื้อหาละเอียดอ่อน"
+
+msgid "server_settings.moderation.messages_will_not_be_filtered_for_sensit"
+msgstr "ข้อความจะไม่ถูกกรองสำหรับสื่อประเภทภาพที่มีเนื้อหาละเอียดอ่อน"
+
+msgid "server_settings.moderation.moderators_must_have_two_factor_authenti"
+msgstr "ผู้ดูแลต้องเปิดใช้งานการยืนยันแบบสองขั้นตอนเพื่อแบน เตะ หรือกำหนดให้สมาชิกหมดเวลา และลบข้อความ"
+
+msgid "server_settings.moderation.must_have_a_verified_email_on_their_disc"
+msgstr "ต้องมีอีเมล์ยืนยันบนบัญชี Discord ของคุณ"
+
+msgid "server_settings.moderation.must_have_a_verified_phone_on_their_disc"
+msgstr "ต้องมีเบอร์โทรศัพท์ที่ยืนยันแล้วบนบัญชี Discord ของพวกเขา"
+
+msgid "server_settings.moderation.no_bans"
+msgstr "ไม่มีรายชื่อที่ถูกแบน"
+
+msgid "server_settings.moderation.no_logs_yet"
+msgstr "ยังไม่มีการบันทึก"
+
+msgid "server_settings.moderation.no_reason_provided"
+msgstr "ไม่ระบุสาเหตุ"
+
+msgid "server_settings.moderation.once_moderators_begin_moderating_you_can"
+msgstr "เมื่อมีผู้ดูแลเริ่มต้นทำงานแล้ว คุณสามารถควบคุมการดูแลได้จากที่นี่"
+
+msgid "server_settings.moderation.previous"
+msgstr "ก่อนหน้า"
+
+msgid "server_settings.moderation.require_2fa_for_moderator_actions"
+msgstr "จำเป็นต้องเปิดใช้ 2FA สำหรับการดำเนินการของผู้ดูแล"
+
+msgid "server_settings.moderation.revoke_ban"
+msgstr "ยกเลิกการแบน"
+
+msgid "server_settings.moderation.search_bans_by_user_id_or_username"
+msgstr "ค้นหาผู้ถูกแบนโดย ID ผู้ใช้หรือชื่อผู้ใช้"
+
+msgid "server_settings.moderation.server_ban_list"
+msgstr "รายชื่อผู้ถูกแบนของเซิร์ฟเวอร์"
+
+msgid "server_settings.moderation.this_is_awkward"
+msgstr "เกิดความล่าช้า"
+
+msgid "server_settings.moderation.this_option_is_not_available_for_communi"
+msgstr "ไม่มีตัวเลือกนี้ในเซิร์ฟเวอร์ชุมชน"
+
+msgid "server_settings.moderation.unrestricted"
+msgstr "ไม่จำกัด"
+
+msgid "server_settings.moderation.we_broke_something_come_back_later"
+msgstr "เกิดข้อผิดพลาดบางประการ โปรดลองอีกครั้ง ในภายหลัง"
+
+msgid "server_settings.moderation.you_haven_t_banned_anybody_nbut_if_and_w"
+msgstr "คุณยังไม่ได้แบนใคร...\nแต่ถ้าถึงเวลาจำเป็นแล้วก็อย่ามัวลังเลล่ะ!"
+
+msgid "server_settings.ownership.check_your_email_we_sent_you_a_verificat"
+msgstr "โปรดตรวจสอบอีเมล เราส่งรหัสการยืนยันไปให้คุณแล้ว กรอดรหัสที่นี่เพื่อยืนยันว่าเป็นคุณจริงๆ"
+
+msgid "server_settings.ownership.didn_t_receive_a_code_or_it_expired_rese"
+msgstr "ไม่ได้รับรหัสหรือรหัสหมดอายุ ส่งอีกครั้ง"
+
+msgid "server_settings.ownership.partnered_or_verified_servers_must_reach"
+msgstr "เซิร์ฟเวอร์ที่เป็นพาร์ทเนอร์หรือที่ได้รับการยืนยันจะต้องติดต่อไปที่ทีมชุมชนหากต้องการส่งคำขอโอนความเป็นเจ้าของ แต่ทว่าขณะนี้โปรแกรมเซิร์ฟเวอร์พาร์ทเนอร์และโปรแกรมเซิร์ฟเวอร์ที่ได้รับการยืนยันของเราหยุดให้บริการชั่วคราวและไม่สามารถรับคำขอใดๆ ได้"
+
+msgid "server_settings.ownership.verification_code_sent"
+msgstr "ส่งรหัสการยืนยันแล้ว"
+
+msgid "server_settings.ownership.you_didn_t_enter_the_server_name_correct"
+msgstr "คุณไม่ได้ป้อนชื่อเซิร์ฟเวอร์อย่างถูกต้อง"
+
+msgid "server_settings.people.12_hours"
+msgstr "12 ชั่วโมง"
+
+msgid "server_settings.people.24_hours"
+msgstr "24 ชั่วโมง"
+
+msgid "server_settings.people.2_hours"
+msgstr "2 ชั่วโมง"
+
+msgid "server_settings.people.6_hours"
+msgstr "6 ชั่วโมง"
+
+msgid "server_settings.people.before_searching_we_need_to_index_this_s"
+msgstr "ก่อนที่จะค้นหาเราต้องจดบันทึกข้อความในเซิร์ฟเวอร์นี้ ขอเวลาสักครู่"
+
+msgid "server_settings.people.bot_invite"
+msgstr "คำเชิญของบอท"
+
+msgid "server_settings.people.create_an_invite_link_anyone_can_use_to"
+msgstr "สร้างลิงก์คำเชิญที่ทุกคนใช้เพื่อเข้าร่วมได้ หรือเชิญเพื่อนโดยตรง"
+
+msgid "server_settings.people.create_invite_link"
+msgstr "สร้างลิงก์คำเชิญ"
+
+msgid "server_settings.people.enable_invites"
+msgstr "เปิดใช้งานคำเชิญ"
+
+msgid "server_settings.people.engaged_in_suspected_spam_activity"
+msgstr "มีส่วนเกี่ยวข้องกับกิจกรรมสแปมที่ต้องสงสัย"
+
+msgid "server_settings.people.integration"
+msgstr "การผสานการทำงาน"
+
+msgid "server_settings.people.just_now"
+msgstr "ตอนนี้เลย"
+
+msgid "server_settings.people.manual_verification"
+msgstr "การยืนยันด้วยตนเอง"
+
 msgid "server_settings.people.more_options"
-msgstr "ตัวเลือกเพิ่มเติม"
+msgstr "ทางเลือกอื่นๆ"
+
+msgid "server_settings.people.no_members_match_these_search_results"
+msgstr "ไม่มีสมาชิกที่ตรงกับผลการค้นหาเหล่านี้"
+
+msgid "server_settings.people.pause_dms"
+msgstr "พัก DM ชั่วคราว"
+
+msgid "server_settings.people.pause_invites"
+msgstr "หยุดคำเชิญ"
+
+msgid "server_settings.people.recent_members"
+msgstr "สมาชิกล่าสุด"
+
+msgid "server_settings.people.search_by_username_or_id"
+msgstr "ค้นหาตามชื่อผู้ใช้หรือ ID"
+
+msgid "server_settings.people.security_actions"
+msgstr "การดำเนินการรักษาความปลอดภัย"
+
+msgid "server_settings.people.sent_excessive_dms_to_non_friend_server"
+msgstr "ส่ง DM ไปยังสมาชิกในเซิร์ฟเวอร์ที่ไม่ใช่เพื่อนบ่อยเกินไปใน 24 ชม. ที่ผ่านมา"
+
+msgid "server_settings.people.sort"
+msgstr "เรียงลำดับ"
+
+msgid "server_settings.people.student_hub"
+msgstr "Student Hub"
+
+msgid "server_settings.people.temporarily_stop_new_direct_messages_fro"
+msgstr "หยุด DM ใหม่ที่ส่งกันระหว่างสมาชิกในเซิร์ฟเวอร์ของคุณชั่วคราว เพื่อนจะยังคงส่ง DM ถึงกันได้ ผู้ดูแลจะยังคงส่ง DM ถึงสมาชิกได้ และแอปของคุณจะยังสามารถส่ง DM ถึงสมาชิกได้"
+
+msgid "server_settings.people.temporarily_stop_new_members_from_joinin"
+msgstr "หยุดรับสมาชิกใหม่เข้าสู่เซิร์ฟเวอร์นี้ผ่านคำเชิญหรือลิงก์ URL แบบย่อชั่วคราว"
+
+msgid "server_settings.people.twitch_integration"
+msgstr "Twitch (การผสานการทำงาน)"
+
+msgid "server_settings.people.user_can_t_talk_in_server_until_they_cha"
+msgstr "ผู้ใช้ไม่สามารถพูดคุยในเซิร์ฟเวอร์ได้จนกว่าจะเปลี่ยนชื่อสมาชิกของตัวเอง"
+
+msgid "server_settings.people.youtube_integration"
+msgstr "YouTube (การผสานการทำงาน)"
+
+msgid "server_settings.profile.no_inactive_channel"
+msgstr "ไม่มีช่องคนที่ไม่อยู่"
+
+msgid "server_settings.profile.no_level"
+msgstr "ไม่มีระดับ"
+
+msgid "server_settings.profile.no_system_messages"
+msgstr "ไม่มีข้อความระบบ"
+
+msgid "server_settings.profile.prompt_members_to_reply_to_welcome_messa"
+msgstr "แจ้งสมาชิกให้ตอบกลับข้อความต้อนรับด้วยสติกเกอร์"
+
+msgid "server_settings.profile.remove_background"
+msgstr "ลบพื้นหลัง"
+
+msgid "server_settings.profile.send_a_message_when_someone_boosts_this"
+msgstr "ส่งข้อความเมื่อมีผู้บูสต์เซิร์ฟเวอร์นี้"
+
+msgid "server_settings.profile.send_a_random_welcome_message_when_someo"
+msgstr "ส่งข้อความต้อนรับแบบสุ่มถึงบางคนที่เข้าร่วมเซิร์ฟเวอร์นี้"
+
+msgid "server_settings.profile.send_helpful_tips_for_server_setup"
+msgstr "ส่งเคล็ดลับที่เป็นประโยชน์สำหรับการตั้งค่าเซิร์ฟเวอร์"
+
+msgid "server_settings.profile.server_invite_background"
+msgstr "ภาพพื้นหลังคำเชิญของเซิร์ฟเวอร์"
+
+msgid "server_settings.profile.show_boost_progress_bar"
+msgstr "แสดงแถบความคืบหน้าบูสต์"
+
+msgid "server_settings.profile.this_will_determine_whether_members_who"
+msgstr "นี่จะเป็นการกำหนดว่า สมาชิกคนใดที่ยังไม่ได้ตั้งค่าการแจ้งเตือนของตนเอง จะได้การแจ้งเตือนสำหรับข้อความทุกข้อความที่ส่งในเซิร์ฟเวอร์นี้หรือไม่"
+
+msgid "server_settings.profile.upload_background"
+msgstr "อัปโหลดภาพพื้นหลัง"
+
+msgid "server_settings.profile.we_recommend_an_image_of_at_least_512x51"
+msgstr "เราแนะนำให้ใช้ภาพขนาดอย่างน้อย 512x512"
+
+msgid "server_settings.role_is_locked_because_it_is_a_higher_ra"
+msgstr "ตำแหน่งถูกล็อกเนื่องจากตำแหน่งนี้สูงกว่าตำแหน่งที่สูงที่สุดของคุณ"
+
+msgid "server_settings.role_is_locked_because_it_is_your_highes"
+msgstr "ตำแหน่งถูกล็อกเพราะว่าตำแหน่งนี้คือตำแหน่งที่สูงที่สุดของคุณ กรุณาขอความช่วยเหลือจากคนที่มียศสูงกว่าหรือเจ้าของเซิฟเวอร์"
+
+msgid "settings.accessibility"
+msgstr "การเข้าถึง"
 
 msgid "settings.account"
-msgstr "Account"
+msgstr "บัญชี"
+
+msgid "settings.account.account_info"
+msgstr "ข้อมูลบัญชี"
+
+msgid "settings.account.close_your_account"
+msgstr "ปิดบัญชีของคุณ"
+
+msgid "settings.account.delete_account"
+msgstr "ลบบัญชี"
+
+msgid "settings.account.disable_account"
+msgstr "ระงับบัญชีผู้ใช้"
+
+msgid "settings.account.disable_your_account"
+msgstr "ปิดใช้งานบัญชีของคุณ"
+
+msgid "settings.account.hide"
+msgstr "ซ่อน"
+
+msgid "settings.account.multi_factor_authentication"
+msgstr "การยืนยันแบบหลายขั้นตอน"
+
+msgid "settings.account.password_and_security"
+msgstr "รหัสผ่านและการรักษาความปลอดภัย"
+
+msgid "settings.account.permanently_close_your_account"
+msgstr "ปิดบัญชีของคุณอย่างถาวร"
+
+msgid "settings.account.reveal"
+msgstr "แสดง"
+
+msgid "settings.account.status"
+msgstr "สถานะบัญชี"
+
+msgid "settings.account.temporarily_disable_your_account"
+msgstr "ปิดใช้งานบัญชีของคุณชั่วคราว"
+
+msgid "settings.activity.allow_friends_to_receive_a_push_notifica"
+msgstr "อนุญาตให้เพื่อนได้รับการแจ้งเตือนแบบพุชเมื่อคุณออนไลน์"
+
+msgid "settings.activity.allow_members_that_you_interact_with_the"
+msgstr "อนุญาตให้สมาชิกที่คุณโต้ตอบด้วยบ่อยที่สุดได้รับการแจ้งเตือนเมื่อคุณเริ่มถ่ายทอดสดในเซิร์ฟเวอร์ขนาดเล็ก"
+
+msgid "settings.activity.automatically_share_my_activity_when_joi"
+msgstr "แชร์กิจกรรมของฉันโดยอัตโนมัติเมื่อเข้าร่วมเซิร์ฟเวอร์"
+
+msgid "settings.activity.do_not_share_in_any_servers"
+msgstr "ไม่แชร์ในเซิร์ฟเวอร์ใดเลย"
+
+msgid "settings.activity.server_settings_ignored_when_not_sharing"
+msgstr "การตั้งค่าเซิร์ฟเวอร์จะไม่มีผลเมื่อไม่ได้แชร์"
+
+msgid "settings.activity.share_activity_information_from_games_an"
+msgstr "แชร์ข้อมูลกิจกรรมจากเกมและแอปที่เชื่อมต่อที่ฉันใช้งาน รวมถึงช่วงเวลาและวิธีที่ฉันโต้ตอบด้วย"
+
+msgid "settings.activity.share_in_all_servers"
+msgstr "แชร์ในทุกเซิร์ฟเวอร์"
+
+msgid "settings.activity.share_in_servers_with_200_or_fewer_membe"
+msgstr "แชร์ในเซิร์ฟเวอร์ที่มีสมาชิกไม่เกิน 200 คน"
+
+msgid "settings.activity.share_my_activity"
+msgstr "แชร์กิจกรรมของฉัน"
+
+msgid "settings.activity.share_when_i_come_online"
+msgstr "แชร์เมื่อฉันออนไลน์"
+
+msgid "settings.activity.share_when_i_start_streaming"
+msgstr "แชร์เมื่อฉันเริ่มถ่ายทอดสด"
+
+msgid "settings.activity.show_fewer_servers"
+msgstr "แสดงเซิร์ฟเวอร์น้อยลง"
+
+msgid "settings.activity.toggle_all_off"
+msgstr "ปิดทั้งหมด"
+
+msgid "settings.activity.toggle_all_on"
+msgstr "เปิดทั้งหมด"
+
+msgid "settings.activity.what_activity_i_share"
+msgstr "กิจกรรมที่ฉันแชร์"
+
+msgid "settings.activity.where_i_share_activity"
+msgstr "ตำแหน่งที่ฉันแชร์กิจกรรม"
+
+msgid "settings.activity.your_activity_is_always_shared_with_your"
+msgstr "กิจกรรมของคุณจะถูกแชร์กับเพื่อนของคุณเสมอ"
+
+msgid "settings.activity_privacy"
+msgstr "ความเป็นส่วนตัวของกิจกรรม"
+
+msgid "settings.advanced.show_diagnostic_settings"
+msgstr "แสดงการตั้งค่าการวินิจฉัย"
+
+msgid "settings.appearance.app_icon"
+msgstr "ไอคอนแอป"
+
+msgid "settings.appearance.chat_box"
+msgstr "ช่องแชท"
+
+msgid "settings.appearance.colours"
+msgstr "สี"
+
+msgid "settings.appearance.default_themes"
+msgstr "ธีมเริ่มต้น"
+
+msgid "settings.appearance.select_a_language"
+msgstr "เลือกภาษา"
+
+msgid "settings.appearance.show_send_message_button"
+msgstr "แสดงปุ่มส่งข้อความ"
+
+msgid "settings.appearance.streamer_mode"
+msgstr "โหมดสตรีม"
+
+msgid "settings.billing"
+msgstr "การชำระเงิน"
+
+msgid "settings.billing.payment_methods"
+msgstr "วิธีการชำระเงิน"
+
+msgid "settings.blocked.blocked_accounts"
+msgstr "บัญชีที่ถูกบล็อก"
+
+msgid "settings.blocked.ignore_block"
+msgstr "เพิกเฉยและบล็อก"
+
+msgid "settings.blocked.ignored_accounts"
+msgstr "บัญชีที่ถูกลบคำขอ"
 
 msgid "settings.camera.camera"
 msgstr "กล้องถ่ายรูป"
 
+msgid "settings.camera.test_video"
+msgstr "ทดสอบวิดีโอ"
+
+msgid "settings.connected_apps"
+msgstr "แอปที่เชื่อมต่อแล้ว"
+
+msgid "settings.data_privacy"
+msgstr "ข้อมูลและความเป็นส่วนตัว"
+
+msgid "settings.data_privacy.how_discord_uses_data"
+msgstr "Discord ใช้ข้อมูลของฉันอย่างไร"
+
+msgid "settings.default_keybinds.add_reaction"
+msgstr "เพิ่มรีแอคชั่น"
+
+msgid "settings.default_keybinds.default_keybinds"
+msgstr "ปุ่มลัดเริ่มต้น"
+
+msgid "settings.default_keybinds.drag_and_drop"
+msgstr "ลากและวาง"
+
+msgid "settings.default_keybinds.edit_message"
+msgstr "แก้ไขข้อความ"
+
+msgid "settings.default_keybinds.miscellaneous"
+msgstr "อื่น ๆ"
+
+msgid "settings.default_keybinds.navigate_forward_and_backward_in_page_hi"
+msgstr "ไปยังหน้าก่อนหน้าและหน้าถัดไปในหน้าประวัติ"
+
 msgid "settings.default_keybinds.navigation"
-msgstr "การนำทาง"
+msgstr "แถบนำทาง"
+
+msgid "settings.default_keybinds.open_context_menu"
+msgstr "เปิดเมนูบริบท"
+
+msgid "settings.default_keybinds.show_keyboard_shortcuts_list"
+msgstr "แสดงรายการคีย์ลัดของคีย์บอร์ด"
+
+msgid "settings.default_keybinds.start_drag_and_drop"
+msgstr "เริ่มลากและวาง"
+
+msgid "settings.default_keybinds.these_shortcuts_work_when_focused_on_a_m"
+msgstr "ปุ่มลัดเหล่านี้ใช้งานได้เมื่อเปิดดูข้อความอยู่"
+
+msgid "settings.default_keybinds.toggle_emoji_picker"
+msgstr "เปิด/ปิด ตัวเลือกอิโมจิ"
+
+msgid "settings.default_keybinds.toggle_gif_picker"
+msgstr "เปิดตัวเลือก GIF"
+
+msgid "settings.default_keybinds.toggle_mute"
+msgstr "เปิด/ปิดเสียงไมค์"
+
+msgid "settings.default_keybinds.toggle_quickswitcher"
+msgstr "เปิด/ปิด QuickSwitcher"
+
+msgid "settings.default_keybinds.upload_a_file"
+msgstr "อัปโหลดไฟล์"
+
+msgid "settings.default_keybinds.voice_and_video"
+msgstr "เสียงและวิดีโอ"
+
+msgid "settings.developer.developer_mode"
+msgstr "โหมดผู้พัฒนา"
+
+msgid "settings.devices.mic_test"
+msgstr "การทดสอบไมค์"
+
+msgid "settings.devices.microphone_volume"
+msgstr "ระดับเสียงไมโครโฟน"
+
+msgid "settings.devices.playing_back_your_beautiful_voice"
+msgstr "เปิดเสียงอันไพเราะของคุณ"
+
+msgid "settings.devices.speaker_volume"
+msgstr "ระดับเสียงลำโพง"
+
+msgid "settings.devices.stop_testing"
+msgstr "หยุดการทดสอบ"
+
+msgid "settings.edit_profiles"
+msgstr "แก้ไขโปรไฟล์"
+
+msgid "settings.editor.back_to_settings"
+msgstr "กลับไปหน้าการตั้งค่า"
+
+msgid "settings.editor.color_intensity"
+msgstr "ความเข้มของสี"
+
+msgid "settings.editor.dark_mode"
+msgstr "โหมดมืด"
+
+msgid "settings.editor.gradient_direction"
+msgstr "ทิศทางการไล่ระดับสี"
+
+msgid "settings.editor.light_mode"
+msgstr "โหมดสว่าง"
 
 msgid "settings.editor.reset"
 msgstr "รีเซ็ต"
 
+msgid "settings.experience"
+msgstr "ประสบการณ์"
+
+msgid "settings.footer.whats_new"
+msgstr "มีอะไรใหม่"
+
+msgid "settings.games.add_game"
+msgstr "เพิ่มเกม"
+
+msgid "settings.games.added_games"
+msgstr "เพิ่มเกมเรียบร้อย"
+
+msgid "settings.games.current_game"
+msgstr "เกมปัจจุบัน"
+
+msgid "settings.games.no_games_added"
+msgstr "ไม่พบเกมที่เพิ่ม"
+
+msgid "settings.games.now_playing"
+msgstr "กำลังเล่น!"
+
+msgid "settings.games_apps"
+msgstr "เกมและแอป"
+
+msgid "settings.general.enable_hardware_acceleration"
+msgstr "เปิดใช้งานการเร่งความเร็วของฮาร์ดแวร์"
+
+msgid "settings.general.hardware_acceleration_is_disabled_which"
+msgstr "การเร่งความเร็วของฮาร์ดแวร์ถูกปิดใช้งาน ซึ่งจะลดประสิทธิภาพของระบบและคุณภาพของภาพ"
+
+msgid "settings.gift_inventory.redeem_codes"
+msgstr "ใช้สิทธิในรหัส"
+
+msgid "settings.keybinds.add_a_keybind"
+msgstr "เพิ่มปุ่มลัด"
+
+msgid "settings.keybinds.custom_keybinds"
+msgstr "คีย์ลัดแบบกำหนดเอง"
+
+msgid "settings.keybinds.disable_keybind"
+msgstr "ปิดใช้งานปุ่มลัด"
+
+msgid "settings.keybinds.edit_keybind"
+msgstr "แก้ไขปุ่มลัด"
+
+msgid "settings.keybinds.enable_keybind"
+msgstr "เปิดใช้งานปุ่มลัด"
+
+msgid "settings.keybinds.keybind"
+msgstr "ปุ่ม"
+
+msgid "settings.keybinds.keybind_action"
+msgstr "การดำเนินการของปุ่มลัด"
+
+msgid "settings.keybinds.keybinds_are_custom_keyboard_shortcuts_t"
+msgstr "คีย์ลัดคือปุ่มลัดบนแป้นพิมพ์ที่คุณกำหนดเอง เพื่อให้สามารถดำเนินการต่างๆ ใน Discord ได้โดยไม่ต้องคลิกผ่านเมนู"
+
+msgid "settings.keybinds.remove_keybind"
+msgstr "ลบปุ่มลัด"
+
+msgid "settings.keybinds.you_haven_t_added_any_custom_keybinds_ye"
+msgstr "คุณยังไม่ได้เพิ่มคีย์ลัดแบบกำหนดเอง"
+
+msgid "settings.language_time"
+msgstr "ภาษาและเวลา"
+
+msgid "settings.log_out_question"
+msgstr "คุณแน่ใจหรือว่าจะออกจากระบบ"
+
+msgid "settings.messages.12_hour"
+msgstr "12 ชั่วโมง"
+
+msgid "settings.messages.24_hour"
+msgstr "24 ชั่วโมง"
+
+msgid "settings.messages.adjust_the_size_of_the_chat_font"
+msgstr "ปรับขนาดตัวอักษรในแชท"
+
+msgid "settings.messages.adjust_the_spacing_between_message_group"
+msgstr "ปรับระยะห่างระหว่างกลุ่มข้อความ"
+
+msgid "settings.messages.always_animate"
+msgstr "เคลื่อนไหวเสมอ"
+
+msgid "settings.messages.always_underline_links"
+msgstr "ขีดเส้นใต้ลิงก์เสมอ"
+
+msgid "settings.messages.animate_on_interaction"
+msgstr "เคลื่อนไหวเมื่อมีการโต้ตอบ"
+
+msgid "settings.messages.apply_saturation_setting_to_custom_color"
+msgstr "ใช้การตั้งค่าความอิ่มสีกับสีที่กำหนดเอง"
+
+msgid "settings.messages.enable_reduced_motion"
+msgstr "เปิดใช้การลดการเคลื่อนไหว"
+
+msgid "settings.messages.faster"
+msgstr "เร็วขึ้น"
+
+msgid "settings.messages.in_names"
+msgstr "ในชื่อ"
+
+msgid "settings.messages.make_links_stand_out_more"
+msgstr "ทำให้ลิงก์โดดเด่นมากขึ้น"
+
+msgid "settings.messages.minimum_notification_duration"
+msgstr "ระยะเวลาขั้นต่ำของการแจ้งเตือน"
+
+msgid "settings.messages.never_animate"
+msgstr "ไม่เคลื่อนไหวเลย"
+
+msgid "settings.messages.play_animated_emoji"
+msgstr "เล่นอีโมจิแบบเคลื่อนไหว"
+
+msgid "settings.messages.play_sticker_animations"
+msgstr "เล่นภาพเคลื่อนไหวสติกเกอร์"
+
+msgid "settings.messages.reduced_motion"
+msgstr "การลดการเคลื่อนไหว"
+
+msgid "settings.messages.saturation"
+msgstr "ความอิ่มตัว"
+
+msgid "settings.messages.show_embeds_and_link_previews"
+msgstr "แสดงการฝังเนื้อหาและตัวอย่างลิงก์"
+
+msgid "settings.messages.show_emoji_reactions"
+msgstr "แสดงการตอบสนองด้วยอีโมจิ"
+
+msgid "settings.messages.show_image_descriptions"
+msgstr "แสดงคำอธิบายรูปภาพ"
+
+msgid "settings.messages.show_on_off_indicators"
+msgstr "แสดงตัวบ่งชี้เปิด/ปิด"
+
+msgid "settings.messages.slower"
+msgstr "ช้าลง"
+
+msgid "settings.messages.space_between_message_groups"
+msgstr "ระยะห่างระหว่างกลุ่มข้อความ"
+
+msgid "settings.messages.spacious"
+msgstr "กว้าง"
+
+msgid "settings.messages.text_readability"
+msgstr "ความอ่านง่ายของข้อความ"
+
+msgid "settings.messages.text_size_in_chat"
+msgstr "ขนาดตัวอักษรในแชท"
+
+msgid "settings.messages.time_format"
+msgstr "รูปแบบเวลา"
+
+msgid "settings.messages.visual_density"
+msgstr "ความหนาแน่นของภาพ"
+
+msgid "settings.messages.what_happened_to_all_the_beans"
+msgstr "เกิดอะไรขึ้นกับถั่วทั้งหมด"
+
 msgid "settings.messages.zoom_level"
 msgstr "ระดับการซูม"
+
+msgid "settings.messaging.all_servers"
+msgstr "ทุกเซิร์ฟเวอร์"
+
+msgid "settings.messaging.allow_dms_and_friend_requests_from_other"
+msgstr "อนุญาต DM และคำขอเป็นเพื่อนจากสมาชิกคนอื่นในเซิร์ฟเวอร์นี้"
+
+msgid "settings.messaging.allow_dms_and_friend_requests_from_other_2"
+msgstr "อนุญาต DM และคำขอเป็นเพื่อนจากสมาชิกเซิร์ฟเวอร์คนอื่น"
+
+msgid "settings.messaging.allow_dms_from_other_members_in_this_ser"
+msgstr "อนุญาต DM จากสมาชิกคนอื่นในเซิร์ฟเวอร์นี้"
+
+msgid "settings.messaging.allow_friend_requests_from"
+msgstr "อนุญาตคำขอเป็นเพื่อนจาก..."
+
+msgid "settings.messaging.authorised_apps"
+msgstr "แอปที่ได้รับอนุญาต"
+
+msgid "settings.messaging.automatically_filter_suspected_spam_mess"
+msgstr "กรองข้อความที่สงสัยว่าเป็นสแปมโดยอัตโนมัติ"
+
+msgid "settings.messaging.connected_games"
+msgstr "เกมที่เชื่อมต่อ"
+
+msgid "settings.messaging.content_filters"
+msgstr "ตัวกรองเนื้อหา"
+
+msgid "settings.messaging.control_who_can_send_you_friend_requests"
+msgstr "ควบคุมว่าใครสามารถส่งคำขอเป็นเพื่อนให้คุณได้ และคำขอเหล่านั้นจะแสดงอย่างไร"
+
+msgid "settings.messaging.direct_message_dm_permissions"
+msgstr "สิทธิ์การส่งข้อความส่วนตัว (DM)"
+
+msgid "settings.messaging.direct_messages_and_friend_requests"
+msgstr "ข้อความส่วนตัวและคำขอเป็นเพื่อน"
+
+msgid "settings.messaging.discord_can_filter_out_some_messages_tha"
+msgstr "Discord สามารถกรองข้อความบางส่วนที่มีสแปมได้ ข้อความเหล่านี้จะถูกส่งไปยังกล่องข้อความสแปมของคุณ"
+
+msgid "settings.messaging.do_you_want_to_also_apply_this_change_to"
+msgstr "คุณต้องการให้การเปลี่ยนแปลงนี้มีผลกับเซิร์ฟเวอร์ที่คุณเป็นสมาชิกอยู่ในขณะนี้ด้วยหรือไม่ คุณยังสามารถปิดการใช้งานข้อความส่วนตัวในแต่ละเซิร์ฟเวอร์ได้เช่นกันโดยไปที่หน้าการตั้งค่าของเซิร์ฟเวอร์"
+
+msgid "settings.messaging.do_you_want_to_also_apply_this_change_to_2"
+msgstr "คุณต้องการให้การเปลี่ยนแปลงนี้มีผลกับเซิร์ฟเวอร์ที่คุณเป็นสมาชิกอยู่ในขณะนี้ด้วยหรือไม่ คุณยังสามารถปิดการใช้งานคำขอข้อความในแต่ละเซิร์ฟเวอร์ได้โดยการไปที่หน้าการตั้งค่าเซิร์ฟเวอร์"
+
+msgid "settings.messaging.don_t_filter_spam"
+msgstr "ไม่กรองสแปม"
+
+msgid "settings.messaging.everyone"
+msgstr "ทุกคน"
+
+msgid "settings.messaging.filter_all_spam"
+msgstr "กรองสแปมทั้งหมด"
+
+msgid "settings.messaging.filter_messages_from_non_friends_recomme"
+msgstr "กรองข้อความจากผู้ที่ไม่ได้เป็นเพื่อน (แนะนำ)"
+
+msgid "settings.messaging.filter_messages_from_server_members_you"
+msgstr "กรองข้อความจากสมาชิกในเซิร์ฟเวอร์ที่คุณอาจไม่รู้จัก"
+
+msgid "settings.messaging.friend_of_friends"
+msgstr "เพื่อนของเพื่อน"
+
+msgid "settings.messaging.friend_request_permissions"
+msgstr "สิทธิ์คำขอเป็นเพื่อน"
+
+msgid "settings.messaging.manage_your_games_in_authorised_apps"
+msgstr "จัดการเกมของคุณในแอปที่ได้รับอนุญาต"
+
+msgid "settings.messaging.message_requests_2"
+msgstr "คําขอส่งข้อความ"
+
+msgid "settings.messaging.messaging_in_connected_games"
+msgstr "การส่งข้อความในเกมที่เชื่อมต่อ"
 
 msgid "settings.messaging.no"
 msgstr "ไม่"
 
+msgid "settings.messaging.server_members"
+msgstr "สมาชิกในเซิร์ฟเวอร์"
+
+msgid "settings.messaging.server_members_can_only_send_you_friend"
+msgstr "สมาชิกเซิร์ฟเวอร์จะส่งคำขอเป็นเพื่อนถึงคุณได้เฉพาะจากเซิร์ฟเวอร์ที่คุณอนุญาตให้ส่งข้อความส่วนตัวถึงคุณด้วยเท่านั้น"
+
+msgid "settings.messaging.server_privacy"
+msgstr "ความเป็นส่วนตัวของเซิร์ฟเวอร์"
+
+msgid "settings.messaging.spam_filters"
+msgstr "ตัวกรองสแปม"
+
 msgid "settings.messaging.yes"
 msgstr "ใช่"
+
+msgid "settings.messaging_permissions"
+msgstr "สิทธิ์การส่งข้อความ"
 
 msgid "settings.messengers.code"
 msgstr "โค้ด"
 
+msgid "settings.nitro"
+msgstr "Nitro"
+
+msgid "settings.notifications.badges"
+msgstr "เหรียญตรา"
+
+msgid "settings.notifications.enable_desktop_notifications"
+msgstr "เปิดการแจ้งเตือนบนเดกส์ท็อป"
+
+msgid "settings.notifications.enable_taskbar_flashing"
+msgstr "เปิดการกะพริบในแถบเมนู"
+
+msgid "settings.notifications.enable_unread_message_badge"
+msgstr "เปิดสัญลักษณ์แจ้งมีข้อความที่ไม่ได้อ่าน"
+
+msgid "settings.notifications.friends_come_online"
+msgstr "เพื่อนออนไลน์"
+
+msgid "settings.notifications.hide_advanced_notification_settings"
+msgstr "ซ่อนการตั้งค่าการแจ้งเตือนขั้นสูง"
+
+msgid "settings.notifications.mobile_notification_delay"
+msgstr "ความหน่วงการแจ้งเตือนบนมือถือ"
+
+msgid "settings.notifications.show_advanced_notification_settings"
+msgstr "แสดงการตั้งค่าการแจ้งเตือนขั้นสูง"
+
+msgid "settings.notifications.shows_a_red_badge_on_the_app_icon_when_y"
+msgstr "แสดงสัญลักษณ์สีแดงที่ไอคอนของแอปเมื่อคุณมีข้อความที่ไม่ได้อ่าน"
+
+msgid "settings.plugins.installed"
+msgstr "ติดตั้งแล้ว"
+
+msgid "settings.profile.advanced_mode_give_me_all_the_buttons_an"
+msgstr "โหมดขั้นสูง: มอบปุ่มและแป้นหมุนทั้งหมดให้ฉัน!"
+
+msgid "settings.profile.automatic_gain_control"
+msgstr "ปรับระดับเสียงที่รับอัตโนมัติ"
+
+msgid "settings.profile.automatically_adjust_microphone_volume_t"
+msgstr "ปรับระดับเสียงไมโครโฟนโดยอัตโนมัติเพื่อให้ชัดเจนและคงที่"
+
+msgid "settings.profile.bypass_system_audio_input_processing"
+msgstr "ระบบบายพาสการประมวลผลอินพุทเสียง"
+
+msgid "settings.profile.controls_how_much_sound_discord_transmits"
+msgstr "ควบคุมระดับเสียงที่ Discord ส่งจากไมค์ของคุณ"
+
+msgid "settings.profile.echo_cancellation"
+msgstr "ลดเสียงสะท้อน"
+
+msgid "settings.profile.hide_advanced_voice_settings"
+msgstr "ซ่อนการตั้งค่าเสียงขั้นสูง"
+
+msgid "settings.profile.input_profile"
+msgstr "ป้อนข้อมูลโปรไฟล์"
+
+msgid "settings.profile.input_sensitivity"
+msgstr "ความไวของไมค์"
+
+msgid "settings.profile.noise_suppression"
+msgstr "การลดเสียงรบกวน"
+
+msgid "settings.profile.pure_audio_open_mic_with_no_processing"
+msgstr "เสียงต้นฉบับ: ใช้งานไมโครโฟนโดยไม่ปรับแต่ง"
+
+msgid "settings.profile.push_to_talk_keybind"
+msgstr "ปุ่มกดพูด"
+
+msgid "settings.profile.show_advanced_voice_settings"
+msgstr "แสดงการตั้งค่าเสียงขั้นสูง"
+
+msgid "settings.profile.studio"
+msgstr "สตูดิโอ"
+
+msgid "settings.profile.voice_isolation"
+msgstr "การแยกเสียง"
+
+msgid "settings.registered_games"
+msgstr "เกมที่ลงทะเบียน"
+
+msgid "settings.soundboard.choose_a_server"
+msgstr "เลือกเซิร์ฟเวอร์"
+
+msgid "settings.soundboard.soundboard_volume"
+msgstr "ระดับเสียงของกระดานเสียง"
+
+msgid "settings.soundboard.the_sound_used_has_been_removed_from_the"
+msgstr "เสียงที่ใช้ถูกลบออกจากเซิร์ฟเวอร์แหล่งที่มาแล้ว โปรดเลือกเสียงอื่น"
+
+msgid "settings.sounds.disable_all_notification_sounds"
+msgstr "ปิดใช้งานเสียงแจ้งเตือนทั้งหมด"
+
+msgid "settings.sounds.enable_disable_sounds_for_new_messages_a"
+msgstr "เปิด/ปิดเสียงสำหรับข้อความใหม่และสายเรียกเข้า"
+
+msgid "settings.sounds.incoming_ring"
+msgstr "เสียงเรียกเข้า"
+
+msgid "settings.sounds.new_message"
+msgstr "ข้อความใหม่"
+
+msgid "settings.sounds.stream_started"
+msgstr "การถ่ายทอดสดเริ่มขึ้นแล้ว"
+
+msgid "settings.sounds.stream_stopped"
+msgstr "การถ่ายทอดสดสิ้นสุดลงแล้ว"
+
+msgid "settings.sounds.user_join"
+msgstr "ผู้ใช้เข้าร่วม"
+
+msgid "settings.sounds.user_leave"
+msgstr "ผู้ใช้ออก"
+
+msgid "settings.sounds.viewer_join"
+msgstr "ผู้ชมเข้าร่วม"
+
+msgid "settings.sounds.viewer_leave"
+msgstr "ผู้ชมออก"
+
+msgid "settings.sounds.volume"
+msgstr "ระดับเสียง"
+
+msgid "settings.streaming.allows_others_to_see_a_preview_of_your_s"
+msgstr "อนุญาตให้ผู้อื่นดูตัวอย่างสตรีมของคุณก่อนเข้าร่วม"
+
+msgid "settings.streaming.show_stream_previews"
+msgstr "แสดงตัวอย่างสตรีม"
+
 msgid "settings.system"
 msgstr "ระบบ"
+
+msgid "settings.view.make_discord_yours_only_with_nitro"
+msgstr "ทำให้ Discord เป็นของคุณเอง เฉพาะ Nitro เท่านั้น"
+
+msgid "settings.view.preview_theme"
+msgstr "แสดงตัวอย่างธีม"
+
+msgid "settings.voice_video"
+msgstr "เสียงและวิดีโอ"
+
+msgid "sidebar.dms.official"
+msgstr "ทางการ"
+
+msgid "sidebar.top.boost_goal"
+msgstr "บูสต์เป้าหมาย"
+
+msgid "sidebar.top.channels_and_roles"
+msgstr "ช่องและบทบาท"
+
+msgid "sidebar.voice.connected_on_another_client"
+msgstr "เชื่อมต่อกับไคลเอนต์อื่น"
+
+msgid "signin.account_disabled"
+msgstr "บัญชีผู้ใช้ถูกระงับการใช้งาน"
+
+msgid "signin.account_scheduled_for_deletion"
+msgstr "บัญชีผู้ใช้กำหนดไว้ว่าจะลบทิ้ง"
+
+msgid "signin.check_your_phone"
+msgstr "ตรวจสอบโทรศัพท์มือถือของคุณ!"
+
+msgid "signin.email_or_phone"
+msgstr "อีเมลหรือหมายเลขโทรศัพท์"
+
+msgid "signin.enter_2fa_verification_code"
+msgstr "ป้อนรหัสการยืนยันแบบสองขั้นตอน"
+
+msgid "signin.field_required"
+msgstr "ฟิลด์นี้ต้องระบุข้อมูล"
+
+msgid "signin.forgot_your_password"
+msgstr "ลืมรหัสผ่านเหรอ"
+
+msgid "signin.log_in_with_qr_code"
+msgstr "เข้าสู่ระบบด้วยรหัส QR"
+
+msgid "signin.multi_factor_authentication"
+msgstr "การยืนยันแบบหลายขั้นตอน"
+
+msgid "signin.need_an_account"
+msgstr "ต้องการบัญชีผู้ใช้ใหม่?"
+
+msgid "signin.not_me_start_over"
+msgstr "ไม่ใช่ฉัน เริ่มต้นใหม่"
+
+msgid "signin.or_sign_in_with_a_passkey"
+msgstr "หรือลงชื่อเข้าใช้ด้วยรหัสยืนยัน"
+
+msgid "signin.password"
+msgstr "รหัสผ่าน"
+
+msgid "signin.register"
+msgstr "สมัครสมาชิก"
+
+msgid "signin.restore_account"
+msgstr "เปิดใช้บัญชีผู้ใช้อีกครั้ง"
+
+msgid "signin.so_excited_to_see_you_again"
+msgstr "เย้ ยินดีต้อนรับกลับมา"
+
+msgid "signin.use_a_backup_code"
+msgstr "ใช้รหัสสำรอง"
+
+msgid "signin.use_a_code_sent_to_your_phone"
+msgstr "ใช้รหัสที่ส่งไปยังโทรศัพท์ของคุณ"
+
+msgid "signin.welcome_back"
+msgstr "ยินดีต้อนรับกลับ"
+
+msgid "spelling.add_to_dictionary"
+msgstr "เพิ่มไปในพจนานุกรม"
+
+msgid "standard_theme.ash"
+msgstr "สีเทา"
+
+msgid "status.dnd_description"
+msgstr "คุณจะไม่ได้รับการแจ้งเตือนบนเดสก์ท็อป"
+
+msgid "status.do_not_disturb"
+msgstr "ห้ามรบกวน"
+
+msgid "status.for_15_minutes"
+msgstr "เป็นเวลา 15 นาที"
+
+msgid "status.for_1_hour"
+msgstr "เป็นเวลา 1 ชั่วโมง"
+
+msgid "status.for_24_hours"
+msgstr "เป็นเวลา 24 ชั่วโมง"
+
+msgid "status.for_3_days"
+msgstr "เป็นเวลา 3 วัน"
+
+msgid "status.for_8_hours"
+msgstr "เป็นเวลา 8 ชั่วโมง"
+
+msgid "status.forever"
+msgstr "ตลอดไป"
+
+msgid "status.idle"
+msgstr "ไม่อยู่"
+
+msgid "status.invisible"
+msgstr "ไม่ระบุ"
+
+msgid "status.invisible_description"
+msgstr "สถานะของคุณจะแสดงเป็นออฟไลน์"
+
+msgid "status.playing"
+msgstr "กำลังเล่น"
 
 msgid "status.today"
 msgstr "วันนี้"
 
+msgid "status.user_settings"
+msgstr "ตั้งค่าผู้ใช้"
+
+msgid "switcher.1_week"
+msgstr "1 สัปดาห์"
+
+msgid "switcher.2_weeks"
+msgstr "2 สัปดาห์"
+
+msgid "switcher.3_days"
+msgstr "3 วัน"
+
+msgid "switcher.add_another_answer"
+msgstr "เพิ่มอีกคำตอบ"
+
+msgid "switcher.allow_multiple_answers"
+msgstr "อนุญาตให้เลือกหลายคำตอบ"
+
+msgid "switcher.create_a_poll"
+msgstr "สร้างโพลล์"
+
+msgid "switcher.previous_channels"
+msgstr "ช่องก่อนหน้า"
+
+msgid "switcher.what_question_do_you_want_to_ask"
+msgstr "คุณอยากถามอะไร"
+
+msgid "switcher.where_would_you_like_to_go"
+msgstr "คุณอยากจะไปไหน"
+
+msgid "tag_card.private_server"
+msgstr "เซิร์ฟเวอร์ส่วนบุคคล"
+
+msgid "tag_card.the_server_has_limited_who_can_see_this"
+msgstr "เซิร์ฟเวอร์ได้จำกัดผู้ที่สามารถดูโปรไฟล์นี้ได้"
+
+msgid "tag_card.unable_to_load_server_profile"
+msgstr "ไม่สามารถโหลดโปรไฟล์ในเซิร์ฟเวอร์ได้"
+
+msgid "tag_card.unknown_server"
+msgstr "เซิร์ฟเวอร์ที่ไม่รู้จัก"
+
+msgid "thread.any_changes_you_made_will_be_lost_if_you"
+msgstr "การเปลี่ยนแปลงใดๆ ที่คุณทำจะสูญหายหากคุณออกตอนนี้"
+
+msgid "thread.are_you_sure_you_want_to_go"
+msgstr "คุณแน่ใจหรือว่าคุณต้องการออก"
+
+msgid "thread.back_to_editing"
+msgstr "กลับไปที่การแก้ไข"
+
+msgid "thread.enter_a_message_to_start_the_conversatio"
+msgstr "ป้อนข้อความเพื่อเริ่มการสนทนาเลย!"
+
+msgid "thread.exit"
+msgstr "ออก"
+
+msgid "thread.new_thread"
+msgstr "เธรดใหม่"
+
+msgid "thread.only_people_you_invite_and_moderators_ca"
+msgstr "ผู้คนที่คุณเชิญและผู้ดูแลเท่านั้นที่จะเห็น"
+
+msgid "thread.private_thread"
+msgstr "เธรดส่วนตัว"
+
+msgid "timeline.view.jump_to_original_message"
+msgstr "ข้ามไปยังข้อความต้นฉบับ"
+
+msgid "timeline.view.jump_to_present"
+msgstr "ไปยังข้อความใหม่"
+
+msgid "timeline.view.this_is_the_beginning_of_this_server"
+msgstr "นี่คือจุดเริ่มต้นของเซิร์ฟเวอร์นี้"
+
+msgid "timeline.view.you_are_viewing_a_reply"
+msgstr "คุณกำลังดูการตอบกลับ"
+
+msgid "timeline.view.you_re_viewing_older_messages"
+msgstr "คุณกำลังดูข้อความเก่า"
+
 msgid "uploads.got_it"
 msgstr "รับทราบ"
+
+msgid "uploads.you_can_add_comments_before_uploading"
+msgstr "คุณสามารถเพิ่มความคิดเห็นก่อนอัปโหลดได้"
+
+msgid "window_bar.help"
+msgstr "ช่วยเหลือ"
+
+msgid "window_bar.inbox"
+msgstr "กล่องขาเข้า"
+
+msgid "window_bar.jump_to_message"
+msgstr "ไปยังข้อความ"
+
+msgid "window_bar.mark_all_as_read"
+msgstr "ทำเครื่องหมายทั้งหมดว่าอ่านแล้ว"
+
+msgid "window_bar.unreads"
+msgstr "ยังไม่อ่าน"

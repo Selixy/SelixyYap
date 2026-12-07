@@ -1,0 +1,21 @@
+[package]
+name = "selixyyap-gpui-words"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.97"
+publish = false
+license = "GPL-3.0-or-later"
+
+[lints]
+workspace = true
+
+[lib]
+doctest = false
+
+[dependencies]
+gpui.workspace = true
+selixyyap-gpui-kit = { path = "../../kit" }
+selixyyap-gpui-session = { path = "../session" }
+selixyyap-spell = { path = "../../../common/spell" }
+selixyyap-plugins = { path = "../../../common/plugins" }
+selixyyap-words = { path = "../../../common/words" }

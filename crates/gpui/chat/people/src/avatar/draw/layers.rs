@@ -1,17 +1,18 @@
 use std::sync::Arc;
 
 use gpui::{
-    AnyElement, Corners, IntoElement, ObjectFit, ParentElement, Pixels, RenderImage, Styled,
+    AnyElement, App, Corners, IntoElement, ObjectFit, ParentElement, Pixels, RenderImage, Styled,
     StyledImage, div, img, px, relative,
 };
-use selixyyap_chat_core::{hovering, moving};
-use selixyyap_gpui_kit::{Theme, color};
+use selixyyap_gpui_constants::fetched_file;
+use selixyyap_gpui_kit::{Theme, animated, color};
 use selixyyap_look::initials;
 
 use crate::Avatar;
 
 const DECORATION_RATIO: f32 = 1.2;
 const INITIAL_RATIO: f32 = 0.4;
+const FETCHED_AVATAR: &str = "fetched:avatars/";
 
 fn picture(avatar: &Avatar, url: &str) -> Option<Arc<RenderImage>> {
     if avatar.moving {
@@ -27,15 +28,25 @@ fn play(
     shown: Arc<RenderImage>,
     (fit, corners): (ObjectFit, Corners<Pixels>),
 ) -> AnyElement {
-    if avatar.ctx.always_moving {
-        moving(id, shown, fit, corners).into_any_element()
-    } else {
-        hovering(id, shown, fit, corners).into_any_element()
-    }
+    animated(id, avatar.motion, shown, fit, corners).into_any_element()
 }
 
-pub(super) fn face(avatar: &Avatar, colors: Theme) -> AnyElement {
+fn own_picture(avatar: &Avatar, cx: &App) -> Option<AnyElement> {
+    let name = avatar.picture.as_ref()?.strip_prefix(FETCHED_AVATAR)?;
+    let file = fetched_file(cx, "avatars", name)?;
+    Some(
+        img(file)
+            .size(px(avatar.size))
+            .rounded_full()
+            .into_any_element(),
+    )
+}
+
+pub(super) fn face(avatar: &Avatar, colors: Theme, cx: &App) -> AnyElement {
     let size = px(avatar.size);
+    if let Some(own) = own_picture(avatar, cx) {
+        return own;
+    }
     let shown = avatar.picture.as_ref().and_then(|url| picture(avatar, url));
     if let Some(shown) = shown {
         if avatar.moving {

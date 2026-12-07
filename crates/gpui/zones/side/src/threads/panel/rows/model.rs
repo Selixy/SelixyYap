@@ -22,6 +22,7 @@ pub struct Row {
     pub grouped: bool,
     pub fresh: bool,
     pub replying: bool,
+    pub editing: bool,
     pub above: Option<Edge>,
 }
 
@@ -32,6 +33,7 @@ impl PartialEq for Row {
             && self.grouped == other.grouped
             && self.fresh == other.fresh
             && self.replying == other.replying
+            && self.editing == other.editing
             && self.above == other.above
     }
 }
@@ -52,6 +54,10 @@ pub fn rows(state: &AppState) -> Rc<[Row]> {
     let reply = state
         .aside_compose()
         .map(|Compose::Reply { item, .. }| item.as_str());
+    let edited = state
+        .edit()
+        .filter(|edit| edit.room == aside.room)
+        .map(|edit| edit.item.as_str());
     let first_new = chat::first_new(&aside.messages, aside.seen.as_deref());
     let mut previous: Option<(&ChatMessage, String)> = None;
     let mut rows = Vec::with_capacity(aside.messages.len());
@@ -68,6 +74,7 @@ pub fn rows(state: &AppState) -> Rc<[Row]> {
             grouped: !day && grouped(before, message),
             fresh: index >= first_new,
             replying: reply == Some(message.item.as_str()),
+            editing: edited == Some(message.item.as_str()),
             above: (index == 0).then_some(above),
         });
         previous = Some((message, date));

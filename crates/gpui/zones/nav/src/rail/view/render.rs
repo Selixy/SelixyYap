@@ -28,7 +28,9 @@ impl Render for Rail {
             let dismiss = move |_: &mut Window, cx: &mut gpui::App| {
                 view.update(cx, Rail::close_menu);
             };
-            context_menu(&self.session, opened, &self.focus, dismiss, cx)
+            let folding = self.folding(&opened.place, cx);
+            let focus = &self.focus;
+            context_menu(&self.session, opened, folding.as_ref(), focus, dismiss, cx)
         });
         let divider = div().flex().flex_none().justify_center().child(
             Separator::horizontal()

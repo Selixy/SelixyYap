@@ -11,8 +11,9 @@ La zone d'écriture sous les messages.
 
 ## Comment
 
-Chaque frappe envoie `SetDraft` (ou `SetEditText` pendant une édition). Entrée envoie
-(`Send` ou `SaveEdit`), Maj+Entrée va à la ligne, Échap annule l'édition ou la réponse.
+Chaque frappe envoie `SetDraft`, Entrée envoie `Send`, Maj+Entrée va à la ligne, Échap annule la réponse.
+Un second `Composer` (`Composer::inline`), posé dans le message modifié, envoie `SetEditText`, `SaveEdit` et
+`CancelEdit`.
 `Send` emporte les fichiers en attente.
 Les propositions ouvertes prennent haut, bas, Entrée, Tab et Échap avant le champ. Pendant
 une commande, Tab passe à l'option suivante, Entrée demande le fichier manquant, Échap ou

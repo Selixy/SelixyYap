@@ -9,6 +9,20 @@ notification settings and invites.
 
 Carries out a command about the account, or gives back any other.
 
+## `AVATAR_LIMIT`
+
+The most of an avatar fetched for its colours, in bytes.
+
+## `palette_avatar`
+
+The address of a profile's avatar at 80 px, to take its theme from, when
+it has Nitro and no theme of its own.
+
+## `avatar_theme`
+
+The first two colours of an avatar's palette, as Discord's client takes
+them for a profile without a theme.
+
 ## `from_dialog`
 
 Whether a member's change comes from a dialog, which waits for how it

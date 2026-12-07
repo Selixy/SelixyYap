@@ -24,3 +24,4 @@ selixyyap-layout = { path = "../../../common/layout" }
 selixyyap-look = { path = "../../../common/look" }
 selixyyap-nav = { path = "../../../common/nav" }
 selixyyap-notify = { path = "../../../common/notify" }
+selixyyap-server-settings = { path = "../../../common/server_settings" }

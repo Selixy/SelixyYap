@@ -6,8 +6,14 @@ use selixyyap_core::{
 };
 use selixyyap_gpui_kit::metrics;
 
-use super::spelling::spelling;
-use crate::common::{Choice, Pick, Ui, note, radio, select, setting_label, stack};
+use super::{
+    flags::{flag, flag_room},
+    spelling::spelling,
+};
+use crate::common::{
+    Choice, Pick, RADIO_GROUP_GAP, RADIO_HEADING_PAD, Ui, note, radio, select_with, setting_label,
+    stack,
+};
 
 fn pick_language(
     ui: Ui<'_>,
@@ -29,10 +35,14 @@ fn languages(ui: Ui<'_>) -> AnyElement {
     let session = ui.handle.session();
     let current = session.read(ui.cx).layout().prefs.language_place();
     let offered = Language::offered();
-    let shown = offered
-        .get(current)
+    let chosen = offered.get(current);
+    let shown = chosen
         .map(|language| language.name().to_owned())
         .unwrap_or_default();
+    let localized = chosen.map(|language| language.name().to_owned().into());
+    let leading = chosen
+        .and_then(|language| flag(language.code()))
+        .map(flag_room);
     let picks = offered
         .iter()
         .enumerate()
@@ -50,7 +60,14 @@ fn languages(ui: Ui<'_>) -> AnyElement {
     stack()
         .gap(px(metrics::SPACE_XS))
         .child(heading)
-        .child(select(ui, "language-select", shown, picks))
+        .child(select_with(
+            ui,
+            "language-select",
+            leading,
+            shown,
+            localized,
+            picks,
+        ))
         .into_any_element()
 }
 
@@ -101,10 +118,10 @@ fn hour_cycle(ui: Ui<'_>) -> AnyElement {
         .gap(px(metrics::SPACE_XS))
         .child(
             div()
-                .pb(px(metrics::SPACE_XXS))
+                .pb(px(RADIO_HEADING_PAD))
                 .child(setting_label(ui, tr("settings.messages.time_format"))),
         )
-        .children(options)
+        .child(stack().gap(px(RADIO_GROUP_GAP)).children(options))
         .into_any_element()
 }
 

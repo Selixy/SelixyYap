@@ -1,6 +1,6 @@
 use gpui::{
-    AnyElement, App, Entity, IntoElement, ParentElement, SharedString, Styled, div,
-    prelude::FluentBuilder, px,
+    AnyElement, App, Entity, InteractiveElement, IntoElement, MouseButton, ParentElement,
+    SharedString, Styled, div, prelude::FluentBuilder, px,
 };
 use selixyyap_chat::ChatContext;
 use selixyyap_core::{application::Action, chat::ChannelKind, i18n::tr};
@@ -50,17 +50,24 @@ fn create(session: &Entity<Session>, fold: &str, cx: &App) -> Option<IconButton>
     })
 }
 
-fn heading(hands: &Hands, name: &str, folded: (&str, bool), cx: &App) -> SectionTitle {
+fn heading(hands: &Hands, name: &str, folded: (&str, bool), cx: &App) -> AnyElement {
     let (fold, collapsed) = folded;
     let (view, key) = (hands.view.clone(), fold.to_owned());
+    let (menu_view, menu) = (hands.view.clone(), fold.to_owned());
     let id = SharedString::from(format!("heading-{fold}"));
-    SectionTitle::new(id, name.to_owned())
+    let title = SectionTitle::new(id, name.to_owned())
         .when_some(create(&hands.session, fold, cx), SectionTitle::trailing)
         .spacing(CATEGORY_ABOVE, CATEGORY_BELOW)
         .collapsed(collapsed)
         .on_click(move |_, _, cx| {
             view.update(cx, |sidebar, cx| sidebar.toggle_category(&key, cx));
+        });
+    div()
+        .on_mouse_down(MouseButton::Right, move |event, _, cx| {
+            menu_view.update(cx, |sidebar, cx| sidebar.open_menu(&menu, event.position, cx));
         })
+        .child(title)
+        .into_any_element()
 }
 
 pub(crate) fn line(
@@ -86,7 +93,7 @@ pub(crate) fn line(
             name,
             fold,
             collapsed,
-        }) => heading(&hands, name, (fold, *collapsed), cx).into_any_element(),
+        }) => heading(&hands, name, (fold, *collapsed), cx),
         Some(Line::Pinned) => {
             let name = sentence_case(tr("sidebar.channels.pinned_channels"));
             SectionTitle::new("pinned-channels", name)

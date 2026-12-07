@@ -28,6 +28,7 @@ pub(super) fn landscape() -> Attachment {
         .flat_map(|y| (0..WIDTH).flat_map(move |x| pixel(x, y)))
         .collect();
     Attachment {
+        id: None,
         name: "dusk.png".into(),
         size: None,
         image: true,
@@ -39,6 +40,7 @@ pub(super) fn landscape() -> Attachment {
             animation: None,
         })),
         preview_failed: false,
+        text: Default::default(),
         fetch: Fetch::Done,
         placement: Placement::Message,
         spoiler: false,

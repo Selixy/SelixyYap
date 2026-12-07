@@ -9,6 +9,7 @@ pub struct NavItem {
     pub(super) label: SharedString,
     pub(super) selected: bool,
     pub(super) danger: bool,
+    pub(super) external: bool,
     pub(super) click: Option<Listener<ClickEvent>>,
 }
 
@@ -20,6 +21,7 @@ impl NavItem {
             label: label.into(),
             selected: false,
             danger: false,
+            external: false,
             click: None,
         }
     }

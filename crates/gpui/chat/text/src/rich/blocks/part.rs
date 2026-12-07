@@ -3,14 +3,14 @@ use gpui::{
     Styled, Window, div, px,
 };
 use selixyyap_chat_core::ChatContext;
-use selixyyap_gpui_kit::{Theme, color, theme};
+use selixyyap_gpui_kit::{MentionColors, Theme, code_family, color, mention_colors, theme};
 use selixyyap_markdown::{Part, Shape};
 
 use super::{code::boxed, quote::quoted};
 use crate::{
     Look,
     flow::{Bind, Composed, TAIL_SIZE, line},
-    inline::{Pen, code_family},
+    inline::Pen,
 };
 
 const HEADING_SCALES: [f32; 3] = [1.5, 1.25, 1.0];
@@ -25,6 +25,7 @@ pub(crate) struct Page<'a> {
     look: Look,
     jumbo: bool,
     theme: Theme,
+    mention: MentionColors,
     font: Font,
     mono: Option<SharedString>,
 }
@@ -42,6 +43,7 @@ impl<'a> Page<'a> {
             look,
             jumbo,
             theme: theme(cx),
+            mention: mention_colors(cx),
             font: window.text_style().font(),
             mono: code_family(window),
         }
@@ -70,6 +72,7 @@ impl<'a> Page<'a> {
             size: self.look.size * scale,
             ink,
             theme: self.theme,
+            mention: self.mention,
         };
         let height = (pen.size * ratio).round();
         (pen, height)
@@ -94,9 +97,9 @@ pub(crate) fn block(
         .text_size(px(pen.size))
         .line_height(px(height))
         .text_color(pen.ink)
-        .child(line(id, composed, page.ctx.clone(), bind));
+        .child(line(id.clone(), composed, page.ctx.clone(), bind));
     let shown = match part.shape {
-        Shape::Code => boxed(text, &pen).into_any_element(),
+        Shape::Code => boxed(text, &pen, (&id, part.plain())).into_any_element(),
         _ => text.into_any_element(),
     };
     let shown = match part.quoted {

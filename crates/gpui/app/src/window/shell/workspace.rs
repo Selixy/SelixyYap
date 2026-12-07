@@ -3,7 +3,7 @@ use gpui::{
     prelude::FluentBuilder, px,
 };
 use selixyyap_gpui_call::{CallOverlay, CallStage, covers_conversation};
-use selixyyap_gpui_conversation::{Conversation, ConversationEvent};
+use selixyyap_gpui_conversation::{Conversation, ConversationEvent, HeaderAnchors};
 use selixyyap_gpui_dialogs::{Dialogs, Pages};
 use selixyyap_gpui_kit::{color, metrics, theme};
 use selixyyap_gpui_nav::{AccountPanel, Rail, Sidebar, SidebarHandle};
@@ -45,13 +45,17 @@ impl Workspace {
         window: &mut Window,
         cx: &mut Context<'_, Shell>,
     ) -> Self {
-        let conversation = cx.new(|cx| Conversation::new(session.clone(), window, cx));
+        let anchors = HeaderAnchors::default();
+        let header = anchors.clone();
+        let conversation = cx.new(|cx| Conversation::new(session.clone(), header, window, cx));
         let members = cx.new(|cx| Members::new(session.clone(), window, cx));
         let hidden = session.read(cx).members_hidden();
         members.update(cx, |members, cx| members.set_hidden(hidden, cx));
         let results = cx.new(|cx| Results::new(session.clone(), window, cx));
         let forum = cx.new(|cx| Forum::new(session.clone(), window, cx));
         let thread = cx.new(|cx| ThreadPanel::new(session.clone(), window, cx));
+        let editor = conversation.read(cx).editor();
+        thread.update(cx, |thread, _| thread.set_editor(editor));
         let drops =
             (!session.read(cx).offline()).then(|| cx.new(|cx| FileDrops::new(session.clone(), cx)));
         let thread = match &drops {
@@ -67,9 +71,13 @@ impl Workspace {
         })
         .detach();
         let pinned = cx.new(|cx| Pinned::new(session.clone(), window, cx));
-        pinned.update(cx, |pinned, _| pinned.set_top(px(TITLE_BAR_HEIGHT)));
+        pinned.update(cx, |pinned, _| {
+            pinned.set_place(px(TITLE_BAR_HEIGHT), anchors.pins)
+        });
         let threads = cx.new(|cx| Threads::new(session.clone(), window, cx));
-        threads.update(cx, |threads, _| threads.set_top(px(TITLE_BAR_HEIGHT)));
+        threads.update(cx, |threads, _| {
+            threads.set_place(px(TITLE_BAR_HEIGHT), anchors.threads)
+        });
         let main = match &drops {
             Some(drops) => file_target(drops, conversation.into(), false, cx),
             None => conversation.into(),

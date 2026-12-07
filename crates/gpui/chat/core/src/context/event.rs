@@ -13,6 +13,10 @@ pub enum ProfileMenu {
 pub enum ChatEvent {
     Url(String),
     Person(String),
+    Mutual {
+        user: String,
+        friends: bool,
+    },
     PersonMenu {
         user: String,
         position: Point<Pixels>,
@@ -34,6 +38,18 @@ pub enum ChatEvent {
         item: String,
         index: usize,
     },
+    Toggle {
+        item: String,
+        index: usize,
+    },
+    Save {
+        item: String,
+        index: usize,
+    },
+    FavoriteGif {
+        item: String,
+        index: usize,
+    },
     Jump(String),
     ReplyJump {
         item: String,
@@ -46,12 +62,21 @@ pub enum ChatEvent {
         key: String,
     },
     Reply(String),
+    Edit(String),
+    Forward(String),
     CancelSend(String),
-    Vote {
+    PickAnswer {
         item: String,
         answer: u64,
+        multiselect: bool,
     },
+    PeekPoll(String),
+    Vote(String),
     Unvote(String),
+    ShowVoters {
+        item: String,
+        answer: Option<u64>,
+    },
     Attachment {
         item: String,
         index: usize,
@@ -59,6 +84,7 @@ pub enum ChatEvent {
     Menu {
         item: String,
         position: Point<Pixels>,
+        anchor: Corner,
     },
     AddReaction {
         item: String,
@@ -73,6 +99,19 @@ pub enum ChatEvent {
 }
 
 impl ChatEvent {
+    pub fn changes_view(&self) -> bool {
+        matches!(
+            self,
+            Self::Reveal { .. }
+                | Self::Toggle { .. }
+                | Self::FavoriteGif { .. }
+                | Self::PickAnswer { .. }
+                | Self::PeekPoll(_)
+                | Self::Vote(_)
+                | Self::Unvote(_)
+        )
+    }
+
     pub fn of_link(link: &str) -> Self {
         if let Some((item, index)) = spoiler::target(link) {
             return Self::Reveal {
@@ -105,5 +144,19 @@ impl ChatEvent {
             mention::Target::Channel(id) => Self::Channel(id),
             mention::Target::Everyone => Self::Everyone,
         }
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::ChatEvent;
+
+    #[test]
+    fn starring_a_gif_redraws_the_message() {
+        let star = ChatEvent::FavoriteGif {
+            item: "m".into(),
+            index: 0,
+        };
+        assert!(star.changes_view());
     }
 }

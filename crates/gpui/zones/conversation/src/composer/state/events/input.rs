@@ -2,7 +2,7 @@ use gpui::{Context, Entity};
 use selixyyap_core::application::Action;
 use selixyyap_gpui_kit::{TextInput, TextInputEvent};
 
-use crate::composer::{Banner, Composer};
+use crate::composer::Composer;
 
 pub(in crate::composer) fn written(editing: bool, text: String) -> Action {
     if editing {
@@ -19,7 +19,7 @@ impl Composer {
         event: &TextInputEvent,
         cx: &mut Context<'_, Self>,
     ) {
-        let editing = self.facts.banner == Some(Banner::Edit);
+        let editing = self.inline;
         let action = match event {
             TextInputEvent::Changed => written(editing, input.read(cx).text().to_owned()),
             TextInputEvent::Submitted if editing => Action::SaveEdit,

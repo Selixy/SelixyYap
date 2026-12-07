@@ -35,6 +35,11 @@ impl RichText {
         }
     }
 
+    pub fn look(mut self, look: Look) -> Self {
+        self.look = look;
+        self
+    }
+
     pub fn tail(mut self, text: impl Into<SharedString>, ink: Hsla) -> Self {
         self.tail = Some((text.into(), ink));
         self

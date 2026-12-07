@@ -1,17 +1,21 @@
 use std::{rc::Rc, sync::Arc};
 
 use gpui::{
-    AnyElement, App, ClickEvent, Div, InteractiveElement, IntoElement, ParentElement, SharedString,
+    AnyElement, App, ClickEvent, Div, InteractiveElement, ParentElement,
     StatefulInteractiveElement, Styled, Window, div, prelude::FluentBuilder, px,
 };
 use selixyyap_chat::text::{Look, RichText};
 use selixyyap_core::application::ProfileView;
 use selixyyap_core::i18n::tr;
-use selixyyap_gpui_kit::{Button, ButtonKind, Icon, color, metrics, theme};
+use selixyyap_gpui_kit::{color, metrics, theme};
 
-use super::body::identity;
+use super::{
+    body::identity,
+    foot::{Foot, foot_element},
+};
 use crate::people::profile::{
-    ProfilePanel, SheetLook, member_since, popout_wrap, role_chips, titled, top,
+    HeaderShape, ProfilePanel, SheetLook, connections, member_since, modal_wrap, popout_wrap,
+    role_chips, titled, top,
 };
 
 pub type Press = Rc<dyn Fn(&ClickEvent, &mut Window, &mut App)>;
@@ -20,6 +24,8 @@ pub struct Acts {
     pub foot: Foot,
     pub enlarge: Option<Press>,
     pub fields: Option<Fields>,
+    pub games: Option<AnyElement>,
+    pub friends_since: Option<String>,
 }
 
 pub struct Fields {
@@ -27,13 +33,6 @@ pub struct Fields {
     pub pronouns: AnyElement,
     pub bio: AnyElement,
     pub extras: Vec<AnyElement>,
-}
-
-pub enum Foot {
-    Account(AnyElement),
-    Edit(Press),
-    Message(Press),
-    Idle,
 }
 
 pub fn face(
@@ -55,25 +54,17 @@ pub fn face(
         RichText::new("profile-bio", body, look.chat.clone(), style)
     });
     let since = look.dated.then(|| member_since(view, cx)).flatten();
-    let own = !matches!(acts.foot, Foot::Message(_));
-    let foot = match acts.foot {
-        Foot::Account(menus) => menus,
-        Foot::Edit(press) => {
-            edit_button(move |event, window, cx| press(event, window, cx)).into_any_element()
-        }
-        Foot::Message(press) => message_field(
-            &profile.name,
-            move |event, window, cx| press(event, window, cx),
-            cx,
-        )
-        .into_any_element(),
-        Foot::Idle => Button::new("person-idle", tr("profile.face.send_message"))
-            .kind(ButtonKind::Secondary)
-            .icon(Icon::MessageCircle)
-            .disabled(true)
-            .into_any_element(),
+    let own = view.large || !matches!(acts.foot, Foot::Message(_));
+    let foot = foot_element(acts.foot, &profile.name, view.large, cx);
+    let (above, below) = if view.large {
+        (Some(foot), None)
+    } else {
+        (None, Some(foot))
     };
     let typed = fields.take();
+    let linked = (view.large && typed.is_none())
+        .then(|| connections(&profile.connections, cx))
+        .flatten();
     let (name, pronouns, bio_input, extras) = match typed {
         Some(fields) => (
             Some(fields.name),
@@ -86,16 +77,40 @@ pub fn face(
     let body = div()
         .flex()
         .flex_col()
-        .gap(px(metrics::SPACE_SM))
-        .p(px(metrics::SPACE_MD))
-        .pt_0()
+        .map(|body| match view.large {
+            true => body
+                .gap(px(metrics::PROFILE_MODAL_SECTION_GAP))
+                .pl(px(metrics::PROFILE_MODAL_FACE_LEFT))
+                .pr(px(metrics::PROFILE_MODAL_BODY_END))
+                .pb(px(metrics::PROFILE_MODAL_FACE_LEFT)),
+            false => body
+                .gap(px(metrics::SPACE_MD))
+                .p(px(metrics::SPACE_MD))
+                .pt(px(metrics::SPACE_SM)),
+        })
         .child(identity(view, look, own, (name, pronouns), cx))
-        .children(bio_input.map(|input| titled(tr("profile.face.bio"), cx).child(input)))
+        .children(above)
+        .children(acts.games)
+        .children(bio_input.map(|input| titled(tr("profile.face.bio"), view.large, cx).child(input)))
         .children(bio)
         .children(since)
+        .children(acts.friends_since.map(|date| {
+            titled(tr("profile.body.friends_since"), view.large, cx).child(
+                div()
+                    .text_size(px(metrics::SMALL_TEXT_SIZE))
+                    .line_height(px(metrics::SMALL_LINE_HEIGHT))
+                    .child(date),
+            )
+        }))
         .children(role_chips(profile, cx))
+        .children(linked)
         .children(extras)
-        .child(foot);
+        .children(below);
+    let shape = if view.large {
+        HeaderShape::MODAL
+    } else {
+        HeaderShape::POPOUT
+    };
     let content = div()
         .relative()
         .flex()
@@ -108,44 +123,14 @@ pub fn face(
                     top.cursor_pointer()
                         .on_click(move |event, window, cx| press(event, window, cx))
                 })
-                .child(top(profile, look, cx)),
+                .child(top(profile, look, shape, cx)),
         )
         .child(body);
-    popout_wrap(profile, content, cx)
-}
-
-const FIELD_HEIGHT: f32 = 44.;
-
-pub fn message_field(
-    name: &str,
-    open: impl Fn(&ClickEvent, &mut Window, &mut App) + 'static,
-    cx: &App,
-) -> impl IntoElement {
-    let theme = theme(cx);
-    let hint: SharedString = tr("profile.face.message_user").replace("{}", name).into();
-    div()
-        .id("person-message")
-        .flex()
-        .items_center()
-        .h(px(FIELD_HEIGHT))
-        .px(px(metrics::SPACE_MD))
-        .rounded(px(metrics::RADIUS_SM))
-        .bg(color(theme.field))
-        .text_size(px(metrics::SMALL_TEXT_SIZE))
-        .text_color(color(theme.muted))
-        .cursor_text()
-        .on_click(open)
-        .child(hint)
-}
-
-pub fn edit_button(
-    edit: impl Fn(&ClickEvent, &mut Window, &mut App) + 'static,
-) -> impl IntoElement {
-    Button::new("person-edit-profile", tr("common.edit_profile"))
-        .kind(ButtonKind::Secondary)
-        .icon(Icon::Pencil)
-        .on_click(edit)
-        .w_full()
+    if view.large {
+        modal_wrap(profile, content, cx)
+    } else {
+        popout_wrap(profile, content, cx)
+    }
 }
 
 pub fn press(

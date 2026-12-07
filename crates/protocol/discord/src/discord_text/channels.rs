@@ -5,6 +5,7 @@ use std::{collections::VecDeque, sync::Mutex};
 pub(super) struct PreviewCache {
     pictures: VecDeque<(String, Arc<Picture>)>,
     bytes: usize,
+    pub(super) texts: super::text_previews::TextCache,
 }
 
 pub(super) const PREVIEW_CACHE_BYTES: usize = 8 * 1024 * 1024;

@@ -1,7 +1,7 @@
 use std::ops::Range;
 
 use gpui::{
-    Bounds, Canvas, Font, FontWeight, HighlightStyle, Hsla, Pixels, ShapedLine, SharedString,
+    App, Bounds, Canvas, Font, FontWeight, HighlightStyle, Hsla, Pixels, ShapedLine, SharedString,
     Styled, TextRun, TransformationMatrix, Window, canvas, point, px,
 };
 
@@ -56,7 +56,7 @@ fn paint(
     line: &ShapedLine,
     colors: &[Hsla],
     (bounds, time): (Bounds<Pixels>, f32),
-    window: &mut Window,
+    (window, cx): (&mut Window, &mut App),
 ) {
     let scale = window.scale_factor();
     let padding = (bounds.size.height - line.ascent - line.descent) / 2.0;
@@ -77,6 +77,11 @@ fn paint(
         let fill = colors.get(letter).copied().unwrap_or_default();
         let origin = point(bounds.origin.x + glyph.position.x, baseline);
         let size = line.font_size;
+        if glyph.id.is_picture() {
+            let top = point(origin.x, bounds.origin.y);
+            window.paint_inline_picture(glyph.id, top, bounds.size.height, size, cx);
+            continue;
+        }
         let _ = if glyph.is_emoji {
             window.paint_emoji(origin, *font_id, glyph.id, size)
         } else {
@@ -105,7 +110,7 @@ pub(super) fn squished(
     Some(
         canvas(
             |_, _, _| (),
-            move |bounds, (), window, _| paint(&line, &colors, (bounds, time), window),
+            move |bounds, (), window, cx| paint(&line, &colors, (bounds, time), (window, cx)),
         )
         .w(width)
         .h(height)

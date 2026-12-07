@@ -288,6 +288,7 @@ fn rooms_and_servers_link_and_name_themselves_as_their_networks_do() {
     assert_eq!(network_link("!abc"), "https://matrix.to/#/!abc");
     assert_eq!(network_id("discord:10:21"), "21");
     assert_eq!(network_id("discord:10"), "10");
+    assert_eq!(network_id("d:42"), "42");
     assert_eq!(network_id("!abc:example.org"), "!abc:example.org");
 }
 

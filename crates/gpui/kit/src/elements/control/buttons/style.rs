@@ -1,4 +1,4 @@
-use gpui::Hsla;
+use gpui::{Hsla, black, white};
 
 use crate::{Theme, color, metrics};
 
@@ -9,6 +9,7 @@ pub enum ButtonKind {
     Secondary,
     Danger,
     SecondaryDanger,
+    Overlay,
 }
 
 #[derive(Clone, Copy, Debug, Default, PartialEq, Eq)]
@@ -28,8 +29,15 @@ pub(super) struct ButtonColors {
 
 impl ButtonKind {
     pub(super) fn colors(self, theme: &Theme) -> ButtonColors {
+        if self == Self::Overlay {
+            return ButtonColors {
+                rest: white(),
+                hover: white(),
+                ink: black(),
+            };
+        }
         let (rest, hover, ink) = match self {
-            Self::Primary => (theme.accent, theme.accent_hover, theme.on_accent),
+            Self::Primary | Self::Overlay => (theme.accent, theme.accent_hover, theme.on_accent),
             Self::Secondary => (theme.button_default, theme.button_default_hover, theme.text),
             Self::Danger => (theme.danger, theme.danger_hover, theme.on_danger),
             Self::SecondaryDanger => (
@@ -66,7 +74,7 @@ impl ButtonSize {
 
     pub(super) fn text(self) -> (f32, f32) {
         match self {
-            Self::Lg => (metrics::TEXT_SIZE, metrics::NAV_LINE_HEIGHT),
+            Self::Md | Self::Lg => (metrics::TEXT_SIZE, metrics::NAV_LINE_HEIGHT),
             _ => (metrics::SMALL_TEXT_SIZE, metrics::SMALL_LINE_HEIGHT),
         }
     }

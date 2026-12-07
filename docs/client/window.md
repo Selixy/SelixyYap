@@ -61,8 +61,8 @@ lives elsewhere, as in its client.
 
 ## The connecting screen
 
-While Discord's gateway session is not established, the window covers the
-zones under the title bar with the web client's connecting screen
+While Discord's gateway session is not established, the window covers itself
+completely (including the title bar) with the web client's connecting screen
 (`crates/gpui/app/src/window/connecting/`), as the web client does whenever its
 socket is trying to connect (`GatewayConnectionStore.isTryingToConnect` and not
 `isConnected`):

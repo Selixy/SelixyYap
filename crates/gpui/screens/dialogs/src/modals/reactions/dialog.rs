@@ -1,16 +1,9 @@
-use gpui::{
-    App, Context, Entity, InteractiveElement, ParentElement, ScrollHandle, ScrollWheelEvent,
-    Styled, Window, div, px,
-};
+use gpui::{App, Context, Entity, ParentElement, ScrollHandle, Window, px};
 use selixyyap_chat::Surface;
-use selixyyap_core::{
-    application::{Action, Application},
-    i18n::tr,
-};
-use selixyyap_gpui_kit::{Scroller, metrics};
+use selixyyap_core::application::{Action, Application};
 use selixyyap_gpui_session::Session;
 
-use super::{people::people, tabs::tabs};
+use super::{body::body, columns::head};
 use crate::common::{Answer, Dialog, Host, Sheet, stack};
 
 const NEAR_END: f32 = 160.0;
@@ -62,21 +55,7 @@ impl Dialog for Reactions {
             });
         }
         let chat = Session::chat(session, Surface::Preview, cx);
-        let list = Scroller::new("reactions-list")
-            .track(&self.scroll)
-            .h(px(metrics::REACTIONS_LIST_HEIGHT))
-            .child(people(&window, &chat, cx));
-        let watched = div()
-            .on_scroll_wheel(cx.listener(|_, _: &ScrollWheelEvent, _, cx| cx.notify()))
-            .child(list);
-        let body = div()
-            .flex()
-            .gap(px(metrics::REACTIONS_GAP))
-            .pt(px(metrics::REACTIONS_TOP))
-            .child(tabs(&window, session, &chat, cx))
-            .child(watched.flex_1());
-        Sheet::new("reactions")
-            .title(tr("reactions.reactions"))
-            .child(stack().child(body))
+        let body = body(&window, &self.scroll, session, &chat, cx);
+        head(session.read(cx).state(), &window).child(stack().child(body))
     }
 }

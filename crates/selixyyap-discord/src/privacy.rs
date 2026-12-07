@@ -2,10 +2,15 @@ use std::sync::Arc;
 
 use base64::Engine;
 
+use crate::age_gate::AgeGate;
+use crate::content_filter::{Filters, Media};
+use crate::notices::{Notice, REACTIONS_FIELD, Reactions};
+use crate::party::Joiner;
 use crate::settings::{
     VARINT, fields, fixed64s, message, put_bytes, put_field, put_varint, wrapped_varint,
 };
 
+const VOICE_AND_VIDEO: u64 = 5;
 const TEXT_AND_IMAGES: u64 = 6;
 const NOTIFICATIONS: u64 = 7;
 const PRIVACY: u64 = 8;
@@ -79,6 +84,11 @@ pub enum Change {
     ActivityHiddenIn(Vec<String>),
     NotifyOnline(bool),
     NotifyGoLive(bool),
+    PartyJoin(Joiner, bool),
+    AgeGate(AgeGate, bool),
+    ContentFilter(Media, Filters),
+    Notice(Notice, bool),
+    ReactionNotices(Reactions),
 }
 
 enum Value {
@@ -87,6 +97,7 @@ enum Value {
     Number(u32),
     Choice(u32),
     Ids(Vec<String>),
+    Message(Vec<u8>),
 }
 
 struct Edit(u64, Value);
@@ -96,6 +107,7 @@ pub struct Privacy {
     text: Arc<[u8]>,
     notifications: Arc<[u8]>,
     privacy: Arc<[u8]>,
+    voice: Arc<[u8]>,
 }
 
 fn decode(encoded: &str) -> Vec<u8> {
@@ -117,7 +129,7 @@ fn flag(group: &[u8], number: u64, default: bool) -> bool {
     message(group, number).map_or(default, |value| wrapped_varint(value) != 0)
 }
 
-fn varint_of(group: &[u8], number: u64) -> Option<u64> {
+pub(crate) fn varint_of(group: &[u8], number: u64) -> Option<u64> {
     fields(group)
         .filter_map(|(field, value)| match value {
             crate::settings::Field::Varint(value) if field == number => Some(value),
@@ -140,8 +152,14 @@ pub(crate) fn in_text(change: &Change) -> bool {
 
 fn group_of(change: &Change) -> u64 {
     match change {
-        Change::SpamFilter(_) => TEXT_AND_IMAGES,
-        Change::NotifyOnline(_) | Change::NotifyGoLive(_) => NOTIFICATIONS,
+        Change::SpamFilter(_) | Change::AgeGate(..) | Change::ContentFilter(..) => {
+            TEXT_AND_IMAGES
+        }
+        Change::Notice(Notice::GoLive, _) => VOICE_AND_VIDEO,
+        Change::NotifyOnline(_)
+        | Change::NotifyGoLive(_)
+        | Change::Notice(..)
+        | Change::ReactionNotices(_) => NOTIFICATIONS,
         _ => PRIVACY,
     }
 }
@@ -214,6 +232,15 @@ fn edits(change: &Change, group: &[u8]) -> Vec<Edit> {
         }
         Change::NotifyOnline(on) => vec![Edit(NOTIFY_ONLINE, Value::Bool(*on))],
         Change::NotifyGoLive(on) => vec![Edit(NOTIFY_GO_LIVE, Value::Bool(*on))],
+        Change::PartyJoin(joiner, on) => vec![Edit(joiner.field(), Value::Bool(*on))],
+        Change::AgeGate(gate, on) => vec![Edit(gate.field(), Value::Bool(*on))],
+        Change::ContentFilter(media, filters) => {
+            vec![Edit(media.field(), Value::Message(filters.encode()))]
+        }
+        Change::Notice(notice, on) => vec![Edit(notice.field(), Value::Bool(*on))],
+        Change::ReactionNotices(which) => {
+            vec![Edit(REACTIONS_FIELD, Value::Choice(*which as u32))]
+        }
     }
 }
 
@@ -237,6 +264,7 @@ fn put(out: &mut Vec<u8>, Edit(number, value): &Edit) {
                 .collect();
             put_bytes(out, *number, &packed);
         }
+        Value::Message(bytes) => put_bytes(out, *number, bytes),
         Value::Plain(false) | Value::Ids(_) => {}
     }
 }
@@ -269,13 +297,14 @@ impl Privacy {
         match number {
             TEXT_AND_IMAGES => &mut self.text,
             NOTIFICATIONS => &mut self.notifications,
+            VOICE_AND_VIDEO => &mut self.voice,
             _ => &mut self.privacy,
         }
     }
 
     pub fn update(&mut self, encoded: &str) {
         let data = decode(encoded);
-        for number in [TEXT_AND_IMAGES, NOTIFICATIONS, PRIVACY] {
+        for number in [VOICE_AND_VIDEO, TEXT_AND_IMAGES, NOTIFICATIONS, PRIVACY] {
             if let Some(group) = message(&data, number) {
                 *self.group(number) = group.into();
             }
@@ -331,6 +360,26 @@ impl Privacy {
     pub fn friend_sources(&self) -> u32 {
         message(&self.privacy, FRIEND_SOURCES)
             .map_or(EVERYONE, |value| wrapped_varint(value) as u32)
+    }
+
+    pub(crate) fn privacy_flag(&self, number: u64, default: bool) -> bool {
+        flag(&self.privacy, number, default)
+    }
+
+    pub(crate) fn text_flag(&self, number: u64, default: bool) -> bool {
+        flag(&self.text, number, default)
+    }
+
+    pub(crate) fn text(&self) -> &[u8] {
+        &self.text
+    }
+
+    pub(crate) fn voice(&self) -> &[u8] {
+        &self.voice
+    }
+
+    pub(crate) fn notifications(&self) -> &[u8] {
+        &self.notifications
     }
 
     pub fn sharing(&self) -> Sharing {

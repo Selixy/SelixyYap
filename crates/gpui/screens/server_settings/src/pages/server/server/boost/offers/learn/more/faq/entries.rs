@@ -1,0 +1,40 @@
+pub(super) const HELP_PHRASE_KEY: &str = "server_settings.boost.faq_how_link";
+
+pub(super) const ENTRIES: [(&str, &str); 9] = [
+    (
+        "server_settings.boost.faq_what",
+        "server_settings.boost.faq_what_answer",
+    ),
+    (
+        "server_settings.boost.faq_how",
+        "server_settings.boost.faq_how_answer",
+    ),
+    (
+        "server_settings.boost.faq_several",
+        "server_settings.boost.faq_several_answer",
+    ),
+    (
+        "server_settings.boost.faq_after_max",
+        "server_settings.boost.faq_after_max_answer",
+    ),
+    (
+        "server_settings.boost.faq_additional",
+        "server_settings.boost.faq_additional_answer",
+    ),
+    (
+        "server_settings.boost.faq_cost",
+        "server_settings.boost.faq_cost_answer",
+    ),
+    (
+        "server_settings.boost.faq_replace",
+        "server_settings.boost.faq_replace_answer",
+    ),
+    (
+        "server_settings.boost.faq_separate",
+        "server_settings.boost.faq_separate_answer",
+    ),
+    (
+        "server_settings.boost.faq_ongoing",
+        "server_settings.boost.faq_ongoing_answer",
+    ),
+];

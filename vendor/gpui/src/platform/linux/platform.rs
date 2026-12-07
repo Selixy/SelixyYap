@@ -729,6 +729,8 @@ impl CursorStyle {
             CursorStyle::DragLink => &["alias"],
             CursorStyle::DragCopy => &["copy"],
             CursorStyle::ContextualMenu => &["context-menu"],
+            CursorStyle::ZoomIn => &["zoom-in"],
+            CursorStyle::ZoomOut => &["zoom-out"],
             CursorStyle::None => {
                 #[cfg(debug_assertions)]
                 panic!("CursorStyle::None should be handled separately in the client");

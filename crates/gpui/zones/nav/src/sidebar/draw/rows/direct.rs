@@ -119,7 +119,7 @@ fn marks(direct: &Direct, hands: &Hands, cx: &App) -> impl IntoElement {
         .child(close(direct, hands, cx))
 }
 
-fn status_line(direct: &Direct, chat: &ChatContext) -> Option<AnyElement> {
+fn status_line(direct: &Direct) -> Option<AnyElement> {
     if direct.typing {
         let dots = Spinner::typing(SharedString::from(format!("dm-typing-{}", direct.id)));
         return Some(
@@ -136,7 +136,6 @@ fn status_line(direct: &Direct, chat: &ChatContext) -> Option<AnyElement> {
     }
     let line = StatusLine::new(
         SharedString::from(format!("dm-status-{}", direct.id)),
-        chat,
         &direct.activities,
         direct.status.clone(),
     );
@@ -185,7 +184,7 @@ pub(super) fn direct_row(
         .gap(px(metrics::SPACE_SM))
         .text_size(px(metrics::TEXT_SIZE))
         .min_h(px(metrics::LIST_ITEM_TALL_HEIGHT));
-    let item = match status_line(direct, chat) {
+    let item = match status_line(direct) {
         Some(line) => item.sublabel(line),
         None => item,
     };

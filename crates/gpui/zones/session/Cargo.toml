@@ -20,5 +20,7 @@ selixyyap-desktop-policy = { path = "../../../common/desktop/policy" }
 selixyyap-core = { path = "../../../selixyyap-core", default-features = false, features = ["discord"] }
 selixyyap-gpui-kit = { path = "../../kit" }
 selixyyap-layout = { path = "../../../common/layout" }
+selixyyap-plugins = { path = "../../../common/plugins" }
+selixyyap-words = { path = "../../../common/words" }
 tokio.workspace = true
 tracing.workspace = true

@@ -1,8 +1,8 @@
 use gpui::{
-    Context, InteractiveElement, IntoElement, KeyDownEvent, ParentElement, Render, Styled, Window,
-    div, prelude::FluentBuilder, px,
+    Context, Corner, InteractiveElement, IntoElement, KeyDownEvent, ParentElement, Render, Window,
+    div, prelude::FluentBuilder,
 };
-use selixyyap_gpui_kit::{Popout, metrics};
+use selixyyap_gpui_kit::{Menu, Popout, metrics};
 
 use super::{entry::entries, quick::quick};
 use crate::conversation::overlay::{
@@ -24,22 +24,27 @@ impl Render for MessageMenu {
         let shown = self.open.as_ref().and_then(|open| {
             let app = self.session.read(cx).app();
             let choices = Choices::of(app, &open.item)?;
-            Some((open.position, choices))
+            Some((open.position, open.anchor, choices))
         });
-        let Some((position, choices)) = shown else {
+        let Some((position, anchor, choices)) = shown else {
             return div();
         };
         let session = self.session.clone();
+        let start =
+            Menu::new("message").when(choices.reacts, |menu| menu.element(quick(&session, cx)));
         let body = div()
             .track_focus(&self.focus)
             .on_key_down(cx.listener(Self::pressed))
-            .flex()
-            .flex_col()
-            .min_w(px(metrics::MENU_MIN_WIDTH))
-            .when(choices.reacts, |body| body.child(quick(&session, cx)))
-            .child(entries(&choices.rows, cx));
+            .child(entries(start, &choices.rows, cx));
         let this = cx.weak_entity();
+        let margin = match anchor {
+            Corner::TopLeft => metrics::FLOATING_WINDOW_MARGIN,
+            _ => metrics::MESSAGE_BAR_MENU_MARGIN,
+        };
         let popout = Popout::new("message-menu", position)
+            .anchor(anchor)
+            .margin(margin)
+            .bare()
             .on_dismiss(move |window, cx| {
                 this.update(cx, |menu, cx| menu.close(window, cx)).ok();
             })

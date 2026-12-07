@@ -12,3 +12,6 @@ Le dessin d'un avatar.
 ## Comment
 
 Les images viennent de `ChatContext::pictures`.
+
+Un avatar `fetched:avatars/NOM` (Clyde) se lit dans les images de `scripts/fetch-logos`
+(`layers.rs`) ; absent, l’avatar montre les initiales.

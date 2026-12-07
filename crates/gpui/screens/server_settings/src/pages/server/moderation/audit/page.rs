@@ -77,16 +77,17 @@ fn body(ui: Ui<'_>, page_: &AuditLogPage) -> AnyElement {
         );
     }
     div()
+        .flex()
+        .flex_col()
         .flex_1()
         .min_h_0()
-        .pt(px(metrics::AUDIT_LIST_TOP))
         .child(rows(ui, page_))
         .into_any_element()
 }
 
 pub(crate) fn audit_page(ui: Ui<'_>, page_: &AuditLogPage) -> AnyElement {
     let head = line()
-        .items_end()
+        .items_center()
         .gap(px(metrics::SPACE_MD))
         .child(div().flex_1().child(title(ui, tr("common.audit_log"))))
         .child(by_user(ui, page_))

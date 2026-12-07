@@ -3,11 +3,11 @@ use super::*;
 #[test]
 #[cfg(feature = "discord")]
 fn a_poll_is_made_in_discords_dialog_where_polls_may_go() {
-    use selixyyap_model::chat::{NewPoll, NewPollAnswer};
     use selixyyap_discord::{
         ready::{self, permission},
         service::{Snapshot, Status},
     };
+    use selixyyap_model::chat::{NewPoll, NewPollAnswer};
     let bits = |bits: u64| bits.to_string();
     let server = ready::server(&serde_json::json!({
         "id": "10", "owner_id": "99", "properties": {"name": "Test"},
@@ -245,4 +245,54 @@ fn votes_go_to_discord_and_the_window_lists_who_voted() {
         app.dispatch(Action::ShowReactors("2".into())).as_slice(),
         [Effect::Backend(Command::Voters { answer: 2, .. })]
     ));
+}
+
+#[test]
+fn hovering_an_answers_votes_names_the_first_voters() {
+    use selixyyap_model::chat::{Poll, PollAnswer, Reactor};
+    let mut app = connected();
+    let answer = |id, votes| PollAnswer {
+        id,
+        votes,
+        ..Default::default()
+    };
+    let mut asked = message("e:$poll", true);
+    asked.poll = Some(Poll {
+        answers: vec![answer(1, 4), answer(2, 0)],
+        ..Default::default()
+    });
+    app.apply(Event::Timeline {
+        room: "dm".into(),
+        messages: timeline(vec![asked]),
+    });
+    let hover = |app: &mut Application, id| {
+        app.dispatch(Action::HoverReaction(Some((
+            "e:$poll".into(),
+            voter_key(id),
+        ))))
+    };
+
+    assert!(hover(&mut app, 2).is_empty(), "nobody to name");
+    assert!(matches!(
+        hover(&mut app, 1).as_slice(),
+        [Effect::Backend(Command::Voters {
+            answer: 1,
+            limit: 3,
+            ..
+        })]
+    ));
+    app.apply(Event::Reactors {
+        room: "dm".into(),
+        item: "e:$poll".into(),
+        key: "1".into(),
+        after: None,
+        limit: 3,
+        result: Ok(vec![Reactor {
+            name: "Clara".into(),
+            ..Default::default()
+        }]),
+    });
+    let (tip, count) = app.state.reaction_tip().unwrap();
+    assert_eq!(tip.names.as_deref(), Some(&["Clara".to_owned()][..]));
+    assert_eq!(count, 4);
 }

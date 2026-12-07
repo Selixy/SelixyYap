@@ -1336,8 +1336,12 @@ pub fn lottie_sticker(url: &str) -> bool {
 }
 
 pub fn custom_emoji(id: &str, animated: bool, size: u32) -> String {
-    let format = if animated { "gif" } else { "png" };
-    format!("{}/emojis/{id}.{format}?size={size}", cdn())
+    let (format, moving) = if animated {
+        ("webp", "&animated=true")
+    } else {
+        ("png", "")
+    };
+    format!("{}/emojis/{id}.{format}?size={size}{moving}", cdn())
 }
 
 fn offered_tag(guild: &Value) -> Option<crate::message::Tag> {
@@ -1385,11 +1389,12 @@ pub fn server_icon(guild: &str, hash: &str) -> String {
 pub fn avatar(user: &str, hash: Option<&str>) -> String {
     match hash {
         Some(hash) => format!("{}/avatars/{user}/{hash}.webp?size={PICTURE_SIZE}", cdn()),
-        None => {
-            let index = user.parse::<u64>().map_or(0, |id| (id >> 22) % 6);
-            format!("{}/embed/avatars/{index}.png", cdn())
-        }
+        None => default_avatar(user.parse::<u64>().map_or(0, |id| (id >> 22) % 6)),
     }
+}
+
+pub fn default_avatar(index: u64) -> String {
+    format!("{}/embed/avatars/{index}.png", cdn())
 }
 
 pub fn role_icon(role: &str, hash: &str) -> String {

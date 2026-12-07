@@ -4,6 +4,7 @@ use selixyyap_core::{
     application::{Action, BoostPage, ServerSettings, SettingsToggle},
     chat::ServerPicture,
     i18n::tr,
+    links::{INVITE_BACKGROUND_HELP, SERVER_BANNER_HELP},
 };
 
 use super::background::{Background, background};
@@ -28,6 +29,7 @@ pub(crate) fn boost_page(ui: Ui<'_>, core: &ServerSettings, page: &BoostPage) ->
         heading: tr("server_settings.profile.server_banner_background"),
         about: tr("server_settings.boost.banner_shown_above_channel_list"),
         words: tr("server_settings.profile.the_recommended_minimum_size_is_960x540"),
+        help: ("boost-banner-help", SERVER_BANNER_HELP),
     };
     let splash = Background {
         kind: ServerPicture::Splash,
@@ -35,6 +37,7 @@ pub(crate) fn boost_page(ui: Ui<'_>, core: &ServerSettings, page: &BoostPage) ->
         heading: tr("server_settings.profile.server_invite_background"),
         about: tr("server_settings.boost.invite_background_shown_when_viewed"),
         words: tr("server_settings.profile.servers_who_reach_boosting_level_1_and_a"),
+        help: ("boost-splash-help", INVITE_BACKGROUND_HELP),
     };
     layer()
         .head(ui, tr("common.boost_perks"))

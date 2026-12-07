@@ -44,7 +44,9 @@ impl Application {
         #[cfg(feature = "discord")]
         let mut choices = match self.member_place(user) {
             Some(place) => self.member_choices(place, user),
-            None => self.state.person_choices(user),
+            None => self
+                .friend_choices(user)
+                .unwrap_or_else(|| self.state.person_choices(user)),
         };
         #[cfg(not(feature = "discord"))]
         let mut choices = self.state.person_choices(user);
@@ -90,6 +92,34 @@ impl Application {
         let (server, _, _) = self.discord_place(place)?;
         (discord::server_id(&server.id) == settings.server)
             .then(|| page.members.iter().find(|member| member.person.id == user))?
+    }
+
+    #[cfg(feature = "discord")]
+    fn friend_choices(&self, user: &str) -> Option<Vec<MenuChoice>> {
+        let state = &self.state;
+        let talking = state
+            .selected_room()
+            .is_some_and(|room| room.direct && room.person.as_deref() == Some(user));
+        if talking || state.preview || state.relation(user) != Relation::Friend {
+            return None;
+        }
+        let mut choices = vec![MenuChoice::Profile, MenuChoice::Message];
+        if self.can_call(user) {
+            choices.push(MenuChoice::Call);
+        }
+        choices.push(MenuChoice::AddNote);
+        let named = state
+            .friends
+            .iter()
+            .any(|friend| friend.id == user && friend.nickname.is_some());
+        choices.push(if named {
+            MenuChoice::EditNickname
+        } else {
+            MenuChoice::AddNickname
+        });
+        choices.extend(state.relationship_choices(user));
+        choices.push(MenuChoice::CopyId);
+        Some(choices)
     }
 
     #[cfg(feature = "discord")]
@@ -200,8 +230,10 @@ impl Application {
         if !me {
             choices.extend(state.relationship_choices(user));
         }
-        if self.may_in_server(place, Permission::ManageRoles)
-            && !self.server_roles(place).is_empty()
+        if self
+            .role_choices(place, user)
+            .iter()
+            .any(|choice| choice.grantable || choice.held)
         {
             choices.push(MenuChoice::Roles);
         }
@@ -314,7 +346,11 @@ impl Application {
 
     #[cfg(feature = "discord")]
     fn may_moderate(&self, place: &str, user: &str, permission: Permission) -> bool {
-        self.may(place, permission) && self.outranks(place, user, &self.member_roles(place, user))
+        let banning_a_bot =
+            permission == Permission::Ban && self.state.relation(user) == Relation::Bot;
+        !banning_a_bot
+            && self.may(place, permission)
+            && self.outranks(place, user, &self.member_roles(place, user))
     }
 
     #[cfg(feature = "discord")]

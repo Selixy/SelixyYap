@@ -45,7 +45,7 @@ recording. Each change is kept at once in
     (`layout::InputProfile`, kept as `input_profile`). Choosing one sets the
     processing as Discord's presets do (`Voice::choose_profile`): Voice Isolation
     evens out the voice and suppresses noise at full strength; Studio sends
-    the microphone as it is, in voice activity at the gate's lowest, and
+    the microphone as it is, in voice activity with the gate at -84 dBFS, and
     hides Push to Talk. Custom leaves each setting to the person: in
     Discord calls the gate's sensitivity over the microphone's level as the
     gate hears it (read as it's drawn, twenty times a second, only while it
@@ -145,9 +145,10 @@ recording. Each change is kept at once in
     own look until chosen, shown as Default), which row heights follow
     (`timeline::group_gap`); and Zoom level, a slider over eleven of the
     window's zoom levels, the same zoom Ctrl and + or - steps through.
-  - Reduced Motion: Enable Reduced Motion holds still everything that moves
-    (the `animate` choice, Never; without it, moving pictures play while
-    SelixyYap has the focus). With Discord linked, Play GIFs when SelixyYap
+  - Reduced Motion: Enable Reduced Motion (the `animate` choice, Never) plays
+    GIFs, banners and stickers only under the pointer and holds emoji still;
+    without it, moving pictures play while SelixyYap has the focus, avatars
+    and server icons of lists under the pointer. With Discord linked, Play GIFs when SelixyYap
     is focused, Play animated emoji and Play sticker animations (always, on
     interaction, never) are the account's `gif_auto_play`, `animate_emoji`
     and `animate_stickers`, read and written on it, each shown at once and
@@ -166,9 +167,8 @@ recording. Each change is kept at once in
   nowhere), mentioning those replied to, tracking taken out of links, and
   checking spelling (a switch and a switch for each language with a
   dictionary installed, see [spelling](spelling.md)).
-- Plugins (Other, after About): the programs SelixyYap can talk to, each added then
-  switched on, which is where Complete words went (see
-  [plugins](plugins.md)).
+- Plugins (Other group): adding, importing and switching on
+  [plugins](plugins.md).
 - Notifications (`pages/notifications.rs`): Overview (desktop
   notifications, what they say, taskbar flashing), then Sounds
   (`pages/sounds.rs`): New Message, which also sounds for a mention, with a

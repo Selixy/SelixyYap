@@ -68,8 +68,7 @@ pub fn page_section_about<S>(
         .flex()
         .flex_col()
         .w_full()
-        .gap(px(metrics::SPACE_MD))
         .child(head)
-        .child(column(rows))
+        .child(column(rows).pt(px(TITLE_ROWS_GAP)))
         .into_any_element()
 }

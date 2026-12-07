@@ -1,6 +1,6 @@
 # button
 
-`Button` : un libellé, une icône optionnelle avant (`icon`) ou après (`trailing_icon`) ; désactivé, il ne répond plus.
+`Button` : un libellé, une icône optionnelle avant (`icon`) ou après (`trailing_icon`, décalée de 8 px du libellé), un émoji en image avant le libellé (`emoji`, que l'appelant dessine) ; désactivé, il ne répond plus.
 
 ## Qui fait quoi
 

@@ -1,7 +1,8 @@
 # suggest
 
 Les propositions pendant la frappe : `@` personnes et rôles, `#` salons, `:` emojis, `/`
-commandes d'applications. La logique vient de `selixyyap-suggest`.
+commandes d'applications. La logique vient de `selixyyap-suggest`. Ces listes passent avant
+la bulle des mots (`selixyyap-gpui-words`) : `listing` le lui dit.
 
 ## Qui fait quoi
 

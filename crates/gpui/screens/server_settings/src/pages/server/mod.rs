@@ -10,9 +10,10 @@ pub(crate) use moderation::{
     AuditList, SafetyScale, audit_page, ban_fields, bans_page, moderation_dialogs, safety_page,
 };
 pub(crate) use people::{
-    invites_page, members_fields, members_page, roles_dialogs, roles_fields, roles_filled,
+    invites_page, members_fields, members_page, roles_bare, roles_dialogs, roles_fields,
     roles_page, security_dialog,
 };
 pub(crate) use server::{
-    boost_page, engagement_page, ownership_dialog, ownership_fields, profile_fields, profile_page,
+    boost_page, checkout_dialog, engagement_page, learn_page, ownership_dialog, ownership_fields, perks_dialog,
+    profile_fields, profile_page, template_dialog, template_fields, template_page,
 };

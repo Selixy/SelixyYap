@@ -86,7 +86,7 @@ impl Preview {
     }
 
     pub fn voice(&self) -> bool {
-        matches!(self.channel_type, VOICE | STAGE)
+        is_voice_channel(self.channel_type)
     }
 
     pub fn context(&self, from: JoinFrom) -> Value {
@@ -97,6 +97,10 @@ impl Preview {
             "location_channel_type": self.channel_type,
         })
     }
+}
+
+pub(crate) fn is_voice_channel(channel_type: u64) -> bool {
+    matches!(channel_type, VOICE | STAGE)
 }
 
 const VOICE: u64 = 2;

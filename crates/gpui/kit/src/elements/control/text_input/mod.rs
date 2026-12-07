@@ -5,3 +5,4 @@ mod view;
 
 pub use edit::*;
 pub use model::*;
+pub use view::TextSpan;

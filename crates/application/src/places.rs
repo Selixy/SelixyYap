@@ -8,12 +8,14 @@ pub struct ListedCategory {
     pub empty: bool,
 }
 
-const HEADER: [MenuChoice; 10] = [
+const HEADER: [MenuChoice; 12] = [
     MenuChoice::Invite,
     MenuChoice::ServerSettings,
     MenuChoice::CreateChannel,
     MenuChoice::CreateCategory,
+    MenuChoice::CreateEvent,
     MenuChoice::ServerNotifications,
+    MenuChoice::ServerPrivacy,
     MenuChoice::EditServerProfile,
     MenuChoice::ShowAllChannels,
     MenuChoice::HideMuted,

@@ -39,7 +39,7 @@ impl RenderOnce for IconButton {
         let theme = theme(cx);
         let (text, hover) = (color(theme.text), color(theme.hover));
         let filled = !self.plain;
-        let rest = if filled {
+        let rest = if filled || self.hover_ground {
             color(theme.secondary)
         } else {
             color(theme.muted)
@@ -51,14 +51,14 @@ impl RenderOnce for IconButton {
         } else {
             rest
         };
-        let lit = if filled || self.selected {
+        let lit = if filled || self.selected || self.hover_ground {
             text
         } else {
             color(theme.secondary)
         };
         let group = SharedString::from(self.id.to_string());
         let (ink, glyph_size) = if self.secondary {
-            (text, metrics::ICON_SMALL)
+            (text, self.glyph.unwrap_or(metrics::ICON_SMALL))
         } else {
             (ink, self.glyph.unwrap_or_else(|| self.size.icon()))
         };
@@ -96,6 +96,9 @@ impl RenderOnce for IconButton {
             .when(!self.disabled, Styled::cursor_pointer)
             .when(!self.disabled && filled && !self.secondary, |button| {
                 button.hover(move |style| style.bg(hover))
+            })
+            .when(!self.disabled && self.hover_ground, |button| {
+                button.hover(move |style| style.bg(color(theme.active)))
             })
             .child(glyph)
             .when_some(self.tooltip, |button, tooltip| {

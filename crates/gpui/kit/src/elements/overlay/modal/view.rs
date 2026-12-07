@@ -4,7 +4,7 @@ use gpui::{
 };
 
 use super::{
-    Decor, Modal,
+    Decor, Modal, ModalSize,
     parts::{close_button, corner, footer, header},
 };
 use crate::{Scroller, floating_surface, metrics};
@@ -57,11 +57,23 @@ impl RenderOnce for Modal {
             metrics::SPACE_LG
         };
         let bar = self.action_bar && !self.footer.is_empty();
-        let body = Scroller::new("modal-body")
-            .px(px(inset))
-            .pt(px(if self.palette { inset } else { top }))
-            .pb(px(if bar { metrics::SPACE_XS } else { inset }))
-            .children(self.content);
+        let empty = self.content.is_empty();
+        let narrow_title = self.action_bar || self.size == ModalSize::Alert;
+        let small_close = narrow_title || self.size == ModalSize::Gift;
+        let body = match self.flush {
+            Some(height) => div()
+                .flex()
+                .flex_col()
+                .h(px(height))
+                .children(self.content)
+                .into_any_element(),
+            None => Scroller::new("modal-body")
+                .px(px(inset))
+                .pt(px(if self.palette { inset } else { top }))
+                .pb(px(if bar { metrics::SPACE_XS } else { inset }))
+                .children(self.content)
+                .into_any_element(),
+        };
         let card = floating_surface(cx)
             .occlude()
             .flex()
@@ -74,16 +86,16 @@ impl RenderOnce for Modal {
             .children(header(
                 self.title,
                 self.subtitle,
-                (self.centered, self.action_bar && !self.centered),
+                (self.centered, narrow_title && !self.centered),
                 cx,
             ))
-            .child(body)
+            .when(!empty, |card| card.child(body))
             .children(footer(self.footer, bar))
             .children(
                 self.dismiss
                     .clone()
                     .filter(|_| !self.palette)
-                    .map(|dismiss| corner(close_button(dismiss, self.action_bar))),
+                    .map(|dismiss| corner(close_button(dismiss, (small_close, self.flush.is_some())))),
             );
         let backdrop = div()
             .id(self.id)

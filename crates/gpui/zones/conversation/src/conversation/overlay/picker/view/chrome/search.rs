@@ -1,6 +1,6 @@
 use gpui::{Context, FontWeight, InteractiveElement, IntoElement, ParentElement, Styled, div, px};
 use selixyyap_core::{application::GifView, i18n::tr};
-use selixyyap_gpui_kit::{ButtonSize, Icon, IconButton, color, metrics, theme};
+use selixyyap_gpui_kit::{ButtonSize, Icon, IconButton, border_subtle, color, metrics, theme};
 
 use crate::conversation::overlay::picker::{Picker, PickerTab};
 
@@ -10,6 +10,11 @@ pub(in crate::conversation::overlay::picker::view) fn search(
     cx: &Context<'_, Picker>,
 ) -> impl IntoElement + use<> {
     let view = picker.session.read(cx).state().gifs.view;
+    let top = if picker.open.as_ref().is_some_and(|open| open.tabs) {
+        metrics::SPACE_SM
+    } else {
+        metrics::SPACE_MD
+    };
     let gifs = tab == PickerTab::Gifs;
     let back = (gifs && view != GifView::Home).then(|| {
         IconButton::new("picker-back", Icon::ChevronLeft)
@@ -43,8 +48,10 @@ pub(in crate::conversation::overlay::picker::view) fn search(
         .items_center()
         .gap(px(metrics::SPACE_XS))
         .px(px(metrics::SPACE_MD))
-        .pt(px(metrics::SPACE_SM))
+        .pt(px(top))
         .pb(px(metrics::SPACE_SM))
+        .border_b_1()
+        .border_color(color(border_subtle(cx)))
         .children(back)
         .child(field)
 }

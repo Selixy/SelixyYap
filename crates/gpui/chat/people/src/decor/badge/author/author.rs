@@ -32,7 +32,7 @@ impl Author {
         let badges = [
             message.tag.clone().map(BadgeKind::Tag),
             message.new_member.then_some(BadgeKind::NewMember),
-            message.bot.then_some(BadgeKind::Bot),
+            message.bot.then(|| BadgeKind::app(message.verified_app)),
         ];
         Self {
             name,

@@ -158,6 +158,7 @@ fn discord_mentions_search_the_server_and_name_roles() {
         members: Ok(vec![
             ChatMember {
                 bot: false,
+                verified_app: false,
                 username: Some("bob".into()),
                 ..member("2", "Bob")
             },

@@ -5,6 +5,7 @@
 Les commentaires de documentation du code, repris tels quels (en anglais).
 
 - `audit_log.rs` : [`audit_log.md`](audit_log.md), [`audit_log-2.md`](audit_log-2.md).
+- `audit_title/` : la phrase en tête d'une entrée du journal, traduite (voir son `README.md`).
 - `bans.rs` : [`bans.md`](bans.md).
 - `boost.rs` : [`boost.md`](boost.md).
 - `engagement.rs` : [`engagement.md`](engagement.md).

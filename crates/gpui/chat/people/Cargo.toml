@@ -16,6 +16,7 @@ doctest = false
 gpui.workspace = true
 selixyyap-chat-core = { path = "../core" }
 selixyyap-core = { path = "../../../selixyyap-core", default-features = false, features = ["discord"] }
+selixyyap-gpui-constants = { path = "../../constants" }
 selixyyap-gpui-kit = { path = "../../kit" }
 selixyyap-look = { path = "../../../common/look" }
 selixyyap-profile = { path = "../../../common/profile" }

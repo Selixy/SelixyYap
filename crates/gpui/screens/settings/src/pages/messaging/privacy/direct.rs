@@ -68,18 +68,15 @@ fn toggles(ui: Ui<'_>, privacy: &Privacy, scope: Option<String>) -> Vec<AnyEleme
     let dms = target.clone();
     let asks = target;
     vec![
-        Toggle::new(
-            tr("settings.messaging.allow_dms_from_other_server_members"),
-            allowed,
-        )
-        .row(
-            ui,
-            "toggle-direct-messages",
-            Some(
-                ui.handle
-                    .send(move || Action::ChangePrivacy(Change::DirectMessages(dms(), !allowed))),
+        Toggle::new(tr("common.direct_messages_2"), allowed)
+            .about(tr("settings.messaging.allow_dms_from_other_server_members"))
+            .row(
+                ui,
+                "toggle-direct-messages",
+                Some(ui.handle.send(move || {
+                    Action::ChangePrivacy(Change::DirectMessages(dms(), !allowed))
+                })),
             ),
-        ),
         Toggle::new(tr("settings.messaging.message_requests_2"), requests)
             .about(tr(
                 "settings.messaging.filter_messages_from_server_members_you",

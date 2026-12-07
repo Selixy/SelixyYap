@@ -1,7 +1,8 @@
-use gpui::{App, Context, Entity, Window};
+use gpui::{App, AppContext, Context, Entity, Window};
 use selixyyap_core::application::{Action, Application};
 use selixyyap_gpui_kit::TextInput;
 use selixyyap_gpui_session::Session;
+use selixyyap_gpui_words::WordBubble;
 
 use super::form::{fields, form};
 use crate::common::{Answer, Dialog, Host, Sheet, leaving};
@@ -9,6 +10,7 @@ use crate::common::{Answer, Dialog, Host, Sheet, leaving};
 pub(crate) struct NewThread {
     pub(super) name: Entity<TextInput>,
     pub(super) first: Entity<TextInput>,
+    pub(super) words: Entity<WordBubble>,
 }
 
 impl Dialog for NewThread {
@@ -21,7 +23,8 @@ impl Dialog for NewThread {
 
     fn open(session: &Entity<Session>, _: &mut Window, cx: &mut Context<'_, Host<Self>>) -> Self {
         let (name, first) = fields(session, cx);
-        Self { name, first }
+        let words = cx.new(|cx| WordBubble::new(session.clone(), first.clone(), |_| false, cx));
+        Self { name, first, words }
     }
 
     fn input(&self) -> Option<Entity<TextInput>> {

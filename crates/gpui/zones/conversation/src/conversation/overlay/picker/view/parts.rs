@@ -1,9 +1,12 @@
+use std::collections::HashSet;
+
 use gpui::{
-    AnyElement, Context, IntoElement, ParentElement, ScrollHandle, Styled, div, img, px,
+    AnyElement, Context, Corners, IntoElement, ObjectFit, ParentElement, ScrollHandle, Styled, div,
+    px,
 };
 use selixyyap_core::i18n::{self, tr};
-use selixyyap_expressions::{EmojiBoard, GifBoard, Scroll, StickerBoard};
-use selixyyap_gpui_kit::{Scrollbar, metrics};
+use selixyyap_expressions::{EmojiBoard, EmojiMark, Face, GifBoard, Scroll, StickerBoard};
+use selixyyap_gpui_kit::{Motion, Scrollbar, animated, color, metrics, plain_theme};
 
 use super::{
     chrome::{foot, sticker_foot},
@@ -31,6 +34,7 @@ struct View<'a> {
     rail: &'a ScrollHandle,
     query: &'a str,
     reacting: bool,
+    folded: &'a HashSet<String>,
 }
 
 fn emoji(
@@ -41,13 +45,24 @@ fn emoji(
 ) -> Parts {
     let sections = board.grid.sections.iter();
     let marks = sections
-        .map(|section| (emoji_mark(&section.mark, draw, MARK), section.name.clone()))
+        .map(|section| {
+            (
+                emoji_mark(&section.mark, draw, MARK),
+                section.name.clone(),
+                matches!(section.mark, EmojiMark::Star),
+            )
+        })
         .collect();
+    let unicode = board
+        .grid
+        .sections
+        .iter()
+        .position(|section| matches!(section.mark, EmojiMark::Face(Face::Unicode(_))));
     let grid = if board.grid.tiles.is_empty() {
         let typed = view.query.trim();
         note(i18n::fill(tr("picker.emoji.no_emoji_match"), &[&typed]), cx)
     } else {
-        let tiles = emoji_tiles(board, draw, view.scroll, cx);
+        let tiles = emoji_tiles(board, draw, view.scroll, view.folded, cx);
         scrolled(view.grid, Scrollbar::Thin, board.grid.height, tiles)
     };
     let prompt = if view.reacting {
@@ -60,7 +75,13 @@ fn emoji(
         None => foot(None, tr(prompt).to_owned(), false, cx),
     };
     Parts {
-        rail: Some(rail(marks, board.grid.current(view.scroll), view.rail, cx)),
+        rail: Some(rail(
+            marks,
+            board.grid.current(view.scroll),
+            unicode,
+            view.rail,
+            cx,
+        )),
         grid: Some(grid),
         foot: Some(foot),
     }
@@ -78,6 +99,7 @@ fn stickers(
             (
                 sticker_mark(&section.mark, draw, MARK),
                 section.name.clone(),
+                false,
             )
         })
         .collect();
@@ -92,17 +114,30 @@ fn stickers(
         });
         note(words, cx)
     } else {
-        let tiles = sticker_tiles(board, draw, view.scroll, cx);
+        let tiles = sticker_tiles(board, draw, view.scroll, view.folded, cx);
         scrolled(view.grid, Scrollbar::Thin, board.grid.height, tiles)
     };
     let foot = sticker_preview(board, draw.hover).map(|note| {
-        let face = draw
-            .picture(&note.picture)
-            .map(|image| img(image).size(px(MARK)).into_any_element());
+        let face = draw.picture(&note.picture).map(|image| {
+            let art = animated(
+                "picker-sticker-foot",
+                Motion::StickerChoice,
+                image,
+                ObjectFit::Contain,
+                Corners::default(),
+            );
+            div().size(px(MARK)).child(art).into_any_element()
+        });
         sticker_foot(face, note.name, note.pack, cx)
     });
     Parts {
-        rail: Some(rail(marks, board.grid.current(view.scroll), view.rail, cx)),
+        rail: Some(rail(
+            marks,
+            board.grid.current(view.scroll),
+            None,
+            view.rail,
+            cx,
+        )),
         grid: Some(grid),
         foot,
     }
@@ -120,6 +155,7 @@ fn gifs(board: &GifBoard, draw: &mut Draw<'_>, view: &View<'_>, cx: &Context<'_,
         .flex()
         .flex_col()
         .size_full()
+        .bg(color(plain_theme(cx).chat))
         .child(grid)
         .children(over);
     Parts {
@@ -139,6 +175,7 @@ impl Picker {
             rail: &self.rail,
             query: &self.board.query,
             reacting: matches!(target, Some(Target::React(_))),
+            folded: &self.folded,
         };
         let mut draw = Draw {
             app,

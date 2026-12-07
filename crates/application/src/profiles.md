@@ -64,6 +64,11 @@ shows, and only for the full profile, never for a card.
 What the full profile's open tabs still want from Discord. A wishlist
 that failed is asked for again when the tab or the profile comes back.
 
+## `Application::ask_panel_board`
+
+Asks Discord to name the games of the DM panel's profile, once, when its
+board has some: the panel shows them as its game collection.
+
 ## `Application::profile_wishlist_loaded`
 
 A wishlist came, for the full profile if it's the one it asked for.
@@ -76,6 +81,11 @@ come after the rest.
 ## `Application::show_profile_frame`
 
 Puts the frame the shop described on the profiles of `user` on screen.
+
+## `Application::show_profile_theme`
+
+Gives the profiles on screen of `user` that have no theme the colours of
+their avatar.
 
 ## `Application::save_note`
 

@@ -109,7 +109,8 @@ fn server_settings_open_only_with_a_page_she_may_change() {
             SettingsSection::Members,
             SettingsSection::Roles,
             SettingsSection::Invites,
-            SettingsSection::Safety
+            SettingsSection::Safety,
+            SettingsSection::Template
         ]
     );
 
@@ -301,7 +302,8 @@ fn engagement(effects: Vec<Effect>) -> Engagement {
         } => (system_channel, system_flags, afk_channel, afk_timeout),
         ServerSettingsChange::Profile { .. }
         | ServerSettingsChange::Roles { .. }
-        | ServerSettingsChange::MfaLevel(_) => panic!("a guild change"),
+        | ServerSettingsChange::MfaLevel(_)
+        | ServerSettingsChange::Template { .. } => panic!("a guild change"),
     }
 }
 
@@ -323,6 +325,8 @@ fn engagement_picks_channels_and_system_messages_as_discords_page_does() {
             ("13".into(), "memes".into())
         ]
     );
+    assert_eq!(app.settings_category("discord:10", "14"), None);
+    assert_eq!(app.settings_category("discord:99", "11"), None);
     assert_eq!(
         app.settings_channels("discord:10", true),
         [("14".to_owned(), "Lounge".to_owned())]
@@ -856,4 +860,19 @@ fn manage_members_lists_adds_and_removes_members() {
         role_action(app.dispatch(Action::Roles(RoleInput::AddPicked))),
         RoleAction::AddMembers { role, members } if role == "30" && members == ["4"]
     ));
+}
+
+#[test]
+fn the_boost_offer_is_read_anew_on_each_opening() {
+    let mut app = managing();
+    app.dispatch(Action::OpenServerSettings("discord:10".into()));
+    let effects = app.dispatch(Action::ReadBoostOffer);
+    assert!(matches!(
+        effects[..],
+        [Effect::Backend(Command::Discord(DiscordCommand::BoostOffer))]
+    ));
+    app.apply(Event::BoostOfferLoaded(Err("refused".into())));
+    app.dispatch(Action::ReadBoostOffer);
+    let settings = app.state.server_settings.as_ref().expect("open settings");
+    assert_eq!(settings.boost_offer, None);
 }

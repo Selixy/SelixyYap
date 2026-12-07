@@ -3,11 +3,464 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language: fi\n"
 
+msgid "Add Reactions"
+msgstr "Lisää reaktioita"
+
+msgid "Administrator"
+msgstr "Järjestelmänvalvoja"
+
+msgid "Advanced Permissions"
+msgstr "Kehittyneet käyttöoikeudet"
+
+msgid "Allow members to change this server's name, switch regions, view all invites, add apps to this server and create and update AutoMod rules."
+msgstr "Jäsenet voivat muuttaa tämän palvelimen nimen, vaihtaa sen alueita, tarkastella kaikkia kutsuja, lisätä palvelimelle sovelluksia sekä luoda ja päivittää AutoMod-sääntöjä."
+
+msgid "Allow members to create invite-only threads in this channel."
+msgstr "Jäsenet voivat luoda tälle kanavalle ketjuja, joihin voi liittyä vain kutsusta."
+
+msgid "Allow members to create invite-only threads."
+msgstr "Jäsenet voivat luoda ketjuja, joihin voi liittyä vain kutsusta."
+
+msgid "Allow members to create threads that everyone in a channel can view."
+msgstr "Jäsenet voivat luoda ketjuja, jotka ovat kaikkien kanavan käyttäjien tarkasteltavissa."
+
+msgid "Allow members to create threads that everyone in this channel can view."
+msgstr "Jäsenet voivat luoda ketjuja, jotka ovat kaikkien tämän kanavan käyttäjien tarkasteltavissa."
+
+msgid "Allow members to send messages in text channels and create posts in forum channels."
+msgstr "Jäsenet voivat lähettää viestejä tekstikanavilla ja luoda foorumiviestejä foorumikanavilla."
+
+msgid "Allow members to send messages in threads and in posts on forum channels."
+msgstr "Jäsenet voivat lähettää viestejä ketjuihin ja foorumikanavien viesteihin."
+
+msgid "Allow members to send messages in threads under this channel."
+msgstr "Jäsenet voivat lähettää viestejä tämän kanavan ketjuihin."
+
+msgid "Allows apps that members have added to their account to post messages in this channel. When disabled, the messages will be private."
+msgstr "Jäsenten tileilleen lisäämät sovellukset voivat julkaista viestejä tällä kanavalla. Jos tämä käyttöoikeus ei ole käytössä, viestit ovat yksityisiä."
+
+msgid "Allows apps that members have added to their account to post messages. When disabled, the messages will be private."
+msgstr "Jäsenten tileilleen lisäämät sovellukset voivat julkaista viestejä. Jos tämä käyttöoikeus ei ole käytössä, viestit ovat yksityisiä."
+
+msgid "Allows links that members share to show embedded content in text channels."
+msgstr "Jäsenten tekstikanavilla jakamissa linkeissä voidaan näyttää upotettua sisältöä."
+
+msgid "Allows links that members share to show embedded content in this channel."
+msgstr "Jäsenten tälle kanavalle jakamissa linkeissä voidaan näyttää upotettua sisältöä."
+
+msgid "Allows members to add custom emoji, stickers, and sounds in this server."
+msgstr "Jäsenet voivat lisätä mukautettuja emojeja, tarroja ja ääniä tälle palvelimelle."
+
+msgid "Allows members to add new emoji reactions to a message in this channel. If this permission is disabled, members can still react using any existing reactions on a message."
+msgstr "Jäsenet voivat lisätä uusia emojireaktioita tämän kanavan viesteihin. Jos tämä käyttöoikeus poistetaan käytöstä, jäsenet voivat käyttää kaikkia käytettävissä olevia reaktioita viesteissään."
+
+msgid "Allows members to add new emoji reactions to a message. If this permission is disabled, members can still react using any existing reactions on a message."
+msgstr "Jäsenet voivat lisätä uusia emojireaktioita viestiin. Jos tämä käyttöoikeus poistetaan käytöstä, jäsenet voivat käyttää kaikkia käytettävissä olevia reaktioita viesteissään."
+
+msgid "Allows members to change the nicknames of other members."
+msgstr "Jäsenet voivat vaihtaa muiden jäsenten nimimerkkejä."
+
+msgid "Allows members to change their own nickname, a custom name for just this server."
+msgstr "Jäsenet voivat vaihtaa oman nimimerkkinsä eli vain tällä palvelimella käytettävän mukautetun nimensä."
+
+msgid "Allows members to change this channel’s name, description, and text settings. They can also delete the channel."
+msgstr "Jäsenet voivat muuttaa tämän kanavan nimeä, kuvausta ja tekstiasetuksia. Lisäksi he voivat poistaa kanavan."
+
+msgid "Allows members to change this channel’s permissions."
+msgstr "Jäsenet voivat muuttaa tämän kanavan käyttöoikeuksia."
+
+msgid "Allows members to create and edit voice channel status."
+msgstr "Jäsenet voivat luoda ja muokata puhekanavan tiloja."
+
+msgid "Allows members to create new roles and edit or delete roles lower than their highest role. Also allows members to change permissions of individual channels that they have access to."
+msgstr "Jäsenet voivat luoda uusia rooleja sekä muokata ja poistaa omaa rooliaan alempitasoisia rooleja. Lisäksi jäsenet voivat muuttaa sellaisten yksittäisten kanavien käyttöoikeuksia, joiden käyttöoikeus heillä on."
+
+msgid "Allows members to create polls in this channel."
+msgstr "Jäsenet voivat luoda kyselyjä tälle kanavalle."
+
+msgid "Allows members to create, edit, or delete channels."
+msgstr "Jäsenet voivat luoda, muokata ja poistaa kanavia."
+
+msgid "Allows members to create, edit, or delete webhooks in this channel, which can post messages from other apps or sites."
+msgstr "Jäsenet voivat luoda, muokata ja poistaa webhookeja tällä kanavalla. Webhookien avulla kanavalle voi julkaista viestejä muista sovelluksista ja sivustoista."
+
+msgid "Allows members to create, edit, or delete webhooks, which can post messages from other apps or sites into this server."
+msgstr "Jäsenet voivat luoda, muokata ja poistaa webhookeja, joiden avulla palvelimelle voi julkaista viestejä muista sovelluksista ja sivustoista."
+
+msgid "Allows members to deafen other members in voice channels, which means they won’t be able to speak or hear others."
+msgstr "Jäsenet voivat hiljentää muita jäseniä puhekanavilla. Hiljennetyt jäsenet eivät voi puhua eivätkä kuule muiden jäsenten puhetta."
+
+msgid "Allows members to delete or remove embeds from messages by other members in this channel."
+msgstr "Jäsenet voivat poistaa upotuksia muiden jäsenten viesteistä tällä kanavalla."
+
+msgid "Allows members to delete or remove embeds from messages by other members."
+msgstr "Jäsenet voivat poistaa upotuksia muiden jäsenten viesteistä."
+
+msgid "Allows members to disconnect or move other members between voice channels that the member with this permission has access to."
+msgstr "Jäsenet voivat poistaa jäseniä tai siirtää muita jäseniä niiden puhekanavien välillä, joiden käyttöoikeudet heillä on."
+
+msgid "Allows members to edit and cancel events."
+msgstr "Jäsenet voivat muokata ja peruuttaa tapahtumia."
+
+msgid "Allows members to edit or remove custom emoji, stickers, and sounds in this server."
+msgstr "Jäsenet voivat muokata mukautettuja emojeja, tarroja ja ääniä tällä palvelimella ja poistaa niitä."
+
+msgid "Allows members to invite new people to this server via a direct invite link to this channel."
+msgstr "Jäsenet voivat kutsua uusia ihmisiä tälle palvelimelle tälle kanavalle lähetettävällä suoralla kutsulinkillä."
+
+msgid "Allows members to invite new people to this server."
+msgstr "Jäsenet voivat kutsua uusia ihmisiä palvelimelle."
+
+msgid "Allows members to join voice channels and hear others."
+msgstr "Jäsenet voivat liittyä puhekanaville ja kuunnella muita."
+
+msgid "Allows members to mute other members in voice channels for everyone."
+msgstr "Jäsenet voivat mykistää muita jäseniä puhekanavilla."
+
+msgid "Allows members to permanently ban and delete the message history of other members from this server."
+msgstr "Jäsenet voivat asettaa pysyviä porttikieltoja muille tämän palvelimen jäsenille ja poistaa heidän viestihistorioitaan."
+
+msgid "Allows members to pin or unpin any message in this channel."
+msgstr "Jäsenet voivat kiinnittää minkä tahansa viestin tähän kanavaan ja poistaa kanavan kiinnityksiä."
+
+msgid "Allows members to pin or unpin any message."
+msgstr "Jäsenet voivat kiinnittää minkä tahansa viestin ja poistaa kiinnityksiä."
+
+msgid "Allows members to read previous messages sent in channels. If this permission is disabled, members only see messages sent when they are online. This does not fully apply to threads and forum posts."
+msgstr "Jäsenet voivat lukea kanaville aiemmin lähetettyjä viestejä. Jos tämä käyttöoikeus poistetaan käytöstä, jäsenet näkevät vain viestit, jotka on lähetetty heidän ollessa online-tilassa. Tämä ei koske kaikilta osin ketjuja ja foorumiviestejä."
+
+msgid "Allows members to read previous messages sent in this channel. If this permission is disabled, members only see messages sent when they are online."
+msgstr "Jäsenet voivat lukea tälle kanavalle aiemmin lähetettyjä viestejä. Jos tämä käyttöoikeus poistetaan käytöstä, jäsenet näkevät vain viestit, jotka on lähetetty heidän ollessa online-tilassa."
+
+msgid "Allows members to rename, delete, close, and turn on slow mode for threads and posts. They can also view private threads."
+msgstr "Jäsenet voivat nimetä ketjuja ja foorumiviestejä uudelleen, poistaa niitä, sulkea niitä ja ottaa hidastetun tilan käyttöön niissä. He voivat myös tarkastella yksityisiä ketjuja."
+
+msgid "Allows members to rename, delete, close, and turn on slow mode for threads in this channel. They can also view private threads."
+msgstr "Jäsenet voivat tällä kanavalla nimetä ketjuja uudelleen, poistaa niitä, sulkea niitä ja ottaa hidastetun tilan käyttöön niissä. He voivat myös tarkastella yksityisiä ketjuja."
+
+msgid "Allows members to send messages in this channel without being affected by slowmode."
+msgstr "Antaa jäsenten lähettää viestejä tässä kanavassa ilman hidastetun tilan vaikutusta."
+
+msgid "Allows members to send messages in this channel."
+msgstr "Jäsenet voivat lähettää viestejä tälle kanavalle."
+
+msgid "Allows members to send messages without being affected by slowmode."
+msgstr "Antaa jäsenten lähettää viestejä ilman hidastetun tilan vaikutusta."
+
+msgid "Allows members to send sounds from server soundboard."
+msgstr "Salli jäsenten lähettää äänitallenteita palvelimen äänipankista."
+
+msgid "Allows members to send text-to-speech messages by starting a message with /tts. These messages can be heard by anyone focused on the channel."
+msgstr "Jäsenet voivat lähettää tekstistä puheeksi ‑viestejä aloittamalla viestin komennolla /tts. Kaikki kanavaa käyttävät jäsenet voivat kuulla tekstistä puheeksi ‑viestit."
+
+msgid "Allows members to send text-to-speech messages in this channel by starting a message with /tts. These messages can be heard by anyone focused on this channel."
+msgstr "Jäsenet voivat lähettää tekstistä puheeksi ‑viestejä tällä kanavalla aloittamalla viestin komennolla /tts. Kaikki kanavaa käyttävät jäsenet voivat kuulla tekstistä puheeksi ‑viestit."
+
+msgid "Allows members to send voice messages in this channel. Requires the \"Attach Files\" permission as well."
+msgstr "Jäsenet voivat lähettää ääniviestejä tällä kanavalla. Vaatii lisäksi Liitä tiedostoja ‑käyttöoikeuden."
+
+msgid "Allows members to send voice messages."
+msgstr "Jäsenet voivat lähettää ääniviestejä."
+
+msgid "Allows members to share their video, screen share, or stream a game in this server."
+msgstr "Jäsenet voivat jakaa videokuvaansa, käyttää ruudunjakoa tai striimata peliä tällä palvelimella."
+
+msgid "Allows members to speak in voice channels by simply talking. If this permission is disabled, members are required to use Push-to-talk. Good for controlling background noise or noisy members."
+msgstr "Jäsenet voivat puhua puhekanavilla yksinkertaisesti alkamalla puhua. Jos tämä käyttöoikeus poistetaan käytöstä, jäsenten on käytettävä puhumiseen radiopuhelintilaa. Tämä käyttöoikeus sopii hyvin taustahälyn ja äänekkäiden jäsenten pitämiseen kurissa."
+
+msgid "Allows members to talk in voice channels. If this permission is disabled, members are default muted until somebody with the “Mute Members” permission un-mutes them."
+msgstr "Jäsenet voivat puhua puhekanavilla. Jos tämä käyttöoikeus poistetaan käytöstä, jäsenet ovat oletusarvoisesti mykistettyinä, kunnes heidän mykistyksensä poistaa joku, jolla on Mykistä jäseniä ‑käyttöoikeus."
+
+msgid "Allows members to upload files or media in text channels."
+msgstr "Jäsenet voivat ladata tiedostoja tai mediasisältöä tekstikanaville."
+
+msgid "Allows members to upload files or media in this channel."
+msgstr "Jäsenet voivat ladata tiedostoja tai mediasisältöä tälle kanavalle."
+
+msgid "Allows members to use @everyone (everyone in the server) or @here (only online members in that channel). They can also @mention all roles, even if the role’s “Allow anyone to mention this role” permission is disabled."
+msgstr "Jäsenet voivat käyttää @everyone- (kaikki palvelimen jäsenet) ja @here-mainintoja (vain käytetyllä kanavalla olevat jäsenet). Lisäksi he voivat @mainita kaikki roolit, vaikka roolin Salli tämän roolin maininnat ‑asetus olisi pois käytöstä."
+
+msgid "Allows members to use @everyone or @here (only online members) in this channel. They can also @mention all roles in this channel, even if the role’s “Allow anyone to mention this role” permission is disabled."
+msgstr "Jäsenet voivat käyttää @everyone- ja @here-mainintoja (vain online-tilassa olevat jäsenet) tällä kanavalla. Lisäksi he voivat @mainita kaikki roolit tällä kanavalla, vaikka roolin Salli tämän roolin maininnat ‑asetus olisi pois käytöstä."
+
+msgid "Allows members to use Activities in this channel."
+msgstr "Jäsenet voivat käyttää toimintoja tällä kanavalla."
+
+msgid "Allows members to use commands from applications in this channel, including slash commands and context menu commands."
+msgstr "Jäsenet voivat käyttää tällä kanavalla sovellusten komentoja, kuten vinoviivakomentoja ja pikavalikkojen komentoja."
+
+msgid "Allows members to use commands from applications, including slash commands and context menu commands."
+msgstr "Jäsenet voivat käyttää sovellusten komentoja, kuten vinoviivakomentoja ja pikavalikkojen komentoja."
+
+msgid "Allows members to use emoji from other servers in this channel, if they’re a Discord Nitro member."
+msgstr "Jäsenet voivat käyttää muilta palvelimilta peräisin olevia emojeja tällä kanavalla, jos he ovat Discord Nitro ‑jäseniä."
+
+msgid "Allows members to use emoji from other servers, if they’re a Discord Nitro member."
+msgstr "Jäsenet voivat käyttää muilta palvelimilta peräisin olevia emojeja, jos he ovat Discord Nitro ‑jäseniä."
+
+msgid "Allows members to use sounds from other servers, if they're a Discord Nitro member."
+msgstr "Jäsenet voivat käyttää muilta palvelimilta peräisin olevia äänitallenteita, jos he ovat Discord Nitro ‑jäseniä."
+
+msgid "Allows members to use stickers from other servers in this channel, if they’re a Discord Nitro member."
+msgstr "Jäsenet voivat käyttää muilta palvelimilta peräisin olevia tarroja tällä kanavalla, jos he ovat Discord Nitro ‑jäseniä."
+
+msgid "Allows members to use stickers from other servers, if they’re a Discord Nitro member."
+msgstr "Jäsenet voivat käyttää muilta palvelimilta peräisin olevia tarroja, jos he ovat Discord Nitro ‑jäseniä."
+
+msgid "Allows members to view a record of who made which changes in this server."
+msgstr "Jäsenet voivat tarkistaa, ketkä ovat tehneet muutoksia palvelimeen."
+
+msgid "Allows members to view channels by default (excluding private channels)."
+msgstr "Jäsenet voivat oletusarvoisesti tarkastella kanavia (yksityiset kanavat pois lukien)."
+
+msgid "Allows members to view this channel by default."
+msgstr "Jäsenet voivat oletusarvoisesti tarkastella tätä kanavaa."
+
+msgid "Allows members to view this channel by default. Disabling this for @everyone will make this channel private."
+msgstr "Jäsenet voivat oletusarvoisesti tarkastella tätä kanavaa. Tämän oikeuden poistaminen @everyone-roolilta tekee tästä kanavasta yksityisen."
+
+msgid "Apps Permissions"
+msgstr "Sovellusten käyttöoikeudet"
+
+msgid "Ban Members"
+msgstr "Anna porttikieltoja jäsenille"
+
+msgid "Bypass Slowmode"
+msgstr "Ohita hidastettu tila"
+
+msgid "Change Nickname"
+msgstr "Muuta nimimerkkiä"
+
+msgid "Connect"
+msgstr "Yhdistä"
+
+msgid "Create Expressions"
+msgstr "Luo ilmauksia"
+
+msgid "Create Polls"
+msgstr "Kyselyjen luonti"
+
+msgid "Create Private Threads"
+msgstr "Luo yksityisiä ketjuja"
+
+msgid "Create Public Threads"
+msgstr "Luo julkisia ketjuja"
+
+msgid "Deafen Members"
+msgstr "Poista ääniä jäseniltä"
+
+msgid "Embed Links"
+msgstr "Upota linkkejä"
+
+msgid "Events Permissions"
+msgstr "Tapahtuman käyttöoikeudet"
+
+msgid "General Channel Permissions"
+msgstr "Yleiset kanavan käyttöoikeudet"
+
+msgid "General Server Permissions"
+msgstr "Yleiset palvelimen käyttöoikeudet"
+
+msgid "Joined Discord (Newest first)"
+msgstr "Liittynyt Discordiin (uusimmat ensin)"
+
+msgid "Joined Discord (Oldest first)"
+msgstr "Liittynyt Discordiin (vanhimmat ensin)"
+
+msgid "Kick will remove other members from this server. Kicked members will be able to rejoin if they have another invite. If the server enables Member Requirements, this permission enables the ability to approve or reject members who request to join."
+msgstr "Erottamalla voi poistaa jäseniä tältä palvelimelta. Erotetut jäsenet voivat liittyä takaisin, jos he saavat voimassa olevan uuden kutsun. Jos palvelin ottaa jäsenvaatimukset käyttöön, tämä käyttöoikeus oikeuttaa myös hyväksymään ja hylkäämään jäsenten liittymispyyntöjä."
+
+msgid "Kick, Approve, and Reject Members"
+msgstr "Jäsenien erottaminen ja jäsenhakemusten hyväksyntä ja hylkäys"
+
+msgid "Manage Channel"
+msgstr "Hallinnoi kanavaa"
+
+msgid "Manage Channels"
+msgstr "Hallinnoi kanavia"
+
+msgid "Manage Events"
+msgstr "Tapahtumien hallinta"
+
+msgid "Manage Expressions"
+msgstr "Ilmausten hallinta"
+
+msgid "Manage Nicknames"
+msgstr "Hallinnoi nimimerkkejä"
+
+msgid "Manage Permissions"
+msgstr "Hallinnoi käyttöoikeuksia"
+
+msgid "Manage Server"
+msgstr "Hallinnoi palvelinta"
+
+msgid "Manage Threads"
+msgstr "Hallinnoi ketjuja"
+
+msgid "Manage Threads and Posts"
+msgstr "Ketjujen ja viestien hallinta"
+
+msgid "Manage Webhooks"
+msgstr "Hallinnoi webhookeja"
+
+msgid "Member Since (Newest first)"
+msgstr "Jäsen alkaen (uusimmat ensin)"
+
+msgid "Member Since (Oldest first)"
+msgstr "Jäsen alkaen (vanhimmat ensin)"
+
+msgid "Membership Permissions"
+msgstr "Jäsenyyksien käyttöoikeudet"
+
+msgid "Move Members"
+msgstr "Siirrä jäseniä"
+
+msgid "Mute Members"
+msgstr "Mykistä jäseniä"
+
+msgid "Pin Messages"
+msgstr "Kiinnitä viestejä"
+
+msgid "Read Message History"
+msgstr "Lue viestihistoriaa"
+
+msgid "Send Messages"
+msgstr "Lähetä viestejä"
+
+msgid "Send Messages and Create Posts"
+msgstr "Lähetä viestejä ja luo foorumiviestejä"
+
+msgid "Send Messages in Threads"
+msgstr "Lähetä viestejä ketjuihin"
+
+msgid "Send Messages in Threads and Posts"
+msgstr "Lähetä viestejä ketjuihin ja foorumiviesteihin"
+
+msgid "Send Text-to-Speech Messages"
+msgstr "Lähetä tekstistä puheeksi ‑viestejä"
+
+msgid "Send Voice Messages"
+msgstr "Lähetä ääniviestejä"
+
+msgid "Set Voice Channel Status"
+msgstr "Aseta puhekanavan tila"
+
+msgid "Speak"
+msgstr "Puhu"
+
+msgid "Text Channel Permissions"
+msgstr "Tekstikanavan käyttöoikeudet"
+
+msgid "Timeout Members"
+msgstr "Aseta jäseniä jäähylle"
+
+msgid "Use Activities"
+msgstr "Käytä toimintoja"
+
+msgid "Use External Apps"
+msgstr "Käytä ulkoisia sovelluksia"
+
+msgid "Use External Emoji"
+msgstr "Käytä ulkoisia emojeja"
+
+msgid "Use External Sounds"
+msgstr "Käytä ulkoisia ääniä"
+
+msgid "Use Soundboard"
+msgstr "Käytä äänipankkia"
+
+msgid "Use Voice Activity"
+msgstr "Käytä puheentunnistusta"
+
+msgid "View Audit Log"
+msgstr "Katso valvontalokia"
+
+msgid "View Channel"
+msgstr "Näe kanava"
+
+msgid "View Channels"
+msgstr "Näytä kanavat"
+
+msgid "Voice Channel Permissions"
+msgstr "Puhekanavan käyttöoikeudet"
+
+msgid "When you put a user in timeout they will not be able to send messages in chat, reply within threads, react to messages, or speak in voice or Stage channels."
+msgstr "Kun asetat käyttäjän jäähylle, hän ei voi lähettää viestejä keskustelussa, vastata ketjuihin, reagoida viesteihin tai puhua puhe- tai esityskanavilla."
+
+msgid "account.active_account"
+msgstr "Aktiivinen tili"
+
+msgid "account.add_an_account"
+msgstr "Lisää tili"
+
+msgid "account.log_out"
+msgstr "Kirjaudu ulos"
+
+msgid "account.manage_accounts"
+msgstr "Hallinnoi tilejä"
+
 msgid "account.settings"
 msgstr "Asetukset"
 
+msgid "account.switch_accounts"
+msgstr "Vaihda tilejä"
+
+msgid "active_now.in_a_voice_channel"
+msgstr "Puhekanavalla"
+
+msgid "active_now.it_s_quiet_for_now"
+msgstr "Nyt on hiljaista..."
+
+msgid "app.screens.manage_privacy"
+msgstr "Yksityisyyden hallinta"
+
+msgid "app.screens.view_all_activity"
+msgstr "Näytä kaikki toiminta"
+
 msgid "bot_modal.choose_files"
 msgstr "Valitse tiedostot"
+
+msgid "bot_modal.make_a_selection"
+msgstr "Tee valinta"
+
+msgid "browse_channels.search_channels"
+msgstr "Hae kanavia"
+
+msgid "browse_channels.you_must_unfollow_this_category_to_add_o"
+msgstr "Sinun on peruttava tämän luokan seuraaminen, jos haluat lisätä tai poistaa tiettyjä kanavia."
+
+msgid "call.details.end_to_end_encrypted"
+msgstr "Päästä päähän ‑salattu"
+
+msgid "call.details.voice_privacy_code"
+msgstr "Puhekeskustelun yksityisyyskoodi"
+
+msgid "call.device.input"
+msgstr "Syöttölaite"
+
+msgid "call.device.output"
+msgstr "Ulostulolaite"
+
+msgid "call.device.voice_settings"
+msgstr "Ääniasetukset"
+
+msgid "call.dm.join_the_call"
+msgstr "Liity puheluun"
+
+msgid "call.dock.joining_voice"
+msgstr "Yhdistetään RTC"
+
+msgid "call.dock.reconnecting_voice"
+msgstr "Yhdistetään RTC"
+
+msgid "call.dock.voice_connected"
+msgstr "Äänet yhdistetty"
+
+msgid "call.dock.voice_disconnected"
+msgstr "Puheyhteys katkaistu"
+
+msgid "call.layout.listening"
+msgstr "Kuuntelee"
 
 msgid "call.layout.live"
 msgstr "LIVE"
@@ -15,23 +468,152 @@ msgstr "LIVE"
 msgid "call.layout.muted"
 msgstr "Mykistetty"
 
+msgid "call.person.user_volume"
+msgstr "Käyttäjän äänenvoimakkuus"
+
+msgid "call.share.source"
+msgstr "Lähde"
+
 msgid "call.share.switch"
 msgstr "vaihto"
+
+msgid "call.soundboard.soundboard_disabled_when_deafened"
+msgstr "Äänipankki on pois käytöstä, kun hiljennys on käytössä"
+
+msgid "call.soundboard.soundboard_disabled_when_server_muted"
+msgstr "Äänipankki on pois käytöstä, kun palvelin on mykistetty"
+
+msgid "channel_settings.add"
+msgstr "Lisää:"
+
+msgid "channel_settings.age_restricted_channel"
+msgstr "Ikärajoitettu kanava"
+
+msgid "channel_settings.by_making_a_category_private_only_select"
+msgstr "Kun teet luokasta yksityisen, vain valituilla jäsenillä ja rooleilla on oikeus tarkastella luokkaa. Tämä asetus välittyy automaattisesti tämän luokan linkitettyihin kanaviin."
+
+msgid "channel_settings.by_making_a_channel_private_only_select"
+msgstr "Kun teet kanavasta yksityisen, vain valituilla jäsenillä ja rooleilla on oikeus tarkastella kanavaa."
+
+msgid "channel_settings.by_making_a_channel_private_only_select_2"
+msgstr "Kun teet kanavasta yksityisen, vain valituilla rooleilla on oikeus tarkastella kanavaa tai muodostaa siihen yhteys."
+
+msgid "channel_settings.category_settings"
+msgstr "Luokka-asetukset"
+
+msgid "channel_settings.channel_permissions"
+msgstr "Kanavan oikeudet"
+
+msgid "channel_settings.delete_category"
+msgstr "Poista luokka"
+
+msgid "channel_settings.delete_permission_settings"
+msgstr "Poista oikeusasetukset"
+
+msgid "channel_settings.let_everyone_know_how_to_use_this_channe"
+msgstr "Kerro kaikille, miten tätä kanavaa käytetään."
+
+msgid "channel_settings.okay"
+msgstr "OK"
+
+msgid "channel_settings.pretty_sure_you_don_t_want_to_do_this"
+msgstr "Olemme melko varmoja, ettet halua tehdä tätä"
+
+msgid "channel_settings.private_category"
+msgstr "Yksityinen luokka"
+
+msgid "channel_settings.private_channel"
+msgstr "Yksityinen kanava"
+
+msgid "channel_settings.role_member"
+msgstr "Rooli/jäsen"
+
+msgid "channel_settings.slowmode_1h"
+msgstr "1 tunti"
+
+msgid "channel_settings.slowmode_2h"
+msgstr "2 tuntia"
+
+msgid "channel_settings.slowmode_6h"
+msgstr "6 tuntia"
+
+msgid "channel_settings.sync_now"
+msgstr "Synkronoi nyt"
+
+msgid "channel_settings.use_permissions_to_customize_who_can_do"
+msgstr "Määritä käyttöoikeuksien avulla, kuka voi tehdä mitäkin tässä luokassa."
+
+msgid "channel_settings.use_permissions_to_customize_who_can_do_2"
+msgstr "Määritä käyttöoikeuksien avulla, kuka voi tehdä mitäkin tällä kanavalla."
+
+msgid "common.1_hour"
+msgstr "1 tunti"
+
+msgid "common.4_hours"
+msgstr "4 tuntia"
+
+msgid "common.add_reaction"
+msgstr "Lisää reaktio"
 
 msgid "common.advanced"
 msgstr "Lisäasetukset"
 
+msgid "common.appearance"
+msgstr "Ulkoasu"
+
 msgid "common.block"
 msgstr "Estä"
+
+msgid "common.boost_perks"
+msgstr "Nostatuksen edut"
 
 msgid "common.cancel"
 msgstr "Peru"
 
+msgid "common.category_name"
+msgstr "Luokan nimi"
+
+msgid "common.change_banner"
+msgstr "Vaihda banneri"
+
+msgid "common.change_custom_status"
+msgstr "Vaihda mukautettu tila"
+
+msgid "common.change_server_icon"
+msgstr "Vaihda palvelinkuvake"
+
+msgid "common.channel"
+msgstr "Kanava"
+
+msgid "common.channel_name"
+msgstr "Kanavan nimi"
+
+msgid "common.click_to_add_a_note"
+msgstr "Lisää muistiinpano klikkaamalla"
+
 msgid "common.close"
 msgstr "Sulje"
 
+msgid "common.connecting"
+msgstr "Yhdistetään..."
+
+msgid "common.copied"
+msgstr "Kopioitu"
+
 msgid "common.copy"
 msgstr "Kopioi"
+
+msgid "common.copy_link"
+msgstr "Kopioi linkki"
+
+msgid "common.copy_user_id"
+msgstr "Kopioi käyttäjän tunniste"
+
+msgid "common.create_thread"
+msgstr "Luo ketju"
+
+msgid "common.custom_theme"
+msgstr "Mukautettu teema"
 
 msgid "common.dark"
 msgstr "Tumma"
@@ -39,8 +621,17 @@ msgstr "Tumma"
 msgid "common.default"
 msgstr "Oletus"
 
+msgid "common.default_permissions"
+msgstr "Oletusoikeudet"
+
 msgid "common.delete"
 msgstr "Poista"
+
+msgid "common.delete_message"
+msgstr "Poista viesti"
+
+msgid "common.delete_server"
+msgstr "Poista palvelin"
 
 msgid "common.edit"
 msgstr "Muokkaa"
@@ -48,8 +639,26 @@ msgstr "Muokkaa"
 msgid "common.emoji"
 msgstr "Emoji"
 
+msgid "common.end_poll_now"
+msgstr "Sulje kysely nyt"
+
+msgid "common.engagement"
+msgstr "Osallistaminen"
+
 msgid "common.exit_full_screen"
 msgstr "poistu koko näytön tilasta"
+
+msgid "common.forward"
+msgstr "Välitä"
+
+msgid "common.full_screen"
+msgstr "Kokoruututila"
+
+msgid "common.keep_current_permissions"
+msgstr "Säilytä nykyiset käyttöoikeudet"
+
+msgid "common.leave_voice"
+msgstr "Poistu puhekanavalta"
 
 msgid "common.light"
 msgstr "Vaalea"
@@ -57,8 +666,14 @@ msgstr "Vaalea"
 msgid "common.link"
 msgstr "linkki"
 
+msgid "common.mark_unread"
+msgstr "Merkitse lukemattomaksi"
+
 msgid "common.medium"
 msgstr "Keskivahva"
+
+msgid "common.member_since"
+msgstr "Jäsen alkaen"
 
 msgid "common.mute"
 msgstr "äänetön"
@@ -73,7 +688,7 @@ msgid "common.never"
 msgstr "Ei koskaan"
 
 msgid "common.new"
-msgstr "UUSI"
+msgstr "UUTTA"
 
 msgid "common.next"
 msgstr "Seuraava"
@@ -81,23 +696,80 @@ msgstr "Seuraava"
 msgid "common.none"
 msgstr "Ei mitään"
 
+msgid "common.note_only_visible_to_you"
+msgstr "Muistiinpano (näkyy vain sinulle)"
+
 msgid "common.off"
 msgstr "Pois päältä"
+
+msgid "common.only_mentions"
+msgstr "Pelkästään @maininnat"
 
 msgid "common.open"
 msgstr "avata"
 
+msgid "common.password"
+msgstr "Salasana"
+
 msgid "common.preview"
 msgstr "ESIKATSELU"
+
+msgid "common.reconnect"
+msgstr "Yhdistä uudelleen"
+
+msgid "common.reply"
+msgstr "Vastaa"
+
+msgid "common.roles_2"
+msgstr "Roolit"
+
+msgid "common.safety_setup"
+msgstr "Turvallisuusasetukset"
 
 msgid "common.search"
 msgstr "haku"
 
+msgid "common.searching"
+msgstr "Haetaan..."
+
 msgid "common.send"
 msgstr "Lähetä"
 
+msgid "common.sending"
+msgstr "Lähetetään..."
+
+msgid "common.server_profile"
+msgstr "Palvelinprofiili"
+
+msgid "common.server_settings"
+msgstr "Palvelinasetukset"
+
+msgid "common.set_a_custom_status"
+msgstr "Aseta mukautettu tila"
+
 msgid "common.show_more"
 msgstr "Näytä lisää"
+
+msgid "common.soundboard"
+msgstr "Äänipankki"
+
+msgid "common.sounds"
+msgstr "Äänet"
+
+msgid "common.stop_watching"
+msgstr "Lopeta katselu"
+
+msgid "common.sync_permissions"
+msgstr "Synkronoi käyttöoikeudet"
+
+msgid "common.sync_permissions_2"
+msgstr "Synkronoidaanko käyttöoikeudet?"
+
+msgid "common.threads"
+msgstr "Ketjut"
+
+msgid "common.transfer_ownership"
+msgstr "Siirrä omistajuus"
 
 msgid "common.turn_off_camera"
 msgstr "Sammuta kamera"
@@ -111,20 +783,230 @@ msgstr "Tuntematon"
 msgid "common.unmute"
 msgstr "peru mykistys"
 
+msgid "common.upload_emoji"
+msgstr "Lataa emoji palvelimelle"
+
+msgid "common.upload_sticker"
+msgstr "Lähetä tarra palvelimelle"
+
+msgid "common.watch_stream"
+msgstr "Katso striimi"
+
+msgid "common.wishlist"
+msgstr "Toivelista"
+
+msgid "common.you_cannot_modify_this_permission_becaus"
+msgstr "Et voi muokata tätä oikeutta, koska yhdellekään rooleistasi ei ole sitä."
+
+msgid "composer.cancel_reply"
+msgstr "Peruuta vastaus"
+
+msgid "composer.create_poll"
+msgstr "Luo kysely"
+
 msgid "composer.cut"
 msgstr "Leikkaa"
 
+msgid "composer.more_message_options"
+msgstr "Lisää viestivaihtoehtoja"
+
 msgid "composer.more_options"
-msgstr "lisäasetukset"
+msgstr "Lisää vaihtoehtoja"
+
+msgid "composer.open_gif_picker"
+msgstr "Avaa GIF-valitsin"
+
+msgid "composer.open_sticker_picker"
+msgstr "Avaa tarravalitsin"
 
 msgid "composer.paste"
 msgstr "Liitä"
 
+msgid "composer.paste_plain"
+msgstr "Liitä perustekstinä"
+
 msgid "composer.select_all"
 msgstr "Valitse kaikki"
 
+msgid "composer.send_message_button"
+msgstr "Lähetä viesti -painike"
+
+msgid "composer.slash_commands"
+msgstr "Vinoviivakomennot"
+
+msgid "composer.spell_languages"
+msgstr "Kielet"
+
+msgid "composer.spellcheck"
+msgstr "Oikoluku"
+
+msgid "composer.upload_a_file"
+msgstr "Lähetä tiedosto palvelimelle"
+
+msgid "composer.use_apps"
+msgstr "Käytä sovelluksia"
+
+msgid "composer.you_do_not_have_permission_to_send_messa"
+msgstr "Sinulla ei ole oikeuksia lähettää viestejä tällä kanavalla."
+
+msgid "connecting.connection_problems_let_us_know"
+msgstr "Onko sinulla yhteysongelmia? Ota meihin yhteyttä!"
+
+msgid "connecting.did_you_know"
+msgstr "Tiesitkö tämän"
+
+msgid "connecting.tip.a_red_mic_icon_means_that"
+msgstr "Punainen mikrofonikuvake tarkoittaa, että palvelimen ylläpitäjä on mykistänyt kyseisen henkilön."
+
+msgid "connecting.tip.adjust_color_saturation_in_accessibility_settings"
+msgstr "Säädä värikylläisyyttä helppokäyttöisyysasetuksissa."
+
+msgid "connecting.tip.change_each_participants_volume_by_right"
+msgstr "Voit muuttaa osallistujien äänenvoimakkuutta puhelun aikana napsauttamalla heitä hiiren kakkospainikkeella."
+
+msgid "connecting.tip.change_text_to_speech_speed_in"
+msgstr "Vaihda tekstistä puheeksi ‑nopeutta helppokäyttöisyysasetuksista."
+
+msgid "connecting.tip.characters_like_and_will_narrow_quick"
+msgstr "Merkit kuten @, #, ! ja * kaventavat pikavaihtajan tuloksia."
+
+msgid "connecting.tip.click_a_server_name_in_the"
+msgstr "Klikkaamalla palvelimen nimeä emojivalitsimessa voit piilottaa kyseisen palvelimen emojit."
+
+msgid "connecting.tip.click_the_compass_in_your_server"
+msgstr "Voit etsiä uusia palvelimia napsauttamalla palvelinluettelon kompassikuvaketta."
+
+msgid "connecting.tip.click_your_avatar_in_the_lower"
+msgstr "Voit asettaa mukautetun tilan napsauttamalla vasemmassa alakulmassa näkyvää avatariasi."
+
+msgid "connecting.tip.customize_discords_appearance_in_the_user"
+msgstr "Discordin ulkoasua voi mukauttaa käyttäjäasetusvalikossa."
+
+msgid "connecting.tip.discord_started_as_a_game_company"
+msgstr "Discord aloitti peliyhtiönä, joka valmisti mobiilipelin nimeltä Fates Forever."
+
+msgid "connecting.tip.discord_was_almost_called_bonfire_before"
+msgstr "Ennen kuin päädyimme nimeen Discord, yksi nimivaihtoehdoistamme oli Bonfire. Sen oli tarkoitus olla mukava ja leppoisa."
+
+msgid "connecting.tip.discord_was_almost_called_wyvern_before"
+msgstr "Ennen kuin päädyimme nimeen Discord, yksi nimivaihtoehdoistamme oli Wyvern. Emme kyllä kersku sillä..."
+
+msgid "connecting.tip.discords_official_birthday_is_may_13"
+msgstr "Discordin virallinen syntymäpäivä on 13.5.2015."
+
+msgid "connecting.tip.drag_and_drop_servers_on_top"
+msgstr "Voit luoda palvelinkansioita vetämällä ja pudottamalla palvelimia toistensa päälle."
+
+msgid "connecting.tip.group_dms_can_have_up_to"
+msgstr "Ryhmäkeskusteluissa voi olla enintään 10 jäsentä."
+
+msgid "connecting.tip.hide_muted_channels_in_a_server"
+msgstr "Voit piilottaa palvelimen mykistetyt kanavat napsauttamalla palvelimen nimeä hiiren kakkospainikkeella."
+
+msgid "connecting.tip.highlight_text_in_your_chat_bar"
+msgstr "Valitse tekstiä keskusteluriviltä, niin voit lihavoida ja kursivoida tekstin tai muotoilla sitä muutoin."
+
+msgid "connecting.tip.hover_a_gif_and_click_the"
+msgstr "Voit tallentaa GIF-kuvan suosikkeihisi pitämällä hiiren osoitinta kuvan päällä ja napsauttamalla tähteä."
+
+msgid "connecting.tip.in_discords_early_days_light_theme"
+msgstr "Discordin alkuaikoina käytössä oli vain vaalea teema. Tumma teema otettiin käyttöön vasta elokuussa 2015."
+
+msgid "connecting.tip.in_the_ancient_days_discord_started"
+msgstr "Muinaisina aikoina Discord sai alkunsa vain selaimessa toimivana sovelluksena."
+
+msgid "connecting.tip.link_your_favorite_social_media_accounts"
+msgstr "Voit yhdistää eniten käyttämäsi some-tilit yhteysasetuksissa."
+
+msgid "connecting.tip.make_images_accessible_to_everyone_add"
+msgstr "Tee kuvista helppokäyttöisiä kaikille. Lisää kuvaus lataukseen."
+
+msgid "connecting.tip.make_roles_with_unique_colors_easier"
+msgstr "Tee roolien yksilöllisistä väreistä helpompilukuisia helppokäyttöisyysasetuksissa."
+
+msgid "connecting.tip.no_keyboard_enable_the_send_message"
+msgstr "Puuttuuko näppäimistö? Ota Lähetä viesti ‑painike käyttöön ulkoasuasetuksista, niin voit keskustella."
+
+msgid "connecting.tip.our_mascot_wumpus_was_originally_created"
+msgstr "Maskottimme Wumpus kehitettiin alun perin hahmoksi, jolla ei ollut lainkaan kavereita :("
+
+msgid "connecting.tip.our_old_partner_mascot_was_an"
+msgstr "Vanha kumppanimaskottimme oli tonttu nimeltä Springle. Hän jäi äskettäin eläkkeelle."
+
+msgid "connecting.tip.pick_light_or_dark_theme_in"
+msgstr "Valitse vaalea tai tumma teema ulkoasuasetuksista."
+
+msgid "connecting.tip.right_click_to_pin_messages_in"
+msgstr "Voit tallentaa viestejä kiinnittämällä ne kanavalle tai yksityiskeskusteluun."
+
+msgid "connecting.tip.scale_chat_font_size_in_accessibility"
+msgstr "Säädä keskustelun fonttikokoa helppokäyttöisyysasetuksissa."
+
+msgid "connecting.tip.share_what_youre_playing_by_using"
+msgstr "Pelitila-asetusten avulla voit valita, haluatko muiden käyttäjien näkevän, mitä milloinkin pelaat."
+
+msgid "connecting.tip.the_character_on_our_404_page"
+msgstr "404-sivullamme seikkailevan robottihamsterin nimi on Nelly."
+
+msgid "connecting.tip.the_top_most_role_for_a"
+msgstr "Käyttäjän väri määräytyy hänen ylimpänä olevan roolinsa mukaan."
+
+msgid "connecting.tip.there_are_a_bunch_of_hidden"
+msgstr "Sovelluksessamme on \"pääsiäismunia\" eli piilotettuja juttuja, jotka tapahtuvat, kun napsautat oikeaa kohtaa..."
+
+msgid "connecting.tip.theres_a_very_small_and_we"
+msgstr "On olemassa erittäin pieni – siis todella äärimmäisen pieni – mahdollisuus, että saat salaisen soittoäänen, kun soitat jollekin henkilölle. Onnea matkaan!"
+
+msgid "connecting.tip.turn_off_animations_with_reduced_motion"
+msgstr "Poista animaatiot käytöstä helppokäyttöisyysasetusten Hillityt liikkeet ‑asetuksella."
+
+msgid "connecting.tip.type_a_plus_sign_before_an"
+msgstr "Voit muuttaa emojin reaktioksi kirjoittamalla sen eteen plusmerkin."
+
+msgid "connecting.tip.type_gif_anything_to_find_a"
+msgstr "Voit etsiä aiheeseen liittyvän GIF-kuvan kirjoittamalla /gif + aihe."
+
+msgid "connecting.tip.we_came_up_with_the_idea"
+msgstr "Saimme idean Discord Nitrosta aamiaisperunoita nauttiessamme."
+
+msgid "connecting.tip.you_can_create_channel_categories_to"
+msgstr "Voit luoda kanavaluokkia kanaviesi ryhmittelemistä ja järjestelemistä varten."
+
+msgid "connecting.tip.you_can_drag_and_drop_files"
+msgstr "Voit ladata tiedostoja Discordiin vetämällä ja pudottamalla."
+
+msgid "connecting.tip.you_can_join_up_to_100"
+msgstr "Voit liittyä enintään 100 palvelimelle ja Nitro-tilaajana enintään 200 palvelimelle!"
+
+msgid "connecting.tip.you_can_temporarily_mute_a_server"
+msgstr "Voit mykistää palvelimen tai kanavan tilapäisesti napsauttamalla sitä hiiren kakkospainikkeella."
+
+msgid "connecting.tip.you_can_type_nick_to_quickly"
+msgstr "Voit vaihtaa nimimerkkisi palvelimella nopeasti kirjoittamalla /nick."
+
+msgid "connecting.tip.you_can_type_tableflip_and_unflip"
+msgstr "Voit piristää viestejäsi kirjoittamalla niihin /tableflip ja /unflip."
+
+msgid "connecting.tip.you_can_type_to_view_bot"
+msgstr "Kun kirjoitat vinoviivan /, näet bottikomennot ja muut sisäiset komennot"
+
+msgid "connecting.tip.you_can_use_streamer_mode_to"
+msgstr "Käyttämällä striimaustilaa voit piilottaa henkilökohtaiset tietosi striimauksen aikana."
+
+msgid "connecting.tweet_us"
+msgstr "Twiittaa meille"
+
+msgid "contacts.add.description"
+msgstr "Voit lisätä kavereita heidän Discord-käyttäjänimensä avulla."
+
+msgid "contacts.header.new_group_dm"
+msgstr "Uusi ryhmäkeskustelu"
+
 msgid "contacts.requests.new"
 msgstr "UUSI"
+
+msgid "dialogs.are_you_sure_you_want_to_delete_this_mes"
+msgstr "Haluatko varmasti poistaa tämän viestin?"
 
 msgid "dialogs.go_back"
 msgstr "Takaisin"
@@ -132,26 +1014,446 @@ msgstr "Takaisin"
 msgid "edit.cancel"
 msgstr "Peru"
 
+msgid "emoji.flags"
+msgstr "Liput"
+
 msgid "emoji.food_drink"
 msgstr "Ruoka ja juoma"
+
+msgid "emoji.objects"
+msgstr "Esineet"
+
+msgid "emoji.symbols"
+msgstr "Symbolit"
+
+msgid "forum.add_tags"
+msgstr "Lisää tunnisteita"
+
+msgid "forum.date_posted"
+msgstr "Julkaisupäivä"
+
+msgid "forum.enter_a_message"
+msgstr "Kirjoita viesti..."
+
+msgid "forum.new_post"
+msgstr "Uusi viesti"
+
+msgid "forum.original_message_was_deleted"
+msgstr "Alkuperäinen viesti on poistettu"
+
+msgid "forum.post_guidelines"
+msgstr "Julkaisusäännöt"
+
+msgid "forum.sort_and_view"
+msgstr "Lajittele ja näytä"
+
+msgid "forum.sort_by"
+msgstr "Lajitteluperuste"
+
+msgid "forum.title"
+msgstr "Otsikko"
+
+msgid "forward.add_an_optional_message"
+msgstr "Lisää valinnainen viesti..."
+
+msgid "forward.forward_to"
+msgstr "Välitä kohteeseen"
+
+msgid "forward.select_where_you_want_to_share_this_mess"
+msgstr "Valitse, mihin haluat jakaa tämän viestin."
+
+msgid "forward.we_searched_far_and_wide_unfortunately_n"
+msgstr "Haimme parhaamme mukaan. Valitettavasti mitään ei löytynyt."
 
 msgid "found.jump"
 msgstr "siirry"
 
+msgid "gradient.aurora"
+msgstr "Revontuli"
+
+msgid "gradient.blurple_twilight"
+msgstr "Sinipurppurainen hämärä"
+
+msgid "gradient.chroma_glow"
+msgstr "Kromahehku"
+
+msgid "gradient.citrus_sherbert"
+msgstr "Sitruunasorbetti"
+
+msgid "gradient.cotton_candy"
+msgstr "Hattara"
+
+msgid "gradient.crimson_moon"
+msgstr "Karmiininpunainen kuu"
+
+msgid "gradient.desert_khaki"
+msgstr "Aavikkokhaki"
+
+msgid "gradient.forest"
+msgstr "Metsä"
+
+msgid "gradient.hanami"
+msgstr "Hanami"
+
+msgid "gradient.lofi_vibes"
+msgstr "LoFi-vibat"
+
+msgid "gradient.mars"
+msgstr "Mars"
+
+msgid "gradient.memory_lane"
+msgstr "Muistojen kuja"
+
+msgid "gradient.midnight_blurple"
+msgstr "Keskiyön sinipurppura"
+
+msgid "gradient.mint_apple"
+msgstr "Minttuinen omena"
+
+msgid "gradient.neon_nights"
+msgstr "Neonyöt"
+
+msgid "gradient.retro_raincloud"
+msgstr "Retro sadepilvi"
+
+msgid "gradient.retro_storm"
+msgstr "Retromyrsky"
+
 msgid "gradient.sepia"
 msgstr "Seepia"
+
+msgid "gradient.strawberry_lemonade"
+msgstr "Mansikkalimonadi"
+
+msgid "gradient.under_the_sea"
+msgstr "Merenalainen"
+
+msgid "gradient.vice_city_theme"
+msgstr "Vice City -teema"
+
+msgid "header.join_voice_call"
+msgstr "Liity äänipuheluun"
+
+msgid "header.start_video_call"
+msgstr "Aloita videopuhelu"
+
+msgid "header.start_voice_call"
+msgstr "Aloita äänipuhelu"
+
+msgid "header_popovers.add_to_group"
+msgstr "Lisää ryhmään"
+
+msgid "header_popovers.no_recent_messages"
+msgstr "Ei viimeaikaisia viestejä"
+
+msgid "header_popovers.pinned_messages"
+msgstr "Kiinnitetyt viestit"
+
+msgid "header_popovers.protip"
+msgstr "Vinkki:"
+
+msgid "header_popovers.search_for_thread_name"
+msgstr "Etsi ketjun nimeä"
+
+msgid "header_popovers.stay_focused_on_a_conversation_with_a_th"
+msgstr "Pidä keskustelu keskiössä ketjun, tilapäisen tekstikanavan, avulla."
+
+msgid "header_popovers.there_are_no_threads"
+msgstr "Ketjuja ei ole."
+
+msgid "header_popovers.this_channel_doesn_t_have_any_pinned_mes"
+msgstr "Tällä kanavalla ei ole\nkiinnitettyjä viestejä... vielä."
+
+msgid "header_popovers.this_conversation_doesn_t_have_any_pinne"
+msgstr "Tässä yksityisviestissä ei ole\nkiinnitettyjä viestejä... vielä."
+
+msgid "header_popovers.users_with_pin_messages_can_pin_from_menu"
+msgstr "Käyttäjät, joilla on Kiinnitä viestejä ‑käyttöoikeus, voivat kiinnittää viestejä niiden pikavalikosta käsin."
+
+msgid "image_viewer.save_video"
+msgstr "Tallenna video"
+
+msgid "keybinds.any_key"
+msgstr "Mikä tahansa näppäin"
+
+msgid "keybinds.escape"
+msgstr "Esc"
+
+msgid "keybinds.hold_to_temporarily_disable_your_microph"
+msgstr "Kun pidät tätä painettuna, niin puheentunnistustilassa oleva mikrofonisi on tilapäisesti pois käytöstä."
+
+msgid "keybinds.hold_to_temporarily_enable_your_micropho"
+msgstr "Kun pidät tätä painettuna, niin radiopuhelintilassa oleva mikrofonisi aktivoituu."
+
+msgid "keybinds.push_to_mute"
+msgstr "Mykistysnäppäin"
+
+msgid "keybinds.push_to_talk_normal"
+msgstr "Radiopuhelintila (normaali)"
+
+msgid "keybinds.this_action_doesn_t_do_anything_please_c"
+msgstr "Tämä toiminto ei tee mitään! Ole hyvä ja valitse jokin toiminto pudotusvalikosta."
+
+msgid "keybinds.toggle_deafen"
+msgstr "Vaihda hiljennystila"
+
+msgid "keybinds.toggle_mute"
+msgstr "Vaihda mykistystila"
+
+msgid "keybinds.toggle_to_switch_between_push_to_talk_an"
+msgstr "Vaihda radiopuhelin- ja puheentunnistustilojen välillä."
+
+msgid "keybinds.toggle_vad"
+msgstr "Vaihda puheentunnistustila"
+
+msgid "keybinds.toggle_your_microphone_s_transmission_on"
+msgstr "Ota mikrofonisi lähetys käyttöön tai poista se käytöstä."
+
+msgid "keybinds.toggle_your_speaker_s_playback_on_and_of"
+msgstr "Vaihda kaiuttimiesi äänentoisto päälle tai pois päältä. Tämä poistaa myös mikrofonisi käytöstä, kun hiljennys on käytössä."
+
+msgid "keybinds.unassigned"
+msgstr "Ei määritetty"
+
+msgid "looks.app"
+msgstr "APPI"
+
+msgid "members.hide_activity_cards"
+msgstr "Piilota toimintakortit"
+
+msgid "menus.copy_message_id"
+msgstr "Kopioi viestin tunniste"
+
+msgid "menus.copy_message_link"
+msgstr "Kopioi viestilinkki"
+
+msgid "menus.create_thread"
+msgstr "Luo ketju"
+
+msgid "menus.delete_message"
+msgstr "Poista viesti"
+
+msgid "menus.edit_message"
+msgstr "Muokkaa viestiä"
+
+msgid "menus.forward"
+msgstr "Välitä"
+
+msgid "menus.pin_message"
+msgstr "Kiinnitä viesti"
+
+msgid "menus.report_message"
+msgstr "Ilmianna viesti"
+
+msgid "menus.view_reactions"
+msgstr "Näytä reaktiot"
+
+msgid "menus.view_thread"
+msgstr "Näytä ketju"
 
 msgid "message.attachments.download"
 msgstr "Lataa"
 
+msgid "message.cancel_upload"
+msgstr "Peruuta lataus palvelimelle"
+
+msgid "message.forwarded"
+msgstr "Välitetty"
+
+msgid "message.op"
+msgstr "AJ"
+
 msgid "message.show_less"
 msgstr "Näytä vähemmän"
+
+msgid "message.the_application_did_not_respond"
+msgstr "Sovellus ei vastannut"
 
 msgid "mfa.confirm"
 msgstr "Vahvista"
 
+msgid "mfa.multi_factor_authentication"
+msgstr "Monivaiheinen todennus"
+
+msgid "mfa.resend_code"
+msgstr "Lähetä koodi uudestaan"
+
+msgid "mfa.slow_down_are_you_sure"
+msgstr "Ota rauhassa! Oletko varma?"
+
+msgid "mfa.use_a_backup_code"
+msgstr "Käytä varakoodia"
+
+msgid "mfa.use_a_code_sent_to_your_phone"
+msgstr "Käytä puhelimeesi lähetettyä koodia"
+
+msgid "mfa.use_a_passkey_or_security_key"
+msgstr "Käytä pääsykoodia tai suojausavainta"
+
+msgid "mfa.use_your_authenticator_app"
+msgstr "Käytä todennussovellusta"
+
+msgid "mfa.use_your_password"
+msgstr "Käytä salasanaasi"
+
+msgid "mfa.verify_with_something_else"
+msgstr "Todenna jollakin muulla"
+
+msgid "new_dm.create_dm"
+msgstr "Luo yksityisviesti"
+
+msgid "notice.voice_disconnected_elsewhere"
+msgstr "Ääniyhteytesi on katkaistu, koska muodostit yhteyden toisesta sijainnista."
+
+msgid "person_menu.don_t_ask_again"
+msgstr "Älä kysy uudelleen"
+
+msgid "person_menu.enjoy_this_moment_then_jump_in_when_you"
+msgstr "Nauti hetkestä. Ja hyppää mukaan heti, kun olet valmis."
+
 msgid "person_menu.note"
 msgstr "huom."
+
+msgid "person_menu.only_visible_to_you"
+msgstr "Näkyy vain sinulle"
+
+msgid "person_menu.ready_to_start_a_call"
+msgstr "Oletko valmis aloittaman puhelun?"
+
+msgid "person_menu.start_call"
+msgstr "Aloita puhelu"
+
+msgid "picker.emoji.find_the_perfect_emoji"
+msgstr "Löydä täydellinen emoji"
+
+msgid "picker.emoji.find_the_perfect_reaction"
+msgstr "Löydä täydellinen reaktio"
+
+msgid "picker.gifs.no_favorite_gifs_match_your_search"
+msgstr "Mikään suosikki-GIF ei vastaa hakuasi."
+
+msgid "picker.gifs.no_gifs_match_your_search"
+msgstr "Mikään GIF ei vastaa hakuasi."
+
+msgid "picker.gifs.search_klipy"
+msgstr "Etsi Klipystä"
+
+msgid "picker.gifs.trending_gifs"
+msgstr "Trendaavat GIFit"
+
+msgid "picker.gifs.your_perfect_gif_is_in_another_castle_tr"
+msgstr "Täydellinen GIFisi on toisessa linnassa. Kokeile jotain seuraavista avainsanaehdotuksista!"
+
+msgid "picker.kit.gifs"
+msgstr "GIFit"
+
+msgid "picker.stickers.find_the_perfect_sticker"
+msgstr "Löydä täydellinen tarra"
+
+msgid "place_menus.close_all_folders"
+msgstr "Sulje kaikki kansiot"
+
+msgid "place_menus.close_dm"
+msgstr "Sulje yksityisviesti"
+
+msgid "place_menus.collapse_all_categories"
+msgstr "Kutista kaikki luokat"
+
+msgid "place_menus.collapse_category"
+msgstr "Kutista luokka"
+
+msgid "place_menus.copy_category_id"
+msgstr "Kopioi luokan tunnus"
+
+msgid "place_menus.copy_channel_id"
+msgstr "Kopioi kanavan tunniste"
+
+msgid "place_menus.copy_link"
+msgstr "Kopioi linkki"
+
+msgid "place_menus.copy_server_icon_link"
+msgstr "Kopioi palvelinkuvakkeen kuvalinkki"
+
+msgid "place_menus.copy_server_id"
+msgstr "Kopioi palvelimen tunniste"
+
+msgid "place_menus.copy_server_info"
+msgstr "Kopioi palvelimen tiedot"
+
+msgid "place_menus.copy_user_id"
+msgstr "Kopioi käyttäjän tunniste"
+
+msgid "place_menus.create_event"
+msgstr "Luo tapahtuma"
+
+msgid "place_menus.edit_channel"
+msgstr "Muokkaa kanavaa"
+
+msgid "place_menus.for_15_minutes"
+msgstr "15 minuutiksi"
+
+msgid "place_menus.for_1_hour"
+msgstr "Yhdeksi tunniksi"
+
+msgid "place_menus.hide_muted_channels"
+msgstr "Piilota mykistetyt kanavat"
+
+msgid "place_menus.mark_folder_as_read"
+msgstr "Merkitse kansio luetuksi"
+
+msgid "place_menus.mention"
+msgstr "Mainitse"
+
+msgid "place_menus.move_to"
+msgstr "Siirrä kohteeseen"
+
+msgid "place_menus.mute_category"
+msgstr "Mykistä luokka"
+
+msgid "place_menus.mute_channel"
+msgstr "Mykistä kanava"
+
+msgid "place_menus.mute_conversation"
+msgstr "Mykistä keskustelu"
+
+msgid "place_menus.mute_server"
+msgstr "Mykistä palvelin"
+
+msgid "place_menus.mute_soundboard"
+msgstr "Mykistä äänipankki"
+
+msgid "place_menus.nothing"
+msgstr "Ei mitään"
+
+msgid "place_menus.privacy_settings"
+msgstr "Yksityisyysasetukset"
+
+msgid "place_menus.profile"
+msgstr "Profiili"
+
+msgid "place_menus.start_call"
+msgstr "Aloita puhelu"
+
+msgid "place_menus.unmute_category"
+msgstr "Poista luokan mykistys"
+
+msgid "place_menus.unmute_channel"
+msgstr "Poista kanavan mykistys"
+
+msgid "place_menus.unmute_conversation"
+msgstr "Poista keskustelun mykistys"
+
+msgid "place_menus.unmute_server"
+msgstr "Poista palvelimen mykistys"
+
+msgid "place_menus.until_i_turn_it_back_on"
+msgstr "Kunnes otan sen uudelleen käyttöön"
+
+msgid "place_menus.use_category_default"
+msgstr "Käytä luokan oletusasetuksia"
+
+msgid "place_menus.use_server_default"
+msgstr "Käytä palvelimen oletusasetuksia"
 
 msgid "playback.pause"
 msgstr "tauko"
@@ -159,50 +1461,1517 @@ msgstr "tauko"
 msgid "playback.play"
 msgstr "toista"
 
+msgid "polls.go_back_to_vote"
+msgstr "Palaa äänestykseen"
+
+msgid "polls.poll_closed"
+msgstr "Kysely suljettu"
+
+msgid "polls.remove_vote"
+msgstr "Poista ääni"
+
+msgid "polls.select_one_answer"
+msgstr "Valitse yksi vastaus"
+
+msgid "polls.select_one_or_more_answers"
+msgstr "Valitse yksi tai useampi vastaus"
+
+msgid "polls.show_results"
+msgstr "Näytä tulokset"
+
+msgid "polls.view_original_message_to_interact"
+msgstr "Käsittelemällä katsomalla alkuperäinen viesti"
+
+msgid "polls.vote"
+msgstr "Äänestä"
+
+msgid "preview.channel.announcements"
+msgstr "tiedotteet"
+
+msgid "preview.channel.games"
+msgstr "pelit"
+
+msgid "preview.channel.general"
+msgstr "yleinen"
+
+msgid "preview.poll.racing"
+msgstr "Kilpa-autoilu"
+
+msgid "preview.you"
+msgstr "Sinä"
+
+msgid "profile.body.last_seen"
+msgstr "Viimeksi nähty"
+
 msgid "profile.body.more_actions"
 msgstr "Lisää toimintoja"
+
+msgid "profile.card.add_pronouns"
+msgstr "Lisää persoonapronominit"
+
+msgid "profile.card.add_your_pronouns"
+msgstr "Lisää persoonapronominisi"
+
+msgid "profile.card.bio"
+msgstr "Tietoja minusta"
+
+msgid "profile.card.customize_your_profile_for_every_server"
+msgstr "Mukauta profiiliasi joka palvelimella erilaisilla räätälöinneillä avatar-koristeista biografiaan. Vain Nitrolla"
+
+msgid "profile.card.don_t_forget_to_save_your_changes"
+msgstr "Muista tallentaa tekemäsi muutokset!"
+
+msgid "profile.card.make_unique_profiles_for_each_server"
+msgstr "Tee yksilölliset profiilit joka palvelimelle"
+
+msgid "profile.card.upgrade_nitro"
+msgstr "Päivitä Nitroon"
+
+msgid "profile.editor.avatar_decoration"
+msgstr "Avatar ja koristeet"
+
+msgid "profile.editor.effect_frame"
+msgstr "Profiilitehoste ja kehys"
+
+msgid "profile.editor.main_profile"
+msgstr "Pääprofiili"
+
+msgid "profile.editor.unsaved_changes"
+msgstr "Nyt varoen – sinulla on tallentamattomia muutoksia!"
+
+msgid "profile.face.game_collection"
+msgstr "Pelikokoelma"
 
 msgid "profile.full.application"
 msgstr "sovellus"
 
+msgid "profile.full.clips_gallery"
+msgstr "Leikegalleria"
+
+msgid "profile.full.connect_your_accounts_to_share_your_in_g"
+msgstr "Yhdistä tilisi, niin voit jakaa tiedon pelinsisäisestä tilastasi ja toiminnastasi. Valitset itse, mitä tilatietoja jaat."
+
+msgid "profile.full.current_activity"
+msgstr "Nykyinen toiminta"
+
+msgid "profile.full.favorite_game"
+msgstr "Suosikkipeli"
+
+msgid "profile.full.games_i_like"
+msgstr "Minulle mieluiset pelit"
+
+msgid "profile.full.games_in_rotation"
+msgstr "Kierrossa olevat pelit"
+
+msgid "profile.full.looks_like_this_profile_is_still_a_work"
+msgstr "Tämä profiili vaikuttaa olevan vielä keskeneräinen – lähetä viesti ja tervehdi!"
+
+msgid "profile.full.no_mutual_friends_yet_perfect_time_to_ma"
+msgstr "Ei yhteisiä kavereita vielä – eli täydellinen tilaisuus solmia uusia yhteyksiä"
+
+msgid "profile.full.recent_activity"
+msgstr "Äskettäinen toiminta"
+
+msgid "profile.full.time_to_impress_them_with_your_taste_dro"
+msgstr "On aika tehdä vaikutus hyvällä maullasi... Lähetä kutsulinkki suosikkipalvelimellesi"
+
+msgid "profile.full.unknown_game"
+msgstr "Tuntematon peli"
+
+msgid "profile.full.want_to_play"
+msgstr "Haluan pelata"
+
+msgid "profile.full.you_don_t_have_any_activity_here"
+msgstr "Sinulla ei ole mitään toimintaa täällä"
+
+msgid "profile.full.you_don_t_have_any_friends_in_common"
+msgstr "Teillä ei ole yhtään yhteistä kaveria"
+
+msgid "profile.full.you_don_t_have_any_servers_in_common"
+msgstr "Teillä ei ole mitään yhteisiä palvelimia"
+
+msgid "profile.full.your_widgets"
+msgstr "Omat pienoisohjelmat"
+
+msgid "profile.look.accept_friend_request"
+msgstr "Hyväksy kaveripyyntö"
+
+msgid "profile.look.just_now"
+msgstr "Juuri nyt"
+
+msgid "profile.look.mutual_friends"
+msgstr "Yhteiset kaverit"
+
+msgid "profile.look.mutual_servers"
+msgstr "Yhteiset palvelimet"
+
+msgid "profile.look.no_mutual_friends"
+msgstr "Ei yhteisiä kavereita"
+
+msgid "profile.look.no_mutual_servers"
+msgstr "Ei yhteisiä palvelimia"
+
+msgid "profile.menus.no_server_tag"
+msgstr "Ei palvelimen tunnistetta"
+
+msgid "profile.menus.remove_avatar"
+msgstr "Poista avatar"
+
+msgid "profile.menus.remove_banner"
+msgstr "Poista banneri"
+
+msgid "profile.menus.reset_avatar"
+msgstr "Palauta avatar"
+
+msgid "profile.menus.reset_banner"
+msgstr "Palauta banneri"
+
+msgid "profile.menus.server_tag"
+msgstr "Palvelimen tunniste"
+
+msgid "profile.name_style.8bit"
+msgstr "Kasibittinen"
+
+msgid "profile.name_style.effect"
+msgstr "Tehoste"
+
 msgid "profile.name_style.font"
 msgstr "Fontti"
 
+msgid "profile.name_style.gummy"
+msgstr "Tahma"
+
+msgid "profile.name_style.headbang"
+msgstr "Hevityyli"
+
+msgid "profile.name_style.jellybean"
+msgstr "Hedelmäkarkki"
+
+msgid "profile.name_style.journal"
+msgstr "Päivyri"
+
+msgid "profile.name_style.medieval"
+msgstr "Keskiaikainen"
+
+msgid "profile.name_style.modern"
+msgstr "Moderni"
+
+msgid "profile.name_style.monkey_bars"
+msgstr "Leikkimielinen"
+
+msgid "profile.name_style.neon"
+msgstr "Neon"
+
+msgid "profile.name_style.pop"
+msgstr "Pop"
+
+msgid "profile.name_style.surprise_me"
+msgstr "Yllätä minut"
+
+msgid "profile.name_style.tempo"
+msgstr "Tempo"
+
+msgid "profile.name_style.toon"
+msgstr "Piirretty"
+
+msgid "profile.name_style.vampyre"
+msgstr "Vampyyri"
+
+msgid "profile.styles.display_name_style"
+msgstr "Näyttönimen tyyli"
+
+msgid "profile.styles.hide_styles"
+msgstr "Piilota tyylit"
+
+msgid "profile.styles.main_profile"
+msgstr "Käyttäjäprofiili"
+
+msgid "profile.styles.show_styles"
+msgstr "Näytä tyylit"
+
+msgid "profile.styles.theme_banner"
+msgstr "Teema ja banneri"
+
+msgid "profile.view_full_profile"
+msgstr "Näytä koko profiili"
+
+msgid "rail.direct_messages"
+msgstr "Yksityisviestit"
+
+msgid "reactions.remove_reaction"
+msgstr "Poista reaktio"
+
+msgid "reactions.votes"
+msgstr "Äänet"
+
+msgid "search.clear_search"
+msgstr "Tyhjennä haku"
+
+msgid "search.from_user"
+msgstr "Tietyltä käyttäjältä"
+
+msgid "search.has_type"
+msgstr "Sisältää tietyn tyyppisiä tietoja"
+
+msgid "search.in_channel"
+msgstr "Lähetetty tietyllä kanavalla"
+
+msgid "search.mentions_user"
+msgstr "Sisältää tietyn käyttäjän maininnan"
+
+msgid "server_dialogs.channel"
+msgstr "kanava"
+
+msgid "server_dialogs.channel_type"
+msgstr "Kanavan tyyppi"
+
+msgid "server_dialogs.community"
+msgstr "yhteisö"
+
+msgid "server_dialogs.create_a_server"
+msgstr "Luo palvelin"
+
+msgid "server_dialogs.create_category"
+msgstr "Luo luokka"
+
+msgid "server_dialogs.create_my_own"
+msgstr "Luo oma"
+
+msgid "server_dialogs.for_a_club"
+msgstr "Seuralle tai yhteisölle"
+
+msgid "server_dialogs.for_me_and_my_friends"
+msgstr "Vain minulle ja kavereilleni"
+
+msgid "server_dialogs.forum"
+msgstr "Keskustelufoorumi"
+
+msgid "server_dialogs.generate_a_new_link"
+msgstr "Luo uusi linkki"
+
+msgid "server_dialogs.invite_link"
+msgstr "Kutsulinkki"
+
+msgid "server_dialogs.invites_should_look_like"
+msgstr "Kutsujen pitäisi näyttää seuraavilta:"
+
+msgid "server_dialogs.leave_without_notifying_other_members"
+msgstr "Poistu ilmoittamatta muille jäsenille"
+
+msgid "server_dialogs.link_expires_in_30_minutes"
+msgstr "Kutsulinkkisi vanhenee 30 minuutissa."
+
+msgid "server_dialogs.max_number_of_uses"
+msgstr "Käyttökertojen enimmäismäärä"
+
+msgid "server_dialogs.new_category"
+msgstr "Uusi luokka"
+
+msgid "server_dialogs.new_channel"
+msgstr "uusi_kanava"
+
+msgid "server_dialogs.paste_an_invite_link_or_code_to_join_a_s"
+msgstr "Liity olemassa olevalle palvelimelle liittämällä kutsu alapuolelle"
+
+msgid "server_dialogs.search_friends"
+msgstr "Hae kavereita"
+
+msgid "server_dialogs.text_channel_detail"
+msgstr "Lähetä viestejä, kuvia, GIF-animaatioita, emojeja, mielipiteitä ja sanaleikkejä"
+
+msgid "server_dialogs.voice_channel_detail"
+msgstr "Hengaile yhdessä ääni-, video- ja ruudunjakotoimintojen avulla"
+
+msgid "server_dialogs.you_ve_been_invited_to_join_a_server"
+msgstr "Sinut on kutsuttu palvelimelle"
+
+msgid "server_settings.audit_log.unknown_integration"
+msgstr "Tuntematon integrointi"
+
+msgid "server_settings.audit_log.unknown_user"
+msgstr "Tuntematon käyttäjä"
+
+msgid "server_settings.bans"
+msgstr "Porttikiellot"
+
+msgid "server_settings.editor.choose_image"
+msgstr "Valitse kuva"
+
+msgid "server_settings.editor.clear_permissions"
+msgstr "Tyhjennä käyttöoikeudet"
+
+msgid "server_settings.editor.display_role_members_separately_from_onl"
+msgstr "Näytä roolin omaavat jäsenet erikseen muista online-jäsenistä"
+
+msgid "server_settings.editor.members_use_the_color_of_the_highest_rol"
+msgstr "Jäsenet käyttävät sen roolinsa väriä, joka on korkeimpana heidän roolilistallaan."
+
+msgid "server_settings.editor.no_permissions_found"
+msgstr "Käyttöoikeuksia ei löytynyt"
+
+msgid "server_settings.editor.note_members_with_the_mention_everyone_h"
+msgstr "Huomautus: jäsenet, joilla on @everyone ja @here sekä kaikki roolit mainittavissa -käyttöoikeus, voivat lähettää ping-viestejä tälle roolille."
+
+msgid "server_settings.editor.search_permissions"
+msgstr "Etsi käyttöoikeuksia"
+
+msgid "server_settings.editor.this_role_is_automatically_managed_by_di"
+msgstr "Discord hoitaa tämän palvelimen nostatuksessa käytettävän roolin hallinnan automaattisesti. Roolia ei voida poistaa tai antaa manuaalisesti kenellekään."
+
+msgid "server_settings.editor.you_cannot_clear_permissions_because_it"
+msgstr "Et voi tyhjentää käyttöoikeuksia, sillä sinulta poistettaisiin vähintään yksi käyttöoikeus."
+
+msgid "server_settings.editor.you_cannot_modify_this_permission_becaus"
+msgstr "Et voi muokata tätä oikeutta, sillä sen poistaminen aiheuttaisi sen poistamisen myös sinulta."
+
+msgid "server_settings.engagement.system_messages"
+msgstr "Järjestelmäviestit"
+
+msgid "server_settings.expressions.animated_emoji"
+msgstr "Animoidut emojit"
+
+msgid "server_settings.expressions.free_slots"
+msgstr "Ilmaisia tarrapaikkoja"
+
+msgid "server_settings.expressions.get_the_party_started_by_uploading_an_em"
+msgstr "Aloita bileet lataamalla emoji palvelimelle"
+
+msgid "server_settings.expressions.uploading"
+msgstr "Ladataan..."
+
+msgid "server_settings.list.copy_role_id"
+msgstr "Kopioi roolin tunniste"
+
+msgid "server_settings.list.duplicate_role"
+msgstr "Kopioi rooli"
+
+msgid "server_settings.list.members_use_the_color_of_the_highest_rol"
+msgstr "Jäsenet käyttävät sen roolinsa väriä, joka on korkeimpana tällä listalla. Voit järjestellä rooleja uudelleen vetämällä niitä."
+
+msgid "server_settings.list.need_help_with_permissions"
+msgstr "Tarvitsetko apua käyttöoikeuksien kanssa?"
+
+msgid "server_settings.list.no_roles"
+msgstr "Ei rooleja"
+
+msgid "server_settings.list.organize_your_members"
+msgstr "Organisoi jäsenet"
+
+msgid "server_settings.list.search_roles"
+msgstr "Etsi rooleja"
+
+msgid "server_settings.members.add_members"
+msgstr "Lisää jäseniä"
+
+msgid "server_settings.members.add_members_2"
+msgstr "Lisää jäseniä"
+
+msgid "server_settings.members.members_cannot_be_manually_added_or_remo"
+msgstr "Jäseniä ei voi lisätä tähän rooliin tai poistaa siitä manuaalisesti"
+
+msgid "server_settings.members.not_all_members_are_shown_use_search_to"
+msgstr "Kaikkia jäseniä ei näytetä; voit etsiä yksittäisiä jäseniä hakutoiminnolla"
+
+msgid "server_settings.members.search_members_2"
+msgstr "Etsi jäseniä"
+
+msgid "server_settings.moderation.all_actions"
+msgstr "Kaikki toimenpiteet"
+
+msgid "server_settings.moderation.all_messages_will_be_filtered_for_sensit"
+msgstr "Kaikki viestit suodatetaan arkaluonteisen kuvapohjaisen mediasisällön varalta."
+
+msgid "server_settings.moderation.all_users"
+msgstr "Kaikki käyttäjät"
+
+msgid "server_settings.moderation.ban_reason"
+msgstr "Porttikiellon syy"
+
+msgid "server_settings.moderation.filter_by_action"
+msgstr "Suodata toimenpiteittäin"
+
+msgid "server_settings.moderation.filter_by_user"
+msgstr "Suodata käyttäjittäin"
+
+msgid "server_settings.moderation.filter_messages_from_all_members"
+msgstr "Suodata kaikkien jäsenten viestit"
+
+msgid "server_settings.moderation.filter_messages_from_server_members_with"
+msgstr "Suodata palvelimen roolittomien jäsenten viestit"
+
+msgid "server_settings.moderation.high"
+msgstr "Korkea"
+
+msgid "server_settings.moderation.highest"
+msgstr "Korkein"
+
+msgid "server_settings.moderation.load_more"
+msgstr "Lataa lisää"
+
+msgid "server_settings.moderation.low"
+msgstr "Matala"
+
+msgid "server_settings.moderation.members_of_the_server_must_meet_the_foll_2"
+msgstr "Palvelimen jäsenten on täytettävä seuraavat ehdot ennen kuin he voivat lähettää viestejä. Tätä ei sovelleta, jos jäsenelle on määritetty rooli tai perehdytys ei ole käytössä palvelimella."
+
+msgid "server_settings.moderation.messages_from_server_members_without_a_r"
+msgstr "Arkaluontoinen kuvapohjainen mediasisältö suodatetaan pois niiden palvelimen jäsenten viesteistä, joilla ei ole roolia."
+
+msgid "server_settings.moderation.messages_will_not_be_filtered_for_sensit"
+msgstr "Viestejä ei suodateta arkaluonteisen kuvapohjaisen mediasisällön varalta."
+
+msgid "server_settings.moderation.moderators_must_have_two_factor_authenti"
+msgstr "Valvojilla on oltava kaksivaiheinen todennus käytössä, jotta he voivat antaa jäsenille porttikieltoja, asettaa heitä jäähylle tai erottaa heitä tai poistaa viestejä."
+
+msgid "server_settings.moderation.must_have_a_verified_email_on_their_disc"
+msgstr "Discord-tilillä tulee olla vahvistettu sähköpostiosoite."
+
+msgid "server_settings.moderation.must_have_a_verified_phone_on_their_disc"
+msgstr "Discord-tilillä tulee olla vahvistettu puhelinnumero."
+
+msgid "server_settings.moderation.no_bans"
+msgstr "Ei porttikieltoja"
+
+msgid "server_settings.moderation.no_logs_yet"
+msgstr "Ei vielä lokeja"
+
+msgid "server_settings.moderation.no_reason_provided"
+msgstr "Syytä ei annettu"
+
+msgid "server_settings.moderation.once_moderators_begin_moderating_you_can"
+msgstr "Kun valvojat aloittavat valvomisen, voit valvoa heidän valvomistaan täällä."
+
+msgid "server_settings.moderation.previous"
+msgstr "Edellinen"
+
+msgid "server_settings.moderation.require_2fa_for_moderator_actions"
+msgstr "Edellytä valvojatoiminnoissa kaksivaiheista todennusta"
+
+msgid "server_settings.moderation.revoke_ban"
+msgstr "Kumoa porttikielto"
+
+msgid "server_settings.moderation.search_bans_by_user_id_or_username"
+msgstr "Etsi porttikieltoja käyttäjätunnuksen tai käyttäjänimen perusteella"
+
+msgid "server_settings.moderation.server_ban_list"
+msgstr "Palvelimen porttikieltoluettelo"
+
+msgid "server_settings.moderation.this_is_awkward"
+msgstr "Tämäpä kiusallista"
+
+msgid "server_settings.moderation.this_option_is_not_available_for_communi"
+msgstr "Tämä asetus ei ole käytettävissä yhteisöpalvelimilla."
+
+msgid "server_settings.moderation.unrestricted"
+msgstr "Rajoittamaton"
+
+msgid "server_settings.moderation.we_broke_something_come_back_later"
+msgstr "Rikoimme jotain. Palaa myöhemmin."
+
+msgid "server_settings.moderation.you_haven_t_banned_anybody_nbut_if_and_w"
+msgstr "Et ole antanut porttikieltoa kenellekään...\nMutta jos ja kun annat, älä epäröi!"
+
+msgid "server_settings.ownership.check_your_email_we_sent_you_a_verificat"
+msgstr "Tarkista sähköpostisi, sillä lähetimme juuri vahvistuskoodin siihen. Vahvista henkilöllisyytesi syöttämällä koodi tähän."
+
+msgid "server_settings.ownership.didn_t_receive_a_code_or_it_expired_rese"
+msgstr "Etkö saanut koodia tai ehtikö se vanhentua? Lähetä se uudelleen."
+
+msgid "server_settings.ownership.partnered_or_verified_servers_must_reach"
+msgstr "Kumppanipalvelimien ja vahvistettujen palvelimien on otettava yhteyttä yhteisötiimiin, mikäli palvelimen omistajan siirtäminen on tarpeen. Kumppanipalvelimien ja vahvistettujen palvelimien ohjelmamme ovat kuitenkin tällä hetkellä keskeytettyinä eikä uusia pyyntöjä voida käsitellä."
+
+msgid "server_settings.ownership.verification_code_sent"
+msgstr "Vahvistuskoodi lähetetty."
+
+msgid "server_settings.ownership.you_didn_t_enter_the_server_name_correct"
+msgstr "Et syöttänyt palvelimen nimeä oikein"
+
+msgid "server_settings.people.12_hours"
+msgstr "12 tuntia"
+
+msgid "server_settings.people.24_hours"
+msgstr "24 tuntia"
+
+msgid "server_settings.people.2_hours"
+msgstr "2 tuntia"
+
+msgid "server_settings.people.6_hours"
+msgstr "6 tuntia"
+
+msgid "server_settings.people.before_searching_we_need_to_index_this_s"
+msgstr "Ennen hakua palvelin on indeksoitava. Pieni hetki."
+
+msgid "server_settings.people.bot_invite"
+msgstr "Bottikutsu"
+
+msgid "server_settings.people.create_an_invite_link_anyone_can_use_to"
+msgstr "Luo kutsulinkki, jolla kuka tahansa voi liittyä mukaan, tai kutsu kavereita suoraan."
+
+msgid "server_settings.people.create_invite_link"
+msgstr "Luo kutsulinkki"
+
+msgid "server_settings.people.enable_invites"
+msgstr "Ota kutsut käyttöön"
+
+msgid "server_settings.people.engaged_in_suspected_spam_activity"
+msgstr "Osallistunut epäiltyyn roskaviestien lähetystoimintaan"
+
+msgid "server_settings.people.integration"
+msgstr "Integrointi"
+
+msgid "server_settings.people.just_now"
+msgstr "juuri nyt"
+
+msgid "server_settings.people.manual_verification"
+msgstr "Manuaalinen vahvistus"
+
 msgid "server_settings.people.more_options"
-msgstr "lisäasetukset"
+msgstr "Lisää asetuksia"
+
+msgid "server_settings.people.no_members_match_these_search_results"
+msgstr "Yksikään jäsen ei vastaa näitä halutuloksia."
+
+msgid "server_settings.people.pause_dms"
+msgstr "Keskeytä yksityisviestit"
+
+msgid "server_settings.people.pause_invites"
+msgstr "Keskeytä kutsut"
+
+msgid "server_settings.people.recent_members"
+msgstr "Viimeaikaiset jäsenet"
+
+msgid "server_settings.people.search_by_username_or_id"
+msgstr "Etsi käyttäjänimellä tai tunnuksella"
+
+msgid "server_settings.people.security_actions"
+msgstr "Turvallisuustoiminnot"
+
+msgid "server_settings.people.sent_excessive_dms_to_non_friend_server"
+msgstr "Lähettänyt kohtuuttomasti yksityisviestejä viimeisen 24 tunnin aikana palvelimen jäsenille, jotka eivät ole kavereita"
+
+msgid "server_settings.people.sort"
+msgstr "Järjestä"
+
+msgid "server_settings.people.student_hub"
+msgstr "Oppilaskeskus"
+
+msgid "server_settings.people.temporarily_stop_new_direct_messages_fro"
+msgstr "Estä tilapäisesti uusien yksityisviestien lähettäminen palvelimesi jäsenten välillä. Kaverit voivat edelleen lähettää yksityisviestejä toisilleen, valvojat voivat edelleen lähettää yksityisviestejä jäsenille, ja sovellukset voivat edelleen lähettää yksityisviestejä jäsenille."
+
+msgid "server_settings.people.temporarily_stop_new_members_from_joinin"
+msgstr "Estä tilapäisesti uusia jäseniä liittymästä tälle palvelimelle kutsua tai personoitua linkkiä käyttämällä."
+
+msgid "server_settings.people.twitch_integration"
+msgstr "Twitch (integrointi)"
+
+msgid "server_settings.people.user_can_t_talk_in_server_until_they_cha"
+msgstr "Käyttäjä ei voi keskustella palvelimella ennen kuin hän muuttaa jäsennimensä"
+
+msgid "server_settings.people.youtube_integration"
+msgstr "YouTube (integrointi)"
+
+msgid "server_settings.profile.no_inactive_channel"
+msgstr "Ei poissa olevien kanavaa"
+
+msgid "server_settings.profile.no_level"
+msgstr "Ei tasoa"
+
+msgid "server_settings.profile.no_system_messages"
+msgstr "Ei järjestelmäviestejä"
+
+msgid "server_settings.profile.prompt_members_to_reply_to_welcome_messa"
+msgstr "Kehota jäseniä vastaamaan tervetuloviesteihin tarralla."
+
+msgid "server_settings.profile.remove_background"
+msgstr "Poista tausta"
+
+msgid "server_settings.profile.send_a_message_when_someone_boosts_this"
+msgstr "Lähetä viesti, kun joku nostattaa tätä palvelinta."
+
+msgid "server_settings.profile.send_a_random_welcome_message_when_someo"
+msgstr "Lähetä satunnainen tervetuloviesti, kun joku liittyy tälle palvelimelle."
+
+msgid "server_settings.profile.send_helpful_tips_for_server_setup"
+msgstr "Lähetä hyödyllisiä vinkkejä palvelinasennusta varten."
+
+msgid "server_settings.profile.server_invite_background"
+msgstr "Palvelimen kutsun taustakuva"
+
+msgid "server_settings.profile.show_boost_progress_bar"
+msgstr "Näytä nostatuksen edistymispalkki"
+
+msgid "server_settings.profile.this_will_determine_whether_members_who"
+msgstr "Tämä määrittää, saavatko jäsenet, jotka eivät ole erikseen määrittäneet ilmoitusasetuksiaan, ilmoituksen jokaisesta tällä palvelimella lähetetystä viestistä."
+
+msgid "server_settings.profile.upload_background"
+msgstr "Lataa taustakuva palvelimelle"
+
+msgid "server_settings.profile.we_recommend_an_image_of_at_least_512x51"
+msgstr "Suosittelemme kuvaa, jonka koko on vähintään 512 x 512."
+
+msgid "server_settings.role_is_locked_because_it_is_a_higher_ra"
+msgstr "Rooli on lukittu, koska se on korkea-arvoisempi kuin sinun korkein roolisi."
+
+msgid "server_settings.role_is_locked_because_it_is_your_highes"
+msgstr "Rooli on lukittu, koska se on sinun korkea-arvoisin roolisi. Pyydä apua palvelimen omistajalta tai korkea-arvoisemmalta käyttäjältä."
+
+msgid "settings.accessibility"
+msgstr "Helppokäyttöisyys"
 
 msgid "settings.account"
-msgstr "Account"
+msgstr "Tili"
+
+msgid "settings.account.account_info"
+msgstr "Tilitiedot"
+
+msgid "settings.account.close_your_account"
+msgstr "Sulje tilisi"
+
+msgid "settings.account.delete_account"
+msgstr "Poista tili"
+
+msgid "settings.account.disable_account"
+msgstr "Poista tili käytöstä"
+
+msgid "settings.account.disable_your_account"
+msgstr "Poista tilisi käytöstä"
+
+msgid "settings.account.hide"
+msgstr "Piilota"
+
+msgid "settings.account.multi_factor_authentication"
+msgstr "Monivaiheinen todennus"
+
+msgid "settings.account.password_and_security"
+msgstr "Salasana ja turvallisuus"
+
+msgid "settings.account.permanently_close_your_account"
+msgstr "Sulje tilisi pysyvästi."
+
+msgid "settings.account.reveal"
+msgstr "Paljasta"
+
+msgid "settings.account.status"
+msgstr "Tilin tila"
+
+msgid "settings.account.temporarily_disable_your_account"
+msgstr "Poista tilisi tilapäisesti käytöstä."
+
+msgid "settings.activity.allow_friends_to_receive_a_push_notifica"
+msgstr "Salli push-ilmoituksen lähetys kavereille, kun tulet online-tilaan."
+
+msgid "settings.activity.allow_members_that_you_interact_with_the"
+msgstr "Salli ilmoitus pienillä palvelimilla aloittamistasi striimauksista sellaisille jäsenille, joiden kanssa olet eniten vuorovaikutuksessa."
+
+msgid "settings.activity.automatically_share_my_activity_when_joi"
+msgstr "Jaa oma toiminta automaattisesti, kun liityn palvelimelle"
+
+msgid "settings.activity.do_not_share_in_any_servers"
+msgstr "Älä jaa millään palvelimella"
+
+msgid "settings.activity.server_settings_ignored_when_not_sharing"
+msgstr "Palvelinasetukset ohitetaan, kun jako ei ole käytössä"
+
+msgid "settings.activity.share_activity_information_from_games_an"
+msgstr "Jaa tilatietonani käyttämieni pelien ja yhdistettyjen sovellusten toimintatietoja, kuten niiden käyttöaika ja ‑tapa."
+
+msgid "settings.activity.share_in_all_servers"
+msgstr "Jaa kaikilla palvelimilla"
+
+msgid "settings.activity.share_in_servers_with_200_or_fewer_membe"
+msgstr "Jaa enintään 200 jäsenen palvelimilla"
+
+msgid "settings.activity.share_my_activity"
+msgstr "Jaa oma toiminta"
+
+msgid "settings.activity.share_when_i_come_online"
+msgstr "Jaa, kun tulen online"
+
+msgid "settings.activity.share_when_i_start_streaming"
+msgstr "Jaa, kun aloitan striimauksen"
+
+msgid "settings.activity.show_fewer_servers"
+msgstr "Näytä vähemmän palvelimia"
+
+msgid "settings.activity.toggle_all_off"
+msgstr "Kytke kaikki pois päältä"
+
+msgid "settings.activity.toggle_all_on"
+msgstr "Kytke kaikki päälle"
+
+msgid "settings.activity.what_activity_i_share"
+msgstr "Jakamani toiminta"
+
+msgid "settings.activity.where_i_share_activity"
+msgstr "Paikat, joissa jaan toimintani tilatietona"
+
+msgid "settings.activity.your_activity_is_always_shared_with_your"
+msgstr "Toimintasi näytetään aina tilatietonasi kavereillesi."
+
+msgid "settings.activity_privacy"
+msgstr "Toiminnan yksityisyys"
+
+msgid "settings.advanced.show_diagnostic_settings"
+msgstr "Näytä diagnostiikka-asetukset"
+
+msgid "settings.appearance.app_icon"
+msgstr "Sovelluksen kuvake"
+
+msgid "settings.appearance.chat_box"
+msgstr "Keskusteluruutu"
+
+msgid "settings.appearance.colours"
+msgstr "Värit"
+
+msgid "settings.appearance.default_themes"
+msgstr "Oletusteemat"
+
+msgid "settings.appearance.select_a_language"
+msgstr "Valitse kieli"
+
+msgid "settings.appearance.show_send_message_button"
+msgstr "Näytä viestin lähetys-painike"
+
+msgid "settings.appearance.streamer_mode"
+msgstr "Striimaustila"
+
+msgid "settings.billing"
+msgstr "Laskutus"
+
+msgid "settings.billing.payment_methods"
+msgstr "Maksutavat"
+
+msgid "settings.blocked.blocked_accounts"
+msgstr "Estetyt tilit"
+
+msgid "settings.blocked.ignore_block"
+msgstr "Ohita ja estä"
+
+msgid "settings.blocked.ignored_accounts"
+msgstr "Ohitetut tilit"
 
 msgid "settings.camera.camera"
 msgstr "Kamera"
 
+msgid "settings.camera.test_video"
+msgstr "Kokeile videota"
+
+msgid "settings.connected_apps"
+msgstr "Yhdistetyt sovellukset"
+
+msgid "settings.data_privacy"
+msgstr "Data ja tietosuoja"
+
+msgid "settings.data_privacy.how_discord_uses_data"
+msgstr "Näin Discord käyttää tietojasi"
+
+msgid "settings.default_keybinds.add_reaction"
+msgstr "Lisää reaktio"
+
+msgid "settings.default_keybinds.default_keybinds"
+msgstr "Oletusnäppäinkomennot"
+
+msgid "settings.default_keybinds.drag_and_drop"
+msgstr "Vedä ja pudota"
+
+msgid "settings.default_keybinds.edit_message"
+msgstr "Muokkaa viestiä"
+
+msgid "settings.default_keybinds.miscellaneous"
+msgstr "Sekalaiset"
+
+msgid "settings.default_keybinds.navigate_forward_and_backward_in_page_hi"
+msgstr "Siirry eteen- ja taaksepäin sivuhistoriassa"
+
 msgid "settings.default_keybinds.navigation"
-msgstr "navigointi"
+msgstr "Navigointi"
+
+msgid "settings.default_keybinds.open_context_menu"
+msgstr "Avaa pikavalikko"
+
+msgid "settings.default_keybinds.show_keyboard_shortcuts_list"
+msgstr "Näytä näppäimistön pikanäppäinluettelo"
+
+msgid "settings.default_keybinds.start_drag_and_drop"
+msgstr "Aloita vetäminen ja pudottaminen"
+
+msgid "settings.default_keybinds.these_shortcuts_work_when_focused_on_a_m"
+msgstr "Nämä pikavalinnat toimivat, kun viesti on valittuna."
+
+msgid "settings.default_keybinds.toggle_emoji_picker"
+msgstr "Vaihda emoji-valitsimen tila"
+
+msgid "settings.default_keybinds.toggle_gif_picker"
+msgstr "Vaihda GIF-valitsimen tila"
+
+msgid "settings.default_keybinds.toggle_mute"
+msgstr "Vaihda mykistystila"
+
+msgid "settings.default_keybinds.toggle_quickswitcher"
+msgstr "Vaihda pikavaihdintila"
+
+msgid "settings.default_keybinds.upload_a_file"
+msgstr "Lähetä tiedosto palvelimelle"
+
+msgid "settings.default_keybinds.voice_and_video"
+msgstr "Ääni ja video"
+
+msgid "settings.developer.developer_mode"
+msgstr "Kehittäjätila"
+
+msgid "settings.devices.mic_test"
+msgstr "Mikrofonitesti"
 
 msgid "settings.devices.microphone"
 msgstr "Mikrofoni"
 
+msgid "settings.devices.microphone_volume"
+msgstr "Mikrofonin äänenvoimakkuus"
+
+msgid "settings.devices.playing_back_your_beautiful_voice"
+msgstr "Toistetaan kaunista ääntäsi"
+
+msgid "settings.devices.speaker_volume"
+msgstr "Kaiuttimen äänenvoimakkuus"
+
+msgid "settings.devices.stop_testing"
+msgstr "Lopeta testi"
+
+msgid "settings.edit_profiles"
+msgstr "Muokkaa profiileja"
+
+msgid "settings.editor.back_to_settings"
+msgstr "Palaa asetuksiin"
+
+msgid "settings.editor.color_intensity"
+msgstr "Värin intensiteetti"
+
+msgid "settings.editor.dark_mode"
+msgstr "Tumma tila"
+
+msgid "settings.editor.gradient_direction"
+msgstr "Liukuvärjäyksen suunta"
+
+msgid "settings.editor.light_mode"
+msgstr "Vaalea tila"
+
+msgid "settings.experience"
+msgstr "Käyttökokemus"
+
+msgid "settings.footer.whats_new"
+msgstr "Mitä on muuttunut?"
+
+msgid "settings.games.add_game"
+msgstr "Lisää peli"
+
+msgid "settings.games.added_games"
+msgstr "Lisätyt pelit"
+
+msgid "settings.games.current_game"
+msgstr "Nykyinen peli"
+
+msgid "settings.games.no_games_added"
+msgstr "Ei lisättyjä pelejä"
+
+msgid "settings.games.now_playing"
+msgstr "Pelissä nyt!"
+
+msgid "settings.games_apps"
+msgstr "Pelit ja sovellukset"
+
+msgid "settings.general.enable_hardware_acceleration"
+msgstr "Ota laitteistokiihdytys käyttöön"
+
+msgid "settings.general.hardware_acceleration_is_disabled_which"
+msgstr "Laitteistokiihdytys on pois käytöstä, mikä heikentää järjestelmän suorituskykyä ja grafiikan laatua."
+
+msgid "settings.gift_inventory.redeem_codes"
+msgstr "Lunasta koodeja"
+
+msgid "settings.keybinds.add_a_keybind"
+msgstr "Lisää näppäinkomento"
+
+msgid "settings.keybinds.custom_keybinds"
+msgstr "Mukautetut näppäinkomennot"
+
+msgid "settings.keybinds.disable_keybind"
+msgstr "Poista näppäinkomento käytöstä"
+
+msgid "settings.keybinds.edit_keybind"
+msgstr "Muokkaa näppäinkomentoa"
+
+msgid "settings.keybinds.enable_keybind"
+msgstr "Ota näppäinkomento käyttöön"
+
+msgid "settings.keybinds.keybind"
+msgstr "Näppäinkomento"
+
+msgid "settings.keybinds.keybind_action"
+msgstr "Näppäinkomennon toiminto"
+
+msgid "settings.keybinds.keybinds_are_custom_keyboard_shortcuts_t"
+msgstr "Näppäinkomennot ovat mukautettuja pikanäppäimiä, joiden avulla voit suorittaa tiettyjä toimintoja Discordissa valikoita klikkaamatta."
+
+msgid "settings.keybinds.remove_keybind"
+msgstr "Poista näppäinkomento"
+
+msgid "settings.keybinds.you_haven_t_added_any_custom_keybinds_ye"
+msgstr "Et ole lisännyt vielä mukautettuja näppäinkomentoja."
+
+msgid "settings.language_time"
+msgstr "Kieli ja aika"
+
+msgid "settings.log_out_question"
+msgstr "Haluatko varmasti kirjautua ulos?"
+
+msgid "settings.messages.12_hour"
+msgstr "12 tuntia"
+
+msgid "settings.messages.24_hour"
+msgstr "24 tuntia"
+
+msgid "settings.messages.adjust_the_size_of_the_chat_font"
+msgstr "Säädä keskustelun fonttikokoa."
+
+msgid "settings.messages.adjust_the_spacing_between_message_group"
+msgstr "Muuta viestiryhmien välistystä."
+
+msgid "settings.messages.always_animate"
+msgstr "Animoi aina"
+
+msgid "settings.messages.always_underline_links"
+msgstr "Alleviivaa linkit aina"
+
+msgid "settings.messages.animate_on_interaction"
+msgstr "Animoi käytettäessä"
+
+msgid "settings.messages.apply_saturation_setting_to_custom_color"
+msgstr "Käytä värikylläisyysasetusta mukautetuissa väreissä"
+
+msgid "settings.messages.enable_reduced_motion"
+msgstr "Ota hillityt liikkeet käyttöön"
+
+msgid "settings.messages.faster"
+msgstr "Nopeampi"
+
+msgid "settings.messages.in_names"
+msgstr "Nimissä"
+
+msgid "settings.messages.make_links_stand_out_more"
+msgstr "Tee linkeistä helpommin erottuvia."
+
+msgid "settings.messages.minimum_notification_duration"
+msgstr "Ilmoituksen vähimmäiskesto"
+
+msgid "settings.messages.never_animate"
+msgstr "Älä animoi koskaan"
+
+msgid "settings.messages.play_animated_emoji"
+msgstr "Toista animoidut emojit"
+
+msgid "settings.messages.play_sticker_animations"
+msgstr "Toista tarra-animaatiot"
+
+msgid "settings.messages.reduced_motion"
+msgstr "Hillityt liikkeet"
+
+msgid "settings.messages.saturation"
+msgstr "Värikylläisyys"
+
+msgid "settings.messages.show_embeds_and_link_previews"
+msgstr "Näytä upotukset ja linkkien esikatselut"
+
+msgid "settings.messages.show_emoji_reactions"
+msgstr "Näytä emojireaktiot"
+
+msgid "settings.messages.show_image_descriptions"
+msgstr "Näytä kuvien kuvaukset"
+
+msgid "settings.messages.show_on_off_indicators"
+msgstr "Näytä on/off-ilmaisimet"
+
+msgid "settings.messages.slower"
+msgstr "Hitaampi"
+
+msgid "settings.messages.space_between_message_groups"
+msgstr "Viestiryhmien välinen tila"
+
+msgid "settings.messages.spacious"
+msgstr "Väljä"
+
+msgid "settings.messages.text_readability"
+msgstr "Tekstin luettavuus"
+
+msgid "settings.messages.text_size_in_chat"
+msgstr "Tekstin koko keskustelussa"
+
+msgid "settings.messages.time_format"
+msgstr "Aikamuoto"
+
+msgid "settings.messages.visual_density"
+msgstr "Visuaalinen tiheys"
+
+msgid "settings.messages.what_happened_to_all_the_beans"
+msgstr "mitä kaikille pavuille tapahtui"
+
 msgid "settings.messages.zoom_level"
 msgstr "Zoomauksen taso"
+
+msgid "settings.messaging.all_servers"
+msgstr "Kaikki palvelimet"
+
+msgid "settings.messaging.allow_dms_and_friend_requests_from_other"
+msgstr "Salli yksityisviestit ja kaveripyynnöt muilta tämän palvelimen jäseniltä"
+
+msgid "settings.messaging.allow_dms_and_friend_requests_from_other_2"
+msgstr "Salli yksityisviestit ja kaveripyynnöt muilta palvelimen jäseniltä"
+
+msgid "settings.messaging.allow_dms_from_other_members_in_this_ser"
+msgstr "Salli yksityisviestit muilta tämän palvelimen jäseniltä"
+
+msgid "settings.messaging.allow_friend_requests_from"
+msgstr "Salli kaveripyynnöt seuraavilta..."
+
+msgid "settings.messaging.authorised_apps"
+msgstr "Valtuutetut sovellukset"
+
+msgid "settings.messaging.automatically_filter_suspected_spam_mess"
+msgstr "Suodata epäillyt roskaviestit automaattisesti"
+
+msgid "settings.messaging.connected_games"
+msgstr "Yhdistetyt pelit"
+
+msgid "settings.messaging.content_filters"
+msgstr "Sisältösuodattimet"
+
+msgid "settings.messaging.control_who_can_send_you_friend_requests"
+msgstr "Hallitse, kuka voi lähettää sinulle kaveripyyntöjä ja miten ne näkyvät."
+
+msgid "settings.messaging.direct_message_dm_permissions"
+msgstr "Yksityisviestin käyttöoikeudet"
+
+msgid "settings.messaging.direct_messages_and_friend_requests"
+msgstr "Yksityisviestit ja kaveripyynnöt"
+
+msgid "settings.messaging.discord_can_filter_out_some_messages_tha"
+msgstr "Discord voi suodattaa pois viestit, jotka ovat roskasisältöä. Näin suodatetut viestit siirtyvät Roskaposti-kansioosi."
+
+msgid "settings.messaging.do_you_want_to_also_apply_this_change_to"
+msgstr "Haluatko tämän muutoksen vaikuttavan myös kaikkiin olemassa oleviin palvelimiisi? Voit poistaa yksityisviestipyynnöt käytöstä yksittäiseltä palvelimelta palvelinkohtaisella asetussivulla."
+
+msgid "settings.messaging.do_you_want_to_also_apply_this_change_to_2"
+msgstr "Haluatko tämän muutoksen vaikuttavan myös olemassa oleviin palvelimiisi? Voit poistaa viestipyynnöt käytöstä yksittäiseltä palvelimelta palvelinkohtaisella asetussivulla."
+
+msgid "settings.messaging.don_t_filter_spam"
+msgstr "Älä suodata roskasisältöä"
+
+msgid "settings.messaging.everyone"
+msgstr "Kaikki"
+
+msgid "settings.messaging.filter_all_spam"
+msgstr "Suodata kaikki roskasisältö"
+
+msgid "settings.messaging.filter_messages_from_non_friends_recomme"
+msgstr "Suodata viestit muilta kuin kavereilta (suositus)"
+
+msgid "settings.messaging.filter_messages_from_server_members_you"
+msgstr "Suodata viestit palvelimen jäseniltä, joita et ehkä tunne."
+
+msgid "settings.messaging.friend_of_friends"
+msgstr "Kavereiden kaveri"
+
+msgid "settings.messaging.friend_request_permissions"
+msgstr "Kaveripyyntöjen luvat"
+
+msgid "settings.messaging.manage_your_games_in_authorised_apps"
+msgstr "Hallinnoi pelejäsi valtuutetuissa sovelluksissa"
+
+msgid "settings.messaging.message_requests_2"
+msgstr "Viestipyynnöt"
+
+msgid "settings.messaging.messaging_in_connected_games"
+msgstr "Viestintä yhdistetyissä peleissä"
 
 msgid "settings.messaging.no"
 msgstr "Ei"
 
+msgid "settings.messaging.server_members"
+msgstr "Palvelimen jäsenet"
+
+msgid "settings.messaging.server_members_can_only_send_you_friend"
+msgstr "Vain niiden palvelimien jäsenet voivat lähettää sinulle kaveripyyntöjä, joilla olet määrittänyt myös yksityisviestit sallituiksi."
+
+msgid "settings.messaging.server_privacy"
+msgstr "Palvelimen tietoturva"
+
+msgid "settings.messaging.spam_filters"
+msgstr "Roskaviestisuodattimet"
+
 msgid "settings.messaging.yes"
 msgstr "Kyllä"
+
+msgid "settings.messaging_permissions"
+msgstr "Viestintäluvat"
 
 msgid "settings.messengers.code"
 msgstr "koodi"
 
+msgid "settings.nitro"
+msgstr "Nitro"
+
 msgid "settings.notifications"
 msgstr "ilmoitukset"
+
+msgid "settings.notifications.badges"
+msgstr "Merkit"
+
+msgid "settings.notifications.enable_desktop_notifications"
+msgstr "Ota työpöytäilmoitukset käyttöön"
+
+msgid "settings.notifications.enable_taskbar_flashing"
+msgstr "Ota tehtäväpalkissa vilkkuminen käyttöön"
+
+msgid "settings.notifications.enable_unread_message_badge"
+msgstr "Ota lukemattomien viestien ilmaisin käyttöön"
+
+msgid "settings.notifications.friends_come_online"
+msgstr "Kavereita tulee online-tilaan"
+
+msgid "settings.notifications.hide_advanced_notification_settings"
+msgstr "Piilota ilmoitusten lisäasetukset"
+
+msgid "settings.notifications.mobile_notification_delay"
+msgstr "Mobiili-ilmoitusten viive"
+
+msgid "settings.notifications.show_advanced_notification_settings"
+msgstr "Näytä ilmoitusten lisäasetukset"
+
+msgid "settings.notifications.shows_a_red_badge_on_the_app_icon_when_y"
+msgstr "Näyttää punaisen merkin sovelluksen kuvakkeessa, kun sinulla on lukemattomia viestejä."
+
+msgid "settings.plugins.installed"
+msgstr "Asennettu"
+
+msgid "settings.profile.advanced_mode_give_me_all_the_buttons_an"
+msgstr "Kehittynyt tila: kaikki painikkeet ja ohjaimet käyttöön!"
+
+msgid "settings.profile.automatic_gain_control"
+msgstr "Automaattinen herkkyyden säätö"
+
+msgid "settings.profile.automatically_adjust_microphone_volume_t"
+msgstr "Säädä mikrofonin äänenvoimakkuus automaattisesti selkeäksi ja yhtenäiseksi."
+
+msgid "settings.profile.bypass_system_audio_input_processing"
+msgstr "Ohita järjestelmän äänitulon käsittely"
+
+msgid "settings.profile.controls_how_much_sound_discord_transmits"
+msgstr "Ohjaa Discordin mikrofonisi kautta välittämän äänen määrää."
+
+msgid "settings.profile.echo_cancellation"
+msgstr "Kaiunpoisto"
+
+msgid "settings.profile.hide_advanced_voice_settings"
+msgstr "Piilota äänten lisäasetukset"
+
+msgid "settings.profile.input_profile"
+msgstr "Syöttöprofiili"
+
+msgid "settings.profile.input_sensitivity"
+msgstr "Syötön herkkyys"
+
+msgid "settings.profile.noise_suppression"
+msgstr "Kohinanvaimennus"
+
+msgid "settings.profile.pure_audio_open_mic_with_no_processing"
+msgstr "Käsittelemätön ääni: avoin mikrofoni ilman mitään muokkauksia"
+
+msgid "settings.profile.push_to_talk_keybind"
+msgstr "Radiopuhelintilan näppäinkomento"
+
+msgid "settings.profile.show_advanced_voice_settings"
+msgstr "Näytä äänten lisäasetukset"
+
+msgid "settings.profile.studio"
+msgstr "Studio"
+
+msgid "settings.profile.voice_isolation"
+msgstr "Äänen eristys"
+
+msgid "settings.registered_games"
+msgstr "Rekisteröidyt pelit"
+
+msgid "settings.soundboard.choose_a_server"
+msgstr "Valitse palvelin"
+
+msgid "settings.soundboard.soundboard_volume"
+msgstr "Äänipankin äänenvoimakkuus"
+
+msgid "settings.soundboard.the_sound_used_has_been_removed_from_the"
+msgstr "Käytetty ääni on poistettu palvelimelta, josta se on peräisin. Valitse toinen ääni."
+
+msgid "settings.sounds.disable_all_notification_sounds"
+msgstr "Poista kaikki ilmoitusäänet käytöstä"
+
+msgid "settings.sounds.enable_disable_sounds_for_new_messages_a"
+msgstr "Ota käyttöön / poista käytöstä uusien viestien ja saapuvien puhelujen äänet."
+
+msgid "settings.sounds.incoming_ring"
+msgstr "Saapuva puhelu"
+
+msgid "settings.sounds.new_message"
+msgstr "Uusi viesti"
+
+msgid "settings.sounds.stream_started"
+msgstr "Striimin aloitus"
+
+msgid "settings.sounds.stream_stopped"
+msgstr "Striimin pysäytys"
+
+msgid "settings.sounds.user_join"
+msgstr "Käyttäjän liittyminen"
+
+msgid "settings.sounds.user_leave"
+msgstr "Käyttäjän poistuminen"
+
+msgid "settings.sounds.viewer_join"
+msgstr "Katselijan liittyminen"
+
+msgid "settings.sounds.viewer_leave"
+msgstr "Katselijan poistuminen"
+
+msgid "settings.sounds.volume"
+msgstr "Äänenvoimakkuus"
+
+msgid "settings.streaming.allows_others_to_see_a_preview_of_your_s"
+msgstr "Muut käyttäjät näkevät striimisi esikatselun ennen liittymistään."
+
+msgid "settings.streaming.show_stream_previews"
+msgstr "Näytä striimien esikatselut"
 
 msgid "settings.system"
 msgstr "Järjestelmä"
 
+msgid "settings.view.make_discord_yours_only_with_nitro"
+msgstr "Tee Discordista näköisesi. Vain Nitrolla."
+
+msgid "settings.view.preview_theme"
+msgstr "Esikatsele teemaa"
+
+msgid "settings.voice_video"
+msgstr "Ääni ja video"
+
+msgid "sidebar.dms.official"
+msgstr "VIRALLINEN"
+
+msgid "sidebar.top.boost_goal"
+msgstr "Nostatustavoite"
+
+msgid "sidebar.top.channels_and_roles"
+msgstr "Kanavat ja roolit"
+
+msgid "sidebar.voice.connected_on_another_client"
+msgstr "Yhdistetty toiseen asiakasohjelmaan"
+
+msgid "signin.account_disabled"
+msgstr "Tili poistettu käytöstä"
+
+msgid "signin.account_scheduled_for_deletion"
+msgstr "Tili on merkitty poistettavaksi"
+
+msgid "signin.check_your_phone"
+msgstr "Tarkista puhelimesi!"
+
+msgid "signin.email_or_phone"
+msgstr "Sähköposti tai puhelinnumero"
+
+msgid "signin.enter_2fa_verification_code"
+msgstr "Anna kaksivaiheisen todennuksen koodi"
+
+msgid "signin.field_required"
+msgstr "Tämä kenttä on pakollinen."
+
+msgid "signin.forgot_your_password"
+msgstr "Unohditko salasanasi?"
+
+msgid "signin.log_in_with_qr_code"
+msgstr "Kirjaudu sisään QR-koodilla"
+
+msgid "signin.multi_factor_authentication"
+msgstr "Monivaiheinen todennus"
+
+msgid "signin.need_an_account"
+msgstr "Tarvitsetko tilin?"
+
+msgid "signin.not_me_start_over"
+msgstr "Tämä on joku muu, aloita alusta"
+
+msgid "signin.or_sign_in_with_a_passkey"
+msgstr "Voit myös kirjautua pääsykoodilla"
+
+msgid "signin.password"
+msgstr "Salasana"
+
+msgid "signin.register"
+msgstr "Rekisteröidy"
+
+msgid "signin.restore_account"
+msgstr "Palauta tili"
+
+msgid "signin.so_excited_to_see_you_again"
+msgstr "Olemme innoissamme nähdessämme sinut taas!"
+
+msgid "signin.use_a_backup_code"
+msgstr "Käytä varakoodia"
+
+msgid "signin.use_a_code_sent_to_your_phone"
+msgstr "Käytä puhelimeesi lähetettyä koodia"
+
+msgid "signin.welcome_back"
+msgstr "Tervetuloa takaisin!"
+
+msgid "spelling.add_to_dictionary"
+msgstr "Lisää sanastoon"
+
+msgid "standard_theme.ash"
+msgstr "Tuhka"
+
+msgid "status.dnd_description"
+msgstr "Et saa työpöytäilmoituksia"
+
+msgid "status.do_not_disturb"
+msgstr "Älä häiritse"
+
+msgid "status.for_15_minutes"
+msgstr "15 minuutiksi"
+
+msgid "status.for_1_hour"
+msgstr "Yhdeksi tunniksi"
+
+msgid "status.for_24_hours"
+msgstr "24 tunniksi"
+
+msgid "status.for_3_days"
+msgstr "3 päivää"
+
+msgid "status.for_8_hours"
+msgstr "8 tunniksi"
+
+msgid "status.forever"
+msgstr "Pysyvästi"
+
+msgid "status.idle"
+msgstr "Toimeton"
+
+msgid "status.invisible"
+msgstr "Näkymätön"
+
+msgid "status.invisible_description"
+msgstr "Näyt offline-tilassa olevana"
+
+msgid "status.playing"
+msgstr "Pelaa:"
+
 msgid "status.today"
 msgstr "Tänään"
 
+msgid "status.user_settings"
+msgstr "Käyttäjäasetukset"
+
+msgid "switcher.1_week"
+msgstr "1 viikko"
+
+msgid "switcher.2_weeks"
+msgstr "2 viikkoa"
+
+msgid "switcher.3_days"
+msgstr "3 päivää"
+
+msgid "switcher.add_another_answer"
+msgstr "Lisää uusi vastaus"
+
+msgid "switcher.allow_multiple_answers"
+msgstr "Salli useampi vastaus"
+
+msgid "switcher.create_a_poll"
+msgstr "Luo kysely"
+
+msgid "switcher.previous_channels"
+msgstr "Aiemmat kanavat"
+
+msgid "switcher.what_question_do_you_want_to_ask"
+msgstr "Minkä kysymyksen haluat esittää?"
+
+msgid "switcher.where_would_you_like_to_go"
+msgstr "Minne haluaisit mennä?"
+
+msgid "tag_card.private_server"
+msgstr "Yksityinen palvelin"
+
+msgid "tag_card.the_server_has_limited_who_can_see_this"
+msgstr "Palvelin on rajoittanut sitä, ketkä voivat nähdä tämän profiilin."
+
+msgid "tag_card.unable_to_load_server_profile"
+msgstr "Palvelinprofiilia ei voida ladata"
+
+msgid "tag_card.unknown_server"
+msgstr "Tuntematon palvelin"
+
+msgid "thread.any_changes_you_made_will_be_lost_if_you"
+msgstr "Kaikki tekemäsi muutokset häviävät, jos poistut nyt."
+
+msgid "thread.are_you_sure_you_want_to_go"
+msgstr "Haluatko varmasti poistua?"
+
+msgid "thread.back_to_editing"
+msgstr "Takaisin muokkaukseen"
+
+msgid "thread.enter_a_message_to_start_the_conversatio"
+msgstr "Aloita keskustelu lisäämällä viesti!"
+
+msgid "thread.exit"
+msgstr "Lopeta"
+
+msgid "thread.new_thread"
+msgstr "Uusi ketju"
+
+msgid "thread.only_people_you_invite_and_moderators_ca"
+msgstr "Vain kutsumasi ihmiset ja valvojat näkevät"
+
+msgid "thread.private_thread"
+msgstr "Yksityinen ketju"
+
+msgid "timeline.view.jump_to_original_message"
+msgstr "Siirry alkuperäiseen viestiin"
+
+msgid "timeline.view.jump_to_present"
+msgstr "Siirry nykyisiin"
+
+msgid "timeline.view.this_is_the_beginning_of_this_server"
+msgstr "Tämän palvelimen historia alkaa tästä."
+
+msgid "timeline.view.you_are_viewing_a_reply"
+msgstr "Katsot vastausta."
+
+msgid "timeline.view.you_re_viewing_older_messages"
+msgstr "Katselet vanhempia viestejä"
+
 msgid "uploads.got_it"
 msgstr "Ymmärretty"
+
+msgid "uploads.you_can_add_comments_before_uploading"
+msgstr "Voit lisätä kommentteja ennen tiedoston lataamista palvelimelle."
+
+msgid "window_bar.help"
+msgstr "Ohjeet"
+
+msgid "window_bar.inbox"
+msgstr "Saapuneet"
+
+msgid "window_bar.jump_to_message"
+msgstr "Siirry viestiin"
+
+msgid "window_bar.mark_all_as_read"
+msgstr "Merkitse kaikki luetuiksi"
+
+msgid "window_bar.unreads"
+msgstr "Lukemattomat"

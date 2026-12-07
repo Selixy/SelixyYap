@@ -3,11 +3,464 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language: da\n"
 
+msgid "Add Reactions"
+msgstr "Tilføj reaktioner"
+
+msgid "Administrator"
+msgstr "Administrator"
+
+msgid "Advanced Permissions"
+msgstr "Avancerede tilladelser"
+
+msgid "Allow members to change this server's name, switch regions, view all invites, add apps to this server and create and update AutoMod rules."
+msgstr "Giv medlemmerne mulighed for at ændre serverens navn, skifte områder, se alle invitationer og tilføje apps til denne server samt oprette og opdatere AutoMod-regler."
+
+msgid "Allow members to create invite-only threads in this channel."
+msgstr "Tillad medlemmer i denne kanal at oprette tråde, hvor der kun er adgang med invitation."
+
+msgid "Allow members to create invite-only threads."
+msgstr "Tillad medlemmer at oprette trådemed invitation."
+
+msgid "Allow members to create threads that everyone in a channel can view."
+msgstr "Tillad medlemmer at oprette tråde, som alle i en kanal kan se."
+
+msgid "Allow members to create threads that everyone in this channel can view."
+msgstr "Tillad medlemmer at oprette tråde, som alle i denne kanal kan se."
+
+msgid "Allow members to send messages in text channels and create posts in forum channels."
+msgstr "Tillad medlemmer at sende beskeder i tekstkanaler og lave opslag i forumkanaler."
+
+msgid "Allow members to send messages in threads and in posts on forum channels."
+msgstr "Tillad medlemmer at sende beskeder i tråde og i opslag på forumkanaler."
+
+msgid "Allow members to send messages in threads under this channel."
+msgstr "Tillad medlemmer at sende beskeder i tråde under denne kanal."
+
+msgid "Allows apps that members have added to their account to post messages in this channel. When disabled, the messages will be private."
+msgstr "Tillader apps, som medlemmer har føjet til deres konto, at sende beskeder i denne kanal. Beskederne vil være private, når funktionen er deaktiveret."
+
+msgid "Allows apps that members have added to their account to post messages. When disabled, the messages will be private."
+msgstr "Tillader apps, som medlemmer har føjet til deres konto, at sende beskeder. Beskederne vil være private, når funktionen er deaktiveret."
+
+msgid "Allows links that members share to show embedded content in text channels."
+msgstr "Tillader links, som medlemmer deler, at vise integreret indhold i tekstkanaler."
+
+msgid "Allows links that members share to show embedded content in this channel."
+msgstr "Tillader links, som medlemmer deler, at vise integreret indhold i denne kanal."
+
+msgid "Allows members to add custom emoji, stickers, and sounds in this server."
+msgstr "Giver medlemmer mulighed for at tilføje brugerdefinerede emojier, stickers og lyde på denne server."
+
+msgid "Allows members to add new emoji reactions to a message in this channel. If this permission is disabled, members can still react using any existing reactions on a message."
+msgstr "Giver medlemmer mulighed for at føje nye emoji-reaktioner til en meddelelse i denne kanal. Hvis denne tilladelse er deaktiveret, kan medlemmer stadig reagere ved hjælp af alle eksisterende reaktioner i en meddelelse."
+
+msgid "Allows members to add new emoji reactions to a message. If this permission is disabled, members can still react using any existing reactions on a message."
+msgstr "Giver medlemmer mulighed for at føje nye emoji-reaktioner til en meddelelse. Hvis denne tilladelse er deaktiveret, kan medlemmer stadig reagere ved hjælp af eksisterende reaktioner i en meddelelse."
+
+msgid "Allows members to change the nicknames of other members."
+msgstr "Giver medlemmer mulighed for at ændre andre medlemmers kaldenavne."
+
+msgid "Allows members to change their own nickname, a custom name for just this server."
+msgstr "Giver medlemmerne mulighed for at ændre deres eget kaldenavn, et brugerdefineret navn for netop denne server."
+
+msgid "Allows members to change this channel’s name, description, and text settings. They can also delete the channel."
+msgstr "Giver medlemmerne mulighed for at ændre denne kanals navn, beskrivelse og tekstindstillinger. De kan også slette kanalen."
+
+msgid "Allows members to change this channel’s permissions."
+msgstr "Giver medlemmerne mulighed for at ændre denne kanals tilladelser."
+
+msgid "Allows members to create and edit voice channel status."
+msgstr "Giver medlemmer mulighed for at oprette og redigere talekanalstatus."
+
+msgid "Allows members to create new roles and edit or delete roles lower than their highest role. Also allows members to change permissions of individual channels that they have access to."
+msgstr "Giver medlemmerne mulighed for at oprette nye roller og redigere eller slette roller, der er lavere end deres højeste rolle. Giver også medlemmer mulighed for at ændre tilladelserne for de enkelte kanaler, som de har adgang til."
+
+msgid "Allows members to create polls in this channel."
+msgstr "Giver medlemmer mulighed for at oprette afstemninger i denne kanal."
+
+msgid "Allows members to create, edit, or delete channels."
+msgstr "Giver medlemmerne mulighed for at oprette, redigere eller slette kanaler."
+
+msgid "Allows members to create, edit, or delete webhooks in this channel, which can post messages from other apps or sites."
+msgstr "Giver medlemmer mulighed for at oprette, redigere eller slette webhooks i denne kanal, som kan sende meddelelser fra andre apps eller websteder til denne server."
+
+msgid "Allows members to create, edit, or delete webhooks, which can post messages from other apps or sites into this server."
+msgstr "Giver medlemmer mulighed for at oprette, redigere eller slette webhooks, som kan sende meddelelser fra andre apps eller websteder til denne server."
+
+msgid "Allows members to deafen other members in voice channels, which means they won’t be able to speak or hear others."
+msgstr "Giver medlemmer mulighed for at gøre andre medlemmer døve i stemmekanaler, hvilket betyder, at de ikke kan tale eller høre andre."
+
+msgid "Allows members to delete or remove embeds from messages by other members in this channel."
+msgstr "Giver medlemmer mulighed for at slette eller fjerne indlejringer fra beskeder fra andre medlemmer i denne kanal."
+
+msgid "Allows members to delete or remove embeds from messages by other members."
+msgstr "Giver medlemmer mulighed for at slette eller fjerne indlejringer fra beskeder fra andre medlemmer."
+
+msgid "Allows members to disconnect or move other members between voice channels that the member with this permission has access to."
+msgstr "Giver medlemmer mulighed for at frakoble eller flytte andre medlemmer mellem talekanaler, som medlemmet med denne tilladelse har adgang til."
+
+msgid "Allows members to edit and cancel events."
+msgstr "Giver medlemmer mulighed for at redigere eller annullere events."
+
+msgid "Allows members to edit or remove custom emoji, stickers, and sounds in this server."
+msgstr "Giver medlemmer mulighed for at redigere eller fjerne brugerdefinerede emojier, stickers og lyde på denne server."
+
+msgid "Allows members to invite new people to this server via a direct invite link to this channel."
+msgstr "Giver medlemmer mulighed for at invitere nye personer til denne server via et direkte invitationslink til denne kanal."
+
+msgid "Allows members to invite new people to this server."
+msgstr "Giver medlemmer mulighed for at invitere nye folk til denne server."
+
+msgid "Allows members to join voice channels and hear others."
+msgstr "Giver medlemmer mulighed for at deltage i stemmekanaler og høre andre."
+
+msgid "Allows members to mute other members in voice channels for everyone."
+msgstr "Tillader medlemmer mulighed for at gøre andre medlemmer stumme i talekanaler for alle."
+
+msgid "Allows members to permanently ban and delete the message history of other members from this server."
+msgstr "Lader medlemmer bandlyse andre medlemmer af denne server permanent og slette vedkommendes beskedhistorik."
+
+msgid "Allows members to pin or unpin any message in this channel."
+msgstr "Giver medlemmer mulighed for at fastgøre eller frigøre enhver besked i denne kanal."
+
+msgid "Allows members to pin or unpin any message."
+msgstr "Giver medlemmer mulighed for at fastgøre eller frigøre enhver besked."
+
+msgid "Allows members to read previous messages sent in channels. If this permission is disabled, members only see messages sent when they are online. This does not fully apply to threads and forum posts."
+msgstr "Giver medlemmer mulighed for at læse tidligere beskeder, der er sendt i kanaler. Hvis denne tilladelse er deaktiveret, kan medlemmer kun se beskeder, der sendes, når de er online. Dette gælder ikke fuldt ud for tråde og forumopslag."
+
+msgid "Allows members to read previous messages sent in this channel. If this permission is disabled, members only see messages sent when they are online."
+msgstr "Giver medlemmer mulighed for at læse tidligere beskeder, der er sendt i denne kanal. Hvis denne tilladelse er deaktiveret, kan medlemmer kun se beskeder, der sendes, når de er online."
+
+msgid "Allows members to rename, delete, close, and turn on slow mode for threads and posts. They can also view private threads."
+msgstr "Giver medlemmer mulighed for at omdøbe, slette, lukke og aktivere langsom tilstand for tråde og opslag. De kan også se private tråde."
+
+msgid "Allows members to rename, delete, close, and turn on slow mode for threads in this channel. They can also view private threads."
+msgstr "Giver medlemmer mulighed for at omdøbe, slette, lukke og aktivere langsom tilstand for tråde på denne kanal. De kan også se private tråde."
+
+msgid "Allows members to send messages in this channel without being affected by slowmode."
+msgstr "Tillader medlemmer at sende beskeder i denne kanal uden at blive påvirket af langsom tilstand."
+
+msgid "Allows members to send messages in this channel."
+msgstr "Tillader medlemmer at sende beskeder i denne kanal."
+
+msgid "Allows members to send messages without being affected by slowmode."
+msgstr "Tillader medlemmer at sende beskeder uden at blive påvirket af langsom tilstand."
+
+msgid "Allows members to send sounds from server soundboard."
+msgstr "Giver medlemmer mulighed for at sende lyde fra server-soundboard."
+
+msgid "Allows members to send text-to-speech messages by starting a message with /tts. These messages can be heard by anyone focused on the channel."
+msgstr "Giver medlemmerne mulighed for at sende sms-beskeder ved at starte en meddelelse med /tts. Disse meddelelser kan høres af alle, der er fokuseret på kanalen."
+
+msgid "Allows members to send text-to-speech messages in this channel by starting a message with /tts. These messages can be heard by anyone focused on this channel."
+msgstr "Giver medlemmerne mulighed for at sende sms-beskeder i denne kanal ved at starte en meddelelse med /tts. Disse meddelelser kan høres af alle, der er fokuseret på kanalen."
+
+msgid "Allows members to send voice messages in this channel. Requires the \"Attach Files\" permission as well."
+msgstr "Tillader medlemmer at sende talebeskeder i denne kanal. Kræver, at \"Vedhæft filer\" er tilladt."
+
+msgid "Allows members to send voice messages."
+msgstr "Tillader medlemmer at sende talebeskeder."
+
+msgid "Allows members to share their video, screen share, or stream a game in this server."
+msgstr "Giver medlemmer mulighed for at dele deres video, skærmdeling eller streame et spil på denne server."
+
+msgid "Allows members to speak in voice channels by simply talking. If this permission is disabled, members are required to use Push-to-talk. Good for controlling background noise or noisy members."
+msgstr "Giver medlemmerne mulighed for at tale i stemmekanaler ved blot at tale. Hvis denne tilladelse er deaktiveret, skal medlemmer bruge Push-to-talk. God til at kontrollere baggrundsstøj eller støjende medlemmer."
+
+msgid "Allows members to talk in voice channels. If this permission is disabled, members are default muted until somebody with the “Mute Members” permission un-mutes them."
+msgstr "Tillader medlemmerne mulighed for at tale i talekanaler. Hvis denne tilladelse er deaktiveret, slås medlemmer som standard fra, indtil en person med tilladelsen “Gør medlemmer stumme” slår dem fra."
+
+msgid "Allows members to upload files or media in text channels."
+msgstr "Giver medlemmer mulighed for at uploade filer eller medier i tekstkanaler."
+
+msgid "Allows members to upload files or media in this channel."
+msgstr "Giver medlemmer mulighed for at uploade filer eller medier i denne kanal."
+
+msgid "Allows members to use @everyone (everyone in the server) or @here (only online members in that channel). They can also @mention all roles, even if the role’s “Allow anyone to mention this role” permission is disabled."
+msgstr "Giver medlemmer mulighed for @everyone (alle på serveren) eller @here (kun onlinemedlemmer i den pågældende kanal). De kan også @mention alle roller, selvom rollens tilladelse “Tillad nogen at nævne denne rolle” er deaktiveret."
+
+msgid "Allows members to use @everyone or @here (only online members) in this channel. They can also @mention all roles in this channel, even if the role’s “Allow anyone to mention this role” permission is disabled."
+msgstr "Giver medlemmer mulighed for @everyone eller @here (kun onlinemedlemmer) i denne kanal. De kan også @mention alle roller, selvom rollens tilladelse “Tillad nogen at nævne denne rolle” er deaktiveret."
+
+msgid "Allows members to use Activities in this channel."
+msgstr "Tillader medlemmer at bruge Aktiviteter i denne kanal."
+
+msgid "Allows members to use commands from applications in this channel, including slash commands and context menu commands."
+msgstr "Gør medlemmer i stand til at bruge kommandoer fra applikationer i denne kanal, herunder forhåndsvisningskommandoer og kommandoer til kontekstmenuer."
+
+msgid "Allows members to use commands from applications, including slash commands and context menu commands."
+msgstr "Gør medlemmer i stand til at bruge kommandoer fra applikationer, herunder forhåndsvisningskommandoer og kommandoer til kontekstmenuer."
+
+msgid "Allows members to use emoji from other servers in this channel, if they’re a Discord Nitro member."
+msgstr "Giver medlemmer mulighed for at bruge emojis fra andre servere i denne kanal, hvis de er Discord Nitro-medlem."
+
+msgid "Allows members to use emoji from other servers, if they’re a Discord Nitro member."
+msgstr "Giver medlemmer mulighed for at bruge emojis fra andre servere, hvis de er Discord Nitro-medlem."
+
+msgid "Allows members to use sounds from other servers, if they're a Discord Nitro member."
+msgstr "Tillader medlemmer at bruge lyde fra andre servere, hvis de er Discord Nitro-medlem."
+
+msgid "Allows members to use stickers from other servers in this channel, if they’re a Discord Nitro member."
+msgstr "Tillader medlemmer mulighed for at bruge stickere fra andre servere i denne kanal, hvis de er Discord Nitro-medlem."
+
+msgid "Allows members to use stickers from other servers, if they’re a Discord Nitro member."
+msgstr "Tillader medlemmer mulighed for at bruge stickere fra andre servere, hvis de er Discord Nitro-medlem."
+
+msgid "Allows members to view a record of who made which changes in this server."
+msgstr "Giver medlemmerne mulighed for at få vist en oversigt over, hvem der har foretaget hvilke ændringer på denne server."
+
+msgid "Allows members to view channels by default (excluding private channels)."
+msgstr "Giver medlemmerne mulighed for at få vist kanaler som standard (undtagen private kanaler)."
+
+msgid "Allows members to view this channel by default."
+msgstr "Giver medlemmerne mulighed for at se denne kanal som standard."
+
+msgid "Allows members to view this channel by default. Disabling this for @everyone will make this channel private."
+msgstr "Giver medlemmerne mulighed for at se denne kanal som standard. Deaktivering af dette for @everyone vil gøre denne kanal privat."
+
+msgid "Apps Permissions"
+msgstr "App-tilladelser"
+
+msgid "Ban Members"
+msgstr "Udeluk medlemmer"
+
+msgid "Bypass Slowmode"
+msgstr "Omgå langsom tilstand"
+
+msgid "Change Nickname"
+msgstr "Skift Kælenavn"
+
+msgid "Connect"
+msgstr "Forbind"
+
+msgid "Create Expressions"
+msgstr "Lav udtryk"
+
+msgid "Create Polls"
+msgstr "Opret afstemninger"
+
+msgid "Create Private Threads"
+msgstr "Opret private tråde"
+
+msgid "Create Public Threads"
+msgstr "Opret offentlige tråde"
+
+msgid "Deafen Members"
+msgstr "Gør medlemmer døve"
+
+msgid "Embed Links"
+msgstr "Indbyg links"
+
+msgid "Events Permissions"
+msgstr "Eventtilladelser"
+
+msgid "General Channel Permissions"
+msgstr "Generelle kanal-tilladelser"
+
+msgid "General Server Permissions"
+msgstr "Generelle server-tilladelser"
+
+msgid "Joined Discord (Newest first)"
+msgstr "Tilsluttede sig Discord (nyeste først)"
+
+msgid "Joined Discord (Oldest first)"
+msgstr "Tilsluttede sig Discord (ældste først)"
+
+msgid "Kick will remove other members from this server. Kicked members will be able to rejoin if they have another invite. If the server enables Member Requirements, this permission enables the ability to approve or reject members who request to join."
+msgstr "Funktionen smid ud giver medlemmer mulighed for at fjerne andre medlemmer fra denne server. Medlemmer, der er blevet smidt ud, kan komme med igen ved en ny invitation. Hvis serveren aktiverer medlemskrav, er det muligt at godkende og afvise medlemmer, der anmoder om at blive medlem."
+
+msgid "Kick, Approve, and Reject Members"
+msgstr "Smid ud, godkend og afvis medlemmer"
+
+msgid "Manage Channel"
+msgstr "Administrer kanal"
+
+msgid "Manage Channels"
+msgstr "Administrer kanaler"
+
+msgid "Manage Events"
+msgstr "Administrer events"
+
+msgid "Manage Expressions"
+msgstr "Administrer udtryk"
+
+msgid "Manage Nicknames"
+msgstr "Administrer kælenavne"
+
+msgid "Manage Permissions"
+msgstr "Administrer tilladelser"
+
+msgid "Manage Server"
+msgstr "Administrer server"
+
+msgid "Manage Threads"
+msgstr "Håndter tråde"
+
+msgid "Manage Threads and Posts"
+msgstr "Håndter tråde og opslag"
+
+msgid "Manage Webhooks"
+msgstr "Administrer webhooks"
+
+msgid "Member Since (Newest first)"
+msgstr "Medlem siden (nyeste først)"
+
+msgid "Member Since (Oldest first)"
+msgstr "Medlem siden (ældste først)"
+
+msgid "Membership Permissions"
+msgstr "Tilladelser for medlemskab"
+
+msgid "Move Members"
+msgstr "Flyt medlemmer"
+
+msgid "Mute Members"
+msgstr "Gør medlemmer stumme"
+
+msgid "Pin Messages"
+msgstr "Fastgør beskeder"
+
+msgid "Read Message History"
+msgstr "Læs beskedhistorik"
+
+msgid "Send Messages"
+msgstr "Send meddelelser"
+
+msgid "Send Messages and Create Posts"
+msgstr "Send beskeder og lav opslag"
+
+msgid "Send Messages in Threads"
+msgstr "Send beskeder i tråde"
+
+msgid "Send Messages in Threads and Posts"
+msgstr "Send beskeder i tråde og opslag"
+
+msgid "Send Text-to-Speech Messages"
+msgstr "Send tekst-til-tale-beskeder"
+
+msgid "Send Voice Messages"
+msgstr "Send talebeskeder"
+
+msgid "Set Voice Channel Status"
+msgstr "Indstil en talekanalstatus"
+
+msgid "Speak"
+msgstr "Tal"
+
+msgid "Text Channel Permissions"
+msgstr "Tilladelser for tekstkanal"
+
+msgid "Timeout Members"
+msgstr "Sæt medlemmer på timeout"
+
+msgid "Use Activities"
+msgstr "Brug aktiviteter"
+
+msgid "Use External Apps"
+msgstr "Brug eksterne apps"
+
+msgid "Use External Emoji"
+msgstr "Brug eksterne emojis"
+
+msgid "Use External Sounds"
+msgstr "Brug eksterne lyde"
+
+msgid "Use Soundboard"
+msgstr "Brug Soundboard"
+
+msgid "Use Voice Activity"
+msgstr "Brug stemmeaktivitet"
+
+msgid "View Audit Log"
+msgstr "Se revisionslog"
+
+msgid "View Channel"
+msgstr "Se kanal"
+
+msgid "View Channels"
+msgstr "Se kanaler"
+
+msgid "Voice Channel Permissions"
+msgstr "Tilladelser for talekanal"
+
+msgid "When you put a user in timeout they will not be able to send messages in chat, reply within threads, react to messages, or speak in voice or Stage channels."
+msgstr "Når du sætter en bruger i timeout, kan de ikke sende beskeder i chat, svare i tråde, reagere på beskeder eller tale i tale- eller Podiekanaler."
+
+msgid "account.active_account"
+msgstr "Aktiv konto"
+
+msgid "account.add_an_account"
+msgstr "Tilføj en konto"
+
+msgid "account.log_out"
+msgstr "Log ud"
+
+msgid "account.manage_accounts"
+msgstr "Administrer konti"
+
 msgid "account.settings"
 msgstr "Indstillinger"
 
+msgid "account.switch_accounts"
+msgstr "Skift konti"
+
+msgid "active_now.in_a_voice_channel"
+msgstr "I en talekanal"
+
+msgid "active_now.it_s_quiet_for_now"
+msgstr "Der er godt nok stille lige nu..."
+
+msgid "app.screens.manage_privacy"
+msgstr "Håndter databeskyttelse"
+
+msgid "app.screens.view_all_activity"
+msgstr "Se al aktivitet"
+
 msgid "bot_modal.choose_files"
 msgstr "Vælg filer"
+
+msgid "bot_modal.make_a_selection"
+msgstr "Foretag et valg"
+
+msgid "browse_channels.search_channels"
+msgstr "Søg efter kanaler"
+
+msgid "browse_channels.you_must_unfollow_this_category_to_add_o"
+msgstr "Du skal folde kategorien ud for at tilføje eller fjerne specifikke kanaler."
+
+msgid "call.details.end_to_end_encrypted"
+msgstr "Start-til-slut-krypteret"
+
+msgid "call.details.voice_privacy_code"
+msgstr "Stemmebeskyttelseskode"
+
+msgid "call.device.input"
+msgstr "Indgangsenhed"
+
+msgid "call.device.output"
+msgstr "Udgangsenhed"
+
+msgid "call.device.voice_settings"
+msgstr "Stemmeindstillinger"
+
+msgid "call.dm.join_the_call"
+msgstr "Deltag i opkaldet"
+
+msgid "call.dock.joining_voice"
+msgstr "RTC tilslutter"
+
+msgid "call.dock.reconnecting_voice"
+msgstr "RTC tilslutter"
+
+msgid "call.dock.voice_connected"
+msgstr "Stemmetilsluttet"
+
+msgid "call.dock.voice_disconnected"
+msgstr "Stemme frakoblet"
+
+msgid "call.layout.listening"
+msgstr "Lytter"
 
 msgid "call.layout.live"
 msgstr "LIVE"
@@ -15,23 +468,152 @@ msgstr "LIVE"
 msgid "call.layout.muted"
 msgstr "Websites, hvor lyden er slået fra"
 
+msgid "call.person.user_volume"
+msgstr "Brugerlydstyrke"
+
+msgid "call.share.source"
+msgstr "Kilde"
+
 msgid "call.share.switch"
 msgstr "kontakt"
+
+msgid "call.soundboard.soundboard_disabled_when_deafened"
+msgstr "Soundboard er deaktiveret, når gjort døv"
+
+msgid "call.soundboard.soundboard_disabled_when_server_muted"
+msgstr "Soundboard deaktiveret, når server er mutet"
+
+msgid "channel_settings.add"
+msgstr "Tilføj:"
+
+msgid "channel_settings.age_restricted_channel"
+msgstr "Aldersbegrænset kanal"
+
+msgid "channel_settings.by_making_a_category_private_only_select"
+msgstr "Når du gør en kategori privat, er det kun udvalgte medlemmer og roller, der kan se denne kategori. Forbundne kanaler i denne kategori vil automatisk matche denne indstilling."
+
+msgid "channel_settings.by_making_a_channel_private_only_select"
+msgstr "Når du gør en kanal privat, er det kun udvalgte medlemmer og roller, der kan se denne kanal."
+
+msgid "channel_settings.by_making_a_channel_private_only_select_2"
+msgstr "Når du gør en kanal privat, er det kun udvalgte medlemmer og roller, der har adgang til at få vist eller at kunne oprette forbindelse til denne kanal."
+
+msgid "channel_settings.category_settings"
+msgstr "Kategoriindstillinger"
+
+msgid "channel_settings.channel_permissions"
+msgstr "Kanaltilladelser"
+
+msgid "channel_settings.delete_category"
+msgstr "Slet kategori"
+
+msgid "channel_settings.delete_permission_settings"
+msgstr "Slet tilladelsesindstillinger"
+
+msgid "channel_settings.let_everyone_know_how_to_use_this_channe"
+msgstr "Sladr til alle om, hvordan man bruger denne kanal!"
+
+msgid "channel_settings.okay"
+msgstr "OK"
+
+msgid "channel_settings.pretty_sure_you_don_t_want_to_do_this"
+msgstr "Rimelig sikker på, at du ikke vil gøre det her"
+
+msgid "channel_settings.private_category"
+msgstr "Privat kategori"
+
+msgid "channel_settings.private_channel"
+msgstr "Privat kanal"
+
+msgid "channel_settings.role_member"
+msgstr "Rolle/medlem"
+
+msgid "channel_settings.slowmode_1h"
+msgstr "1 time"
+
+msgid "channel_settings.slowmode_2h"
+msgstr "2 timer"
+
+msgid "channel_settings.slowmode_6h"
+msgstr "6 timer"
+
+msgid "channel_settings.sync_now"
+msgstr "Synkroniser nu"
+
+msgid "channel_settings.use_permissions_to_customize_who_can_do"
+msgstr "Brug tilladelser til at tilpasse, hvem der kan gøre hvad i denne kategori."
+
+msgid "channel_settings.use_permissions_to_customize_who_can_do_2"
+msgstr "Brug tilladelser til at tilpasse, hvem der kan gøre hvad i denne kanal."
+
+msgid "common.1_hour"
+msgstr "1 time"
+
+msgid "common.4_hours"
+msgstr "4 timer"
+
+msgid "common.add_reaction"
+msgstr "Tilføj reaktion"
 
 msgid "common.advanced"
 msgstr "Avanceret"
 
+msgid "common.appearance"
+msgstr "Udseende"
+
 msgid "common.block"
 msgstr "Bloker"
+
+msgid "common.boost_perks"
+msgstr "Boost ekstra fordele"
 
 msgid "common.cancel"
 msgstr "Annuller"
 
+msgid "common.category_name"
+msgstr "Kategorinavn"
+
+msgid "common.change_banner"
+msgstr "Skift banner"
+
+msgid "common.change_custom_status"
+msgstr "Ændring af brugerdefineret status"
+
+msgid "common.change_server_icon"
+msgstr "Skift serverikon"
+
+msgid "common.channel"
+msgstr "Kanal"
+
+msgid "common.channel_name"
+msgstr "Kanalnavn"
+
+msgid "common.click_to_add_a_note"
+msgstr "Klik for at tilføje en bemærkning"
+
 msgid "common.close"
 msgstr "Luk"
 
+msgid "common.connecting"
+msgstr "Tilslutter…"
+
+msgid "common.copied"
+msgstr "Kopieret"
+
 msgid "common.copy"
 msgstr "Kopier"
+
+msgid "common.copy_link"
+msgstr "Kopiér link"
+
+msgid "common.copy_user_id"
+msgstr "Kopiér Bruger-ID"
+
+msgid "common.create_thread"
+msgstr "Opret tråd"
+
+msgid "common.custom_theme"
+msgstr "Brugerdefineret tema"
 
 msgid "common.dark"
 msgstr "Mørk"
@@ -39,8 +621,17 @@ msgstr "Mørk"
 msgid "common.default"
 msgstr "Standard"
 
+msgid "common.default_permissions"
+msgstr "Standard tilladelser"
+
 msgid "common.delete"
 msgstr "Slet"
+
+msgid "common.delete_message"
+msgstr "Slet besked"
+
+msgid "common.delete_server"
+msgstr "Slet server"
 
 msgid "common.edit"
 msgstr "Rediger"
@@ -48,17 +639,41 @@ msgstr "Rediger"
 msgid "common.emoji"
 msgstr "Emoji"
 
+msgid "common.end_poll_now"
+msgstr "Afslut afstemning nu"
+
+msgid "common.engagement"
+msgstr "Engagement"
+
 msgid "common.exit_full_screen"
 msgstr "afslut fuld skærm"
 
+msgid "common.forward"
+msgstr "Videresend"
+
+msgid "common.full_screen"
+msgstr "Fuld skærm"
+
+msgid "common.keep_current_permissions"
+msgstr "Behold nuværende tilladelser"
+
+msgid "common.leave_voice"
+msgstr "Forlad Stemme"
+
 msgid "common.light"
-msgstr "Lys"
+msgstr "Lyst"
 
 msgid "common.link"
 msgstr "link"
 
+msgid "common.mark_unread"
+msgstr "Marker som ulæst"
+
 msgid "common.medium"
 msgstr "Mellem"
+
+msgid "common.member_since"
+msgstr "Medlem siden"
 
 msgid "common.mute"
 msgstr "slå lyden fra"
@@ -73,7 +688,7 @@ msgid "common.never"
 msgstr "Aldrig"
 
 msgid "common.new"
-msgstr "NY"
+msgstr "NYT"
 
 msgid "common.next"
 msgstr "Næste"
@@ -81,23 +696,80 @@ msgstr "Næste"
 msgid "common.none"
 msgstr "Ingen"
 
+msgid "common.note_only_visible_to_you"
+msgstr "Bemærkning (kun synlig for dig)"
+
 msgid "common.off"
 msgstr "Fra"
+
+msgid "common.only_mentions"
+msgstr "Kun @mentions"
 
 msgid "common.open"
 msgstr "åbn"
 
+msgid "common.password"
+msgstr "Adgangskode"
+
 msgid "common.preview"
 msgstr "FORHÅNDSVISNING"
+
+msgid "common.reconnect"
+msgstr "Tilslut igen"
+
+msgid "common.reply"
+msgstr "Svar"
+
+msgid "common.roles_2"
+msgstr "Roller"
+
+msgid "common.safety_setup"
+msgstr "Sikkerhedsopsætning"
 
 msgid "common.search"
 msgstr "søg"
 
+msgid "common.searching"
+msgstr "Søger…"
+
 msgid "common.send"
 msgstr "Send"
 
+msgid "common.sending"
+msgstr "Sender…"
+
+msgid "common.server_profile"
+msgstr "Serverprofil"
+
+msgid "common.server_settings"
+msgstr "Serverindstillinger"
+
+msgid "common.set_a_custom_status"
+msgstr "Indstil en brugerdefineret status"
+
 msgid "common.show_more"
 msgstr "Vis flere"
+
+msgid "common.soundboard"
+msgstr "Soundboard"
+
+msgid "common.sounds"
+msgstr "Lyde"
+
+msgid "common.stop_watching"
+msgstr "Stop med at se"
+
+msgid "common.sync_permissions"
+msgstr "Synkroniser tilladelser"
+
+msgid "common.sync_permissions_2"
+msgstr "Synkroniser tilladelser?"
+
+msgid "common.threads"
+msgstr "Tråde"
+
+msgid "common.transfer_ownership"
+msgstr "Overfør ejerskab"
 
 msgid "common.turn_off_camera"
 msgstr "Slå kamera fra"
@@ -111,20 +783,230 @@ msgstr "Ukendt"
 msgid "common.unmute"
 msgstr "slå lyden til"
 
+msgid "common.upload_emoji"
+msgstr "Upload emoji"
+
+msgid "common.upload_sticker"
+msgstr "Upload sticker"
+
+msgid "common.watch_stream"
+msgstr "Se stream"
+
+msgid "common.wishlist"
+msgstr "Ønskeliste"
+
+msgid "common.you_cannot_modify_this_permission_becaus"
+msgstr "Du kan ikke ændre denne tilladelse, fordi ingen af dine roller har den."
+
+msgid "composer.cancel_reply"
+msgstr "Annuller svar"
+
+msgid "composer.create_poll"
+msgstr "Opret afstemning"
+
 msgid "composer.cut"
 msgstr "Klip"
 
+msgid "composer.more_message_options"
+msgstr "Flere beskedmuligheder"
+
 msgid "composer.more_options"
-msgstr "flere valgmuligheder"
+msgstr "Flere valgmuligheder"
+
+msgid "composer.open_gif_picker"
+msgstr "Åbn GIF-vælger"
+
+msgid "composer.open_sticker_picker"
+msgstr "Åbn sticker-vælgeren"
 
 msgid "composer.paste"
 msgstr "Indsæt"
 
+msgid "composer.paste_plain"
+msgstr "Indsæt som almindelig tekst"
+
 msgid "composer.select_all"
 msgstr "Vælg alle"
 
+msgid "composer.send_message_button"
+msgstr "Send besked-knap"
+
+msgid "composer.slash_commands"
+msgstr "Forhåndsvisningskommandoer"
+
+msgid "composer.spell_languages"
+msgstr "Sprog"
+
+msgid "composer.spellcheck"
+msgstr "Stavekontrol"
+
+msgid "composer.upload_a_file"
+msgstr "Upload en fil"
+
+msgid "composer.use_apps"
+msgstr "Brug apps"
+
+msgid "composer.you_do_not_have_permission_to_send_messa"
+msgstr "Du har ikke tilladelse til at sende beskeder i denne kanal."
+
+msgid "connecting.connection_problems_let_us_know"
+msgstr "Forbindelsesproblemer? Giv os besked!"
+
+msgid "connecting.did_you_know"
+msgstr "Vidste du, at"
+
+msgid "connecting.tip.a_red_mic_icon_means_that"
+msgstr "Et rødt mikrofon-ikon betyder, at personen er blevet gjort stum af en serveradministrator."
+
+msgid "connecting.tip.adjust_color_saturation_in_accessibility_settings"
+msgstr "Juster farvemætning i Tilgængelighedsindstillinger."
+
+msgid "connecting.tip.change_each_participants_volume_by_right"
+msgstr "Rediger hver deltagers lydstyrke ved at højreklikke på dem i et opkald."
+
+msgid "connecting.tip.change_text_to_speech_speed_in"
+msgstr "Skift hastighed for Tekst-til-tale i Tilgængelighedsindstillinger."
+
+msgid "connecting.tip.characters_like_and_will_narrow_quick"
+msgstr "Karakterer som f.eks.@, #,!, og * vil indsnævre Quick Switcher-resultater."
+
+msgid "connecting.tip.click_a_server_name_in_the"
+msgstr "Klik på et servernavn i emoji-vælgeren for at skjule den servers emoji."
+
+msgid "connecting.tip.click_the_compass_in_your_server"
+msgstr "Klik på kompasset i din serverliste for at finde nye servere."
+
+msgid "connecting.tip.click_your_avatar_in_the_lower"
+msgstr "Klik på din avatar i nederste venstre hjørne for at angive en brugerdefineret status."
+
+msgid "connecting.tip.customize_discords_appearance_in_the_user"
+msgstr "Tilpas Discords udseende i brugerindstillingsmenuen."
+
+msgid "connecting.tip.discord_started_as_a_game_company"
+msgstr "Discord startede som en spil-virksomhed, der lavede et mobilspil, som hed Fates Forever."
+
+msgid "connecting.tip.discord_was_almost_called_bonfire_before"
+msgstr "Discord var tæt på at blive navngivet Bonfire, før vi valgte vores navn. Det skulle være noget rart og hyggeligt."
+
+msgid "connecting.tip.discord_was_almost_called_wyvern_before"
+msgstr "Discord var tæt på at blive navngivet Wyvern, før vi valgte vores navn. Den var vi ikke ligefrem stolte af."
+
+msgid "connecting.tip.discords_official_birthday_is_may_13"
+msgstr "Discords officielle fødselsdag er den 13. maj 2015."
+
+msgid "connecting.tip.drag_and_drop_servers_on_top"
+msgstr "Træk og slip servere oven på hinanden for at oprette servermapper."
+
+msgid "connecting.tip.group_dms_can_have_up_to"
+msgstr "Gruppe-DM'er kan have op til ti medlemmer."
+
+msgid "connecting.tip.hide_muted_channels_in_a_server"
+msgstr "Skjul kanaler, der er gjort stumme på en server ved at højreklikke på servernavnet."
+
+msgid "connecting.tip.highlight_text_in_your_chat_bar"
+msgstr "Fremhæv tekst i chatlinjen til fed, brug kursiv og meget mere."
+
+msgid "connecting.tip.hover_a_gif_and_click_the"
+msgstr "Kør musen hen over en GIF, og klik på stjernen for at gemme den til dine favoritter."
+
+msgid "connecting.tip.in_discords_early_days_light_theme"
+msgstr "I Discords begyndelse var det lyse tema alt, hvad der var. Det mørke tema kom ikke før i august 2015."
+
+msgid "connecting.tip.in_the_ancient_days_discord_started"
+msgstr "I de gode gamle dage, startede Discord som en ren browser-app."
+
+msgid "connecting.tip.link_your_favorite_social_media_accounts"
+msgstr "Tilknyt dine foretrukne konti på sociale medier i forbindelsesindstillingerne."
+
+msgid "connecting.tip.make_images_accessible_to_everyone_add"
+msgstr "Gør billeder tilgængelige for alle. Tilføj en beskrivelse ved upload."
+
+msgid "connecting.tip.make_roles_with_unique_colors_easier"
+msgstr "Gør roller med unikke farver nemmere at læse i Tilgængelighedsindstillinger."
+
+msgid "connecting.tip.no_keyboard_enable_the_send_message"
+msgstr "Har du ikke et tastatur? Aktivér knappen Send besked i Indstillinger for udseende for at chatte."
+
+msgid "connecting.tip.our_mascot_wumpus_was_originally_created"
+msgstr "Vores maskot Wumpus blev oprindeligt lavet som en karakter, der slet ikke havde nogle venner :("
+
+msgid "connecting.tip.our_old_partner_mascot_was_an"
+msgstr "Vores gamle partner-maskot var en nisse, der hedder Springle. Han gik for nyligt på pension."
+
+msgid "connecting.tip.pick_light_or_dark_theme_in"
+msgstr "Vælg et lyst eller mørkt tema i indstillingerne for Udseende."
+
+msgid "connecting.tip.right_click_to_pin_messages_in"
+msgstr "Højreklik for at fastgøre meddelelser i en kanal eller DM for at gemme dem til senere."
+
+msgid "connecting.tip.scale_chat_font_size_in_accessibility"
+msgstr "Skaler Chat-skriftstørrelse i Tilgængelighedsindstillinger."
+
+msgid "connecting.tip.share_what_youre_playing_by_using"
+msgstr "Del det, du spiller, ved hjælp af indstillingerne for spilaktivitet."
+
+msgid "connecting.tip.the_character_on_our_404_page"
+msgstr "Karakteren på vores 404-side er en bot-hamster, der hedder Nelly."
+
+msgid "connecting.tip.the_top_most_role_for_a"
+msgstr "Den mest populære rolle for en bruger definerer den pågældende brugers farve."
+
+msgid "connecting.tip.there_are_a_bunch_of_hidden"
+msgstr "Der er en hel del \"Easter Eggs\" i appen, som medfører en reaktion, når du klikker på bestemte ting..."
+
+msgid "connecting.tip.theres_a_very_small_and_we"
+msgstr "Der er en meget lille—og vi mener lille—chance for, at du kan få en hemmelig ringetone, når du ringer til nogen. Held og lykke!"
+
+msgid "connecting.tip.turn_off_animations_with_reduced_motion"
+msgstr "Slå animationer fra med Reduceret bevægelse i Tilgængelighedsindstillinger."
+
+msgid "connecting.tip.type_a_plus_sign_before_an"
+msgstr "Skriv et plustegn før et emoji-navn for at gøre det til en reaktion."
+
+msgid "connecting.tip.type_gif_anything_to_find_a"
+msgstr "Skriv /gif + hvad som helst for at finde en GIF til det pågældende emne!"
+
+msgid "connecting.tip.we_came_up_with_the_idea"
+msgstr "Vi kom på idéen med Discord Nitro over en gang morgenmad med kartofler."
+
+msgid "connecting.tip.you_can_create_channel_categories_to"
+msgstr "Du kan oprette kanalkategorier for at gruppere og organisere dine kanaler."
+
+msgid "connecting.tip.you_can_drag_and_drop_files"
+msgstr "Du kan trække og slippe filer til Discord for at overføre dem."
+
+msgid "connecting.tip.you_can_join_up_to_100"
+msgstr "Du kan joine op til 100 servere, og 200 med Nitro!"
+
+msgid "connecting.tip.you_can_temporarily_mute_a_server"
+msgstr "Du kan gøre en server eller kanal midlertidigt stum ved at højreklikke på den."
+
+msgid "connecting.tip.you_can_type_nick_to_quickly"
+msgstr "Du kan skrive /nick for hurtigt at ændre dit kaldenavn på en server."
+
+msgid "connecting.tip.you_can_type_tableflip_and_unflip"
+msgstr "Du kan skrive /tableflip og /unflip for at sætte lidt krydderi på dine meddelelser."
+
+msgid "connecting.tip.you_can_type_to_view_bot"
+msgstr "Du kan indtaste tegnet / for at se bot-kommandoer og andre indbyggede kommandoer"
+
+msgid "connecting.tip.you_can_use_streamer_mode_to"
+msgstr "Du kan anvende streamer-tilstand for at skjule personlige detaljer, mens du streamer."
+
+msgid "connecting.tweet_us"
+msgstr "Send os et tweet"
+
+msgid "contacts.add.description"
+msgstr "Du kan tilføje venner med deres Discord-brugernavn."
+
+msgid "contacts.header.new_group_dm"
+msgstr "Ny gruppe DM"
+
 msgid "contacts.requests.new"
 msgstr "NY"
+
+msgid "dialogs.are_you_sure_you_want_to_delete_this_mes"
+msgstr "Er du sikker på, at du vil slette denne besked?"
 
 msgid "dialogs.go_back"
 msgstr "Gå tilbage"
@@ -132,26 +1014,449 @@ msgstr "Gå tilbage"
 msgid "edit.cancel"
 msgstr "Annuller"
 
+msgid "emoji.flags"
+msgstr "Flag"
+
 msgid "emoji.food_drink"
 msgstr "Mad og drikke"
+
+msgid "emoji.objects"
+msgstr "Objekter"
+
+msgid "emoji.symbols"
+msgstr "Symboler"
+
+msgid "forum.add_tags"
+msgstr "Tilføj tags"
+
+msgid "forum.date_posted"
+msgstr "Dato for opslag"
+
+msgid "forum.enter_a_message"
+msgstr "Indtast en besked..."
+
+msgid "forum.new_post"
+msgstr "Nyt opslag"
+
+msgid "forum.original_message_was_deleted"
+msgstr "Den originale besked blev slettet"
+
+msgid "forum.post_guidelines"
+msgstr "Retningslinjer for opslag"
+
+msgid "forum.sort_and_view"
+msgstr "Sortér og få vist"
+
+msgid "forum.sort_by"
+msgstr "Sortér efter"
+
+msgid "forum.title"
+msgstr "Titel"
+
+msgid "forward.add_an_optional_message"
+msgstr "Tilføj en valgfri besked ..."
+
+msgid "forward.forward_to"
+msgstr "Videresend til"
+
+msgid "forward.select_where_you_want_to_share_this_mess"
+msgstr "Vælg, hvor du vil dele denne besked."
+
+msgid "forward.we_searched_far_and_wide_unfortunately_n"
+msgstr "Vi søgte vidt og bredt. Desværre blev der ikke fundet nogen resultater."
 
 msgid "found.jump"
 msgstr "hop"
 
+msgid "gradient.aurora"
+msgstr "Aurora"
+
+msgid "gradient.blurple_twilight"
+msgstr "Blåviolet tusmørke"
+
+msgid "gradient.chroma_glow"
+msgstr "Farveglød"
+
+msgid "gradient.citrus_sherbert"
+msgstr "Citrusbolsje"
+
+msgid "gradient.cotton_candy"
+msgstr "Candyfloss"
+
+msgid "gradient.crimson_moon"
+msgstr "Karminrød måne"
+
+msgid "gradient.desert_khaki"
+msgstr "Ørkenkaki"
+
+msgid "gradient.forest"
+msgstr "Skov"
+
+msgid "gradient.hanami"
+msgstr "Hanami"
+
+msgid "gradient.lofi_vibes"
+msgstr "LoFi-vibes"
+
+msgid "gradient.mars"
+msgstr "Mars"
+
+msgid "gradient.memory_lane"
+msgstr "Mindernes allé"
+
+msgid "gradient.midnight_blurple"
+msgstr "Midnats-blåviolet"
+
+msgid "gradient.mint_apple"
+msgstr "Mynteæble"
+
+msgid "gradient.neon_nights"
+msgstr "Neon-nætter"
+
+msgid "gradient.retro_raincloud"
+msgstr "Retro regnsky"
+
+msgid "gradient.retro_storm"
+msgstr "Retrostorm"
+
 msgid "gradient.sepia"
 msgstr "Sepia"
+
+msgid "gradient.strawberry_lemonade"
+msgstr "Jordbærlimonade"
+
+msgid "gradient.under_the_sea"
+msgstr "Under havet"
+
+msgid "gradient.vice_city_theme"
+msgstr "Vice City-tema"
+
+msgid "header.join_voice_call"
+msgstr "Deltag i taleopkald"
+
+msgid "header.start_video_call"
+msgstr "Start videoopkald"
+
+msgid "header.start_voice_call"
+msgstr "Start taleopkald"
+
+msgid "header_popovers.add_to_group"
+msgstr "Føj til gruppe"
+
+msgid "header_popovers.no_recent_messages"
+msgstr "Ingen seneste meddelelser"
+
+msgid "header_popovers.pinned_messages"
+msgstr "Fastgjorte beskeder"
+
+msgid "header_popovers.protip"
+msgstr "Et godt tip:"
+
+msgid "header_popovers.search_for_thread_name"
+msgstr "Søg efter trådnavn"
+
+msgid "header_popovers.stay_focused_on_a_conversation_with_a_th"
+msgstr "Hold fokus på samtalen med en tråd – f.eks. en midlertidig tekstkanal."
+
+msgid "header_popovers.there_are_no_threads"
+msgstr "Der er ingen tråde."
+
+msgid "header_popovers.this_channel_doesn_t_have_any_pinned_mes"
+msgstr "Denne kanal har ikke nogen\nfastgjorte meddelelser… endnu."
+
+msgid "header_popovers.this_conversation_doesn_t_have_any_pinne"
+msgstr "Denne direkte besked har\ningen fastgjorte beskeder… endnu."
+
+msgid "header_popovers.users_with_pin_messages_can_pin_from_menu"
+msgstr "Brugere med tilladelsen 'Fastgør beskeder' kan fastgøre en besked fra dens kontekstmenu."
+
+msgid "image_viewer.save_video"
+msgstr "Gem video"
+
+msgid "keybinds.any_key"
+msgstr "En vilkårlig nøgle"
+
+msgid "keybinds.escape"
+msgstr "Esc"
+
+msgid "keybinds.hold_to_temporarily_disable_your_microph"
+msgstr "Hold nede for at deaktivere din mikrofon midlertidigt, når du er i Stemmeaktivetstilstand."
+
+msgid "keybinds.hold_to_temporarily_enable_your_micropho"
+msgstr "Hold nede for at aktivere din mikrofon midlertidigt, når du er i Tryk-og-tal-tilstand."
+
+msgid "keybinds.push_to_mute"
+msgstr "Tryk for at gøre stum"
+
+msgid "keybinds.push_to_talk_normal"
+msgstr "Tryk-og-tal (Normal)"
+
+msgid "keybinds.this_action_doesn_t_do_anything_please_c"
+msgstr "Denne handling udfører ingenting. Vælg venligst en fra rullelisten."
+
+msgid "keybinds.toggle_deafen"
+msgstr "Slå døvhed fra eller til"
+
+msgid "keybinds.toggle_mute"
+msgstr "Skift stumhed"
+
+msgid "keybinds.toggle_to_switch_between_push_to_talk_an"
+msgstr "Skift for at skifte mellem Tryk-og-tal og Stemmeaktivitetstilstand."
+
+msgid "keybinds.toggle_vad"
+msgstr "Aktiver/deaktiver VAD (Stemmeaktivitet)"
+
+msgid "keybinds.toggle_your_microphone_s_transmission_on"
+msgstr "Skift for at slå din mikrofons transmission til og fra."
+
+msgid "keybinds.toggle_your_speaker_s_playback_on_and_of"
+msgstr "Slå afspilning til og fra på din højttaler. Deaktiverer også din mikrofon, når den er gjort døv."
+
+msgid "keybinds.unassigned"
+msgstr "Ikke tildelt"
+
+msgid "looks.app"
+msgstr "APP"
+
+msgid "members.hide_activity_cards"
+msgstr "Skjul aktivitetskort"
+
+msgid "menus.copy_message_id"
+msgstr "Kopiér Besked-ID"
+
+msgid "menus.copy_message_link"
+msgstr "Kopiér besked-link"
+
+msgid "menus.create_thread"
+msgstr "Opret tråd"
+
+msgid "menus.delete_message"
+msgstr "Slet besked"
+
+msgid "menus.edit_message"
+msgstr "Rediger besked"
+
+msgid "menus.forward"
+msgstr "Videresend"
+
+msgid "menus.pin_message"
+msgstr "Fastgør besked"
+
+msgid "menus.report_message"
+msgstr "Anmeld besked"
+
+msgid "menus.view_reactions"
+msgstr "Se reaktioner"
+
+msgid "menus.view_thread"
+msgstr "Vis tråd"
 
 msgid "message.attachments.download"
 msgstr "Download"
 
+msgid "message.cancel_upload"
+msgstr "Annuller upload"
+
+msgid "message.forwarded"
+msgstr "Videresendt"
+
+msgid "message.op"
+msgstr "OF"
+
 msgid "message.show_less"
 msgstr "Se færre"
+
+msgid "message.the_application_did_not_respond"
+msgstr "Applikationen svarede ikke"
 
 msgid "mfa.confirm"
 msgstr "Bekræft"
 
+msgid "mfa.multi_factor_authentication"
+msgstr "Multifaktor-godkendelse"
+
+msgid "mfa.resend_code"
+msgstr "Send koden igen"
+
+msgid "mfa.slow_down_are_you_sure"
+msgstr "Rolig nu! Er du sikker?"
+
+msgid "mfa.use_a_backup_code"
+msgstr "Brug en backup-kode"
+
+msgid "mfa.use_a_code_sent_to_your_phone"
+msgstr "Brug en kode sendt til din telefon"
+
+msgid "mfa.use_a_passkey_or_security_key"
+msgstr "Brug en adgangs- eller en sikkerhedsnøgle"
+
+msgid "mfa.use_your_authenticator_app"
+msgstr "Brug din godkendelse-app"
+
+msgid "mfa.use_your_password"
+msgstr "Brug din adgangskode"
+
+msgid "mfa.verify_with_something_else"
+msgstr "Bekræft med noget andet"
+
+msgid "new_dm.create_dm"
+msgstr "Opret DM"
+
+msgid "notice.voice_disconnected_elsewhere"
+msgstr "Din stemme er blevet frakoblet, fordi du er forbundet til et andet sted."
+
+msgid "person_menu.don_t_ask_again"
+msgstr "Spørg mig ikke igen"
+
+msgid "person_menu.enjoy_this_moment_then_jump_in_when_you"
+msgstr "Nyd øjeblikket. Hop ind, når du er klar."
+
 msgid "person_menu.note"
 msgstr "bmrk"
+
+msgid "person_menu.only_visible_to_you"
+msgstr "Kun synlig for dig"
+
+msgid "person_menu.ready_to_start_a_call"
+msgstr "Klar til at starte et opkald?"
+
+msgid "person_menu.start_call"
+msgstr "Start opkald"
+
+msgid "picker.emoji.find_the_perfect_emoji"
+msgstr "Find den perfekte emoji"
+
+msgid "picker.emoji.find_the_perfect_reaction"
+msgstr "Find den perfekte reaktion"
+
+msgid "picker.gifs.no_favorite_gifs_match_your_search"
+msgstr "Ingen yndlings-GIF'er matcher din søgning."
+
+msgid "picker.gifs.no_gifs_match_your_search"
+msgstr "Ingen GIF passer til din søgning."
+
+msgid "picker.gifs.search_klipy"
+msgstr "Søg i Klipy"
+
+msgid "picker.gifs.trending_gifs"
+msgstr "Populære GIF"
+
+msgid "picker.gifs.your_perfect_gif_is_in_another_castle_tr"
+msgstr "Din perfekte GIF er på et andet slot. Prøv de foreslåede søgeord nedenfor!"
+
+msgid "picker.kit.gifs"
+msgstr "GIF’er"
+
+msgid "picker.stickers.find_the_perfect_sticker"
+msgstr "Find den perfekte sticker"
+
+msgid "place_menus.all_messages"
+msgstr "Alle beskeder"
+
+msgid "place_menus.close_all_folders"
+msgstr "Luk alle mapper"
+
+msgid "place_menus.close_dm"
+msgstr "Luk DM"
+
+msgid "place_menus.collapse_all_categories"
+msgstr "Fold alle kategorier sammen"
+
+msgid "place_menus.collapse_category"
+msgstr "Fold kategori sammen"
+
+msgid "place_menus.copy_category_id"
+msgstr "Kopier kategori-ID"
+
+msgid "place_menus.copy_channel_id"
+msgstr "Kopiér Kanal-ID"
+
+msgid "place_menus.copy_link"
+msgstr "Kopier link"
+
+msgid "place_menus.copy_server_icon_link"
+msgstr "Kopiér link til billede af serverikon"
+
+msgid "place_menus.copy_server_id"
+msgstr "Kopiér Server-ID"
+
+msgid "place_menus.copy_server_info"
+msgstr "Kopiér serveroplysninger"
+
+msgid "place_menus.copy_user_id"
+msgstr "Kopiér Bruger-ID"
+
+msgid "place_menus.create_event"
+msgstr "Opret event"
+
+msgid "place_menus.edit_channel"
+msgstr "Rediger kanal"
+
+msgid "place_menus.for_15_minutes"
+msgstr "I 15 minutter"
+
+msgid "place_menus.for_1_hour"
+msgstr "I 1 time"
+
+msgid "place_menus.hide_muted_channels"
+msgstr "Skjul kanaler, der er gjort stumme"
+
+msgid "place_menus.mark_folder_as_read"
+msgstr "Marker mappe som læst"
+
+msgid "place_menus.mention"
+msgstr "Nævn"
+
+msgid "place_menus.move_to"
+msgstr "Flyt til"
+
+msgid "place_menus.mute_category"
+msgstr "Gør kategori stum"
+
+msgid "place_menus.mute_channel"
+msgstr "Gør kanal stum"
+
+msgid "place_menus.mute_conversation"
+msgstr "Gør samtale stum"
+
+msgid "place_menus.mute_server"
+msgstr "Gør server stum"
+
+msgid "place_menus.mute_soundboard"
+msgstr "Slå soundboard fra"
+
+msgid "place_menus.nothing"
+msgstr "Intet"
+
+msgid "place_menus.privacy_settings"
+msgstr "Indstillinger for privatliv"
+
+msgid "place_menus.profile"
+msgstr "Profil"
+
+msgid "place_menus.start_call"
+msgstr "Start opkald"
+
+msgid "place_menus.unmute_category"
+msgstr "Fjern kategori-stumhed"
+
+msgid "place_menus.unmute_channel"
+msgstr "Ophæv stumhed for kanal"
+
+msgid "place_menus.unmute_conversation"
+msgstr "Ophæv stumhed for samtale"
+
+msgid "place_menus.unmute_server"
+msgstr "Ophæv stumhed for server"
+
+msgid "place_menus.until_i_turn_it_back_on"
+msgstr "Indtil jeg slår det til igen"
+
+msgid "place_menus.use_category_default"
+msgstr "Brug standard kategori"
+
+msgid "place_menus.use_server_default"
+msgstr "Brug server standard"
 
 msgid "playback.pause"
 msgstr "pause"
@@ -159,56 +1464,1505 @@ msgstr "pause"
 msgid "playback.play"
 msgstr "afspil"
 
+msgid "polls.go_back_to_vote"
+msgstr "Gå tilbage for at stemme"
+
+msgid "polls.poll_closed"
+msgstr "Afstemning lukket"
+
+msgid "polls.remove_vote"
+msgstr "Fjern stemme"
+
+msgid "polls.select_one_answer"
+msgstr "Vælg ét svar"
+
+msgid "polls.select_one_or_more_answers"
+msgstr "Vælg et eller flere svar"
+
+msgid "polls.show_results"
+msgstr "Vis resultater"
+
+msgid "polls.view_original_message_to_interact"
+msgstr "Se den originale besked for at interagere"
+
+msgid "polls.vote"
+msgstr "Stem"
+
+msgid "preview.channel.announcements"
+msgstr "bekendtgørelser"
+
+msgid "preview.channel.games"
+msgstr "spil"
+
+msgid "preview.channel.general"
+msgstr "generelt"
+
+msgid "preview.poll.racing"
+msgstr "Racerløb"
+
+msgid "preview.you"
+msgstr "Dig"
+
+msgid "profile.body.last_seen"
+msgstr "Sidst set"
+
 msgid "profile.body.more_actions"
 msgstr "Flere handlinger"
+
+msgid "profile.card.add_pronouns"
+msgstr "Tilføj stedord"
+
+msgid "profile.card.add_your_pronouns"
+msgstr "Tilføj dine stedord"
+
+msgid "profile.card.bio"
+msgstr "Om mig"
+
+msgid "profile.card.customize_your_profile_for_every_server"
+msgstr "Tilpas din profil til hver server fra avatar-dekorationer til bios. Kun med Nitro."
+
+msgid "profile.card.don_t_forget_to_save_your_changes"
+msgstr "Husk at gemme dine ændringer!"
+
+msgid "profile.card.make_unique_profiles_for_each_server"
+msgstr "Opret unikke profiler for hver server"
+
+msgid "profile.card.upgrade_nitro"
+msgstr "Opgrader til Nitro"
+
+msgid "profile.editor.avatar_decoration"
+msgstr "Avatardekoration"
+
+msgid "profile.editor.effect_frame"
+msgstr "Profileffekt og ramme"
+
+msgid "profile.editor.main_profile"
+msgstr "Hovedprofil"
+
+msgid "profile.editor.unsaved_changes"
+msgstr "Vær forsigtig – du har ikke-gemte ændringer."
+
+msgid "profile.face.game_collection"
+msgstr "Spilsamling"
 
 msgid "profile.full.application"
 msgstr "applikation"
 
+msgid "profile.full.clips_gallery"
+msgstr "Clips-galleri"
+
+msgid "profile.full.connect_your_accounts_to_share_your_in_g"
+msgstr "Forbind dine konti, så du kan dele din status og aktivitet i spillet. Du bestemmer, hvad du vil dele."
+
+msgid "profile.full.current_activity"
+msgstr "Nuværende aktivitet"
+
+msgid "profile.full.favorite_game"
+msgstr "Yndlingsspil"
+
+msgid "profile.full.games_i_like"
+msgstr "Spil jeg kan lide"
+
+msgid "profile.full.games_in_rotation"
+msgstr "Spil i rotation"
+
+msgid "profile.full.looks_like_this_profile_is_still_a_work"
+msgstr "Det ser ud til, at denne profil stadig er under udvikling – send en besked, og sig hej!"
+
+msgid "profile.full.no_mutual_friends_yet_perfect_time_to_ma"
+msgstr "Ingen fælles venner endnu – nu er tiden perfekt til at skabe en ny forbindelse"
+
+msgid "profile.full.recent_activity"
+msgstr "Nylig aktivitet"
+
+msgid "profile.full.time_to_impress_them_with_your_taste_dro"
+msgstr "Det er tid til at imponere dem med din smag ... Del et invitationslink til din favoritserver"
+
+msgid "profile.full.unknown_game"
+msgstr "Ukendt spil"
+
+msgid "profile.full.want_to_play"
+msgstr "Vil gerne spille"
+
+msgid "profile.full.you_don_t_have_any_activity_here"
+msgstr "Du har ingen aktivitet her"
+
+msgid "profile.full.you_don_t_have_any_friends_in_common"
+msgstr "I har ingen fælles venner"
+
+msgid "profile.full.you_don_t_have_any_servers_in_common"
+msgstr "I har ingen servere til fælles"
+
+msgid "profile.full.your_widgets"
+msgstr "Dine widgets"
+
+msgid "profile.look.accept_friend_request"
+msgstr "Acceptér venneanmodning"
+
+msgid "profile.look.just_now"
+msgstr "Lige nu"
+
+msgid "profile.look.mutual_friends"
+msgstr "Fælles venner"
+
+msgid "profile.look.mutual_servers"
+msgstr "Fælles servere"
+
+msgid "profile.look.no_mutual_friends"
+msgstr "Ingen fælles venner"
+
+msgid "profile.look.no_mutual_servers"
+msgstr "Ingen fælles servere"
+
+msgid "profile.menus.no_server_tag"
+msgstr "Intet server-tag"
+
+msgid "profile.menus.remove_avatar"
+msgstr "Fjern avatar"
+
+msgid "profile.menus.remove_banner"
+msgstr "Fjern banner"
+
+msgid "profile.menus.reset_avatar"
+msgstr "Nulstil avatar"
+
+msgid "profile.menus.reset_banner"
+msgstr "Nulstil banner"
+
+msgid "profile.menus.server_tag"
+msgstr "Server-tag"
+
+msgid "profile.name_style.8bit"
+msgstr "8-bit"
+
+msgid "profile.name_style.effect"
+msgstr "Effekter"
+
 msgid "profile.name_style.font"
 msgstr "Skrifttype"
+
+msgid "profile.name_style.gummy"
+msgstr "Gummy"
+
+msgid "profile.name_style.headbang"
+msgstr "Headbang"
+
+msgid "profile.name_style.jellybean"
+msgstr "Vingummi"
+
+msgid "profile.name_style.journal"
+msgstr "Journal"
+
+msgid "profile.name_style.medieval"
+msgstr "Middelalder"
+
+msgid "profile.name_style.modern"
+msgstr "Moderne"
+
+msgid "profile.name_style.monkey_bars"
+msgstr "Klatrebarer"
+
+msgid "profile.name_style.neon"
+msgstr "Neon"
+
+msgid "profile.name_style.pop"
+msgstr "Pop"
+
+msgid "profile.name_style.surprise_me"
+msgstr "Overrask mig"
+
+msgid "profile.name_style.tempo"
+msgstr "Tempo"
+
+msgid "profile.name_style.toon"
+msgstr "Tegneserie"
+
+msgid "profile.name_style.vampyre"
+msgstr "Vampyr"
+
+msgid "profile.styles.display_name_style"
+msgstr "Vist navn-stilart"
+
+msgid "profile.styles.hide_styles"
+msgstr "Skjul stilarter"
+
+msgid "profile.styles.main_profile"
+msgstr "Brugerprofil"
+
+msgid "profile.styles.show_styles"
+msgstr "Vis stilarter"
+
+msgid "profile.styles.theme_banner"
+msgstr "Tema og banner"
+
+msgid "profile.view_full_profile"
+msgstr "Se fuld profil"
+
+msgid "rail.direct_messages"
+msgstr "Direkte beskeder"
+
+msgid "reactions.remove_reaction"
+msgstr "Fjern reaktion"
+
+msgid "reactions.votes"
+msgstr "Stemmer"
+
+msgid "search.clear_search"
+msgstr "Ryd søgning"
+
+msgid "search.from_user"
+msgstr "Fra en bestemt bruger"
+
+msgid "search.has_type"
+msgstr "Inkluderer en bestemt type data"
+
+msgid "search.in_channel"
+msgstr "Sendt i en bestemt kanal"
+
+msgid "search.mentions_user"
+msgstr "Nævnt af en bestemt bruger"
+
+msgid "server_dialogs.channel"
+msgstr "kanal"
+
+msgid "server_dialogs.channel_type"
+msgstr "Kanaltype"
+
+msgid "server_dialogs.community"
+msgstr "community"
+
+msgid "server_dialogs.create_a_server"
+msgstr "Opret en server"
+
+msgid "server_dialogs.create_category"
+msgstr "Opret kategori"
+
+msgid "server_dialogs.create_my_own"
+msgstr "Opret min egen"
+
+msgid "server_dialogs.for_a_club"
+msgstr "Til en klub eller et community"
+
+msgid "server_dialogs.for_me_and_my_friends"
+msgstr "Til mig og mine venner"
+
+msgid "server_dialogs.forum"
+msgstr "Forum"
+
+msgid "server_dialogs.generate_a_new_link"
+msgstr "Opret et nyt link"
+
+msgid "server_dialogs.invite_link"
+msgstr "Invitationslink"
+
+msgid "server_dialogs.invites_should_look_like"
+msgstr "Invitationer skal se således ud"
+
+msgid "server_dialogs.leave_without_notifying_other_members"
+msgstr "Forlad uden at meddele andre medlemmer det"
+
+msgid "server_dialogs.link_expires_in_30_minutes"
+msgstr "Dit invitationslink udløber om 30 minutter."
+
+msgid "server_dialogs.max_number_of_uses"
+msgstr "Maks. antal anvendelser"
+
+msgid "server_dialogs.new_category"
+msgstr "Ny kategori"
+
+msgid "server_dialogs.new_channel"
+msgstr "ny-kanal"
+
+msgid "server_dialogs.paste_an_invite_link_or_code_to_join_a_s"
+msgstr "Indtast en invitation nedenfor for at slutte dig til en eksisterende server"
+
+msgid "server_dialogs.search_friends"
+msgstr "Søg efter venner"
+
+msgid "server_dialogs.text_channel_detail"
+msgstr "Send beskeder, billeder, gif’er, emoji, meninger og ordspil"
+
+msgid "server_dialogs.voice_channel_detail"
+msgstr "Hæng ud sammen, med tale, video og skærmdeling"
+
+msgid "server_dialogs.you_ve_been_invited_to_join_a_server"
+msgstr "Du er blevet inviteret til at tilslutte dig en server"
+
+msgid "server_settings.audit_log.unknown_integration"
+msgstr "Ukendt integration"
+
+msgid "server_settings.audit_log.unknown_user"
+msgstr "Ukendt bruger"
+
+msgid "server_settings.bans"
+msgstr "Udelukkelser"
+
+msgid "server_settings.editor.choose_image"
+msgstr "Vælg billede"
+
+msgid "server_settings.editor.clear_permissions"
+msgstr "Ryd tilladelser"
+
+msgid "server_settings.editor.display_role_members_separately_from_onl"
+msgstr "Vis rollemedlemmer adskilt fra onlinemedlemmer"
+
+msgid "server_settings.editor.members_use_the_color_of_the_highest_rol"
+msgstr "Medlemmer bruger farven på den højeste rolle, de har på rollelisten."
+
+msgid "server_settings.editor.no_permissions_found"
+msgstr "Der blev ikke fundet nogle tilladelser"
+
+msgid "server_settings.editor.note_members_with_the_mention_everyone_h"
+msgstr "Bemærk: Bemærk: Medlemmer med ”Nævn @everyone, @here, og enhver rolle”-tilladelse vil altid være i stand til at kunne nævne denne rolle."
+
+msgid "server_settings.editor.search_permissions"
+msgstr "Søg i tilladelser"
+
+msgid "server_settings.editor.this_role_is_automatically_managed_by_di"
+msgstr "Denne rolle varetages automatisk af Discord for serverboosting. Den kan ikke manuelt tildeles medlemmer eller slettes."
+
+msgid "server_settings.editor.you_cannot_clear_permissions_because_it"
+msgstr "Du kan ikke rydde tilladelser, da dette vil fjerne en eller flere tilladelser fra dig."
+
+msgid "server_settings.editor.you_cannot_modify_this_permission_becaus"
+msgstr "Du kan ikke ændre denne tilladelse, da det ville fjerne tilladelsen fra dig."
+
+msgid "server_settings.engagement.system_messages"
+msgstr "Systembeskeder"
+
+msgid "server_settings.expressions.animated_emoji"
+msgstr "Animeret emoji"
+
+msgid "server_settings.expressions.free_slots"
+msgstr "Gratis pladser"
+
+msgid "server_settings.expressions.get_the_party_started_by_uploading_an_em"
+msgstr "Få festen startet ved at uploade en emoji"
 
 msgid "server_settings.expressions.upload"
 msgstr "Upload"
 
+msgid "server_settings.expressions.uploading"
+msgstr "Uploader …"
+
+msgid "server_settings.list.copy_role_id"
+msgstr "Kopiér Rolle-ID"
+
+msgid "server_settings.list.duplicate_role"
+msgstr "Dupliker rolle"
+
+msgid "server_settings.list.members_use_the_color_of_the_highest_rol"
+msgstr "Medlemmer bruger farven fra den højeststående rolle, de har på denne liste. Træk i rollerne for at ændre rækkefølgen."
+
+msgid "server_settings.list.need_help_with_permissions"
+msgstr "Har du brug for hjælp med tilladelser?"
+
+msgid "server_settings.list.no_roles"
+msgstr "Ingen roller"
+
+msgid "server_settings.list.organize_your_members"
+msgstr "Få styr på dine medlemmer"
+
+msgid "server_settings.list.search_roles"
+msgstr "Søg efter roller"
+
+msgid "server_settings.members.add_members"
+msgstr "Tilføj medlemmer"
+
+msgid "server_settings.members.add_members_2"
+msgstr "Tilføj medlemmer"
+
+msgid "server_settings.members.members_cannot_be_manually_added_or_remo"
+msgstr "Medlemmer kan ikke tilføjes eller fjernes manuelt fra denne rolle"
+
+msgid "server_settings.members.not_all_members_are_shown_use_search_to"
+msgstr "Ikke alle medlemmer vises. Brug søgefunktionen til at finde specifikke medlemmer"
+
+msgid "server_settings.members.search_members_2"
+msgstr "Søg i medlemmer"
+
+msgid "server_settings.moderation.all_actions"
+msgstr "Alle handlinger"
+
+msgid "server_settings.moderation.all_messages_will_be_filtered_for_sensit"
+msgstr "Alle beskeder vil blive filtreret for billedmedier med følsomt indhold."
+
+msgid "server_settings.moderation.all_users"
+msgstr "Alle brugere"
+
+msgid "server_settings.moderation.ban_reason"
+msgstr "Årsag til udelukkelse"
+
+msgid "server_settings.moderation.filter_by_action"
+msgstr "Filtrer efter handling"
+
+msgid "server_settings.moderation.filter_by_user"
+msgstr "Filtrer efter bruger"
+
+msgid "server_settings.moderation.filter_messages_from_all_members"
+msgstr "Filtrer meddelelser fra alle medlemmer"
+
+msgid "server_settings.moderation.filter_messages_from_server_members_with"
+msgstr "Filtrer meddelelser fra servermedlemmer uden roller"
+
+msgid "server_settings.moderation.high"
+msgstr "Høj"
+
+msgid "server_settings.moderation.highest"
+msgstr "Højest"
+
+msgid "server_settings.moderation.load_more"
+msgstr "Indlæs mere"
+
+msgid "server_settings.moderation.low"
+msgstr "Lav"
+
+msgid "server_settings.moderation.members_of_the_server_must_meet_the_foll_2"
+msgstr "Servermedlemmer skal opfylde følgende kriterier, før de kan sende beskeder. Dette gælder dog ikke, hvis et medlem har en tildelt rolle, og onboarding til serveren ikke er aktiveret."
+
+msgid "server_settings.moderation.messages_from_server_members_without_a_r"
+msgstr "Beskeder fra servermedlemmer uden en rolle vil blive filtreret for billedmedier med følsomt indhold."
+
+msgid "server_settings.moderation.messages_will_not_be_filtered_for_sensit"
+msgstr "Beskeder bliver ikke filtreret for billedmedier med følsomt indhold."
+
+msgid "server_settings.moderation.moderators_must_have_two_factor_authenti"
+msgstr "Moderatorer skal have to-faktor-godkendelse aktiveret for at udelukke, timeoute eller smide medlemmer ud og slette beskeder."
+
+msgid "server_settings.moderation.must_have_a_verified_email_on_their_disc"
+msgstr "Skal have en verificeret e-mail på deres Discord-konto."
+
+msgid "server_settings.moderation.must_have_a_verified_phone_on_their_disc"
+msgstr "Skal have en verificeret telefon på deres Discord-konto."
+
+msgid "server_settings.moderation.no_bans"
+msgstr "Ingen udelukkelser"
+
+msgid "server_settings.moderation.no_logs_yet"
+msgstr "Endnu ingen logfiler"
+
+msgid "server_settings.moderation.no_reason_provided"
+msgstr "Ingen årsag angivet"
+
+msgid "server_settings.moderation.once_moderators_begin_moderating_you_can"
+msgstr "Når moderatorer begynder at moderere, kan du moderere moderationen her."
+
+msgid "server_settings.moderation.previous"
+msgstr "Forrige"
+
+msgid "server_settings.moderation.require_2fa_for_moderator_actions"
+msgstr "Kræv to-faktor-godkendelse for moderatorhandlinger"
+
+msgid "server_settings.moderation.revoke_ban"
+msgstr "Tilbagekald udelukkelse"
+
+msgid "server_settings.moderation.search_bans_by_user_id_or_username"
+msgstr "Søg efter udelukkelser efter bruger-id eller brugernavn"
+
+msgid "server_settings.moderation.server_ban_list"
+msgstr "Liste over udelukkede fra server"
+
+msgid "server_settings.moderation.this_is_awkward"
+msgstr "Dette er akavet"
+
+msgid "server_settings.moderation.this_option_is_not_available_for_communi"
+msgstr "Denne indstilling er ikke tilgængelig for community-servere."
+
+msgid "server_settings.moderation.unrestricted"
+msgstr "Ubegrænset"
+
+msgid "server_settings.moderation.we_broke_something_come_back_later"
+msgstr "Vi ødelagde noget. Kom tilbage senere."
+
+msgid "server_settings.moderation.you_haven_t_banned_anybody_nbut_if_and_w"
+msgstr "Du har ikke udelukket nogen…\nmen hvis og når du skal, må du ikke tøve."
+
+msgid "server_settings.ownership.check_your_email_we_sent_you_a_verificat"
+msgstr "Tjek din e-mail: Vi har sendt dig en bekræftelseskode. Indtast den her for at bekræfte, det er dig."
+
+msgid "server_settings.ownership.didn_t_receive_a_code_or_it_expired_rese"
+msgstr "Modtog du ikke en kode, eller er den udløbet? Fremsend den igen."
+
+msgid "server_settings.ownership.partnered_or_verified_servers_must_reach"
+msgstr "Partnerskabsservere eller bekræftede servere skal kontakte community-teamet for anmodninger om overførsel af ejerskab. Vores partner- og bekræftede serverprogrammer er dog i øjeblikket sat på pause og kan ikke håndtere anmodninger."
+
+msgid "server_settings.ownership.verification_code_sent"
+msgstr "Bekræftelseskode afsendt."
+
+msgid "server_settings.ownership.you_didn_t_enter_the_server_name_correct"
+msgstr "Du indtastede ikke servernavnet korrekt"
+
+msgid "server_settings.people.12_hours"
+msgstr "12 timer"
+
+msgid "server_settings.people.24_hours"
+msgstr "24 timer"
+
+msgid "server_settings.people.2_hours"
+msgstr "2 timer"
+
+msgid "server_settings.people.6_hours"
+msgstr "6 timer"
+
+msgid "server_settings.people.before_searching_we_need_to_index_this_s"
+msgstr "Vi er nødt til at indeksere denne server, før du søger. Giv os lidt tid."
+
+msgid "server_settings.people.bot_invite"
+msgstr "Bot-invitation"
+
+msgid "server_settings.people.create_an_invite_link_anyone_can_use_to"
+msgstr "Opret et invitationslink, som alle kan bruge til at deltage, eller inviter venner direkte."
+
+msgid "server_settings.people.create_invite_link"
+msgstr "Opret invitationslink"
+
+msgid "server_settings.people.enable_invites"
+msgstr "Aktivér invitationer"
+
+msgid "server_settings.people.engaged_in_suspected_spam_activity"
+msgstr "Mistænkt for at bedrive spam-aktivitet"
+
+msgid "server_settings.people.integration"
+msgstr "Integration"
+
+msgid "server_settings.people.just_now"
+msgstr "lige nu"
+
+msgid "server_settings.people.manual_verification"
+msgstr "Manuel bekræftelse"
+
 msgid "server_settings.people.more_options"
-msgstr "flere valgmuligheder"
+msgstr "Flere valgmuligheder"
+
+msgid "server_settings.people.no_members_match_these_search_results"
+msgstr "Ingen medlemmer matcher disse søgeresultater."
+
+msgid "server_settings.people.pause_dms"
+msgstr "Sæt DB'er på pause"
+
+msgid "server_settings.people.pause_invites"
+msgstr "Sæt invitationer på pause"
+
+msgid "server_settings.people.recent_members"
+msgstr "Nye medlemmer"
+
+msgid "server_settings.people.search_by_username_or_id"
+msgstr "Søg efter brugernavn eller ID"
+
+msgid "server_settings.people.security_actions"
+msgstr "Sikkerhedshandlinger"
+
+msgid "server_settings.people.sent_excessive_dms_to_non_friend_server"
+msgstr "Har sendt for mange direkte beskeder til servermedlemmer, der ikke er venner, inden for de sidste 24 timer"
+
+msgid "server_settings.people.sort"
+msgstr "Sorter"
+
+msgid "server_settings.people.student_hub"
+msgstr "Elevhub"
+
+msgid "server_settings.people.temporarily_stop_new_direct_messages_fro"
+msgstr "Forhindrer midlertidigt, at medlemmer kan sende nye direkte beskeder mellem hinanden på din server. Venner kan stadig sende direkte beskeder til hinanden, og moderatorer kan stadig sende direkte beskeder til alle medlemmer."
+
+msgid "server_settings.people.temporarily_stop_new_members_from_joinin"
+msgstr "Forhindr midlertidigt nye medlemmer i at slutte sig til denne server via invitationer eller pyntede links."
+
+msgid "server_settings.people.twitch_integration"
+msgstr "Twitch (Integration)"
+
+msgid "server_settings.people.user_can_t_talk_in_server_until_they_cha"
+msgstr "Brugeren kan ikke tale på serveren, før de ændrer deres medlemsnavn"
+
+msgid "server_settings.people.youtube_integration"
+msgstr "YouTube (Integration)"
+
+msgid "server_settings.profile.no_inactive_channel"
+msgstr "Ingen inaktive kanaler"
+
+msgid "server_settings.profile.no_level"
+msgstr "Ingen niveau"
+
+msgid "server_settings.profile.no_system_messages"
+msgstr "Ingen systembeskeder"
+
+msgid "server_settings.profile.prompt_members_to_reply_to_welcome_messa"
+msgstr "Opfordr medlemmer til at svare på velkomstbeskeder med en sticker."
+
+msgid "server_settings.profile.remove_background"
+msgstr "Fjern baggrund"
+
+msgid "server_settings.profile.send_a_message_when_someone_boosts_this"
+msgstr "Send en besked når nogen booster denne server."
+
+msgid "server_settings.profile.send_a_random_welcome_message_when_someo"
+msgstr "Send en vilkårlig velkomstbesked når nogen tilslutter sig til serveren."
+
+msgid "server_settings.profile.send_helpful_tips_for_server_setup"
+msgstr "Send hjælpsomme tips til opsætning af server."
+
+msgid "server_settings.profile.server_invite_background"
+msgstr "Serverinvitationsbaggrund"
+
+msgid "server_settings.profile.show_boost_progress_bar"
+msgstr "Vis Boost-fremskridtslinjen"
+
+msgid "server_settings.profile.this_will_determine_whether_members_who"
+msgstr "Dette vil afgøre, om medlemmer, der ikke selv har angivet deres meddelelsesindstillinger, får meddelelse om hver besked, der sendes i denne server eller ej."
+
+msgid "server_settings.profile.upload_background"
+msgstr "Upload baggrundsbillede"
+
+msgid "server_settings.profile.we_recommend_an_image_of_at_least_512x51"
+msgstr "Vi anbefaler et billede på mindst 512 x 512."
+
+msgid "server_settings.role_is_locked_because_it_is_a_higher_ra"
+msgstr "Rollen er låst, fordi den har en højere rang end din højeste rolle."
+
+msgid "server_settings.role_is_locked_because_it_is_your_highes"
+msgstr "Rollen er låst, fordi det er din højest rangerende rolle. Anmod en med højere rang eller ejeren af serveren om hjælp."
+
+msgid "settings.accessibility"
+msgstr "Tilgængelighed"
 
 msgid "settings.account"
-msgstr "Account"
+msgstr "Konto"
+
+msgid "settings.account.account_info"
+msgstr "Kontooplysninger"
+
+msgid "settings.account.close_your_account"
+msgstr "Luk din konto"
+
+msgid "settings.account.delete_account"
+msgstr "Slet konto"
+
+msgid "settings.account.disable_account"
+msgstr "Deaktiver konto"
+
+msgid "settings.account.disable_your_account"
+msgstr "Deaktiver din konto"
+
+msgid "settings.account.hide"
+msgstr "Skjul"
+
+msgid "settings.account.multi_factor_authentication"
+msgstr "Multifaktor-godkendelse"
+
+msgid "settings.account.password_and_security"
+msgstr "Adgangskode og sikkerhed"
+
+msgid "settings.account.permanently_close_your_account"
+msgstr "Luk din konto permanent."
+
+msgid "settings.account.reveal"
+msgstr "Afslør"
+
+msgid "settings.account.status"
+msgstr "Kontos status"
+
+msgid "settings.account.temporarily_disable_your_account"
+msgstr "Deaktiver midlertidigt din konto."
+
+msgid "settings.activity.allow_friends_to_receive_a_push_notifica"
+msgstr "Tillad venner at modtage en push-notifikation, når du kommer online."
+
+msgid "settings.activity.allow_members_that_you_interact_with_the"
+msgstr "Tillad de medlemmer, som du hænger mest ud med, at modtage en meddelelse, når du begynder at streame på små servere."
+
+msgid "settings.activity.automatically_share_my_activity_when_joi"
+msgstr "Del automatisk min aktivitet, når jeg slutter mig til en server"
+
+msgid "settings.activity.do_not_share_in_any_servers"
+msgstr "Du må ikke dele på nogen servere"
+
+msgid "settings.activity.server_settings_ignored_when_not_sharing"
+msgstr "Serverindstillingerne ignoreres, når der ikke deles"
+
+msgid "settings.activity.share_activity_information_from_games_an"
+msgstr "Del aktivitetsoplysninger fra spil og forbundne apps, som jeg bruger, herunder hvornår og hvordan jeg bruger dem."
+
+msgid "settings.activity.share_in_all_servers"
+msgstr "Del på alle servere"
+
+msgid "settings.activity.share_in_servers_with_200_or_fewer_membe"
+msgstr "Del på servere med 200 eller færre medlemmer"
+
+msgid "settings.activity.share_my_activity"
+msgstr "Del min aktivitet"
+
+msgid "settings.activity.share_when_i_come_online"
+msgstr "Del, når jeg kommer online"
+
+msgid "settings.activity.share_when_i_start_streaming"
+msgstr "Del, når jeg begynder at streame"
+
+msgid "settings.activity.show_fewer_servers"
+msgstr "Vis færre servere"
+
+msgid "settings.activity.toggle_all_off"
+msgstr "Slå alle fra"
+
+msgid "settings.activity.toggle_all_on"
+msgstr "Slå alle til"
+
+msgid "settings.activity.what_activity_i_share"
+msgstr "Hvilken aktivitet jeg deler"
+
+msgid "settings.activity.where_i_share_activity"
+msgstr "Hvor jeg deler aktivitet"
+
+msgid "settings.activity.your_activity_is_always_shared_with_your"
+msgstr "Din aktivitet deles altid med dine venner."
+
+msgid "settings.activity_privacy"
+msgstr "Aktivitet privatliv"
+
+msgid "settings.advanced.show_diagnostic_settings"
+msgstr "Vis diagnostiske indstillinger"
+
+msgid "settings.appearance.app_icon"
+msgstr "App-ikon"
+
+msgid "settings.appearance.chat_box"
+msgstr "Chatboks"
+
+msgid "settings.appearance.colours"
+msgstr "Farver"
+
+msgid "settings.appearance.default_themes"
+msgstr "Standardtemaer"
+
+msgid "settings.appearance.select_a_language"
+msgstr "Vælg sprog"
+
+msgid "settings.appearance.show_send_message_button"
+msgstr "Vis knappen Send besked"
+
+msgid "settings.appearance.streamer_mode"
+msgstr "Streamer-tilstand"
+
+msgid "settings.billing"
+msgstr "Fakturering"
+
+msgid "settings.billing.payment_methods"
+msgstr "Betalingsmetoder"
+
+msgid "settings.blocked.blocked_accounts"
+msgstr "Blokerede konti"
+
+msgid "settings.blocked.ignore_block"
+msgstr "Ignorer og bloker"
+
+msgid "settings.blocked.ignored_accounts"
+msgstr "Ignorerede konti"
 
 msgid "settings.camera.camera"
 msgstr "Kamera"
 
+msgid "settings.camera.test_video"
+msgstr "Testvideo"
+
+msgid "settings.connected_apps"
+msgstr "Forbundne apps"
+
+msgid "settings.data_privacy"
+msgstr "Data og privatliv"
+
+msgid "settings.data_privacy.how_discord_uses_data"
+msgstr "Sådan bruger Discord mine oplysninger"
+
+msgid "settings.default_keybinds.add_reaction"
+msgstr "Tilføj reaktion"
+
+msgid "settings.default_keybinds.default_keybinds"
+msgstr "Standard genvejstaster"
+
+msgid "settings.default_keybinds.drag_and_drop"
+msgstr "Træk og slip"
+
+msgid "settings.default_keybinds.edit_message"
+msgstr "Rediger besked"
+
+msgid "settings.default_keybinds.miscellaneous"
+msgstr "Diverse"
+
+msgid "settings.default_keybinds.navigate_forward_and_backward_in_page_hi"
+msgstr "Gå frem og tilbage i sidehistorikken"
+
 msgid "settings.default_keybinds.navigation"
-msgstr "navigation"
+msgstr "Navigering"
+
+msgid "settings.default_keybinds.open_context_menu"
+msgstr "Åbn kontekstmenu"
+
+msgid "settings.default_keybinds.show_keyboard_shortcuts_list"
+msgstr "Vis oversigten over genvejstaster"
+
+msgid "settings.default_keybinds.start_drag_and_drop"
+msgstr "Begynd træk og slip"
+
+msgid "settings.default_keybinds.these_shortcuts_work_when_focused_on_a_m"
+msgstr "Disse genvejstaster virker når de er fokuseret på en besked."
+
+msgid "settings.default_keybinds.toggle_emoji_picker"
+msgstr "Skift emoji-vælger"
+
+msgid "settings.default_keybinds.toggle_gif_picker"
+msgstr "Slå GIF-vælger til eller fra"
+
+msgid "settings.default_keybinds.toggle_mute"
+msgstr "Skift stumhed"
+
+msgid "settings.default_keybinds.toggle_quickswitcher"
+msgstr "Skift QuickSwitcher"
+
+msgid "settings.default_keybinds.upload_a_file"
+msgstr "Upload en fil"
+
+msgid "settings.default_keybinds.voice_and_video"
+msgstr "Tale og video"
+
+msgid "settings.developer.developer_mode"
+msgstr "Udviklertilstand"
+
+msgid "settings.devices.mic_test"
+msgstr "Mikrofon test"
 
 msgid "settings.devices.microphone"
 msgstr "Mikrofon"
 
+msgid "settings.devices.microphone_volume"
+msgstr "Lydstyrke for mikrofon"
+
+msgid "settings.devices.playing_back_your_beautiful_voice"
+msgstr "Afspiller din smukke stemme tilbage til dig"
+
+msgid "settings.devices.speaker_volume"
+msgstr "Lydstyrke for højtaler"
+
+msgid "settings.devices.stop_testing"
+msgstr "Stop med at teste"
+
+msgid "settings.edit_profiles"
+msgstr "Rediger profiler"
+
+msgid "settings.editor.back_to_settings"
+msgstr "Tilbage til indstillinger"
+
+msgid "settings.editor.color_intensity"
+msgstr "Farveintensitet"
+
+msgid "settings.editor.dark_mode"
+msgstr "Mørk tilstand"
+
+msgid "settings.editor.gradient_direction"
+msgstr "Gradueringsretning"
+
+msgid "settings.editor.light_mode"
+msgstr "Lys tilstand"
+
 msgid "settings.editor.reset"
 msgstr "Nulstil"
+
+msgid "settings.experience"
+msgstr "Oplev"
+
+msgid "settings.footer.whats_new"
+msgstr "Hvad er nyt?"
+
+msgid "settings.games.add_game"
+msgstr "Tilføj spil"
+
+msgid "settings.games.added_games"
+msgstr "Tilføjede spil"
+
+msgid "settings.games.current_game"
+msgstr "Nuværende spil"
+
+msgid "settings.games.no_games_added"
+msgstr "Ingen spil tilføjet"
+
+msgid "settings.games.now_playing"
+msgstr "Spiller nu!"
+
+msgid "settings.games_apps"
+msgstr "Spil og apps"
+
+msgid "settings.general.enable_hardware_acceleration"
+msgstr "Aktivér hardwareacceleration"
+
+msgid "settings.general.hardware_acceleration_is_disabled_which"
+msgstr "Hardwareacceleration er deaktiveret. Dette vil forringe systemets ydeevne og den visuelle kvalitet."
+
+msgid "settings.gift_inventory.redeem_codes"
+msgstr "Tilbagekøbskoder"
+
+msgid "settings.keybinds.add_a_keybind"
+msgstr "Tilføj en genvejstast"
+
+msgid "settings.keybinds.custom_keybinds"
+msgstr "Brugerdefinerede genveje"
+
+msgid "settings.keybinds.disable_keybind"
+msgstr "Deaktiver genvejstast"
+
+msgid "settings.keybinds.edit_keybind"
+msgstr "Rediger genvejstast"
+
+msgid "settings.keybinds.enable_keybind"
+msgstr "Aktivér genvejstast"
+
+msgid "settings.keybinds.keybind"
+msgstr "Genvejstast"
+
+msgid "settings.keybinds.keybind_action"
+msgstr "Handling for tastaturgenvej"
+
+msgid "settings.keybinds.keybinds_are_custom_keyboard_shortcuts_t"
+msgstr "Genveje er brugerdefinerede tastaturgenveje, der lader dig udføre specifikke handlinger i Discord, uden du skal klikke dig vej gennem menuerne."
+
+msgid "settings.keybinds.remove_keybind"
+msgstr "Fjern genvejstast"
+
+msgid "settings.keybinds.you_haven_t_added_any_custom_keybinds_ye"
+msgstr "Du har ikke tilføjet nogen brugerdefinerede genveje endnu."
+
+msgid "settings.language_time"
+msgstr "Sprog og tid"
+
+msgid "settings.log_out_question"
+msgstr "Er du sikker på, at du vil logge ud?"
+
+msgid "settings.messages.12_hour"
+msgstr "12-timers"
+
+msgid "settings.messages.24_hour"
+msgstr "24-timer"
+
+msgid "settings.messages.adjust_the_size_of_the_chat_font"
+msgstr "Juster størrelsen på skrifttypen i chat."
+
+msgid "settings.messages.adjust_the_spacing_between_message_group"
+msgstr "Juster afstanden mellem beskedgrupper."
+
+msgid "settings.messages.always_animate"
+msgstr "Animer altid"
+
+msgid "settings.messages.always_underline_links"
+msgstr "Understreg altid links"
+
+msgid "settings.messages.animate_on_interaction"
+msgstr "Animer ved interaktion"
+
+msgid "settings.messages.apply_saturation_setting_to_custom_color"
+msgstr "Anvend farvemætningsindstilling til brugerdefinerede farvevalg"
+
+msgid "settings.messages.enable_reduced_motion"
+msgstr "Aktiver reduceret bevægelse"
+
+msgid "settings.messages.faster"
+msgstr "Hurtigere"
+
+msgid "settings.messages.in_names"
+msgstr "I navne"
+
+msgid "settings.messages.make_links_stand_out_more"
+msgstr "Få links til at skille sig mere ud."
+
+msgid "settings.messages.minimum_notification_duration"
+msgstr "Minimumsvarighed for meddelelser"
+
+msgid "settings.messages.never_animate"
+msgstr "Animer aldrig"
+
+msgid "settings.messages.play_animated_emoji"
+msgstr "Afspil animeret emoji"
+
+msgid "settings.messages.play_sticker_animations"
+msgstr "Afspil sticker-animationer"
+
+msgid "settings.messages.reduced_motion"
+msgstr "Reduceret bevægelse"
+
+msgid "settings.messages.saturation"
+msgstr "Farvemætning"
+
+msgid "settings.messages.show_embeds_and_link_previews"
+msgstr "Vis indlejringer og forhåndsvisninger af links"
+
+msgid "settings.messages.show_emoji_reactions"
+msgstr "Vis emoji-reaktioner"
+
+msgid "settings.messages.show_image_descriptions"
+msgstr "Vis billedbeskrivelser"
+
+msgid "settings.messages.show_on_off_indicators"
+msgstr "Vis til/fra-indikatorer"
+
+msgid "settings.messages.slower"
+msgstr "Langsommere"
+
+msgid "settings.messages.space_between_message_groups"
+msgstr "Mellemrum mellem meddelelsesgrupper"
+
+msgid "settings.messages.spacious"
+msgstr "Rummelig"
+
+msgid "settings.messages.text_readability"
+msgstr "Læsbarhed for tekst"
+
+msgid "settings.messages.text_size_in_chat"
+msgstr "Tekststørrelse i chat"
+
+msgid "settings.messages.time_format"
+msgstr "Tidsformat"
+
+msgid "settings.messages.visual_density"
+msgstr "Visuel tæthed"
+
+msgid "settings.messages.what_happened_to_all_the_beans"
+msgstr "hvad skete der med alle bønnerne"
 
 msgid "settings.messages.zoom_level"
 msgstr "Zoomniveau"
 
+msgid "settings.messaging.all_servers"
+msgstr "Alle servere"
+
+msgid "settings.messaging.allow_dms_and_friend_requests_from_other"
+msgstr "Tillad DM'er og venneanmodninger fra andre medlemmer på denne server"
+
+msgid "settings.messaging.allow_dms_and_friend_requests_from_other_2"
+msgstr "Tillad DM'er og venneanmodninger fra andre servermedlemmer"
+
+msgid "settings.messaging.allow_dms_from_other_members_in_this_ser"
+msgstr "Tillad direkte beskeder fra andre medlemmer på denne server"
+
+msgid "settings.messaging.allow_friend_requests_from"
+msgstr "Tillad venneanmodninger fra ..."
+
+msgid "settings.messaging.authorised_apps"
+msgstr "Autoriserede apps"
+
+msgid "settings.messaging.automatically_filter_suspected_spam_mess"
+msgstr "Ffiltrer automatisk mistænkte spam-beskeder"
+
+msgid "settings.messaging.connected_games"
+msgstr "Forbundne spil"
+
+msgid "settings.messaging.content_filters"
+msgstr "Indholdsfiltre"
+
+msgid "settings.messaging.control_who_can_send_you_friend_requests"
+msgstr "Kontrollér, hvem der kan sende dig venneanmodninger, og hvordan de vises."
+
+msgid "settings.messaging.direct_message_dm_permissions"
+msgstr "Tilladelser til direkte beskeder (DM)"
+
+msgid "settings.messaging.direct_messages_and_friend_requests"
+msgstr "Direkte beskeder og venneanmodninger"
+
+msgid "settings.messaging.discord_can_filter_out_some_messages_tha"
+msgstr "Discord kan filtrere nogle beskeder ud, der indeholder spam. Disse beskeder går til din spam-indbakke."
+
+msgid "settings.messaging.do_you_want_to_also_apply_this_change_to"
+msgstr "Ønsker du også at anvende denne ændring på alle dine nuværende servere? Du kan også deaktivere direkte beskeder på individuelle servere ved at gå ind på siden for den pågældende servers indstillinger."
+
+msgid "settings.messaging.do_you_want_to_also_apply_this_change_to_2"
+msgstr "Ønsker du også at anvende denne ændring på alle dine nuværende servere? Du kan også deaktivere beskedanmodninger på individuelle servere ved at gå ind på siden for den pågældende servers indstillinger."
+
+msgid "settings.messaging.don_t_filter_spam"
+msgstr "Filtrer ikke spam"
+
+msgid "settings.messaging.everyone"
+msgstr "Alle"
+
+msgid "settings.messaging.filter_all_spam"
+msgstr "Filtrer al spam"
+
+msgid "settings.messaging.filter_messages_from_non_friends_recomme"
+msgstr "Filtrer beskeder fra ikke-venner (Anbefalet)"
+
+msgid "settings.messaging.filter_messages_from_server_members_you"
+msgstr "Filtrer beskeder fra servermedlemmer, som du måske ikke kender."
+
+msgid "settings.messaging.friend_of_friends"
+msgstr "Venners venner"
+
+msgid "settings.messaging.friend_request_permissions"
+msgstr "Tilladelser til venneanmodninger"
+
+msgid "settings.messaging.manage_your_games_in_authorised_apps"
+msgstr "Administrer dine spil i autoriserede apps"
+
+msgid "settings.messaging.message_requests_2"
+msgstr "Beskedanmodninger"
+
+msgid "settings.messaging.messaging_in_connected_games"
+msgstr "Beskeder i forbundne spil"
+
 msgid "settings.messaging.no"
 msgstr "Nej"
+
+msgid "settings.messaging.server_members"
+msgstr "Servermedlemmer"
+
+msgid "settings.messaging.server_members_can_only_send_you_friend"
+msgstr "Servermedlemmer kan kun sende dig venneanmodninger fra servere, hvor du også tillader direkte beskeder."
+
+msgid "settings.messaging.server_privacy"
+msgstr "Servers privatlivsindstillinger"
+
+msgid "settings.messaging.spam_filters"
+msgstr "Spam-filtre"
 
 msgid "settings.messaging.yes"
 msgstr "Ja"
 
+msgid "settings.messaging_permissions"
+msgstr "Beskedtilladelser"
+
 msgid "settings.messengers.code"
 msgstr "kode"
+
+msgid "settings.nitro"
+msgstr "Nitro"
 
 msgid "settings.notifications"
 msgstr "notifikationer"
 
+msgid "settings.notifications.badges"
+msgstr "Emblemer"
+
+msgid "settings.notifications.enable_desktop_notifications"
+msgstr "Aktivér skrivebordsmeddelelser"
+
+msgid "settings.notifications.enable_taskbar_flashing"
+msgstr "Aktivér, at proceslinjen blinker"
+
+msgid "settings.notifications.enable_unread_message_badge"
+msgstr "Aktivér ulæst besked-badge"
+
+msgid "settings.notifications.friends_come_online"
+msgstr "Venner kommer online"
+
+msgid "settings.notifications.hide_advanced_notification_settings"
+msgstr "Skjul avancerede meddelelsesindstillinger"
+
+msgid "settings.notifications.mobile_notification_delay"
+msgstr "Forsinkelse for mobilnotifikationer"
+
+msgid "settings.notifications.show_advanced_notification_settings"
+msgstr "Vis avancerede meddelelsesindstillinger"
+
+msgid "settings.notifications.shows_a_red_badge_on_the_app_icon_when_y"
+msgstr "Viser en rødt badge på app-ikonet, når du har ulæste beskeder."
+
+msgid "settings.plugins.installed"
+msgstr "Installeret"
+
+msgid "settings.profile.advanced_mode_give_me_all_the_buttons_an"
+msgstr "Avanceret tilstand: Giv mig hele pivtøjet!"
+
+msgid "settings.profile.automatic_gain_control"
+msgstr "Automatisk forstærkningskontrol"
+
+msgid "settings.profile.automatically_adjust_microphone_volume_t"
+msgstr "Juster automatisk mikrofonens lydstyrke for at holde lyden klar og ensartet."
+
+msgid "settings.profile.bypass_system_audio_input_processing"
+msgstr "Omgå systemets behandling af lydindgang"
+
+msgid "settings.profile.controls_how_much_sound_discord_transmits"
+msgstr "Styrer, hvor meget lyd Discord sender fra din mikrofon."
+
+msgid "settings.profile.echo_cancellation"
+msgstr "Fjernelse af ekko"
+
+msgid "settings.profile.hide_advanced_voice_settings"
+msgstr "Skjul avancerede stemmeindstillinger"
+
+msgid "settings.profile.input_profile"
+msgstr "AV-profil"
+
+msgid "settings.profile.input_sensitivity"
+msgstr "Indgangsfølsomhed"
+
+msgid "settings.profile.noise_suppression"
+msgstr "Støjdæmpning"
+
+msgid "settings.profile.pure_audio_open_mic_with_no_processing"
+msgstr "Ren lyd: åben mikrofon uden behandling"
+
+msgid "settings.profile.push_to_talk_keybind"
+msgstr "Genvejstast til Tryk-og-tal"
+
+msgid "settings.profile.show_advanced_voice_settings"
+msgstr "Vis avancerede stemmeindstillinger"
+
+msgid "settings.profile.studio"
+msgstr "Studio"
+
+msgid "settings.profile.voice_isolation"
+msgstr "Stemmeisolering"
+
+msgid "settings.registered_games"
+msgstr "Registrerede spil"
+
+msgid "settings.soundboard.choose_a_server"
+msgstr "Vælg en server"
+
+msgid "settings.soundboard.soundboard_volume"
+msgstr "Soundboard lydstyrke"
+
+msgid "settings.soundboard.the_sound_used_has_been_removed_from_the"
+msgstr "Den anvendte lyd er blevet fjernet fra den server, den kom fra. Vælg en anden lyd."
+
+msgid "settings.sounds.disable_all_notification_sounds"
+msgstr "Deaktiver alle lyde ved meddelelser"
+
+msgid "settings.sounds.enable_disable_sounds_for_new_messages_a"
+msgstr "Aktivér/deaktiver lyde for nye beskeder og indgående opkald."
+
+msgid "settings.sounds.incoming_ring"
+msgstr "Indkommende ring"
+
+msgid "settings.sounds.new_message"
+msgstr "Nye besked"
+
+msgid "settings.sounds.stream_started"
+msgstr "Stream startet"
+
+msgid "settings.sounds.stream_stopped"
+msgstr "Stream stoppet"
+
+msgid "settings.sounds.user_join"
+msgstr "Brugertilslutning"
+
+msgid "settings.sounds.user_leave"
+msgstr "Brugerfrakobling"
+
+msgid "settings.sounds.viewer_join"
+msgstr "Seer deltag"
+
+msgid "settings.sounds.viewer_leave"
+msgstr "Seer forlad"
+
+msgid "settings.sounds.volume"
+msgstr "Lydstyrke"
+
+msgid "settings.streaming.allows_others_to_see_a_preview_of_your_s"
+msgstr "Giver andre mulighed for at se en forhåndsvisning af din stream, før de deltager."
+
+msgid "settings.streaming.show_stream_previews"
+msgstr "Vis streamforhåndsvisninger"
+
 msgid "settings.system"
 msgstr "System"
 
+msgid "settings.view.make_discord_yours_only_with_nitro"
+msgstr "Gør Discord din egen. Kun med Nitro."
+
+msgid "settings.view.preview_theme"
+msgstr "Se eksempel på tema"
+
+msgid "settings.voice_video"
+msgstr "Stemme og video"
+
+msgid "sidebar.dms.official"
+msgstr "OFFICIEL"
+
+msgid "sidebar.top.boost_goal"
+msgstr "Boost-mål"
+
+msgid "sidebar.top.channels_and_roles"
+msgstr "Kanaler og roller"
+
+msgid "sidebar.voice.connected_on_another_client"
+msgstr "Tilsluttet på en anden klient"
+
+msgid "signin.account_disabled"
+msgstr "Konto deaktiveret"
+
+msgid "signin.account_scheduled_for_deletion"
+msgstr "Konto planlagt til sletning"
+
+msgid "signin.check_your_phone"
+msgstr "Kontroller din telefon!"
+
+msgid "signin.email_or_phone"
+msgstr "E-mailadresse eller telefonnummer"
+
+msgid "signin.enter_2fa_verification_code"
+msgstr "Angiv 2FA-bekræftelseskode"
+
+msgid "signin.field_required"
+msgstr "Dette felt er påkrævet."
+
+msgid "signin.forgot_your_password"
+msgstr "Glemt din adgangskode?"
+
+msgid "signin.log_in_with_qr_code"
+msgstr "Log ind med QR-kode"
+
+msgid "signin.multi_factor_authentication"
+msgstr "Multifaktor-godkendelse"
+
+msgid "signin.need_an_account"
+msgstr "Brug for en konto?"
+
+msgid "signin.not_me_start_over"
+msgstr "Det var ikke mig, start forfra"
+
+msgid "signin.or_sign_in_with_a_passkey"
+msgstr "Eller log på med en adgangsnøgle"
+
+msgid "signin.password"
+msgstr "Adgangskode"
+
+msgid "signin.register"
+msgstr "Registrer"
+
+msgid "signin.restore_account"
+msgstr "Gendan konto"
+
+msgid "signin.so_excited_to_see_you_again"
+msgstr "Vi er bare så glade for at se dig igen."
+
+msgid "signin.use_a_backup_code"
+msgstr "Brug en backup-kode"
+
+msgid "signin.use_a_code_sent_to_your_phone"
+msgstr "Brug en kode sendt til din telefon"
+
+msgid "signin.welcome_back"
+msgstr "Velkommen tilbage."
+
+msgid "spelling.add_to_dictionary"
+msgstr "Føj til biblioteket"
+
+msgid "standard_theme.ash"
+msgstr "Aske"
+
+msgid "status.dnd_description"
+msgstr "Du vil ikke modtage skrivebordsmeddelelser"
+
+msgid "status.do_not_disturb"
+msgstr "Vil ikke forstyrres"
+
+msgid "status.for_15_minutes"
+msgstr "I 15 minutter"
+
+msgid "status.for_1_hour"
+msgstr "I 1 time"
+
+msgid "status.for_24_hours"
+msgstr "I 24 timer"
+
+msgid "status.for_3_days"
+msgstr "I tre dage"
+
+msgid "status.for_8_hours"
+msgstr "I 8 timer"
+
+msgid "status.forever"
+msgstr "Altid"
+
+msgid "status.idle"
+msgstr "Inaktiv"
+
+msgid "status.invisible"
+msgstr "Usynlig"
+
+msgid "status.invisible_description"
+msgstr "Du vil fremstå som offline"
+
+msgid "status.playing"
+msgstr "Spiller"
+
 msgid "status.today"
 msgstr "I dag"
+
+msgid "status.user_settings"
+msgstr "Brugerindstillinger"
+
+msgid "switcher.1_week"
+msgstr "1 uge"
+
+msgid "switcher.2_weeks"
+msgstr "2 uger"
+
+msgid "switcher.3_days"
+msgstr "3 dage"
+
+msgid "switcher.add_another_answer"
+msgstr "Tilføj et svar mere"
+
+msgid "switcher.allow_multiple_answers"
+msgstr "Tillad flere svar"
+
+msgid "switcher.create_a_poll"
+msgstr "Opret en afstemning"
+
+msgid "switcher.previous_channels"
+msgstr "Seneste kanaler"
+
+msgid "switcher.what_question_do_you_want_to_ask"
+msgstr "Hvilket spørgsmål vil du stille?"
+
+msgid "switcher.where_would_you_like_to_go"
+msgstr "Hvor vil du gerne hen?"
+
+msgid "tag_card.private_server"
+msgstr "Privat server"
+
+msgid "tag_card.the_server_has_limited_who_can_see_this"
+msgstr "Serveren har begrænset, hvem der kan se denne profil."
+
+msgid "tag_card.unable_to_load_server_profile"
+msgstr "Kan ikke indlæse serverprofil"
+
+msgid "tag_card.unknown_server"
+msgstr "Ukendt server"
+
+msgid "thread.any_changes_you_made_will_be_lost_if_you"
+msgstr "Eventuelle ændringer, du har foretaget, vil gå tabt, hvis du afslutter nu."
+
+msgid "thread.are_you_sure_you_want_to_go"
+msgstr "Er du sikker på, at du vil afslutte?"
+
+msgid "thread.back_to_editing"
+msgstr "Gå tilbage til redigering"
+
+msgid "thread.enter_a_message_to_start_the_conversatio"
+msgstr "Skriv en meddelelse for at få gang i snakken!"
+
+msgid "thread.exit"
+msgstr "Afslut"
+
+msgid "thread.new_thread"
+msgstr "Ny tråd"
+
+msgid "thread.only_people_you_invite_and_moderators_ca"
+msgstr "Det er kun personer du inviterer og moderatorer, der kan se med"
+
+msgid "thread.private_thread"
+msgstr "Private tråd"
+
+msgid "timeline.view.jump_to_original_message"
+msgstr "Gå til den originale besked"
+
+msgid "timeline.view.jump_to_present"
+msgstr "Hop til aktuelle"
+
+msgid "timeline.view.this_is_the_beginning_of_this_server"
+msgstr "Dette er starten på denne server."
+
+msgid "timeline.view.you_are_viewing_a_reply"
+msgstr "Du får vist et svar."
+
+msgid "timeline.view.you_re_viewing_older_messages"
+msgstr "Du kigger på ældre beskeder"
 
 msgid "uploads.got_it"
 msgstr "Forstået"
@@ -225,3 +2979,21 @@ msgstr "{0}, {1} og {2} skriver..."
 
 msgid "typing.several"
 msgstr "Flere personer skriver..."
+
+msgid "uploads.you_can_add_comments_before_uploading"
+msgstr "Du kan tilføje kommentarer, før du uploader."
+
+msgid "window_bar.help"
+msgstr "Hjælp"
+
+msgid "window_bar.inbox"
+msgstr "Indbakke"
+
+msgid "window_bar.jump_to_message"
+msgstr "Hop til besked"
+
+msgid "window_bar.mark_all_as_read"
+msgstr "Marker alle som læst"
+
+msgid "window_bar.unreads"
+msgstr "Ulæste"

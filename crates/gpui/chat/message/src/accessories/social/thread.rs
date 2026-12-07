@@ -4,7 +4,7 @@ use selixyyap_core::{
     chat::{ChatMessage, ThreadLink},
     i18n::{self, tr},
 };
-use selixyyap_gpui_kit::{Glyph, Icon, RichText, color, metrics, theme};
+use selixyyap_gpui_kit::{Glyph, Icon, color, metrics, theme};
 
 use crate::common::*;
 
@@ -32,7 +32,7 @@ pub(crate) fn thread(message: &ChatMessage, ctx: &ChatContext, cx: &App) -> Opti
         .truncate()
         .font_weight(FontWeight::BOLD)
         .text_size(px(metrics::SMALL_TEXT_SIZE))
-        .child(RichText::new(thread.name.clone()));
+        .child(thread.name.clone());
     let detail = detail(thread).map(|detail| {
         div()
             .flex_none()

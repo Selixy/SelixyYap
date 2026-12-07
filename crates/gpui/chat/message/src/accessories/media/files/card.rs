@@ -6,7 +6,10 @@ use selixyyap_core::{
 };
 use selixyyap_gpui_kit::{Glyph, Icon, color, metrics, theme};
 
-use super::voice::voice;
+use super::{
+    text::{previewed, text_file},
+    voice::voice,
+};
 use crate::{accessories::media::is_picture, common::*};
 
 fn card(
@@ -75,6 +78,7 @@ pub(crate) fn files(
             Some(recording) if place == 0 && placement == Placement::Message => {
                 voice(message, ctx, index, recording, cx)
             }
+            _ if previewed(message, ctx, index) => text_file(message, ctx, index, cx),
             _ => card(message, ctx, index, attachment, cx),
         })
         .collect()

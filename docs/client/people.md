@@ -107,11 +107,10 @@ member list, the DMs, and the lists still to come build on it.
   profile while pictures play; in the member and friends lists it moves
   under the pointer, in the DM list under the pointer or when selected,
   and on the account bar it stays still. A profile's
-  frame (`widgets::Framed`) lies
-  round the card, 12 px past its sides, and the full profile's, 16 px past
-  them with its top staple 8 px lower and none at the foot, in a window
-  over 785 px tall; the docked card has none. Settings' cosmetics switches
-  turn each off.
+  frame (`people/profile/cosmetic/frame.rs`) lies round the card, the
+  docked card and the full profile as far past them as the frame's own
+  measures say; the full profile's has none at the foot and shows only in
+  a window over 785 px tall. Settings' cosmetics switches turn each off.
 - A server tag on a message or a profile card (`tag_card.rs`) opens a
   card about its server beside it, 300 px
   wide: the server's icon, name and tag at once where this account is in
@@ -227,11 +226,13 @@ Pages the core asks to open (the captcha) open in the browser
 
 ### Moving pictures in the GPUI window
 
-Moving pictures are drawn by `crates/gpui/chat/core/src/pictures/`.
+Moving pictures are drawn by `crates/gpui/kit/src/common/picture/`.
 `Pictures::get_moving` gives an address's animated version if there is one, else
 the address itself, and `Pictures::plays` the number of plays the file declares
-(0 for no end). `moving` draws a picture, moving or not, on a clock common to all
-pictures with no end; `moving_with` takes a `Playback`, the instant the picture
+(0 for no end). `animated` draws a picture, moving or not, on a clock common to all
+pictures with no end; the place only says what it shows (`Motion`) and the kit's
+rule decides whether it plays at once, under the pointer or not at all.
+`animated_with` takes a `Playback`, the instant the picture
 starts again and the plays of an APNG, after which it holds its last frame and
 arms no timer. The frame shown is worked out from that clock (`cadence.rs`:
 `frame_at`, and `played_at`, which holds the last frame after the last play; a
@@ -248,7 +249,8 @@ The data both windows read for the effect, the frame and the nameplate is
 `crates/common/profile/src/cosmetic/`: `clock/` (which layers show at an
 instant, the next change, the origin of a layer's round, the intro and the
 fade), `worn.rs` (the effect a profile wears and its pictures, and the frame's),
-`frame/` (the frame's layers, their measures and the staples' places) and
+`frame/` (the frame's layers, how far it reaches past the card and a layer's
+height) and
 `plate.rs` (the plate's colour by theme, its strength from left to right and the
 ground's fade). The effect's clock counts milliseconds from the opening of the
 card; each window reads it, draws what shows and asks to be woken at the next
@@ -259,14 +261,17 @@ effect lies over the card (`effect_overlay`), and pointing at the card (the
 `SHEET` group) fades it. Its clock starts at the first frame in which all its
 layers have arrived with the profile received, and a new profile received starts
 it again. With animations off (`look.cosmetics.moving`) the effect shows its still
-image and no clock runs. Each layer due goes through `moving`; one timer waits for
+image and no clock runs. Each layer due goes through `animated_with`; one timer waits for
 the next start or end of a layer (`wait_for_change`), and when nothing changes
 any more there is none. A closed card draws nothing and arms nothing.
 
 The frame (`framed`) is laid by the card's drawing: the layers behind, the card,
-the layers in front, 12 px past its sides, with the staples, rails and borders
-placed as in the iced window. Both the popout beside the click and the modal for
-the full profile (`PersonCard`) carry it. For the modal the kit's
+the layers in front. How far it reaches past the card's top, sides and bottom
+comes from that frame's own measures in the shop (`inner_width` and the
+`overflow_*` values, in the picture's pixels for a card `inner_width` wide),
+scaled to the card's width (`frame_overflow`). The popout beside the click, the
+panel beside a DM (`inset`, which leaves room for the frame around it) and the
+modal for the full profile (`PersonCard`) carry it. For the modal the kit's
 `Modal::decorate` takes a closure that, given the modal's width and room,
 returns the `Decor` (the elements `back` and `front`) drawn around it.
 

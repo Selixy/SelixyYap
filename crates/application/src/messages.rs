@@ -517,7 +517,7 @@ impl Application {
         forwarding.note = note;
         forwarding.error = None;
         if self.state.preview {
-            self.state.notice = Some(crate::notice::said("notice.message_forwarded", &[]));
+            self.state.toast = Some(crate::notice::said("notice.message_forwarded", &[]));
         } else {
             self.forwards.push(ForwardSent {
                 waiting: forwarding.chosen.clone(),
@@ -617,7 +617,7 @@ impl Application {
                 &[&unsent, why],
             ));
         } else if failed.is_empty() {
-            self.state.notice = Some(crate::notice::said("notice.message_forwarded", &[]));
+            self.state.toast = Some(crate::notice::said("notice.message_forwarded", &[]));
         }
         let Some((_, why)) = failed.first() else {
             return;

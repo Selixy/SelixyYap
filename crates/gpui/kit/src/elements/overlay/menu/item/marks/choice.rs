@@ -11,6 +11,11 @@ impl MenuItem {
         self
     }
 
+    pub fn ruled(mut self) -> Self {
+        self.ruled = true;
+        self
+    }
+
     pub fn children(mut self, items: Vec<MenuItem>) -> Self {
         self.submenu = true;
         self.sub = items;

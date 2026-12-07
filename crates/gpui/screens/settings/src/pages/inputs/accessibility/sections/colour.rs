@@ -1,20 +1,19 @@
 use gpui::AnyElement;
 use selixyyap_core::i18n::tr;
 
-use super::with_preview;
-use crate::common::Ui;
+use crate::common::{Ui, page_section};
 use crate::pages::inputs::accessibility::widgets::{
     Mark, field_row, scale, select_row, switch_row,
 };
 
-pub(crate) fn colour_section(ui: Ui<'_>) -> AnyElement {
+pub(crate) fn colour_section(ui: Ui<'_>, related: AnyElement) -> AnyElement {
     let percents = (0..=10)
         .map(|step| {
             let mark = Mark::at(format!("{}%", step * 10), step as f32 / 10.0);
             if step == 10 { mark.current() } else { mark }
         })
         .collect();
-    let rows = vec![
+    let mut rows = vec![
         field_row(
             ui,
             tr("settings.messages.saturation"),
@@ -64,5 +63,6 @@ pub(crate) fn colour_section(ui: Ui<'_>) -> AnyElement {
             false,
         ),
     ];
-    with_preview(ui, "settings.messages.color_and_contrast", rows)
+    rows.push(related);
+    page_section(ui, tr("settings.messages.color_and_contrast"), rows)
 }

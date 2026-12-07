@@ -1,31 +1,18 @@
-use gpui::{Context, Pixels, Point};
+use gpui::{Context, Pixels, Point, point, px};
+use selixyyap_gpui_kit::metrics;
 
 use super::Sidebar;
 use crate::common::Opened;
 
 impl Sidebar {
-    pub(crate) fn toggle_category(&mut self, fold: &str, cx: &mut Context<'_, Self>) {
-        let Some(server) = self.server.clone() else {
-            return;
-        };
-        let folded = self.collapsed.entry(server).or_default();
-        if !folded.remove(fold) {
-            folded.insert(fold.to_owned());
-        }
-        self.refresh(cx);
-        cx.notify();
-    }
-
     pub(crate) fn open_menu(&mut self, place: &str, at: Point<Pixels>, cx: &mut Context<'_, Self>) {
         self.open(place, at, false, cx);
     }
 
-    pub(crate) fn open_header_menu(
-        &mut self,
-        place: &str,
-        at: Point<Pixels>,
-        cx: &mut Context<'_, Self>,
-    ) {
+    pub(crate) fn open_header_menu(&mut self, place: &str, cx: &mut Context<'_, Self>) {
+        let bar = self.header_bounds.get();
+        let inset = (bar.size.width - px(metrics::SERVER_HEADER_MENU_WIDTH)) / 2.;
+        let at = point(bar.left() + inset, bar.bottom() + px(metrics::SPACE_XXS));
         self.open(place, at, true, cx);
     }
 

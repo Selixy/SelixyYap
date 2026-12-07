@@ -7,6 +7,7 @@ pub enum Scrollbar {
     ThinFade,
     Auto,
     AutoThemed,
+    AutoFade,
     None,
 }
 

@@ -3,13 +3,13 @@ use selixyyap_gpui_kit::TextInput;
 use selixyyap_gpui_session::Session;
 use selixyyap_suggest::{Caret, Suggestions};
 
-use crate::conversation::common::{drawn, editing, live};
+use crate::conversation::common::{drawn, live};
 
 pub(in crate::composer) struct Suggest {
     pub(in crate::composer::suggest) session: Entity<Session>,
     pub(in crate::composer::suggest) input: Entity<TextInput>,
     pub(in crate::composer::suggest) found: Suggestions,
-    pub(in crate::composer::suggest) editing: bool,
+    pub(in crate::composer) editing: bool,
     pub(in crate::composer::suggest) list: UniformListScrollHandle,
     seen: Option<(Option<String>, String, usize)>,
 }
@@ -38,12 +38,9 @@ impl Suggest {
             (input.text().to_owned(), input.cursor())
         };
         let state = self.session.read(cx).state();
-        let editing = editing(state);
+        let editing = self.editing;
         let seen = Some((state.selected.clone(), text.clone(), at));
-        if editing != self.editing {
-            self.editing = editing;
-            self.found.forget_dismissed();
-        } else if self.seen == seen {
+        if self.seen == seen {
             return;
         }
         self.seen = seen;
@@ -61,6 +58,12 @@ impl Suggest {
     pub(in crate::composer::suggest) fn commands_listed(&self, cx: &App) -> bool {
         let session = self.session.read(cx);
         !self.editing && (session.slash_suggestions() || session.state().command_draft().is_some())
+    }
+
+    pub(in crate::composer) fn listing(&self, cx: &App) -> bool {
+        let app = self.session.read(cx).app();
+        self.found.shown(app, self.commands_listed(cx)).is_some()
+            || (!self.editing && app.state.command_draft().is_some())
     }
 
     fn refresh(&mut self, session: Entity<Session>, cx: &mut Context<'_, Self>) {

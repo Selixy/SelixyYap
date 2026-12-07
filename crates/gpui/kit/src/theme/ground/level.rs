@@ -1,4 +1,7 @@
-use selixyyap_theme::{gradient::Overlays, theme::{Colour, Theme}};
+use selixyyap_theme::{
+    gradient::Overlays,
+    theme::{Colour, Theme},
+};
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Level {

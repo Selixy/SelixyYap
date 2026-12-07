@@ -28,9 +28,12 @@ impl Viewer {
     }
 
     pub(in crate::overlay::viewer) fn save(&mut self, cx: &mut Context<'_, Self>) {
-        let Some(Shown { item, index, .. }) = self.shown.clone() else {
-            return;
-        };
+        if let Some(Shown { item, index, .. }) = self.shown.clone() {
+            self.save_file(item, index, cx);
+        }
+    }
+
+    pub(super) fn save_file(&mut self, item: String, index: usize, cx: &mut Context<'_, Self>) {
         let state = self.session.read(cx).state();
         let attachment = state
             .message(&item)

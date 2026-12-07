@@ -103,7 +103,9 @@ shown name.
 ## `AppState::account_profile`
 
 The account's own Discord profile, for its card's banner, theme, name
-and badges, once its card asked for it.
+and badges, once its card asked for it. `account_style` (in `account_style.rs`) gives
+its display name style, unless the cosmetics settings turn name styles
+off, for the account card and the accessibility settings' preview.
 
 ## `AppState::rooms`
 

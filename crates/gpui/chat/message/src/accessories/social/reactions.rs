@@ -7,7 +7,7 @@ use selixyyap_core::chat::{ChatMessage, Reaction};
 use selixyyap_core::reaction_words::reaction_text;
 use selixyyap_core::i18n::tr;
 use selixyyap_gpui_kit::{
-    Glyph, HoverTip, Icon, color, metrics, place_above, rich_bubble, theme,
+    Glyph, HoverTip, Icon, color, metrics, place_above, reaction_inks, rich_bubble, theme,
 };
 
 use crate::common::*;
@@ -30,13 +30,19 @@ fn hover_tip(
     );
     let content = line()
         .items_center()
-        .gap(px(metrics::SPACE_SM))
-        .child(emoji(ctx, message, &hover.key, metrics::REACTION_TIP_EMOJI))
-        .child(div().child(words.text));
+        .gap(px(metrics::REACTION_TIP_GAP))
+        .child(
+            div()
+                .flex_none()
+                .child(emoji(ctx, message, &hover.key, metrics::REACTION_TIP_EMOJI)),
+        )
+        .child(div().min_w_0().child(words.text));
     let (item, key) = (message.item.clone(), reaction.key.clone());
     let (watch, opener) = (ctx.clone(), ctx.clone());
     let bubble = rich_bubble(cx)
         .id(SharedString::from(format!("reaction-tip-{key}")))
+        .font_weight(FontWeight::MEDIUM)
+        .occlude()
         .cursor_pointer()
         .on_hover({
             let (item, key) = (item.clone(), key.clone());
@@ -59,20 +65,7 @@ fn hover_tip(
 }
 
 fn chip(message: &ChatMessage, ctx: &ChatContext, reaction: &Reaction, cx: &App) -> AnyElement {
-    let theme = theme(cx);
-    let (ground, edge, ink) = if reaction.mine {
-        let mut ink = color(theme.accent);
-        ink.l = metrics::REACTION_ME_LIGHTNESS;
-        (color(theme.accent_soft), color(theme.accent), ink)
-    } else {
-        let muted = color(theme.muted);
-        let fill = muted.opacity(metrics::REACTION_FILL_ALPHA);
-        (
-            fill,
-            muted.opacity(metrics::REACTION_EDGE_ALPHA),
-            color(theme.secondary),
-        )
-    };
+    let (ground, edge, ink) = reaction_inks(&theme(cx), reaction.mine);
     let face = line()
         .h(px(metrics::REACTION_HEIGHT))
         .px(px(metrics::REACTION_PADDING))

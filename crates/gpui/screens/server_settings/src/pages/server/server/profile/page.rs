@@ -34,6 +34,6 @@ pub(crate) fn profile_page(
         .gap(gpui::px(metrics::PAGE_SECTION_GAP))
         .w_full()
         .child(div().flex_1().min_w_0().child(column))
-        .child(card(ui, page_core))
+        .child(card(ui, &core.server, page_core))
         .into_any_element()
 }

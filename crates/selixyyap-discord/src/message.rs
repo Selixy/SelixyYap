@@ -86,9 +86,11 @@ pub struct Message {
     pub author: String,
     #[serde(default)]
     pub bot: bool,
+    #[serde(default)]
+    pub verified_app: bool,
     pub content: String,
     pub system: Option<String>,
-    #[serde(default)]
+    #[serde(default, deserialize_with = "crate::cache::saved_notice")]
     pub notice: Option<Notice>,
     pub edited: bool,
     pub reply: Option<Reply>,
@@ -248,14 +250,7 @@ impl Poll {
                 Some(PollAnswer {
                     id,
                     text: media["text"].as_str().unwrap_or_default().to_owned(),
-                    emoji: match (emoji["id"].as_str(), emoji["name"].as_str()) {
-                        (Some(id), name) => Some((
-                            format!(":{}:", name.filter(|name| !name.is_empty()).unwrap_or(id)),
-                            Some(id.to_owned()),
-                        )),
-                        (None, Some(name)) if !name.is_empty() => Some((name.to_owned(), None)),
-                        _ => None,
-                    },
+                    emoji: poll_emoji(emoji["id"].as_str(), emoji["name"].as_str()),
                     votes: count.and_then(|count| count["count"].as_u64()).unwrap_or(0) as usize,
                     me: count.and_then(|count| count["me_voted"].as_bool()) == Some(true),
                 })
@@ -333,6 +328,8 @@ impl Reply {
 
 #[derive(Clone, Debug, PartialEq, Eq, serde::Serialize, serde::Deserialize)]
 pub struct Attachment {
+    #[serde(default)]
+    pub id: Option<Arc<str>>,
     pub name: String,
     pub size: Option<u64>,
     pub url: Arc<str>,
@@ -461,6 +458,9 @@ impl Message {
         else {
             return;
         };
+        if me && answer.me == added {
+            return;
+        }
         if added {
             answer.votes += 1;
             answer.me |= me;
@@ -547,7 +547,20 @@ pub enum Notice {
     Joined,
     ThreadStarted,
     Call,
-    PollResult,
+    PollResult(PollOutcome),
+}
+
+#[derive(Clone, Debug, Default, PartialEq, Eq, serde::Serialize, serde::Deserialize)]
+pub struct PollOutcome {
+    pub question: String,
+    pub message: Option<String>,
+    pub winner: Option<(String, u64)>,
+    #[serde(default)]
+    pub emoji: Option<(String, Option<String>)>,
+    #[serde(default)]
+    pub tie: Option<u64>,
+    #[serde(default)]
+    pub unvoted: bool,
 }
 
 pub fn parse(value: &Value) -> Option<Message> {
@@ -626,6 +639,7 @@ pub fn parse(value: &Value) -> Option<Message> {
             let url: Arc<str> = attachment["url"].as_str()?.into();
             let name = attachment["filename"].as_str()?;
             Some(Attachment {
+                id: attachment["id"].as_str().map(Into::into),
                 name: name.into(),
                 size: attachment["size"].as_u64(),
                 image,
@@ -695,6 +709,7 @@ pub fn parse(value: &Value) -> Option<Message> {
         let format = sticker["format_type"].as_u64().unwrap_or(STICKER_PNG);
         let url = ready::sticker(id, format);
         attachments.push(Attachment {
+            id: None,
             name: name.into(),
             size: None,
             url: url.as_str().into(),
@@ -725,6 +740,7 @@ pub fn parse(value: &Value) -> Option<Message> {
         author_id: author["id"].as_str()?.into(),
         author: author_name(value).into(),
         bot: author["bot"].as_bool().unwrap_or(false),
+        verified_app: is_verified_app(author),
         content,
         notice: system.as_ref().and_then(|_| match kind {
             PINNED => Some(Notice::Pinned(
@@ -735,7 +751,7 @@ pub fn parse(value: &Value) -> Option<Message> {
             MEMBER_JOIN => Some(Notice::Joined),
             THREAD_CREATED => Some(Notice::ThreadStarted),
             CALL => Some(Notice::Call),
-            POLL_RESULT => Some(Notice::PollResult),
+            POLL_RESULT => Some(Notice::PollResult(poll_outcome(value))),
             _ => None,
         }),
         system,
@@ -839,6 +855,43 @@ fn poll_result(embed: &Value) -> String {
         _ => "There was no winner.".to_owned(),
     };
     format!("'s poll \u{201c}{question}\u{201d} has closed. {winner}")
+}
+
+fn poll_emoji(id: Option<&str>, name: Option<&str>) -> Option<(String, Option<String>)> {
+    let name = name.filter(|name| !name.is_empty());
+    match id {
+        Some(id) => Some((format!(":{}:", name.unwrap_or(id)), Some(id.to_owned()))),
+        None => name.map(|name| (name.to_owned(), None)),
+    }
+}
+
+fn poll_outcome(value: &Value) -> PollOutcome {
+    let fields = value["embeds"][0]["fields"].as_array();
+    let field = |name: &str| {
+        let found = fields?.iter().find(|field| field["name"] == name)?;
+        found["value"].as_str()
+    };
+    let number = |name: &str| field(name).and_then(|found| found.parse::<u64>().ok());
+    let total = number("total_votes");
+    let votes = number("victor_answer_votes").unwrap_or_default();
+    let share = total
+        .filter(|total| *total > 0)
+        .map(|total| (votes * 100 + total / 2) / total);
+    let won = field("victor_answer_id").is_some();
+    let text = field("victor_answer_text").unwrap_or_default().to_owned();
+    PollOutcome {
+        question: field("poll_question_text").unwrap_or_default().to_owned(),
+        message: value["message_reference"]["message_id"]
+            .as_str()
+            .map(str::to_owned),
+        winner: share.filter(|_| won).map(|share| (text, share)),
+        emoji: poll_emoji(
+            field("victor_answer_emoji_id"),
+            field("victor_answer_emoji_name"),
+        ),
+        tie: share.filter(|_| !won),
+        unvoted: total == Some(0),
+    }
 }
 
 pub fn votes_text(votes: u64) -> String {
@@ -983,6 +1036,12 @@ fn author_name(message: &Value) -> &str {
         .unwrap_or("Discord user")
 }
 
+pub fn is_verified_app(user: &Value) -> bool {
+    user["public_flags"]
+        .as_u64()
+        .is_some_and(|flags| flags & (1 << 16) != 0)
+}
+
 pub fn is_official(user: &Value) -> bool {
     user["system"].as_bool() == Some(true)
         || user["public_flags"]
@@ -1034,6 +1093,8 @@ pub struct SavedNames {
     usernames: Vec<(String, String)>,
     #[serde(default)]
     bots: Vec<String>,
+    #[serde(default)]
+    verified_apps: Vec<String>,
     #[serde(default, skip_serializing)]
     tags: Vec<(String, Arc<str>, Option<Arc<str>>)>,
     #[serde(default)]
@@ -1119,6 +1180,8 @@ impl serde::Serialize for SavingNames<'_> {
             }),
         )?;
         saved.serialize_field("bots", &List(|| names.bots.iter().copied().map(Text)))?;
+        let apps = List(|| names.verified_apps.iter().copied().map(Text));
+        saved.serialize_field("verified_apps", &apps)?;
         saved.serialize_field(
             "server_tags",
             &List(|| {
@@ -1216,6 +1279,7 @@ pub struct Names {
     users: HashMap<Id, String>,
     usernames: HashMap<Id, String>,
     bots: HashSet<Id>,
+    verified_apps: HashSet<Id>,
     nicknames: HashMap<(Id, Id), String>,
     friend_nicknames: HashMap<Id, String>,
     members: HashSet<(Id, Id)>,
@@ -1289,6 +1353,11 @@ impl Names {
                 .collect(),
             usernames: by_user(saved.usernames),
             bots: saved.bots.iter().filter_map(|user| id(user)).collect(),
+            verified_apps: saved
+                .verified_apps
+                .iter()
+                .filter_map(|user| id(user))
+                .collect(),
             tags: saved
                 .tags
                 .into_iter()
@@ -1384,6 +1453,7 @@ impl Names {
         self.users.retain(|user, _| seen.contains_key(user));
         self.usernames.retain(|user, _| seen.contains_key(user));
         self.bots.retain(|user| seen.contains_key(user));
+        self.verified_apps.retain(|user| seen.contains_key(user));
         self.officials.retain(|user| seen.contains_key(user));
         self.avatars.retain(|user, _| seen.contains_key(user));
         self.tags.retain(|user, _| seen.contains_key(user));
@@ -1429,6 +1499,12 @@ impl Names {
             } else {
                 self.officials.remove(&id);
             }
+        }
+        if user.get("public_flags").is_some() {
+            match is_verified_app(user) {
+                true => self.verified_apps.insert(id),
+                false => self.verified_apps.remove(&id),
+            };
         }
         match user["bot"].as_bool() {
             Some(true) => {
@@ -1604,6 +1680,10 @@ impl Names {
         }
     }
 
+    pub fn has_verified_app(&self, user: &str) -> bool {
+        id(user).is_some_and(|user| self.verified_apps.contains(&user))
+    }
+
     pub fn is_bot(&self, user: &str) -> bool {
         id(user).is_some_and(|user| self.bots.contains(&user))
     }
@@ -1655,6 +1735,10 @@ impl Names {
             .or_else(|| self.friend_nicknames.get(&user_id))
             .or_else(|| self.users.get(&user_id))
             .map(String::as_str)
+    }
+
+    pub fn server_name(&self, guild: &str, user: &str) -> Option<&str> {
+        self.nickname(guild, user).or_else(|| self.user_name(user))
     }
 
     pub fn set_friend_nickname(&mut self, user: &str, nickname: Option<String>) {
@@ -2044,6 +2128,16 @@ mod tests {
     use super::*;
 
     #[test]
+    fn a_server_names_someone_without_the_nickname_given_to_a_friend() {
+        let mut names = super::Names::default();
+        names.learn_user(&serde_json::json!({"id": "7", "global_name": "alice"}));
+        names.set_friend_nickname("7", Some("Robin".into()));
+        assert_eq!(names.server_name("10", "7"), Some("alice"));
+        names.learn_member("10", &serde_json::json!({"user_id": "7", "nick": "Ali"}));
+        assert_eq!(names.server_name("10", "7"), Some("Ali"));
+    }
+
+    #[test]
     fn a_pin_notice_links_to_the_message_pinned() {
         let notice = parse(&json!({
             "id": "5", "channel_id": "1", "type": 6, "content": "",
@@ -2266,7 +2360,7 @@ mod tests {
             "member": {"nick": "Captain"},
             "edited_timestamp": "2026-10-06T10:00:00.000000+00:00",
             "referenced_message": {"id": "9", "author": {"id": "2", "username": "ann"}, "content": "hello"},
-            "attachments": [{"filename": "cat.png", "size": 10, "url": "https://cdn/cat.png", "content_type": "image/png",
+            "attachments": [{"id": "77", "filename": "cat.png", "size": 10, "url": "https://cdn/cat.png", "content_type": "image/png",
                 "proxy_url": "https://media/cat.png?ex=1", "width": 1440, "height": 540},
                 {"filename": "clip.mp4", "size": 99, "url": "https://cdn/clip.mp4", "content_type": "video/mp4",
                 "proxy_url": "https://media/clip.mp4", "width": 1920, "height": 1080}],
@@ -2288,6 +2382,7 @@ mod tests {
             })
         );
         assert!(message.attachments[0].image);
+        assert_eq!(message.attachments[0].id.as_deref(), Some("77"));
         assert_eq!(
             message.attachments[0].preview_url.as_deref(),
             Some("https://media/cat.png?ex=1&animated=true&format=webp&width=550&height=206")
@@ -2627,6 +2722,40 @@ mod tests {
         let poll = message.poll.as_ref().unwrap();
         assert_eq!((poll.answers[0].votes, poll.answers[0].me), (2, false));
         assert_eq!(poll.answers[1].votes, 1);
+    }
+
+    #[test]
+    fn keeps_a_closed_polls_winner_for_its_card() {
+        let field = |name: &str, value: &str| json!({"name": name, "value": value});
+        let value = json!({
+            "message_reference": {"message_id": "7"},
+            "embeds": [{"fields": [
+                field("poll_question_text", "Lunch?"),
+                field("victor_answer_id", "1"),
+                field("victor_answer_text", "Pizza"),
+                field("victor_answer_votes", "3"),
+                field("total_votes", "5"),
+            ]}],
+        });
+        let outcome = super::poll_outcome(&value);
+        assert_eq!(outcome.question, "Lunch?");
+        assert_eq!(outcome.message.as_deref(), Some("7"));
+        assert_eq!(outcome.winner, Some(("Pizza".to_owned(), 60)));
+    }
+
+    #[test]
+    fn tells_a_tied_poll_from_one_nobody_voted_in() {
+        let field = |name: &str, value: &str| json!({"name": name, "value": value});
+        let outcome = |votes: &str, total: &str| {
+            super::poll_outcome(&json!({"embeds": [{"fields": [
+                field("victor_answer_votes", votes),
+                field("total_votes", total),
+            ]}]}))
+        };
+        let tied = outcome("2", "4");
+        assert_eq!((tied.winner, tied.tie, tied.unvoted), (None, Some(50), false));
+        let silent = outcome("0", "0");
+        assert_eq!((silent.winner, silent.tie, silent.unvoted), (None, None, true));
     }
 
     #[test]
@@ -3003,6 +3132,12 @@ mod tests {
     fn knows_bots_from_any_full_user_object_and_keeps_them() {
         let mut names = Names::default();
         names.learn_user(&json!({"id": "2", "username": "helper", "bot": true}));
+        names.learn_user(&json!({"id": "4", "bot": true, "public_flags": 1 << 16}));
+        names.learn_user(&json!({"id": "4", "username": "partial"}));
+        let saved = serde_json::to_vec(&names.saving()).unwrap();
+        let kept = Names::restore(serde_json::from_slice(&saved).unwrap());
+        assert!(kept.has_verified_app("4"));
+        assert!(!kept.has_verified_app("2"));
         names.learn_user(&json!({"id": "3", "username": "ann"}));
         names.learn_member("10", &json!({"user": {"id": "2"}, "roles": []}));
         assert!(names.is_bot("2"));
@@ -3168,6 +3303,8 @@ mod tests {
         assert!(is_official(&json!({"id": "1", "system": true})));
         assert!(is_official(&json!({"id": "1", "public_flags": 1 << 12})));
         assert!(!is_official(&json!({"id": "1", "public_flags": 64})));
+        assert!(is_verified_app(&json!({"id": "1", "public_flags": 1 << 16})));
+        assert!(!is_verified_app(&json!({"id": "1", "public_flags": 1 << 12})));
         let mut names = Names::default();
         names.learn_user(&json!({"id": "1", "username": "Discord", "system": true}));
         assert!(names.is_official("1"));

@@ -23,12 +23,7 @@ pub fn ground(cx: &App, level: Level, fallback: Colour) -> Div {
     framed_ground(cx, level, fallback, Corners::default(), [0.0; 4])
 }
 
-pub fn rounded_ground(
-    cx: &App,
-    level: Level,
-    fallback: Colour,
-    corners: Corners<Pixels>,
-) -> Div {
+pub fn rounded_ground(cx: &App, level: Level, fallback: Colour, corners: Corners<Pixels>) -> Div {
     framed_ground(cx, level, fallback, corners, [0.0; 4])
 }
 

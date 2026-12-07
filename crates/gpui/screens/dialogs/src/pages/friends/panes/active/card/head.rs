@@ -72,8 +72,6 @@ fn texts(name: impl IntoElement, line: String, cx: &App) -> Div {
         .child(
             div()
                 .truncate()
-                .relative()
-                .top(px(metrics::ACTIVE_SMALL_TEXT_DROP))
                 .text_size(px(metrics::SMALL_TEXT_SIZE))
                 .line_height(px(metrics::SMALL_LINE_HEIGHT))
                 .text_color(color(colors.muted))

@@ -16,11 +16,11 @@ fn filter(
     stack()
         .w(px(metrics::AUDIT_FILTER_WIDTH))
         .flex_none()
-        .gap(px(metrics::SPACE_XXS))
+        .gap(px(metrics::SPACE_XS))
         .child(
             div()
                 .text_size(px(metrics::TEXT_SIZE))
-                .line_height(px(metrics::LINE_HEIGHT))
+                .line_height(px(metrics::AUDIT_LINE_HEIGHT))
                 .font_weight(FontWeight::MEDIUM)
                 .text_color(ui.ink(|theme| theme.text))
                 .child(tr(words)),

@@ -1,4 +1,5 @@
 use gpui::Context;
+use selixyyap_gpui_kit::metrics;
 use selixyyap_expressions::{
     EmojiBoard, EmojiLists, GifBoard, PICKER_HEIGHT, PICKER_WIDTH, RAIL_WIDTH, REACTION_HEIGHT,
     REACTION_WIDTH, Scroll, StickerBoard, catalog, emoji_board, gif_board, gif_signature,
@@ -34,12 +35,18 @@ impl Board {
     pub(in crate::conversation::overlay::picker) fn stale(&mut self) {
         self.fresh = false;
     }
+
+    pub(in crate::conversation::overlay::picker) fn redo(&mut self) {
+        self.signature = None;
+        self.fresh = false;
+    }
 }
 
 impl Picker {
     pub(in crate::conversation::overlay::picker) fn size(&self) -> (f32, f32) {
         if self.open.as_ref().is_some_and(|open| open.tabs) {
-            (PICKER_WIDTH, PICKER_HEIGHT)
+            let edges = 2.0 * metrics::BORDER;
+            (PICKER_WIDTH - edges, PICKER_HEIGHT - edges)
         } else {
             (REACTION_WIDTH, REACTION_HEIGHT)
         }
@@ -79,7 +86,7 @@ impl Picker {
                 let lists = EmojiLists::of(app, self.search.read(cx).text(), reacting);
                 let signature = lists.signature();
                 let content = (known != Some(signature))
-                    .then(|| Content::Emoji(emoji_board(&lists, catalog(drawn), width)));
+                    .then(|| Content::Emoji(emoji_board(&lists, catalog(drawn), &self.folded, width)));
                 (signature, content)
             }
             PickerTab::Gifs => {
@@ -91,8 +98,9 @@ impl Picker {
             PickerTab::Stickers => {
                 let nitro = app.discord_nitro();
                 let signature = sticker_signature(&app.state, nitro);
-                let content = (known != Some(signature))
-                    .then(|| Content::Stickers(sticker_board(&app.state, nitro, width)));
+                let content = (known != Some(signature)).then(|| {
+                    Content::Stickers(sticker_board(&app.state, nitro, &self.folded, width))
+                });
                 (signature, content)
             }
         };

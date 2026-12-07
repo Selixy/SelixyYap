@@ -84,6 +84,14 @@ An invite to a server, as Invites in its settings lists it.
 
 The channel it leads to, by id and name.
 
+## `Invite::channel_type`
+
+Discord's channel type number for [`Invite::channel`].
+
+## `Invite::voice`
+
+Whether [`Invite::channel`] is a voice or stage channel.
+
 ## `Invite::max_uses`
 
 Its limit, 0 for none.

@@ -5,7 +5,7 @@ use gpui::{
 use selixyyap_chat::{ChatContext, ChatEvent, people::Avatar};
 use selixyyap_core::{application::Action, i18n::tr};
 use selixyyap_gpui_call::{Panel, toggle_panel};
-use selixyyap_gpui_kit::{Glyph, Icon, ListItem, RichText, color, metrics, theme};
+use selixyyap_gpui_kit::{Glyph, Icon, ListItem, color, metrics, theme};
 
 use crate::{
     common::dispatch,
@@ -87,7 +87,7 @@ pub(crate) fn person_row(
     let (room, member) = (person.room.clone(), person.id.clone());
     ListItem::new(SharedString::from(key))
         .leading(framed)
-        .label(RichText::new(person.name.clone()))
+        .label(person.name.clone())
         .trailing(states(person, hands, cx))
         .on_click(move |_, window, cx| chat.emit(&ChatEvent::Person(user.clone()), window, cx))
         .on_context_menu(move |event, window, cx| {

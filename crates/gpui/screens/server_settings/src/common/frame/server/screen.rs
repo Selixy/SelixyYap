@@ -10,9 +10,10 @@ use super::nav::server_nav;
 use crate::{
     common::{Sheet, Ui, Unsaved, note, problem},
     pages::{
-        audit_page, bans_page, boost_page, emoji_page, engagement_page, expression_dialog,
-        invites_page, members_page, moderation_dialogs, ownership_dialog, profile_page,
-        roles_dialogs, roles_filled, roles_page, safety_page, security_dialog, sticker_page,
+        audit_page, bans_page, boost_page, checkout_dialog, emoji_page, engagement_page,
+        expression_dialog, invites_page, learn_page, members_page, moderation_dialogs,
+        ownership_dialog, perks_dialog, profile_page, roles_bare, roles_dialogs, roles_page,
+        safety_page, security_dialog, sticker_page, template_dialog, template_page,
     },
 };
 
@@ -29,6 +30,7 @@ fn server_page(ui: Ui<'_>, core: &ServerSettings, page: &SettingsPage) -> AnyEle
         SettingsPage::Bans(page) => bans_page(ui, page),
         SettingsPage::Emoji(page) => emoji_page(ui, core, page),
         SettingsPage::Stickers(page) => sticker_page(ui, core, page),
+        SettingsPage::Template(page) => template_page(ui, core, page),
     }
 }
 
@@ -42,7 +44,6 @@ fn page_width(page: Option<&SettingsPage>) -> f32 {
 
 fn fills(page: &SettingsPage) -> bool {
     match page {
-        SettingsPage::Roles(page) => roles_filled(page),
         SettingsPage::AuditLog(_)
         | SettingsPage::Bans(_)
         | SettingsPage::Members(_)
@@ -53,7 +54,8 @@ fn fills(page: &SettingsPage) -> bool {
 }
 
 fn unsaved(ui: Ui<'_>, core: &ServerSettings) -> Option<AnyElement> {
-    ((core.changed() || core.saving) && !core.immediate()).then(|| {
+    let busy = matches!(&core.page, Some(SettingsPage::Template(page)) if page.busy);
+    ((core.changed() || core.saving) && !core.immediate() && !busy).then(|| {
         Unsaved {
             saving: core.saving,
             may_save: core.ready(),
@@ -84,8 +86,11 @@ pub(crate) fn server_screen(ui: Ui<'_>, core: &ServerSettings) -> Vec<AnyElement
         screen.dispatch(Action::CloseServerSettings, cx);
     });
     let filled = core.page.as_ref().is_some_and(fills);
+    let bare = matches!(&core.page, Some(SettingsPage::Roles(page)) if roles_bare(page));
     let bar = unsaved(ui, core);
-    let frame = if filled {
+    let frame = if bare {
+        sheet.view_bare(ui, close, bar)
+    } else if filled {
         sheet.view_filled(ui, close, bar)
     } else {
         sheet.view_with_bar(ui, close, bar)
@@ -93,6 +98,10 @@ pub(crate) fn server_screen(ui: Ui<'_>, core: &ServerSettings) -> Vec<AnyElement
     let mut layers = vec![frame];
     layers.extend(expression_dialog(ui, core));
     layers.extend(ownership_dialog(ui, core));
+    layers.extend(template_dialog(ui, core));
+    layers.extend(perks_dialog(ui, core));
+    layers.extend(learn_page(ui, core));
+    layers.extend(checkout_dialog(ui, core));
     layers.extend(moderation_dialogs(ui, core));
     if let Some(SettingsPage::Invites(page)) = &core.page {
         layers.extend(security_dialog(ui, page));

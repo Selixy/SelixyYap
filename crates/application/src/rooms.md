@@ -182,6 +182,21 @@ member's nickname dialog.
 Open a Discord server's settings, to the pages this account may
 change.
 
+## `MenuChoice::CollapseCategory`
+
+Fold or unfold a category of the channel list, on this device only. The
+window offers it, and [`MenuChoice::CollapseAllCategories`] and
+[`MenuChoice::CloseAllFolders`], from what it shows: the core never
+lists them.
+
+## `MenuChoice::CollapseAllCategories`
+
+Fold every category of the open server's channel list.
+
+## `MenuChoice::CloseAllFolders`
+
+Close every open folder of the server rail.
+
 ## `MUTE_TIMES`
 
 How long [`MenuChoice::Mute`] mutes for, as Discord's client offers.

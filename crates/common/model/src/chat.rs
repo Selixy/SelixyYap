@@ -28,11 +28,18 @@ pub enum Activity {}
 pub type Activities = Arc<[Activity]>;
 
 #[cfg(feature = "discord")]
-pub use selixyyap_discord::activity_feed::{Entry as FeedEntry, Person as FeedPerson};
+pub use selixyyap_discord::activity_feed::{
+    Entry as FeedEntry,
+    Kind as FeedKind,
+    Person as FeedPerson,
+};
 
 #[cfg(not(feature = "discord"))]
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub enum FeedEntry {}
+#[cfg(not(feature = "discord"))]
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub enum FeedKind {}
 #[cfg(not(feature = "discord"))]
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub enum FeedPerson {}
@@ -734,7 +741,7 @@ pub struct Profile {
     pub style: Option<Arc<NameStyle>>,
     pub color: Option<u32>,
     pub effect: Option<String>,
-    pub frame: Arc<[ProfileFrameLayer]>,
+    pub frame: Option<Arc<ProfileFrame>>,
     pub theme: Option<[u32; 2]>,
     pub premium_type: Option<u8>,
     pub private: bool,
@@ -766,6 +773,28 @@ pub struct Profile {
     pub recent: Vec<RecentActivity>,
     pub recent_asked: bool,
     pub recent_came: bool,
+}
+
+#[derive(Clone, Debug, Default, PartialEq, Eq)]
+pub struct ProfileFrame {
+    pub layers: Vec<ProfileFrameLayer>,
+    pub inner_width: u32,
+    pub overflow_top: u32,
+    pub overflow_bottom: u32,
+    pub overflow_horizontal: u32,
+}
+
+#[cfg(feature = "discord")]
+impl From<&selixyyap_discord::profile::Frame> for ProfileFrame {
+    fn from(frame: &selixyyap_discord::profile::Frame) -> Self {
+        Self {
+            layers: frame.layers.iter().map(Into::into).collect(),
+            inner_width: frame.inner_width,
+            overflow_top: frame.overflow_top,
+            overflow_bottom: frame.overflow_bottom,
+            overflow_horizontal: frame.overflow_horizontal,
+        }
+    }
 }
 
 #[derive(Clone, Debug, Default, PartialEq, Eq)]
@@ -807,6 +836,8 @@ pub struct ProfileWidget {
 
 #[derive(Clone, Debug, Default, PartialEq, Eq)]
 pub struct ProfileGame {
+    pub cover: Option<String>,
+    pub tags: Vec<String>,
     pub id: String,
     pub name: String,
     pub icon: Option<String>,
@@ -888,6 +919,7 @@ pub struct ProfileRole {
 pub struct ChatMember {
     pub id: String,
     pub bot: bool,
+    pub verified_app: bool,
     pub name: String,
     pub username: Option<String>,
     pub role: Role,
@@ -1366,6 +1398,7 @@ pub enum Fetch {
 
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub struct Attachment {
+    pub id: Option<Arc<str>>,
     pub name: String,
     pub size: Option<u64>,
     pub image: bool,
@@ -1379,6 +1412,7 @@ pub struct Attachment {
     pub gif: Option<Gif>,
     pub url: Option<Arc<str>>,
     pub description: Option<String>,
+    pub text: crate::text_preview::TextState,
 }
 
 #[derive(Clone, Copy, Debug, PartialEq)]
@@ -1463,6 +1497,7 @@ pub struct Embed {
     pub title: String,
     pub url: String,
     pub description: String,
+    pub description_mentions: Vec<crate::mention::Mentioned>,
     pub fields: Vec<EmbedField>,
     pub footer: String,
     pub video: bool,
@@ -1472,6 +1507,7 @@ pub struct Embed {
 pub struct EmbedField {
     pub name: String,
     pub value: String,
+    pub value_mentions: Vec<crate::mention::Mentioned>,
     pub inline: bool,
 }
 
@@ -1517,6 +1553,7 @@ pub enum Beside {
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub struct CardButton {
     pub label: String,
+    pub emoji: Option<String>,
     pub style: ButtonStyle,
     pub url: Option<String>,
     pub custom_id: Option<String>,
@@ -1543,6 +1580,8 @@ pub enum ButtonStyle {
     Premium,
 }
 
+pub const CLYDE_AVATAR: &str = "fetched:avatars/clyde";
+
 #[derive(Clone, Debug, Default, PartialEq)]
 pub struct ChatMessage {
     pub id: String,
@@ -1559,10 +1598,12 @@ pub struct ChatMessage {
     pub style: Option<Arc<NameStyle>>,
     pub color: Option<u32>,
     pub bot: bool,
+    pub verified_app: bool,
     pub tag: Option<ServerTag>,
     pub forwarded: bool,
     pub new_member: bool,
     pub body: String,
+    pub source: Option<Box<str>>,
     pub formatted: bool,
     pub time: String,
     pub timestamp: u64,
@@ -1613,7 +1654,25 @@ pub enum NoticeKind {
     Joined,
     ThreadStarted,
     Call,
-    PollResult,
+    PollResult(PollOutcome),
+}
+
+#[derive(Clone, Debug, Default, PartialEq, Eq)]
+pub struct PollOutcome {
+    pub question: String,
+    pub item: Option<String>,
+    pub card: Option<PollCard>,
+}
+
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub enum PollCard {
+    Victor {
+        text: String,
+        percent: u64,
+        emoji: Option<String>,
+    },
+    Tie(u64),
+    NoVotes,
 }
 
 #[derive(Clone, Debug, Default, PartialEq, Eq)]
@@ -2369,6 +2428,10 @@ pub enum DiscordCommand {
     Display(selixyyap_discord::display_settings::Edit),
     StreamPreviews(bool),
     DeveloperMode(bool),
+    CountDevices,
+    ReadStanding,
+    ReadEmails,
+    SetEmails(Vec<(String, bool)>),
     #[cfg(feature = "discord")]
     Privacy(selixyyap_discord::privacy::Change),
     SoundboardVolume(f32),
@@ -2459,6 +2522,12 @@ pub enum DiscordCommand {
     AuditLog {
         server: String,
         query: AuditQuery,
+    },
+    BoostOffer,
+    GiftOffer,
+    ServerTemplate {
+        server: String,
+        action: crate::template::TemplateAction,
     },
     Members {
         server: String,
@@ -2596,6 +2665,7 @@ pub enum SettingsSection {
     Safety,
     AuditLog,
     Bans,
+    Template,
 }
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
@@ -2614,6 +2684,7 @@ pub enum ServerSettingsPage {
     Guild(GuildSettings),
     Roles(ServerRoles),
     Bans(Vec<Ban>),
+    Template(Option<crate::template::ServerTemplate>),
     AuditLog(AuditLog),
     Members {
         members: Vec<ListedMember>,
@@ -2859,6 +2930,11 @@ pub enum ServerSettingsChange {
         explicit_content_filter: Option<u8>,
     },
     MfaLevel(u8),
+    Template {
+        code: String,
+        name: String,
+        description: String,
+    },
     Roles {
         positions: Vec<(String, i64)>,
         role: Option<Box<RoleChange>>,
@@ -3009,7 +3085,11 @@ pub enum Event {
     ProfileEffect(Arc<ProfileEffect>),
     ProfileFrame {
         user: String,
-        frame: Arc<[ProfileFrameLayer]>,
+        frame: Arc<ProfileFrame>,
+    },
+    ProfileTheme {
+        user: String,
+        theme: [u32; 2],
     },
     ActivityFeed(Arc<[FeedEntry]>),
     ActivityFeedDue,
@@ -3073,6 +3153,9 @@ pub enum Event {
     DisplaySet(Result<(), String>),
     StreamPreviewsSet(Result<(), String>),
     DeveloperModeSet(Result<(), String>),
+    DevicesCounted(usize),
+    StandingRead(u32),
+    EmailsRead(Vec<(String, bool)>),
     PrivacySet(Result<(), String>),
     SoundboardVolumeSet(Result<(), String>),
     AfkTimeoutSet(Result<(), String>),
@@ -3194,6 +3277,8 @@ pub enum Event {
         searched: bool,
         result: Result<Vec<Ban>, String>,
     },
+    BoostOfferLoaded(Result<crate::boost::BoostOffer, String>),
+    GiftOfferLoaded(Result<crate::gift::GiftOffer, String>),
     AuditLogLoaded {
         server: String,
         query: AuditQuery,
@@ -3360,6 +3445,9 @@ pub enum Event {
     RoomError {
         room: String,
         message: String,
+    },
+    VoteRefused {
+        reason: Option<String>,
     },
     HistoryLoaded {
         room: String,

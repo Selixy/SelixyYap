@@ -3,7 +3,10 @@ use gpui::{
     prelude::FluentBuilder, px,
 };
 use selixyyap_core::application::Action;
-use selixyyap_gpui_kit::{Badge, Glyph, ListItem, RichText, color, metrics, theme};
+use selixyyap_gpui_kit::{
+    Badge, Glyph, ListInks, ListItem, backdrop_gradient, channel_text, color, metrics, strong_text,
+    theme,
+};
 
 use selixyyap_look::count_badge;
 
@@ -42,24 +45,55 @@ fn spine(continues: bool, cx: &App) -> Div {
     div().absolute().inset_0().child(bend).children(through)
 }
 
+fn looks(channel: &Channel, group: &SharedString, cx: &App) -> (ListInks, Glyph, bool) {
+    let (strong, plain) = (color(strong_text(cx)), color(channel_text(cx)));
+    let quiet = channel.muted && !channel.selected;
+    let tint = backdrop_gradient(cx).map_or(1.0, |_| metrics::MUTED_CHANNEL_TINT);
+    let tinted = color(theme(cx).muted).opacity(tint);
+    let hushed = tinted.opacity(metrics::MUTED_OPACITY);
+    let dimmed = strong.opacity(metrics::MUTED_OPACITY);
+    let inks = ListInks {
+        idle: if quiet { tinted } else { plain },
+        hover: strong,
+        lit: strong,
+    };
+    let glyph = Glyph::new(channel.icon).size(metrics::ICON_MEDIUM);
+    let glyph = match (channel.selected, quiet) {
+        (true, _) => glyph.color(strong),
+        (false, true) => glyph.color(hushed).group_hover(group.clone(), dimmed),
+        (false, false) if channel.unread => glyph.color(color(theme(cx).secondary)),
+        (false, false) => glyph.color(plain),
+    };
+    (inks, glyph, quiet)
+}
+
 pub(crate) fn channel_row(channel: &Channel, hands: &Hands, cx: &App) -> AnyElement {
-    let glyph = (!channel.thread).then(|| {
-        Glyph::new(channel.icon)
-            .size(metrics::ICON_MEDIUM)
-            .color(color(theme(cx).muted))
-    });
+    let group = SharedString::from(format!("channel-{}", channel.id));
+    let (inks, glyph, quiet) = looks(channel, &group, cx);
+    let glyph = (!channel.thread).then_some(glyph);
     let (session, view) = (hands.session.clone(), hands.view.clone());
     let (room, menu, near) = (channel.id.clone(), channel.id.clone(), channel.id.clone());
     let watcher = hands.session.clone();
-    let item = ListItem::new(SharedString::from(format!("channel-{}", channel.id)))
-        .label(RichText::new(channel.name.clone()))
+    let name = channel.name.clone();
+    let label = if quiet {
+        div()
+            .min_w_0()
+            .truncate()
+            .opacity(metrics::MUTED_OPACITY)
+            .child(name)
+            .into_any_element()
+    } else {
+        name.into_any_element()
+    };
+    let item = ListItem::new(group)
+        .label(label)
+        .inks(inks)
         .trailing(Badge::new(count_badge(channel.mentions)))
         .selected(channel.selected)
         .when_some(channel_tools(&channel.id, hands, cx), |item, tools| {
             item.hover_trailing(tools)
         })
         .unread(channel.unread && !channel.muted)
-        .muted(channel.muted)
         .on_dwell(move |cx| dispatch(&watcher, Action::PrefetchHistory(near.clone()), cx))
         .on_click(move |_, _, cx| dispatch(&session, Action::SelectRoom(room.clone()), cx))
         .on_context_menu(move |event, _, cx| {

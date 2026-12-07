@@ -48,12 +48,14 @@ fn closed_channels_keep_metadata_without_pinning_previews() {
     let picture = Arc::new(Picture::default());
     let with_picture = |index: usize| ChatMessage {
         attachments: vec![selixyyap_model::chat::Attachment {
+            id: None,
             name: "a.png".into(),
             size: None,
             image: true,
             dimensions: None,
             preview: Some(picture.clone()),
             preview_failed: false,
+            text: Default::default(),
             fetch: Default::default(),
             placement: selixyyap_model::chat::Placement::Message,
             gif: None,
@@ -137,6 +139,7 @@ fn decorations_and_nameplates_stay_while_their_people_show() {
     });
     app.state.members = Some(Ok(Arc::new(vec![ChatMember {
         bot: false,
+        verified_app: false,
         decoration: Some("bobs-ring.png".into()),
         nameplate: Some(selixyyap_model::chat::Nameplate {
             picture: "plate.png".into(),
@@ -405,12 +408,16 @@ fn a_cards_frame_and_moving_picture_go_with_it() {
         profile: Profile {
             id: "1".into(),
             banner: Some(banner.into()),
-            frame: Arc::from([selixyyap_model::chat::ProfileFrameLayer {
-                src: layer.into(),
-                kind: "staple".into(),
-                anchor: "top".into(),
-                front: true,
-            }]),
+            frame: Some(Arc::new(selixyyap_model::chat::ProfileFrame {
+                layers: vec![selixyyap_model::chat::ProfileFrameLayer {
+                    src: layer.into(),
+                    kind: "staple".into(),
+                    anchor: "top".into(),
+                    front: true,
+                }],
+                inner_width: 1200,
+                ..Default::default()
+            })),
             theme: None,
             ..Default::default()
         },

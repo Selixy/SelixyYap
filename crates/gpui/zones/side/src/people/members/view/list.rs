@@ -1,16 +1,18 @@
-use std::ops::Range;
+use std::rc::Rc;
 
 use gpui::{
-    AnyElement, Context, Div, IntoElement, ParentElement, ScrollStrategy, Styled, Window, div, px,
-    uniform_list,
+    AnyElement, Context, Div, IntoElement, ListState, ParentElement, Styled, Window, div, list, px,
 };
-use selixyyap_core::i18n::tr;
+use selixyyap_core::{application::Action, clock, i18n::tr};
 use selixyyap_gpui_kit::{
     Level, Panel, PanelEdge, Scrollbar, ScrollbarOverlay, color, metrics, theme,
 };
 
-use super::Members;
-use crate::people::members::rows::{RowLook, row};
+use super::{ListSlot, Members};
+use crate::people::members::{
+    activity::{activity_card, activity_header, build_cards},
+    rows::{RowLook, row},
+};
 
 const BOTTOM_PADDING: f32 = 10.;
 
@@ -21,6 +23,39 @@ fn note(text: &'static str, cx: &Context<'_, Members>) -> Div {
         .line_height(px(metrics::SMALL_LINE_HEIGHT))
         .text_color(color(theme(cx).muted))
         .child(text)
+}
+
+fn sync_slots(
+    scroll: &mut ListState,
+    slots: &mut Rc<Vec<ListSlot>>,
+    next: Vec<ListSlot>,
+    moved: bool,
+) {
+    if moved {
+        scroll.reset(next.len());
+        *slots = Rc::new(next);
+        return;
+    }
+    if **slots == next {
+        return;
+    }
+    let shortest = slots.len().min(next.len());
+    let start = slots
+        .iter()
+        .zip(&next)
+        .take_while(|(old, new)| old == new)
+        .count();
+    let end = slots
+        .iter()
+        .rev()
+        .zip(next.iter().rev())
+        .take(shortest - start)
+        .take_while(|(old, new)| old == new)
+        .count();
+    if start + end < slots.len() || slots.len() != next.len() {
+        scroll.splice(start..slots.len() - end, next.len() - start - end);
+    }
+    *slots = Rc::new(next);
 }
 
 impl Members {
@@ -34,31 +69,96 @@ impl Members {
             Some(Err(error)) => error,
             Some(Ok(members)) if members.is_empty() => tr("members.no_one_else_has_joined_yet"),
             Some(Ok(members)) => {
-                if self.roster.follow(state.selected.as_deref(), members) {
-                    self.scroll.scroll_to_item(0, ScrollStrategy::Top);
+                let moved = self.roster.follow(state.selected.as_deref(), members);
+                if moved {
+                    self.activity_expanded = false;
                 }
-                let list = uniform_list("members", self.roster.len(), cx.processor(Self::rows))
-                    .track_scroll(self.scroll.clone())
+                let cards = build_cards(state, members, clock::now_ms());
+                let showing_cards = !cards.is_empty() && !state.activity_cards_hidden;
+                let mut next = Vec::with_capacity(self.roster.len() + cards.len() + 1);
+                if !cards.is_empty() {
+                    next.push(ListSlot::ActivityHeader {
+                        count: cards.len(),
+                        hidden: state.activity_cards_hidden,
+                        expanded: self.activity_expanded,
+                    });
+                }
+                if showing_cards {
+                    let limit = if self.activity_expanded {
+                        cards.len()
+                    } else {
+                        metrics::ACTIVITY_MAX_SHOWN
+                    };
+                    next.extend(cards.into_iter().take(limit).map(ListSlot::ActivityCard));
+                }
+                next.extend((0..self.roster.len()).map(ListSlot::Roster));
+                self.sync_tick(showing_cards, cx);
+                sync_slots(&mut self.scroll, &mut self.slots, next, moved);
+                let list = list(self.scroll.clone(), cx.processor(Self::slot))
                     .flex_1()
+                    .w_full()
                     .pb(px(BOTTOM_PADDING));
                 let bar = ScrollbarOverlay::new("members-bar", self.scroll.clone())
                     .kind(Scrollbar::ThinFade)
                     .on(list);
-                return panel.child(bar).into_any_element();
+                return panel
+                    .child(bar)
+                    .children(self.activity_settings(cx))
+                    .into_any_element();
             }
         };
+        self.sync_tick(false, cx);
         panel.child(note(waiting, cx)).into_any_element()
     }
 
-    fn rows(
+    fn slot(
         &mut self,
-        range: Range<usize>,
+        index: usize,
         _window: &mut Window,
         cx: &mut Context<'_, Self>,
-    ) -> Vec<Div> {
-        let look = RowLook::of(&self.session, cx);
-        range
-            .filter_map(|index| Some(row(&look, index, self.roster.row(index)?)))
-            .collect()
+    ) -> AnyElement {
+        let Some(slot) = self.slots.get(index) else {
+            return div().into_any_element();
+        };
+        match slot {
+            ListSlot::ActivityHeader {
+                count,
+                hidden,
+                expanded,
+            } => {
+                let hidden = *hidden;
+                let session = self.session.clone();
+                let on_expand = cx.listener(move |this, _, _, cx| {
+                    if hidden {
+                        session.update(cx, |session, cx| {
+                            session.dispatch(Action::ActivityCardsHidden(false), cx);
+                        });
+                    } else {
+                        this.activity_expanded = !this.activity_expanded;
+                        cx.notify();
+                    }
+                });
+                let on_settings = cx.listener(|this, _, _, cx| this.toggle_activity_menu(cx));
+                activity_header(
+                    (*count, hidden, *expanded),
+                    &self.activity_gear,
+                    on_settings,
+                    on_expand,
+                    cx,
+                )
+                .into_any_element()
+            }
+            ListSlot::ActivityCard(card) => {
+                let look = RowLook::of(&self.session, cx);
+                activity_card(card, index, &look, cx).into_any_element()
+            }
+            ListSlot::Roster(row_index) => {
+                let look = RowLook::of(&self.session, cx);
+                match self.roster.row(*row_index) {
+                    Some(entry) => row(&look, *row_index, entry).into_any_element(),
+                    None => div().into_any_element(),
+                }
+            }
+        }
     }
 }

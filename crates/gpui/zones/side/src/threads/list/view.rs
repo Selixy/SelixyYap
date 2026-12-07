@@ -12,7 +12,7 @@ use selixyyap_gpui_kit::{
 };
 use selixyyap_gpui_session::Session;
 
-use super::{Threads, card::entry};
+use super::{Threads, card::entry, empty::empty};
 use crate::{
     found::{note, send},
     overlay::{dismissing, escapes},
@@ -22,7 +22,6 @@ use crate::{
 const WIDTH: f32 = 480.0;
 const LEAST: f32 = 400.0;
 const SLOT: f32 = 80.0;
-const HEIGHT_SHARE: f32 = 0.8;
 const SEARCH_WIDTH: f32 = 248.0;
 
 fn close(session: &Entity<Session>) -> impl Fn(&mut Window, &mut App) + 'static {
@@ -30,22 +29,26 @@ fn close(session: &Entity<Session>) -> impl Fn(&mut Window, &mut App) + 'static 
 }
 
 impl Threads {
+    fn create(&self, id: &'static str, label: &'static str, room: &str, cx: &App) -> Option<Button> {
+        let (public, private) = self.session.read(cx).app().thread_starts(room);
+        let start = send(&self.session, || Action::NewThread {
+            message: None,
+            from: ThreadFrom::List,
+        });
+        (public || private).then(|| {
+            Button::new(id, label).on_click(move |_, window, cx| start(window, cx))
+        })
+    }
+
     fn head(&self, room: &str, cx: &Context<'_, Self>) -> Div {
         let app = self.session.read(cx).app();
         let theme = theme(cx);
         let search = app
             .may(room, Permission::ReadHistory)
             .then(|| div().w(px(SEARCH_WIDTH)).child(self.query.input.clone()));
-        let (public, private) = app.thread_starts(room);
-        let start = send(&self.session, || Action::NewThread {
-            message: None,
-            from: ThreadFrom::List,
-        });
-        let create = (public || private).then(|| {
-            Button::new("threads-create", tr("header_popovers.create"))
-                .size(ButtonSize::Sm)
-                .on_click(move |_, window, cx| start(window, cx))
-        });
+        let create = self
+            .create("threads-create", tr("header_popovers.create"), room, cx)
+            .map(|button| button.size(ButtonSize::Sm));
         let title = div()
             .flex()
             .flex_none()
@@ -82,17 +85,12 @@ impl Threads {
 
     fn body(&self, cx: &Context<'_, Self>) -> AnyElement {
         if let Some(words) = &self.note {
-            return note(None, words.clone(), cx).into_any_element();
+            return note(None, words.clone(), false, cx).into_any_element();
         }
         if self.entries.is_empty() {
-            let title = tr("header_popovers.there_are_no_threads");
-            let words = tr("header_popovers.stay_focused_on_a_conversation_with_a_th");
-            return div()
-                .flex()
-                .flex_col()
-                .child(note(Some(Icon::Thread), title, cx))
-                .child(note(None, words, cx))
-                .into_any_element();
+            let room = self.room.as_deref().unwrap_or_default();
+            let create = self.create("threads-empty-create", tr("common.create_thread"), room, cx);
+            return empty(create, cx);
         }
         let entries = self.entries.clone();
         let session = self.session.clone();
@@ -122,7 +120,7 @@ impl Render for Threads {
         Session::sync_later(&self.session, window);
         let closing = close(&self.session);
         let empty = self.query.is_empty(cx);
-        let most = f32::from(window.viewport_size().height) * HEIGHT_SHARE;
+        let most = f32::from(window.viewport_size().height) * metrics::POPOUT_HEIGHT_SHARE;
         let wanted = metrics::HEADER_HEIGHT + self.list.item_count() as f32 * SLOT;
         let panel = div()
             .track_focus(self.hold.handle())
@@ -135,7 +133,7 @@ impl Render for Threads {
             .flex()
             .flex_col()
             .w(px(WIDTH))
-            .h(px(wanted.max(LEAST).min(most)))
+            .h(px(wanted.max(metrics::HEADER_HEIGHT + LEAST).min(most)))
             .overflow_hidden()
             .child(self.head(room, cx))
             .child(self.body(cx));

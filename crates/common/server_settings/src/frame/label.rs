@@ -13,6 +13,7 @@ pub fn section_label(section: SettingsSection) -> &'static str {
         SettingsSection::Bans => tr("server_settings.bans"),
         SettingsSection::Emoji => tr("common.emoji"),
         SettingsSection::Stickers => tr("common.stickers"),
+        SettingsSection::Template => tr("server_settings.template.title"),
     }
 }
 

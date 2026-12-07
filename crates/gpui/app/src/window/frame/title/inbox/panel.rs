@@ -1,5 +1,6 @@
 use gpui::{
-    AnyElement, App, ClickEvent, Entity, FontWeight, IntoElement, ParentElement, Styled, Window,
+    AnyElement, App, ClickEvent, Entity, FontWeight, IntoElement, ParentElement, Pixels, Styled,
+    Window,
     div, px,
 };
 use selixyyap_core::{
@@ -76,7 +77,7 @@ fn tabs(session: &Entity<Session>, chosen: InboxTab, cx: &App) -> AnyElement {
         .into_any_element()
 }
 
-pub(super) fn panel(session: &Entity<Session>, cx: &App) -> Option<AnyElement> {
+pub(super) fn panel(session: &Entity<Session>, height: Pixels, cx: &App) -> Option<AnyElement> {
     let state = session.read(cx).state();
     let inbox = state.inbox.as_ref()?;
     let cards = match inbox.tab {
@@ -102,7 +103,7 @@ pub(super) fn panel(session: &Entity<Session>, cx: &App) -> Option<AnyElement> {
             .flex()
             .flex_col()
             .w(px(metrics::INBOX_WIDTH))
-            .h(px(metrics::INBOX_HEIGHT))
+            .h(height)
             .child(header)
             .child(body)
             .into_any_element(),

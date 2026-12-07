@@ -1,5 +1,5 @@
 use gpui::AnyElement;
-use selixyyap_core::application::{RoleTab, RolesPage, ServerSettings};
+use selixyyap_core::application::{RolesPage, ServerSettings};
 
 use super::confirm::confirm_dialog;
 use crate::{
@@ -15,12 +15,8 @@ pub(crate) fn roles_page(ui: Ui<'_>, core: &ServerSettings, page: &RolesPage) ->
     }
 }
 
-pub(crate) fn roles_filled(page: &RolesPage) -> bool {
+pub(crate) fn roles_bare(page: &RolesPage) -> bool {
     page.open_role().is_some()
-        && page
-            .open
-            .as_ref()
-            .is_some_and(|draft| draft.tab != RoleTab::Display)
 }
 
 pub(crate) fn roles_dialogs(ui: Ui<'_>, page: &RolesPage) -> Vec<AnyElement> {

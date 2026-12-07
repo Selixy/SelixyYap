@@ -1,20 +1,4 @@
-fn bezier(first: f32, second: f32, at: f32) -> f32 {
-    let rest = 1.0 - at;
-    3.0 * rest * rest * at * first + 3.0 * rest * at * at * second + at * at * at
-}
-
-fn eased([x1, y1, x2, y2]: [f32; 4], time: f32) -> f32 {
-    let (mut low, mut high) = (0.0_f32, 1.0_f32);
-    for _ in 0..24 {
-        let middle = (low + high) / 2.0;
-        if bezier(x1, x2, middle) < time {
-            low = middle;
-        } else {
-            high = middle;
-        }
-    }
-    bezier(y1, y2, (low + high) / 2.0)
-}
+use selixyyap_gpui_kit::cubic_bezier;
 
 pub(super) fn keys(points: &[(f32, f32)], curve: [f32; 4], time: f32) -> f32 {
     let time = time.clamp(0.0, 1.0);
@@ -22,7 +6,7 @@ pub(super) fn keys(points: &[(f32, f32)], curve: [f32; 4], time: f32) -> f32 {
         let ((from_at, from), (to_at, to)) = (pair[0], pair[1]);
         if time <= to_at {
             let local = (time - from_at) / (to_at - from_at);
-            return from + (to - from) * eased(curve, local);
+            return from + (to - from) * cubic_bezier(curve, local);
         }
     }
     points.last().map_or(0.0, |last| last.1)

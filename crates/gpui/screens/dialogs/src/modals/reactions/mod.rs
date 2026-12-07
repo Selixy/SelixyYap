@@ -1,5 +1,6 @@
+mod body;
+mod columns;
 mod dialog;
 mod people;
-mod tabs;
 
 pub(crate) use dialog::*;

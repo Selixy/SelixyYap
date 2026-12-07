@@ -1,8 +1,11 @@
 use std::{ops::Range, rc::Rc};
 
-use gpui::{AppContext, Context, Entity, FocusHandle, ListAlignment, ListState, Task, Window, px};
+use gpui::{
+    AnyView, AppContext, Context, Entity, FocusHandle, ListAlignment, ListState, Task, Window, px,
+};
 use selixyyap_gpui_kit::TextInput;
 use selixyyap_gpui_session::Session;
+use selixyyap_gpui_words::WordBubble;
 
 use crate::threads::panel::rows::Row;
 
@@ -16,10 +19,13 @@ pub struct ThreadPanel {
     pub(in crate::threads::panel) room: Option<String>,
     pub(in crate::threads::panel) input: Entity<TextInput>,
     pub(in crate::threads::panel) focus: FocusHandle,
+    pub(in crate::threads::panel) words: Entity<WordBubble>,
     pub(super) placeholder: String,
     pub(super) back: Option<FocusHandle>,
     pub(super) seen: Option<Range<usize>>,
     pub(super) pending: Option<Task<()>>,
+    pub(in crate::threads::panel) editor: Option<AnyView>,
+    pub(super) was_editing: bool,
 }
 
 impl ThreadPanel {
@@ -34,6 +40,7 @@ impl ThreadPanel {
                 .context_menu(menu)
         });
         cx.subscribe(&input, Self::typed).detach();
+        let words = cx.new(|cx| WordBubble::new(session.clone(), input.clone(), |_| false, cx));
         let list = ListState::new(0, ListAlignment::Bottom, px(OVERDRAW));
         let this = cx.weak_entity();
         list.set_scroll_handler(move |event, _, cx| {
@@ -49,11 +56,14 @@ impl ThreadPanel {
             rows: Rc::new([]),
             room: None,
             input,
+            words,
             focus: cx.focus_handle(),
             placeholder: String::new(),
             back: None,
             seen: None,
             pending: None,
+            editor: None,
+            was_editing: false,
         };
         panel.sync(session, window, cx);
         panel

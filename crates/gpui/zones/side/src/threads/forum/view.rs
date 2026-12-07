@@ -50,7 +50,7 @@ impl Forum {
 
     fn body(&self, channel: &str, can_post: bool, cx: &Context<'_, Self>) -> AnyElement {
         if let Some(words) = &self.note {
-            return note(None, words.clone(), cx).into_any_element();
+            return note(None, words.clone(), false, cx).into_any_element();
         }
         if self.empty && !self.searched && can_post {
             return div()
@@ -61,7 +61,7 @@ impl Forum {
         }
         if self.empty {
             let words = forum_empty_words(self.searched);
-            return note(None, words, cx).into_any_element();
+            return note(None, words, false, cx).into_any_element();
         }
         let cards = self.cards.clone();
         let (session, pictures) = (self.session.clone(), self.pictures.clone());

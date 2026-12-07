@@ -1,9 +1,9 @@
 use gpui::{
-    AnyElement, App, FontWeight, IntoElement, ObjectFit, ParentElement, SharedString, Styled,
-    StyledImage, div, img, px, relative,
+    AnyElement, App, Corners, FontWeight, IntoElement, ObjectFit, ParentElement, SharedString,
+    Styled, div, px, relative,
 };
 use selixyyap_chat::{ChatContext, people::Avatar};
-use selixyyap_gpui_kit::{color, metrics, theme};
+use selixyyap_gpui_kit::{Motion, animated, color, metrics, theme};
 use selixyyap_look::server_initials;
 
 use super::folder_face;
@@ -18,12 +18,21 @@ pub(crate) struct Square<'a> {
 }
 
 pub(crate) fn square(square: Square<'_>, chat: &ChatContext, cx: &App) -> AnyElement {
-    let picture = square.icon.and_then(|url| chat.pictures.get(url));
-    if let Some(picture) = picture {
-        return img(picture)
+    let picture = square
+        .icon
+        .and_then(|url| Some((url, chat.pictures.get_moving(url)?)));
+    if let Some((url, picture)) = picture {
+        let art = animated(
+            SharedString::from(url.to_owned()),
+            Motion::Listed,
+            picture,
+            ObjectFit::Cover,
+            Corners::all(px(square.radius)),
+        );
+        return div()
             .size(px(square.side))
-            .rounded(px(square.radius))
-            .object_fit(ObjectFit::Cover)
+            .flex_none()
+            .child(art)
             .into_any_element();
     }
     let colors = theme(cx);

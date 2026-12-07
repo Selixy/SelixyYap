@@ -1,9 +1,11 @@
 use std::sync::Arc;
 
 use gpui::{App, Corners, Div, FontWeight, ParentElement, SharedString, Styled, div, px};
-use selixyyap_chat::{ChatContext, Message};
+use selixyyap_chat::{ChatContext, Message, Surface};
 use selixyyap_core::chat::ChatMessage;
-use selixyyap_gpui_kit::{Glyph, Icon, Level, color, metrics, rounded_ground, theme};
+use selixyyap_gpui_kit::{
+    Glyph, Icon, Level, border_subtle, color, metrics, plain_theme, rounded_ground, theme,
+};
 
 pub struct Entry {
     pub message: Arc<ChatMessage>,
@@ -13,21 +15,24 @@ pub struct Entry {
 #[derive(Clone, Debug, PartialEq)]
 pub struct Heading {
     pub room: SharedString,
-    pub server: Option<SharedString>,
+    pub category: Option<SharedString>,
 }
 
-fn server_name(name: SharedString, cx: &App) -> Div {
-    let theme = theme(cx);
+fn category_name(name: SharedString, cx: &App) -> Div {
+    let ink = color(theme(cx).text);
     div()
+        .flex()
         .flex_none()
+        .items_center()
+        .gap(px(metrics::SPACE_XXS))
         .max_w_1_2()
         .min_w_0()
-        .truncate()
-        .text_size(px(metrics::SMALL_TEXT_SIZE))
-        .line_height(px(metrics::SMALL_LINE_HEIGHT))
+        .text_size(px(metrics::TIME_TEXT_SIZE))
+        .line_height(px(metrics::TINY_LINE_HEIGHT))
         .font_weight(FontWeight::MEDIUM)
-        .text_color(color(theme.secondary))
-        .child(name)
+        .text_color(ink)
+        .child(Glyph::new(Icon::Folder).size(metrics::SEARCH_CATEGORY_ICON).color(ink))
+        .child(div().min_w_0().truncate().child(name))
 }
 
 fn heading(name: &Heading, cx: &App) -> Div {
@@ -46,18 +51,26 @@ fn heading(name: &Heading, cx: &App) -> Div {
         .child(hash)
         .child(div().min_w_0().truncate().child(name.room.clone()))
         .child(div().flex_1())
-        .children(name.server.clone().map(|server| server_name(server, cx)))
+        .children(name.category.clone().map(|category| category_name(category, cx)))
 }
 
 pub fn entry_card(entry: &Entry, chat: ChatContext, cx: &App) -> Div {
     let theme = theme(cx);
-    let inner = px(metrics::RADIUS_SM - metrics::BORDER);
-    let card = rounded_ground(cx, Level::Chat, theme.chat, Corners::all(inner))
+    let card = if chat.surface == Surface::Search {
+        div()
+            .py(px(metrics::SEARCH_RESULT_PADDING))
+            .bg(color(plain_theme(cx).chat))
+            .border_color(color(border_subtle(cx)))
+    } else {
+        let inner = px(metrics::RADIUS_SM - metrics::BORDER);
+        rounded_ground(cx, Level::Chat, theme.chat, Corners::all(inner))
+            .py(px(metrics::SPACE_XS))
+            .border_color(color(theme.line))
+    };
+    let card = card
         .w_full()
-        .py(px(metrics::SPACE_XS))
         .rounded(px(metrics::RADIUS_SM))
         .border_1()
-        .border_color(color(theme.line))
         .overflow_hidden()
         .child(Message::new(entry.message.clone(), chat));
     div()

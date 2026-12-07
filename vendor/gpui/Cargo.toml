@@ -70,6 +70,7 @@ wayland = [
     "ashpd/wayland",
     "cosmic-text",
     "font-kit",
+    "freetype-sys",
     "calloop-wayland-source",
     "wayland-backend",
     "wayland-client",
@@ -89,6 +90,7 @@ x11 = [
     "ashpd",
     "cosmic-text",
     "font-kit",
+    "freetype-sys",
     "as-raw-xcb-connection",
     "x11rb",
     "xkbcommon",
@@ -406,6 +408,10 @@ version = "0.14.1-zed"
 features = ["source-fontconfig-dlopen"]
 optional = true
 package = "zed-font-kit"
+
+[target.'cfg(any(target_os = "linux", target_os = "freebsd"))'.dependencies.freetype-sys]
+version = "0.20"
+optional = true
 
 [target.'cfg(any(target_os = "linux", target_os = "freebsd"))'.dependencies.oo7]
 version = "0.5.0"

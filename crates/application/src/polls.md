@@ -104,3 +104,6 @@ Ask to make sure before closing this account's poll in `item`.
 ## `Application::end_poll`
 
 Close the poll asked about now.
+
+`VoteRefusal` garde la raison d'un vote refusé jusqu'à ce que la fenêtre ferme son alerte
+(`Action::DismissVoteRefusal`).

@@ -1,10 +1,13 @@
-use std::{cell::RefCell, collections::HashMap, sync::Arc};
+use std::{borrow::Cow, cell::RefCell, collections::HashMap, path::Path, sync::Arc};
 
 use gpui::RenderImage;
 
 use super::scaled::render;
+use crate::emoji::pack::png;
 
 const CAPACITY: usize = 512;
+
+type Bytes<'a> = Box<dyn FnOnce() -> Option<Cow<'static, [u8]>> + 'a>;
 
 struct Held {
     image: Option<Arc<RenderImage>>,
@@ -29,10 +32,15 @@ impl Store {
         self.held.retain(|_, held| held.used > limit);
     }
 
-    fn image(&mut self, emoji: &str, pixels: u32) -> Option<Arc<RenderImage>> {
+    fn image(
+        &mut self,
+        name: &str,
+        pixels: u32,
+        read: impl FnOnce() -> Option<Arc<RenderImage>>,
+    ) -> Option<Arc<RenderImage>> {
         self.tick += 1;
         let tick = self.tick;
-        let key = (emoji.to_owned(), pixels);
+        let key = (name.to_owned(), pixels);
         if let Some(held) = self.held.get_mut(&key) {
             held.used = tick;
             return held.image.clone();
@@ -40,7 +48,7 @@ impl Store {
         if self.held.len() >= CAPACITY {
             self.evict();
         }
-        let image = render(emoji, pixels);
+        let image = read();
         self.held.insert(
             key,
             Held {
@@ -52,7 +60,30 @@ impl Store {
     }
 }
 
-pub fn image(emoji: &str, side: f32, scale: f32) -> Option<Arc<RenderImage>> {
+fn held(name: &str, side: f32, scale: f32, bytes: Bytes<'_>) -> Option<Arc<RenderImage>> {
     let pixels = (side * scale).round().max(1.0) as u32;
-    STORE.with(|store| store.borrow_mut().image(emoji, pixels))
+    STORE.with(|store| {
+        store
+            .borrow_mut()
+            .image(name, pixels, || render(&bytes()?, pixels))
+    })
+}
+
+pub fn image(emoji: &str, side: f32, scale: f32) -> Option<Arc<RenderImage>> {
+    held(
+        emoji,
+        side,
+        scale,
+        Box::new(|| png(emoji).map(Cow::Borrowed)),
+    )
+}
+
+pub fn file_image(file: &Path, side: f32, scale: f32) -> Option<Arc<RenderImage>> {
+    let name = file.to_str()?;
+    held(
+        name,
+        side,
+        scale,
+        Box::new(|| std::fs::read(file).ok().map(Cow::Owned)),
+    )
 }

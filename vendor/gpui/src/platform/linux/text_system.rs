@@ -19,6 +19,8 @@ use pathfinder_geometry::{
 use smallvec::SmallVec;
 use std::{borrow::Cow, sync::Arc};
 
+use super::freetype_glyph::FreeTypeGlyphs;
+
 pub(crate) struct CosmicTextSystem(RwLock<CosmicTextSystemState>);
 
 #[derive(Debug, Clone, PartialEq, Eq, Hash)]
@@ -33,8 +35,18 @@ impl FontKey {
     }
 }
 
+const EXTRA_FALLBACKS: &[&str] = &[
+    "Noto Sans",
+    "Noto Sans CJK JP",
+    "Noto Sans CJK SC",
+    "Noto Sans CJK TC",
+    "Noto Sans CJK KR",
+    "Noto Sans Mongolian",
+];
+
 struct CosmicTextSystemState {
     swash_cache: SwashCache,
+    freetype: Option<FreeTypeGlyphs>,
     font_system: FontSystem,
     scratch: ShapeBuffer,
     /// Contains all already loaded fonts, including all faces. Indexed by `FontId`.
@@ -42,6 +54,7 @@ struct CosmicTextSystemState {
     /// Caches the `FontId`s associated with a specific family to avoid iterating the font database
     /// for every font face in a family.
     font_ids_by_family_cache: HashMap<FontKey, SmallVec<[FontId; 4]>>,
+    fallback_cache: HashMap<char, Option<&'static str>>,
 }
 
 struct LoadedFont {
@@ -58,9 +71,11 @@ impl CosmicTextSystem {
         Self(RwLock::new(CosmicTextSystemState {
             font_system,
             swash_cache: SwashCache::new(),
+            freetype: FreeTypeGlyphs::new(),
             scratch: ShapeBuffer::default(),
             loaded_fonts: Vec::new(),
             font_ids_by_family_cache: HashMap::default(),
+            fallback_cache: HashMap::default(),
         }))
     }
 }
@@ -272,7 +287,24 @@ impl CosmicTextSystemState {
         }
     }
 
+    fn freetype_font(&self, params: &RenderGlyphParams) -> Option<(Arc<CosmicTextFont>, u32)> {
+        if params.is_emoji || self.freetype.is_none() {
+            return None;
+        }
+        let font = self.loaded_fonts[params.font_id.0].font.clone();
+        let index = self.font_system.db().face(font.id())?.index;
+        Some((font, index))
+    }
+
     fn raster_bounds(&mut self, params: &RenderGlyphParams) -> Result<Bounds<DevicePixels>> {
+        if let Some((font, index)) = self.freetype_font(params)
+            && let Some(bounds) = self
+                .freetype
+                .as_mut()
+                .and_then(|freetype| freetype.raster_bounds(&font, index, params))
+        {
+            return Ok(bounds);
+        }
         let font = &self.loaded_fonts[params.font_id.0].font;
         let subpixel_shift = point(
             params.subpixel_variant.x as f32 / SUBPIXEL_VARIANTS_X as f32 / params.scale_factor,
@@ -309,6 +341,14 @@ impl CosmicTextSystemState {
             anyhow::bail!("glyph bounds are empty");
         } else {
             let bitmap_size = glyph_bounds.size;
+            if let Some((font, index)) = self.freetype_font(params)
+                && let Some(mask) = self
+                    .freetype
+                    .as_mut()
+                    .and_then(|freetype| freetype.rasterize(&font, index, params, glyph_bounds))
+            {
+                return Ok((bitmap_size, mask));
+            }
             let font = &self.loaded_fonts[params.font_id.0].font;
             let subpixel_shift = point(
                 params.subpixel_variant.x as f32 / SUBPIXEL_VARIANTS_X as f32 / params.scale_factor,
@@ -371,24 +411,104 @@ impl CosmicTextSystemState {
         }
     }
 
+    fn fallback_family_for(&mut self, ch: char) -> Option<&'static str> {
+        if let Some(&cached) = self.fallback_cache.get(&ch) {
+            return cached;
+        }
+        for &family in EXTRA_FALLBACKS {
+            let ids: SmallVec<[cosmic_text::fontdb::ID; 4]> = self
+                .font_system
+                .db()
+                .faces()
+                .filter(|face| face.families.iter().any(|entry| entry.0 == family))
+                .map(|face| face.id)
+                .collect();
+            for id in ids {
+                if let Some(font) = self.font_system.get_font(id)
+                    && font.as_swash().charmap().map(ch) != 0
+                {
+                    self.fallback_cache.insert(ch, Some(family));
+                    return Some(family);
+                }
+            }
+        }
+        self.fallback_cache.insert(ch, None);
+        None
+    }
+
     #[profiling::function]
     fn layout_line(&mut self, text: &str, font_size: Pixels, font_runs: &[FontRun]) -> LineLayout {
         let mut attrs_list = AttrsList::new(&Attrs::new());
         let mut offs = 0;
         for run in font_runs {
-            let loaded_font = self.loaded_font(run.font_id);
-            let font = self.font_system.db().face(loaded_font.font.id()).unwrap();
-
-            attrs_list.add_span(
-                offs..(offs + run.len),
-                &Attrs::new()
-                    .metadata(run.font_id.0)
-                    .family(Family::Name(&font.families.first().unwrap().0))
-                    .stretch(font.stretch)
-                    .style(font.style)
-                    .weight(font.weight)
-                    .font_features(loaded_font.features.clone()),
-            );
+            let (primary_font, primary_family, stretch, style, weight, features) = {
+                let loaded_font = self.loaded_font(run.font_id);
+                let face = self.font_system.db().face(loaded_font.font.id()).unwrap();
+                (
+                    loaded_font.font.clone(),
+                    face.families.first().unwrap().0.clone(),
+                    face.stretch,
+                    face.style,
+                    face.weight,
+                    loaded_font.features.clone(),
+                )
+            };
+            let slice = text.get(offs..offs + run.len).unwrap_or_default();
+            if slice
+                .chars()
+                .all(|ch| ch.is_control() || primary_font.as_swash().charmap().map(ch) != 0)
+            {
+                attrs_list.add_span(
+                    offs..(offs + run.len),
+                    &Attrs::new()
+                        .metadata(run.font_id.0)
+                        .family(Family::Name(&primary_family))
+                        .stretch(stretch)
+                        .style(style)
+                        .weight(weight)
+                        .font_features(features),
+                );
+            } else {
+                let mut span_start = 0;
+                let mut current: Option<&'static str> = None;
+                for (idx, ch) in slice.char_indices() {
+                    let next = if ch.is_control()
+                        || primary_font.as_swash().charmap().map(ch) != 0
+                    {
+                        None
+                    } else {
+                        self.fallback_family_for(ch)
+                    };
+                    if idx > span_start && next != current {
+                        let family = current.unwrap_or(&primary_family);
+                        attrs_list.add_span(
+                            (offs + span_start)..(offs + idx),
+                            &Attrs::new()
+                                .metadata(run.font_id.0)
+                                .family(Family::Name(family))
+                                .stretch(stretch)
+                                .style(style)
+                                .weight(weight)
+                                .font_features(features.clone()),
+                        );
+                        span_start = idx;
+                    }
+                    current = next;
+                }
+                if span_start < slice.len() {
+                    let family = current.unwrap_or(&primary_family);
+                    attrs_list.add_span(
+                        (offs + span_start)..(offs + slice.len()),
+                        &Attrs::new()
+                            .metadata(run.font_id.0)
+                            .family(Family::Name(family))
+                            .stretch(stretch)
+                            .style(style)
+                            .weight(weight)
+                            .font_features(features),
+                    );
+                }
+            }
             offs += run.len;
         }
 

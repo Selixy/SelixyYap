@@ -238,12 +238,14 @@ fn attachment(wire: &wire::Attachment, view: &View) -> Attachment {
         None => Fetch::Locked,
     };
     Attachment {
+        id: None,
         name: label(wire),
         size: (wire.size > 0).then_some(wire.size),
         image: matches!(wire.kind.as_str(), "image" | "sticker"),
         dimensions: None,
         preview: preview.or_else(|| view.thumbs.get(&wire.id).cloned()),
         preview_failed: matches!(media, Some(Media::Failed)),
+        text: Default::default(),
         fetch,
         placement: Placement::Message,
         spoiler: false,

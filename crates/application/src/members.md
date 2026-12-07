@@ -2,7 +2,9 @@
 
 A Discord server member's menu, as Discord's client offers it: what it
 shows depends on this account's permissions in the server and on its
-highest role against theirs. Each check reads the server the latest
+highest role against theirs. Roles shows when its submenu has a role:
+one this account may give, or one the member holds, which Discord lists
+even to who may not manage roles. Each check reads the server the latest
 snapshot shares, and the member's roles and timeout from the service's
 names, only when a menu opens or a choice is made.
 
@@ -145,7 +147,8 @@ them first, whose call starts once it opens.
 ## `Application::ask_member`
 
 Opens a member's dialog: their nickname, or for another member, a
-timeout, a kick or a ban, each only when this account may.
+timeout, a kick or a ban, each only when this account may. A bot is
+never offered a ban, as in Discord's client.
 
 ## `Application::change_member`
 

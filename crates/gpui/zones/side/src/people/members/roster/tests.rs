@@ -6,6 +6,7 @@ fn member(group: Option<&str>) -> ChatMember {
     ChatMember {
         id: String::new(),
         bot: false,
+        verified_app: false,
         name: String::new(),
         username: None,
         role: Role::Member,

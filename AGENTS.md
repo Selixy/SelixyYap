@@ -61,11 +61,18 @@ How to work on this repository. These rules come before any habit of yours.
   Nothing is invented. Check each screen next to the same screen of the web
   client, and measure there (`getComputedStyle`, `getBoundingClientRect`)
   rather than guess.
+- Reference captures and measures of the web client: `.tools/discord-web`
+  (`run NAME 'nav URL' 'snap SCREEN'`, see its `README.md`). It only looks
+  and measures; nothing is sent from the account.
 - Interface text goes through `tr("key")`. Add each key by hand to
   `translations/en/LC_MESSAGES/selixyyap-ui.po` (Discord's English text),
   `translations/fr/LC_MESSAGES/selixyyap-ui.po` (the web client's exact
   French text) and `translations/selixyyap-ui.pot`, in alphabetical place.
   A missing key shows raw on screen.
+- Discord's own texts come from its language files: an identifier paired in
+  `translations/discord-keys.tsv` is filled in every language by
+  `.tools/discord-lang generate` (see its `README.md`); do not edit its
+  translations by hand.
 
 ## Discord
 

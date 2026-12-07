@@ -267,6 +267,7 @@ fn an_empty_edit_of_a_message_with_files_is_saved_not_deleted() {
     let mut app = editing_app();
     let mut with_file = message("e:$file", true);
     with_file.attachments.push(chat::Attachment {
+        id: None,
         name: "a.png".into(),
         description: None,
         size: None,
@@ -274,6 +275,7 @@ fn an_empty_edit_of_a_message_with_files_is_saved_not_deleted() {
         dimensions: None,
         preview: None,
         preview_failed: false,
+        text: Default::default(),
         fetch: Default::default(),
         placement: chat::Placement::Message,
         gif: None,
@@ -438,4 +440,24 @@ fn uploads_name_their_destination_as_discord_does() {
     assert_eq!(app.state.upload_destination(), "#Sam");
     room(&mut app).parent = Some("general".into());
     assert_eq!(app.state.upload_destination(), "\"Sam\"", "a thread");
+}
+
+#[test]
+fn the_gift_window_reads_the_prices_and_a_plan_opens_the_channel() {
+    let mut app = connected();
+    let effects = app.dispatch(Action::GiftShop(GiftShopInput::Open));
+    assert!(matches!(
+        effects[..],
+        [Effect::Backend(Command::Discord(DiscordCommand::GiftOffer))]
+    ));
+    app.apply(Event::GiftOfferLoaded(Err("refused".into())));
+    assert!(
+        app.state
+            .gift_shop
+            .as_ref()
+            .is_some_and(|shop| shop.offer.is_some())
+    );
+    let effects = app.dispatch(Action::GiftShop(GiftShopInput::Choose));
+    assert!(matches!(effects[..], [Effect::OpenPage(_)]));
+    assert!(app.state.gift_shop.is_none());
 }

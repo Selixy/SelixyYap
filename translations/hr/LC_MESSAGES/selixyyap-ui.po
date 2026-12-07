@@ -3,11 +3,464 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language: hr\n"
 
+msgid "Add Reactions"
+msgstr "Dodavanje reakcija"
+
+msgid "Administrator"
+msgstr "Administrator"
+
+msgid "Advanced Permissions"
+msgstr "Napredne dozvole"
+
+msgid "Allow members to change this server's name, switch regions, view all invites, add apps to this server and create and update AutoMod rules."
+msgstr "Članovima omogući promjenu naziva servera, promjenu regije, prikaz svih pozivnica, dodavanje aplikacija na ovaj server te stvaranje i održavanje AutoMod pravila."
+
+msgid "Allow members to create invite-only threads in this channel."
+msgstr "Dopusti članovima da stvaraju niti sa sudjelovanjem samo na poziv u ovom kanalu."
+
+msgid "Allow members to create invite-only threads."
+msgstr "Dopusti članovima da stvaraju niti sa sudjelovanjem samo na poziv."
+
+msgid "Allow members to create threads that everyone in a channel can view."
+msgstr "Dopusti članovima da stvaraju niti koje mogu vidjeti svi na kanalu."
+
+msgid "Allow members to create threads that everyone in this channel can view."
+msgstr "Dopusti članovima da stvaraju niti koje mogu vidjeti svi na ovom kanalu."
+
+msgid "Allow members to send messages in text channels and create posts in forum channels."
+msgstr "Dopusti članovima da šalju poruke u tekstualnim kanalima i stvaraju postove u kanalima foruma."
+
+msgid "Allow members to send messages in threads and in posts on forum channels."
+msgstr "Dopusti članovima da šalju poruke u niti i u postovima na kanalima foruma."
+
+msgid "Allow members to send messages in threads under this channel."
+msgstr "Dopusti članovima slanje poruka unutar niti na ovom kanalu."
+
+msgid "Allows apps that members have added to their account to post messages in this channel. When disabled, the messages will be private."
+msgstr "Aplikacijama koje su članovi dodali na svoje račune omogućuje objavljivanje poruka na ovom kanalu. Kada je ta značajka onemogućena, poruke će biti privatne."
+
+msgid "Allows apps that members have added to their account to post messages. When disabled, the messages will be private."
+msgstr "Aplikacijama koje su članovi dodali na svoje račune omogućuje objavljivanje poruka. Kada je ta značajka onemogućena, poruke će biti privatne."
+
+msgid "Allows links that members share to show embedded content in text channels."
+msgstr "Omogućuje linkove koje članovi dijele za prikazivanje ugrađenog sadržaja u tekstualnim kanalima."
+
+msgid "Allows links that members share to show embedded content in this channel."
+msgstr "Omogućuje linkove koje članovi dijele za prikazivanje ugrađenog sadržaja u ovom kanalu."
+
+msgid "Allows members to add custom emoji, stickers, and sounds in this server."
+msgstr "Članovima omogućuje dodavanje prilagođenih emojija, naljepnica i zvukova na ovom serveru."
+
+msgid "Allows members to add new emoji reactions to a message in this channel. If this permission is disabled, members can still react using any existing reactions on a message."
+msgstr "Članovima omogućuje dodati nove emoji reakcije u poruku u ovom kanalu. Ako je ovo dopuštenje onemogućeno, članovi će i dalje moći reagirati i staviti postojeće reakcije u poruku."
+
+msgid "Allows members to add new emoji reactions to a message. If this permission is disabled, members can still react using any existing reactions on a message."
+msgstr "Članovima omogućuje dodati nove emoji reakcije u poruku. Ako je ovo dopuštenje onemogućeno, članovi će i dalje moći reagirati i staviti postojeće reakcije u poruku."
+
+msgid "Allows members to change the nicknames of other members."
+msgstr "Članovima omogućuje promijeniti nadimke drugih članova."
+
+msgid "Allows members to change their own nickname, a custom name for just this server."
+msgstr "Članovima omogućuje promijeniti vlastiti nadimak, prilagođeno ime samo za ovaj server."
+
+msgid "Allows members to change this channel’s name, description, and text settings. They can also delete the channel."
+msgstr "Članovima omogućuje da promijene ime kanala, opis i tekstualne postavke. Također mogu izbrisati kanal."
+
+msgid "Allows members to change this channel’s permissions."
+msgstr "Članovima omogućuje da promijene dopuštenja ovog kanala."
+
+msgid "Allows members to create and edit voice channel status."
+msgstr "Omogućuje članovima da stvore i urede status glasovnog kanala."
+
+msgid "Allows members to create new roles and edit or delete roles lower than their highest role. Also allows members to change permissions of individual channels that they have access to."
+msgstr "Članovima omogućuje kreiranje novih uloga i uređivanje ili brisanje uloga koje su niže razine od njihove najviše uloge. Također, članovima omogućuje promijeniti dopuštenja pojedinih kanala kojima oni mogu pristupiti."
+
+msgid "Allows members to create polls in this channel."
+msgstr "Članovima omogućuje stvaranje anketa na ovom kanalu."
+
+msgid "Allows members to create, edit, or delete channels."
+msgstr "Članovima omogućuje kreiranje, uređivanje ili brisanje kanala."
+
+msgid "Allows members to create, edit, or delete webhooks in this channel, which can post messages from other apps or sites."
+msgstr "Članovima u ovom kanalu omogućuje kreiranje, uređivanje ili brisanje webhookova koji mogu objavljivati poruke drugih aplikacija ili stranica."
+
+msgid "Allows members to create, edit, or delete webhooks, which can post messages from other apps or sites into this server."
+msgstr "Članovima omogućuje kreiranje, uređivanje ili brisanje webhookova koji mogu objavljivati poruke drugih aplikacija ili stranica u ovom serveru."
+
+msgid "Allows members to deafen other members in voice channels, which means they won’t be able to speak or hear others."
+msgstr "Članovima omogućuje da isključe zvuk ostalih članova u glasovnom kanalu, što znači da neće moći govoriti ni čuti druge."
+
+msgid "Allows members to delete or remove embeds from messages by other members in this channel."
+msgstr "Članovima omogućuje brisanje ili uklanjanje ugrađenih elemenata u porukama drugih članova na ovom kanalu."
+
+msgid "Allows members to delete or remove embeds from messages by other members."
+msgstr "Članovima omogućuje brisanje ili uklanjanje ugrađenih elemenata u porukama drugih članova."
+
+msgid "Allows members to disconnect or move other members between voice channels that the member with this permission has access to."
+msgstr "Članovima omogućuje da prekidaju vezu ostalim članovima unutar glasovnih kanala kojima član s ovom dozvolom može pristupiti ili ih premještaju."
+
+msgid "Allows members to edit and cancel events."
+msgstr "Članovima omogućuje uređivanje i otkazivanje događaja."
+
+msgid "Allows members to edit or remove custom emoji, stickers, and sounds in this server."
+msgstr "Članovima omogućuje uređivanje ili uklanjanje prilagođenih emojija, naljepnica i zvukova na ovom serveru."
+
+msgid "Allows members to invite new people to this server via a direct invite link to this channel."
+msgstr "Članovima omogućuje pozvati nove osobe na ovoj server putem izravnog linka pozivnice na ovaj kanal."
+
+msgid "Allows members to invite new people to this server."
+msgstr "Članovima omogućuje pozvati nove osobe na ovoj server."
+
+msgid "Allows members to join voice channels and hear others."
+msgstr "Članovima omogućuje da se pridruže glasovnim kanalima i čuju ostale."
+
+msgid "Allows members to mute other members in voice channels for everyone."
+msgstr "Članovima omogućuje da utišaju u glasovnim kanalima utišaju člana tako da bude utišan i za sve druge."
+
+msgid "Allows members to permanently ban and delete the message history of other members from this server."
+msgstr "Ovlaštenje članovima za trajno bananje i brisanje povijesti poruka drugih članova s ovog servera."
+
+msgid "Allows members to pin or unpin any message in this channel."
+msgstr "Omogućuje članovima da prikvače ili otkvače svaku poruku na ovom kanalu."
+
+msgid "Allows members to pin or unpin any message."
+msgstr "Omogućuje članovima da prikvače ili otkvače bilo koju poruku."
+
+msgid "Allows members to read previous messages sent in channels. If this permission is disabled, members only see messages sent when they are online. This does not fully apply to threads and forum posts."
+msgstr "Članovima omogućuje čitanje prethodnih poruka koje su poslane u kanalu. Ako je ovo dopuštenje onemogućeno, članovi će moći vidjeti samo poruke koje su poslane kada su bili online. To se ne primjenjuje u potpunosti na niti i postove na forumu."
+
+msgid "Allows members to read previous messages sent in this channel. If this permission is disabled, members only see messages sent when they are online."
+msgstr "Članovima omogućuje čitanje prethodnih poruka koje su poslane u ovaj kanal. Ako je ovo dopuštenje onemogućeno, član će moći vidjeti samo poruke koje su poslane kada je bio online."
+
+msgid "Allows members to rename, delete, close, and turn on slow mode for threads and posts. They can also view private threads."
+msgstr "Članovima omogućuje da promijene ime, obrišu, zatvore ili uključe spori način rada za niti i postove. Oni mogu vidjeti i privatne niti."
+
+msgid "Allows members to rename, delete, close, and turn on slow mode for threads in this channel. They can also view private threads."
+msgstr "Članovima omogućuje da promijene ime, obrišu, zatvore ili uključe spori način rada za niti u ovom kanalu. Oni mogu vidjeti i privatne niti."
+
+msgid "Allows members to send messages in this channel without being affected by slowmode."
+msgstr "Omogućuje članovima slanje poruka na ovom kanalu bez utjecaja sporog načina rada."
+
+msgid "Allows members to send messages in this channel."
+msgstr "Članovima omogućuje slanje poruka u ovom kanalu."
+
+msgid "Allows members to send messages without being affected by slowmode."
+msgstr "Omogućuje članovima slanje poruka bez utjecaja sporog načina rada."
+
+msgid "Allows members to send sounds from server soundboard."
+msgstr "Članovima omogućuje slanje zvukova sa zvučne ploče servera."
+
+msgid "Allows members to send text-to-speech messages by starting a message with /tts. These messages can be heard by anyone focused on the channel."
+msgstr "Članovima omogućuje slanje TTS poruka tako da započnu poruku s /tts. Ove poruke može čuti bilo tko tko je fokusiran na kanal."
+
+msgid "Allows members to send text-to-speech messages in this channel by starting a message with /tts. These messages can be heard by anyone focused on this channel."
+msgstr "Članovima omogućuje slanje TTS poruka u ovaj kanal tako da započnu poruku s /tts. Ove poruke može čuti svatko kome je kanal u fokusu."
+
+msgid "Allows members to send voice messages in this channel. Requires the \"Attach Files\" permission as well."
+msgstr "Članovima omogućuje slanje glasovnih poruka u ovom kanalu. Potrebno je imati i dozvolu „Prilaganje datoteka“."
+
+msgid "Allows members to send voice messages."
+msgstr "Članovima omogući da šalju glasovne poruke."
+
+msgid "Allows members to share their video, screen share, or stream a game in this server."
+msgstr "Članovima omogućuje dijeljenje svojih videa, zaslona ili streamanje igre na ovom serveru."
+
+msgid "Allows members to speak in voice channels by simply talking. If this permission is disabled, members are required to use Push-to-talk. Good for controlling background noise or noisy members."
+msgstr "Članovima omogućuje govorenje u glasovne kanale tako da jednostavno govore. Ako je ovo dopuštenje onemogućeno, članovi moraju upotrijebiti PTT (Push-To-Talk). Ovo dobro dođe za suzbijanje pozadinske buke ili bučnih članova."
+
+msgid "Allows members to talk in voice channels. If this permission is disabled, members are default muted until somebody with the “Mute Members” permission un-mutes them."
+msgstr "Članovima omogućuje da razgovaraju u glasovnim kanalima. Ako je ovo dopuštenje onemogućeno, kao zadana postavka članovi su utišani dok ih netko tko ima dopuštenje „Utišaj članove“ ne uključi."
+
+msgid "Allows members to upload files or media in text channels."
+msgstr "Članovima omogućuje prenijeti datoteke ili sadržaje u tekstualne kanale."
+
+msgid "Allows members to upload files or media in this channel."
+msgstr "Članovima omogućuje prenijeti datoteke ili sadržaje u ovaj kanal."
+
+msgid "Allows members to use @everyone (everyone in the server) or @here (only online members in that channel). They can also @mention all roles, even if the role’s “Allow anyone to mention this role” permission is disabled."
+msgstr "Članovima omogućuje da koriste @everyone (svi na serveru) ili @here (samo online članovi na tom kanalu). Također mogu @mention sve uloge, čak i ako je onemogućeno dopuštenje uloge „Svima omogući spominjane uloge“."
+
+msgid "Allows members to use @everyone or @here (only online members) in this channel. They can also @mention all roles in this channel, even if the role’s “Allow anyone to mention this role” permission is disabled."
+msgstr "Članovima omogućuje da koriste @everyone (svi na serveru) ili @here (samo online članovi) u ovom kanalu. Također mogu @mention sve uloge u ovom kanalu, čak i ako je onemogućeno dopuštenje uloge „Svima omogući spominjane uloge“."
+
+msgid "Allows members to use Activities in this channel."
+msgstr "Omogući članovima pokretanje aktivnosti u ovom kanalu."
+
+msgid "Allows members to use commands from applications in this channel, including slash commands and context menu commands."
+msgstr "Članovi koji imaju ovu dozvolu mogu u ovom kanalu koristiti naredbe iz aplikacija, uključujući slash naredbe i naredbe kontekstnog izbornika."
+
+msgid "Allows members to use commands from applications, including slash commands and context menu commands."
+msgstr "Članovi koji imaju ovu dozvolu mogu koristiti naredbe iz aplikacija, uključujući slash naredbe i naredbe kontekstnog izbornika."
+
+msgid "Allows members to use emoji from other servers in this channel, if they’re a Discord Nitro member."
+msgstr "Članovima omogućuje da u ovom kanalu upotrebljavaju emojije s drugih servera, ako su članovi Discord Nitro."
+
+msgid "Allows members to use emoji from other servers, if they’re a Discord Nitro member."
+msgstr "Članovima omogućuje upotrebu emojija s ostalih servera, ako su članovi Discord Nitro."
+
+msgid "Allows members to use sounds from other servers, if they're a Discord Nitro member."
+msgstr "Članovima omogućuje upotrebu zvukova s drugih servera, pod uvjetom da su to članovi usluge Discord Nitro."
+
+msgid "Allows members to use stickers from other servers in this channel, if they’re a Discord Nitro member."
+msgstr "Članovima omogućuje upotrebu naljepnica s drugih servera, pod uvjetom da su to Discord Nitro članovi."
+
+msgid "Allows members to use stickers from other servers, if they’re a Discord Nitro member."
+msgstr "Članovima omogućuje upotrebu naljepnica s ostalih servera, pod uvjetom da su to Discord Nitro članovi."
+
+msgid "Allows members to view a record of who made which changes in this server."
+msgstr "Članovima omogućuje prikazivanje zapisa tko je napravio izmjene na ovom serveru."
+
+msgid "Allows members to view channels by default (excluding private channels)."
+msgstr "Kao zadano omogućuje članovima prikazivanje kanala (osim privatnih kanala)."
+
+msgid "Allows members to view this channel by default."
+msgstr "Kao zadana postavka omogućuje članovima prikazivanje ovog kanala."
+
+msgid "Allows members to view this channel by default. Disabling this for @everyone will make this channel private."
+msgstr "Kao zadana postavka omogućuje članovima prikazivanje ovog kanala. Onemogućavanje ove postavke za @everyone učinit će ovaj kanal privatnim."
+
+msgid "Apps Permissions"
+msgstr "Dozvole za aplikacije"
+
+msgid "Ban Members"
+msgstr "Bananje članova"
+
+msgid "Bypass Slowmode"
+msgstr "Zaobiđi spori način rada"
+
+msgid "Change Nickname"
+msgstr "Mijenjanje nadimka"
+
+msgid "Connect"
+msgstr "Povezivanje"
+
+msgid "Create Expressions"
+msgstr "Stvori izraze"
+
+msgid "Create Polls"
+msgstr "Stvori ankete"
+
+msgid "Create Private Threads"
+msgstr "Stvori privatne niti"
+
+msgid "Create Public Threads"
+msgstr "Stvori javne niti"
+
+msgid "Deafen Members"
+msgstr "Isključivanje zvuka članovima"
+
+msgid "Embed Links"
+msgstr "Ugrađivanje linkova"
+
+msgid "Events Permissions"
+msgstr "Dopuštenja za događaje"
+
+msgid "General Channel Permissions"
+msgstr "Opće dozvole kanala"
+
+msgid "General Server Permissions"
+msgstr "Opće dozvole servera"
+
+msgid "Joined Discord (Newest first)"
+msgstr "Pridružio/la se Discordu (počevši od najnovijeg)"
+
+msgid "Joined Discord (Oldest first)"
+msgstr "Pridružio/la se Discordu (počevši od najstarijeg)"
+
+msgid "Kick will remove other members from this server. Kicked members will be able to rejoin if they have another invite. If the server enables Member Requirements, this permission enables the ability to approve or reject members who request to join."
+msgstr "Izbacivanje će ukloniti ostale članove sa servera. Izbačeni članovi moći će se ponovno pridružiti ako dobiju drugu pozivnicu. Ako je na serveru omogućeno postavljanje zahtjeva prema članovima, ova dozvola omogućava sposobnost da se članovi koji se žele pridružiti ili prihvate ili odbiju."
+
+msgid "Kick, Approve, and Reject Members"
+msgstr "Izbaci, odobri ili odbij članove"
+
+msgid "Manage Channel"
+msgstr "Upravljanje kanalom"
+
+msgid "Manage Channels"
+msgstr "Upravljanje kanalima"
+
+msgid "Manage Events"
+msgstr "Upravljanje događajima"
+
+msgid "Manage Expressions"
+msgstr "Upravljaj izrazima"
+
+msgid "Manage Nicknames"
+msgstr "Upravljanje nadimcima"
+
+msgid "Manage Permissions"
+msgstr "Upravljanje dozvolama"
+
+msgid "Manage Server"
+msgstr "Upravljanje serverom"
+
+msgid "Manage Threads"
+msgstr "Upravljanje nitima"
+
+msgid "Manage Threads and Posts"
+msgstr "Upravljanje nitima i postovima"
+
+msgid "Manage Webhooks"
+msgstr "Upravljanje webhookovima"
+
+msgid "Member Since (Newest first)"
+msgstr "Član od (počevši od najnovijeg)"
+
+msgid "Member Since (Oldest first)"
+msgstr "Član od (počevši od najstarijeg)"
+
+msgid "Membership Permissions"
+msgstr "Dozvole članstva"
+
+msgid "Move Members"
+msgstr "Premještanje članova"
+
+msgid "Mute Members"
+msgstr "Utišavanje članova"
+
+msgid "Pin Messages"
+msgstr "Kvačenje poruka"
+
+msgid "Read Message History"
+msgstr "Čitanje povijesti dopisivanja"
+
+msgid "Send Messages"
+msgstr "Slanje poruka"
+
+msgid "Send Messages and Create Posts"
+msgstr "Pošalji poruke i izradi postove"
+
+msgid "Send Messages in Threads"
+msgstr "Slanje poruka unutar niti"
+
+msgid "Send Messages in Threads and Posts"
+msgstr "Šalji poruke u niti i postove"
+
+msgid "Send Text-to-Speech Messages"
+msgstr "Slanje Tekst u govor (TTS) poruka"
+
+msgid "Send Voice Messages"
+msgstr "Pošalji glasovne poruke"
+
+msgid "Set Voice Channel Status"
+msgstr "Postavi status glasovnog kanala"
+
+msgid "Speak"
+msgstr "Govor"
+
+msgid "Text Channel Permissions"
+msgstr "Dozvole tekstualnog kanala"
+
+msgid "Timeout Members"
+msgstr "Timeoutirati članove"
+
+msgid "Use Activities"
+msgstr "Koristi aktivnosti"
+
+msgid "Use External Apps"
+msgstr "Koristi vanjske aplikacije"
+
+msgid "Use External Emoji"
+msgstr "Upotreba vanjskih emojija"
+
+msgid "Use External Sounds"
+msgstr "Upotreba vanjskih zvukova"
+
+msgid "Use Soundboard"
+msgstr "Koristi zvučnu ploču"
+
+msgid "Use Voice Activity"
+msgstr "Korištenje glasovne aktivnosti"
+
+msgid "View Audit Log"
+msgstr "Prikaz dnevnika aktivnosti"
+
+msgid "View Channel"
+msgstr "Pregledavanje kanala"
+
+msgid "View Channels"
+msgstr "Prikaz kanala"
+
+msgid "Voice Channel Permissions"
+msgstr "Dozvole glasovnog kanala"
+
+msgid "When you put a user in timeout they will not be able to send messages in chat, reply within threads, react to messages, or speak in voice or Stage channels."
+msgstr "Kada korisniku odrediš timeout, neće moći slati poruke u chatu, odgovarati unutar niti, reagirati na poruke ili govoriti u glasovnim kanalima ili kanalima s pozornicom."
+
+msgid "account.active_account"
+msgstr "Aktivni račun"
+
+msgid "account.add_an_account"
+msgstr "Dodaj račun"
+
+msgid "account.log_out"
+msgstr "Odjava"
+
+msgid "account.manage_accounts"
+msgstr "Upravljanje računima"
+
 msgid "account.settings"
 msgstr "Postavke"
 
+msgid "account.switch_accounts"
+msgstr "Prebaci se na drugi račun"
+
+msgid "active_now.in_a_voice_channel"
+msgstr "U glasovnom kanalu"
+
+msgid "active_now.it_s_quiet_for_now"
+msgstr "Za sada se ni muha ne čuje..."
+
+msgid "app.screens.manage_privacy"
+msgstr "Upravljaj privatnošću"
+
+msgid "app.screens.view_all_activity"
+msgstr "Prikaži sve aktivnosti"
+
 msgid "bot_modal.choose_files"
 msgstr "Odabir datoteka"
+
+msgid "bot_modal.make_a_selection"
+msgstr "Odaberi"
+
+msgid "browse_channels.search_channels"
+msgstr "Traži kanale"
+
+msgid "browse_channels.you_must_unfollow_this_category_to_add_o"
+msgstr "Za uklanjanje ili dodavanje određenih kanala, moraš prestati pratiti ovu kategoriju."
+
+msgid "call.details.end_to_end_encrypted"
+msgstr "Sveobuhvatno šifrirano"
+
+msgid "call.details.voice_privacy_code"
+msgstr "Kôd za zaštitu privatnosti glasa"
+
+msgid "call.device.input"
+msgstr "Ulazni uređaj"
+
+msgid "call.device.output"
+msgstr "Izlazni uređaj"
+
+msgid "call.device.voice_settings"
+msgstr "Glasovne postavke"
+
+msgid "call.dm.join_the_call"
+msgstr "Pridruži se pozivu"
+
+msgid "call.dock.joining_voice"
+msgstr "RTC se spaja"
+
+msgid "call.dock.reconnecting_voice"
+msgstr "RTC se spaja"
+
+msgid "call.dock.voice_connected"
+msgstr "Glas povezan"
+
+msgid "call.dock.voice_disconnected"
+msgstr "Glas isključen"
+
+msgid "call.layout.listening"
+msgstr "Sluša"
 
 msgid "call.layout.live"
 msgstr "UŽIVO"
@@ -15,23 +468,152 @@ msgstr "UŽIVO"
 msgid "call.layout.muted"
 msgstr "Bez zvuka"
 
+msgid "call.person.user_volume"
+msgstr "Glasnoća korisnika"
+
+msgid "call.share.source"
+msgstr "Izvor"
+
 msgid "call.share.switch"
 msgstr "prebaci"
+
+msgid "call.soundboard.soundboard_disabled_when_deafened"
+msgstr "Zvučna ploča je onemogućena kada je utišana"
+
+msgid "call.soundboard.soundboard_disabled_when_server_muted"
+msgstr "Zvučna ploča je onemogućena kada je server utišan"
+
+msgid "channel_settings.add"
+msgstr "Dodaj:"
+
+msgid "channel_settings.age_restricted_channel"
+msgstr "Kanal s dobnim ograničenjem"
+
+msgid "channel_settings.by_making_a_category_private_only_select"
+msgstr "Ako kategoriju učiniš privatnom, samo odabrani članovi i uloge moći će vidjeti ovu kategoriju. Povezani kanali u ovoj kategoriji automatski će se podudarati s ovom postavkom."
+
+msgid "channel_settings.by_making_a_channel_private_only_select"
+msgstr "Ako kanal učiniš privatnim, samo odabrani članovi i uloge moći će pregledavati ovaj kanal."
+
+msgid "channel_settings.by_making_a_channel_private_only_select_2"
+msgstr "Ako kanal učiniš privatnim, samo odabrani članovi i uloge moći će pristupiti pregledavanju kanala ili se povezati na kanal."
+
+msgid "channel_settings.category_settings"
+msgstr "Postavke kategorije"
+
+msgid "channel_settings.channel_permissions"
+msgstr "Dozvole kanala"
+
+msgid "channel_settings.delete_category"
+msgstr "Izbriši kategoriju"
+
+msgid "channel_settings.delete_permission_settings"
+msgstr "Izbriši postavke dozvola"
+
+msgid "channel_settings.let_everyone_know_how_to_use_this_channe"
+msgstr "Objasni svima kako se ovaj kanal treba koristiti!"
+
+msgid "channel_settings.okay"
+msgstr "U redu"
+
+msgid "channel_settings.pretty_sure_you_don_t_want_to_do_this"
+msgstr "Mislim da ne želiš ovo napraviti"
+
+msgid "channel_settings.private_category"
+msgstr "Privatna kategorija"
+
+msgid "channel_settings.private_channel"
+msgstr "Privatni kanal"
+
+msgid "channel_settings.role_member"
+msgstr "Uloga/Član"
+
+msgid "channel_settings.slowmode_1h"
+msgstr "1 sat"
+
+msgid "channel_settings.slowmode_2h"
+msgstr "2 sata"
+
+msgid "channel_settings.slowmode_6h"
+msgstr "6 sati"
+
+msgid "channel_settings.sync_now"
+msgstr "Sinkroniziraj odmah"
+
+msgid "channel_settings.use_permissions_to_customize_who_can_do"
+msgstr "Da odrediš tko što smije raditi u ovoj kategoriji, uredi dopuštenja."
+
+msgid "channel_settings.use_permissions_to_customize_who_can_do_2"
+msgstr "Da odrediš tko što smije raditi po ovom kanalu, uredi dopuštenja."
+
+msgid "common.1_hour"
+msgstr "1 sat"
+
+msgid "common.4_hours"
+msgstr "4 sata"
+
+msgid "common.add_reaction"
+msgstr "Dodaj reakciju"
 
 msgid "common.advanced"
 msgstr "Napredno"
 
+msgid "common.appearance"
+msgstr "Izgled"
+
 msgid "common.block"
 msgstr "Blokiraj"
+
+msgid "common.boost_perks"
+msgstr "Posebne pogodnosti boosta"
 
 msgid "common.cancel"
 msgstr "Odustani"
 
+msgid "common.category_name"
+msgstr "Naziv kategorije"
+
+msgid "common.change_banner"
+msgstr "Promijeni banner"
+
+msgid "common.change_custom_status"
+msgstr "Promijeni prilagođeni status"
+
+msgid "common.change_server_icon"
+msgstr "Promijeni ikonu servera"
+
+msgid "common.channel"
+msgstr "Kanal"
+
+msgid "common.channel_name"
+msgstr "Ime kanala"
+
+msgid "common.click_to_add_a_note"
+msgstr "Klikni za dodavanje bilješke"
+
 msgid "common.close"
 msgstr "Zatvori"
 
+msgid "common.connecting"
+msgstr "Povezivanje..."
+
+msgid "common.copied"
+msgstr "Kopirano"
+
 msgid "common.copy"
 msgstr "Kopiraj"
+
+msgid "common.copy_link"
+msgstr "Kopiraj link"
+
+msgid "common.copy_user_id"
+msgstr "Kopiraj ID korisnika"
+
+msgid "common.create_thread"
+msgstr "Stvori nit"
+
+msgid "common.custom_theme"
+msgstr "Prilagođena tema"
 
 msgid "common.dark"
 msgstr "Tamno"
@@ -39,8 +621,17 @@ msgstr "Tamno"
 msgid "common.default"
 msgstr "Zadano"
 
+msgid "common.default_permissions"
+msgstr "Dozvole koje su početno zadane"
+
 msgid "common.delete"
 msgstr "Obriši"
+
+msgid "common.delete_message"
+msgstr "Izbriši poruku"
+
+msgid "common.delete_server"
+msgstr "Izbriši server"
 
 msgid "common.edit"
 msgstr "Uredi"
@@ -48,17 +639,41 @@ msgstr "Uredi"
 msgid "common.emoji"
 msgstr "Emoji"
 
+msgid "common.end_poll_now"
+msgstr "Završi anketu sada"
+
+msgid "common.engagement"
+msgstr "Angažman"
+
 msgid "common.exit_full_screen"
 msgstr "izlazak iz cijelog zaslona"
 
+msgid "common.forward"
+msgstr "Proslijedi"
+
+msgid "common.full_screen"
+msgstr "Prikaz preko cijelog zaslona"
+
+msgid "common.keep_current_permissions"
+msgstr "Zadrži trenutne dozvole"
+
+msgid "common.leave_voice"
+msgstr "Napusti glasovni kanal"
+
 msgid "common.light"
-msgstr "Svijetlo"
+msgstr "Svijetla"
 
 msgid "common.link"
 msgstr "veza"
 
+msgid "common.mark_unread"
+msgstr "Označi kao nepročitano"
+
 msgid "common.medium"
 msgstr "Srednje"
+
+msgid "common.member_since"
+msgstr "Član od"
 
 msgid "common.mute"
 msgstr "isključi ton"
@@ -81,23 +696,80 @@ msgstr "Dalje"
 msgid "common.none"
 msgstr "Nema ih"
 
+msgid "common.note_only_visible_to_you"
+msgstr "Napomena (vidljiva samo tebi)"
+
 msgid "common.off"
 msgstr "Isključeno"
+
+msgid "common.only_mentions"
+msgstr "Samo @spominjanja"
 
 msgid "common.open"
 msgstr "otvaranje"
 
+msgid "common.password"
+msgstr "Lozinka"
+
 msgid "common.preview"
 msgstr "PREGLED"
+
+msgid "common.reconnect"
+msgstr "Ponovno poveži"
+
+msgid "common.reply"
+msgstr "Odgovor"
+
+msgid "common.roles_2"
+msgstr "Uloge"
+
+msgid "common.safety_setup"
+msgstr "Postavljanje sigurnosti"
 
 msgid "common.search"
 msgstr "search"
 
+msgid "common.searching"
+msgstr "Pretraživanje…"
+
 msgid "common.send"
 msgstr "Pošalji"
 
+msgid "common.sending"
+msgstr "Šaljem..."
+
+msgid "common.server_profile"
+msgstr "Profil servera"
+
+msgid "common.server_settings"
+msgstr "Postavke servera"
+
+msgid "common.set_a_custom_status"
+msgstr "Postavi prilagođeni status"
+
 msgid "common.show_more"
 msgstr "Više"
+
+msgid "common.soundboard"
+msgstr "Zvučna ploča"
+
+msgid "common.sounds"
+msgstr "Zvukovi"
+
+msgid "common.stop_watching"
+msgstr "Prestani gledati"
+
+msgid "common.sync_permissions"
+msgstr "Sinkroniziraj dozvole"
+
+msgid "common.sync_permissions_2"
+msgstr "Sinkronizirati dozvole?"
+
+msgid "common.threads"
+msgstr "Niti"
+
+msgid "common.transfer_ownership"
+msgstr "Prenesi vlasništvo"
 
 msgid "common.turn_off_camera"
 msgstr "Isključi kameru"
@@ -111,20 +783,230 @@ msgstr "Nepoznato"
 msgid "common.unmute"
 msgstr "uključivanje zvuka"
 
+msgid "common.upload_emoji"
+msgstr "Prenesi emoji"
+
+msgid "common.upload_sticker"
+msgstr "Prenesi naljepnicu"
+
+msgid "common.watch_stream"
+msgstr "Gledaj stream"
+
+msgid "common.wishlist"
+msgstr "Popis želja"
+
+msgid "common.you_cannot_modify_this_permission_becaus"
+msgstr "Ne možeš uređivati ovu dozvolu jer ju niti jedna tvoja uloga ne posjeduje."
+
+msgid "composer.cancel_reply"
+msgstr "Otkaži odgovor"
+
+msgid "composer.create_poll"
+msgstr "Kreiraj anketu"
+
 msgid "composer.cut"
 msgstr "Izreži"
 
+msgid "composer.more_message_options"
+msgstr "Više opcija u vezi poruke"
+
 msgid "composer.more_options"
-msgstr "više opcija"
+msgstr "Više opcija"
+
+msgid "composer.open_gif_picker"
+msgstr "Otvori GIF picker"
+
+msgid "composer.open_sticker_picker"
+msgstr "Otvori picker za naljepnice"
 
 msgid "composer.paste"
 msgstr "Zalijepi"
 
+msgid "composer.paste_plain"
+msgstr "Zalijepi kao običan tekst"
+
 msgid "composer.select_all"
 msgstr "Odaberi sve"
 
+msgid "composer.send_message_button"
+msgstr "Gumb za slanje poruka"
+
+msgid "composer.slash_commands"
+msgstr "Slash naredbe"
+
+msgid "composer.spell_languages"
+msgstr "Jezici"
+
+msgid "composer.spellcheck"
+msgstr "Provjera pravopisa"
+
+msgid "composer.upload_a_file"
+msgstr "Prenesi datoteku"
+
+msgid "composer.use_apps"
+msgstr "Koristi aplikacije"
+
+msgid "composer.you_do_not_have_permission_to_send_messa"
+msgstr "Nemaš dozvolu za slanje poruka u ovom kanalu."
+
+msgid "connecting.connection_problems_let_us_know"
+msgstr "Problemi s vezom? Javi nam!"
+
+msgid "connecting.did_you_know"
+msgstr "Jeste li znali ovo"
+
+msgid "connecting.tip.a_red_mic_icon_means_that"
+msgstr "Ako je nečija ikona mikrofona crvene boje, to znači da je administrator utišao tog korisnika."
+
+msgid "connecting.tip.adjust_color_saturation_in_accessibility_settings"
+msgstr "U postavkama pristupačnosti podesi zasićenost boja."
+
+msgid "connecting.tip.change_each_participants_volume_by_right"
+msgstr "Tijekom poziva možeš desnim klikom na korisnika promijeniti njezinu/njegovu glasnoću."
+
+msgid "connecting.tip.change_text_to_speech_speed_in"
+msgstr "U postavkama pristupačnosti promijeni brzinu funkcije tekst u govor."
+
+msgid "connecting.tip.characters_like_and_will_narrow_quick"
+msgstr "Znakovi kao što su @, #, ! i * suzit će Quick Switcher rezultate."
+
+msgid "connecting.tip.click_a_server_name_in_the"
+msgstr "Klikni naziv servera u emoji pickeru kako bi sakrio emoji tog servera."
+
+msgid "connecting.tip.click_the_compass_in_your_server"
+msgstr "Da bi pronašao nove servere, klikni na kompas u svojem popisu servera."
+
+msgid "connecting.tip.click_your_avatar_in_the_lower"
+msgstr "Postavi prilagođeni status tako što ćeš kliknuti svoj avatar u donjem lijevom kutu."
+
+msgid "connecting.tip.customize_discords_appearance_in_the_user"
+msgstr "U izborniku korisničkih postavki možeš podesiti način na koji ti je Discord prikazan."
+
+msgid "connecting.tip.discord_started_as_a_game_company"
+msgstr "Discord je nastao kao tvrtka za proizvodnju igara koja je proizvodila igru za mobitele koja se zvala Fates Forever."
+
+msgid "connecting.tip.discord_was_almost_called_bonfire_before"
+msgstr "Prije nego je dobio svoje sadašnje ime, Discord se trebao zvati Bonfire. Trebalo je zvučati ugodno i toplo kao logorska vatra."
+
+msgid "connecting.tip.discord_was_almost_called_wyvern_before"
+msgstr "Prije nego je dobio svoje sadašnje ime, Discord se trebao zvati Wyvern. Nije baš da se jako ponosimo tom idejom."
+
+msgid "connecting.tip.discords_official_birthday_is_may_13"
+msgstr "Službeno, Discord se rodio 13. svibnja 2015."
+
+msgid "connecting.tip.drag_and_drop_servers_on_top"
+msgstr "Povuci i ispusti servere jednog na drugi da bi napravio direktorij za servere."
+
+msgid "connecting.tip.group_dms_can_have_up_to"
+msgstr "Grupni DM može imati do deset članova."
+
+msgid "connecting.tip.hide_muted_channels_in_a_server"
+msgstr "Sakrij utišane kanale na serveru desnim klikom na ime servera."
+
+msgid "connecting.tip.highlight_text_in_your_chat_bar"
+msgstr "Da bi tekst bio prikazan masnim, kurzivom ili nekako drugačije, prvo za obilježi (osjenčaj)."
+
+msgid "connecting.tip.hover_a_gif_and_click_the"
+msgstr "Stavi kursor iznad GIF-a i klikni zvijezdicu kako bi ga spremio u svoje omiljene."
+
+msgid "connecting.tip.in_discords_early_days_light_theme"
+msgstr "U početku je Discord imao samo jednu temu i ta je bila svijetla. Tamna tema je stigla tek u kolovozu 2015."
+
+msgid "connecting.tip.in_the_ancient_days_discord_started"
+msgstr "U svoje antičko doba, Discord je bio aplikacija isključivo za preglednike."
+
+msgid "connecting.tip.link_your_favorite_social_media_accounts"
+msgstr "U postavkama povezivanja možeš povezati svoje omiljene račune na društvenim mrežama."
+
+msgid "connecting.tip.make_images_accessible_to_everyone_add"
+msgstr "Učini slike dostupne svima. Dodaj neki opis za prijenos."
+
+msgid "connecting.tip.make_roles_with_unique_colors_easier"
+msgstr "Da bi bile jasnije, ulogama dodijeli različite boje u postavkama pristupačnosti."
+
+msgid "connecting.tip.no_keyboard_enable_the_send_message"
+msgstr "Nema tipkovnice? Omogući gumb Pošalji poruku u postavkama izgleda i počni chatati."
+
+msgid "connecting.tip.our_mascot_wumpus_was_originally_created"
+msgstr "Wumpus, naša maskota, izvorno je smišljen kao lik koji nema nijednog prijatelja :("
+
+msgid "connecting.tip.our_old_partner_mascot_was_an"
+msgstr "Naša stara partnerska maskota bio je vilenjak po imenu Springle. Nedavno je umirovljen."
+
+msgid "connecting.tip.pick_light_or_dark_theme_in"
+msgstr "U postavkama izgleda odaberi tamnu ili svijetlu temu."
+
+msgid "connecting.tip.right_click_to_pin_messages_in"
+msgstr "Ako klikneš desnom tikom na neku DM poruku ili poruku unutar kanala, spremit ćeš je za poslije."
+
+msgid "connecting.tip.scale_chat_font_size_in_accessibility"
+msgstr "Promijeni veličinu fonta u chatu u postavkama pristupačnosti."
+
+msgid "connecting.tip.share_what_youre_playing_by_using"
+msgstr "Prikaži što igraš tako da upotrijebiš postavke za igranje."
+
+msgid "connecting.tip.the_character_on_our_404_page"
+msgstr "Na našoj stranici 404 je robotski hrčak koji se zove Nelly."
+
+msgid "connecting.tip.the_top_most_role_for_a"
+msgstr "Uloga korisnika koja je skroz na vrhu određuje koju boju će imati."
+
+msgid "connecting.tip.there_are_a_bunch_of_hidden"
+msgstr "U aplikaciji je masivna količina „uskršnjih jaja“ koja se mogu naći samo ako se klikne na određene stvari..."
+
+msgid "connecting.tip.theres_a_very_small_and_we"
+msgstr "Kad nekoga zoveš, postoji određena mala šansa da dobiješ tajni ton zvona. Kad kažemo da je šansa mala, nismo pretjerali. Sretno!"
+
+msgid "connecting.tip.turn_off_animations_with_reduced_motion"
+msgstr "U postavkama pristupačnosti isključi opciju Smanjeni pokreti."
+
+msgid "connecting.tip.type_a_plus_sign_before_an"
+msgstr "Ako prije imena emojija ukucaš znak plus, on će postati reakcija."
+
+msgid "connecting.tip.type_gif_anything_to_find_a"
+msgstr "Upiši /gif + bilo što da pronađeš GIF za tu temu!"
+
+msgid "connecting.tip.we_came_up_with_the_idea"
+msgstr "Ideja za Discord Nitro pala nam je na pamet kad smo doručkovali neke njoke na tavi."
+
+msgid "connecting.tip.you_can_create_channel_categories_to"
+msgstr "Možeš stvoriti kategorije kanala kako bi objedinio i organizirao svoje kanale."
+
+msgid "connecting.tip.you_can_drag_and_drop_files"
+msgstr "Da bi napravio prijenos (upload) neke datoteke, možeš je povući i ispustiti u Discord."
+
+msgid "connecting.tip.you_can_join_up_to_100"
+msgstr "Možeš se pridružiti na do 100 servera, a do 200 ako imaš Nitro!"
+
+msgid "connecting.tip.you_can_temporarily_mute_a_server"
+msgstr "Server ili kanal možeš privremeno utišati tako da ga klikneš desnim gumbom miša."
+
+msgid "connecting.tip.you_can_type_nick_to_quickly"
+msgstr "Možeš upisati /nick kako bi brzo promijenio nadimak unutar nekog servera."
+
+msgid "connecting.tip.you_can_type_tableflip_and_unflip"
+msgstr "Utipkaj /tableflip ili /unflip da bi svoje poruke malo začinio."
+
+msgid "connecting.tip.you_can_type_to_view_bot"
+msgstr "Možeš ukucati / za prikaz bot naredbi i ostalih ugrađenih naredbi"
+
+msgid "connecting.tip.you_can_use_streamer_mode_to"
+msgstr "Streamer način rada ti omogućuje da sakriješ svoje osobne podatke tijekom streaminga."
+
+msgid "connecting.tweet_us"
+msgstr "Tweetaj nam"
+
+msgid "contacts.add.description"
+msgstr "Možeš dodavati prijatelje s njihovim Discord korisničkim imenom."
+
+msgid "contacts.header.new_group_dm"
+msgstr "Nova grupna izravna poruka"
+
 msgid "contacts.requests.new"
 msgstr "NOVO"
+
+msgid "dialogs.are_you_sure_you_want_to_delete_this_mes"
+msgstr "Jesi li siguran/na da želiš izbrisati ovu poruku?"
 
 msgid "dialogs.go_back"
 msgstr "Natrag"
@@ -132,26 +1014,446 @@ msgstr "Natrag"
 msgid "edit.cancel"
 msgstr "Odustani"
 
+msgid "emoji.flags"
+msgstr "Zastave"
+
 msgid "emoji.food_drink"
 msgstr "Hrana i piće"
+
+msgid "emoji.objects"
+msgstr "Objekti"
+
+msgid "emoji.symbols"
+msgstr "Simboli"
+
+msgid "forum.add_tags"
+msgstr "Dodaj tagove"
+
+msgid "forum.date_posted"
+msgstr "Datum objave"
+
+msgid "forum.enter_a_message"
+msgstr "Unesi poruku..."
+
+msgid "forum.new_post"
+msgstr "Novi post"
+
+msgid "forum.original_message_was_deleted"
+msgstr "Izvorna je poruka izbrisana"
+
+msgid "forum.post_guidelines"
+msgstr "Upute za postove"
+
+msgid "forum.sort_and_view"
+msgstr "Sortiraj i prikaži"
+
+msgid "forum.sort_by"
+msgstr "Sortiraj po"
+
+msgid "forum.title"
+msgstr "Naslov"
+
+msgid "forward.add_an_optional_message"
+msgstr "Dodaj izbornu poruku..."
+
+msgid "forward.forward_to"
+msgstr "Proslijedi za"
+
+msgid "forward.select_where_you_want_to_share_this_mess"
+msgstr "Odaberi gdje želiš dijeliti ovu poruku."
+
+msgid "forward.we_searched_far_and_wide_unfortunately_n"
+msgstr "Tražili smo okolo i naokolo. Nažalost, nema rezultata."
 
 msgid "found.jump"
 msgstr "skoči"
 
+msgid "gradient.aurora"
+msgstr "Polarna svjetlost"
+
+msgid "gradient.blurple_twilight"
+msgstr "Plavoljubičasti sumrak"
+
+msgid "gradient.chroma_glow"
+msgstr "Chroma sjaj"
+
+msgid "gradient.citrus_sherbert"
+msgstr "Šerbet s limunom"
+
+msgid "gradient.cotton_candy"
+msgstr "Šećerna vata"
+
+msgid "gradient.crimson_moon"
+msgstr "Mjesec od grimiza"
+
+msgid "gradient.desert_khaki"
+msgstr "Pustinjski kaki"
+
+msgid "gradient.forest"
+msgstr "Šuma"
+
+msgid "gradient.hanami"
+msgstr "Hanami"
+
+msgid "gradient.lofi_vibes"
+msgstr "LoFi Vibes"
+
+msgid "gradient.mars"
+msgstr "Mars"
+
+msgid "gradient.memory_lane"
+msgstr "Aleja uspomena"
+
+msgid "gradient.midnight_blurple"
+msgstr "Ponoćno plavičasta"
+
+msgid "gradient.mint_apple"
+msgstr "Jabuka s metvicom"
+
+msgid "gradient.neon_nights"
+msgstr "Neonska svjetla"
+
+msgid "gradient.retro_raincloud"
+msgstr "Retro kišni oblak"
+
+msgid "gradient.retro_storm"
+msgstr "Retro oluja"
+
 msgid "gradient.sepia"
 msgstr "Sepija"
+
+msgid "gradient.strawberry_lemonade"
+msgstr "Limunada s jagodama"
+
+msgid "gradient.under_the_sea"
+msgstr "Pod morem"
+
+msgid "gradient.vice_city_theme"
+msgstr "Vice City tema"
+
+msgid "header.join_voice_call"
+msgstr "Pridruži se glasovnom pozivu"
+
+msgid "header.start_video_call"
+msgstr "Započni video poziv"
+
+msgid "header.start_voice_call"
+msgstr "Započni glasovni poziv"
+
+msgid "header_popovers.add_to_group"
+msgstr "Dodaj u grupu"
+
+msgid "header_popovers.no_recent_messages"
+msgstr "Nema nedavnih poruka"
+
+msgid "header_popovers.pinned_messages"
+msgstr "Prikvačene poruke"
+
+msgid "header_popovers.protip"
+msgstr "Pro savjet:"
+
+msgid "header_popovers.search_for_thread_name"
+msgstr "Traži naziv niti"
+
+msgid "header_popovers.stay_focused_on_a_conversation_with_a_th"
+msgstr "Kada imate niti, ostajete koncentrirani na ono o čemu je riječ – to je kao privremeni tekstualni kanal."
+
+msgid "header_popovers.there_are_no_threads"
+msgstr "Nema niti."
+
+msgid "header_popovers.this_channel_doesn_t_have_any_pinned_mes"
+msgstr "Ovaj kanal nema nikakvih prikvačenih poruka... za sad."
+
+msgid "header_popovers.this_conversation_doesn_t_have_any_pinne"
+msgstr "Ova izravna poruka nema nijednu\nprikvačenu poruku... zasad."
+
+msgid "header_popovers.users_with_pin_messages_can_pin_from_menu"
+msgstr "Korisnici s dopuštenjem za kvačenje poruka mogu prikvačiti poruku iz njenog kontekstnog izbornika."
+
+msgid "image_viewer.save_video"
+msgstr "Spremi video"
+
+msgid "keybinds.any_key"
+msgstr "Bilo koja tipka"
+
+msgid "keybinds.escape"
+msgstr "Esc"
+
+msgid "keybinds.hold_to_temporarily_disable_your_microph"
+msgstr "Drži pritisnutim za privremeno onemogućivanje mikrofona dok si u načinu Glasovne aktivnosti."
+
+msgid "keybinds.hold_to_temporarily_enable_your_micropho"
+msgstr "Drži pritisnutim za privremeno omogućivanje mikrofona dok si u načinu Push to Talk."
+
+msgid "keybinds.push_to_mute"
+msgstr "Pritisni za utišavanje"
+
+msgid "keybinds.push_to_talk_normal"
+msgstr "Push to Talk (normalno)"
+
+msgid "keybinds.this_action_doesn_t_do_anything_please_c"
+msgstr "Ova radnja ne radi ništa! Molimo izaberi jednu iz padajućeg izbornika."
+
+msgid "keybinds.toggle_deafen"
+msgstr "Uključi/isključi zvuk"
+
+msgid "keybinds.toggle_mute"
+msgstr "Uključi/isključi mikrofon"
+
+msgid "keybinds.toggle_to_switch_between_push_to_talk_an"
+msgstr "Izmjenjuje glasovni način između Push To Talk i Glasovne aktivnosti."
+
+msgid "keybinds.toggle_vad"
+msgstr "Uključi/isključi način Glasovne aktivnosti"
+
+msgid "keybinds.toggle_your_microphone_s_transmission_on"
+msgstr "Uključuje ili isključuje prijenos mikrofona."
+
+msgid "keybinds.toggle_your_speaker_s_playback_on_and_of"
+msgstr "Uključuje ili isključuje zvuk. Također, onemogućuje tvoj mikrofon dok ti je pričanje onemogućeno."
+
+msgid "keybinds.unassigned"
+msgstr "Nedodijeljeno"
+
+msgid "looks.app"
+msgstr "AP."
+
+msgid "members.hide_activity_cards"
+msgstr "Sakrij kartice aktivnosti"
+
+msgid "menus.copy_message_id"
+msgstr "Kopiraj ID poruke"
+
+msgid "menus.copy_message_link"
+msgstr "Kopiraj link poruke"
+
+msgid "menus.create_thread"
+msgstr "Stvori nit"
+
+msgid "menus.delete_message"
+msgstr "Izbriši poruku"
+
+msgid "menus.edit_message"
+msgstr "Uredi poruku"
+
+msgid "menus.forward"
+msgstr "Proslijedi"
+
+msgid "menus.pin_message"
+msgstr "Prikvači poruku"
+
+msgid "menus.report_message"
+msgstr "Prijavi poruku"
+
+msgid "menus.view_reactions"
+msgstr "Prikaži reakcije"
+
+msgid "menus.view_thread"
+msgstr "Pregledavaj nit"
 
 msgid "message.attachments.download"
 msgstr "Preuzmi"
 
+msgid "message.cancel_upload"
+msgstr "Otkaži prijenos"
+
+msgid "message.forwarded"
+msgstr "Proslijeđeno"
+
+msgid "message.op"
+msgstr "OP"
+
 msgid "message.show_less"
 msgstr "Manje"
+
+msgid "message.the_application_did_not_respond"
+msgstr "Aplikacija nije odgovorila"
 
 msgid "mfa.confirm"
 msgstr "Potvrdi"
 
+msgid "mfa.multi_factor_authentication"
+msgstr "Višefaktorska autentifikacija"
+
+msgid "mfa.resend_code"
+msgstr "Ponovno pošalji kôd"
+
+msgid "mfa.slow_down_are_you_sure"
+msgstr "Stani na loptu! Sigurno to želiš?"
+
+msgid "mfa.use_a_backup_code"
+msgstr "Iskoristi rezervni kôd"
+
+msgid "mfa.use_a_code_sent_to_your_phone"
+msgstr "Koristi kôd koji je poslan na tvoj telefon"
+
+msgid "mfa.use_a_passkey_or_security_key"
+msgstr "Upotrijebi pristupni ili sigurnosni ključ"
+
+msgid "mfa.use_your_authenticator_app"
+msgstr "Koristi aplikaciju za autentifikaciju"
+
+msgid "mfa.use_your_password"
+msgstr "Koristi svoju lozinku"
+
+msgid "mfa.verify_with_something_else"
+msgstr "Verifikacija na drugi način"
+
+msgid "new_dm.create_dm"
+msgstr "Napravi DM"
+
+msgid "notice.voice_disconnected_elsewhere"
+msgstr "Veza s tvojim glasom je prekinuta jer si se povezao/la na nekoj drugoj lokaciji."
+
+msgid "person_menu.don_t_ask_again"
+msgstr "Ne pitaj više"
+
+msgid "person_menu.enjoy_this_moment_then_jump_in_when_you"
+msgstr "Uživaj u ovom trenutku. Uskoči kad je pravi trenutak."
+
 msgid "person_menu.note"
 msgstr "napom"
+
+msgid "person_menu.only_visible_to_you"
+msgstr "Vidljivo samo tebi"
+
+msgid "person_menu.ready_to_start_a_call"
+msgstr "Sve spremno za početak poziva?"
+
+msgid "person_menu.start_call"
+msgstr "Započni poziv"
+
+msgid "picker.emoji.find_the_perfect_emoji"
+msgstr "Pronađi savršen emoji"
+
+msgid "picker.emoji.find_the_perfect_reaction"
+msgstr "Pronađi savršenu reakciju"
+
+msgid "picker.gifs.no_favorite_gifs_match_your_search"
+msgstr "Nijedan omiljeni GIF ne odgovara tvojoj pretrazi."
+
+msgid "picker.gifs.no_gifs_match_your_search"
+msgstr "Niti jedan GIF ne odgovara tvojoj pretrazi."
+
+msgid "picker.gifs.search_klipy"
+msgstr "Pretraži Klipy"
+
+msgid "picker.gifs.trending_gifs"
+msgstr "Sve popularniji GIF-ovi"
+
+msgid "picker.gifs.your_perfect_gif_is_in_another_castle_tr"
+msgstr "Tvoj savršeni GIF nalazi se u nekom drugom dvorcu. Pokušaj ključne riječi predložene u nastavku!"
+
+msgid "picker.kit.gifs"
+msgstr "GIF-ovi"
+
+msgid "picker.stickers.find_the_perfect_sticker"
+msgstr "Pronađi savršenu naljepnicu"
+
+msgid "place_menus.close_all_folders"
+msgstr "Zatvoriti sve mape"
+
+msgid "place_menus.close_dm"
+msgstr "Zatvori izravno dopisivanje"
+
+msgid "place_menus.collapse_all_categories"
+msgstr "Skupi sve kategorije"
+
+msgid "place_menus.collapse_category"
+msgstr "Skupi kategoriju"
+
+msgid "place_menus.copy_category_id"
+msgstr "Kopiraj ID kategorije"
+
+msgid "place_menus.copy_channel_id"
+msgstr "Kopiraj ID kanala"
+
+msgid "place_menus.copy_link"
+msgstr "Kopiraj link"
+
+msgid "place_menus.copy_server_icon_link"
+msgstr "Kopiraj link slike ikone servera"
+
+msgid "place_menus.copy_server_id"
+msgstr "Kopiraj ID servera"
+
+msgid "place_menus.copy_server_info"
+msgstr "Kopiraj informacije o serveru"
+
+msgid "place_menus.copy_user_id"
+msgstr "Kopiraj ID korisnika"
+
+msgid "place_menus.create_event"
+msgstr "Napravi događaj"
+
+msgid "place_menus.edit_channel"
+msgstr "Uredi kanal"
+
+msgid "place_menus.for_15_minutes"
+msgstr "Tijekom 15 minuta"
+
+msgid "place_menus.for_1_hour"
+msgstr "Tijekom 1 sata"
+
+msgid "place_menus.hide_muted_channels"
+msgstr "Sakrij utišane kanale"
+
+msgid "place_menus.mark_folder_as_read"
+msgstr "Označi mapu kao pročitanu"
+
+msgid "place_menus.mention"
+msgstr "Spomeni"
+
+msgid "place_menus.move_to"
+msgstr "Premjesti u"
+
+msgid "place_menus.mute_category"
+msgstr "Utišaj kategoriju"
+
+msgid "place_menus.mute_channel"
+msgstr "Utišaj kanal"
+
+msgid "place_menus.mute_conversation"
+msgstr "Utišaj konverzaciju"
+
+msgid "place_menus.mute_server"
+msgstr "Utišaj server"
+
+msgid "place_menus.mute_soundboard"
+msgstr "Isključi zvučnu ploču"
+
+msgid "place_menus.nothing"
+msgstr "Ništa"
+
+msgid "place_menus.privacy_settings"
+msgstr "Postavke privatnosti"
+
+msgid "place_menus.profile"
+msgstr "Profil"
+
+msgid "place_menus.start_call"
+msgstr "Započni poziv"
+
+msgid "place_menus.unmute_category"
+msgstr "Ukini utišavanje kategorije"
+
+msgid "place_menus.unmute_channel"
+msgstr "Ukini utišavanje kanala"
+
+msgid "place_menus.unmute_conversation"
+msgstr "Ukini utišavanje konverzacije"
+
+msgid "place_menus.unmute_server"
+msgstr "Ukini utišavanje servera"
+
+msgid "place_menus.until_i_turn_it_back_on"
+msgstr "Sve dok ne uključim ponovo"
+
+msgid "place_menus.use_category_default"
+msgstr "Koristi zadane vrijednosti kategorije"
+
+msgid "place_menus.use_server_default"
+msgstr "Uzmi zadane postavke servera"
 
 msgid "playback.pause"
 msgstr "pauziraj"
@@ -159,56 +1461,1520 @@ msgstr "pauziraj"
 msgid "playback.play"
 msgstr "reprodukcija"
 
+msgid "polls.go_back_to_vote"
+msgstr "Povratak na glasanje"
+
+msgid "polls.poll_closed"
+msgstr "Anketa završena"
+
+msgid "polls.remove_vote"
+msgstr "Ukloni glas"
+
+msgid "polls.select_one_answer"
+msgstr "Odaberi jedan odgovor"
+
+msgid "polls.select_one_or_more_answers"
+msgstr "Odaberi jedan ili više odgovora"
+
+msgid "polls.show_results"
+msgstr "Prikaži rezultate"
+
+msgid "polls.view_original_message_to_interact"
+msgstr "Pogledajte originalnu poruku za interakciju"
+
+msgid "polls.vote"
+msgstr "Glasaj"
+
+msgid "preview.channel.announcements"
+msgstr "najave"
+
+msgid "preview.channel.games"
+msgstr "igre"
+
+msgid "preview.channel.general"
+msgstr "općenito"
+
+msgid "preview.poll.racing"
+msgstr "Utrkivanje"
+
+msgid "preview.you"
+msgstr "Ti"
+
+msgid "profile.body.last_seen"
+msgstr "Zadnji put viđeni"
+
 msgid "profile.body.more_actions"
 msgstr "Druge radnje"
+
+msgid "profile.card.add_pronouns"
+msgstr "Dodaj zamjenice"
+
+msgid "profile.card.add_your_pronouns"
+msgstr "Dodaj svoje zamjenice"
+
+msgid "profile.card.bio"
+msgstr "O meni"
+
+msgid "profile.card.customize_your_profile_for_every_server"
+msgstr "Prilagodi svoj profil za svaki server, od ukrasa avatar do biografija. Samo uz Nitro."
+
+msgid "profile.card.don_t_forget_to_save_your_changes"
+msgstr "Ne zaboravi spremiti promjene!"
+
+msgid "profile.card.make_unique_profiles_for_each_server"
+msgstr "Izradi jedinstvene profile za svaki server"
+
+msgid "profile.card.upgrade_nitro"
+msgstr "Nadogradi na Nitro"
+
+msgid "profile.editor.avatar_decoration"
+msgstr "Avatar i ukras"
+
+msgid "profile.editor.effect_frame"
+msgstr "Efekt profila i okvir"
+
+msgid "profile.editor.main_profile"
+msgstr "Glavni profil"
+
+msgid "profile.editor.unsaved_changes"
+msgstr "Oprez — imaš nespremljenih promjena!"
+
+msgid "profile.face.game_collection"
+msgstr "Zbirka igara"
 
 msgid "profile.full.application"
 msgstr "aplikacija"
 
+msgid "profile.full.clips_gallery"
+msgstr "Galerija isječaka"
+
+msgid "profile.full.connect_your_accounts_to_share_your_in_g"
+msgstr "Poveži svoje račune da možeš dijeliti svoj status i aktivnost u igri. Ti odlučuješ što ćeš dijeliti."
+
+msgid "profile.full.current_activity"
+msgstr "Trenutačna aktivnost"
+
+msgid "profile.full.favorite_game"
+msgstr "Omiljena igra"
+
+msgid "profile.full.games_i_like"
+msgstr "Igre koje mi se sviđaju"
+
+msgid "profile.full.games_in_rotation"
+msgstr "Igre u rotaciji"
+
+msgid "profile.full.looks_like_this_profile_is_still_a_work"
+msgstr "Čini se da je izrada ovog profila još u tijeku – pošalji poruku toj osobi, tek toliko da je pozdraviš!"
+
+msgid "profile.full.no_mutual_friends_yet_perfect_time_to_ma"
+msgstr "Još nemate zajedničkih prijatelja – savršeno vrijeme za novo povezivanje"
+
+msgid "profile.full.recent_activity"
+msgstr "Nedavna aktivnost"
+
+msgid "profile.full.time_to_impress_them_with_your_taste_dro"
+msgstr "Vrijeme je da zadiviš tu osobu svojim ukusom... pošalji link s pozivnicom na svoj omiljeni server"
+
+msgid "profile.full.unknown_game"
+msgstr "Nepoznata igra"
+
+msgid "profile.full.want_to_play"
+msgstr "Želim igrati"
+
+msgid "profile.full.you_don_t_have_any_activity_here"
+msgstr "Ovdje nemaš nikakve aktivnosti"
+
+msgid "profile.full.you_don_t_have_any_friends_in_common"
+msgstr "Nemate zajedničkih prijatelja"
+
+msgid "profile.full.you_don_t_have_any_servers_in_common"
+msgstr "Nemate nijedan zajednički server"
+
+msgid "profile.full.your_widgets"
+msgstr "Tvoji widgeti"
+
+msgid "profile.look.accept_friend_request"
+msgstr "Prihvati zahtjev za prijateljstvom"
+
+msgid "profile.look.just_now"
+msgstr "Upravo sad"
+
+msgid "profile.look.mutual_friends"
+msgstr "Zajednički prijatelji"
+
+msgid "profile.look.mutual_servers"
+msgstr "Zajednički serveri"
+
+msgid "profile.look.no_mutual_friends"
+msgstr "Nema zajedničkih prijatelja"
+
+msgid "profile.look.no_mutual_servers"
+msgstr "Nema zajedničkih servera"
+
+msgid "profile.menus.no_server_tag"
+msgstr "Nema taga servera"
+
+msgid "profile.menus.remove_avatar"
+msgstr "Ukloni avatar"
+
+msgid "profile.menus.remove_banner"
+msgstr "Ukloni banner"
+
+msgid "profile.menus.reset_avatar"
+msgstr "Ponovno postavi avatar"
+
+msgid "profile.menus.reset_banner"
+msgstr "Ponovno postavi banner"
+
+msgid "profile.menus.server_tag"
+msgstr "Tag servera"
+
+msgid "profile.name_style.8bit"
+msgstr "8Bit"
+
+msgid "profile.name_style.effect"
+msgstr "Efekt"
+
 msgid "profile.name_style.font"
 msgstr "Font"
+
+msgid "profile.name_style.gummy"
+msgstr "Gumeni bombon"
+
+msgid "profile.name_style.headbang"
+msgstr "Headbang"
+
+msgid "profile.name_style.jellybean"
+msgstr "Žele bombon"
+
+msgid "profile.name_style.journal"
+msgstr "Journal"
+
+msgid "profile.name_style.medieval"
+msgstr "Srednjovjekovno"
+
+msgid "profile.name_style.modern"
+msgstr "Moderno"
+
+msgid "profile.name_style.monkey_bars"
+msgstr "Monkey Bars"
+
+msgid "profile.name_style.neon"
+msgstr "Neonski"
+
+msgid "profile.name_style.pop"
+msgstr "Pop"
+
+msgid "profile.name_style.surprise_me"
+msgstr "Iznenadi me"
+
+msgid "profile.name_style.tempo"
+msgstr "Tempo"
+
+msgid "profile.name_style.toon"
+msgstr "Lik iz crtića"
+
+msgid "profile.name_style.vampyre"
+msgstr "Vampir"
+
+msgid "profile.styles.display_name_style"
+msgstr "Stil zaslonskog imena"
+
+msgid "profile.styles.hide_styles"
+msgstr "Sakrij stilove"
+
+msgid "profile.styles.main_profile"
+msgstr "Korisnički profil"
+
+msgid "profile.styles.show_styles"
+msgstr "Prikaži stilove"
+
+msgid "profile.styles.theme_banner"
+msgstr "Tema i banner"
+
+msgid "profile.view_full_profile"
+msgstr "Prikaži cijeli profil"
+
+msgid "rail.direct_messages"
+msgstr "Direktne poruke"
+
+msgid "reactions.remove_reaction"
+msgstr "Ukloni reakcije"
+
+msgid "reactions.votes"
+msgstr "Glasovi"
+
+msgid "search.clear_search"
+msgstr "Izbriši pretraživanje"
+
+msgid "search.from_user"
+msgstr "Od određenog korisnika"
+
+msgid "search.has_type"
+msgstr "Sadrži određenu vrstu podataka"
+
+msgid "search.in_channel"
+msgstr "Poslano na određeni kanal"
+
+msgid "search.mentions_user"
+msgstr "Spominjanja određenog korisnika"
+
+msgid "server_dialogs.channel"
+msgstr "kanalu"
+
+msgid "server_dialogs.channel_type"
+msgstr "Vrsta kanala"
+
+msgid "server_dialogs.community"
+msgstr "zajednica"
+
+msgid "server_dialogs.create_a_server"
+msgstr "Napravi server"
+
+msgid "server_dialogs.create_category"
+msgstr "Napravi kategoriju"
+
+msgid "server_dialogs.create_my_own"
+msgstr "Izradi moj vlastiti"
+
+msgid "server_dialogs.for_a_club"
+msgstr "Za klub ili zajednicu"
+
+msgid "server_dialogs.for_me_and_my_friends"
+msgstr "Za mene i moje prijatelje"
+
+msgid "server_dialogs.forum"
+msgstr "Forum"
+
+msgid "server_dialogs.generate_a_new_link"
+msgstr "Generiraj novi link"
+
+msgid "server_dialogs.invite_link"
+msgstr "Link pozivnice"
+
+msgid "server_dialogs.invites_should_look_like"
+msgstr "Pozivnice bi trebale izgledati kao"
+
+msgid "server_dialogs.leave_without_notifying_other_members"
+msgstr "Napusti bez obavijesti drugim članovima"
+
+msgid "server_dialogs.link_expires_in_30_minutes"
+msgstr "Tvoja pozivnica istječe za 30 minuta."
+
+msgid "server_dialogs.max_number_of_uses"
+msgstr "Maksimalni broj korištenja"
+
+msgid "server_dialogs.new_category"
+msgstr "Nova kategorija"
+
+msgid "server_dialogs.new_channel"
+msgstr "novi kanal"
+
+msgid "server_dialogs.paste_an_invite_link_or_code_to_join_a_s"
+msgstr "Unesi donju pozivnicu za pridruživanje postojećem serveru"
+
+msgid "server_dialogs.search_friends"
+msgstr "Traži prijatelje"
+
+msgid "server_dialogs.text_channel_detail"
+msgstr "Slanje poruka, slika, GIF-ova, emojija, mišljenja i pošalica"
+
+msgid "server_dialogs.voice_channel_detail"
+msgstr "Druženje uz glas, video i dijeljenje zaslona"
+
+msgid "server_dialogs.you_ve_been_invited_to_join_a_server"
+msgstr "Pozvan/a si da se pridužiš serveru"
+
+msgid "server_settings.audit_log.unknown_integration"
+msgstr "Nepoznata integracija"
+
+msgid "server_settings.audit_log.unknown_user"
+msgstr "Nepoznati korisnik"
+
+msgid "server_settings.bans"
+msgstr "Banovi"
+
+msgid "server_settings.editor.choose_image"
+msgstr "Odaberi sliku"
+
+msgid "server_settings.editor.clear_permissions"
+msgstr "Počisti dopuštenja"
+
+msgid "server_settings.editor.display_role_members_separately_from_onl"
+msgstr "Prikazuj članove ove uloge odvojeno od članova na mreži"
+
+msgid "server_settings.editor.members_use_the_color_of_the_highest_rol"
+msgstr "Članovi koriste boju najviše dodijeljene uloge na listi uloga."
+
+msgid "server_settings.editor.no_permissions_found"
+msgstr "Nijedno dopuštenje nije pronađeno"
+
+msgid "server_settings.editor.note_members_with_the_mention_everyone_h"
+msgstr "Imaj na umu sljedeće: članovi koji imaju dozvolu za „Spomeni @everyone, @here i Sve uloge“ uvijek će moći poslati ping ovoj ulozi."
+
+msgid "server_settings.editor.search_permissions"
+msgstr "Pretraži dozvole"
+
+msgid "server_settings.editor.this_role_is_automatically_managed_by_di"
+msgstr "Ovom ulogom upravlja Discord putem Server Boosting funkcije. Ne može se ručno dodijeliti članovima ili biti izbrisana."
+
+msgid "server_settings.editor.you_cannot_clear_permissions_because_it"
+msgstr "Ne možeš počistiti dozvole jer bi tako uklonio i jednu ili više dozvola koje si ti dao."
+
+msgid "server_settings.editor.you_cannot_modify_this_permission_becaus"
+msgstr "Ne možeš uređivati ovu dozvolu jer bi se brisanjem oduzela tebi."
+
+msgid "server_settings.engagement.system_messages"
+msgstr "Poruke sustava"
+
+msgid "server_settings.expressions.animated_emoji"
+msgstr "Animirani emojiji"
+
+msgid "server_settings.expressions.free_slots"
+msgstr "Besplatni džepovi"
+
+msgid "server_settings.expressions.get_the_party_started_by_uploading_an_em"
+msgstr "Započni tulum prenošenjem emojia"
 
 msgid "server_settings.expressions.upload"
 msgstr "Prenesi"
 
+msgid "server_settings.expressions.uploading"
+msgstr "Prenosi se..."
+
+msgid "server_settings.list.copy_role_id"
+msgstr "Kopiraj ID uloge"
+
+msgid "server_settings.list.duplicate_role"
+msgstr "Dupliciraj ulogu"
+
+msgid "server_settings.list.members_use_the_color_of_the_highest_rol"
+msgstr "Članovi koriste boju najviše dodijeljene uloge koja je na ovoj listi. Povlači uloge kako bi im promijenio/la poredak!"
+
+msgid "server_settings.list.need_help_with_permissions"
+msgstr "Trebaš pomoć s dozvolama?"
+
+msgid "server_settings.list.no_roles"
+msgstr "Nema uloga"
+
+msgid "server_settings.list.organize_your_members"
+msgstr "Organiziraj svoje članove"
+
+msgid "server_settings.list.search_roles"
+msgstr "Pretraži uloge"
+
+msgid "server_settings.members.add_members"
+msgstr "Dodaj članove"
+
+msgid "server_settings.members.add_members_2"
+msgstr "Dodaj članove"
+
+msgid "server_settings.members.members_cannot_be_manually_added_or_remo"
+msgstr "Članovi se ne mogu ručno dodavati ili uklanjati iz ove uloge"
+
+msgid "server_settings.members.not_all_members_are_shown_use_search_to"
+msgstr "Nisu prikazani svi članovi i za traženje nekog određenog člana potrebno je ići na Pretraživanje"
+
+msgid "server_settings.members.search_members_2"
+msgstr "Pretraži članove"
+
+msgid "server_settings.moderation.all_actions"
+msgstr "Sve radnje"
+
+msgid "server_settings.moderation.all_messages_will_be_filtered_for_sensit"
+msgstr "Sve će se poruke filtrirati u pogledu osjetljivih medijskih sadržaja sa slikama."
+
+msgid "server_settings.moderation.all_users"
+msgstr "Svi korisnici"
+
+msgid "server_settings.moderation.ban_reason"
+msgstr "Razlog bana"
+
+msgid "server_settings.moderation.filter_by_action"
+msgstr "Filtriraj po djelovanju"
+
+msgid "server_settings.moderation.filter_by_user"
+msgstr "Filtriraj po korisniku"
+
+msgid "server_settings.moderation.filter_messages_from_all_members"
+msgstr "Filtriraj poruke svih članova"
+
+msgid "server_settings.moderation.filter_messages_from_server_members_with"
+msgstr "Filtriraj poruke članova servera bez uloga"
+
+msgid "server_settings.moderation.high"
+msgstr "Visoko"
+
+msgid "server_settings.moderation.highest"
+msgstr "Najviše"
+
+msgid "server_settings.moderation.load_more"
+msgstr "Učitaj više"
+
+msgid "server_settings.moderation.low"
+msgstr "Niska"
+
+msgid "server_settings.moderation.members_of_the_server_must_meet_the_foll_2"
+msgstr "Članovi servera moraju zadovoljiti sljedeće kriterije da bi mogli slati poruke. To ne vrijedi ako član ima dodijeljenu ulogu, a integracija servera nije omogućena."
+
+msgid "server_settings.moderation.messages_from_server_members_without_a_r"
+msgstr "Poruke članova servera koji nemaju ulogu automatski se provjeravaju i, ako sadrže osjetljiv slikovni medij, bit će filtrirane iz prikaza."
+
+msgid "server_settings.moderation.messages_will_not_be_filtered_for_sensit"
+msgstr "Poruke se neće filtrirati u pogledu osjetljivih medijskih sadržaja sa slikama."
+
+msgid "server_settings.moderation.moderators_must_have_two_factor_authenti"
+msgstr "Moderatori moraju imati omogućenu dvofaktorsku provjeru autentičnosti kako bi mogli zabraniti, izbaciti ili staviti člana na timeout te brisati poruke."
+
+msgid "server_settings.moderation.must_have_a_verified_email_on_their_disc"
+msgstr "Mora imati potvrđen e-mail na svom Discord računu."
+
+msgid "server_settings.moderation.must_have_a_verified_phone_on_their_disc"
+msgstr "Mora imati potvrđen telefon na svom Discord računu."
+
+msgid "server_settings.moderation.no_bans"
+msgstr "Nema banova"
+
+msgid "server_settings.moderation.no_logs_yet"
+msgstr "Još nema aktivnosti"
+
+msgid "server_settings.moderation.no_reason_provided"
+msgstr "Bez razloga"
+
+msgid "server_settings.moderation.once_moderators_begin_moderating_you_can"
+msgstr "Nakon što moderatori započnu moderirati, možeš ovdje moderirati moderiranja."
+
+msgid "server_settings.moderation.previous"
+msgstr "Prethodni"
+
+msgid "server_settings.moderation.require_2fa_for_moderator_actions"
+msgstr "Zahtijevaj 2FA za radnje moderatora"
+
+msgid "server_settings.moderation.revoke_ban"
+msgstr "Opozovi ban"
+
+msgid "server_settings.moderation.search_bans_by_user_id_or_username"
+msgstr "Pretraži banove prema ID-ju korisnika ili korisničkom imenu"
+
+msgid "server_settings.moderation.server_ban_list"
+msgstr "Popis zabranjenih na serveru"
+
+msgid "server_settings.moderation.this_is_awkward"
+msgstr "Ovo je nezgodno"
+
+msgid "server_settings.moderation.this_option_is_not_available_for_communi"
+msgstr "Ta opcija Serverima zajednice nije dostupna."
+
+msgid "server_settings.moderation.unrestricted"
+msgstr "Bez ograničenja"
+
+msgid "server_settings.moderation.we_broke_something_come_back_later"
+msgstr "Nešto smo pokvarili. Vrati se kasnije."
+
+msgid "server_settings.moderation.you_haven_t_banned_anybody_nbut_if_and_w"
+msgstr "Nisi nikoga banao/la... ali ako i kada moraš, ne oklijevaj!"
+
+msgid "server_settings.ownership.check_your_email_we_sent_you_a_verificat"
+msgstr "Pogledaj svoju ulaznu poštu jer smo ti poslali potvrdni kôd. Unesi taj kôd ovdje kako bismo bili sigurni da si to ti."
+
+msgid "server_settings.ownership.didn_t_receive_a_code_or_it_expired_rese"
+msgstr "Kôd ti nije stigao ili je već istekao? Pošalji ponovo."
+
+msgid "server_settings.ownership.partnered_or_verified_servers_must_reach"
+msgstr "Partnerski i verificirani serveri moraju se obratiti Timu zajednice za zahtjeve prijenosa vlasništva. Međutim, naši Partner Programi i programi za verificirane servere u ovom su trenutku pauzirani i ne mogu obraditi nikakve zahtjeve."
+
+msgid "server_settings.ownership.verification_code_sent"
+msgstr "Potvrdni kôd je poslan."
+
+msgid "server_settings.ownership.you_didn_t_enter_the_server_name_correct"
+msgstr "Pogrešno si upisao/la ime servera"
+
+msgid "server_settings.people.12_hours"
+msgstr "12 sati"
+
+msgid "server_settings.people.24_hours"
+msgstr "24 sata"
+
+msgid "server_settings.people.2_hours"
+msgstr "2 sata"
+
+msgid "server_settings.people.6_hours"
+msgstr "6 sati"
+
+msgid "server_settings.people.before_searching_we_need_to_index_this_s"
+msgstr "Prije pretraživanja, potrebno je indeksirati ovaj server. Daj nam malo vremena."
+
+msgid "server_settings.people.bot_invite"
+msgstr "Pozovi bota"
+
+msgid "server_settings.people.create_an_invite_link_anyone_can_use_to"
+msgstr "Izradi link s pozivnicom koji svatko može koristiti za pridruživanje ili izravno pozovi prijatelje."
+
+msgid "server_settings.people.create_invite_link"
+msgstr "Izradi link s pozivnicom"
+
+msgid "server_settings.people.enable_invites"
+msgstr "Omogući Pozivnice"
+
+msgid "server_settings.people.engaged_in_suspected_spam_activity"
+msgstr "Korisnik se bavio aktivnostima za koje se smatra da bi mogle biti spam"
+
+msgid "server_settings.people.integration"
+msgstr "Integracija"
+
+msgid "server_settings.people.just_now"
+msgstr "upravo sad"
+
+msgid "server_settings.people.manual_verification"
+msgstr "Ručna verifikacija"
+
 msgid "server_settings.people.more_options"
-msgstr "više opcija"
+msgstr "Više opcija"
+
+msgid "server_settings.people.no_members_match_these_search_results"
+msgstr "Nijedan se član ne podudara s ovim rezultatima pretraživanja."
+
+msgid "server_settings.people.pause_dms"
+msgstr "Pauziraj direktne poruke"
+
+msgid "server_settings.people.pause_invites"
+msgstr "Pauziraj Pozivnice"
+
+msgid "server_settings.people.recent_members"
+msgstr "Nedavni članovi"
+
+msgid "server_settings.people.search_by_username_or_id"
+msgstr "Pretraži prema korisničkom imenu ili ID-ju"
+
+msgid "server_settings.people.security_actions"
+msgstr "Sigurnosne mjere"
+
+msgid "server_settings.people.sent_excessive_dms_to_non_friend_server"
+msgstr "Poslao/la je prekomjeran broj direktnih poruka članovima servera koji nisu prijatelji u posljednja 24 sata"
+
+msgid "server_settings.people.sort"
+msgstr "Sortiraj"
+
+msgid "server_settings.people.student_hub"
+msgstr "Učenički Hub"
+
+msgid "server_settings.people.temporarily_stop_new_direct_messages_fro"
+msgstr "Privremeno zaustavlja slanje novih direktnih poruka između članova na tvojem serveru. Prijatelji i dalje mogu razmjenjivati direktne poruke, a moderatori i dalje mogu slati direktne poruke članovima, baš kao što i tvoje aplikacije još uvijek mogu slati direktne poruke članovima."
+
+msgid "server_settings.people.temporarily_stop_new_members_from_joinin"
+msgstr "Privremeno onemogućuje novim članovima da se pridružuju ovom serveru putem pozivnica ili personaliziranih linkova."
+
+msgid "server_settings.people.twitch_integration"
+msgstr "Twitch (integracija)"
+
+msgid "server_settings.people.user_can_t_talk_in_server_until_they_cha"
+msgstr "Korisnik ne može govoriti na serveru dok ne promijeni svoje člansko ime"
+
+msgid "server_settings.people.youtube_integration"
+msgstr "YouTube (integracija)"
+
+msgid "server_settings.profile.no_inactive_channel"
+msgstr "Nema kanala za neaktivnost"
+
+msgid "server_settings.profile.no_level"
+msgstr "Nema nijedne razine"
+
+msgid "server_settings.profile.no_system_messages"
+msgstr "Nema sistemskih poruka"
+
+msgid "server_settings.profile.prompt_members_to_reply_to_welcome_messa"
+msgstr "Potakni članove da na poruku dobrodošlice odgovore naljepnicom."
+
+msgid "server_settings.profile.remove_background"
+msgstr "Ukloni pozadinu"
+
+msgid "server_settings.profile.send_a_message_when_someone_boosts_this"
+msgstr "Pošalji neku poruku kad netko boosta ovaj server."
+
+msgid "server_settings.profile.send_a_random_welcome_message_when_someo"
+msgstr "Pošalji neku nasumičnu poruku dobrodošlice kad se netko pridruži ovom serveru."
+
+msgid "server_settings.profile.send_helpful_tips_for_server_setup"
+msgstr "Pošalji korisne savjete za postavljanje servera."
+
+msgid "server_settings.profile.server_invite_background"
+msgstr "Pozadina pozivnice za server"
+
+msgid "server_settings.profile.show_boost_progress_bar"
+msgstr "Prikaži pokazivač napretka Boosta"
+
+msgid "server_settings.profile.this_will_determine_whether_members_who"
+msgstr "Ovo će odrediti hoće li članovi koji nisu izričito postavili postavke obavijesti primiti obavijest za svaku poruku poslanu u ovom serveru ili ne."
+
+msgid "server_settings.profile.upload_background"
+msgstr "Prenesi pozadinu"
+
+msgid "server_settings.profile.we_recommend_an_image_of_at_least_512x51"
+msgstr "Predlažemo sliku veličine barem 512 x 512."
+
+msgid "server_settings.role_is_locked_because_it_is_a_higher_ra"
+msgstr "Uloga je zaključana jer je viši rang od tvoje najviše uloge."
+
+msgid "server_settings.role_is_locked_because_it_is_your_highes"
+msgstr "Uloga je zaključana jer je tvoja najviše rangirana uloga. Molimo te pitaj viši rang ili Vlasnika servera za pomoć."
+
+msgid "settings.accessibility"
+msgstr "Pristupačnost"
 
 msgid "settings.account"
-msgstr "Account"
+msgstr "Račun"
+
+msgid "settings.account.account_info"
+msgstr "Informacije o računu"
+
+msgid "settings.account.close_your_account"
+msgstr "Zatvori svoj račun"
+
+msgid "settings.account.delete_account"
+msgstr "Izbriši račun"
+
+msgid "settings.account.disable_account"
+msgstr "Onemogući račun"
+
+msgid "settings.account.disable_your_account"
+msgstr "Onemogući svoj račun"
+
+msgid "settings.account.hide"
+msgstr "Sakrij"
+
+msgid "settings.account.multi_factor_authentication"
+msgstr "Višefaktorska autentifikacija"
+
+msgid "settings.account.password_and_security"
+msgstr "Lozinka i sigurnost"
+
+msgid "settings.account.permanently_close_your_account"
+msgstr "Trajno zatvori svoj račun."
+
+msgid "settings.account.reveal"
+msgstr "Otkrij"
+
+msgid "settings.account.status"
+msgstr "Status računa"
+
+msgid "settings.account.temporarily_disable_your_account"
+msgstr "Privremeno onemogući svoj račun."
+
+msgid "settings.activity.allow_friends_to_receive_a_push_notifica"
+msgstr "Dopusti prijateljima da primaju push obavijest kada dođeš online."
+
+msgid "settings.activity.allow_members_that_you_interact_with_the"
+msgstr "Dopusti članovima s kojima najviše komuniciraš da dobiju obavijest kada počneš streamati na malim serverima."
+
+msgid "settings.activity.automatically_share_my_activity_when_joi"
+msgstr "Automatsko dijeljenje moje aktivnosti kada se pridružim serveru"
+
+msgid "settings.activity.do_not_share_in_any_servers"
+msgstr "Nemoj dijeliti ni na jednom serveru"
+
+msgid "settings.activity.server_settings_ignored_when_not_sharing"
+msgstr "Postavke servera su zanemarene kada nema dijeljenja"
+
+msgid "settings.activity.share_activity_information_from_games_an"
+msgstr "Dijelim informacije o aktivnostima iz igara i povezanih aplikacija koje koristim, uključujući vrijeme i način interakcija."
+
+msgid "settings.activity.share_in_all_servers"
+msgstr "Podijeli na svim serverima"
+
+msgid "settings.activity.share_in_servers_with_200_or_fewer_membe"
+msgstr "Podijeli na serverima s 200 ili manje članova"
+
+msgid "settings.activity.share_my_activity"
+msgstr "Dijeljenje moje aktivnosti"
+
+msgid "settings.activity.share_when_i_come_online"
+msgstr "Dijeli kad dođem online"
+
+msgid "settings.activity.share_when_i_start_streaming"
+msgstr "Podijeli kad počnem streamati"
+
+msgid "settings.activity.show_fewer_servers"
+msgstr "Prikaži manje servera"
+
+msgid "settings.activity.toggle_all_off"
+msgstr "Isključi sve"
+
+msgid "settings.activity.toggle_all_on"
+msgstr "Uključi sve"
+
+msgid "settings.activity.what_activity_i_share"
+msgstr "Koju aktivnost dijelim"
+
+msgid "settings.activity.where_i_share_activity"
+msgstr "Gdje dijelim aktivnost"
+
+msgid "settings.activity.your_activity_is_always_shared_with_your"
+msgstr "Tvoja se aktivnost uvijek dijeli s tvojim prijateljima."
+
+msgid "settings.activity_privacy"
+msgstr "Privatnost aktivnosti"
+
+msgid "settings.advanced.show_diagnostic_settings"
+msgstr "Prikaži postavke dijagnostike"
+
+msgid "settings.appearance.app_icon"
+msgstr "Ikona aplikacije"
+
+msgid "settings.appearance.chat_box"
+msgstr "Chat Box"
+
+msgid "settings.appearance.colours"
+msgstr "Boje"
+
+msgid "settings.appearance.default_themes"
+msgstr "Zadane teme"
+
+msgid "settings.appearance.select_a_language"
+msgstr "Odaberi jezik"
+
+msgid "settings.appearance.show_send_message_button"
+msgstr "Prikaži gumb za slanje poruka"
+
+msgid "settings.appearance.streamer_mode"
+msgstr "Streamer način rada"
+
+msgid "settings.billing"
+msgstr "Obračun"
+
+msgid "settings.billing.payment_methods"
+msgstr "Načini Plaćanja"
+
+msgid "settings.blocked.blocked_accounts"
+msgstr "Blokirani računi"
+
+msgid "settings.blocked.ignore_block"
+msgstr "Zanemari i blokiraj"
+
+msgid "settings.blocked.ignored_accounts"
+msgstr "Ignorirani računi"
 
 msgid "settings.camera.camera"
 msgstr "Fotoaparat"
 
+msgid "settings.camera.test_video"
+msgstr "Testiraj video"
+
+msgid "settings.connected_apps"
+msgstr "Povezane aplikacije"
+
+msgid "settings.data_privacy"
+msgstr "Podaci i privatnost"
+
+msgid "settings.data_privacy.how_discord_uses_data"
+msgstr "Kako Discord koristi moje podatke"
+
+msgid "settings.default_keybinds.add_reaction"
+msgstr "Dodaj reakciju"
+
+msgid "settings.default_keybinds.default_keybinds"
+msgstr "Zadani tipkovnički prečaci"
+
+msgid "settings.default_keybinds.drag_and_drop"
+msgstr "Povuci i ispusti"
+
+msgid "settings.default_keybinds.edit_message"
+msgstr "Uredi poruku"
+
+msgid "settings.default_keybinds.miscellaneous"
+msgstr "Razno"
+
+msgid "settings.default_keybinds.navigate_forward_and_backward_in_page_hi"
+msgstr "Idi naprijed i nazad kroz stranicu povijesti"
+
 msgid "settings.default_keybinds.navigation"
-msgstr "navigacija"
+msgstr "Navigacija"
+
+msgid "settings.default_keybinds.open_context_menu"
+msgstr "Otvori kontekstualni izbornik"
+
+msgid "settings.default_keybinds.show_keyboard_shortcuts_list"
+msgstr "Pokaži popis prečaca na tipkama"
+
+msgid "settings.default_keybinds.start_drag_and_drop"
+msgstr "Poreni prevlačenje i ispuštanje"
+
+msgid "settings.default_keybinds.these_shortcuts_work_when_focused_on_a_m"
+msgstr "Ovi prečaci rade kada su usmjereni na poruku."
+
+msgid "settings.default_keybinds.toggle_emoji_picker"
+msgstr "Uključi/isključi birač emojia"
+
+msgid "settings.default_keybinds.toggle_gif_picker"
+msgstr "Uključi/isključi birač GIF-ova"
+
+msgid "settings.default_keybinds.toggle_mute"
+msgstr "Uključi/isključi mikrofon"
+
+msgid "settings.default_keybinds.toggle_quickswitcher"
+msgstr "Uključi/isključi QuickSwitcher"
+
+msgid "settings.default_keybinds.upload_a_file"
+msgstr "Prenesi datoteku"
+
+msgid "settings.default_keybinds.voice_and_video"
+msgstr "Glas i video"
+
+msgid "settings.developer.developer_mode"
+msgstr "Razvojni način"
+
+msgid "settings.devices.mic_test"
+msgstr "Proba mikrofona"
 
 msgid "settings.devices.microphone"
 msgstr "Mikrofon"
 
+msgid "settings.devices.microphone_volume"
+msgstr "Glasnoća mikrofona"
+
+msgid "settings.devices.playing_back_your_beautiful_voice"
+msgstr "A sada reprodukcija tvog milozvučnog glasa"
+
+msgid "settings.devices.speaker_volume"
+msgstr "Glasnoća zvučnika"
+
+msgid "settings.devices.stop_testing"
+msgstr "Zaustavi testiranje"
+
+msgid "settings.edit_profiles"
+msgstr "Uredi profile"
+
+msgid "settings.editor.back_to_settings"
+msgstr "Natrag na postavke"
+
+msgid "settings.editor.color_intensity"
+msgstr "Jakost boje"
+
+msgid "settings.editor.dark_mode"
+msgstr "Tamni način rada"
+
+msgid "settings.editor.gradient_direction"
+msgstr "Smjer gradijenta"
+
+msgid "settings.editor.light_mode"
+msgstr "Svijetli način rada"
+
 msgid "settings.editor.reset"
 msgstr "Ponovno postavi"
+
+msgid "settings.experience"
+msgstr "Iskustvo"
+
+msgid "settings.footer.whats_new"
+msgstr "Što je novo?"
+
+msgid "settings.games.add_game"
+msgstr "Dodaj igru"
+
+msgid "settings.games.added_games"
+msgstr "Dodane igre"
+
+msgid "settings.games.current_game"
+msgstr "Trenutačna igra"
+
+msgid "settings.games.no_games_added"
+msgstr "Nema dodanih igara"
+
+msgid "settings.games.now_playing"
+msgstr "Trenutno igram!"
+
+msgid "settings.games_apps"
+msgstr "Igre i aplikacije"
+
+msgid "settings.general.enable_hardware_acceleration"
+msgstr "Omogući hardversko ubrzanje"
+
+msgid "settings.general.hardware_acceleration_is_disabled_which"
+msgstr "Hardversko ubrzanje je onemogućeno, što smanjuje radna svojstva sustava i kvalitetu grafike."
+
+msgid "settings.gift_inventory.redeem_codes"
+msgstr "Iskoristi kôdove"
+
+msgid "settings.keybinds.add_a_keybind"
+msgstr "Dodaj prečac"
+
+msgid "settings.keybinds.custom_keybinds"
+msgstr "Prilagođeni prečaci"
+
+msgid "settings.keybinds.disable_keybind"
+msgstr "Onemogući prečac"
+
+msgid "settings.keybinds.edit_keybind"
+msgstr "Uredi prečac"
+
+msgid "settings.keybinds.enable_keybind"
+msgstr "Omogući prečac"
+
+msgid "settings.keybinds.keybind"
+msgstr "Prečac"
+
+msgid "settings.keybinds.keybind_action"
+msgstr "Radnja prečaca"
+
+msgid "settings.keybinds.keybinds_are_custom_keyboard_shortcuts_t"
+msgstr "Prečaci su prilagođeni tipkovnički prečaci koji ti omogućuju da izvodiš određene radnje u Discordu bez potrebe da prolaziš kroz izbornike."
+
+msgid "settings.keybinds.remove_keybind"
+msgstr "Ukloni prečac"
+
+msgid "settings.keybinds.you_haven_t_added_any_custom_keybinds_ye"
+msgstr "Još nisi dodao/la nijedan prilagođeni prečac."
+
+msgid "settings.language_time"
+msgstr "Jezik i vrijeme"
+
+msgid "settings.log_out_question"
+msgstr "Jesi li siguran/na da se želiš odjaviti?"
+
+msgid "settings.messages.12_hour"
+msgstr "12-satno"
+
+msgid "settings.messages.24_hour"
+msgstr "24-satno"
+
+msgid "settings.messages.adjust_the_size_of_the_chat_font"
+msgstr "Prilagodi veličinu fonta u chatu."
+
+msgid "settings.messages.adjust_the_spacing_between_message_group"
+msgstr "Prilagodi razmak između grupa poruka."
+
+msgid "settings.messages.always_animate"
+msgstr "Uvijek animiraj"
+
+msgid "settings.messages.always_underline_links"
+msgstr "Linkove uvijek podcrtaj"
+
+msgid "settings.messages.animate_on_interaction"
+msgstr "Uvijek tijekom interakcije"
+
+msgid "settings.messages.apply_saturation_setting_to_custom_color"
+msgstr "Primijeni postavku zasićenosti na prilagođene boje"
+
+msgid "settings.messages.enable_reduced_motion"
+msgstr "Omogući Smanjene pokrete"
+
+msgid "settings.messages.faster"
+msgstr "Brže"
+
+msgid "settings.messages.in_names"
+msgstr "U imenima"
+
+msgid "settings.messages.make_links_stand_out_more"
+msgstr "Jače istakni linkove."
+
+msgid "settings.messages.minimum_notification_duration"
+msgstr "Minimalno trajanje obavijesti"
+
+msgid "settings.messages.never_animate"
+msgstr "Nikad ne animiraj"
+
+msgid "settings.messages.play_animated_emoji"
+msgstr "Pokreni animirani emoji"
+
+msgid "settings.messages.play_sticker_animations"
+msgstr "Reproduciraj animacije naljepnica"
+
+msgid "settings.messages.reduced_motion"
+msgstr "Smanjeni pokreti"
+
+msgid "settings.messages.saturation"
+msgstr "Zasićenost"
+
+msgid "settings.messages.show_embeds_and_link_previews"
+msgstr "Prikaži pretpreglede ugradnji i linkova"
+
+msgid "settings.messages.show_emoji_reactions"
+msgstr "Prikaži reakcije emojija"
+
+msgid "settings.messages.show_image_descriptions"
+msgstr "Prikaži opise slika"
+
+msgid "settings.messages.show_on_off_indicators"
+msgstr "Prikaži indikatore za uključeno/isključeno"
+
+msgid "settings.messages.slower"
+msgstr "Sporije"
+
+msgid "settings.messages.space_between_message_groups"
+msgstr "Razmak između grupiranih poruka"
+
+msgid "settings.messages.spacious"
+msgstr "Prostrano"
+
+msgid "settings.messages.text_readability"
+msgstr "Čitljivost teksta"
+
+msgid "settings.messages.text_size_in_chat"
+msgstr "Veličina teksta u chatu"
+
+msgid "settings.messages.time_format"
+msgstr "Format vremena"
+
+msgid "settings.messages.visual_density"
+msgstr "Vizualna gustoća"
+
+msgid "settings.messages.what_happened_to_all_the_beans"
+msgstr "što se dogodilo sa svim tim grahom"
 
 msgid "settings.messages.zoom_level"
 msgstr "Razina zumiranja"
 
+msgid "settings.messaging.all_servers"
+msgstr "Svi serveri"
+
+msgid "settings.messaging.allow_dms_and_friend_requests_from_other"
+msgstr "Omogući direktne poruke i zahtjeve za prijateljstvom od drugih članova na ovom serveru"
+
+msgid "settings.messaging.allow_dms_and_friend_requests_from_other_2"
+msgstr "Omogući direktne poruke i zahtjeve za prijateljstvom od članova drugih servera"
+
+msgid "settings.messaging.allow_dms_from_other_members_in_this_ser"
+msgstr "Omogući direktne poruke od drugih članova na ovom serveru"
+
+msgid "settings.messaging.allow_friend_requests_from"
+msgstr "Dopusti zahtjeve za prijateljstvom od..."
+
+msgid "settings.messaging.authorised_apps"
+msgstr "Ovlaštene aplikacije"
+
+msgid "settings.messaging.connected_games"
+msgstr "Povezane igre"
+
+msgid "settings.messaging.content_filters"
+msgstr "Filtri sadržaja"
+
+msgid "settings.messaging.control_who_can_send_you_friend_requests"
+msgstr "Kontroliraj tko ti može slati zahtjeve za prijateljstvom i kako se prikazuju."
+
+msgid "settings.messaging.direct_message_dm_permissions"
+msgstr "Dozvole za direktne poruke"
+
+msgid "settings.messaging.direct_messages_and_friend_requests"
+msgstr "Direktne poruke i zahtjevi za prijateljstvom"
+
+msgid "settings.messaging.discord_can_filter_out_some_messages_tha"
+msgstr "Discord može filtrirati neke poruke koje sadrže spam. Te poruke idu u tvoj sandučić za spam."
+
+msgid "settings.messaging.do_you_want_to_also_apply_this_change_to"
+msgstr "Želiš li primijeniti ovu promjenu i na sve svoje postojeće servere? Također, možeš onemogućiti direktne poruke na pojedinim serverima ako odeš na stranicu s postavkama servera."
+
+msgid "settings.messaging.do_you_want_to_also_apply_this_change_to_2"
+msgstr "Želiš li primijeniti ovu promjenu i na sve svoje postojeće servere? Također, možeš onemogućiti zahtjeve za poruke na pojedinim serverima ako odeš na stranicu s postavkama servera."
+
+msgid "settings.messaging.don_t_filter_spam"
+msgstr "Ne filtriraj spam"
+
+msgid "settings.messaging.everyone"
+msgstr "Svi"
+
+msgid "settings.messaging.filter_all_spam"
+msgstr "Filtriraj sav spam"
+
+msgid "settings.messaging.filter_messages_from_non_friends_recomme"
+msgstr "Filtriraj poruke od osoba koje nisu prijatelji (preporučeno)"
+
+msgid "settings.messaging.filter_messages_from_server_members_you"
+msgstr "Filtriraj poruke od članova servera koje možda ne znaš."
+
+msgid "settings.messaging.friend_of_friends"
+msgstr "Prijatelj prijatelja"
+
+msgid "settings.messaging.friend_request_permissions"
+msgstr "Dozvole u vezi zahtjeva za prijateljstvom"
+
+msgid "settings.messaging.manage_your_games_in_authorised_apps"
+msgstr "Upravljaj svojim igrama u ovlaštenim aplikacijama"
+
+msgid "settings.messaging.message_requests_2"
+msgstr "Zahtjevi za porukom"
+
+msgid "settings.messaging.messaging_in_connected_games"
+msgstr "Poruke u povezanim igrama"
+
 msgid "settings.messaging.no"
 msgstr "Ne"
+
+msgid "settings.messaging.server_members"
+msgstr "Članovi servera"
+
+msgid "settings.messaging.server_members_can_only_send_you_friend"
+msgstr "Članovi servera mogu ti slati zahtjeve za prijateljstvom samo sa servera na kojima si također omogućio/la direktne poruke."
+
+msgid "settings.messaging.server_privacy"
+msgstr "Privatnost servera"
+
+msgid "settings.messaging.spam_filters"
+msgstr "Filtri za spam"
 
 msgid "settings.messaging.yes"
 msgstr "Da"
 
+msgid "settings.messaging_permissions"
+msgstr "Dozvole za poruke"
+
 msgid "settings.messengers.code"
 msgstr "kôd"
+
+msgid "settings.nitro"
+msgstr "Nitro"
 
 msgid "settings.notifications"
 msgstr "obavijesti"
 
+msgid "settings.notifications.badges"
+msgstr "Badgevi"
+
+msgid "settings.notifications.enable_desktop_notifications"
+msgstr "Omogući obavijesti na računalu"
+
+msgid "settings.notifications.enable_taskbar_flashing"
+msgstr "Omogući bljeskanje u programskoj traci"
+
+msgid "settings.notifications.enable_unread_message_badge"
+msgstr "Omogući oznaku nepročitanih poruka"
+
+msgid "settings.notifications.friends_come_online"
+msgstr "Prijatelji dolaze online"
+
+msgid "settings.notifications.hide_advanced_notification_settings"
+msgstr "Sakrij napredne postavke obavijesti"
+
+msgid "settings.notifications.mobile_notification_delay"
+msgstr "Kašnjenje obavijesti za mobilne uređaje"
+
+msgid "settings.notifications.show_advanced_notification_settings"
+msgstr "Prikaži napredne postavke obavijesti"
+
+msgid "settings.notifications.shows_a_red_badge_on_the_app_icon_when_y"
+msgstr "Prikazuje crvenu oznaku na ikoni aplikacije kada imaš nepročitanih poruka."
+
+msgid "settings.plugins.installed"
+msgstr "Instalirano"
+
+msgid "settings.profile.advanced_mode_give_me_all_the_buttons_an"
+msgstr "Napredni način rada: želim sve gumbe i kotačiće!"
+
+msgid "settings.profile.automatic_gain_control"
+msgstr "Automatska regulacija pojačanja"
+
+msgid "settings.profile.automatically_adjust_microphone_volume_t"
+msgstr "Automatski prilagođava glasnoću mikrofona kako bi bila jasna i konzistentna."
+
+msgid "settings.profile.bypass_system_audio_input_processing"
+msgstr "Zaobiđi obradu audio ulaza u sustavu"
+
+msgid "settings.profile.controls_how_much_sound_discord_transmits"
+msgstr "Regulira količinu zvuka koju Discord prenosi putem tvojeg mikrofona."
+
+msgid "settings.profile.echo_cancellation"
+msgstr "Poništavanje odjeka"
+
+msgid "settings.profile.hide_advanced_voice_settings"
+msgstr "Sakrij napredne postavke glasa"
+
+msgid "settings.profile.input_profile"
+msgstr "Ulazni profil"
+
+msgid "settings.profile.input_sensitivity"
+msgstr "Ulazna osjetljivost"
+
+msgid "settings.profile.noise_suppression"
+msgstr "Potiskivanje šuma"
+
+msgid "settings.profile.pure_audio_open_mic_with_no_processing"
+msgstr "Čisti zvuk: otvoreni mikrofon bez obrade"
+
+msgid "settings.profile.push_to_talk_keybind"
+msgstr "Prečac funkcije Push to Talk"
+
+msgid "settings.profile.show_advanced_voice_settings"
+msgstr "Prikaži napredne postavke glasa"
+
+msgid "settings.profile.studio"
+msgstr "Studio"
+
+msgid "settings.profile.voice_isolation"
+msgstr "Izolacija glasa"
+
+msgid "settings.registered_games"
+msgstr "Registrirane igre"
+
+msgid "settings.soundboard.choose_a_server"
+msgstr "Odaberi server"
+
+msgid "settings.soundboard.soundboard_volume"
+msgstr "Glasnoća zvučne ploče"
+
+msgid "settings.soundboard.the_sound_used_has_been_removed_from_the"
+msgstr "Ovdje je korišten zvuk koji je kasnije uklonjen sa servera s kojeg je došao. Odaberi neki drugi."
+
+msgid "settings.sounds.disable_all_notification_sounds"
+msgstr "Onemogući sve zvukove obavijesti"
+
+msgid "settings.sounds.enable_disable_sounds_for_new_messages_a"
+msgstr "O(ne)mogući zvukove za nove poruke i dolazne pozive."
+
+msgid "settings.sounds.incoming_ring"
+msgstr "Dolazni poziv"
+
+msgid "settings.sounds.new_message"
+msgstr "Nova poruka"
+
+msgid "settings.sounds.stream_started"
+msgstr "Stream je započeo"
+
+msgid "settings.sounds.stream_stopped"
+msgstr "Stream je stao"
+
+msgid "settings.sounds.user_join"
+msgstr "Ulazak korisnika"
+
+msgid "settings.sounds.user_leave"
+msgstr "Izlazak korisnika"
+
+msgid "settings.sounds.viewer_join"
+msgstr "Ulazak gledatelja"
+
+msgid "settings.sounds.viewer_leave"
+msgstr "Izlazak gledatelja"
+
+msgid "settings.sounds.volume"
+msgstr "Glasnoća"
+
+msgid "settings.streaming.allows_others_to_see_a_preview_of_your_s"
+msgstr "Omogućuje drugima da vide pretpregled tvojeg streama prije nego se pridruže."
+
+msgid "settings.streaming.show_stream_previews"
+msgstr "Prikaži pretpreglede streama"
+
 msgid "settings.system"
 msgstr "Sustav"
+
+msgid "settings.view.make_discord_yours_only_with_nitro"
+msgstr "Učini Discord svojim. Samo uz Nitro."
+
+msgid "settings.view.preview_theme"
+msgstr "Pretpregledaj temu"
+
+msgid "settings.voice_video"
+msgstr "Glas i video"
+
+msgid "sidebar.dms.official"
+msgstr "SLUŽBENO"
+
+msgid "sidebar.top.boost_goal"
+msgstr "Cilja boosta"
+
+msgid "sidebar.top.channels_and_roles"
+msgstr "Kanali i uloge"
+
+msgid "sidebar.voice.connected_on_another_client"
+msgstr "Spojen na drugom klijentu"
+
+msgid "signin.account_disabled"
+msgstr "Račun onemogućen"
+
+msgid "signin.account_scheduled_for_deletion"
+msgstr "Račun predviđen za brisanje"
+
+msgid "signin.check_your_phone"
+msgstr "Pogledaj što imaš na telefonu!"
+
+msgid "signin.email_or_phone"
+msgstr "E-adresa ili broj telefona"
+
+msgid "signin.enter_2fa_verification_code"
+msgstr "Unos 2FA kôda za verifikaciju"
+
+msgid "signin.field_required"
+msgstr "Ovo je polje obavezno."
+
+msgid "signin.forgot_your_password"
+msgstr "Zaboravio/la si lozinku?"
+
+msgid "signin.log_in_with_qr_code"
+msgstr "Prijava QR kodom"
+
+msgid "signin.multi_factor_authentication"
+msgstr "Višefaktorska autentifikacija"
+
+msgid "signin.need_an_account"
+msgstr "Trebaš račun?"
+
+msgid "signin.not_me_start_over"
+msgstr "Nisam ja, treba sve ispočetka"
+
+msgid "signin.or_sign_in_with_a_passkey"
+msgstr "Ili se prijavi pomoću pristupnog ključa"
+
+msgid "signin.password"
+msgstr "Lozinka"
+
+msgid "signin.register"
+msgstr "Registriraj se"
+
+msgid "signin.restore_account"
+msgstr "Povrati račun"
+
+msgid "signin.so_excited_to_see_you_again"
+msgstr "Jako smo uzbuđeni što te ponovno vidimo!"
+
+msgid "signin.use_a_backup_code"
+msgstr "Iskoristi rezervni kôd"
+
+msgid "signin.use_a_code_sent_to_your_phone"
+msgstr "Koristi kôd koji je poslan na tvoj telefon"
+
+msgid "signin.welcome_back"
+msgstr "Dobrodošao/la natrag!"
+
+msgid "spelling.add_to_dictionary"
+msgstr "Dodaj u rječnik"
+
+msgid "standard_theme.ash"
+msgstr "Ash"
+
+msgid "status.dnd_description"
+msgstr "Nećeš primati obavijesti na računalu"
+
+msgid "status.do_not_disturb"
+msgstr "Ne uznemiravaj"
+
+msgid "status.for_15_minutes"
+msgstr "Tijekom 15 minuta"
+
+msgid "status.for_1_hour"
+msgstr "Tijekom 1 sata"
+
+msgid "status.for_24_hours"
+msgstr "Tijekom 24 sata"
+
+msgid "status.for_3_days"
+msgstr "Tijekom 3 dana"
+
+msgid "status.for_8_hours"
+msgstr "Tijekom 8 sati"
+
+msgid "status.forever"
+msgstr "Zauvijek"
+
+msgid "status.idle"
+msgstr "U mirovanju"
+
+msgid "status.invisible"
+msgstr "Nevidljiv/a"
+
+msgid "status.invisible_description"
+msgstr "Izgledat će kao da si izvan mreže"
+
+msgid "status.playing"
+msgstr "Igra"
 
 msgid "status.today"
 msgstr "Danas"
 
+msgid "status.user_settings"
+msgstr "Korisničke postavke"
+
+msgid "switcher.1_week"
+msgstr "1 tjedan"
+
+msgid "switcher.2_weeks"
+msgstr "2 tjedna"
+
+msgid "switcher.3_days"
+msgstr "3 dana"
+
+msgid "switcher.add_another_answer"
+msgstr "Dodaj još jedan odgovor"
+
+msgid "switcher.allow_multiple_answers"
+msgstr "Dopusti višestruke odgovore"
+
+msgid "switcher.create_a_poll"
+msgstr "Kreiraj anketu"
+
+msgid "switcher.previous_channels"
+msgstr "Raniji kanali"
+
+msgid "switcher.what_question_do_you_want_to_ask"
+msgstr "Koje pitanje želiš postaviti?"
+
+msgid "switcher.where_would_you_like_to_go"
+msgstr "Gdje želiš ići?"
+
+msgid "tag_card.private_server"
+msgstr "Privatni server"
+
+msgid "tag_card.the_server_has_limited_who_can_see_this"
+msgstr "Server je ograničio tko može vidjeti ovaj profil."
+
+msgid "tag_card.unable_to_load_server_profile"
+msgstr "Nije moguće učitati profil servera"
+
+msgid "tag_card.unknown_server"
+msgstr "Nepoznat server"
+
+msgid "thread.any_changes_you_made_will_be_lost_if_you"
+msgstr "Svaka promjena koju napraviš bit će izgubljena ako sada izađeš."
+
+msgid "thread.are_you_sure_you_want_to_go"
+msgstr "Želiš li sigurno otići?"
+
+msgid "thread.back_to_editing"
+msgstr "Natrag na uređivanje"
+
+msgid "thread.enter_a_message_to_start_the_conversatio"
+msgstr "Unesi poruku da bi započeo konverzaciju!"
+
+msgid "thread.exit"
+msgstr "Izlaz"
+
+msgid "thread.new_thread"
+msgstr "Nova nit"
+
+msgid "thread.only_people_you_invite_and_moderators_ca"
+msgstr "Mogu vidjeti samo osobe koje pozoveš i moderatori"
+
+msgid "thread.private_thread"
+msgstr "Privatna nit"
+
+msgid "timeline.view.jump_to_original_message"
+msgstr "Idi na izvornu poruku"
+
+msgid "timeline.view.jump_to_present"
+msgstr "Vrati na sadašnje poruke"
+
+msgid "timeline.view.this_is_the_beginning_of_this_server"
+msgstr "Ovo je početak tog servera."
+
+msgid "timeline.view.you_are_viewing_a_reply"
+msgstr "Pregledavaš odgovor."
+
+msgid "timeline.view.you_re_viewing_older_messages"
+msgstr "Pregledavaš starije poruke"
+
 msgid "uploads.got_it"
 msgstr "Shvaćam"
+
+msgid "uploads.you_can_add_comments_before_uploading"
+msgstr "Možeš dodati komentare prije prijenosa."
+
+msgid "window_bar.help"
+msgstr "Pomoć"
+
+msgid "window_bar.inbox"
+msgstr "Ulazna pošta"
+
+msgid "window_bar.jump_to_message"
+msgstr "Idi na poruku"
+
+msgid "window_bar.mark_all_as_read"
+msgstr "Označi sve kao pročitano"
+
+msgid "window_bar.unreads"
+msgstr "Nepročitano"

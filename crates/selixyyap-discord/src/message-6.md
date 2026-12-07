@@ -47,3 +47,9 @@ threshold.
 ## `date`
 
 A day in Unix milliseconds as profiles show it, in the local time zone: `6 Oct 2026`.
+
+## `Names::server_name`
+
+The name the web client's poll voter list gives someone in a server (module 562153,
+`useName`): their server nickname, then their display name. A nickname given to a friend only
+counts in private conversations.

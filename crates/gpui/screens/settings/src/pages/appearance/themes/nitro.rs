@@ -37,7 +37,7 @@ pub(crate) fn preview_button(ui: Ui<'_>) -> AnyElement {
     let tried = shown.unwrap_or(ClientTheme::Preset(0));
     Button::new("preview-theme", tr("settings.view.preview_theme"))
         .kind(ButtonKind::Secondary)
-        .size(ButtonSize::Md)
+        .size(ButtonSize::Lg)
         .on_click(show_client(session, tried))
         .into_any_element()
 }

@@ -17,6 +17,7 @@ test-fixtures = []
 
 [dependencies]
 selixyyap-core = { path = "../../selixyyap-core", default-features = false, features = ["discord"] }
+selixyyap-plugins = { path = "../plugins" }
 selixyyap-spell = { path = "../spell" }
 serde.workspace = true
 serde_json.workspace = true

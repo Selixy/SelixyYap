@@ -1,7 +1,9 @@
 mod case;
 mod emoji;
-#[cfg(test)]
-mod tests;
+mod font;
+mod hover_rule;
 
 pub use case::*;
 pub use emoji::*;
+pub use font::*;
+pub use hover_rule::*;

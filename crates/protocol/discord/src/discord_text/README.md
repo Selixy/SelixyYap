@@ -10,6 +10,7 @@ Les commentaires de documentation du code, repris tels quels (en anglais).
 - `channels.rs` : [`channels.md`](channels.md).
 - `commands.rs` : [`commands.md`](commands.md).
 - `expressions.rs` : [`expressions.md`](expressions.md).
+- `nickname.rs` : [`nickname.md`](nickname.md).
 - `gifs.rs` : [`gifs.md`](gifs.md).
 - `history_prefetch.rs` : [`history_prefetch.md`](history_prefetch.md).
 - `interactions.rs` : [`interactions.md`](interactions.md).
@@ -26,3 +27,5 @@ Les commentaires de documentation du code, repris tels quels (en anglais).
 - `server_settings.rs` : [`server_settings.md`](server_settings.md).
 - `stickers.rs` : [`stickers.md`](stickers.md).
 - `tests.rs` : [`tests.md`](tests.md).
+
+- `poll_votes.rs` : [`poll_votes.md`](poll_votes.md).

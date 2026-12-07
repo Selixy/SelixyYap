@@ -6,7 +6,7 @@ mod page;
 mod subs;
 
 pub(crate) use groups::GROUPS;
-pub(crate) use page::{has_page, page_sections};
+pub(crate) use page::{page_pinned, page_sections, pinned_lift};
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Section {
@@ -28,6 +28,7 @@ pub enum Section {
     ActivityPrivacy,
     ConnectedApps,
     Developer,
+    Plugins,
 }
 
 impl Section {
@@ -51,6 +52,7 @@ impl Section {
             Self::ActivityPrivacy => tr("settings.activity_privacy"),
             Self::ConnectedApps => tr("settings.connected_apps"),
             Self::Developer => tr("common.developer"),
+            Self::Plugins => tr("common.plugins"),
         }
     }
 
@@ -74,28 +76,31 @@ impl Section {
             Self::ActivityPrivacy => "section-activity-privacy",
             Self::ConnectedApps => "section-connected-apps",
             Self::Developer => "section-developer",
+            Self::Plugins => "section-plugins",
         }
     }
 
     pub fn icon(self) -> Icon {
         match self {
-            Self::Profile | Self::Account => Icon::User,
-            Self::DataPrivacy => Icon::Shield,
-            Self::Messaging => Icon::MessageCircle,
+            Self::Profile => Icon::User,
+            Self::Account => Icon::ServerProfile,
+            Self::DataPrivacy => Icon::SettingsPrivacy,
+            Self::Messaging => Icon::ChatShield,
             Self::Notifications => Icon::Bell,
             Self::Nitro => Icon::Nitro,
             Self::ServerBoost => Icon::Boost,
-            Self::Subscriptions => Icon::Crown,
-            Self::GiftInventory => Icon::Gem,
-            Self::Billing => Icon::Store,
+            Self::Subscriptions => Icon::SettingsSubscriptions,
+            Self::GiftInventory => Icon::SettingsGift,
+            Self::Billing => Icon::SettingsBilling,
             Self::VoiceVideo => Icon::Mic,
             Self::Appearance => Icon::Palette,
-            Self::Accessibility => Icon::Eye,
-            Self::System => Icon::Settings,
-            Self::Language => Icon::Clock,
-            Self::ActivityPrivacy => Icon::Gamepad,
-            Self::ConnectedApps => Icon::Link,
-            Self::Developer => Icon::Hash,
+            Self::Accessibility => Icon::Accessibility,
+            Self::System => Icon::Keyboard,
+            Self::Language => Icon::Language,
+            Self::ActivityPrivacy => Icon::UserGamepad,
+            Self::ConnectedApps => Icon::SettingsConnected,
+            Self::Developer => Icon::Code,
+            Self::Plugins => Icon::Settings,
         }
     }
 }

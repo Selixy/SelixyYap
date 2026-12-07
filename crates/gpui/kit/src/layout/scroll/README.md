@@ -13,6 +13,8 @@ Les barres reprennent les classes du client Discord (`scroller*`) :
   lorsque la souris est sur la zone ou pendant un glisser (`:not(:hover)` sur le défilement des
   messages) ; sa piste reste visible : sous un thème client, elle fait 8 px, arrondie, prend
   `--background-mod-muted` (`MUTED_WASH`), sur toute la hauteur.
+- `Scrollbar::AutoFade` (`auto` + `fade`) : `Auto`, visible seulement quand la souris est sur la
+  zone ou pendant un glisser ; la liste des votants d'un sondage (`voters_S9aZ6q`).
 - `Scrollbar::None` : pas de barre.
 
 La poignée mesure au moins 40 px bord compris, ses bouts sont ronds ; sa couleur est celle du

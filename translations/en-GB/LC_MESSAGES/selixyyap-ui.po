@@ -3,6 +3,396 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language: en-GB\n"
 
+msgid "Add Reactions"
+msgstr "Add Reactions"
+
+msgid "Administrator"
+msgstr "Administrator"
+
+msgid "Advanced Permissions"
+msgstr "Advanced Permissions"
+
+msgid "Allow members to change this server's name, switch regions, view all invites, add apps to this server and create and update AutoMod rules."
+msgstr "Allow members to change this server’s name, switch regions, view all invites, add apps to this server and create and update AutoMod rules."
+
+msgid "Allow members to create invite-only threads in this channel."
+msgstr "Allow members to create invite-only threads in this channel."
+
+msgid "Allow members to create invite-only threads."
+msgstr "Allow members to create invite-only threads."
+
+msgid "Allow members to create threads that everyone in a channel can view."
+msgstr "Allow members to create threads that everyone in a channel can view."
+
+msgid "Allow members to create threads that everyone in this channel can view."
+msgstr "Allow members to create threads that everyone in this channel can view."
+
+msgid "Allow members to send messages in text channels and create posts in forum channels."
+msgstr "Allow members to send messages in text channels and create posts in forum channels."
+
+msgid "Allow members to send messages in threads and in posts on forum channels."
+msgstr "Allow members to send messages in threads and in posts on forum channels."
+
+msgid "Allow members to send messages in threads under this channel."
+msgstr "Allow members to send messages in threads under this channel."
+
+msgid "Allows apps that members have added to their account to post messages in this channel. When disabled, the messages will be private."
+msgstr "Allows apps that members have added to their account to post messages in this channel. When disabled, the messages will be private."
+
+msgid "Allows apps that members have added to their account to post messages. When disabled, the messages will be private."
+msgstr "Allows apps that members have added to their account to post messages. When disabled, the messages will be private."
+
+msgid "Allows links that members share to show embedded content in text channels."
+msgstr "Allows links that members share to show embedded content in text channels."
+
+msgid "Allows links that members share to show embedded content in this channel."
+msgstr "Allows links that members share to show embedded content in this channel."
+
+msgid "Allows members to add custom emoji, stickers, and sounds in this server."
+msgstr "Allows members to add custom emojis, stickers and sounds in this server."
+
+msgid "Allows members to add new emoji reactions to a message in this channel. If this permission is disabled, members can still react using any existing reactions on a message."
+msgstr "Allows members to add new emoji reactions to a message in this channel. If this permission is disabled, members can still react using any existing reactions on a message."
+
+msgid "Allows members to add new emoji reactions to a message. If this permission is disabled, members can still react using any existing reactions on a message."
+msgstr "Allows members to add new emoji reactions to a message. If this permission is disabled, members can still react using any existing reactions on a message."
+
+msgid "Allows members to change the nicknames of other members."
+msgstr "Allows members to change the nicknames of other members."
+
+msgid "Allows members to change their own nickname, a custom name for just this server."
+msgstr "Allows members to change their own nickname, a custom name just for this server."
+
+msgid "Allows members to change this channel’s name, description, and text settings. They can also delete the channel."
+msgstr "Allows members to change this channel's name, description and text settings. They can also delete the channel."
+
+msgid "Allows members to change this channel’s permissions."
+msgstr "Allows members to change this channel's permissions."
+
+msgid "Allows members to create and edit voice channel status."
+msgstr "Allows members to create and edit voice channel status."
+
+msgid "Allows members to create new roles and edit or delete roles lower than their highest role. Also allows members to change permissions of individual channels that they have access to."
+msgstr "Allows members to create new roles and edit or delete roles lower than their highest role. Also allows members to change permissions of individual channels that they have access to."
+
+msgid "Allows members to create polls in this channel."
+msgstr "Allows members to create polls in this channel."
+
+msgid "Allows members to create, edit, or delete channels."
+msgstr "Allows members to create, edit or delete channels."
+
+msgid "Allows members to create, edit, or delete webhooks in this channel, which can post messages from other apps or sites."
+msgstr "Allows members to create, edit or delete webhooks, which can post messages from other apps or sites, in this channel."
+
+msgid "Allows members to create, edit, or delete webhooks, which can post messages from other apps or sites into this server."
+msgstr "Allows members to create, edit or delete webhooks, which can post messages from other apps or sites into this server."
+
+msgid "Allows members to deafen other members in voice channels, which means they won’t be able to speak or hear others."
+msgstr "Allows members to deafen other members in voice channels, which means they won't be able to speak or hear others."
+
+msgid "Allows members to delete or remove embeds from messages by other members in this channel."
+msgstr "Allows members to delete or remove embeds from messages by other members in this channel."
+
+msgid "Allows members to delete or remove embeds from messages by other members."
+msgstr "Allows members to delete or remove embeds from messages by other members."
+
+msgid "Allows members to disconnect or move other members between voice channels that the member with this permission has access to."
+msgstr "Allows members to disconnect or move other members between voice channels that the member with this permission has access to."
+
+msgid "Allows members to edit and cancel events."
+msgstr "Allows members to edit and cancel events."
+
+msgid "Allows members to edit or remove custom emoji, stickers, and sounds in this server."
+msgstr "Allows members to edit or remove custom emojis, stickers and sounds in this server."
+
+msgid "Allows members to invite new people to this server via a direct invite link to this channel."
+msgstr "Allows members to invite new people to this server via a direct invite link to this channel."
+
+msgid "Allows members to invite new people to this server."
+msgstr "Allows members to invite new people to this server."
+
+msgid "Allows members to join voice channels and hear others."
+msgstr "Allows members to join voice channels and hear others."
+
+msgid "Allows members to mute other members in voice channels for everyone."
+msgstr "Allows members to mute other members in voice channels for everyone."
+
+msgid "Allows members to permanently ban and delete the message history of other members from this server."
+msgstr "Allows members to permanently ban and delete the message history of other members from this server."
+
+msgid "Allows members to pin or unpin any message in this channel."
+msgstr "Allows members to pin or unpin any message in this channel."
+
+msgid "Allows members to pin or unpin any message."
+msgstr "Allows members to pin or unpin any message."
+
+msgid "Allows members to read previous messages sent in channels. If this permission is disabled, members only see messages sent when they are online. This does not fully apply to threads and forum posts."
+msgstr "Allows members to read previous messages sent in channels. If this permission is disabled, members only see messages sent when they are online. This does not fully apply to threads and forum posts."
+
+msgid "Allows members to read previous messages sent in this channel. If this permission is disabled, members only see messages sent when they are online."
+msgstr "Allows members to read previous messages sent in this channel. If this permission is disabled, members only see messages sent when they are online."
+
+msgid "Allows members to rename, delete, close, and turn on slow mode for threads and posts. They can also view private threads."
+msgstr "Allows members to rename, delete, close and turn on slow mode for threads and posts. They can also view private threads."
+
+msgid "Allows members to rename, delete, close, and turn on slow mode for threads in this channel. They can also view private threads."
+msgstr "Allows members to rename, delete, close and turn on slow mode for threads in this channel. They can also view private threads."
+
+msgid "Allows members to send messages in this channel without being affected by slowmode."
+msgstr "Allows members to send messages in this channel without being affected by slowmode."
+
+msgid "Allows members to send messages in this channel."
+msgstr "Allows members to send messages in this channel."
+
+msgid "Allows members to send messages without being affected by slowmode."
+msgstr "Allows members to send messages without being affected by slowmode."
+
+msgid "Allows members to send sounds from server soundboard."
+msgstr "Allows members to send sounds from server soundboard."
+
+msgid "Allows members to send text-to-speech messages by starting a message with /tts. These messages can be heard by anyone focused on the channel."
+msgstr "Allows members to send text-to-speech messages by starting a message with /tts. These messages can be heard by anyone focused on the channel."
+
+msgid "Allows members to send text-to-speech messages in this channel by starting a message with /tts. These messages can be heard by anyone focused on this channel."
+msgstr "Allows members to send text-to-speech messages in this channel by starting a message with /tts. These messages can be heard by anyone focused on this channel."
+
+msgid "Allows members to send voice messages in this channel. Requires the \"Attach Files\" permission as well."
+msgstr "Allows members to send voice messages in this channel. Requires the ‘Attach Files’ permission as well."
+
+msgid "Allows members to send voice messages."
+msgstr "Allows members to send voice messages."
+
+msgid "Allows members to share their video, screen share, or stream a game in this server."
+msgstr "Allows members to share their video, Screen Share or stream a game in this server."
+
+msgid "Allows members to speak in voice channels by simply talking. If this permission is disabled, members are required to use Push-to-talk. Good for controlling background noise or noisy members."
+msgstr "Allows members to speak in voice channels by simply talking. If this permission is disabled, members are required to use Push-to-talk. Good for controlling background noise or noisy members."
+
+msgid "Allows members to talk in voice channels. If this permission is disabled, members are default muted until somebody with the “Mute Members” permission un-mutes them."
+msgstr "Allows members to talk in voice channels. If this permission is disabled, members are default muted until somebody with the 'Mute Members' permission unmutes them."
+
+msgid "Allows members to upload files or media in text channels."
+msgstr "Allows members to upload files or media in text channels."
+
+msgid "Allows members to upload files or media in this channel."
+msgstr "Allows members to upload files or media in this channel."
+
+msgid "Allows members to use @everyone (everyone in the server) or @here (only online members in that channel). They can also @mention all roles, even if the role’s “Allow anyone to mention this role” permission is disabled."
+msgstr "Allows members to use @everyone (everyone in the server) or @here (only online members in that channel). They can also @mention all roles, even if the role's 'Allow anyone to mention this role' permission is disabled."
+
+msgid "Allows members to use @everyone or @here (only online members) in this channel. They can also @mention all roles in this channel, even if the role’s “Allow anyone to mention this role” permission is disabled."
+msgstr "Allows members to use @everyone or @here (only online members) in this channel. They can also @mention all roles in this channel, even if the role's 'Allow anyone to mention this role' permission is disabled."
+
+msgid "Allows members to use Activities in this channel."
+msgstr "Allows members to use Activities in this channel."
+
+msgid "Allows members to use commands from applications in this channel, including slash commands and context menu commands."
+msgstr "Allows members to use commands from applications in this channel, including slash commands and context menu commands."
+
+msgid "Allows members to use commands from applications, including slash commands and context menu commands."
+msgstr "Allows members to use commands from applications, including slash commands and context menu commands."
+
+msgid "Allows members to use emoji from other servers in this channel, if they’re a Discord Nitro member."
+msgstr "Allows members to use emojis from other servers in this channel if they're a Discord Nitro member."
+
+msgid "Allows members to use emoji from other servers, if they’re a Discord Nitro member."
+msgstr "Allows members to use emojis from other servers if they're a Discord Nitro member."
+
+msgid "Allows members to use sounds from other servers, if they're a Discord Nitro member."
+msgstr "Allows members to use sounds from other servers if they’re a Discord Nitro member."
+
+msgid "Allows members to use stickers from other servers in this channel, if they’re a Discord Nitro member."
+msgstr "Allows members to use stickers from other servers in this channel if they're a Discord Nitro member."
+
+msgid "Allows members to use stickers from other servers, if they’re a Discord Nitro member."
+msgstr "Allows members to use stickers from other servers if they're a Discord Nitro member."
+
+msgid "Allows members to view a record of who made which changes in this server."
+msgstr "Allows members to view a record of who made which changes in this server."
+
+msgid "Allows members to view channels by default (excluding private channels)."
+msgstr "Allows members to view channels by default (excluding private channels)."
+
+msgid "Allows members to view this channel by default."
+msgstr "Allows members to view this channel by default."
+
+msgid "Allows members to view this channel by default. Disabling this for @everyone will make this channel private."
+msgstr "Allows members to view this channel by default. Disabling this for @everyone will make this channel private."
+
+msgid "Apps Permissions"
+msgstr "Apps Permissions"
+
+msgid "Ban Members"
+msgstr "Ban Members"
+
+msgid "Bypass Slowmode"
+msgstr "Bypass Slowmode"
+
+msgid "Change Nickname"
+msgstr "Change Nickname"
+
+msgid "Connect"
+msgstr "Connect"
+
+msgid "Create Expressions"
+msgstr "Create Expressions"
+
+msgid "Create Polls"
+msgstr "Create Polls"
+
+msgid "Create Private Threads"
+msgstr "Create Private Threads"
+
+msgid "Create Public Threads"
+msgstr "Create Public Threads"
+
+msgid "Deafen Members"
+msgstr "Deafen Members"
+
+msgid "Embed Links"
+msgstr "Embed Links"
+
+msgid "Events Permissions"
+msgstr "Events Permissions"
+
+msgid "General Channel Permissions"
+msgstr "General Channel Permissions"
+
+msgid "General Server Permissions"
+msgstr "General Server Permissions"
+
+msgid "Joined Discord (Newest first)"
+msgstr "Joined Discord (Newest first)"
+
+msgid "Joined Discord (Oldest first)"
+msgstr "Joined Discord (Oldest first)"
+
+msgid "Kick will remove other members from this server. Kicked members will be able to rejoin if they have another invite. If the server enables Member Requirements, this permission enables the ability to approve or reject members who request to join."
+msgstr "Kick will remove other members from this server. Kicked members will be able to re-join if they have another invite. If the server enables Member Requirements, this permission enables the ability to approve or reject members who request to join."
+
+msgid "Kick, Approve, and Reject Members"
+msgstr "Kick, Approve and Reject Members"
+
+msgid "Manage Channel"
+msgstr "Manage Channel"
+
+msgid "Manage Channels"
+msgstr "Manage Channels"
+
+msgid "Manage Events"
+msgstr "Manage Events"
+
+msgid "Manage Expressions"
+msgstr "Manage Expressions"
+
+msgid "Manage Nicknames"
+msgstr "Manage Nicknames"
+
+msgid "Manage Permissions"
+msgstr "Manage Permissions"
+
+msgid "Manage Server"
+msgstr "Manage Server"
+
+msgid "Manage Threads"
+msgstr "Manage Threads"
+
+msgid "Manage Threads and Posts"
+msgstr "Manage Threads and Posts"
+
+msgid "Manage Webhooks"
+msgstr "Manage Webhooks"
+
+msgid "Member Since (Newest first)"
+msgstr "Member Since (Newest first)"
+
+msgid "Member Since (Oldest first)"
+msgstr "Member Since (Oldest first)"
+
+msgid "Membership Permissions"
+msgstr "Membership Permissions"
+
+msgid "Move Members"
+msgstr "Move Members"
+
+msgid "Mute Members"
+msgstr "Mute Members"
+
+msgid "Pin Messages"
+msgstr "Pin Messages"
+
+msgid "Read Message History"
+msgstr "Read Message History"
+
+msgid "Send Messages"
+msgstr "Send Messages"
+
+msgid "Send Messages and Create Posts"
+msgstr "Send Messages and Create Posts"
+
+msgid "Send Messages in Threads"
+msgstr "Send Messages in Threads"
+
+msgid "Send Messages in Threads and Posts"
+msgstr "Send Messages in Threads and Posts"
+
+msgid "Send Text-to-Speech Messages"
+msgstr "Send Text-to-speech Messages"
+
+msgid "Send Voice Messages"
+msgstr "Send Voice Messages"
+
+msgid "Set Voice Channel Status"
+msgstr "Set Voice Channel Status"
+
+msgid "Speak"
+msgstr "Speak"
+
+msgid "Text Channel Permissions"
+msgstr "Text Channel Permissions"
+
+msgid "Timeout Members"
+msgstr "Time out members"
+
+msgid "Use Activities"
+msgstr "Use Activities"
+
+msgid "Use External Apps"
+msgstr "Use External Apps"
+
+msgid "Use External Emoji"
+msgstr "Use External Emojis"
+
+msgid "Use External Sounds"
+msgstr "Use External Sounds"
+
+msgid "Use Soundboard"
+msgstr "Use Soundboard"
+
+msgid "Use Voice Activity"
+msgstr "Use Voice Activity"
+
+msgid "View Audit Log"
+msgstr "View Audit Log"
+
+msgid "View Channel"
+msgstr "View Channel"
+
+msgid "View Channels"
+msgstr "View Channels"
+
+msgid "Voice Channel Permissions"
+msgstr "Voice Channel Permissions"
+
+msgid "When you put a user in timeout they will not be able to send messages in chat, reply within threads, react to messages, or speak in voice or Stage channels."
+msgstr "When you put a user in time-out they will not be able to send messages in chat, reply within threads, react to messages or speak in voice or stage channels."
+
+msgid "account.active_account"
+msgstr "Active account"
+
+msgid "account.add_an_account"
+msgstr "Add an account"
+
 msgid "account.input_options"
 msgstr "Input options"
 
@@ -21,6 +411,12 @@ msgstr "Join calls unmuted"
 msgid "account.local_only"
 msgstr "Local only"
 
+msgid "account.log_out"
+msgstr "Log out"
+
+msgid "account.manage_accounts"
+msgstr "Manage Accounts"
+
 msgid "account.offline_sync_paused"
 msgstr "Offline, sync paused"
 
@@ -29,6 +425,9 @@ msgstr "Output options"
 
 msgid "account.settings"
 msgstr "Settings"
+
+msgid "account.switch_accounts"
+msgstr "Switch Accounts"
 
 msgid "active_now.0_1_2_elapsed"
 msgstr "{0}:{1}:{2} elapsed"
@@ -217,7 +616,7 @@ msgid "call.device.device"
 msgstr "{} Device"
 
 msgid "call.device.input"
-msgstr "Input"
+msgstr "Input Device"
 
 msgid "call.device.input_level"
 msgstr "INPUT LEVEL"
@@ -241,7 +640,7 @@ msgid "call.device.not_connected"
 msgstr "{} (not connected)"
 
 msgid "call.device.output"
-msgstr "Output"
+msgstr "Output Device"
 
 msgid "call.device.system_default"
 msgstr "System default"
@@ -307,7 +706,7 @@ msgid "call.dock.end_to_end_encrypted"
 msgstr "{} · End-to-end encrypted"
 
 msgid "call.dock.joining_voice"
-msgstr "Joining voice..."
+msgstr "RTC Connecting"
 
 msgid "call.dock.leaving_voice"
 msgstr "Leaving voice..."
@@ -316,7 +715,7 @@ msgid "call.dock.preview_voice"
 msgstr "Preview voice"
 
 msgid "call.dock.reconnecting_voice"
-msgstr "Reconnecting voice..."
+msgstr "RTC Connecting"
 
 msgid "call.dock.sample"
 msgstr "{} · Sample"
@@ -340,10 +739,10 @@ msgid "call.dock.turn_on_noise_suppression"
 msgstr "Turn on noise suppression"
 
 msgid "call.dock.voice_connected"
-msgstr "Voice connected"
+msgstr "Voice Connected"
 
 msgid "call.dock.voice_disconnected"
-msgstr "Voice disconnected"
+msgstr "Voice Disconnected"
 
 msgid "call.is"
 msgstr "{} is"
@@ -385,7 +784,7 @@ msgid "call.person.stream_volume"
 msgstr "Stream volume"
 
 msgid "call.person.user_volume"
-msgstr "User volume"
+msgstr "User Volume"
 
 msgid "call.share.cameras"
 msgstr "CAMERAS"
@@ -555,14 +954,23 @@ msgstr "Shorter slowmode"
 msgid "channel_settings.slowmode"
 msgstr "SLOWMODE"
 
+msgid "channel_settings.slowmode_1h"
+msgstr "1 hour"
+
+msgid "channel_settings.slowmode_2h"
+msgstr "2 hours"
+
+msgid "channel_settings.slowmode_6h"
+msgstr "6 hours"
+
 msgid "channel_settings.sync_now"
 msgstr "Sync Now"
 
 msgid "channel_settings.use_permissions_to_customize_who_can_do"
-msgstr "Use permissions to customize who can do what in this category."
+msgstr "Use permissions to customise who can do what in this category."
 
 msgid "channel_settings.use_permissions_to_customize_who_can_do_2"
-msgstr "Use permissions to customize who can do what in this channel."
+msgstr "Use permissions to customise who can do what in this channel."
 
 msgid "channel_settings.users_will_need_to_confirm_they_are_of_o"
 msgstr "Users will need to confirm they are of over legal age to view the content in this channel. Age-restricted channels are exempt from the explicit content filter."
@@ -670,7 +1078,7 @@ msgid "common.cancel"
 msgstr "Cancel"
 
 msgid "common.category_name"
-msgstr "CATEGORY NAME"
+msgstr "Category Name"
 
 msgid "common.change_avatar"
 msgstr "Change Avatar"
@@ -688,7 +1096,7 @@ msgid "common.channel"
 msgstr "Channel"
 
 msgid "common.channel_name"
-msgstr "CHANNEL NAME"
+msgstr "Channel Name"
 
 msgid "common.channels"
 msgstr "CHANNELS"
@@ -745,7 +1153,7 @@ msgid "common.default"
 msgstr "Default"
 
 msgid "common.default_permissions"
-msgstr "Default Permissions"
+msgstr "Default permissions"
 
 msgid "common.delete"
 msgstr "Delete"
@@ -1227,8 +1635,11 @@ msgstr "Mention the person you reply to"
 msgid "composer.message"
 msgstr "Message #{}"
 
+msgid "composer.more_message_options"
+msgstr "More message options"
+
 msgid "composer.more_options"
-msgstr "more options"
+msgstr "More options"
 
 msgid "composer.off"
 msgstr "@ Off"
@@ -1245,20 +1656,38 @@ msgstr "Open sticker picker"
 msgid "composer.paste"
 msgstr "Paste"
 
+msgid "composer.paste_plain"
+msgstr "Paste as Plain Text"
+
 msgid "composer.replying_to_0_1"
 msgstr "Replying to {0}: {1}"
 
 msgid "composer.select_all"
 msgstr "Select all"
 
+msgid "composer.send_message_button"
+msgstr "Send Message Button"
+
 msgid "composer.sending_is_locked_until_this_device_is_v"
 msgstr "Sending is locked until this device is verified."
+
+msgid "composer.slash_commands"
+msgstr "Slash Commands"
+
+msgid "composer.spell_languages"
+msgstr "Languages"
+
+msgid "composer.spellcheck"
+msgstr "Spellcheck"
 
 msgid "composer.unencrypted_room_reading_only_in_this_bu"
 msgstr "Unencrypted room. Reading only in this build."
 
 msgid "composer.upload_a_file"
 msgstr "Upload a File"
+
+msgid "composer.use_apps"
+msgstr "Use Apps"
 
 msgid "composer.wants_to_message_you"
 msgstr "{} wants to message you"
@@ -1268,6 +1697,156 @@ msgstr "You do not have permission to send messages in this channel."
 
 msgid "composer.you_re_timed_out_in_this_server_until"
 msgstr "You're timed out in this server until {}."
+
+msgid "connecting.connection_problems_let_us_know"
+msgstr "Connection problems? Let us know!"
+
+msgid "connecting.did_you_know"
+msgstr "Did you know"
+
+msgid "connecting.tip.a_red_mic_icon_means_that"
+msgstr "A red mic icon means that person has been muted by a server admin."
+
+msgid "connecting.tip.adjust_color_saturation_in_accessibility_settings"
+msgstr "Adjust colour saturation in Accessibility Settings."
+
+msgid "connecting.tip.change_each_participants_volume_by_right"
+msgstr "Change each participant's volume by right-clicking them in a call."
+
+msgid "connecting.tip.change_text_to_speech_speed_in"
+msgstr "Change Text-to-Speech speed in Accessibility Settings."
+
+msgid "connecting.tip.characters_like_and_will_narrow_quick"
+msgstr "Characters like @, #, ! and * will narrow Quick Switcher results."
+
+msgid "connecting.tip.click_a_server_name_in_the"
+msgstr "Click a server name in the emoji picker to hide that server's emojis."
+
+msgid "connecting.tip.click_the_compass_in_your_server"
+msgstr "Click the compass in your server list to find new servers."
+
+msgid "connecting.tip.click_your_avatar_in_the_lower"
+msgstr "Click your avatar in the lower-left corner to set a custom status."
+
+msgid "connecting.tip.customize_discords_appearance_in_the_user"
+msgstr "Customise Discord's appearance in the user settings menu."
+
+msgid "connecting.tip.discord_started_as_a_game_company"
+msgstr "Discord started as a game company making a mobile game called Fates Forever."
+
+msgid "connecting.tip.discord_was_almost_called_bonfire_before"
+msgstr "Discord was almost called Bonfire before we picked our name. It was meant to be nice and cosy."
+
+msgid "connecting.tip.discord_was_almost_called_wyvern_before"
+msgstr "Discord was almost called Wyvern before we picked our name. Not too proud of that one."
+
+msgid "connecting.tip.discords_official_birthday_is_may_13"
+msgstr "Discord's official birthday is 13th May 2015."
+
+msgid "connecting.tip.drag_and_drop_servers_on_top"
+msgstr "Drag and drop servers on top of each other to create server folders."
+
+msgid "connecting.tip.group_dms_can_have_up_to"
+msgstr "Group DMs can have up to ten members."
+
+msgid "connecting.tip.hide_muted_channels_in_a_server"
+msgstr "Hide muted channels in a server by right-clicking the server name."
+
+msgid "connecting.tip.highlight_text_in_your_chat_bar"
+msgstr "Highlight text in your chat bar to bold, use italics and more."
+
+msgid "connecting.tip.hover_a_gif_and_click_the"
+msgstr "Hover a GIF and click the star to save it to your favourites."
+
+msgid "connecting.tip.in_discords_early_days_light_theme"
+msgstr "In Discord's early days, light theme was the only theme. Dark theme didn't arrive until August 2015."
+
+msgid "connecting.tip.in_the_ancient_days_discord_started"
+msgstr "In the ancient days, Discord started as a browser-only app."
+
+msgid "connecting.tip.link_your_favorite_social_media_accounts"
+msgstr "Link your favourite social media accounts in the connections settings."
+
+msgid "connecting.tip.make_images_accessible_to_everyone_add"
+msgstr "Make images accessible to everyone. Add a description on upload."
+
+msgid "connecting.tip.make_roles_with_unique_colors_easier"
+msgstr "Make roles with unique colours easier to read in Accessibility Settings."
+
+msgid "connecting.tip.no_keyboard_enable_the_send_message"
+msgstr "No keyboard? Enable the Send Message button in Appearance Settings to chat."
+
+msgid "connecting.tip.our_mascot_wumpus_was_originally_created"
+msgstr "Our mascot, Wumpus, was originally created as a character with no friends :("
+
+msgid "connecting.tip.our_old_partner_mascot_was_an"
+msgstr "Our old partner mascot was an elf named Springle. He recently retired."
+
+msgid "connecting.tip.pick_light_or_dark_theme_in"
+msgstr "Pick light or dark theme in Appearance Settings."
+
+msgid "connecting.tip.right_click_to_pin_messages_in"
+msgstr "Right click to pin messages in a channel or DM to save them for later."
+
+msgid "connecting.tip.scale_chat_font_size_in_accessibility"
+msgstr "Scale chat font size in Accessibility Settings."
+
+msgid "connecting.tip.share_what_youre_playing_by_using"
+msgstr "Share what you're playing by using the game activity settings."
+
+msgid "connecting.tip.the_character_on_our_404_page"
+msgstr "The character on our 404 page is a robot hamster named Nelly."
+
+msgid "connecting.tip.the_top_most_role_for_a"
+msgstr "The top-most role for a user defines that user's colour."
+
+msgid "connecting.tip.there_are_a_bunch_of_hidden"
+msgstr "There are a bunch of hidden 'Easter Eggs' in the app that happen when you click certain things..."
+
+msgid "connecting.tip.theres_a_very_small_and_we"
+msgstr "There's a very small – and we mean small – chance you can get a secret ringtone when calling someone. Good luck!"
+
+msgid "connecting.tip.turn_off_animations_with_reduced_motion"
+msgstr "Turn off animations with Reduced Motion in Accessibility Settings."
+
+msgid "connecting.tip.type_a_plus_sign_before_an"
+msgstr "Type a plus sign before an emoji name to turn it into a reaction."
+
+msgid "connecting.tip.type_gif_anything_to_find_a"
+msgstr "Type /gif + anything to find a GIF for that topic!"
+
+msgid "connecting.tip.we_came_up_with_the_idea"
+msgstr "We came up with the idea of Discord Nitro over morning breakfast potatoes."
+
+msgid "connecting.tip.you_can_create_channel_categories_to"
+msgstr "You can create channel categories to group and organise your channels."
+
+msgid "connecting.tip.you_can_drag_and_drop_files"
+msgstr "You can drag and drop files onto Discord to upload them."
+
+msgid "connecting.tip.you_can_join_up_to_100"
+msgstr "You can join up to 100 servers, and up to 200 servers with Nitro!"
+
+msgid "connecting.tip.you_can_temporarily_mute_a_server"
+msgstr "You can temporarily mute a server or channel by right-clicking it."
+
+msgid "connecting.tip.you_can_type_nick_to_quickly"
+msgstr "You can type /nick to quickly change your nickname in a server."
+
+msgid "connecting.tip.you_can_type_tableflip_and_unflip"
+msgstr "You can type /tableflip and /unflip to spice up your messages."
+
+msgid "connecting.tip.you_can_type_to_view_bot"
+msgstr "You can type / to view bot commands and other built-in commands"
+
+msgid "connecting.tip.you_can_use_streamer_mode_to"
+msgstr "You can use Streamer Mode to hide personal details while streaming."
+
+msgid "connecting.tweet_us"
+msgstr "Tweet Us"
+
+msgid "contacts.add.description"
+msgstr "You can add friends with their Discord usernames."
 
 msgid "contacts.archives.nothing_archived"
 msgstr "Nothing archived"
@@ -1340,6 +1919,9 @@ msgstr "Open {}"
 
 msgid "contacts.header.blocked"
 msgstr "Blocked"
+
+msgid "contacts.header.new_group_dm"
+msgstr "New Group DM"
 
 msgid "contacts.header.pending"
 msgstr "Pending"
@@ -1455,6 +2037,9 @@ msgstr "Travel & places"
 msgid "forum.add_tags"
 msgstr "Add tags"
 
+msgid "forum.date_posted"
+msgstr "Date posted"
+
 msgid "forum.enter_a_message"
 msgstr "Enter a message..."
 
@@ -1496,6 +2081,12 @@ msgstr "Select up to 5 tags"
 
 msgid "forum.show_post_guidelines"
 msgstr "Show post guidelines"
+
+msgid "forum.sort_and_view"
+msgstr "Sort & view"
+
+msgid "forum.sort_by"
+msgstr "Sort By"
 
 msgid "forum.tags"
 msgstr "TAGS"
@@ -1556,7 +2147,7 @@ msgid "gradient.citrus_sherbert"
 msgstr "Citrus Sherbert"
 
 msgid "gradient.cotton_candy"
-msgstr "Cotton Candy"
+msgstr "Candyfloss"
 
 msgid "gradient.crimson_moon"
 msgstr "Crimson Moon"
@@ -1699,6 +2290,9 @@ msgstr "OLDER THREADS"
 msgid "header_popovers.pinned_messages"
 msgstr "Pinned Messages"
 
+msgid "header_popovers.protip"
+msgstr "Protip:"
+
 msgid "header_popovers.search_for_thread_name"
 msgstr "Search for Thread Name"
 
@@ -1709,22 +2303,25 @@ msgid "header_popovers.started_by"
 msgstr "Started by"
 
 msgid "header_popovers.stay_focused_on_a_conversation_with_a_th"
-msgstr "Stay focused on a conversation with a thread - a temporary text channel."
+msgstr "Stay focused on a conversation with a thread – a temporary text channel."
 
 msgid "header_popovers.there_are_no_threads"
 msgstr "There are no threads."
 
 msgid "header_popovers.this_channel_doesn_t_have_any_pinned_mes"
-msgstr "This channel doesn't have any pinned messages yet."
+msgstr "This channel doesn't have any\npinned messages... yet."
 
 msgid "header_popovers.this_conversation_doesn_t_have_any_pinne"
-msgstr "This conversation doesn't have any pinned messages yet."
+msgstr "This direct message doesn't have\nany pinned messages... yet."
 
 msgid "header_popovers.this_group_has_no_room_for_more"
 msgstr "This group has no room for more."
 
 msgid "header_popovers.type_the_name_of_a_friend"
 msgstr "Type the name of a friend"
+
+msgid "header_popovers.users_with_pin_messages_can_pin_from_menu"
+msgstr "Users with the ‘Pin Messages’ permission can pin a message from its context menu."
 
 msgid "i18n.i18n_i18n_day"
 msgstr "i18n.i18n_day"
@@ -1756,17 +2353,23 @@ msgstr "SelixyYap hasn't seen anyone with this role yet."
 msgid "info_cards.their_nickname"
 msgstr "THEIR NICKNAME"
 
+msgid "keybinds.any_key"
+msgstr "Any Key"
+
+msgid "keybinds.escape"
+msgstr "Esc"
+
 msgid "keybinds.hold_to_temporarily_disable_your_microph"
-msgstr "Hold to temporarily disable your microphone while in Voice Activity mode."
+msgstr "Hold to temporarily disable your microphone while in voice activity mode."
 
 msgid "keybinds.hold_to_temporarily_enable_your_micropho"
-msgstr "Hold to temporarily enable your microphone while in Push to Talk mode."
+msgstr "Hold to temporarily enable your microphone while in Push-to-talk mode."
 
 msgid "keybinds.push_to_mute"
-msgstr "Push to Mute"
+msgstr "Push-to-mute"
 
 msgid "keybinds.push_to_talk_normal"
-msgstr "Push to Talk (Normal)"
+msgstr "Push-to-talk (Normal)"
 
 msgid "keybinds.this_action_doesn_t_do_anything_please_c"
 msgstr "This action doesn't do anything! Please choose one from the drop down."
@@ -1778,7 +2381,7 @@ msgid "keybinds.toggle_mute"
 msgstr "Toggle Mute"
 
 msgid "keybinds.toggle_to_switch_between_push_to_talk_an"
-msgstr "Toggle to switch between Push To Talk and Voice Activity mode."
+msgstr "Toggle to switch between Push-to-talk and Voice Activity mode."
 
 msgid "keybinds.toggle_vad"
 msgstr "Toggle VAD"
@@ -1787,7 +2390,7 @@ msgid "keybinds.toggle_your_microphone_s_transmission_on"
 msgstr "Toggle your microphone's transmission on and off."
 
 msgid "keybinds.toggle_your_speaker_s_playback_on_and_of"
-msgstr "Toggle your speaker's playback on and off. Also disables your microphone while deafened."
+msgstr "Toggle your speaker’s playback on and off. Also disables your microphone while deafened."
 
 msgid "keybinds.unassigned"
 msgstr "Unassigned"
@@ -1843,9 +2446,6 @@ msgstr "Most played: {}h"
 msgid "members.no_one_else_has_joined_yet"
 msgstr "No one else has joined yet."
 
-msgid "members.show_activity_cards"
-msgstr "Show Activity Cards"
-
 msgid "members.tracks_this_week"
 msgstr "{} tracks this week"
 
@@ -1864,14 +2464,23 @@ msgstr "Copy selection"
 msgid "menus.copy_text"
 msgstr "Copy text"
 
+msgid "menus.create_thread"
+msgstr "Create Thread"
+
 msgid "menus.delete_message"
-msgstr "Delete message"
+msgstr "Delete Message"
 
 msgid "menus.edit_message"
 msgstr "Edit message"
 
+msgid "menus.forward"
+msgstr "Forward"
+
 msgid "menus.pin_message"
-msgstr "Pin message"
+msgstr "Pin Message"
+
+msgid "menus.report_message"
+msgstr "Report Message"
 
 msgid "menus.unpin_message"
 msgstr "Unpin message"
@@ -1905,6 +2514,9 @@ msgstr "Blocked message."
 
 msgid "message.blocked_user"
 msgstr "Blocked user"
+
+msgid "message.cancel_upload"
+msgstr "Cancel upload"
 
 msgid "message.dismiss_message"
 msgstr "Dismiss message"
@@ -2049,6 +2661,12 @@ msgstr "Use your password"
 msgid "mfa.verify_with_something_else"
 msgstr "Verify with something else"
 
+msgid "new_dm.create_dm"
+msgstr "Create DM"
+
+msgid "notice.voice_disconnected_elsewhere"
+msgstr "Your voice has been disconnected because you connected at another location."
+
 msgid "person_menu.ban"
 msgstr "Ban {}"
 
@@ -2083,7 +2701,7 @@ msgid "person_menu.don_t_delete_any"
 msgstr "Don't delete any"
 
 msgid "person_menu.enjoy_this_moment_then_jump_in_when_you"
-msgstr "Enjoy this moment. Then jump in when you're ready."
+msgstr "Enjoy this moment. Then jump in when you’re ready."
 
 msgid "person_menu.everyone_in_this_server_sees_it_leave_it"
 msgstr "Everyone in this server sees it. Leave it empty to go by your name."
@@ -2151,6 +2769,12 @@ msgstr "You'll need to send {} a friend request to be friends again."
 msgid "picker.emoji.find_an_emoji"
 msgstr "Find an emoji"
 
+msgid "picker.emoji.find_the_perfect_emoji"
+msgstr "Find the perfect emoji"
+
+msgid "picker.emoji.find_the_perfect_reaction"
+msgstr "Find the perfect reaction"
+
 msgid "picker.emoji.frequently_used"
 msgstr "Frequently Used"
 
@@ -2171,7 +2795,7 @@ msgstr "Click the star in the corner of a GIF to favorite it. \\
                                 Favorites will show up here!"
 
 msgid "picker.gifs.no_favorite_gifs_match_your_search"
-msgstr "No favorite GIFs match your search."
+msgstr "No favourite GIFs match your search."
 
 msgid "picker.gifs.no_gifs_match_your_search"
 msgstr "No GIFs match your search."
@@ -2230,14 +2854,26 @@ msgstr "Cancel friend request"
 msgid "place_menus.change_friend_nickname"
 msgstr "Change friend nickname"
 
-msgid "place_menus.change_nickname"
-msgstr "Change nickname"
+msgid "place_menus.close_all_folders"
+msgstr "Close All Folders"
 
 msgid "place_menus.close_dm"
 msgstr "Close DM"
 
+msgid "place_menus.collapse_all_categories"
+msgstr "Collapse All Categories"
+
+msgid "place_menus.collapse_category"
+msgstr "Collapse Category"
+
 msgid "place_menus.context_menu"
 msgstr "Context Menu"
+
+msgid "place_menus.copy_category_id"
+msgstr "Copy Category ID"
+
+msgid "place_menus.copy_channel_id"
+msgstr "Copy Channel ID"
 
 msgid "place_menus.copy_id"
 msgstr "Copy ID"
@@ -2245,8 +2881,23 @@ msgstr "Copy ID"
 msgid "place_menus.copy_link"
 msgstr "Copy link"
 
+msgid "place_menus.copy_server_icon_link"
+msgstr "Copy Server Icon Image Link"
+
+msgid "place_menus.copy_server_id"
+msgstr "Copy Server ID"
+
+msgid "place_menus.copy_server_info"
+msgstr "Copy Server Info"
+
+msgid "place_menus.copy_user_id"
+msgstr "Copy User ID"
+
 msgid "place_menus.create_category"
 msgstr "Create category"
+
+msgid "place_menus.create_event"
+msgstr "Create Event"
 
 msgid "place_menus.create_text_channel"
 msgstr "Create text channel"
@@ -2273,10 +2924,10 @@ msgid "place_menus.edit_server_profile"
 msgstr "Edit server profile"
 
 msgid "place_menus.for_15_minutes"
-msgstr "For 15 minutes"
+msgstr "For 15 Minutes"
 
 msgid "place_menus.for_1_hour"
-msgstr "For 1 hour"
+msgstr "For 1 Hour"
 
 msgid "place_menus.for_hours"
 msgstr "For {} hours"
@@ -2288,7 +2939,7 @@ msgid "place_menus.happening_now"
 msgstr "Happening now"
 
 msgid "place_menus.hide_muted_channels"
-msgstr "Hide muted channels"
+msgstr "Hide Muted Channels"
 
 msgid "place_menus.invite_to_channel"
 msgstr "Invite to channel"
@@ -2314,6 +2965,9 @@ msgstr "Leave thread"
 msgid "place_menus.mark_as_read"
 msgstr "Mark as read"
 
+msgid "place_menus.mark_folder_as_read"
+msgstr "Mark Folder as Read"
+
 msgid "place_menus.mention"
 msgstr "Mention"
 
@@ -2321,13 +2975,16 @@ msgid "place_menus.move_to"
 msgstr "Move to"
 
 msgid "place_menus.mute_category"
-msgstr "Mute category"
+msgstr "Mute Category"
 
 msgid "place_menus.mute_channel"
-msgstr "Mute channel"
+msgstr "Mute Channel"
+
+msgid "place_menus.mute_conversation"
+msgstr "Mute Conversation"
 
 msgid "place_menus.mute_server"
-msgstr "Mute server"
+msgstr "Mute Server"
 
 msgid "place_menus.mute_soundboard"
 msgstr "Mute Soundboard"
@@ -2343,6 +3000,9 @@ msgstr "Nothing"
 
 msgid "place_menus.pin_channel_to_top"
 msgstr "Pin channel to top"
+
+msgid "place_menus.privacy_settings"
+msgstr "Privacy Settings"
 
 msgid "place_menus.profile"
 msgstr "Profile"
@@ -2363,7 +3023,7 @@ msgid "place_menus.show_all_channels"
 msgstr "Show all channels"
 
 msgid "place_menus.start_call"
-msgstr "Start call"
+msgstr "Start Call"
 
 msgid "place_menus.stop_downloading_media_automatically"
 msgstr "Stop downloading media automatically"
@@ -2381,13 +3041,16 @@ msgid "place_menus.unfollow_channel_category"
 msgstr "Unfollow channel category"
 
 msgid "place_menus.unmute_category"
-msgstr "Unmute category"
+msgstr "Unmute Category"
 
 msgid "place_menus.unmute_channel"
-msgstr "Unmute channel"
+msgstr "Unmute Channel"
+
+msgid "place_menus.unmute_conversation"
+msgstr "Unmute Conversation"
 
 msgid "place_menus.unmute_server"
-msgstr "Unmute server"
+msgstr "Unmute Server"
 
 msgid "place_menus.unpin_channel"
 msgstr "Unpin channel"
@@ -2399,7 +3062,7 @@ msgid "place_menus.use_category_default"
 msgstr "Use category default"
 
 msgid "place_menus.use_server_default"
-msgstr "Use server default"
+msgstr "Use Server Default"
 
 msgid "playback.pause"
 msgstr "pause"
@@ -2421,12 +3084,6 @@ msgstr "This program is too large for a plugin."
 
 msgid "plugins.import.this_zip_doesn_t_hold_a_known_plugin_s_p"
 msgstr "This ZIP doesn't hold a known plugin's program."
-
-msgid "plugins.locate.not_found_build_the_plugin_cargo_build_r"
-msgstr "Not found. Build the plugin (cargo build --release), then put its binary next to SelixyYap, in the folder below, or on your PATH, and press Add again."
-
-msgid "plugins.word_suggestions_while_you_type_offline"
-msgstr "Word suggestions while you type, offline."
 
 msgid "polls.1m_left"
 msgstr "< 1m left"
@@ -2470,6 +3127,21 @@ msgstr "View original message to interact"
 msgid "polls.vote"
 msgstr "Vote"
 
+msgid "preview.channel.announcements"
+msgstr "announcements"
+
+msgid "preview.channel.games"
+msgstr "games"
+
+msgid "preview.channel.general"
+msgstr "general"
+
+msgid "preview.poll.racing"
+msgstr "Racing"
+
+msgid "preview.you"
+msgstr "You"
+
 msgid "profile.activity.elapsed"
 msgstr "{} elapsed"
 
@@ -2507,13 +3179,13 @@ msgid "profile.card.add_your_pronouns"
 msgstr "Add your pronouns"
 
 msgid "profile.card.bio"
-msgstr "Bio"
+msgstr "About Me"
 
 msgid "profile.card.customize_your_profile_for_every_server"
-msgstr "Customize your profile for every server, from avatar decorations to bios. Only with Nitro."
+msgstr "Customise your profile for every server, from avatar decorations to bios. Only with Nitro."
 
 msgid "profile.card.don_t_forget_to_save_your_changes"
-msgstr "Don't forget to save your changes!"
+msgstr "Don’t forget to save your changes!"
 
 msgid "profile.card.make_unique_profiles_for_each_server"
 msgstr "Make unique profiles for each server"
@@ -2534,7 +3206,7 @@ msgid "profile.card.too_long_by"
 msgstr "Too long by {}"
 
 msgid "profile.card.upgrade_nitro"
-msgstr "Upgrade Nitro"
+msgstr "Upgrade to Nitro"
 
 msgid "profile.card.you_can_use_markdown_and_links_if_you_d"
 msgstr "You can use markdown and links if you'd like."
@@ -2550,6 +3222,21 @@ msgstr "Not a colour"
 
 msgid "profile.couldn_t_load_the_board"
 msgstr "Couldn't load the board."
+
+msgid "profile.editor.avatar_decoration"
+msgstr "Avatar & Decoration"
+
+msgid "profile.editor.effect_frame"
+msgstr "Profile Effect & Frame"
+
+msgid "profile.editor.main_profile"
+msgstr "Main Profile"
+
+msgid "profile.editor.unsaved_changes"
+msgstr "Careful – you have unsaved changes!"
+
+msgid "profile.face.game_collection"
+msgstr "Game Collection"
 
 msgid "profile.full.adding_more_from_selixyyap_is_coming_soo"
 msgstr "Adding more from SelixyYap is coming soon."
@@ -2570,7 +3257,7 @@ msgid "profile.full.doesn_t_have_any_activity_to_share_here"
 msgstr "{} doesn't have any activity to share here"
 
 msgid "profile.full.favorite_game"
-msgstr "Favorite Game"
+msgstr "Favourite Game"
 
 msgid "profile.full.games_i_like"
 msgstr "Games I Like"
@@ -2579,10 +3266,10 @@ msgid "profile.full.games_in_rotation"
 msgstr "Games in Rotation"
 
 msgid "profile.full.looks_like_this_profile_is_still_a_work"
-msgstr "Looks like this profile is still a work in progress - send them a message to say hi!"
+msgstr "Looks like this profile is still a work in progress – send them a message to say hi!"
 
 msgid "profile.full.no_mutual_friends_yet_perfect_time_to_ma"
-msgstr "No mutual friends yet - perfect time to make a new connection"
+msgstr "No mutual friends yet – perfect time to make a new connection"
 
 msgid "profile.full.no_servers_in_common"
 msgstr "No servers in common"
@@ -2612,7 +3299,7 @@ msgid "profile.full.this_one_only_shows_in_discord_for_now"
 msgstr "This one only shows in Discord for now."
 
 msgid "profile.full.time_to_impress_them_with_your_taste_dro"
-msgstr "Time to impress them with your taste...drop an invite link to your favorite server"
+msgstr "Time to impress them with your taste...drop an invite link to your favourite server"
 
 msgid "profile.full.unknown_game"
 msgstr "Unknown game"
@@ -2624,10 +3311,10 @@ msgid "profile.full.you_don_t_have_any_activity_here"
 msgstr "You don't have any activity here"
 
 msgid "profile.full.you_don_t_have_any_friends_in_common"
-msgstr "You don't have any friends in common"
+msgstr "You don’t have any friends in common"
 
 msgid "profile.full.you_don_t_have_any_servers_in_common"
-msgstr "You don't have any servers in common"
+msgstr "You don’t have any servers in common"
 
 msgid "profile.full.your_widgets"
 msgstr "Your Widgets"
@@ -2789,7 +3476,7 @@ msgid "profile.styles.hide_styles"
 msgstr "Hide Styles"
 
 msgid "profile.styles.main_profile"
-msgstr "Main Profile"
+msgstr "User Profile"
 
 msgid "profile.styles.nameplate"
 msgstr "Nameplate"
@@ -2829,6 +3516,18 @@ msgstr "Clear search"
 
 msgid "search.close_search"
 msgstr "Close search"
+
+msgid "search.from_user"
+msgstr "From a specific user"
+
+msgid "search.has_type"
+msgstr "Includes a specific type of data"
+
+msgid "search.in_channel"
+msgstr "Sent in a specific channel"
+
+msgid "search.mentions_user"
+msgstr "Mentions a specific user"
 
 msgid "search.nothing_in_this_conversation_matches_try"
 msgstr "Nothing in this conversation matches. Try other words."
@@ -2876,13 +3575,22 @@ msgid "server_dialogs.channel"
 msgstr "channel"
 
 msgid "server_dialogs.channel_type"
-msgstr "CHANNEL TYPE"
+msgstr "Channel Type"
 
 msgid "server_dialogs.community"
 msgstr "community"
 
 msgid "server_dialogs.create"
 msgstr "Create {}"
+
+msgid "server_dialogs.create_a_server"
+msgstr "Create a Server"
+
+msgid "server_dialogs.create_category"
+msgstr "Create Category"
+
+msgid "server_dialogs.create_my_own"
+msgstr "Create My Own"
 
 msgid "server_dialogs.delete"
 msgstr "Delete {}"
@@ -2905,8 +3613,17 @@ msgstr "expires in an hour"
 msgid "server_dialogs.find_invite"
 msgstr "Find Invite"
 
+msgid "server_dialogs.for_a_club"
+msgstr "For a club or community"
+
+msgid "server_dialogs.for_me_and_my_friends"
+msgstr "For me and my friends"
+
+msgid "server_dialogs.forum"
+msgstr "Forum"
+
 msgid "server_dialogs.generate_a_new_link"
-msgstr "Generate a new link"
+msgstr "Generate a New Link"
 
 msgid "server_dialogs.group"
 msgstr "group"
@@ -2918,7 +3635,10 @@ msgid "server_dialogs.invite_friends_to"
 msgstr "Invite friends to {}"
 
 msgid "server_dialogs.invite_link"
-msgstr "INVITE LINK"
+msgstr "Invite Link"
+
+msgid "server_dialogs.invites_should_look_like"
+msgstr "Invites should look like"
 
 msgid "server_dialogs.join_a_server"
 msgstr "Join a Server"
@@ -2938,6 +3658,9 @@ msgstr "Leave {}"
 msgid "server_dialogs.leave_without_notifying_other_members"
 msgstr "Leave without notifying other members"
 
+msgid "server_dialogs.link_expires_in_30_minutes"
+msgstr "Your invite link expires in 30 minutes."
+
 msgid "server_dialogs.looking_up_the_invite"
 msgstr "Looking up the invite..."
 
@@ -2945,13 +3668,16 @@ msgid "server_dialogs.making_a_link"
 msgstr "Making a link..."
 
 msgid "server_dialogs.max_number_of_uses"
-msgstr "MAX NUMBER OF USES"
+msgstr "Max Number of Uses"
 
 msgid "server_dialogs.never_expires"
 msgstr "never expires"
 
 msgid "server_dialogs.new_category"
 msgstr "New Category"
+
+msgid "server_dialogs.new_channel"
+msgstr "new-channel"
 
 msgid "server_dialogs.no_limit"
 msgstr "No limit"
@@ -2966,7 +3692,10 @@ msgid "server_dialogs.open_the_captcha_again"
 msgstr "Open the captcha again"
 
 msgid "server_dialogs.paste_an_invite_link_or_code_to_join_a_s"
-msgstr "Paste an invite link or code to join a server you were invited to."
+msgstr "Enter an invite below to join an existing server"
+
+msgid "server_dialogs.search_friends"
+msgstr "Search for friends"
 
 msgid "server_dialogs.server"
 msgstr "server"
@@ -2974,11 +3703,17 @@ msgstr "server"
 msgid "server_dialogs.text"
 msgstr "Text"
 
+msgid "server_dialogs.text_channel_detail"
+msgstr "Send messages, images, GIFs, emoji, opinions and puns"
+
 msgid "server_dialogs.they_ll_land_in"
 msgstr "They'll land in {}."
 
 msgid "server_dialogs.this_link_0_1"
 msgstr "This link {0}{1}."
+
+msgid "server_dialogs.voice_channel_detail"
+msgstr "Hang out together with voice, video and screen share"
 
 msgid "server_dialogs.you_joined_this_server_asks_new_members"
 msgstr "You joined. This server asks new members to fill in a form before they can talk, which SelixyYap can't show yet. Finish it in Discord's web app."
@@ -2991,6 +3726,12 @@ msgstr "You've been invited to join a server"
 
 msgid "server_settings.are_you_sure_you_want_to_delete_the_role"
 msgstr "Are you sure you want to delete the {} role? This action cannot be undone."
+
+msgid "server_settings.audit_log.unknown_integration"
+msgstr "Unknown Integration"
+
+msgid "server_settings.audit_log.unknown_user"
+msgstr "Unknown User"
 
 msgid "server_settings.bans"
 msgstr "Bans"
@@ -3023,13 +3764,13 @@ msgid "server_settings.editor.manage_members"
 msgstr "Manage Members ({})"
 
 msgid "server_settings.editor.members_use_the_color_of_the_highest_rol"
-msgstr "Members use the color of the highest role they have on the roles list."
+msgstr "Members use the colour of the highest role they have on the roles list."
 
 msgid "server_settings.editor.no_permissions_found"
 msgstr "No permissions found"
 
 msgid "server_settings.editor.note_members_with_the_mention_everyone_h"
-msgstr "Note: Members with the \"Mention @everyone, @here, and All Roles\" permission will always be able to ping this role."
+msgstr "Note: members with the 'Mention @everyone, @here and All Roles' permission will always be able to ping this role."
 
 msgid "server_settings.editor.role_color"
 msgstr "ROLE COLOR"
@@ -3063,6 +3804,9 @@ msgstr "You cannot clear permissions because it would remove one or more permiss
 
 msgid "server_settings.editor.you_cannot_modify_this_permission_becaus"
 msgstr "You cannot modify this permission because removing it would remove it from you."
+
+msgid "server_settings.engagement.system_messages"
+msgstr "System Messages"
 
 msgid "server_settings.expression"
 msgstr "EXPRESSION"
@@ -3148,6 +3892,9 @@ msgstr "BOOSTER"
 msgid "server_settings.list.bot"
 msgstr "BOT"
 
+msgid "server_settings.list.copy_role_id"
+msgstr "Copy Role ID"
+
 msgid "server_settings.list.create_role"
 msgstr "Create Role"
 
@@ -3158,7 +3905,7 @@ msgid "server_settings.list.integration"
 msgstr "INTEGRATION"
 
 msgid "server_settings.list.members_use_the_color_of_the_highest_rol"
-msgstr "Members use the color of the highest role they have on this list. Drag roles to reorder them."
+msgstr "Members use the colour of the highest role they have on this list. Drag roles to reorder them."
 
 msgid "server_settings.list.move_down"
 msgstr "Move Down"
@@ -3166,8 +3913,14 @@ msgstr "Move Down"
 msgid "server_settings.list.move_up"
 msgstr "Move Up"
 
+msgid "server_settings.list.need_help_with_permissions"
+msgstr "Need help with permissions?"
+
 msgid "server_settings.list.no_roles"
 msgstr "No roles"
+
+msgid "server_settings.list.organize_your_members"
+msgstr "Organise your members"
 
 msgid "server_settings.list.roles"
 msgstr "ROLES – {}"
@@ -3191,7 +3944,7 @@ msgid "server_settings.members.no_members_were_found"
 msgstr "No members were found."
 
 msgid "server_settings.members.not_all_members_are_shown_use_search_to"
-msgstr "Not all members are shown, use Search to find specific members"
+msgstr "Not all members are shown, use search to find specific members"
 
 msgid "server_settings.members.search_members"
 msgstr "Search Members"
@@ -3266,7 +4019,7 @@ msgid "server_settings.moderation.messages_will_not_be_filtered_for_sensit"
 msgstr "Messages will not be filtered for sensitive image-based media."
 
 msgid "server_settings.moderation.moderators_must_have_two_factor_authenti"
-msgstr "Moderators must have two-factor authentication enabled to ban, kick, or timeout members and delete messages."
+msgstr "Moderators must have two-factor authentication enabled to ban, kick or time-out members and delete messages."
 
 msgid "server_settings.moderation.must_also_be_a_member_of_this_server_for"
 msgstr "Must also be a member of this server for longer than 10 minutes."
@@ -3311,7 +4064,7 @@ msgid "server_settings.moderation.revoking"
 msgstr "Revoking..."
 
 msgid "server_settings.moderation.search_bans_by_user_id_or_username"
-msgstr "Search Bans by User Id or Username"
+msgstr "Search Bans by User ID or Username"
 
 msgid "server_settings.moderation.sensitive_content_filters"
 msgstr "SENSITIVE CONTENT FILTERS"
@@ -3320,7 +4073,7 @@ msgid "server_settings.moderation.server_ban_list"
 msgstr "Server Ban List"
 
 msgid "server_settings.moderation.this_is_awkward"
-msgstr "This is Awkward"
+msgstr "This Is Awkward"
 
 msgid "server_settings.moderation.this_option_is_not_available_for_communi"
 msgstr "This option is not available for Community Servers."
@@ -3338,13 +4091,13 @@ msgid "server_settings.moderation.we_broke_something_come_back_later"
 msgstr "We broke something. Come back later."
 
 msgid "server_settings.moderation.you_haven_t_banned_anybody_nbut_if_and_w"
-msgstr "You haven't banned anybody...\\nbut if and when you must, do not hesitate!"
+msgstr "You haven’t banned anybody...\nbut if and when you must, do not hesitate!"
 
 msgid "server_settings.ownership.are_you_sure_you_want_to_delete_this_act"
 msgstr "Are you sure you want to delete {}? This action cannot be undone."
 
 msgid "server_settings.ownership.check_your_email_we_sent_you_a_verificat"
-msgstr "Check your email: we sent you a verification code. Enter it here to verify you’re really you."
+msgstr "Check your email: we’ve sent you a verification code. Enter it here to verify you’re really you."
 
 msgid "server_settings.ownership.delete"
 msgstr "Delete '{}'"
@@ -3362,7 +4115,7 @@ msgid "server_settings.ownership.i_acknowledge_that_by_transferring_owner"
 msgstr "I acknowledge that by transferring ownership of this server to {}, it officially belongs to them."
 
 msgid "server_settings.ownership.partnered_or_verified_servers_must_reach"
-msgstr "Partnered or Verified servers must reach out to the Community team for ownership transfer requests. However, our Partner and Verified Server Programs are currently paused and not able to handle any requests."
+msgstr "Partnered or Verified servers must reach out to the Community team for ownership transfer requests. However, our Partner and Verified Server Programmes are currently paused and not able to handle any requests."
 
 msgid "server_settings.ownership.this_will_transfer_ownership_of_0_to_1_t"
 msgstr "This will transfer ownership of {0} to {1}. This cannot be undone!"
@@ -3401,13 +4154,13 @@ msgid "server_settings.people.active_invite_links"
 msgstr "ACTIVE INVITE LINKS"
 
 msgid "server_settings.people.before_searching_we_need_to_index_this_s"
-msgstr "Before searching, we need to index this server. Give us a bit."
+msgstr "Before searching, we need to index this server. Give us a mo'."
 
 msgid "server_settings.people.bot_invite"
 msgstr "Bot Invite"
 
 msgid "server_settings.people.create_an_invite_link_anyone_can_use_to"
-msgstr "Create an invite link anyone can use to join, or invite friends directly."
+msgstr "Create an invite link that anyone can use to join, or invite friends directly."
 
 msgid "server_settings.people.create_invite_link"
 msgstr "Create Invite Link"
@@ -3455,7 +4208,7 @@ msgid "server_settings.people.members_of"
 msgstr "members of {}"
 
 msgid "server_settings.people.more_options"
-msgstr "more options"
+msgstr "More Options"
 
 msgid "server_settings.people.no_active_invite_links"
 msgstr "NO ACTIVE INVITE LINKS"
@@ -3473,7 +4226,7 @@ msgid "server_settings.people.recent_members"
 msgstr "Recent Members"
 
 msgid "server_settings.people.search_by_username_or_id"
-msgstr "Search by username or id"
+msgstr "Search by username or ID"
 
 msgid "server_settings.people.search_results"
 msgstr "Search Results"
@@ -3502,11 +4255,14 @@ msgstr "Showing {} members"
 msgid "server_settings.people.signals"
 msgstr "SIGNALS"
 
+msgid "server_settings.people.sort"
+msgstr "Sort"
+
 msgid "server_settings.people.student_hub"
 msgstr "Student Hub"
 
 msgid "server_settings.people.temporarily_stop_new_direct_messages_fro"
-msgstr "Temporarily stop new direct messages from being sent between members in your server. Friends can still DM each other, moderators can still DM members, and your Apps can still DM members."
+msgstr "Temporarily stop new direct messages from being sent between members in your server. Friends can still DM each other, moderators can still DM members and your Apps can still DM members."
 
 msgid "server_settings.people.temporarily_stop_new_members_from_joinin"
 msgstr "Temporarily stop new members from joining this server via invite or vanity links."
@@ -3518,7 +4274,7 @@ msgid "server_settings.people.twitch_integration"
 msgstr "Twitch (Integration)"
 
 msgid "server_settings.people.user_can_t_talk_in_server_until_they_cha"
-msgstr "User can't talk in server until they change their member name"
+msgstr "User can’t talk in server until they change their member name"
 
 msgid "server_settings.people.uses"
 msgstr "USES"
@@ -3575,7 +4331,7 @@ msgid "server_settings.profile.remove_background"
 msgstr "Remove Background"
 
 msgid "server_settings.profile.send_a_message_when_someone_boosts_this"
-msgstr "Send a message when someone boosts this server."
+msgstr "Send a message when someone Boosts this server."
 
 msgid "server_settings.profile.send_a_random_welcome_message_when_someo"
 msgstr "Send a random welcome message when someone joins this server."
@@ -3587,7 +4343,7 @@ msgid "server_settings.profile.server_banner_background"
 msgstr "SERVER BANNER BACKGROUND"
 
 msgid "server_settings.profile.server_invite_background"
-msgstr "SERVER INVITE BACKGROUND"
+msgstr "Server Invite Background"
 
 msgid "server_settings.profile.servers_who_reach_boosting_level_1_and_a"
 msgstr "Servers who reach Boosting Level 1 and above get unique invite embeds with custom Server Invite Backgrounds. The recommended minimum size is 1920x1080 and recommended aspect ratio is 16:9."
@@ -3679,6 +4435,39 @@ msgstr "Account Info"
 msgid "settings.account.back_to_sign_in"
 msgstr "Back to sign in"
 
+msgid "settings.account.close_your_account"
+msgstr "Close your account"
+
+msgid "settings.account.delete_account"
+msgstr "Delete Account"
+
+msgid "settings.account.disable_account"
+msgstr "Disable Account"
+
+msgid "settings.account.disable_your_account"
+msgstr "Disable your account"
+
+msgid "settings.account.hide"
+msgstr "Hide"
+
+msgid "settings.account.multi_factor_authentication"
+msgstr "Multi-Factor Authentication"
+
+msgid "settings.account.password_and_security"
+msgstr "Password & Security"
+
+msgid "settings.account.permanently_close_your_account"
+msgstr "Permanently close your account."
+
+msgid "settings.account.reveal"
+msgstr "Reveal"
+
+msgid "settings.account.status"
+msgstr "Account Status"
+
+msgid "settings.account.temporarily_disable_your_account"
+msgstr "Temporarily disable your account."
+
 msgid "settings.activity.allow_friends_to_receive_a_push_notifica"
 msgstr "Allow friends to receive a push notification when you come online."
 
@@ -3754,6 +4543,9 @@ msgstr "Open Discord links in SelixyYap"
 msgid "settings.advanced.screen_sharing_uses_the_graphics_card_s"
 msgstr "Screen sharing uses the graphics card's video encoder, which takes almost no processor time and looks better at low bitrates. Off, or without one, SelixyYap encodes on the processor."
 
+msgid "settings.advanced.show_diagnostic_settings"
+msgstr "Show Diagnostic Settings"
+
 msgid "settings.advanced.starting_selixyyap_while_it_runs_opens_a"
 msgstr "Starting SelixyYap while it runs opens another SelixyYap, with its own window and tray icon. Off, it brings the open window forward."
 
@@ -3763,14 +4555,23 @@ msgstr "A contact's row in the direct messages opens its main account's conversa
 msgid "settings.appearance.animate_decorations_and_nameplates"
 msgstr "Animate decorations and nameplates"
 
+msgid "settings.appearance.app_icon"
+msgstr "App Icon"
+
 msgid "settings.appearance.app_themes"
 msgstr "App themes"
 
+msgid "settings.appearance.chat_box"
+msgstr "Chat Box"
+
 msgid "settings.appearance.colours"
-msgstr "COLOURS"
+msgstr "Colours"
 
 msgid "settings.appearance.copy"
 msgstr "{} copy"
+
+msgid "settings.appearance.default_themes"
+msgstr "Default Themes"
 
 msgid "settings.appearance.delete_it_for_good"
 msgstr "Delete it for good"
@@ -3823,6 +4624,9 @@ msgstr "Show nameplates"
 msgid "settings.appearance.show_profile_frames"
 msgstr "Show profile frames"
 
+msgid "settings.appearance.show_send_message_button"
+msgstr "Show send message button"
+
 msgid "settings.appearance.show_server_tags"
 msgstr "Show server tags"
 
@@ -3834,6 +4638,9 @@ msgstr "Show the source on servers"
 
 msgid "settings.appearance.start_from"
 msgstr "START FROM"
+
+msgid "settings.appearance.streamer_mode"
+msgstr "Streamer Mode"
 
 msgid "settings.appearance.the_animations_some_people_put_over_thei"
 msgstr "The animations some people put over their profile cards."
@@ -3867,6 +4674,12 @@ msgstr "Use the system title bar"
 
 msgid "settings.appearance.your_desktop_draws_the_window_s_title_ba"
 msgstr "Your desktop draws the window's title bar and buttons, as on its other windows. Off, SelixyYap draws its own."
+
+msgid "settings.billing"
+msgstr "Billing"
+
+msgid "settings.billing.payment_methods"
+msgstr "Payment Methods"
 
 msgid "settings.blocked.blocked_accounts"
 msgstr "Blocked accounts"
@@ -3910,6 +4723,15 @@ msgstr "Click to copy"
 msgid "settings.close_settings"
 msgstr "Close Settings"
 
+msgid "settings.connected_apps"
+msgstr "Connected Apps"
+
+msgid "settings.data_privacy"
+msgstr "Data & Privacy"
+
+msgid "settings.data_privacy.how_discord_uses_data"
+msgstr "How Discord Uses My Data"
+
 msgid "settings.default_keybinds.add_reaction"
 msgstr "Add Reaction"
 
@@ -3918,6 +4740,9 @@ msgstr "Chat"
 
 msgid "settings.default_keybinds.default_keybinds"
 msgstr "Default Keybinds"
+
+msgid "settings.default_keybinds.drag_and_drop"
+msgstr "Drag and Drop"
 
 msgid "settings.default_keybinds.edit_message"
 msgstr "Edit Message"
@@ -3932,10 +4757,16 @@ msgid "settings.default_keybinds.navigate_forward_and_backward_in_page_hi"
 msgstr "Navigate forward and backward in page history"
 
 msgid "settings.default_keybinds.navigation"
-msgstr "navigation"
+msgstr "Navigation"
 
 msgid "settings.default_keybinds.open_context_menu"
 msgstr "Open context menu"
+
+msgid "settings.default_keybinds.show_keyboard_shortcuts_list"
+msgstr "Show Keyboard Shortcuts List"
+
+msgid "settings.default_keybinds.start_drag_and_drop"
+msgstr "Start Drag and Drop"
 
 msgid "settings.default_keybinds.these_shortcuts_work_when_focused_on_a_m"
 msgstr "These shortcuts work when focused on a message."
@@ -3946,8 +4777,17 @@ msgstr "Toggle emoji picker"
 msgid "settings.default_keybinds.toggle_gif_picker"
 msgstr "Toggle GIF picker"
 
+msgid "settings.default_keybinds.toggle_mute"
+msgstr "Toggle Mute"
+
 msgid "settings.default_keybinds.toggle_quickswitcher"
 msgstr "Toggle QuickSwitcher"
+
+msgid "settings.default_keybinds.upload_a_file"
+msgstr "Upload a File"
+
+msgid "settings.default_keybinds.voice_and_video"
+msgstr "Voice and Video"
 
 msgid "settings.developer.developer_mode"
 msgstr "Developer Mode"
@@ -4043,7 +4883,7 @@ msgid "settings.editor.back_to_settings"
 msgstr "Back to Settings"
 
 msgid "settings.editor.color_intensity"
-msgstr "Color Intensity"
+msgstr "Colour Intensity"
 
 msgid "settings.editor.dark_mode"
 msgstr "Dark Mode"
@@ -4059,6 +4899,9 @@ msgstr "Reset"
 
 msgid "settings.experience"
 msgstr "Experience"
+
+msgid "settings.footer.whats_new"
+msgstr "What’s new?"
 
 msgid "settings.games.add_game"
 msgstr "Add game"
@@ -4126,6 +4969,9 @@ msgstr "SelixyYap switches to the processor when it restarts. Restarting leaves 
 msgid "settings.general.uses_your_gpu_to_make_selixyyap_run_more"
 msgstr "Uses your GPU to make SelixyYap run more smoothly. Turn this off if you're experiencing visual glitches like frame drops in games or performance problems."
 
+msgid "settings.gift_inventory.redeem_codes"
+msgstr "Redeem Codes"
+
 msgid "settings.keybinds.add_a_keybind"
 msgstr "Add a Keybind"
 
@@ -4148,7 +4994,7 @@ msgid "settings.keybinds.keybind_action"
 msgstr "Keybind Action"
 
 msgid "settings.keybinds.keybinds_are_custom_keyboard_shortcuts_t"
-msgstr "Keybinds are custom keyboard shortcuts that let you perform specific actions in SelixyYap without needing to click through menus."
+msgstr "Keybinds are custom keyboard shortcuts that let you perform specific actions in Discord without needing to click through menus."
 
 msgid "settings.keybinds.record_keybind"
 msgstr "Record keybind"
@@ -4167,6 +5013,9 @@ msgstr "You haven't added any custom keybinds yet."
 
 msgid "settings.language_time"
 msgstr "Language & Time"
+
+msgid "settings.log_out_question"
+msgstr "Are you sure you want to log out?"
 
 msgid "settings.messages.12_hour"
 msgstr "12-hour"
@@ -4195,6 +5044,9 @@ msgstr "Always underline links"
 msgid "settings.messages.animate_on_interaction"
 msgstr "Animate on interaction"
 
+msgid "settings.messages.apply_saturation_setting_to_custom_color"
+msgstr "Apply saturation setting to custom colours"
+
 msgid "settings.messages.auto"
 msgstr "Auto"
 
@@ -4219,6 +5071,12 @@ msgstr "Discord shows"
 msgid "settings.messages.enable_reduced_motion"
 msgstr "Enable Reduced Motion"
 
+msgid "settings.messages.faster"
+msgstr "Faster"
+
+msgid "settings.messages.in_names"
+msgstr "In names"
+
 msgid "settings.messages.let_others_see_when_you_re_typing"
 msgstr "Let others see when you're typing"
 
@@ -4234,6 +5092,9 @@ msgstr "Mention people you reply to"
 msgid "settings.messages.message_times_show_them_as_21_41_05"
 msgstr "Message times show them, as 21:41:05."
 
+msgid "settings.messages.minimum_notification_duration"
+msgstr "Minimum notification duration"
+
 msgid "settings.messages.month_day_year"
 msgstr "Month/Day/Year"
 
@@ -4247,7 +5108,7 @@ msgid "settings.messages.pictures_and_files_of_whatsapp_messenger"
 msgstr "Pictures and files of WhatsApp, Messenger, Instagram and LinkedIn conversations with people who aren't your contacts wait for their Download button. Switched off, every file that shows downloads by itself, as in a conversation you trust."
 
 msgid "settings.messages.play_animated_emoji"
-msgstr "Play animated emoji"
+msgstr "Play animated emojis"
 
 msgid "settings.messages.play_gifs_when_selixyyap_is_focused"
 msgstr "Play GIFs when SelixyYap is focused"
@@ -4270,6 +5131,9 @@ msgstr "Remove tracking from links you send"
 msgid "settings.messages.sam"
 msgstr "Sam"
 
+msgid "settings.messages.saturation"
+msgstr "Saturation"
+
 msgid "settings.messages.show_boost_gems"
 msgstr "Show boost gems"
 
@@ -4279,11 +5143,23 @@ msgstr "Show embeds and link previews"
 msgid "settings.messages.show_emoji_reactions"
 msgstr "Show emoji reactions"
 
+msgid "settings.messages.show_image_descriptions"
+msgstr "Show image descriptions"
+
+msgid "settings.messages.show_on_off_indicators"
+msgstr "Show on/off indicators"
+
 msgid "settings.messages.show_seconds"
 msgstr "Show seconds"
 
+msgid "settings.messages.slower"
+msgstr "Slower"
+
 msgid "settings.messages.space_between_message_groups"
 msgstr "Space Between Message Groups"
+
+msgid "settings.messages.spacious"
+msgstr "Spacious"
 
 msgid "settings.messages.takes_out_tags_like_utm_source_and_fbcli"
 msgstr "Takes out tags like utm_source and fbclid, and share ids from YouTube, Spotify and X. The links still go to the same page."
@@ -4312,6 +5188,9 @@ msgstr "Underlines misspelled words in the message box, with right click to corr
 msgid "settings.messages.visual_density"
 msgstr "Visual Density"
 
+msgid "settings.messages.what_happened_to_all_the_beans"
+msgstr "what happened to all the beans"
+
 msgid "settings.messages.year_month_day"
 msgstr "Year-Month-Day"
 
@@ -4336,8 +5215,17 @@ msgstr "Allow DMs from other server members"
 msgid "settings.messaging.allow_friend_requests_from"
 msgstr "Allow Friend Requests from..."
 
+msgid "settings.messaging.authorised_apps"
+msgstr "Authorised Apps"
+
 msgid "settings.messaging.automatically_filter_suspected_spam_mess"
 msgstr "Automatically filter suspected spam messages"
+
+msgid "settings.messaging.connected_games"
+msgstr "Connected Games"
+
+msgid "settings.messaging.content_filters"
+msgstr "Content Filters"
 
 msgid "settings.messaging.control_who_can_send_you_friend_requests"
 msgstr "Control who can send you friend requests and how they appear."
@@ -4352,13 +5240,13 @@ msgid "settings.messaging.discord_can_filter_out_some_messages_tha"
 msgstr "Discord can filter out some messages that contain spam. These messages go to your Spam inbox."
 
 msgid "settings.messaging.do_you_want_to_also_apply_this_change_to"
-msgstr "Do you want to also apply this change to all your existing servers? You can also disable direct messages on individual servers by visiting that server's settings page."
+msgstr "Do you want to also apply this change to all your existing servers? You can also disable direct messages on individual servers by visiting that server’s settings page."
 
 msgid "settings.messaging.do_you_want_to_also_apply_this_change_to_2"
-msgstr "Do you want to also apply this change to all your existing servers? You can also disable messages requests on individual servers by visiting that servers setting's page."
+msgstr "Do you want to also apply this change to all your existing servers? You can also disable messages requests on individual servers by visiting that servers setting’s page."
 
 msgid "settings.messaging.don_t_filter_spam"
-msgstr "Don't filter spam"
+msgstr "Don’t filter spam"
 
 msgid "settings.messaging.everyone"
 msgstr "Everyone"
@@ -4370,7 +5258,7 @@ msgid "settings.messaging.filter_messages_from_non_friends_recomme"
 msgstr "Filter messages from non-friends (Recommended)"
 
 msgid "settings.messaging.filter_messages_from_server_members_you"
-msgstr "Filter messages from server members you may not know."
+msgstr "Filter messages from server members you might not know."
 
 msgid "settings.messaging.friend_of_friends"
 msgstr "Friend of friends"
@@ -4378,11 +5266,17 @@ msgstr "Friend of friends"
 msgid "settings.messaging.friend_request_permissions"
 msgstr "Friend Request Permissions"
 
+msgid "settings.messaging.manage_your_games_in_authorised_apps"
+msgstr "Manage your games in Authorised Apps"
+
 msgid "settings.messaging.message_requests"
 msgstr "Message Requests"
 
 msgid "settings.messaging.message_requests_2"
 msgstr "Message requests"
+
+msgid "settings.messaging.messaging_in_connected_games"
+msgstr "Messaging in Connected Games"
 
 msgid "settings.messaging.no"
 msgstr "No"
@@ -4459,6 +5353,9 @@ msgstr "Use a name and password instead"
 msgid "settings.messengers.use_cookies_instead"
 msgstr "Use cookies instead"
 
+msgid "settings.nitro"
+msgstr "Nitro"
+
 msgid "settings.notifications"
 msgstr "notifications"
 
@@ -4486,6 +5383,9 @@ msgstr "For a message that notifies while SelixyYap isn't in front. The window's
 msgid "settings.notifications.for_new_messages_while_selixyyap_isn_t_i"
 msgstr "For new messages while SelixyYap isn't in front. {} which: usually DMs and mentions. Clicking one opens the conversation."
 
+msgid "settings.notifications.friends_come_online"
+msgstr "Friends come online"
+
 msgid "settings.notifications.hide_advanced_notification_settings"
 msgstr "Hide Advanced Notification Settings"
 
@@ -4503,9 +5403,6 @@ msgstr "Show what messages say"
 
 msgid "settings.notifications.shows_a_red_badge_on_the_app_icon_when_y"
 msgstr "Shows a red badge on the app icon when you have unread messages."
-
-msgid "settings.other"
-msgstr "Other"
 
 msgid "settings.plugins.available"
 msgstr "Available"
@@ -4549,6 +5446,9 @@ msgstr "Automatically adjust microphone volume to keep it clear and consistent."
 msgid "settings.profile.bypass_system_audio_input_processing"
 msgstr "Bypass System Audio Input Processing"
 
+msgid "settings.profile.controls_how_much_sound_discord_transmits"
+msgstr "Controls how much sound Discord transmits from your mic."
+
 msgid "settings.profile.custom"
 msgstr "Custom"
 
@@ -4557,6 +5457,9 @@ msgstr "DeepFilterNet also takes out typing and other sudden noise. RNNoise uses
 
 msgid "settings.profile.discord_voice_and_its_level_aren_t_avail"
 msgstr "Discord voice and its level aren't available on this system yet."
+
+msgid "settings.profile.echo_cancellation"
+msgstr "Echo Cancellation"
 
 msgid "settings.profile.for_a_bare_or_echoey_room_that_makes_you"
 msgstr "For a bare or echoey room that makes your voice sound far away. Uses a little more processing, and your voice goes out 10 ms later."
@@ -4604,7 +5507,7 @@ msgid "settings.profile.push_to_talk_is_on_but_no_keybind_is_set"
 msgstr "Push to talk is on, but no keybind is set, so your microphone sends nothing."
 
 msgid "settings.profile.push_to_talk_keybind"
-msgstr "Push to Talk Keybind"
+msgstr "Push-to-talk Keybind"
 
 msgid "settings.profile.push_to_talk_release_delay"
 msgstr "Push to Talk Release Delay"
@@ -4638,6 +5541,9 @@ msgstr "Search settings"
 
 msgid "settings.soundboard.all_servers"
 msgstr "All Servers"
+
+msgid "settings.soundboard.choose_a_server"
+msgstr "Choose a Server"
 
 msgid "settings.soundboard.choose_a_sound"
 msgstr "Choose a sound"
@@ -4831,6 +5737,9 @@ msgstr "1 Event"
 msgid "sidebar.top.boost_goal"
 msgstr "Boost Goal"
 
+msgid "sidebar.top.channels_and_roles"
+msgstr "Channels & Roles"
+
 msgid "sidebar.top.events"
 msgstr "Events"
 
@@ -4853,6 +5762,15 @@ msgid "signin.anyone_with_your_token_can_use_your_acco"
 msgstr "Anyone with your token can use your account. Paste it only \\
                              here, and never share it."
 
+msgid "signin.account_disabled"
+msgstr "Account Disabled"
+
+msgid "signin.account_scheduled_for_deletion"
+msgstr "Account Scheduled for Deletion"
+
+msgid "signin.check_your_phone"
+msgstr "Check your phone!"
+
 msgid "signin.checking_the_token"
 msgstr "Checking the token..."
 
@@ -4871,8 +5789,20 @@ msgstr "Discord wants to check you're a person before it links your account. \\
                  SelixyYap opened the check in your browser; linking finishes once it's \\
                  solved."
 
+msgid "signin.email_or_phone"
+msgstr "Email or Phone Number"
+
+msgid "signin.enter_2fa_verification_code"
+msgstr "Enter 2FA verification code"
+
 msgid "signin.explore_local_preview"
 msgstr "Explore local preview"
+
+msgid "signin.field_required"
+msgstr "This field is required."
+
+msgid "signin.forgot_your_password"
+msgstr "Forgot your password?"
 
 msgid "signin.just_looking"
 msgstr "Just looking?"
@@ -4888,8 +5818,32 @@ msgstr "On your phone, open Discord, go to Settings, tap Scan QR Code, and \\
                      point the camera here. A new code replaces this one after a couple of \\
                      minutes."
 
+msgid "signin.log_in_with_qr_code"
+msgstr "Log in with QR Code"
+
+msgid "signin.multi_factor_authentication"
+msgstr "Multi-Factor Authentication"
+
+msgid "signin.need_an_account"
+msgstr "Need an account?"
+
+msgid "signin.not_me_start_over"
+msgstr "Not me, start over"
+
 msgid "signin.open_it_again"
 msgstr "Open it again"
+
+msgid "signin.or_sign_in_with_a_passkey"
+msgstr "Or sign in with a passkey"
+
+msgid "signin.password"
+msgstr "Password"
+
+msgid "signin.register"
+msgstr "Register"
+
+msgid "signin.restore_account"
+msgstr "Restore Account"
 
 msgid "signin.scan_it_with_the_discord_app"
 msgstr "Scan it with the Discord app"
@@ -4903,6 +5857,9 @@ msgstr "Show the code"
 msgid "signin.sign_in_to_selixyyap"
 msgstr "Sign in to SelixyYap"
 
+msgid "signin.so_excited_to_see_you_again"
+msgstr "We're so excited to see you again!"
+
 msgid "signin.solve_the_captcha_in_your_browser"
 msgstr "Solve the captcha in your browser"
 
@@ -4915,8 +5872,17 @@ msgstr "Try again"
 msgid "signin.try_the_layout_with_sample_conversations"
 msgstr "Try the layout with sample conversations. Nothing leaves this computer."
 
+msgid "signin.use_a_backup_code"
+msgstr "Use a backup code"
+
+msgid "signin.use_a_code_sent_to_your_phone"
+msgstr "Use a code sent to your phone"
+
 msgid "signin.use_a_token"
 msgstr "Use a token"
+
+msgid "signin.welcome_back"
+msgstr "Welcome back!"
 
 msgid "spelling.add_to_dictionary"
 msgstr "Add to Dictionary"
@@ -4939,8 +5905,29 @@ msgstr "CLEAR AFTER"
 msgid "status.clear_status"
 msgstr "Clear status"
 
+msgid "status.dnd_description"
+msgstr "You will not receive desktop notifications"
+
 msgid "status.do_not_disturb"
 msgstr "Do Not Disturb"
+
+msgid "status.for_15_minutes"
+msgstr "For 15 Minutes"
+
+msgid "status.for_1_hour"
+msgstr "For 1 Hour"
+
+msgid "status.for_24_hours"
+msgstr "For 24 Hours"
+
+msgid "status.for_3_days"
+msgstr "For 3 Days"
+
+msgid "status.for_8_hours"
+msgstr "For 8 Hours"
+
+msgid "status.forever"
+msgstr "Forever"
 
 msgid "status.hr"
 msgstr "{} hr"
@@ -4950,6 +5937,9 @@ msgstr "Idle"
 
 msgid "status.invisible"
 msgstr "Invisible"
+
+msgid "status.invisible_description"
+msgstr "You will appear offline"
 
 msgid "status.less_than_a_minute"
 msgstr "less than a minute"
@@ -5018,7 +6008,7 @@ msgid "switcher.nothing_goes_by_that_name"
 msgstr "Nothing goes by that name."
 
 msgid "switcher.previous_channels"
-msgstr "PREVIOUS CHANNELS"
+msgstr "Previous Channels"
 
 msgid "switcher.question"
 msgstr "QUESTION"
@@ -5131,8 +6121,11 @@ msgstr "Earlier messages"
 msgid "timeline.view.history_not_available_only_new_messages"
 msgstr "History not available: only new messages will appear."
 
+msgid "timeline.view.jump_to_original_message"
+msgstr "Jump to Original Message"
+
 msgid "timeline.view.jump_to_present"
-msgstr "Jump to present"
+msgstr "Jump to Present"
 
 msgid "timeline.view.loading_conversation"
 msgstr "Loading conversation..."
@@ -5179,8 +6172,11 @@ msgstr "Welcome to #{}"
 msgid "timeline.view.welcome_to_3"
 msgstr "Welcome to #{}!"
 
+msgid "timeline.view.you_are_viewing_a_reply"
+msgstr "You Are Viewing a Reply."
+
 msgid "timeline.view.you_re_viewing_older_messages"
-msgstr "You're viewing older messages"
+msgstr "You’re Viewing Older Messages"
 
 msgid "updates.click_to_see_what_s_new"
 msgstr "Click to see what's new."
@@ -5209,6 +6205,12 @@ msgstr "Help"
 msgid "window_bar.inbox"
 msgstr "Inbox"
 
+msgid "window_bar.jump_to_message"
+msgstr "Jump to Message"
+
+msgid "window_bar.mark_all_as_read"
+msgstr "Mark All as Read"
+
 msgid "window_bar.mentions"
 msgstr "Mentions"
 
@@ -5219,7 +6221,7 @@ msgid "window_bar.unread_messages_from_your_unmuted_channe"
 msgstr "Unread messages from your unmuted channels show up here."
 
 msgid "window_bar.unreads"
-msgstr "Unreads"
+msgstr "Unread"
 
 
 msgid "typing.one"

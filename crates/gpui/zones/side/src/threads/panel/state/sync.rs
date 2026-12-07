@@ -30,11 +30,10 @@ impl ThreadPanel {
         let room = state.aside.as_ref().map(|aside| aside.room.clone());
         let next = rows(state);
         let words = placeholder(state);
-        let draft = state
+        let draft = state.aside_draft().to_owned();
+        let editing = state
             .edit()
-            .filter(|edit| Some(&edit.room) == room.as_ref())
-            .map_or_else(|| state.aside_draft(), |edit| edit.text.as_str())
-            .to_owned();
+            .is_some_and(|edit| Some(&edit.room) == room.as_ref());
         let moved = room != self.room;
         if moved {
             self.rows = Rc::new([]);
@@ -55,7 +54,10 @@ impl ThreadPanel {
         }
         if moved {
             self.hand_over(room, window, cx);
+        } else if self.was_editing && !editing {
+            window.focus(&self.input.focus_handle(cx));
         }
+        self.was_editing = editing;
         if changed {
             self.report_current(cx);
         }

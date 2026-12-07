@@ -10,22 +10,31 @@ use super::{
     pointer::{Part, Pointer, watch},
     quick::quick,
 };
-use crate::message::row::{frame::starts, message::Message};
 use crate::common::*;
+use crate::message::row::{frame::starts, message::Message};
 
 const RIGHT: f32 = 14.0;
 
-fn menu_button(id: &'static str, icon: Icon, tip: &'static str, view: &Message) -> IconButton {
+fn menu_button(tip: &'static str, view: &Message) -> impl IntoElement {
     let (ctx, item) = (view.ctx.clone(), view.message.item.clone());
-    IconButton::new(id, icon)
+    let (measured, probe) = measure();
+    let button = IconButton::new("more", Icon::Ellipsis)
         .size(ButtonSize::Sm)
         .w(px(metrics::ACTION_BAR_BUTTON))
         .h(px(metrics::ACTION_BAR_BUTTON))
         .rounded(px(metrics::ACTION_BAR_RADIUS))
         .tooltip(tr(tip))
-        .on_click(move |event, window, cx| {
-            open_menu(&ctx, &item, event.position(), window, cx);
-        })
+        .on_click(move |_, window, cx| {
+            cx.stop_propagation();
+            let anchor = Corner::TopRight;
+            let event = ChatEvent::Menu {
+                item: item.clone(),
+                position: picker_corner(measured.get(), anchor),
+                anchor,
+            };
+            ctx.emit(&event, window, cx);
+        });
+    div().relative().child(button).child(probe)
 }
 
 fn reaction_button(tip: &'static str, view: &Message) -> impl IntoElement {
@@ -78,13 +87,22 @@ fn buttons(view: &Message, cx: &App) -> Vec<AnyElement> {
                 let tip = "common.add_reaction";
                 buttons.push(reaction_button(tip, view).into_any_element());
             }
-            if message.can_reply {
+            if message.own && message.can_edit {
+                let event = ChatEvent::Edit(message.item.clone());
+                let edit = sender("edit", Icon::Pencil, view, event);
+                buttons.push(edit.tooltip(tr("common.edit")).into_any_element());
+            } else if message.can_reply {
                 let event = ChatEvent::Reply(message.item.clone());
                 let reply = sender("answer", Icon::Reply, view, event);
                 buttons.push(reply.tooltip(tr("common.reply")).into_any_element());
             }
+            if message.can_forward {
+                let event = ChatEvent::Forward(message.item.clone());
+                let forward = sender("forward", Icon::Forward, view, event);
+                buttons.push(forward.tooltip(tr("common.forward")).into_any_element());
+            }
             let tip = "common.more";
-            buttons.push(menu_button("more", Icon::Ellipsis, tip, view).into_any_element());
+            buttons.push(menu_button(tip, view).into_any_element());
             buttons
         }
     }

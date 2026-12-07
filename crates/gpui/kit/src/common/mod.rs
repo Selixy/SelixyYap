@@ -1,9 +1,11 @@
+mod curve;
 mod event;
-mod font;
 mod icon;
+mod picture;
 mod text;
 
+pub use curve::*;
 pub use event::*;
-pub use font::*;
 pub use icon::*;
+pub use picture::*;
 pub use text::*;

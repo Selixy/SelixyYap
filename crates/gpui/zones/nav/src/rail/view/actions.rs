@@ -10,20 +10,10 @@ impl Rail {
 
     pub(crate) fn hover(&mut self, id: &str, over: bool, cx: &mut Context<'_, Self>) {
         let now = over.then(|| id.to_owned());
-        if over || self.hovered.as_deref() == Some(id) {
-            if self.hovered != now {
-                self.hovered = now;
-                cx.notify();
-            }
+        if (over || self.hovered.as_deref() == Some(id)) && self.hovered != now {
+            self.hovered = now;
+            cx.notify();
         }
-    }
-
-    pub(crate) fn toggle_folder(&mut self, folder: &str, cx: &mut Context<'_, Self>) {
-        if !self.open_folders.remove(folder) {
-            self.open_folders.insert(folder.to_owned());
-        }
-        self.refresh(cx);
-        cx.notify();
     }
 
     pub(crate) fn open_menu(&mut self, place: &str, at: Point<Pixels>, cx: &mut Context<'_, Self>) {

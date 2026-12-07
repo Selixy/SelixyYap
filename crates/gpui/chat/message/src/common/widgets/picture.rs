@@ -1,11 +1,12 @@
 use std::sync::Arc;
 
 use gpui::{
-    AnyElement, Corners, ElementId, IntoElement, ObjectFit, ParentElement, RenderImage, Styled, div, px,
+    AnyElement, Corners, ElementId, IntoElement, ObjectFit, ParentElement, RenderImage, Styled,
+    div, px,
 };
-use selixyyap_chat_core::{ChatContext, PREVIEW_PREFIX, held, hovering, moving};
+use selixyyap_chat_core::{ChatContext, PREVIEW_PREFIX};
 use selixyyap_core::chat::{ChatMessage, emoji_picture_of};
-use selixyyap_gpui_kit::{Twemoji, metrics};
+use selixyyap_gpui_kit::{Motion, Twemoji, animated, metrics};
 
 pub(crate) fn preview(
     ctx: &ChatContext,
@@ -21,18 +22,10 @@ pub(crate) fn preview(
     })
 }
 
-pub(crate) fn filling(
-    ctx: &ChatContext,
-    message: &ChatMessage,
-    index: usize,
-    image: Arc<RenderImage>,
-) -> AnyElement {
+pub(crate) fn filling(message: &ChatMessage, index: usize, image: Arc<RenderImage>) -> AnyElement {
     let id = ElementId::NamedInteger(message.item.clone().into(), index as u64);
     let corners = Corners::all(px(metrics::RADIUS_SM));
-    match ctx.reduced_motion {
-        true => hovering(id, image, ObjectFit::Cover, corners).into_any_element(),
-        false => moving(id, image, ObjectFit::Cover, corners).into_any_element(),
-    }
+    animated(id, Motion::Media, image, ObjectFit::Cover, corners).into_any_element()
 }
 
 pub fn emoji(ctx: &ChatContext, message: &ChatMessage, key: &str, size: f32) -> AnyElement {
@@ -45,12 +38,13 @@ pub fn emoji(ctx: &ChatContext, message: &ChatMessage, key: &str, size: f32) -> 
         Some(picture) => div()
             .size(px(size))
             .flex_none()
-            .child(match ctx.still_emoji {
-                true => held("emoji", picture, ObjectFit::Contain, Corners::default())
-                    .into_any_element(),
-                false => moving("emoji", picture, ObjectFit::Contain, Corners::default())
-                    .into_any_element(),
-            })
+            .child(animated(
+                "emoji",
+                Motion::Emoji,
+                picture,
+                ObjectFit::Contain,
+                Corners::default(),
+            ))
             .into_any_element(),
         None if url.is_none() => Twemoji::new(key.to_owned(), size).into_any_element(),
         None => div().size(px(size)).flex_none().into_any_element(),

@@ -3,11 +3,464 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language: tr\n"
 
+msgid "Add Reactions"
+msgstr "Tepki Ekle"
+
+msgid "Administrator"
+msgstr "Yönetici"
+
+msgid "Advanced Permissions"
+msgstr "Gelişmiş İzinler"
+
+msgid "Allow members to change this server's name, switch regions, view all invites, add apps to this server and create and update AutoMod rules."
+msgstr "Üyelerin sunucunun adı ile bölgesini değiştirmesine, tüm davetleri görüntüleyebilmesine, sunucuya uygulama ekleyebilmesine, AutoMod kurallarını oluşturmasına ve güncellemesine izin ver."
+
+msgid "Allow members to create invite-only threads in this channel."
+msgstr "Üyelerin bu kanalda sadece davet ile girilebilen alt başlıklar oluşturmasına izin ver."
+
+msgid "Allow members to create invite-only threads."
+msgstr "Üyelerin sadece davet ile girilebilen alt başlıklar oluşturmasına izin ver."
+
+msgid "Allow members to create threads that everyone in a channel can view."
+msgstr "Üyelerin bir kanalın içinde olan herkesin görebileceği alt başlıklar oluşturmasına izin ver."
+
+msgid "Allow members to create threads that everyone in this channel can view."
+msgstr "Üyelerin bu kanalın içinde olan herkesin görebileceği alt başlıklar oluşturmasına izin ver."
+
+msgid "Allow members to send messages in text channels and create posts in forum channels."
+msgstr "Üyelerin metin kanallarında mesaj göndermesine ve forum kanallarında paylaşım oluşturmasına izin ver."
+
+msgid "Allow members to send messages in threads and in posts on forum channels."
+msgstr "Üyelerin forum kanallarındaki alt başlıklarda ve gönderilerde mesaj göndermelerine izin ver."
+
+msgid "Allow members to send messages in threads under this channel."
+msgstr "Üyelerin bu kanal altındaki alt başlıklarda mesaj göndermelerine izin ver."
+
+msgid "Allows apps that members have added to their account to post messages in this channel. When disabled, the messages will be private."
+msgstr "Üyelerin hesaplarına ekledikleri uygulamaların bu kanalda mesaj göndermesini sağlar. Devre dışı bırakıldığında mesajlar özel kalır."
+
+msgid "Allows apps that members have added to their account to post messages. When disabled, the messages will be private."
+msgstr "Üyelerin hesaplarına ekledikleri uygulamaların mesaj göndermesini sağlar. Devre dışı bırakıldığında mesajlar özel kalır."
+
+msgid "Allows links that members share to show embedded content in text channels."
+msgstr "Üyelerin metin kanallarındaki gömülü içerikleri gösteren bağlantılar paylaşabilmesini sağlar."
+
+msgid "Allows links that members share to show embedded content in this channel."
+msgstr "Üyelerin bu kanaldaki gömülü içerikleri gösteren bağlantılar paylaşabilmesini sağlar."
+
+msgid "Allows members to add custom emoji, stickers, and sounds in this server."
+msgstr "Üyelerin bu sunucuya özel emojiler, çıkartmalar ve sesler ekleyebilmesini sağlar."
+
+msgid "Allows members to add new emoji reactions to a message in this channel. If this permission is disabled, members can still react using any existing reactions on a message."
+msgstr "Üyelerin bu kanalda mesajlara yeni emojilerle tepki verebilmesini sağlar. Bu izin etkin olmadığında, üyeler yine de mesajlara halihazırda mevcut olan tepkilerle yanıt verebilir."
+
+msgid "Allows members to add new emoji reactions to a message. If this permission is disabled, members can still react using any existing reactions on a message."
+msgstr "Üyelerin mesajlara yeni emojilerle tepki verebilmesini sağlar. Bu izin etkin olmadığında, üyeler yine de mesajlara halihazırda mevcut olan tepkilerle yanıt verebilir."
+
+msgid "Allows members to change the nicknames of other members."
+msgstr "Üyelere başka üyelerin takma adlarını değiştirme izni verir."
+
+msgid "Allows members to change their own nickname, a custom name for just this server."
+msgstr "Üyelerin kendilerine bu sunucuya özel birer takma ad seçebilmesini sağlar."
+
+msgid "Allows members to change this channel’s name, description, and text settings. They can also delete the channel."
+msgstr "Üyelerin bu kanalın adını, açıklamasını ve metin ayarlarını değiştirebilmesini sağlar. Ayrıca kanalı silme yetkisi de verir."
+
+msgid "Allows members to change this channel’s permissions."
+msgstr "Üyelerin bu kanalın izinlerini değiştirebilmesini sağlar."
+
+msgid "Allows members to create and edit voice channel status."
+msgstr "Üyelere ses kanalı durumunu düzenleme veya durum oluşturma izni verir."
+
+msgid "Allows members to create new roles and edit or delete roles lower than their highest role. Also allows members to change permissions of individual channels that they have access to."
+msgstr "Üyelere yeni roller oluşturma ve sahip oldukları en yüksek rolden düşük rolleri silme izni verir. Üyeler ayrıca erişimleri olan kanalların izinlerini değiştirebilir."
+
+msgid "Allows members to create polls in this channel."
+msgstr "Üyelere bu kanalda anket oluşturma izni verir."
+
+msgid "Allows members to create, edit, or delete channels."
+msgstr "Üyelere kanal oluşturma, düzenleme ve silme izni verir."
+
+msgid "Allows members to create, edit, or delete webhooks in this channel, which can post messages from other apps or sites."
+msgstr "Üyelere başka uygulamalardan veya sitelerden bu kanala mesaj paylaşmayı mümkün kılan webhook'lar oluşturma, düzenleme ve silme izni verir."
+
+msgid "Allows members to create, edit, or delete webhooks, which can post messages from other apps or sites into this server."
+msgstr "Üyelere başka uygulamalardan veya sitelerden bu sunucuya mesaj paylaşmayı mümkün kılan webhook'lar oluşturma, düzenleme ve silme izni verir."
+
+msgid "Allows members to deafen other members in voice channels, which means they won’t be able to speak or hear others."
+msgstr "Üyelerin ses kanallarında başka üyeleri sağırlaştırabilmesini sağlar. Sağırlaştırılan üyeler konuşamaz veya kimseyi duyamaz."
+
+msgid "Allows members to delete or remove embeds from messages by other members in this channel."
+msgstr "Üyelerin bu kanalda diğer üyeler tarafından gönderilen mesajlardan gömülü içerikleri silebilmesini veya kaldırabilmesini sağlar."
+
+msgid "Allows members to delete or remove embeds from messages by other members."
+msgstr "Üyelerin diğer üyeler tarafından gönderilen mesajlardan gömülü içerikleri silebilmesini veya kaldırabilmesini sağlar."
+
+msgid "Allows members to disconnect or move other members between voice channels that the member with this permission has access to."
+msgstr "Üyelerin diğer üyelerin erişim sahibi oldukları başka ses kanallarına bağlantısını kesmelerini veya onları taşıyabilmesini sağlar."
+
+msgid "Allows members to edit and cancel events."
+msgstr "Üyelere etkinlikleri düzenleme ve iptal etme izni verir."
+
+msgid "Allows members to edit or remove custom emoji, stickers, and sounds in this server."
+msgstr "Üyelerin bu sunucuya özel emojileri, çıkartmaları ve sesleri düzenleyip kaldırabilmesini sağlar."
+
+msgid "Allows members to invite new people to this server via a direct invite link to this channel."
+msgstr "Üyelerin bu sunucuya doğrudan bu kanalın davet bağlantısıyla yeni kişiler davet edebilmesini sağlar."
+
+msgid "Allows members to invite new people to this server."
+msgstr "Üyelerin bu sunucuya yeni kişiler davet edebilmesini sağlar."
+
+msgid "Allows members to join voice channels and hear others."
+msgstr "Üyelerin ses kanallarına katılabilmesini ve başkalarını dinleyebilmesini sağlar."
+
+msgid "Allows members to mute other members in voice channels for everyone."
+msgstr "Üyelerin ses kanallarında başka üyeleri herkes için susturabilmesini sağlar."
+
+msgid "Allows members to permanently ban and delete the message history of other members from this server."
+msgstr "Üyelerin sunucudaki diğer üyeleri kalıcı olarak yasaklamalarına ve onların mesaj geçmişlerini sunucudan silmelerine izin ver."
+
+msgid "Allows members to pin or unpin any message in this channel."
+msgstr "Bu kanalda üyelerin herhangi bir mesajı sabitlemesine veya sabitlemeyi kaldırmasına izin verir."
+
+msgid "Allows members to pin or unpin any message."
+msgstr "Üyelerin herhangi bir mesajı sabitlemesine veya sabitlemeyi kaldırmasına izin verir."
+
+msgid "Allows members to read previous messages sent in channels. If this permission is disabled, members only see messages sent when they are online. This does not fully apply to threads and forum posts."
+msgstr "Üyelerin kanallarda daha önce gönderilmiş mesajları okuyabilmesini sağlar. Bu izin devre dışı olduğunda, üyeler sadece çevrimiçi olduklarında gönderilen mesajları görebilir. Bu, alt başlık ve forum gönderileri için geçerli değildir."
+
+msgid "Allows members to read previous messages sent in this channel. If this permission is disabled, members only see messages sent when they are online."
+msgstr "Üyelerin bu kanalda daha önce gönderilmiş mesajları okuyabilmesini sağlar. Bu izin devre dışı olduğunda, üyeler sadece çevrimiçi olduklarında gönderilen mesajları görebilir."
+
+msgid "Allows members to rename, delete, close, and turn on slow mode for threads and posts. They can also view private threads."
+msgstr "Üyelerin alt başlıkları ve gönderileri yeniden adlandırmasına, silmesine, kapatmasına ve yavaş moda sokmasına izin ver. Üyeler, ayrıca özel alt başlıkları da görüntüleyebilirler."
+
+msgid "Allows members to rename, delete, close, and turn on slow mode for threads in this channel. They can also view private threads."
+msgstr "Üyelerin bu kanalda alt başlıkları yeniden adlandırmasına, silmesine, kapatmasına ve yavaş moda sokmasına izin ver. Üyeler, ayrıca özel alt başlıkları da görüntüleyebilirler."
+
+msgid "Allows members to send messages in this channel without being affected by slowmode."
+msgstr "Üyelerin yavaş moddan etkilenmeden bu kanalda mesajlar göndermelerine izin verir."
+
+msgid "Allows members to send messages in this channel."
+msgstr "Üyelerin bu kanalda mesaj gönderebilmesini sağlar."
+
+msgid "Allows members to send messages without being affected by slowmode."
+msgstr "Üyelerin yavaş moddan etkilenmeden mesaj göndermelerine izin verir."
+
+msgid "Allows members to send sounds from server soundboard."
+msgstr "Üyelerin sunucu ses panelinden sesler göndermesine izin ver"
+
+msgid "Allows members to send text-to-speech messages by starting a message with /tts. These messages can be heard by anyone focused on the channel."
+msgstr "Üyelerin mesajın başına /tts yazarak metin okuma mesajları gönderebilmesini sağlar. Bu mesajlar kanala odaklanmış herkes tarafından dinlenebilir."
+
+msgid "Allows members to send text-to-speech messages in this channel by starting a message with /tts. These messages can be heard by anyone focused on this channel."
+msgstr "Üyelerin bu kanalda mesajın başına /tts yazarak metin okuma mesajları gönderebilmesini sağlar. Bu mesajlar bu kanala odaklanmış herkes tarafından dinlenebilir."
+
+msgid "Allows members to send voice messages in this channel. Requires the \"Attach Files\" permission as well."
+msgstr "Üyelerin bu kanalda sesli mesaj göndermesine izin verir. \"Dosya Ekle\" izni de gereklidir."
+
+msgid "Allows members to send voice messages."
+msgstr "Üyelerin sesli mesaj göndermesine izin verir."
+
+msgid "Allows members to share their video, screen share, or stream a game in this server."
+msgstr "Üyelerin bu sunucuda video ve ekran paylaşabilmesini veya oyun yayını yapabilmesini sağlar."
+
+msgid "Allows members to speak in voice channels by simply talking. If this permission is disabled, members are required to use Push-to-talk. Good for controlling background noise or noisy members."
+msgstr "Üyelerin sadece konuşarak ses kanallarına katılabilmesini sağlar. Bu izin devre dışı olduğunda, üyelerin Bas-konuş kullanmaları gerekir. Arka plan seslerini ve gürültü yapan üyeleri kontrol etmekte iyi bir yöntemdir."
+
+msgid "Allows members to talk in voice channels. If this permission is disabled, members are default muted until somebody with the “Mute Members” permission un-mutes them."
+msgstr "Üyelerin ses kanallarında konuşabilmesini sağlar. Bu izin devre dışı olduğunda, biri \"Üyeleri Sustur\" iznini devre dışı bırakana kadar üyeler varsayılan olarak susturulur."
+
+msgid "Allows members to upload files or media in text channels."
+msgstr "Üyelerin metin kanallarına dosya yükleyebilmesini sağlar."
+
+msgid "Allows members to upload files or media in this channel."
+msgstr "Üyelerin bu kanala dosya yükleyebilmesini sağlar."
+
+msgid "Allows members to use @everyone (everyone in the server) or @here (only online members in that channel). They can also @mention all roles, even if the role’s “Allow anyone to mention this role” permission is disabled."
+msgstr "Üyelerin @everyone (sunucudaki herkes) veya @here (o kanalda çevrimiçi olan üyeler) özelliklerini kullanabilmesini sağlar. Üyeler ayrıca \"Herkese bu rolden bahsetme yetkisi tanı\" izni devre dışı olsa dahi tüm roller için @mention (bahsetme) özelliğini kullanabilir."
+
+msgid "Allows members to use @everyone or @here (only online members) in this channel. They can also @mention all roles in this channel, even if the role’s “Allow anyone to mention this role” permission is disabled."
+msgstr "Üyelerin bu kanalda @everyone (sunucudaki herkes) veya @here (o kanalda çevrimiçi olan üyeler) özelliklerini kullanabilmesini sağlar. Üyeler ayrıca \"Herkese bu rolden bahsetme yetkisi tanı\" izni devre dışı olsa dahi tüm roller için @mention (bahsetme) özelliğini kullanabilir."
+
+msgid "Allows members to use Activities in this channel."
+msgstr "Üyelerin bu kanalda Etkinlik kullanabilmesini sağlar."
+
+msgid "Allows members to use commands from applications in this channel, including slash commands and context menu commands."
+msgstr "Üyelerin eğik çizgi komutları ve içerik menüsü komutları dahil bu kanaldaki uygulamalardaki komutları kullanmasına izin verir."
+
+msgid "Allows members to use commands from applications, including slash commands and context menu commands."
+msgstr "Üyelerin eğik çizgi komutları ve içerik menüsü komutları dahil uygulamalardaki komutları kullanmasına izin verir."
+
+msgid "Allows members to use emoji from other servers in this channel, if they’re a Discord Nitro member."
+msgstr "Discord Nitro abonesi olan üyelerin bu kanalda başka sunuculardan emoji kullanabilmesini sağlar."
+
+msgid "Allows members to use emoji from other servers, if they’re a Discord Nitro member."
+msgstr "Discord Nitro abonesi olan üyelerin başka sunuculardan emoji kullanabilmesini sağlar."
+
+msgid "Allows members to use sounds from other servers, if they're a Discord Nitro member."
+msgstr "Discord, Nitro abonesi olan üyelerin başka sunuculardan sesler kullanabilmesini sağlar."
+
+msgid "Allows members to use stickers from other servers in this channel, if they’re a Discord Nitro member."
+msgstr "Discord Nitro abonesi olan üyelerin bu kanalda başka sunuculardan çıkartmalar kullanabilmesini sağlar."
+
+msgid "Allows members to use stickers from other servers, if they’re a Discord Nitro member."
+msgstr "Discord Nitro abonesi olan üyelerin başka sunuculardan çıkartmalar kullanabilmesini sağlar."
+
+msgid "Allows members to view a record of who made which changes in this server."
+msgstr "Üyelerin sunucuda kimin hangi değişiklikleri yaptığını takip edebilmesini sağlar."
+
+msgid "Allows members to view channels by default (excluding private channels)."
+msgstr "Varsayılan olarak üyelerin kanalları görüntüleyebilmesini sağlar (özel kanallar hariç)."
+
+msgid "Allows members to view this channel by default."
+msgstr "Varsayılan olarak üyelerin bu kanalı görüntüleyebilmesini sağlar."
+
+msgid "Allows members to view this channel by default. Disabling this for @everyone will make this channel private."
+msgstr "Varsayılan olarak üyelerin bu kanalı görüntüleyebilmesini sağlar. Bu izni @everyone (herkes) için devre dışı bırakmak kanalı özel kanal haline getirir."
+
+msgid "Apps Permissions"
+msgstr "Uygulama İzinleri"
+
+msgid "Ban Members"
+msgstr "Üyeleri Engelle"
+
+msgid "Bypass Slowmode"
+msgstr "Yavaş Modu Atla"
+
+msgid "Change Nickname"
+msgstr "Takma Ad Değiştir"
+
+msgid "Connect"
+msgstr "Bağlan"
+
+msgid "Create Expressions"
+msgstr "İfadeler Oluştur"
+
+msgid "Create Polls"
+msgstr "Anket Oluştur"
+
+msgid "Create Private Threads"
+msgstr "Özel Alt Başlıklar Oluştur"
+
+msgid "Create Public Threads"
+msgstr "Herkese Açık Alt Başlıklar Oluştur"
+
+msgid "Deafen Members"
+msgstr "Üyeleri Sağırlaştır"
+
+msgid "Embed Links"
+msgstr "Bağlantı Yerleştir"
+
+msgid "Events Permissions"
+msgstr "Etkinlik İzinleri"
+
+msgid "General Channel Permissions"
+msgstr "Genel Kanal İzinleri"
+
+msgid "General Server Permissions"
+msgstr "Genel Sunucu İzinleri"
+
+msgid "Joined Discord (Newest first)"
+msgstr "Şu Tarihte Discord'a Katıldı (Önce En Yeni)"
+
+msgid "Joined Discord (Oldest first)"
+msgstr "Şu Tarihte Discord'a Katıldı (Önce En Eski)"
+
+msgid "Kick will remove other members from this server. Kicked members will be able to rejoin if they have another invite. If the server enables Member Requirements, this permission enables the ability to approve or reject members who request to join."
+msgstr "At seçeneği, üyeleri bu sunucudan atar. Atılan üyeler davet edildikleri takdirde sunucuya tekrardan katılabilir. Sunucuda Üye Gereksinimleri etkinleştirildiyse, bu izinle katılmak isteyenleri onaylayabilir veya reddedebilirsin."
+
+msgid "Kick, Approve, and Reject Members"
+msgstr "Üyeleri At, Onayla ve Reddet"
+
+msgid "Manage Channel"
+msgstr "Kanalı Yönet"
+
+msgid "Manage Channels"
+msgstr "Kanalları Yönet"
+
+msgid "Manage Events"
+msgstr "Etkinlikleri Yönet"
+
+msgid "Manage Expressions"
+msgstr "İfadeleri Yönet"
+
+msgid "Manage Nicknames"
+msgstr "Takma Adları Yönet"
+
+msgid "Manage Permissions"
+msgstr "İzinleri Yönet"
+
+msgid "Manage Server"
+msgstr "Sunucuyu Yönet"
+
+msgid "Manage Threads"
+msgstr "Alt Başlıkları Yönet"
+
+msgid "Manage Threads and Posts"
+msgstr "Alt Başlıkları ve Gönderileri Yönet"
+
+msgid "Manage Webhooks"
+msgstr "Webhook'ları Yönet"
+
+msgid "Member Since (Newest first)"
+msgstr "Şu Tarihten Beri Üye (Önce En Yeni)"
+
+msgid "Member Since (Oldest first)"
+msgstr "Şu Tarihten Beri Üye (Önce En Eski)"
+
+msgid "Membership Permissions"
+msgstr "Üyelik İzinleri"
+
+msgid "Move Members"
+msgstr "Üyeleri Taşı"
+
+msgid "Mute Members"
+msgstr "Üyeleri Sustur"
+
+msgid "Pin Messages"
+msgstr "Mesajları Sabitle"
+
+msgid "Read Message History"
+msgstr "Mesaj Geçmişini Oku"
+
+msgid "Send Messages"
+msgstr "Mesaj Gönder"
+
+msgid "Send Messages and Create Posts"
+msgstr "Mesaj Gönder ve Gönderi Oluştur"
+
+msgid "Send Messages in Threads"
+msgstr "Alt Başlıklarda Mesajlar Gönder"
+
+msgid "Send Messages in Threads and Posts"
+msgstr "Alt Başlıklarda ve Gönderilerde Mesaj Gönder"
+
+msgid "Send Text-to-Speech Messages"
+msgstr "Metin Okuma Mesajı Gönder"
+
+msgid "Send Voice Messages"
+msgstr "Sesli Mesaj Gönder"
+
+msgid "Set Voice Channel Status"
+msgstr "Ses Kanalı Durumu Belirle"
+
+msgid "Speak"
+msgstr "Konuş"
+
+msgid "Text Channel Permissions"
+msgstr "Metin Kanalı İzinleri"
+
+msgid "Timeout Members"
+msgstr "Üyelere Zaman Aşımı Uygula"
+
+msgid "Use Activities"
+msgstr "Kullanıcı Etkinlikleri"
+
+msgid "Use External Apps"
+msgstr "Harici Uygulamaları Kullan"
+
+msgid "Use External Emoji"
+msgstr "Harici Emoji Kullan"
+
+msgid "Use External Sounds"
+msgstr "Harici Sesler Kullan"
+
+msgid "Use Soundboard"
+msgstr "Ses Panelini Kullan"
+
+msgid "Use Voice Activity"
+msgstr "Ses Eylemini Kullan"
+
+msgid "View Audit Log"
+msgstr "Denetim Kaydını Görüntüle"
+
+msgid "View Channel"
+msgstr "Kanalı Görüntüle"
+
+msgid "View Channels"
+msgstr "Kanalları Görüntüle"
+
+msgid "Voice Channel Permissions"
+msgstr "Ses Kanalı İzinleri"
+
+msgid "When you put a user in timeout they will not be able to send messages in chat, reply within threads, react to messages, or speak in voice or Stage channels."
+msgstr "Bir kullanıcıyı zamanaşımına soktuğunda sohbette mesaj gönderemez, alt başlıklarda yanıt veremez, mesajlara tepki ekleyemez ya da ses veya Sahne kanallarında konuşamaz."
+
+msgid "account.active_account"
+msgstr "Aktif hesap"
+
+msgid "account.add_an_account"
+msgstr "Bir hesap ekle"
+
+msgid "account.log_out"
+msgstr "Çıkış yap"
+
+msgid "account.manage_accounts"
+msgstr "Hesapları Yönet"
+
 msgid "account.settings"
 msgstr "Ayarlar"
 
+msgid "account.switch_accounts"
+msgstr "Hesap Değiştir"
+
+msgid "active_now.in_a_voice_channel"
+msgstr "Bir Ses Kanalında"
+
+msgid "active_now.it_s_quiet_for_now"
+msgstr "Burası şimdilik sessiz..."
+
+msgid "app.screens.manage_privacy"
+msgstr "Gizliliği Yönet"
+
+msgid "app.screens.view_all_activity"
+msgstr "Tüm Etkinlikleri Görüntüle"
+
 msgid "bot_modal.choose_files"
 msgstr "Dosyaları Seç"
+
+msgid "bot_modal.make_a_selection"
+msgstr "Seçim yap"
+
+msgid "browse_channels.search_channels"
+msgstr "Kanalları ara"
+
+msgid "browse_channels.you_must_unfollow_this_category_to_add_o"
+msgstr "Belirli kanalları eklemek veya kaldırmak için bu kategoriyi takipten çıkmalısın."
+
+msgid "call.details.end_to_end_encrypted"
+msgstr "Uçtan uca şifrelenmiş"
+
+msgid "call.details.voice_privacy_code"
+msgstr "Ses Gizlilik Kodu"
+
+msgid "call.device.input"
+msgstr "Giriş Aygıtı"
+
+msgid "call.device.output"
+msgstr "Çıkış Aygıtı"
+
+msgid "call.device.voice_settings"
+msgstr "Ses Ayarları"
+
+msgid "call.dm.join_the_call"
+msgstr "Aramaya katıl"
+
+msgid "call.dock.joining_voice"
+msgstr "RTC Bağlanıyor"
+
+msgid "call.dock.reconnecting_voice"
+msgstr "RTC Bağlanıyor"
+
+msgid "call.dock.voice_connected"
+msgstr "Ses Bağlantısı Kuruldu"
+
+msgid "call.dock.voice_disconnected"
+msgstr "Ses Bağlantısı Kesildi"
+
+msgid "call.layout.listening"
+msgstr "Dinliyor"
 
 msgid "call.layout.live"
 msgstr "CANLI"
@@ -15,20 +468,149 @@ msgstr "CANLI"
 msgid "call.layout.muted"
 msgstr "Ses kapatıldı"
 
+msgid "call.person.user_volume"
+msgstr "Kullanıcı Ses Seviyesi"
+
+msgid "call.share.source"
+msgstr "Kaynak"
+
 msgid "call.share.switch"
 msgstr "anahtar"
+
+msgid "call.soundboard.soundboard_disabled_when_deafened"
+msgstr "Sağırlaştırılmışken ses paneli devre dışı kalır"
+
+msgid "call.soundboard.soundboard_disabled_when_server_muted"
+msgstr "Sunucu susturulduğunda ses paneli devre dışı kalır"
+
+msgid "channel_settings.add"
+msgstr "Ekle:"
+
+msgid "channel_settings.age_restricted_channel"
+msgstr "Yaş Sınırlı Kanal"
+
+msgid "channel_settings.by_making_a_category_private_only_select"
+msgstr "Bir kategoriyi özel yapmak, sadece seçilen üyelerin ve rollerin bu kategoriyi görüntülemesini sağlar. Bu ayar, kategorideki bağlı kanallar için otomatik olarak etkinleştirilir."
+
+msgid "channel_settings.by_making_a_channel_private_only_select"
+msgstr "Bir kanalı özel yapmak, sadece seçilen üyelerin ve rollerin bu kanalı görüntüleyebilmesini sağlar."
+
+msgid "channel_settings.by_making_a_channel_private_only_select_2"
+msgstr "Bir kanalı özel yapmak, sadece seçilen üyelerin ve rollerin bu kanalı görüntülemesini veya kanala bağlanmasını sağlar."
+
+msgid "channel_settings.category_settings"
+msgstr "Kategori Ayarları"
+
+msgid "channel_settings.channel_permissions"
+msgstr "Kanal İzinleri"
+
+msgid "channel_settings.delete_category"
+msgstr "Kategoriyi Sil"
+
+msgid "channel_settings.delete_permission_settings"
+msgstr "İzin Ayarlarını Sil"
+
+msgid "channel_settings.let_everyone_know_how_to_use_this_channe"
+msgstr "Bu kanalın nasıl kullanılacağını anlat!"
+
+msgid "channel_settings.okay"
+msgstr "Tamam"
+
+msgid "channel_settings.pretty_sure_you_don_t_want_to_do_this"
+msgstr "Bunu yapmak istemediğini biliyorum"
+
+msgid "channel_settings.private_category"
+msgstr "Özel Kategori"
+
+msgid "channel_settings.private_channel"
+msgstr "Özel Kanal"
+
+msgid "channel_settings.role_member"
+msgstr "Rol/Üye"
+
+msgid "channel_settings.slowmode_1h"
+msgstr "1 saat"
+
+msgid "channel_settings.slowmode_2h"
+msgstr "2 saat"
+
+msgid "channel_settings.slowmode_6h"
+msgstr "6 saat"
+
+msgid "channel_settings.sync_now"
+msgstr "Şimdi Senkronize Et"
+
+msgid "channel_settings.use_permissions_to_customize_who_can_do"
+msgstr "Bu kategoride kimin ne yapabileceğini özelleştirmek için izinleri kullan."
+
+msgid "channel_settings.use_permissions_to_customize_who_can_do_2"
+msgstr "Bu kanalda kimin ne yapabileceğini özelleştirmek için izinleri kullan."
+
+msgid "common.1_hour"
+msgstr "1 saat"
+
+msgid "common.4_hours"
+msgstr "4 saat"
+
+msgid "common.add_reaction"
+msgstr "Tepki ekle"
 
 msgid "common.advanced"
 msgstr "Gelişmiş"
 
+msgid "common.appearance"
+msgstr "Görünüm"
+
 msgid "common.block"
 msgstr "Engelle"
+
+msgid "common.boost_perks"
+msgstr "Takviye Avantajları"
 
 msgid "common.cancel"
 msgstr "İptal"
 
+msgid "common.category_name"
+msgstr "Kategori Adı"
+
+msgid "common.change_banner"
+msgstr "Afişi Değiştir"
+
+msgid "common.change_custom_status"
+msgstr "Özel durumu değiştir"
+
+msgid "common.change_server_icon"
+msgstr "Sunucu Simgesini Değiştir"
+
+msgid "common.channel"
+msgstr "Kanal"
+
+msgid "common.channel_name"
+msgstr "Kanal Adı"
+
+msgid "common.click_to_add_a_note"
+msgstr "Not eklemek için tıkla"
+
+msgid "common.connecting"
+msgstr "Bağlanıyor..."
+
+msgid "common.copied"
+msgstr "Kopyalandı"
+
 msgid "common.copy"
 msgstr "Kopyala"
+
+msgid "common.copy_link"
+msgstr "Bağlantıyı Kopyala"
+
+msgid "common.copy_user_id"
+msgstr "Kullanıcı ID'sini Kopyala"
+
+msgid "common.create_thread"
+msgstr "Alt Başlık Oluştur"
+
+msgid "common.custom_theme"
+msgstr "Özel Tema"
 
 msgid "common.dark"
 msgstr "Koyu"
@@ -36,8 +618,17 @@ msgstr "Koyu"
 msgid "common.default"
 msgstr "Varsayılan"
 
+msgid "common.default_permissions"
+msgstr "Varsayılan İzinler"
+
 msgid "common.delete"
 msgstr "Sil"
+
+msgid "common.delete_message"
+msgstr "Mesajı Sil"
+
+msgid "common.delete_server"
+msgstr "Sunucuyu Sil"
 
 msgid "common.edit"
 msgstr "Düzenle"
@@ -45,8 +636,26 @@ msgstr "Düzenle"
 msgid "common.emoji"
 msgstr "Emoji"
 
+msgid "common.end_poll_now"
+msgstr "Anketi Hemen Sonlandır"
+
+msgid "common.engagement"
+msgstr "Katılım"
+
 msgid "common.exit_full_screen"
 msgstr "tam ekrandan çık"
+
+msgid "common.forward"
+msgstr "İlet"
+
+msgid "common.full_screen"
+msgstr "Tam Ekran"
+
+msgid "common.keep_current_permissions"
+msgstr "Geçerli İzinleri Koru"
+
+msgid "common.leave_voice"
+msgstr "Ses kanalından ayrıl"
 
 msgid "common.light"
 msgstr "Açık"
@@ -54,8 +663,14 @@ msgstr "Açık"
 msgid "common.link"
 msgstr "bağlantı"
 
+msgid "common.mark_unread"
+msgstr "Okunmadı Olarak İşaretle"
+
 msgid "common.medium"
 msgstr "Orta"
+
+msgid "common.member_since"
+msgstr "Şu Tarihten Beri Üye:"
 
 msgid "common.mute"
 msgstr "sesi kapat"
@@ -78,23 +693,80 @@ msgstr "İleri"
 msgid "common.none"
 msgstr "Yok"
 
+msgid "common.note_only_visible_to_you"
+msgstr "Not (sadece sana görünür)"
+
 msgid "common.off"
 msgstr "Kapalı"
+
+msgid "common.only_mentions"
+msgstr "Sadece @bahsetmeler"
 
 msgid "common.open"
 msgstr "açma"
 
+msgid "common.password"
+msgstr "Şifre"
+
 msgid "common.preview"
 msgstr "ÖNİZLE"
+
+msgid "common.reconnect"
+msgstr "Yeniden Bağlan"
+
+msgid "common.reply"
+msgstr "Yanıtla"
+
+msgid "common.roles_2"
+msgstr "Roller"
+
+msgid "common.safety_setup"
+msgstr "Güvenlik Kurulumu"
 
 msgid "common.search"
 msgstr "ara"
 
+msgid "common.searching"
+msgstr "Aranıyor..."
+
 msgid "common.send"
 msgstr "Gönder"
 
+msgid "common.sending"
+msgstr "Gönderiliyor..."
+
+msgid "common.server_profile"
+msgstr "Sunucu Profili"
+
+msgid "common.server_settings"
+msgstr "Sunucu ayarları"
+
+msgid "common.set_a_custom_status"
+msgstr "Bir özel durum belirle"
+
 msgid "common.show_more"
 msgstr "Daha Fazla Göster"
+
+msgid "common.soundboard"
+msgstr "Ses Paneli"
+
+msgid "common.sounds"
+msgstr "Sesler"
+
+msgid "common.stop_watching"
+msgstr "İzlemeyi bırak"
+
+msgid "common.sync_permissions"
+msgstr "İzinleri Senkronize Et"
+
+msgid "common.sync_permissions_2"
+msgstr "İzinler senkronize edilsin mi?"
+
+msgid "common.threads"
+msgstr "Alt Başlıklar"
+
+msgid "common.transfer_ownership"
+msgstr "Sunucu sahipliğini aktar"
 
 msgid "common.turn_off_camera"
 msgstr "Kamerayı kapat"
@@ -108,20 +780,230 @@ msgstr "Bilinmiyor"
 msgid "common.unmute"
 msgstr "sesi aç"
 
+msgid "common.upload_emoji"
+msgstr "Emoji Yükle"
+
+msgid "common.upload_sticker"
+msgstr "Çıkartma Yükle"
+
+msgid "common.watch_stream"
+msgstr "Yayını izle"
+
+msgid "common.wishlist"
+msgstr "İstek Listesi"
+
+msgid "common.you_cannot_modify_this_permission_becaus"
+msgstr "Bu izni değiştiremezsin çünkü rollerinin hiçbiri buna sahip değil."
+
+msgid "composer.cancel_reply"
+msgstr "Yanıt iptali"
+
+msgid "composer.create_poll"
+msgstr "Anket Oluştur"
+
 msgid "composer.cut"
 msgstr "Kes"
 
+msgid "composer.more_message_options"
+msgstr "Daha fazla mesaj seçeneği"
+
 msgid "composer.more_options"
-msgstr "diğer seçenekler"
+msgstr "Daha Fazla Seçenek"
+
+msgid "composer.open_gif_picker"
+msgstr "GIF seçiciyi aç"
+
+msgid "composer.open_sticker_picker"
+msgstr "Çıkartma seçiciyi aç"
 
 msgid "composer.paste"
 msgstr "Yapıştır"
 
+msgid "composer.paste_plain"
+msgstr "Düz Metin olarak yapıştır"
+
 msgid "composer.select_all"
 msgstr "Tümünü seç"
 
+msgid "composer.send_message_button"
+msgstr "Mesaj Gönder Butonu"
+
+msgid "composer.slash_commands"
+msgstr "Eğik Çizgi Komutları"
+
+msgid "composer.spell_languages"
+msgstr "Diller"
+
+msgid "composer.spellcheck"
+msgstr "Yazım Denetimi"
+
+msgid "composer.upload_a_file"
+msgstr "Bir Dosya yükle"
+
+msgid "composer.use_apps"
+msgstr "Uygulamaları Kullan"
+
+msgid "composer.you_do_not_have_permission_to_send_messa"
+msgstr "Bu kanalda mesaj gönderme iznine sahip değilsin."
+
+msgid "connecting.connection_problems_let_us_know"
+msgstr "Bağlantı sorunları mı? Bize bildir!"
+
+msgid "connecting.did_you_know"
+msgstr "Biliyor muydun?"
+
+msgid "connecting.tip.a_red_mic_icon_means_that"
+msgstr "Kırmızı mikrofon simgesi kullanıcının sunucu yöneticisi tarafından susturulduğunu gösterir."
+
+msgid "connecting.tip.adjust_color_saturation_in_accessibility_settings"
+msgstr "Erişilebilirlik Ayarları'nda renk doygunluğunu ayarla."
+
+msgid "connecting.tip.change_each_participants_volume_by_right"
+msgstr "Bir konuşmadayken katılımcıların ses seviyelerini ayrı ayrı değiştirmek için isimlerin üzerine sağ tıkla."
+
+msgid "connecting.tip.change_text_to_speech_speed_in"
+msgstr "Erişilebilirlik Ayarları'ndan Metin Okuma hızını değiştir."
+
+msgid "connecting.tip.characters_like_and_will_narrow_quick"
+msgstr "@, #, ! ve * gibi karakterler Quick Switcher sonuçlarını sınırlar."
+
+msgid "connecting.tip.click_a_server_name_in_the"
+msgstr "Bir sunucunun emojilerini gizlemek için emoji seçicide sunucu adına tıkla."
+
+msgid "connecting.tip.click_the_compass_in_your_server"
+msgstr "Yeni sunucular bulmak için sunucu listendeki pusulaya tıkla."
+
+msgid "connecting.tip.click_your_avatar_in_the_lower"
+msgstr "Sol alt köşeden avatarının üzerine tıklayarak özel durum belirleyebilirsin."
+
+msgid "connecting.tip.customize_discords_appearance_in_the_user"
+msgstr "Kullanıcı ayarları menüsünden Discord'un görünümünü özelleştir."
+
+msgid "connecting.tip.discord_started_as_a_game_company"
+msgstr "Discord aslında Fates Forever isimli mobil bir oyunu geliştirmek üzere bir oyun firması olarak kurulmuştu."
+
+msgid "connecting.tip.discord_was_almost_called_bonfire_before"
+msgstr "Discord adını seçmeseydik sıcacık ve kucaklayıcı bir ortamı anımsatması için ona Bonfire (yani Kamp Ateşi) adını verecektik."
+
+msgid "connecting.tip.discord_was_almost_called_wyvern_before"
+msgstr "Discord adını seçmeseydik platformumuza resmen Wyvern adını verecektik. Şimdi bile düşününce irkiliyoruz."
+
+msgid "connecting.tip.discords_official_birthday_is_may_13"
+msgstr "Discord'un resmi doğum günü 13 Mayıs 2015."
+
+msgid "connecting.tip.drag_and_drop_servers_on_top"
+msgstr "Sunucu klasörleri oluşturmak için sunucuları sürükleyip diğerlerinin üzerine bırak."
+
+msgid "connecting.tip.group_dms_can_have_up_to"
+msgstr "Grup DM'lerinde en fazla on üye bulunabilir."
+
+msgid "connecting.tip.hide_muted_channels_in_a_server"
+msgstr "Sunucu adına sağ tıklayarak sunucudaki susturulmuş kanalları gizle."
+
+msgid "connecting.tip.highlight_text_in_your_chat_bar"
+msgstr "Kalın, italik ve benzeri efektleri kullanmak için sohbet barındaki yazını vurgula."
+
+msgid "connecting.tip.hover_a_gif_and_click_the"
+msgstr "Bir GIF'in üzerine gelip çıkan yıldıza tıklayarak onu favorilerine ekle."
+
+msgid "connecting.tip.in_discords_early_days_light_theme"
+msgstr "Discord'un ilk zamanlarında açık renkli temadan başka tema yoktu. Koyu renkli tema 2015 Ağustos ayında geldi."
+
+msgid "connecting.tip.in_the_ancient_days_discord_started"
+msgstr "Tarih öncesi çağlarda Discord sadece tarayıcıda çalışan bir uygulamaydı."
+
+msgid "connecting.tip.link_your_favorite_social_media_accounts"
+msgstr "En sevdiğin sosyal medya hesaplarını bağlantılar ayarlarından bağla."
+
+msgid "connecting.tip.make_images_accessible_to_everyone_add"
+msgstr "Görselleri herkes için erişilebilir yap. Yüklemeye bir açıklama ekle."
+
+msgid "connecting.tip.make_roles_with_unique_colors_easier"
+msgstr "Erişilebilirlik Ayarları'nda eşsiz renklere sahip rollerin okunmasını kolaylaştır."
+
+msgid "connecting.tip.no_keyboard_enable_the_send_message"
+msgstr "Klavyen yok mu? Sohbet etmek için Görünüm Ayarlarından Mesaj Gönder düğmesini etkinleştir."
+
+msgid "connecting.tip.our_mascot_wumpus_was_originally_created"
+msgstr "Maskotumuz Wumpus başka hiç arkadaşı olmayan bir karakter olarak tasarlanmıştı ama buna kalbimiz el vermedi. :("
+
+msgid "connecting.tip.our_old_partner_mascot_was_an"
+msgstr "Eski ortaklık maskotumuz Springle isimli bir elfti. Yakın zamanda emekli oldu, bir sahil kasabasına yerleşip kafe açtı."
+
+msgid "connecting.tip.pick_light_or_dark_theme_in"
+msgstr "Görünüm Ayarları'ndan açık ya da koyu temayı seç."
+
+msgid "connecting.tip.right_click_to_pin_messages_in"
+msgstr "Bir kanalda veya DM'de bir mesajı sabitlemek için sağ tıkla."
+
+msgid "connecting.tip.scale_chat_font_size_in_accessibility"
+msgstr "Erişilebilirlik Ayarları'ndan sohbet yazı tipi boyutunu ayarla."
+
+msgid "connecting.tip.share_what_youre_playing_by_using"
+msgstr "Oyun Etkinliği ayarlarını kullanarak ne oynadığını diğerleriyle paylaş."
+
+msgid "connecting.tip.the_character_on_our_404_page"
+msgstr "404 sayfamızdaki karakter, Nelly adında robot bir hamster."
+
+msgid "connecting.tip.the_top_most_role_for_a"
+msgstr "Bir kullanıcının sahip olduğu en yüksek rol, kullanıcının rengini belirler."
+
+msgid "connecting.tip.there_are_a_bunch_of_hidden"
+msgstr "Uygulamada belirli şeylere tıkladığında gizlediğimiz bazı \"sürprizlerle\" karşılaşabilirsin... Bizden söylemesi!"
+
+msgid "connecting.tip.theres_a_very_small_and_we"
+msgstr "Birini çaldırırken küçük (harbiden çok minik) bir ihtimalle gizli bir telefon melodisi kazanabilirsin. Bol şans!"
+
+msgid "connecting.tip.turn_off_animations_with_reduced_motion"
+msgstr "Erişilebilirlik Ayarları'ndan Azaltılmış Hareketlilik ile animasyonları kapat."
+
+msgid "connecting.tip.type_a_plus_sign_before_an"
+msgstr "Emoji adından önce artı işareti yazarak emojiyi bir reaksiyona dönüştür."
+
+msgid "connecting.tip.type_gif_anything_to_find_a"
+msgstr "/gif + herhangi bir şey yazarak o konu hakkında bir GIF bulabilirsin!"
+
+msgid "connecting.tip.we_came_up_with_the_idea"
+msgstr "Discord Nitro aboneliği fikri kahvaltı masasında patates kemirirken aklımıza gelmişti."
+
+msgid "connecting.tip.you_can_create_channel_categories_to"
+msgstr "Kanallarını gruplamak ve organize etmek için kanal kategorileri oluşturabilirsin."
+
+msgid "connecting.tip.you_can_drag_and_drop_files"
+msgstr "Discord'a dosya yüklemek için dosyaları sürükleyip bırakabilirsin."
+
+msgid "connecting.tip.you_can_join_up_to_100"
+msgstr "En fazla 100 sunucuya, Nitro'yla ise 200 sunucuya katılabilirsin!"
+
+msgid "connecting.tip.you_can_temporarily_mute_a_server"
+msgstr "Sağ tıklayarak bir sunucuyu veya kanalı geçici olarak susturabilirsin."
+
+msgid "connecting.tip.you_can_type_nick_to_quickly"
+msgstr "Sunucudaki takma adını hızlıca değiştirmek için /nick komutunu kullan."
+
+msgid "connecting.tip.you_can_type_tableflip_and_unflip"
+msgstr "Mesajlarına bir hava katmak için /tableflip ve /unflip komutlarını kullanabilirsin."
+
+msgid "connecting.tip.you_can_type_to_view_bot"
+msgstr "Bot komutlarını ve diğer dahili komutları görmek için / yazabilirsin"
+
+msgid "connecting.tip.you_can_use_streamer_mode_to"
+msgstr "Yayın yaparken kişisel bilgilerini gizlemek için Yayıncı Modu'nu kullanabilirsin."
+
+msgid "connecting.tweet_us"
+msgstr "Bize tweet at"
+
+msgid "contacts.add.description"
+msgstr "Arkadaşlarını Discord kullanıcı adı ile ekleyebilirsin."
+
+msgid "contacts.header.new_group_dm"
+msgstr "Yeni Grup DM'si"
+
 msgid "contacts.requests.new"
 msgstr "YENİ"
+
+msgid "dialogs.are_you_sure_you_want_to_delete_this_mes"
+msgstr "Bu mesajı silmek istediğine emin misin?"
 
 msgid "dialogs.go_back"
 msgstr "Geri dön"
@@ -129,26 +1011,449 @@ msgstr "Geri dön"
 msgid "edit.cancel"
 msgstr "İptal"
 
+msgid "emoji.flags"
+msgstr "Bayraklar"
+
 msgid "emoji.food_drink"
 msgstr "Yiyecek ve İçecek"
+
+msgid "emoji.objects"
+msgstr "Nesneler"
+
+msgid "emoji.symbols"
+msgstr "Semboller"
+
+msgid "forum.add_tags"
+msgstr "Etiket ekle"
+
+msgid "forum.date_posted"
+msgstr "Paylaşım Zamanı"
+
+msgid "forum.enter_a_message"
+msgstr "Mesaj gir..."
+
+msgid "forum.new_post"
+msgstr "Yeni Gönderi"
+
+msgid "forum.original_message_was_deleted"
+msgstr "Orijinal mesaj silinmiş"
+
+msgid "forum.post_guidelines"
+msgstr "Gönderi İlkeleri"
+
+msgid "forum.sort_and_view"
+msgstr "Sırala ve Görüntüle"
+
+msgid "forum.sort_by"
+msgstr "Sıralama Ölçütü"
+
+msgid "forum.title"
+msgstr "Başlık"
+
+msgid "forward.add_an_optional_message"
+msgstr "İsteğe bağlı bir mesaj ekle..."
+
+msgid "forward.forward_to"
+msgstr "Şu Kişiye İlet"
+
+msgid "forward.select_where_you_want_to_share_this_mess"
+msgstr "Bu mesajı paylaşmak istediğin yeri seç."
+
+msgid "forward.we_searched_far_and_wide_unfortunately_n"
+msgstr "Uzun uzadıya aradık. Ne yazık ki, hiçbir sonuç bulunamadı."
 
 msgid "found.jump"
 msgstr "git"
 
+msgid "gradient.aurora"
+msgstr "Aurora"
+
+msgid "gradient.blurple_twilight"
+msgstr "Mavimor Alacakaranlık"
+
+msgid "gradient.chroma_glow"
+msgstr "Lacivert Geçişler"
+
+msgid "gradient.citrus_sherbert"
+msgstr "Limon Şerbeti"
+
+msgid "gradient.cotton_candy"
+msgstr "Pamuk Şeker"
+
+msgid "gradient.crimson_moon"
+msgstr "Kırmızı Ay"
+
+msgid "gradient.desert_khaki"
+msgstr "Çöl Hakisi"
+
+msgid "gradient.forest"
+msgstr "Orman"
+
+msgid "gradient.hanami"
+msgstr "Hanami"
+
+msgid "gradient.lofi_vibes"
+msgstr "LoFi Ortamı"
+
+msgid "gradient.mars"
+msgstr "Mars"
+
+msgid "gradient.memory_lane"
+msgstr "Hatıralar Yolu"
+
+msgid "gradient.midnight_blurple"
+msgstr "Gece Mavimoru"
+
+msgid "gradient.mint_apple"
+msgstr "Yeşil Elma"
+
+msgid "gradient.neon_nights"
+msgstr "Neon Geceler"
+
+msgid "gradient.retro_raincloud"
+msgstr "Retro Yağmur Bulutu"
+
+msgid "gradient.retro_storm"
+msgstr "Retro Fırtınası"
+
 msgid "gradient.sepia"
-msgstr "Sepya Tonu"
+msgstr "Sepya"
+
+msgid "gradient.strawberry_lemonade"
+msgstr "Çilekli Limonata"
+
+msgid "gradient.under_the_sea"
+msgstr "Denizin Altında"
+
+msgid "gradient.vice_city_theme"
+msgstr "Vice City Teması"
+
+msgid "header.join_voice_call"
+msgstr "Sesli Aramaya Katıl"
+
+msgid "header.start_video_call"
+msgstr "Görüntülü Arama Başlat"
+
+msgid "header.start_voice_call"
+msgstr "Sesli Arama Başlat"
+
+msgid "header_popovers.add_to_group"
+msgstr "Gruba Ekle"
+
+msgid "header_popovers.no_recent_messages"
+msgstr "Yeni mesaj yok"
+
+msgid "header_popovers.pinned_messages"
+msgstr "Sabitlenmiş Mesajlar"
+
+msgid "header_popovers.protip"
+msgstr "İpucu:"
+
+msgid "header_popovers.search_for_thread_name"
+msgstr "Alt Başlık Adı Ara"
+
+msgid "header_popovers.stay_focused_on_a_conversation_with_a_th"
+msgstr "Geçici metin kanalları olan alt başlıklarla konuya odaklan."
+
+msgid "header_popovers.there_are_no_threads"
+msgstr "Alt başlık yok."
+
+msgid "header_popovers.this_channel_doesn_t_have_any_pinned_mes"
+msgstr "Bu kanalın hiçbir\nsabitlenmiş mesajı yok... henüz."
+
+msgid "header_popovers.this_conversation_doesn_t_have_any_pinne"
+msgstr "Bu direkt mesajın\nhiçbir sabitlenmiş mesajı yok... henüz."
+
+msgid "header_popovers.users_with_pin_messages_can_pin_from_menu"
+msgstr "\"Mesajı Sabitle\" iznine sahip kullanıcılar, içerik menüsünden bir mesajı sabitleyebilir."
+
+msgid "image_viewer.save_video"
+msgstr "Videoyu Kaydet"
+
+msgid "keybinds.any_key"
+msgstr "Herhangi Bir Tuş"
+
+msgid "keybinds.escape"
+msgstr "Esc"
+
+msgid "keybinds.hold_to_temporarily_disable_your_microph"
+msgstr "Ses Etkinliği Modunda iken geçici olarak kendini susturmak için Basılı Tut."
+
+msgid "keybinds.hold_to_temporarily_enable_your_micropho"
+msgstr "Bas-Konuş modundayken mikrofonunu geçici olarak etkinleştirmek için basılı tut."
+
+msgid "keybinds.push_to_mute"
+msgstr "Susturmak için Bas"
+
+msgid "keybinds.push_to_talk_normal"
+msgstr "Bas-Konuş (Normal)"
+
+msgid "keybinds.this_action_doesn_t_do_anything_please_c"
+msgstr "Bu eylem herhangi bir şey yapmaz! Lütfen aşağıdan herhangi bir tane seç."
+
+msgid "keybinds.toggle_deafen"
+msgstr "Sağırlığı Aç/Kapa"
+
+msgid "keybinds.toggle_mute"
+msgstr "Susturmayı Aç/Kapat"
+
+msgid "keybinds.toggle_to_switch_between_push_to_talk_an"
+msgstr "Bas-Konuş ve Ses Aktivitesi arasında geçiş yap."
+
+msgid "keybinds.toggle_vad"
+msgstr "VAD \"Ses Aktivitesi Algılama\" Aç/Kapa"
+
+msgid "keybinds.toggle_your_microphone_s_transmission_on"
+msgstr "Mikrofonunun aktarımını kapat ve aç."
+
+msgid "keybinds.toggle_your_speaker_s_playback_on_and_of"
+msgstr "Hoparlörünün sesini açıp kapatır. Ayrıca, sağır durumdayken mikrofonunu da susturur."
+
+msgid "keybinds.unassigned"
+msgstr "Atanmamış"
+
+msgid "looks.app"
+msgstr "UYG"
+
+msgid "members.hide_activity_cards"
+msgstr "Etkinlik Kartlarını Gizle"
+
+msgid "menus.copy_message_id"
+msgstr "Mesaj ID'sini Kopyala"
+
+msgid "menus.copy_message_link"
+msgstr "Mesaj Bağlantısını Kopyala"
+
+msgid "menus.create_thread"
+msgstr "Alt Başlık Oluştur"
+
+msgid "menus.delete_message"
+msgstr "Mesajı Sil"
+
+msgid "menus.edit_message"
+msgstr "Mesajı düzenle"
+
+msgid "menus.forward"
+msgstr "İlet"
+
+msgid "menus.pin_message"
+msgstr "Mesajı Sabitle"
+
+msgid "menus.report_message"
+msgstr "Mesaj Bildir"
+
+msgid "menus.view_reactions"
+msgstr "Tepkileri Görüntüle"
+
+msgid "menus.view_thread"
+msgstr "Alt Başlığı Görüntüle"
 
 msgid "message.attachments.download"
 msgstr "İndir"
 
+msgid "message.cancel_upload"
+msgstr "Yüklemeyi iptal et"
+
+msgid "message.forwarded"
+msgstr "İletildi"
+
+msgid "message.op"
+msgstr "OY"
+
 msgid "message.show_less"
 msgstr "Daha Az Göster"
+
+msgid "message.the_application_did_not_respond"
+msgstr "Uygulama yanıt vermedi"
 
 msgid "mfa.confirm"
 msgstr "Onayla"
 
+msgid "mfa.multi_factor_authentication"
+msgstr "Çok Aşamalı Doğrulama"
+
+msgid "mfa.resend_code"
+msgstr "Kodu Yeniden Gönder"
+
+msgid "mfa.slow_down_are_you_sure"
+msgstr "Yavaşla! Emin misin?"
+
+msgid "mfa.use_a_backup_code"
+msgstr "Bir yedek kod kullan"
+
+msgid "mfa.use_a_code_sent_to_your_phone"
+msgstr "Telefonuna gönderilecek kodu kullan"
+
+msgid "mfa.use_a_passkey_or_security_key"
+msgstr "Bir şifre veya güvenlik anahtarı kullan"
+
+msgid "mfa.use_your_authenticator_app"
+msgstr "Doğrulayıcı uygulamayı kullan"
+
+msgid "mfa.use_your_password"
+msgstr "Şifreni kullan"
+
+msgid "mfa.verify_with_something_else"
+msgstr "Başka bir şekilde doğrula"
+
+msgid "new_dm.create_dm"
+msgstr "DM Oluştur"
+
+msgid "notice.voice_disconnected_elsewhere"
+msgstr "Ses bağlantın koptu, çünkü bağlantın başka bir kanalda."
+
+msgid "person_menu.don_t_ask_again"
+msgstr "Bir daha sorma"
+
+msgid "person_menu.enjoy_this_moment_then_jump_in_when_you"
+msgstr "Bu anın tadını çıkar. Hazır olduğundaysa ortama katıl."
+
 msgid "person_menu.note"
 msgstr "note"
+
+msgid "person_menu.only_visible_to_you"
+msgstr "Sadece sana görünür"
+
+msgid "person_menu.ready_to_start_a_call"
+msgstr "Arama başlatmaya hazır mısın?"
+
+msgid "person_menu.start_call"
+msgstr "Arama Başlat"
+
+msgid "picker.emoji.find_the_perfect_emoji"
+msgstr "Mükemmel emojiyi bul"
+
+msgid "picker.emoji.find_the_perfect_reaction"
+msgstr "Mükemmel tepkiyi bul"
+
+msgid "picker.gifs.no_favorite_gifs_match_your_search"
+msgstr "Aramanla eşleşen favori GIF yok."
+
+msgid "picker.gifs.no_gifs_match_your_search"
+msgstr "Aramanla eşleşen GIF yok."
+
+msgid "picker.gifs.search_klipy"
+msgstr "Klipy ara"
+
+msgid "picker.gifs.trending_gifs"
+msgstr "Popüler GIF'ler"
+
+msgid "picker.gifs.your_perfect_gif_is_in_another_castle_tr"
+msgstr "Aradığın mükemmel GIF başka bir kalede. Aşağıda önerilen anahtar kelimeleri dene!"
+
+msgid "picker.kit.gifs"
+msgstr "GIF'ler"
+
+msgid "picker.stickers.find_the_perfect_sticker"
+msgstr "Mükemmel çıkartmayı bul"
+
+msgid "place_menus.all_messages"
+msgstr "Tüm mesajlar"
+
+msgid "place_menus.close_all_folders"
+msgstr "Tüm Klasörleri Kapat"
+
+msgid "place_menus.close_dm"
+msgstr "DM'yi Kapat"
+
+msgid "place_menus.collapse_all_categories"
+msgstr "Tüm Kategorileri Daralt"
+
+msgid "place_menus.collapse_category"
+msgstr "Kategoriyi Daralt"
+
+msgid "place_menus.copy_category_id"
+msgstr "Kategori ID'sini kopyala"
+
+msgid "place_menus.copy_channel_id"
+msgstr "Kanal ID'sini Kopyala"
+
+msgid "place_menus.copy_link"
+msgstr "Bağlantıyı kopyala"
+
+msgid "place_menus.copy_server_icon_link"
+msgstr "Sunucu Simgesi Görseli Bağlantısını Kopyala"
+
+msgid "place_menus.copy_server_id"
+msgstr "Sunucu ID'sini Kopyala"
+
+msgid "place_menus.copy_server_info"
+msgstr "Sunucu Bilgilerini Kopyala"
+
+msgid "place_menus.copy_user_id"
+msgstr "Kullanıcı ID'sini Kopyala"
+
+msgid "place_menus.create_event"
+msgstr "Etkinlik Oluştur"
+
+msgid "place_menus.edit_channel"
+msgstr "Kanalı düzenle"
+
+msgid "place_menus.for_15_minutes"
+msgstr "15 Dakika"
+
+msgid "place_menus.for_1_hour"
+msgstr "1 Saat"
+
+msgid "place_menus.hide_muted_channels"
+msgstr "Sust. Kanalları Gizle"
+
+msgid "place_menus.mark_folder_as_read"
+msgstr "Klasörü Okundu Olarak İşaretle"
+
+msgid "place_menus.mention"
+msgstr "Bahset"
+
+msgid "place_menus.move_to"
+msgstr "Git"
+
+msgid "place_menus.mute_category"
+msgstr "Kategoriyi Sustur"
+
+msgid "place_menus.mute_channel"
+msgstr "Kanalı Sustur"
+
+msgid "place_menus.mute_conversation"
+msgstr "Konuşmayı Sustur"
+
+msgid "place_menus.mute_server"
+msgstr "Sunucuyu Sustur"
+
+msgid "place_menus.mute_soundboard"
+msgstr "Ses Panelini Sustur"
+
+msgid "place_menus.nothing"
+msgstr "Hiçbir şey"
+
+msgid "place_menus.privacy_settings"
+msgstr "Gizlilik Ayarları"
+
+msgid "place_menus.profile"
+msgstr "Profil"
+
+msgid "place_menus.start_call"
+msgstr "Arama Başlat"
+
+msgid "place_menus.unmute_category"
+msgstr "Kategori Susturmasını Kaldır"
+
+msgid "place_menus.unmute_channel"
+msgstr "Kanaldaki Susturmayı Kaldır"
+
+msgid "place_menus.unmute_conversation"
+msgstr "Konuşmadaki susturmayı kaldır"
+
+msgid "place_menus.unmute_server"
+msgstr "Sunucudaki Susturmayı Kaldır"
+
+msgid "place_menus.until_i_turn_it_back_on"
+msgstr "Ben tekrar açana kadar"
+
+msgid "place_menus.use_category_default"
+msgstr "Kategori Varsayılanını Kullan"
+
+msgid "place_menus.use_server_default"
+msgstr "Sunucu Varsayılanını Kullan"
 
 msgid "playback.pause"
 msgstr "duraklat"
@@ -156,53 +1461,1502 @@ msgstr "duraklat"
 msgid "playback.play"
 msgstr "oynat"
 
+msgid "polls.go_back_to_vote"
+msgstr "Oy vermeye geri dön"
+
+msgid "polls.poll_closed"
+msgstr "Anket kapandı."
+
+msgid "polls.remove_vote"
+msgstr "Oyu Kaldır"
+
+msgid "polls.select_one_answer"
+msgstr "Bir yanıt seç"
+
+msgid "polls.select_one_or_more_answers"
+msgstr "Bir veya birden fazla yanıt seç"
+
+msgid "polls.show_results"
+msgstr "Sonuçları göster"
+
+msgid "polls.view_original_message_to_interact"
+msgstr "Etkileşime girmek için asıl mesajı görüntüle"
+
+msgid "polls.vote"
+msgstr "Oyla"
+
+msgid "preview.channel.announcements"
+msgstr "duyurular"
+
+msgid "preview.channel.games"
+msgstr "oyunlar"
+
+msgid "preview.channel.general"
+msgstr "genel"
+
+msgid "preview.poll.racing"
+msgstr "Yarış"
+
+msgid "preview.you"
+msgstr "Sen"
+
+msgid "profile.body.last_seen"
+msgstr "Son Görülme"
+
 msgid "profile.body.more_actions"
 msgstr "Diğer işlemler"
+
+msgid "profile.card.add_pronouns"
+msgstr "Hitap ekle"
+
+msgid "profile.card.add_your_pronouns"
+msgstr "Hitaplarını ekle"
+
+msgid "profile.card.bio"
+msgstr "Hakkımda"
+
+msgid "profile.card.customize_your_profile_for_every_server"
+msgstr "Avatar dekorasyonlarından biyografiye kadar çeşitli kişiselleştirmelerle her sunucu için profilini özelleştir. Sadece Nitro ile."
+
+msgid "profile.card.don_t_forget_to_save_your_changes"
+msgstr "Değişiklikleri kaydetmeyi unutma!"
+
+msgid "profile.card.make_unique_profiles_for_each_server"
+msgstr "Her sunucu için eşsiz profiller oluştur"
+
+msgid "profile.card.upgrade_nitro"
+msgstr "Nitro'ya Yükselt"
+
+msgid "profile.editor.avatar_decoration"
+msgstr "Avatar ve Dekorasyonu"
+
+msgid "profile.editor.effect_frame"
+msgstr "Profil Efekti ve Çerçeveler"
+
+msgid "profile.editor.main_profile"
+msgstr "Ana Profil"
+
+msgid "profile.editor.unsaved_changes"
+msgstr "Dikkat — kaydetmediğin değişiklikler var!"
+
+msgid "profile.face.game_collection"
+msgstr "Oyun Koleksiyonu"
 
 msgid "profile.full.application"
 msgstr "uygulama"
 
+msgid "profile.full.clips_gallery"
+msgstr "Klipler Galerisi"
+
+msgid "profile.full.connect_your_accounts_to_share_your_in_g"
+msgstr "Hesaplarını bağlayarak oyun içi durumunu ve etkinliğini paylaş. Ne paylaşacağını sen kontrol edersin."
+
+msgid "profile.full.current_activity"
+msgstr "Mevcut Etkinlik"
+
+msgid "profile.full.favorite_game"
+msgstr "Favori Oyun"
+
+msgid "profile.full.games_i_like"
+msgstr "Sevdiğim Oyunlar"
+
+msgid "profile.full.games_in_rotation"
+msgstr "Dönüşümlü Oyunlar"
+
+msgid "profile.full.looks_like_this_profile_is_still_a_work"
+msgstr "Bu profil hâlâ geliştirme aşamasında. Selam vermek için bir mesaj gönder!"
+
+msgid "profile.full.no_mutual_friends_yet_perfect_time_to_ma"
+msgstr "Henüz ortak arkadaşınız yok. Yeni bir bağlantı kurmak için harika bir zaman"
+
+msgid "profile.full.recent_activity"
+msgstr "Son Etkinlik"
+
+msgid "profile.full.time_to_impress_them_with_your_taste_dro"
+msgstr "Tarzını sergileme zamanı... Favori sunucuna bir davet bağlantısı bırak"
+
+msgid "profile.full.unknown_game"
+msgstr "Bilinmeyen oyun"
+
+msgid "profile.full.want_to_play"
+msgstr "Oynamak İstediklerim"
+
+msgid "profile.full.you_don_t_have_any_activity_here"
+msgstr "Burada hiçbir etkinliğin yok"
+
+msgid "profile.full.you_don_t_have_any_friends_in_common"
+msgstr "Hiç ortak arkadaşın yok"
+
+msgid "profile.full.you_don_t_have_any_servers_in_common"
+msgstr "Hiç ortak sunucunuz yok"
+
+msgid "profile.full.your_widgets"
+msgstr "Widget'ların"
+
+msgid "profile.look.accept_friend_request"
+msgstr "Arkadaşlık İsteğini Kabul Et"
+
+msgid "profile.look.just_now"
+msgstr "Az önce"
+
+msgid "profile.look.mutual_friends"
+msgstr "Ortak Arkadaşlar"
+
+msgid "profile.look.mutual_servers"
+msgstr "Ortak Sunucular"
+
+msgid "profile.look.no_mutual_friends"
+msgstr "Ortak Arkadaşınız Yok"
+
+msgid "profile.look.no_mutual_servers"
+msgstr "Ortak Sunucunuz Yok"
+
+msgid "profile.menus.no_server_tag"
+msgstr "Sunucu Etiketi yok"
+
+msgid "profile.menus.remove_avatar"
+msgstr "Avatarı Kaldır"
+
+msgid "profile.menus.remove_banner"
+msgstr "Afişi Kaldır"
+
+msgid "profile.menus.reset_avatar"
+msgstr "Avatarı Sıfırla"
+
+msgid "profile.menus.reset_banner"
+msgstr "Afişi Sıfırla"
+
+msgid "profile.menus.server_tag"
+msgstr "Sunucu Etiketi"
+
+msgid "profile.name_style.8bit"
+msgstr "8Bit"
+
+msgid "profile.name_style.effect"
+msgstr "Efekt"
+
 msgid "profile.name_style.font"
-msgstr "Yazı tipi"
+msgstr "Font"
+
+msgid "profile.name_style.gummy"
+msgstr "Şekercik"
+
+msgid "profile.name_style.headbang"
+msgstr "Headbang"
+
+msgid "profile.name_style.jellybean"
+msgstr "Şeker"
+
+msgid "profile.name_style.journal"
+msgstr "Journal"
+
+msgid "profile.name_style.medieval"
+msgstr "Orta Çağ"
+
+msgid "profile.name_style.modern"
+msgstr "Modern"
+
+msgid "profile.name_style.monkey_bars"
+msgstr "Monkey Bars"
+
+msgid "profile.name_style.neon"
+msgstr "Neon"
+
+msgid "profile.name_style.pop"
+msgstr "Pop"
+
+msgid "profile.name_style.surprise_me"
+msgstr "Beni Şaşırt"
+
+msgid "profile.name_style.tempo"
+msgstr "Tempo"
+
+msgid "profile.name_style.toon"
+msgstr "Çizgi Film"
+
+msgid "profile.name_style.vampyre"
+msgstr "Vampir"
+
+msgid "profile.styles.display_name_style"
+msgstr "Görünen Ad Stili"
+
+msgid "profile.styles.hide_styles"
+msgstr "Stilleri Gizle"
+
+msgid "profile.styles.main_profile"
+msgstr "Kullanıcı Profili"
+
+msgid "profile.styles.show_styles"
+msgstr "Stilleri Göster"
+
+msgid "profile.styles.theme_banner"
+msgstr "Tema ve Afiş"
+
+msgid "profile.view_full_profile"
+msgstr "Profilin Tamamını Görüntüle"
+
+msgid "rail.direct_messages"
+msgstr "Direkt mesajlar"
+
+msgid "reactions.remove_reaction"
+msgstr "Tepkiyi Sil"
+
+msgid "reactions.votes"
+msgstr "Oylar"
+
+msgid "search.clear_search"
+msgstr "Aramayı temizle"
+
+msgid "search.from_user"
+msgstr "Belirli bir kullanıcıdan"
+
+msgid "search.has_type"
+msgstr "Belirli bir tür veri içeren"
+
+msgid "search.in_channel"
+msgstr "Belirli bir kanalda gönderilen"
+
+msgid "search.mentions_user"
+msgstr "Belirli bir kullanıcıdan bahsedilen"
+
+msgid "server_dialogs.channel"
+msgstr "kanal"
+
+msgid "server_dialogs.channel_type"
+msgstr "Kanal Türü"
+
+msgid "server_dialogs.community"
+msgstr "topluluk"
+
+msgid "server_dialogs.create_a_server"
+msgstr "Bir Sunucu Oluştur"
+
+msgid "server_dialogs.create_category"
+msgstr "Kategori Oluştur"
+
+msgid "server_dialogs.create_my_own"
+msgstr "Kendim Oluşturayım"
+
+msgid "server_dialogs.for_a_club"
+msgstr "Bir kulüp veya topluluk için"
+
+msgid "server_dialogs.for_me_and_my_friends"
+msgstr "Benim ve arkadaşlarım için"
+
+msgid "server_dialogs.forum"
+msgstr "Forum"
+
+msgid "server_dialogs.generate_a_new_link"
+msgstr "Yeni Bir Bağlantı Oluştur"
+
+msgid "server_dialogs.invite_link"
+msgstr "Davet Bağlantısı"
+
+msgid "server_dialogs.invites_should_look_like"
+msgstr "Davetler şöyle görünür:"
+
+msgid "server_dialogs.leave_without_notifying_other_members"
+msgstr "Diğer üyelere haber vermeden ayrıl"
+
+msgid "server_dialogs.link_expires_in_30_minutes"
+msgstr "Davet bağlantının süresi 30 dakika içinde dolacak."
+
+msgid "server_dialogs.max_number_of_uses"
+msgstr "Maksimum Kullanım Sayısı"
+
+msgid "server_dialogs.new_category"
+msgstr "Yeni Kategori"
+
+msgid "server_dialogs.new_channel"
+msgstr "yeni-kanal"
+
+msgid "server_dialogs.paste_an_invite_link_or_code_to_join_a_s"
+msgstr "Var olan bir sunucuya katılmak için aşağıya bir davet gir"
+
+msgid "server_dialogs.search_friends"
+msgstr "Arkadaşlarını ara"
+
+msgid "server_dialogs.text_channel_detail"
+msgstr "Mesajlar, resimler, GIF'ler, emojiler, fikirler ve şakalar gönder"
+
+msgid "server_dialogs.voice_channel_detail"
+msgstr "Birlikte sesli veya görüntülü konuşun veya ekran paylaşın"
+
+msgid "server_dialogs.you_ve_been_invited_to_join_a_server"
+msgstr "Bir sunucuya katılmak için davet edildin"
+
+msgid "server_settings.audit_log.unknown_integration"
+msgstr "Bilinmeyen Entegrasyon"
+
+msgid "server_settings.audit_log.unknown_user"
+msgstr "Bilinmeyen Kullanıcı"
+
+msgid "server_settings.bans"
+msgstr "Yasaklar"
+
+msgid "server_settings.editor.choose_image"
+msgstr "Görsel Seç"
+
+msgid "server_settings.editor.clear_permissions"
+msgstr "İzinleri temizle"
+
+msgid "server_settings.editor.display_role_members_separately_from_onl"
+msgstr "Rolü olan üyeleri geri kalan çevrimiçi üyelerden ayrı göster"
+
+msgid "server_settings.editor.members_use_the_color_of_the_highest_rol"
+msgstr "Üyeler roller listesinde sahip oldukları en yüksek rolün rengini kullanır."
+
+msgid "server_settings.editor.no_permissions_found"
+msgstr "İzin bulunmadı"
+
+msgid "server_settings.editor.note_members_with_the_mention_everyone_h"
+msgstr "Not: \"@everyone, @here ve Tüm Roller\" için bahsetme izni olan üyeler bu rolden her zaman bahsedebilir."
+
+msgid "server_settings.editor.search_permissions"
+msgstr "İzinleri ara"
+
+msgid "server_settings.editor.this_role_is_automatically_managed_by_di"
+msgstr "Bu rol Discord tarafından Sunucu Takviyesi için otomatik olarak yönetiliyor. Üyelere el ile atanamaz veya silinemez."
+
+msgid "server_settings.editor.you_cannot_clear_permissions_because_it"
+msgstr "İzinleri temizleyemezsin, çünkü bu işlem bir veya daha fazla izni kaybetmene neden olacak."
+
+msgid "server_settings.editor.you_cannot_modify_this_permission_becaus"
+msgstr "Bu izni değiştiremezsin çünkü bu izni silmek bunu senden de siler."
+
+msgid "server_settings.engagement.system_messages"
+msgstr "Sistem Mesajları"
+
+msgid "server_settings.expressions.animated_emoji"
+msgstr "Hareketli Emoji"
+
+msgid "server_settings.expressions.free_slots"
+msgstr "Ücretsiz Yuvalar"
+
+msgid "server_settings.expressions.get_the_party_started_by_uploading_an_em"
+msgstr "Partiye bir emoji yükleyerek başlayın"
+
+msgid "server_settings.expressions.uploading"
+msgstr "Yükleniyor..."
+
+msgid "server_settings.list.copy_role_id"
+msgstr "Rol ID'sini Kopyala"
+
+msgid "server_settings.list.duplicate_role"
+msgstr "Rolü Çoğalt"
+
+msgid "server_settings.list.members_use_the_color_of_the_highest_rol"
+msgstr "Üyeler bu listede sahip oldukları en yüksek rolün rengini kullanır. Rolleri yeniden düzenlemek için sürükle."
+
+msgid "server_settings.list.need_help_with_permissions"
+msgstr "İzinler ile ilgili yardıma mı ihtiyacın var?"
+
+msgid "server_settings.list.no_roles"
+msgstr "Rol yok"
+
+msgid "server_settings.list.organize_your_members"
+msgstr "Üyelerini organize et"
+
+msgid "server_settings.list.search_roles"
+msgstr "Rolleri Ara"
+
+msgid "server_settings.members.add_members"
+msgstr "Üye Ekle"
+
+msgid "server_settings.members.add_members_2"
+msgstr "Üye ekle"
+
+msgid "server_settings.members.members_cannot_be_manually_added_or_remo"
+msgstr "Üyeler manuel olarak bu role eklenemez veya rolden çıkarılamaz"
+
+msgid "server_settings.members.not_all_members_are_shown_use_search_to"
+msgstr "Tüm üyeler gösterilmiyor, özel bir üye bulmak için aramayı dene"
+
+msgid "server_settings.members.search_members_2"
+msgstr "Üye ara"
+
+msgid "server_settings.moderation.all_actions"
+msgstr "Tüm Eylemler"
+
+msgid "server_settings.moderation.all_messages_will_be_filtered_for_sensit"
+msgstr "Tüm mesajlar, hassas içerikli görsel medyalar için filtrelenecek."
+
+msgid "server_settings.moderation.all_users"
+msgstr "Tüm Kullanıcılar"
+
+msgid "server_settings.moderation.ban_reason"
+msgstr "Yasak Nedeni"
+
+msgid "server_settings.moderation.filter_by_action"
+msgstr "Eyleme Göre Filtrele"
+
+msgid "server_settings.moderation.filter_by_user"
+msgstr "Kullanıcıya Göre Filtrele"
+
+msgid "server_settings.moderation.filter_messages_from_all_members"
+msgstr "Tüm üyelerin mesajlarını filtrele"
+
+msgid "server_settings.moderation.filter_messages_from_server_members_with"
+msgstr "Rolü olmayan sunucu üyelerinin mesajlarını filtrele"
+
+msgid "server_settings.moderation.high"
+msgstr "Yüksek"
+
+msgid "server_settings.moderation.highest"
+msgstr "Çok Yüksek"
+
+msgid "server_settings.moderation.load_more"
+msgstr "Daha Fazlasını Yükle"
+
+msgid "server_settings.moderation.low"
+msgstr "Düşük"
+
+msgid "server_settings.moderation.members_of_the_server_must_meet_the_foll_2"
+msgstr "Sunucu üyeleri metin kanallarında mesaj göndermeden önce sözü edilen kriterleri karşılamak zorundadır. Eğer kullanıcıya bir rol atanmışsa bu geçerli değildir."
+
+msgid "server_settings.moderation.messages_from_server_members_without_a_r"
+msgstr "Rolü olmayan sunucu üyelerinin mesajları, hassas görsel medyalar için filtrelenecek."
+
+msgid "server_settings.moderation.messages_will_not_be_filtered_for_sensit"
+msgstr "Mesajlar hassas içerikli görsel medyalar için filtrelenmeyecek."
+
+msgid "server_settings.moderation.moderators_must_have_two_factor_authenti"
+msgstr "Moderatörler üyeleri atmak, yasaklamak, zamanaşımına uğratmak ve mesaj silmek için İki Aşamalı Doğrulama'yı etkinleştirmelidir."
+
+msgid "server_settings.moderation.must_have_a_verified_email_on_their_disc"
+msgstr "Discord hesapları e-posta ile doğrulanmalıdır."
+
+msgid "server_settings.moderation.must_have_a_verified_phone_on_their_disc"
+msgstr "Discord hesabında doğrulanmış bir telefonu bulunmalı."
+
+msgid "server_settings.moderation.no_bans"
+msgstr "Yasaklama Yok"
+
+msgid "server_settings.moderation.no_logs_yet"
+msgstr "Henüz Kayıt Yok"
+
+msgid "server_settings.moderation.no_reason_provided"
+msgstr "Hiçbir sebep verilmedi"
+
+msgid "server_settings.moderation.once_moderators_begin_moderating_you_can"
+msgstr "Moderatörler moderasyona başladıkları zaman moderasyonu buradan modere edebilirsin."
+
+msgid "server_settings.moderation.previous"
+msgstr "Önceki"
+
+msgid "server_settings.moderation.require_2fa_for_moderator_actions"
+msgstr "Moderatör eylemleri için İki Aşamalı Doğrulama gerektir"
+
+msgid "server_settings.moderation.revoke_ban"
+msgstr "Yasağı Geri Al"
+
+msgid "server_settings.moderation.search_bans_by_user_id_or_username"
+msgstr "Kullanıcı Kimliği veya Kullanıcı Adıyla Ara"
+
+msgid "server_settings.moderation.server_ban_list"
+msgstr "Sunucu Yasaklama Listesi"
+
+msgid "server_settings.moderation.this_is_awkward"
+msgstr "Çok Garip"
+
+msgid "server_settings.moderation.this_option_is_not_available_for_communi"
+msgstr "Bu seçenek Topluluk Sunucuları için etkin değil."
+
+msgid "server_settings.moderation.unrestricted"
+msgstr "Yasaklanmamış"
+
+msgid "server_settings.moderation.we_broke_something_come_back_later"
+msgstr "Bir şeyi bozduk. Sonra yine gel."
+
+msgid "server_settings.moderation.you_haven_t_banned_anybody_nbut_if_and_w"
+msgstr "Kimseyi yasaklamadın...\nama eğer yaparsan ve yapmak zorundaysan, tereddüt etme."
+
+msgid "server_settings.ownership.check_your_email_we_sent_you_a_verificat"
+msgstr "E-postanı kontrol et. Bir doğrulama kodu gönderdik. Kendin olduğunu doğrulamak için kodu buraya gir."
+
+msgid "server_settings.ownership.didn_t_receive_a_code_or_it_expired_rese"
+msgstr "Kod almadın veya kodun süresi mi geçti? Yeniden gönder."
+
+msgid "server_settings.ownership.partnered_or_verified_servers_must_reach"
+msgstr "Ortak veya Doğrulanmış sunucular, sunucu sahipliğini aktarma talebi için öncelikle Topluluk Ekibi'ne talepte bulunmalı. Ancak Ortaklık ve Doğrulanmış Sunucu Programları şu anda durduruldu ve herhangi bir talebe karşılık veremez."
+
+msgid "server_settings.ownership.verification_code_sent"
+msgstr "Doğrulama kodu gönderildi."
+
+msgid "server_settings.ownership.you_didn_t_enter_the_server_name_correct"
+msgstr "Sunucu adını doğru şekilde girmedin"
+
+msgid "server_settings.people.12_hours"
+msgstr "12 saat"
+
+msgid "server_settings.people.24_hours"
+msgstr "24 saat"
+
+msgid "server_settings.people.2_hours"
+msgstr "2 saat"
+
+msgid "server_settings.people.6_hours"
+msgstr "6 saat"
+
+msgid "server_settings.people.before_searching_we_need_to_index_this_s"
+msgstr "Aramadan önce, bu sunucuyu dizinlemeliyiz. Biraz zaman ver."
+
+msgid "server_settings.people.bot_invite"
+msgstr "Bot Daveti"
+
+msgid "server_settings.people.create_an_invite_link_anyone_can_use_to"
+msgstr "Herkesin katılmak için kullanabileceği bir davet bağlantısı oluştur veya arkadaşlarını doğrudan davet et."
+
+msgid "server_settings.people.create_invite_link"
+msgstr "Davet Bağlantısı Oluştur"
+
+msgid "server_settings.people.enable_invites"
+msgstr "Davetleri Etkinleştir"
+
+msgid "server_settings.people.engaged_in_suspected_spam_activity"
+msgstr "Şüpheli spam etkinliğinde bulunmuş."
+
+msgid "server_settings.people.integration"
+msgstr "Entegrasyon"
+
+msgid "server_settings.people.just_now"
+msgstr "az önce"
+
+msgid "server_settings.people.manual_verification"
+msgstr "Manuel Doğrulama"
 
 msgid "server_settings.people.more_options"
-msgstr "diğer seçenekler"
+msgstr "Daha Fazla Seçenek"
+
+msgid "server_settings.people.no_members_match_these_search_results"
+msgstr "Bu arama sonuçlarıyla eşleşen bir üye yok."
+
+msgid "server_settings.people.pause_dms"
+msgstr "Direkt Mesajları Duraklat"
+
+msgid "server_settings.people.pause_invites"
+msgstr "Davetleri Duraklat"
+
+msgid "server_settings.people.recent_members"
+msgstr "Yeni Üyeler"
+
+msgid "server_settings.people.search_by_username_or_id"
+msgstr "Kullanıcı adı veya ID'ye göre ara"
+
+msgid "server_settings.people.security_actions"
+msgstr "Güvenlik Eylemleri"
+
+msgid "server_settings.people.sent_excessive_dms_to_non_friend_server"
+msgstr "Son 24 saat içinde arkadaşı olmayan sunucu üyelerine fazla DM gönderdi"
+
+msgid "server_settings.people.sort"
+msgstr "Sırala"
+
+msgid "server_settings.people.student_hub"
+msgstr "Öğrenci Merkezi"
+
+msgid "server_settings.people.temporarily_stop_new_direct_messages_fro"
+msgstr "Sunucundaki üyelerin birbirlerine yeni direkt mesaj göndermesini geçici olarak durdur. Yine de arkadaşlar birbirlerine, moderatörler ve Uygulamaların da üyelere direkt mesaj atabilir."
+
+msgid "server_settings.people.temporarily_stop_new_members_from_joinin"
+msgstr "Yeni üyelerin davet veya özel bağlantılar ile bu sunucuya katılmasını geçici olarak durdur."
+
+msgid "server_settings.people.twitch_integration"
+msgstr "Twitch (Entegrasyon)"
+
+msgid "server_settings.people.user_can_t_talk_in_server_until_they_cha"
+msgstr "Kullanıcı, üye adını değiştirene dek sunucuda konuşamaz."
+
+msgid "server_settings.people.youtube_integration"
+msgstr "YouTube (Entegrasyon)"
+
+msgid "server_settings.profile.no_inactive_channel"
+msgstr "Aktif Olmayanlar Kanalı Yok"
+
+msgid "server_settings.profile.no_level"
+msgstr "Seviye yok"
+
+msgid "server_settings.profile.no_system_messages"
+msgstr "Sistem Mesajı Yok"
+
+msgid "server_settings.profile.prompt_members_to_reply_to_welcome_messa"
+msgstr "Üyeleri, hoş geldiniz mesajlarına çıkartmayla cevap vermeye teşvik et."
+
+msgid "server_settings.profile.remove_background"
+msgstr "Arka Planı Kaldır"
+
+msgid "server_settings.profile.send_a_message_when_someone_boosts_this"
+msgstr "Biri bu sunucuya takviye yaptığında bir mesaj gönder."
+
+msgid "server_settings.profile.send_a_random_welcome_message_when_someo"
+msgstr "Biri bu sunucuya katıldığında rastgele bir hoş geldin mesajı gönder."
+
+msgid "server_settings.profile.send_helpful_tips_for_server_setup"
+msgstr "Sunucu kurulumu için yardımcı ipuçları gönder."
+
+msgid "server_settings.profile.server_invite_background"
+msgstr "Sunucu Daveti Arka Planı"
+
+msgid "server_settings.profile.show_boost_progress_bar"
+msgstr "Takviye ilerleme çubuğunu göster"
+
+msgid "server_settings.profile.this_will_determine_whether_members_who"
+msgstr "Bu ayar, bildirim ayarlarını net bir şekilde yapmayan üyelerin bu sunucuda gönderilen her mesaj için bir bildirim alıp almayacaklarını belirleyecek."
+
+msgid "server_settings.profile.upload_background"
+msgstr "Arka Plan Yükle"
+
+msgid "server_settings.profile.we_recommend_an_image_of_at_least_512x51"
+msgstr "En az 512x512 boyutlarında bir görsel kullanmanı öneririz."
+
+msgid "server_settings.role_is_locked_because_it_is_a_higher_ra"
+msgstr "Bu rol kilitli çünkü senin sahip olduğun en yüksek rolden daha yüksek bir rütbede."
+
+msgid "server_settings.role_is_locked_because_it_is_your_highes"
+msgstr "Rol kilitli çünkü bu senin en yüksek dereceli rolün. Lütfen daha yüksek rütbeli birinden veya sunucu sahibinden yardım iste."
+
+msgid "settings.accessibility"
+msgstr "Erişilebilirlik"
 
 msgid "settings.account"
-msgstr "Account"
+msgstr "Hesap"
+
+msgid "settings.account.account_info"
+msgstr "Hesap Bilgileri"
+
+msgid "settings.account.close_your_account"
+msgstr "Hesabını kapat"
+
+msgid "settings.account.delete_account"
+msgstr "Hesabı Sil"
+
+msgid "settings.account.disable_account"
+msgstr "Hesabı Devre Dışı Bırak"
+
+msgid "settings.account.disable_your_account"
+msgstr "Hesabını devre dışı bırak"
+
+msgid "settings.account.hide"
+msgstr "Gizle"
+
+msgid "settings.account.multi_factor_authentication"
+msgstr "Çok Aşamalı Doğrulama"
+
+msgid "settings.account.password_and_security"
+msgstr "Şifre ve Güvenlik"
+
+msgid "settings.account.permanently_close_your_account"
+msgstr "Hesabını kalıcı olarak kapat."
+
+msgid "settings.account.reveal"
+msgstr "Göster"
+
+msgid "settings.account.status"
+msgstr "Hesap Durumu"
+
+msgid "settings.account.temporarily_disable_your_account"
+msgstr "Hesabını geçici olarak kapat."
+
+msgid "settings.activity.allow_friends_to_receive_a_push_notifica"
+msgstr "Arkadaşlarının sen çevrimiçi olduğunda anlık bildirim almasına izin ver."
+
+msgid "settings.activity.allow_members_that_you_interact_with_the"
+msgstr "En çok etkileşimde bulunduğun üyelerin, küçük sunucularda yayın yapmaya başladığında bildirim almasına izin ver."
+
+msgid "settings.activity.automatically_share_my_activity_when_joi"
+msgstr "Bir sunucuya katıldığımda etkinliğimi otomatik olarak paylaş"
+
+msgid "settings.activity.do_not_share_in_any_servers"
+msgstr "Herhangi bir sunucuda paylaşma"
+
+msgid "settings.activity.server_settings_ignored_when_not_sharing"
+msgstr "Paylaşım yapılmazken sunucu ayarları yok sayılır"
+
+msgid "settings.activity.share_activity_information_from_games_an"
+msgstr "Ne zaman ve nasıl etkileşime girdiğim dâhil olmak üzere oyunlardan ve kullandığım bağlı uygulamalardan etkinlik bilgisi paylaş."
+
+msgid "settings.activity.share_in_all_servers"
+msgstr "Tüm sunucularda paylaş"
+
+msgid "settings.activity.share_in_servers_with_200_or_fewer_membe"
+msgstr "200 veya daha az üyeyesi olan sunucularda paylaş"
+
+msgid "settings.activity.share_my_activity"
+msgstr "Etkinliğimi paylaş"
+
+msgid "settings.activity.share_when_i_come_online"
+msgstr "Çevrimiçi olduğumda paylaş"
+
+msgid "settings.activity.share_when_i_start_streaming"
+msgstr "Yayın yapmaya başladığımda paylaş"
+
+msgid "settings.activity.show_fewer_servers"
+msgstr "Daha az sunucu göster"
+
+msgid "settings.activity.toggle_all_off"
+msgstr "Tümünü Kapat"
+
+msgid "settings.activity.toggle_all_on"
+msgstr "Tümünü Aç"
+
+msgid "settings.activity.what_activity_i_share"
+msgstr "Paylaştığım Etkinlikler"
+
+msgid "settings.activity.where_i_share_activity"
+msgstr "Etkinliği Paylaştığım Yerler"
+
+msgid "settings.activity.your_activity_is_always_shared_with_your"
+msgstr "Etkinliğin her zaman arkadaşlarınla paylaşılır."
+
+msgid "settings.activity_privacy"
+msgstr "Etkinlik Gizliliği"
+
+msgid "settings.advanced.show_diagnostic_settings"
+msgstr "Hata Bulma Ayarlarını Göster"
+
+msgid "settings.appearance.app_icon"
+msgstr "Uygulama Simgesi"
+
+msgid "settings.appearance.chat_box"
+msgstr "Sohbet Kutusu"
+
+msgid "settings.appearance.colours"
+msgstr "Renkler"
+
+msgid "settings.appearance.default_themes"
+msgstr "Varsayılan Temalar"
+
+msgid "settings.appearance.select_a_language"
+msgstr "Bir dil seç"
+
+msgid "settings.appearance.show_send_message_button"
+msgstr "Mesaj Gönder butonunu göster"
+
+msgid "settings.appearance.streamer_mode"
+msgstr "Yayıncı Modu"
+
+msgid "settings.billing"
+msgstr "Faturalandırma"
+
+msgid "settings.billing.payment_methods"
+msgstr "Ödeme Yöntemleri"
+
+msgid "settings.blocked.blocked_accounts"
+msgstr "Engellenen hesaplar"
+
+msgid "settings.blocked.ignore_block"
+msgstr "Yoksay ve Engelle"
+
+msgid "settings.blocked.ignored_accounts"
+msgstr "Yok sayılmış hesaplar"
 
 msgid "settings.camera.camera"
 msgstr "Kamera"
 
+msgid "settings.camera.test_video"
+msgstr "Görüntüyü Test Et"
+
+msgid "settings.connected_apps"
+msgstr "Bağlı Uygulamalar"
+
+msgid "settings.data_privacy"
+msgstr "Veri ve Gizlilik"
+
+msgid "settings.data_privacy.how_discord_uses_data"
+msgstr "Discord Verilerimi Nasıl Kullanıyor"
+
+msgid "settings.default_keybinds.add_reaction"
+msgstr "Tepki Ekle"
+
+msgid "settings.default_keybinds.default_keybinds"
+msgstr "Varsayılan Tuş Atamaları"
+
+msgid "settings.default_keybinds.drag_and_drop"
+msgstr "Sürükle ve Bırak"
+
+msgid "settings.default_keybinds.edit_message"
+msgstr "Mesajı Düzenle"
+
+msgid "settings.default_keybinds.miscellaneous"
+msgstr "Diğer"
+
+msgid "settings.default_keybinds.navigate_forward_and_backward_in_page_hi"
+msgstr "Sayfa geçmişinde ileriye ve geriye git"
+
 msgid "settings.default_keybinds.navigation"
-msgstr "gezinme"
+msgstr "Navigasyon"
+
+msgid "settings.default_keybinds.open_context_menu"
+msgstr "İçerik menüsünü aç"
+
+msgid "settings.default_keybinds.show_keyboard_shortcuts_list"
+msgstr "Klavye Kısayolları Listesini Göster"
+
+msgid "settings.default_keybinds.start_drag_and_drop"
+msgstr "Sürükleme ve Bırakmaya Başla"
+
+msgid "settings.default_keybinds.these_shortcuts_work_when_focused_on_a_m"
+msgstr "Bu kısayollar yalnızca bir mesaja odaklanıldığında çalışır."
+
+msgid "settings.default_keybinds.toggle_emoji_picker"
+msgstr "Emoji seçiciyi aç/kapat"
+
+msgid "settings.default_keybinds.toggle_gif_picker"
+msgstr "GIF seçiciyi aç/kapat"
+
+msgid "settings.default_keybinds.toggle_mute"
+msgstr "Susturmayı Aç/Kapat"
+
+msgid "settings.default_keybinds.toggle_quickswitcher"
+msgstr "QuickSwitcher'ı Aç/Kapa"
+
+msgid "settings.default_keybinds.upload_a_file"
+msgstr "Bir Dosya yükle"
+
+msgid "settings.default_keybinds.voice_and_video"
+msgstr "Ses ve Görüntü"
+
+msgid "settings.developer.developer_mode"
+msgstr "Geliştirici modu"
+
+msgid "settings.devices.mic_test"
+msgstr "Mikrofon Testi"
 
 msgid "settings.devices.microphone"
 msgstr "Mikrofon"
 
+msgid "settings.devices.microphone_volume"
+msgstr "Mikrofon Ses Seviyesi"
+
+msgid "settings.devices.playing_back_your_beautiful_voice"
+msgstr "Güzel sesini dinletiyoruz"
+
+msgid "settings.devices.speaker_volume"
+msgstr "Hoparlör Ses Seviyesi"
+
+msgid "settings.devices.stop_testing"
+msgstr "Testi Durdur"
+
+msgid "settings.edit_profiles"
+msgstr "Profilleri Düzenle"
+
+msgid "settings.editor.back_to_settings"
+msgstr "Ayarlara Dön"
+
+msgid "settings.editor.color_intensity"
+msgstr "Renk Yoğunluğu"
+
+msgid "settings.editor.dark_mode"
+msgstr "Koyu Mod"
+
+msgid "settings.editor.gradient_direction"
+msgstr "Gradyan Yönü"
+
+msgid "settings.editor.light_mode"
+msgstr "Açık Mod"
+
 msgid "settings.editor.reset"
 msgstr "Sıfırla"
+
+msgid "settings.experience"
+msgstr "Deneyimler"
+
+msgid "settings.footer.whats_new"
+msgstr "Yenilikler"
+
+msgid "settings.games.add_game"
+msgstr "Oyun Ekle"
+
+msgid "settings.games.added_games"
+msgstr "Eklenen Oyunlar"
+
+msgid "settings.games.current_game"
+msgstr "Güncel Oyun"
+
+msgid "settings.games.no_games_added"
+msgstr "Hiç oyun eklenmedi"
+
+msgid "settings.games.now_playing"
+msgstr "Şimdi Oynuyor!"
+
+msgid "settings.games_apps"
+msgstr "Oyunlar ve Uygulamalar"
+
+msgid "settings.general.enable_hardware_acceleration"
+msgstr "Donanım İvmesini Etkinleştir"
+
+msgid "settings.general.hardware_acceleration_is_disabled_which"
+msgstr "Donanım ivmesinin devre dışı olması, sistem performansını ve görsel kaliteyi düşürüyor."
+
+msgid "settings.gift_inventory.redeem_codes"
+msgstr "Kodları Al"
+
+msgid "settings.keybinds.add_a_keybind"
+msgstr "Bir Tuş Ata"
+
+msgid "settings.keybinds.custom_keybinds"
+msgstr "Özel Tuş Atamaları"
+
+msgid "settings.keybinds.disable_keybind"
+msgstr "Tuş atamasını devre dışı bırak"
+
+msgid "settings.keybinds.edit_keybind"
+msgstr "Tuşu düzenle"
+
+msgid "settings.keybinds.enable_keybind"
+msgstr "Tuş atamasını etkinleştir"
+
+msgid "settings.keybinds.keybind"
+msgstr "Tuş Ataması"
+
+msgid "settings.keybinds.keybind_action"
+msgstr "Tuş Ataması Eylemi"
+
+msgid "settings.keybinds.keybinds_are_custom_keyboard_shortcuts_t"
+msgstr "Tuş atamaları, Discord'da menülerde tıklamana gerek kalmadan belirli işlemleri gerçekleştirmeni sağlayan özel klavye kısayollarıdır."
+
+msgid "settings.keybinds.remove_keybind"
+msgstr "Tuş Atamasını Kaldır"
+
+msgid "settings.keybinds.you_haven_t_added_any_custom_keybinds_ye"
+msgstr "Henüz herhangi bir özel tuş ataması eklemedin."
+
+msgid "settings.language_time"
+msgstr "Dil ve Zaman"
+
+msgid "settings.log_out_question"
+msgstr "Çıkış yapmak istediğine emin misin?"
+
+msgid "settings.messages.12_hour"
+msgstr "12 saatlik"
+
+msgid "settings.messages.24_hour"
+msgstr "24 saatlik"
+
+msgid "settings.messages.adjust_the_size_of_the_chat_font"
+msgstr "Sohbet yazı tipinin boyutunu ayarla."
+
+msgid "settings.messages.adjust_the_spacing_between_message_group"
+msgstr "Mesaj grupları arasındaki boşlukları ayarla."
+
+msgid "settings.messages.always_animate"
+msgstr "Her zaman hareketli"
+
+msgid "settings.messages.always_underline_links"
+msgstr "Bağlantıların altını her zaman çiz"
+
+msgid "settings.messages.animate_on_interaction"
+msgstr "Etkileşimde bulununca hareketli"
+
+msgid "settings.messages.apply_saturation_setting_to_custom_color"
+msgstr "Özel renklere doygunluk ayarını uygula"
+
+msgid "settings.messages.enable_reduced_motion"
+msgstr "Azaltılmış Hareketlilik'i etkinleştir"
+
+msgid "settings.messages.faster"
+msgstr "Daha Hızlı"
+
+msgid "settings.messages.in_names"
+msgstr "Adlarda"
+
+msgid "settings.messages.make_links_stand_out_more"
+msgstr "Bağlantıları daha belirgin hâle getir."
+
+msgid "settings.messages.minimum_notification_duration"
+msgstr "Asgari bildirim süresi"
+
+msgid "settings.messages.never_animate"
+msgstr "Hiçbir zaman hareketli değil"
+
+msgid "settings.messages.play_animated_emoji"
+msgstr "Hareketli emoji oynat."
+
+msgid "settings.messages.play_sticker_animations"
+msgstr "Çıkartma animasyonlarını oynat"
+
+msgid "settings.messages.reduced_motion"
+msgstr "Azaltılmış Hareketlilik"
+
+msgid "settings.messages.saturation"
+msgstr "Doygunluk"
+
+msgid "settings.messages.show_embeds_and_link_previews"
+msgstr "Eklemeleri ve bağlantı ön izlemelerini göster"
+
+msgid "settings.messages.show_emoji_reactions"
+msgstr "Emoji tepkilerini göster"
+
+msgid "settings.messages.show_image_descriptions"
+msgstr "Görsel açıklamalarını göster"
+
+msgid "settings.messages.show_on_off_indicators"
+msgstr "Açık/kapalı göstergelerini göster"
+
+msgid "settings.messages.slower"
+msgstr "Daha Yavaş"
+
+msgid "settings.messages.space_between_message_groups"
+msgstr "Mesaj Grupları Arasındaki Boşluk"
+
+msgid "settings.messages.spacious"
+msgstr "Geniş"
+
+msgid "settings.messages.text_readability"
+msgstr "Metin Okunabilirliği"
+
+msgid "settings.messages.text_size_in_chat"
+msgstr "Sohbet metninin boyutu"
+
+msgid "settings.messages.time_format"
+msgstr "Zaman formatı"
+
+msgid "settings.messages.visual_density"
+msgstr "Görsel Yoğunluk"
+
+msgid "settings.messages.what_happened_to_all_the_beans"
+msgstr "fasulyelere ne oldu?"
 
 msgid "settings.messages.zoom_level"
 msgstr "Yakınlaştırma düzeyi"
 
+msgid "settings.messaging.all_servers"
+msgstr "Tüm sunucular"
+
+msgid "settings.messaging.allow_dms_and_friend_requests_from_other"
+msgstr "Bu sunucudaki diğer üyelerin DM ve arkadaşlık isteği göndermesine izin ver"
+
+msgid "settings.messaging.allow_dms_and_friend_requests_from_other_2"
+msgstr "Diğer sunucu üyelerinden gelen DM'lere ve arkadaşlık isteklerine izin ver"
+
+msgid "settings.messaging.allow_dms_from_other_members_in_this_ser"
+msgstr "Bu sunucudaki diğer üyelerin DM göndermesine izin ver"
+
+msgid "settings.messaging.allow_friend_requests_from"
+msgstr "Arkadaşlık isteklerine izin ver..."
+
+msgid "settings.messaging.authorised_apps"
+msgstr "Yetkili Uygulamalar"
+
+msgid "settings.messaging.automatically_filter_suspected_spam_mess"
+msgstr "Şüpheli spam mesajları otomatik olarak filtrele"
+
+msgid "settings.messaging.connected_games"
+msgstr "Bağlı Oyunlar"
+
+msgid "settings.messaging.content_filters"
+msgstr "İçerik Filtreleri"
+
+msgid "settings.messaging.control_who_can_send_you_friend_requests"
+msgstr "Sana kimlerin arkadaşlık isteği gönderebileceğini ve bu isteklerin nasıl görüneceğini kontrol et."
+
+msgid "settings.messaging.direct_message_dm_permissions"
+msgstr "Direkt Mesaj (DM) İzinleri"
+
+msgid "settings.messaging.direct_messages_and_friend_requests"
+msgstr "Direkt Mesajlar ve Arkadaşlık İstekleri"
+
+msgid "settings.messaging.discord_can_filter_out_some_messages_tha"
+msgstr "Discord spam içeren bazı mesajları filtreleyebilir. Bu mesajlar Spam kutuna gider."
+
+msgid "settings.messaging.do_you_want_to_also_apply_this_change_to"
+msgstr "Bu değişikliği ayrıca bütün mevcut sunucularına uygulamak istiyor musun? Buna ek olarak, birbirinden bağımsız olarak her sunucunun kendi Gizlilik Ayarları sekmesinden o sunucu için direkt mesajları devre dışı bırakabilirsin."
+
+msgid "settings.messaging.do_you_want_to_also_apply_this_change_to_2"
+msgstr "Bu değişikliği ayrıca bütün mevcut sunucularına uygulamak istiyor musun? Buna ek olarak, birbirinden bağımsız olarak her sunucunun kendi Gizlilik Ayarları sekmesinden o sunucu için mesaj isteklerini devre dışı bırakabilirsin."
+
+msgid "settings.messaging.don_t_filter_spam"
+msgstr "Spam içeriklerini filtreleme"
+
+msgid "settings.messaging.everyone"
+msgstr "Herkes"
+
+msgid "settings.messaging.filter_all_spam"
+msgstr "Tüm spam içeriklerini filtrele"
+
+msgid "settings.messaging.filter_messages_from_non_friends_recomme"
+msgstr "Arkadaş olmayan kişilerden gelen mesajları filtrele (Önerilen)"
+
+msgid "settings.messaging.filter_messages_from_server_members_you"
+msgstr "Tanımıyor olabileceğin sunucu üyelerinden gelen mesajları filtrele."
+
+msgid "settings.messaging.friend_of_friends"
+msgstr "Arkadaşların arkadaşları"
+
+msgid "settings.messaging.friend_request_permissions"
+msgstr "Arkadaşlık İsteği İzinleri"
+
+msgid "settings.messaging.manage_your_games_in_authorised_apps"
+msgstr "Oyunlarını Yetkili Uygulamalar'da yönet"
+
+msgid "settings.messaging.message_requests_2"
+msgstr "Mesaj istekleri"
+
+msgid "settings.messaging.messaging_in_connected_games"
+msgstr "Bağlı Oyunlarda Mesajlaşma"
+
 msgid "settings.messaging.no"
 msgstr "Hayır"
+
+msgid "settings.messaging.server_members"
+msgstr "Sunucu üyeleri"
+
+msgid "settings.messaging.server_members_can_only_send_you_friend"
+msgstr "Sunucu üyeleri yalnızca Direkt Mesajlara izin verdiğin sunuculardan sana arkadaşlık isteği gönderebilir"
+
+msgid "settings.messaging.server_privacy"
+msgstr "Sunucu Gizliliği"
+
+msgid "settings.messaging.spam_filters"
+msgstr "Spam Filtreleri"
 
 msgid "settings.messaging.yes"
 msgstr "Evet"
 
+msgid "settings.messaging_permissions"
+msgstr "Mesajlaşma İzinleri"
+
 msgid "settings.messengers.code"
 msgstr "kod"
+
+msgid "settings.nitro"
+msgstr "Nitro"
 
 msgid "settings.notifications"
 msgstr "bildirimler"
 
+msgid "settings.notifications.badges"
+msgstr "Rozetler"
+
+msgid "settings.notifications.enable_desktop_notifications"
+msgstr "Masaüstü Bildirimlerini Etkinleştir"
+
+msgid "settings.notifications.enable_taskbar_flashing"
+msgstr "Görev Çubuğu Yanıp Sönmesini Etkinleştir"
+
+msgid "settings.notifications.enable_unread_message_badge"
+msgstr "Okunmamış Mesaj Rozetini Etkinleştir"
+
+msgid "settings.notifications.friends_come_online"
+msgstr "Çevrim içi arkadaşlar"
+
+msgid "settings.notifications.hide_advanced_notification_settings"
+msgstr "İleri Düzey Bildirim Ayarlarını Gizle"
+
+msgid "settings.notifications.mobile_notification_delay"
+msgstr "Mobil Bildirim Gecikmesi"
+
+msgid "settings.notifications.show_advanced_notification_settings"
+msgstr "Gelişmiş Bildirim Ayarlarını Göster"
+
+msgid "settings.notifications.shows_a_red_badge_on_the_app_icon_when_y"
+msgstr "Okunmamış mesajların olduğunda uygulama simgesinde kırmızı bir rozet gösterir."
+
+msgid "settings.plugins.installed"
+msgstr "Kuruldu"
+
+msgid "settings.profile.advanced_mode_give_me_all_the_buttons_an"
+msgstr "Gelişmiş mod: Bütün ayarları ve düğmeleri kurcalamama izin ver!"
+
+msgid "settings.profile.automatic_gain_control"
+msgstr "Otomatik Kazanç Kontrolü"
+
+msgid "settings.profile.automatically_adjust_microphone_volume_t"
+msgstr "Mikrofon ses seviyesini temiz ve tutarlı tutacak şekilde otomatik olarak ayarla."
+
+msgid "settings.profile.bypass_system_audio_input_processing"
+msgstr "Sistem Ses Girişi İşlemesini Atla"
+
+msgid "settings.profile.controls_how_much_sound_discord_transmits"
+msgstr "Discord'un mikrofonundan ne kadar ses ilettiğini ayarlar."
+
+msgid "settings.profile.echo_cancellation"
+msgstr "Yankı Engelleme"
+
+msgid "settings.profile.hide_advanced_voice_settings"
+msgstr "Gelişmiş Ses Ayarlarını gizle"
+
+msgid "settings.profile.input_profile"
+msgstr "Giriş Profili"
+
+msgid "settings.profile.input_sensitivity"
+msgstr "Giriş duyarlılığı"
+
+msgid "settings.profile.noise_suppression"
+msgstr "Gürültü Azaltma"
+
+msgid "settings.profile.pure_audio_open_mic_with_no_processing"
+msgstr "Saf ses: İşlemesiz açık mikrofon"
+
+msgid "settings.profile.push_to_talk_keybind"
+msgstr "Bas-Konuş Tuş Ataması"
+
+msgid "settings.profile.show_advanced_voice_settings"
+msgstr "Gelişmiş Ses Ayarlarını göster"
+
+msgid "settings.profile.studio"
+msgstr "Stüdyo"
+
+msgid "settings.profile.voice_isolation"
+msgstr "Ses İzolasyonu"
+
+msgid "settings.registered_games"
+msgstr "Kayıtlı Oyunlar"
+
+msgid "settings.soundboard.choose_a_server"
+msgstr "Bir Sunucu seç"
+
+msgid "settings.soundboard.soundboard_volume"
+msgstr "Ses Paneli Ses Seviyesi"
+
+msgid "settings.soundboard.the_sound_used_has_been_removed_from_the"
+msgstr "Bu ses, yüklendiği sunucudan kaldırılmış. Başka bir ses seç."
+
+msgid "settings.sounds.disable_all_notification_sounds"
+msgstr "Tüm Bildirim Seslerini Kapat"
+
+msgid "settings.sounds.enable_disable_sounds_for_new_messages_a"
+msgstr "Yeni Mesajlar ve gelen aramalar için sesleri etkinleştir/devre dışı bırak."
+
+msgid "settings.sounds.incoming_ring"
+msgstr "Gelen Çaldırma"
+
+msgid "settings.sounds.new_message"
+msgstr "Yeni Mesaj"
+
+msgid "settings.sounds.stream_started"
+msgstr "Yayın Başladı"
+
+msgid "settings.sounds.stream_stopped"
+msgstr "Yayın Durduruldu"
+
+msgid "settings.sounds.user_join"
+msgstr "Kullanıcı girişi"
+
+msgid "settings.sounds.user_leave"
+msgstr "Kullanıcı Ayrılınca"
+
+msgid "settings.sounds.viewer_join"
+msgstr "İzleyici Katılınca"
+
+msgid "settings.sounds.viewer_leave"
+msgstr "İzleyici Ayrılınca"
+
+msgid "settings.sounds.volume"
+msgstr "Ses seviyesi"
+
+msgid "settings.streaming.allows_others_to_see_a_preview_of_your_s"
+msgstr "Diğerlerinin katılmadan önce yayınını ön izlemesine izin verir."
+
+msgid "settings.streaming.show_stream_previews"
+msgstr "Yayın Ön İzlemelerini göster"
+
 msgid "settings.system"
 msgstr "Sistem"
 
+msgid "settings.view.make_discord_yours_only_with_nitro"
+msgstr "Discord'unu özelleştir. Sadece Nitro ile."
+
+msgid "settings.view.preview_theme"
+msgstr "Temayı Önizle"
+
+msgid "settings.voice_video"
+msgstr "Ses ve Görüntü"
+
+msgid "sidebar.dms.official"
+msgstr "RESMÎ"
+
+msgid "sidebar.top.boost_goal"
+msgstr "Takviye Hedefi"
+
+msgid "sidebar.top.channels_and_roles"
+msgstr "Kanallar ve Roller"
+
+msgid "sidebar.voice.connected_on_another_client"
+msgstr "Başka bir istemciye bağlı"
+
+msgid "signin.account_disabled"
+msgstr "Hesap Devre Dışı Bırakıldı"
+
+msgid "signin.account_scheduled_for_deletion"
+msgstr "Hesap Silinmek için Programlandı"
+
+msgid "signin.check_your_phone"
+msgstr "Telefonunu kontrol et!"
+
+msgid "signin.email_or_phone"
+msgstr "E-posta veya Telefon Numarası"
+
+msgid "signin.enter_2fa_verification_code"
+msgstr "İki Aşamalı Doğrulama kodunu gir"
+
+msgid "signin.field_required"
+msgstr "Bu alan gerekli."
+
+msgid "signin.forgot_your_password"
+msgstr "Şifreni mi unuttun?"
+
+msgid "signin.log_in_with_qr_code"
+msgstr "QR Kodu ile giriş yap"
+
+msgid "signin.multi_factor_authentication"
+msgstr "Çok Aşamalı Doğrulama"
+
+msgid "signin.need_an_account"
+msgstr "Bir hesaba mı ihtiyacın var?"
+
+msgid "signin.not_me_start_over"
+msgstr "Bu ben değilim, baştan başla"
+
+msgid "signin.or_sign_in_with_a_passkey"
+msgstr "Ya da geçiş anahtarıyla giriş yap"
+
+msgid "signin.password"
+msgstr "Şifre"
+
+msgid "signin.register"
+msgstr "Kaydol"
+
+msgid "signin.restore_account"
+msgstr "Hesabı Geri Yükle"
+
+msgid "signin.so_excited_to_see_you_again"
+msgstr "Seni tekrar gördüğümüze çok sevindik!"
+
+msgid "signin.use_a_backup_code"
+msgstr "Bir yedek kod kullan"
+
+msgid "signin.use_a_code_sent_to_your_phone"
+msgstr "Telefonuna gönderilecek kodu kullan"
+
+msgid "signin.welcome_back"
+msgstr "Tekrar hoş geldin!"
+
+msgid "spelling.add_to_dictionary"
+msgstr "Sözlüğe Ekle"
+
+msgid "standard_theme.ash"
+msgstr "Kül"
+
+msgid "status.dnd_description"
+msgstr "Masaüstü bildirimleri almayacaksın"
+
+msgid "status.do_not_disturb"
+msgstr "Rahatsız Etmeyin"
+
+msgid "status.for_15_minutes"
+msgstr "15 Dakika"
+
+msgid "status.for_1_hour"
+msgstr "1 Saat"
+
+msgid "status.for_24_hours"
+msgstr "24 Saat"
+
+msgid "status.for_3_days"
+msgstr "3 gün boyunca"
+
+msgid "status.for_8_hours"
+msgstr "8 Saat"
+
+msgid "status.forever"
+msgstr "Her Zaman"
+
+msgid "status.idle"
+msgstr "Boşta"
+
+msgid "status.invisible"
+msgstr "Görünmez"
+
+msgid "status.invisible_description"
+msgstr "Çevrimdışı görüneceksin"
+
+msgid "status.playing"
+msgstr "Oynuyor"
+
 msgid "status.today"
 msgstr "Bugün"
+
+msgid "status.user_settings"
+msgstr "Kullanıcı Ayarları"
+
+msgid "switcher.1_week"
+msgstr "1 hafta"
+
+msgid "switcher.2_weeks"
+msgstr "2 hafta"
+
+msgid "switcher.3_days"
+msgstr "3 gün"
+
+msgid "switcher.add_another_answer"
+msgstr "Başka bir yanıt ekle"
+
+msgid "switcher.allow_multiple_answers"
+msgstr "Birden Fazla Yanıta İzin Ver"
+
+msgid "switcher.create_a_poll"
+msgstr "Bir Anket Oluştur"
+
+msgid "switcher.previous_channels"
+msgstr "Önceki Kanallar"
+
+msgid "switcher.what_question_do_you_want_to_ask"
+msgstr "Hangi soruyu sormak istiyorsun?"
+
+msgid "switcher.where_would_you_like_to_go"
+msgstr "Nereye gitmek istersin?"
+
+msgid "tag_card.private_server"
+msgstr "Özel sunucu"
+
+msgid "tag_card.the_server_has_limited_who_can_see_this"
+msgstr "Sunucu bu profili kimlerin görebileceğini sınırladı."
+
+msgid "tag_card.unable_to_load_server_profile"
+msgstr "Sunucu profili yüklenemiyor"
+
+msgid "tag_card.unknown_server"
+msgstr "Bilinmeyen Sunucu"
+
+msgid "thread.any_changes_you_made_will_be_lost_if_you"
+msgstr "Şimdi çıkarsan yaptığın değişiklikler kaybolacak."
+
+msgid "thread.are_you_sure_you_want_to_go"
+msgstr "Gitmek istediğinden emin misin?"
+
+msgid "thread.back_to_editing"
+msgstr "Düzenlemeye dön"
+
+msgid "thread.enter_a_message_to_start_the_conversatio"
+msgstr "Konuşmayı başlatmak için bir mesaj yaz!"
+
+msgid "thread.exit"
+msgstr "Çık"
+
+msgid "thread.new_thread"
+msgstr "Yeni Alt Başlık"
+
+msgid "thread.only_people_you_invite_and_moderators_ca"
+msgstr "Yalnızca davet ettiğin kişiler ve moderatörler görebilir"
+
+msgid "thread.private_thread"
+msgstr "Özel Alt Başlık"
+
+msgid "timeline.view.jump_to_original_message"
+msgstr "Orijinal Mesaja Git"
+
+msgid "timeline.view.jump_to_present"
+msgstr "Günümüze Git"
+
+msgid "timeline.view.this_is_the_beginning_of_this_server"
+msgstr "Bu, sunucunun başlangıcıdır."
+
+msgid "timeline.view.you_are_viewing_a_reply"
+msgstr "Bir Yanıtı Görüntülüyorsun."
+
+msgid "timeline.view.you_re_viewing_older_messages"
+msgstr "Eski Mesajları Görüntülüyorsun"
 
 msgid "uploads.got_it"
 msgstr "Anladım"
@@ -219,3 +2973,21 @@ msgstr "{0}, {1} ve {2} yazıyor..."
 
 msgid "typing.several"
 msgstr "Birden fazla kişi yazıyor..."
+
+msgid "uploads.you_can_add_comments_before_uploading"
+msgstr "Yüklemeden önce yorum ekleyebilirsin."
+
+msgid "window_bar.help"
+msgstr "Yardım"
+
+msgid "window_bar.inbox"
+msgstr "Gelen Kutusu"
+
+msgid "window_bar.jump_to_message"
+msgstr "Mesaja Git"
+
+msgid "window_bar.mark_all_as_read"
+msgstr "Tümünü Okundu Olarak İşaretle"
+
+msgid "window_bar.unreads"
+msgstr "Okunmamışlar"

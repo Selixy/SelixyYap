@@ -1,0 +1,1010 @@
+Add Reactions	yEoJAr
+Administrator	PGvZqX
+Advanced Permissions	3uI5CX
+Allow members to change this server's name, switch regions, view all invites, add apps to this server and create and update AutoMod rules.	KoQe/G
+Allow members to create invite-only threads in this channel.	Chg2zd
+Allow members to create invite-only threads.	G/cc3l
+Allow members to create threads that everyone in a channel can view.	ODCYj8
+Allow members to create threads that everyone in this channel can view.	5SDtGB
+Allow members to send messages in text channels and create posts in forum channels.	prvWKm
+Allow members to send messages in threads and in posts on forum channels.	C2ZPE3
+Allow members to send messages in threads under this channel.	xHO6Me
+Allows apps that members have added to their account to post messages in this channel. When disabled, the messages will be private.	czqMLp
+Allows apps that members have added to their account to post messages. When disabled, the messages will be private.	mzLoDY
+Allows links that members share to show embedded content in text channels.	ChoIiy
+Allows links that members share to show embedded content in this channel.	XFFhA0
+Allows members to add custom emoji, stickers, and sounds in this server.	gkdHvH
+Allows members to add new emoji reactions to a message in this channel. If this permission is disabled, members can still react using any existing reactions on a message.	PVjR1Y
+Allows members to add new emoji reactions to a message. If this permission is disabled, members can still react using any existing reactions on a message.	FEYwX7
+Allows members to change the nicknames of other members.	hTnlMb
+Allows members to change their own nickname, a custom name for just this server.	b8B++j
+Allows members to change this channel’s name, description, and text settings. They can also delete the channel.	ydL28i
+Allows members to change this channel’s permissions.	hOMXOv
+Allows members to create and edit voice channel status.	C6BzXx
+Allows members to create new roles and edit or delete roles lower than their highest role. Also allows members to change permissions of individual channels that they have access to.	buo9uw
+Allows members to create polls in this channel.	ckKKIO
+Allows members to create, edit, or delete channels.	qfJnug
+Allows members to create, edit, or delete webhooks in this channel, which can post messages from other apps or sites.	CYBZry
+Allows members to create, edit, or delete webhooks, which can post messages from other apps or sites into this server.	LczYqC
+Allows members to deafen other members in voice channels, which means they won’t be able to speak or hear others.	FQr3+t
+Allows members to delete or remove embeds from messages by other members in this channel.	SeA+G9
+Allows members to delete or remove embeds from messages by other members.	RXMG/+
+Allows members to disconnect or move other members between voice channels that the member with this permission has access to.	SEe0Gp
+Allows members to edit and cancel events.	SL+qgG
+Allows members to edit or remove custom emoji, stickers, and sounds in this server.	4vb3/6
+Allows members to invite new people to this server via a direct invite link to this channel.	q4g2aI
+Allows members to invite new people to this server.	PCFOZa
+Allows members to join voice channels and hear others.	3GCm/f
+Allows members to mute other members in voice channels for everyone.	PIhGA1
+Allows members to permanently ban and delete the message history of other members from this server.	OqNY0/
+Allows members to pin or unpin any message in this channel.	0l2EjL
+Allows members to pin or unpin any message.	LN/K3x
+Allows members to read previous messages sent in channels. If this permission is disabled, members only see messages sent when they are online. This does not fully apply to threads and forum posts.	rmHPFR
+Allows members to read previous messages sent in this channel. If this permission is disabled, members only see messages sent when they are online.	cuMfH0
+Allows members to rename, delete, close, and turn on slow mode for threads and posts. They can also view private threads.	QAxIIt
+Allows members to rename, delete, close, and turn on slow mode for threads in this channel. They can also view private threads.	yvan0j
+Allows members to send messages in this channel without being affected by slowmode.	Ha1xbw
+Allows members to send messages in this channel.	WQ6zpT
+Allows members to send messages without being affected by slowmode.	S2ZE5c
+Allows members to send sounds from server soundboard.	+8p+fc
+Allows members to send text-to-speech messages by starting a message with /tts. These messages can be heard by anyone focused on the channel.	D6x8Nr
+Allows members to send text-to-speech messages in this channel by starting a message with /tts. These messages can be heard by anyone focused on this channel.	CpakGz
+Allows members to send voice messages in this channel. Requires the "Attach Files" permission as well.	BhEo9V
+Allows members to send voice messages.	pDuyi0
+Allows members to share their video, screen share, or stream a game in this server.	6Z0j9v
+Allows members to speak in voice channels by simply talking. If this permission is disabled, members are required to use Push-to-talk. Good for controlling background noise or noisy members.	7CHjmc
+Allows members to talk in voice channels. If this permission is disabled, members are default muted until somebody with the “Mute Members” permission un-mutes them.	y4MncF
+Allows members to upload files or media in text channels.	/87mYH
+Allows members to upload files or media in this channel.	WK9r7F
+Allows members to use @everyone (everyone in the server) or @here (only online members in that channel). They can also @mention all roles, even if the role’s “Allow anyone to mention this role” permission is disabled.	ryj6N5
+Allows members to use @everyone or @here (only online members) in this channel. They can also @mention all roles in this channel, even if the role’s “Allow anyone to mention this role” permission is disabled.	6IUSdt
+Allows members to use Activities in this channel.	qinvMU
+Allows members to use commands from applications in this channel, including slash commands and context menu commands.	ReG3gG
+Allows members to use commands from applications, including slash commands and context menu commands.	pJrJ35
+Allows members to use emoji from other servers in this channel, if they’re a Discord Nitro member.	Qc5vOr
+Allows members to use emoji from other servers, if they’re a Discord Nitro member.	POeVIu
+Allows members to use sounds from other servers, if they're a Discord Nitro member.	qDpPtX
+Allows members to use stickers from other servers in this channel, if they’re a Discord Nitro member.	VF4fZZ
+Allows members to use stickers from other servers, if they’re a Discord Nitro member.	AdXVhI
+Allows members to view a record of who made which changes in this server.	0hx75i
+Allows members to view channels by default (excluding private channels).	ybTHLk
+Allows members to view this channel by default.	M2iEy3
+Allows members to view this channel by default. Disabling this for @everyone will make this channel private.	3jG0Bo
+Apps Permissions	rrh/W6
+Ban Members	2a50fF
+Bypass Slowmode	kqcjeV
+Change Nickname	dilOF6
+Connect	S0W8Z5
+Create Expressions	HarVuP
+Create Polls	UMQ7Ww
+Create Private Threads	QwbTSa
+Create Public Threads	25rKnX
+Deafen Members	9L47Fr
+Embed Links	969dEL
+Events Permissions	b8lplT
+General Channel Permissions	ouHggI
+General Server Permissions	mYck+B
+Joined Discord (Newest first)	xMA6RG
+Joined Discord (Oldest first)	bUKkZx
+Kick will remove other members from this server. Kicked members will be able to rejoin if they have another invite. If the server enables Member Requirements, this permission enables the ability to approve or reject members who request to join.	hGBAnw
+Kick, Approve, and Reject Members	9TxXwb
+Manage Channel	nAw15L
+Manage Channels	9qLtWs
+Manage Events	HIgA5a
+Manage Expressions	bbuXIn
+Manage Nicknames	t+Ct5x
+Manage Permissions	ICb6am
+Manage Server	QZRcfO
+Manage Threads	kEqgr7
+Manage Threads and Posts	QKe7Q3
+Manage Webhooks	/ADKmM
+Member Since (Newest first)	V7zCwB
+Member Since (Oldest first)	l2Zaet
+Membership Permissions	Ny49TN
+Move Members	YtjJPQ
+Mute Members	8EI30/
+Pin Messages	Y5BI39
+Read Message History	l9ufaR
+Send Messages	T32rkC
+Send Messages and Create Posts	S1VOwd
+Send Messages in Threads	fTE74g
+Send Messages in Threads and Posts	5QlVGy
+Send Text-to-Speech Messages	mMbwh7
+Send Voice Messages	WlWSBT
+Set Voice Channel Status	VBwkUf
+Speak	8w1tIR
+Text Channel Permissions	cKobO5
+Timeout Members	+RL6pz
+Use Activities	rLSGeh
+Use External Apps	3TzAk0
+Use External Emoji	+bxf3H
+Use External Sounds	pwaVJ6
+Use Soundboard	Bco7NG
+Use Voice Activity	08zAV7
+View Audit Log	fZgLpA
+View Channel	W/A4Qp
+View Channels	PVW4fB
+Voice Channel Permissions	46Ra1b
+When you put a user in timeout they will not be able to send messages in chat, reply within threads, react to messages, or speak in voice or Stage channels.	T6bZsX
+account.active_account	seV8yt
+account.add_an_account	9g2mqT
+account.log_out	lSLMaU
+account.manage_accounts	WbFpq4
+account.switch_accounts	oMNyYN
+active_now.in_a_voice_channel	grGyaf
+active_now.it_s_quiet_for_now	ngJ/5u
+app.screens.manage_privacy	anfNPV
+app.screens.view_all_activity	pD1L1u
+bot_modal.make_a_selection	Otr6W2
+browse_channels.search_channels	UTYBjS
+browse_channels.you_must_unfollow_this_category_to_add_o	Lz94y1
+call.details.end_to_end_encrypted	3BogKe
+call.details.voice_privacy_code	cTQI5t
+call.device.input	ElbIXN
+call.device.output	6Ww0iH
+call.device.voice_settings	NiTd0e
+call.dm.join_the_call	oa9mvZ
+call.dock.joining_voice	Gp51dl
+call.dock.reconnecting_voice	Gp51dl
+call.dock.voice_connected	daXg45
+call.dock.voice_disconnected	juL9/L
+call.layout.deafened	
+call.layout.listening	kUEnxN
+call.layout.speaking	
+call.person.user_volume	m7TNdF
+call.share.source	XjXqzh
+call.soundboard.soundboard_disabled_when_deafened	X1lQli
+call.soundboard.soundboard_disabled_when_server_muted	Ox4/zU
+channel_settings.add	lT5Zth
+channel_settings.age_restricted_channel	Es25Yf
+channel_settings.by_making_a_category_private_only_select	RQUk61
+channel_settings.by_making_a_channel_private_only_select	hfbjIH
+channel_settings.by_making_a_channel_private_only_select_2	cLjvKg
+channel_settings.category_settings	/uELTj
+channel_settings.channel_permissions	BAZMBn
+channel_settings.delete_category	ifbXnL
+channel_settings.delete_permission_settings	GuPYQB
+channel_settings.let_everyone_know_how_to_use_this_channe	71fbmh
+channel_settings.okay	BddRzS
+channel_settings.pretty_sure_you_don_t_want_to_do_this	vElC9b
+channel_settings.private_category	lEPAZ5
+channel_settings.private_channel	aUI70g
+channel_settings.role_member	V2pZRh
+channel_settings.slowmode_1h	GA/d4I
+channel_settings.slowmode_2h	+rHFej
+channel_settings.slowmode_6h	oQ4PNE
+channel_settings.sync_now	NVwuHq
+channel_settings.use_permissions_to_customize_who_can_do	8iAg3Q
+channel_settings.use_permissions_to_customize_who_can_do_2	XLrZyp
+clyde.attachments_too_large	DYFPg2
+clyde.explicit_conversation	mktny/
+clyde.explicit_server	i4AbAS
+clyde.friend_request_first	llTkqr
+clyde.game_friend	/meGhR
+clyde.harmful_link	zSG3Qy
+clyde.harmful_url	WxX2Fd
+clyde.no_permission	zl4Weq
+clyde.not_delivered	SkGL7l
+clyde.provisional_offline	Oc1Zjw
+clyde.server_too_busy	Z5SUuv
+clyde.temporarily_disabled	aRUbah
+clyde.too_many_announcement_threads	aY+lLC
+clyde.too_many_direct_messages	E8nbNb
+clyde.too_many_threads	5EMPA7
+clyde.upload_not_found	bQldfH
+clyde.verification_required	k1Cjqr
+common.1_hour	GA/d4I
+common.4_hours	5CNt/M
+common.add_reaction	ZEs/pI
+common.appearance	iHH+ky
+common.archives	Ao41ri
+common.boost_perks	UKgg5N
+common.category_name	OCAkGP
+common.change_banner	N0bC3P
+common.change_custom_status	2p9FMw
+common.change_server_icon	r3JdsT
+common.channel	GK18KJ
+common.channel_name	PVbHDl
+common.click_to_add_a_note	VBhOe2
+common.connecting	SS+ebO
+common.copied	q30c5i
+common.copy	Mdk9+A
+common.copy_link	WqhZss
+common.copy_user_id	/AXYnE
+common.create_thread	+zl0DG
+common.custom_theme	KSBBpC
+common.default_permissions	yiaoNr
+common.delete_message	MWMcg7
+common.delete_server	l3hWP6
+common.end_poll_now	grdwwt
+common.engagement	6TAHbx
+common.forward	I3ltXO
+common.full_screen	2nM3Pk
+common.keep_current_permissions	s4uM3b
+common.leave_voice	F/rzQH
+common.light	K2sFfo
+common.mark_unread	RpE9k7
+common.member_since	a6XYD9
+common.new	PHioKd
+common.new_message	N+3Pzk
+common.note_only_visible_to_you	mQKv+v
+common.only_mentions	6fQPhu
+common.password	CIGa+7
+common.reconnect	aTuFYT
+common.reply	5IEsGx
+common.roles_2	2SZsWX
+common.safety_setup	0A+VSA
+common.searching	/9i3qq
+common.sending	4+2sPe
+common.server_profile	txdaxf
+common.server_settings	MeYuqs
+common.set_a_custom_status	/UonHN
+common.soundboard	/VVQKJ
+common.sounds	BYt55g
+common.stop_watching	tLxK4l
+common.sync_permissions	eW8Gy4
+common.sync_permissions_2	YWMtRe
+common.threads	B2panI
+common.transfer_ownership	Z5s7PM
+common.unlink	
+common.upload_emoji	DU0dy/
+common.upload_sticker	O1REe1
+common.watch_stream	E5RDnK
+common.wishlist	7lZ31J
+common.you_cannot_modify_this_permission_becaus	nOtPMM
+composer.cancel_reply	jSnJGT
+composer.create_poll	Flr51u
+composer.cut	pNPVhe
+composer.more_message_options	d56gCa
+composer.more_options	/NhfND
+composer.open_gif_picker	PtVpk2
+composer.open_sticker_picker	rZpidU
+composer.paste	lMUxVi
+composer.paste_plain	X92Qnr
+composer.send_message_button	G8XDyj
+composer.slash_commands	9rJKF7
+composer.spell_languages	OlOHDH
+composer.spellcheck	TKkotf
+composer.upload_a_file	d3+iYs
+composer.use_apps	Bbvp6G
+composer.you_do_not_have_permission_to_send_messa	IYKTTc
+connecting.connection_problems_let_us_know	AG2zPM
+connecting.did_you_know	v0R1Lh
+connecting.tip.a_red_mic_icon_means_that	O8Bpga
+connecting.tip.adjust_color_saturation_in_accessibility_settings	il/GZt
+connecting.tip.change_each_participants_volume_by_right	on980U
+connecting.tip.change_text_to_speech_speed_in	RLx6+Y
+connecting.tip.characters_like_and_will_narrow_quick	qHKbUw
+connecting.tip.click_a_server_name_in_the	mJxKDw
+connecting.tip.click_the_compass_in_your_server	8x7D5c
+connecting.tip.click_your_avatar_in_the_lower	4G3fsX
+connecting.tip.customize_discords_appearance_in_the_user	7KZ81/
+connecting.tip.discord_started_as_a_game_company	bANqo8
+connecting.tip.discord_was_almost_called_bonfire_before	7Y1hFH
+connecting.tip.discord_was_almost_called_wyvern_before	UcCW71
+connecting.tip.discords_official_birthday_is_may_13	yOEVDr
+connecting.tip.drag_and_drop_servers_on_top	G6Q8H3
+connecting.tip.group_dms_can_have_up_to	/jPyKC
+connecting.tip.hide_muted_channels_in_a_server	E6Y0j7
+connecting.tip.highlight_text_in_your_chat_bar	btoe7M
+connecting.tip.hover_a_gif_and_click_the	iiQBXF
+connecting.tip.in_discords_early_days_light_theme	2cyYx1
+connecting.tip.in_the_ancient_days_discord_started	KCmze1
+connecting.tip.link_your_favorite_social_media_accounts	hm7OKu
+connecting.tip.make_images_accessible_to_everyone_add	Q1PZkN
+connecting.tip.make_roles_with_unique_colors_easier	x7sfVg
+connecting.tip.no_keyboard_enable_the_send_message	XpshBc
+connecting.tip.our_mascot_wumpus_was_originally_created	un4cQ7
+connecting.tip.our_old_partner_mascot_was_an	IjX3P1
+connecting.tip.pick_light_or_dark_theme_in	Ex79K6
+connecting.tip.right_click_to_pin_messages_in	AL6c01
+connecting.tip.scale_chat_font_size_in_accessibility	5qAKlq
+connecting.tip.share_what_youre_playing_by_using	WsZ8dW
+connecting.tip.the_character_on_our_404_page	I98MEE
+connecting.tip.the_top_most_role_for_a	YPD46Q
+connecting.tip.there_are_a_bunch_of_hidden	E5Ghfc
+connecting.tip.theres_a_very_small_and_we	z8AvIN
+connecting.tip.turn_off_animations_with_reduced_motion	+v5zsT
+connecting.tip.type_a_plus_sign_before_an	iLTeF6
+connecting.tip.type_gif_anything_to_find_a	9Cx+xL
+connecting.tip.we_came_up_with_the_idea	u0Ra/G
+connecting.tip.you_can_create_channel_categories_to	H535i+
+connecting.tip.you_can_drag_and_drop_files	hhtfyi
+connecting.tip.you_can_join_up_to_100	08WJUR
+connecting.tip.you_can_temporarily_mute_a_server	xzFwfi
+connecting.tip.you_can_type_nick_to_quickly	b3vSu7
+connecting.tip.you_can_type_tableflip_and_unflip	4GaLhY
+connecting.tip.you_can_type_to_view_bot	f8ao58
+connecting.tip.you_can_use_streamer_mode_to	lg3Ckc
+connecting.tweet_us	KlyTbj
+contacts.add.description	Rn/sLl
+contacts.header.new_group_dm	HfOgA/
+dialogs.are_you_sure_you_want_to_delete_this_mes	AMvpS4
+emoji.click_to_learn_more	L2wYYj
+emoji.flags	vvaizu
+emoji.objects	gWm7Mk
+emoji.symbols	QXMYAb
+forum.add_tags	r6EJOu
+forum.date_posted	UIltXd
+forum.enter_a_message	8IPnv1
+forum.new_post	TyAuoT
+forum.original_message_was_deleted	mE3KJN
+forum.post_guidelines	4d4T4l
+forum.search_posts	
+forum.sort_and_view	xyYt8A
+forum.sort_by	mBvLev
+forum.title	Hsk7xT
+forward.add_an_optional_message	ZroO3G
+forward.forward_to	+SkRRj
+forward.select_where_you_want_to_share_this_mess	VA+btJ
+forward.we_searched_far_and_wide_unfortunately_n	V6nAfF
+found.jump	
+gradient.aurora	Je1FWC
+gradient.blurple_twilight	Mfoe3p
+gradient.chroma_glow	kwc8Us
+gradient.citrus_sherbert	S4UnEz
+gradient.cotton_candy	godtzA
+gradient.crimson_moon	blIucj
+gradient.desert_khaki	abMn9y
+gradient.forest	TeA/j8
+gradient.hanami	G4HsBJ
+gradient.lofi_vibes	hlS2xq
+gradient.mars	1swi9s
+gradient.memory_lane	mFinbb
+gradient.midnight_blurple	O1yOXG
+gradient.mint_apple	kCdS4d
+gradient.neon_nights	p+XCta
+gradient.retro_raincloud	48xnKc
+gradient.retro_storm	Bf294R
+gradient.sepia	Z+Un40
+gradient.strawberry_lemonade	d5Ar+j
+gradient.under_the_sea	a22o48
+gradient.vice_city_theme	+xs8ZP
+header.join_voice_call	fdEeb5
+header.start_video_call	oCqlGG
+header.start_voice_call	focH1t
+header_popovers.1y_ago	
+header_popovers.30d_ago	
+header_popovers.add_to_group	0L86g9
+header_popovers.no_recent_messages	Jmh6n9
+header_popovers.pinned_messages	mp1N/2
+header_popovers.protip	2Ld8DM
+header_popovers.search_for_thread_name	h0JN7Q
+header_popovers.stay_focused_on_a_conversation_with_a_th	jmq9GC
+header_popovers.there_are_no_threads	HgTQ8p
+header_popovers.this_channel_doesn_t_have_any_pinned_mes	fmyaWJ
+header_popovers.this_conversation_doesn_t_have_any_pinne	rhqcbJ
+header_popovers.users_with_pin_messages_can_pin_from_menu	KTbRcg
+image_viewer.save_video	JVuuz3
+keybinds.any_key	CkGpcV
+keybinds.escape	cQmsQF
+keybinds.hold_to_temporarily_disable_your_microph	xtESim
+keybinds.hold_to_temporarily_enable_your_micropho	wTcBSy
+keybinds.push_to_mute	hSCRqd
+keybinds.push_to_talk_normal	Y5lgTP
+keybinds.this_action_doesn_t_do_anything_please_c	rvlNLv
+keybinds.toggle_deafen	NvGq1K
+keybinds.toggle_mute	PlkYKD
+keybinds.toggle_to_switch_between_push_to_talk_an	snm5YW
+keybinds.toggle_vad	Wa5H9S
+keybinds.toggle_your_microphone_s_transmission_on	X2fbUm
+keybinds.toggle_your_speaker_s_playback_on_and_of	MjREZV
+keybinds.unassigned	0Uh579
+looks.app	9RNkeF
+members.hide_activity_cards	AhNYuY
+menus.copy_message_id	zBoHlf
+menus.copy_message_link	Xrt5Po
+menus.create_thread	+zl0DG
+menus.delete_message	MWMcg7
+menus.edit_message	ZXE1s4
+menus.forward	I3ltXO
+menus.pin_message	CvQ18w
+menus.report_message	GwbdGe
+menus.resend_message	lXHojr
+menus.view_reactions	wikODq
+menus.view_thread	39d0Wj
+message.cancel_upload	4z6ldH
+message.forwarded	ToyvLk
+message.op	fyE8sH
+message.the_application_did_not_respond	h8hzPd
+message.used	
+mfa.confirm	cY+Oob
+mfa.multi_factor_authentication	m0FidJ
+mfa.resend_code	5b60gi
+mfa.slow_down_are_you_sure	c5J7O0
+mfa.use_a_backup_code	vhSRKf
+mfa.use_a_code_sent_to_your_phone	ZbVwZW
+mfa.use_a_passkey_or_security_key	gTH4Dp
+mfa.use_your_authenticator_app	nXKmyf
+mfa.use_your_password	8F6hKS
+mfa.verify_with_something_else	Tot4EC
+new_dm.create_dm	6Urw1t
+notice.voice_disconnected_elsewhere	bOQ3jV
+person_menu.don_t_ask_again	JdIQ/Y
+person_menu.enjoy_this_moment_then_jump_in_when_you	cRW4D/
+person_menu.note	
+person_menu.only_visible_to_you	r1BOdd
+person_menu.ready_to_start_a_call	HlAPoq
+person_menu.start_call	My50nf
+picker.emoji.find_the_perfect_emoji	KgK5qg
+picker.emoji.find_the_perfect_reaction	6any2A
+picker.gifs.no_favorite_gifs_match_your_search	ZH4o6l
+picker.gifs.no_gifs_match_your_search	5dX4UM
+picker.gifs.search_klipy	T1Frnm
+picker.gifs.trending_gifs	H6zNFz
+picker.gifs.your_perfect_gif_is_in_another_castle_tr	3JGJo2
+picker.kit.gifs	6gUTsS
+picker.stickers.find_the_perfect_sticker	dt5h1C
+place_menus.all_messages	Lq41PP
+place_menus.close_all_folders	rCPsbo
+place_menus.close_dm	jsvgc3
+place_menus.collapse_all_categories	9dqzUr
+place_menus.collapse_category	SvVRsj
+place_menus.copy_category_id	2visC6
+place_menus.copy_channel_id	gFHI3k
+place_menus.copy_link	uHhnfa
+place_menus.copy_server_icon_link	7H30wR
+place_menus.copy_server_id	94lLD7
+place_menus.copy_server_info	rka/KS
+place_menus.copy_user_id	/AXYnE
+place_menus.create_event	60lJ0C
+place_menus.edit_channel	GE1Tlo
+place_menus.first_in_folder	9qpRrY
+place_menus.first_in_list	IMqgs9
+place_menus.folder	znwvG4
+place_menus.for_15_minutes	8ot6gv
+place_menus.for_1_hour	UMWBZr
+place_menus.hide_muted_channels	UwOLJO
+place_menus.last_in_folder	ytlaCY
+place_menus.last_in_list	8fQe3x
+place_menus.mark_folder_as_read	thzRJA
+place_menus.mention	P8tvKG
+place_menus.move_server_to	A95Fzm
+place_menus.move_to	FAplms
+place_menus.mute_category	pNMCg2
+place_menus.mute_channel	tbeRRJ
+place_menus.mute_conversation	LO3kaK
+place_menus.mute_server	vRzp7P
+place_menus.mute_soundboard	LxhEuG
+place_menus.no_folder	IfgLzT
+place_menus.nothing	CtVGyQ
+place_menus.privacy_settings	BayiAo
+place_menus.profile	JxM9jQ
+place_menus.start_call	My50nf
+place_menus.unmute_category	olaBeG
+place_menus.unmute_channel	OYefme
+place_menus.unmute_conversation	s5/5fm
+place_menus.unmute_server	De0BTC
+place_menus.until_i_turn_it_back_on	r3LawO
+place_menus.use_category_default	wlrV1c
+place_menus.use_server_default	1Wn2M4
+polls.go_back_to_vote	gNj6In
+polls.no_winner	a+lSZ/
+polls.poll_closed	e+J3JZ
+polls.remove_vote	XhQEh8
+polls.select_one_answer	9Y2wKO
+polls.select_one_or_more_answers	yCXvxa
+polls.show_results	/KHAUF
+polls.tied	kPN9si
+polls.unexpected_error	
+polls.view_original_message_to_interact	trrip0
+polls.view_poll	Jw7Vbf
+polls.vote	JwkNU4
+polls.vote_failed	iufib1
+preview.channel.announcements	MXJozL
+preview.channel.games	cd5smO
+preview.channel.general	ao2wxq
+preview.channel.lounge	
+preview.poll.racing	4Xqdbd
+preview.you	LuZzxn
+profile.body.friends_since	
+profile.body.last_seen	YccTvK
+profile.card.add_pronouns	76Aqhl
+profile.card.add_your_pronouns	NPEUUu
+profile.card.bio	61W33d
+profile.card.customize_your_profile_for_every_server	F7sgFH
+profile.card.don_t_forget_to_save_your_changes	/lQiX/
+profile.card.make_unique_profiles_for_each_server	dMaDFX
+profile.card.upgrade_nitro	p2moip
+profile.editor.avatar_decoration	50Nwpc
+profile.editor.effect_frame	Vfbar/
+profile.editor.main_profile	2p07FR
+profile.editor.unsaved_changes	GP7JLE
+profile.face.game_collection	JjiwFx
+profile.full.clips_gallery	zY8Ghg
+profile.full.connect_your_accounts_to_share_your_in_g	KpjsU9
+profile.full.current_activity	J6STd9
+profile.full.favorite_game	Rpf6Ak
+profile.full.games_i_like	0xIVLR
+profile.full.games_in_rotation	G0c4En
+profile.full.looks_like_this_profile_is_still_a_work	AyMGXA
+profile.full.no_mutual_friends_yet_perfect_time_to_ma	madJdE
+profile.full.personal	4GZfkV
+profile.full.recent_activity	jzgEoL
+profile.full.time_to_impress_them_with_your_taste_dro	nFSbeE
+profile.full.unknown_game	GIWFlF
+profile.full.want_to_play	I509Dl
+profile.full.you_don_t_have_any_activity_here	VB6LWY
+profile.full.you_don_t_have_any_friends_in_common	RnD2yZ
+profile.full.you_don_t_have_any_servers_in_common	bFgqYJ
+profile.full.your_widgets	OYlggR
+profile.look.accept_friend_request	wPI56w
+profile.look.just_now	1QsMmY
+profile.look.mutual_friends	0mTJ3j
+profile.look.mutual_servers	4lTDZq
+profile.look.no_mutual_friends	n9g3ay
+profile.look.no_mutual_servers	jpY0X5
+profile.menus.no_server_tag	VxdWWH
+profile.menus.remove_avatar	rfaLTH
+profile.menus.remove_banner	tT9n7D
+profile.menus.reset_avatar	TDjKDm
+profile.menus.reset_banner	jHlJNS
+profile.menus.server_tag	2QmKZ2
+profile.name_style.8bit	jq4aRp
+profile.name_style.effect	RVtMxT
+profile.name_style.font	0JCuGm
+profile.name_style.gummy	x9Gtie
+profile.name_style.headbang	Llo/Ia
+profile.name_style.jellybean	CbHHnL
+profile.name_style.journal	t9Les4
+profile.name_style.medieval	DL7jLZ
+profile.name_style.modern	iEcEKO
+profile.name_style.monkey_bars	RP8HFf
+profile.name_style.neon	x68b1F
+profile.name_style.pop	cjQOKb
+profile.name_style.surprise_me	NOGFds
+profile.name_style.tempo	KMR8rT
+profile.name_style.toon	otpeeM
+profile.name_style.vampyre	jV9DN4
+profile.styles.display_name_style	M4qsJL
+profile.styles.hide_styles	l/A351
+profile.styles.main_profile	7vhiqk
+profile.styles.show_styles	Qn47Ud
+profile.styles.theme_banner	Zenogr
+profile.view_full_profile	+Xp3hq
+rail.direct_messages	NGdNZb
+reactions.remove_reaction	+BdaDn
+reactions.votes	H0lNml
+search.clear_search	78fJNN
+search.from_user	ktr6z5
+search.has_type	IhIpc7
+search.in_channel	VMjDvS
+search.mentions_user	fpKv9Y
+server_dialogs.channel	GpM+/7
+server_dialogs.channel_type	7ZcXG2
+server_dialogs.community	BXJCGj
+server_dialogs.create_a_server	xr59t7
+server_dialogs.create_category	ISN+NM
+server_dialogs.create_my_own	H3+6BK
+server_dialogs.for_a_club	h9Q1lG
+server_dialogs.for_me_and_my_friends	uE7zcu
+server_dialogs.forum	0sDXdm
+server_dialogs.generate_a_new_link	pz1lRG
+server_dialogs.invite_link	Sx/qvk
+server_dialogs.invites_should_look_like	Bnq46H
+server_dialogs.leave_without_notifying_other_members	bq3JXs
+server_dialogs.link_expires_in_30_minutes	/WbTXD
+server_dialogs.max_number_of_uses	jDqWHW
+server_dialogs.new_category	eTVbtx
+server_dialogs.new_channel	bw/b8E
+server_dialogs.open_in_browser	z25acw
+server_dialogs.paste_an_invite_link_or_code_to_join_a_s	/60ZFP
+server_dialogs.search_friends	CmSHYx
+server_dialogs.text_channel_detail	Hf5Lb+
+server_dialogs.voice_channel_detail	pqfkoF
+server_dialogs.you_ve_been_invited_to_join_a_server	BoQUFf
+server_settings.audit_log.unknown_integration	n+olu7
+server_settings.audit_log.unknown_user	30mdIx
+server_settings.bans	ZbeITS
+server_settings.editor.choose_image	aBnIyR
+server_settings.editor.clear_permissions	UYq7+O
+server_settings.editor.display_role_members_separately_from_onl	vceJPk
+server_settings.editor.members_use_the_color_of_the_highest_rol	9UCxlf
+server_settings.editor.no_permissions_found	DEBGqA
+server_settings.editor.note_members_with_the_mention_everyone_h	kRg5W5
+server_settings.editor.search_permissions	OLJAk3
+server_settings.editor.this_role_is_automatically_managed_by_di	oF6FYT
+server_settings.editor.you_cannot_clear_permissions_because_it	IQ/6Sg
+server_settings.editor.you_cannot_modify_this_permission_becaus	K+D+GF
+server_settings.engagement.system_messages	Cv6AN/
+server_settings.expressions.animated_emoji	wWjQye
+server_settings.expressions.free_slots	tfVXhP
+server_settings.expressions.get_the_party_started_by_uploading_an_em	RBbtMy
+server_settings.expressions.uploading	B/HSDd
+server_settings.list.copy_role_id	sMsaLg
+server_settings.list.duplicate_role	7gEVxQ
+server_settings.list.members_use_the_color_of_the_highest_rol	nHcwVl
+server_settings.list.need_help_with_permissions	pfoA83
+server_settings.list.no_roles	vR7M+y
+server_settings.list.organize_your_members	ALlnbi
+server_settings.list.search_roles	Sojqsr
+server_settings.members.add_members	LR+Ptf
+server_settings.members.add_members_2	+gWHtA
+server_settings.members.members_cannot_be_manually_added_or_remo	wkrQaK
+server_settings.members.not_all_members_are_shown_use_search_to	RQxHZ8
+server_settings.members.search_members_2	vMiCaQ
+server_settings.moderation.all_actions	QxEVcv
+server_settings.moderation.all_messages_will_be_filtered_for_sensit	Z+yUWF
+server_settings.moderation.all_users	ZRFdsL
+server_settings.moderation.ban_reason	9Ki66N
+server_settings.moderation.filter_by_action	rautds
+server_settings.moderation.filter_by_user	hxnY/q
+server_settings.moderation.filter_messages_from_all_members	iHuPE6
+server_settings.moderation.filter_messages_from_server_members_with	ynfFaI
+server_settings.moderation.high	I2jMUF
+server_settings.moderation.highest	cJY8w9
+server_settings.moderation.load_more	Q/LSXp
+server_settings.moderation.low	SsCK8I
+server_settings.moderation.members_of_the_server_must_meet_the_foll_2	mA17eD
+server_settings.moderation.messages_from_server_members_without_a_r	3fRIN4
+server_settings.moderation.messages_will_not_be_filtered_for_sensit	M6GNsJ
+server_settings.moderation.moderators_must_have_two_factor_authenti	a/93J6
+server_settings.moderation.must_have_a_verified_email_on_their_disc	8GCOX6
+server_settings.moderation.must_have_a_verified_phone_on_their_disc	PWaKme
+server_settings.moderation.no_bans	ZEiY1D
+server_settings.moderation.no_logs_yet	RHhk+P
+server_settings.moderation.no_reason_provided	t+2Zci
+server_settings.moderation.once_moderators_begin_moderating_you_can	lNuYhh
+server_settings.moderation.previous	vgfxaA
+server_settings.moderation.require_2fa_for_moderator_actions	Wi9LEV
+server_settings.moderation.revoke_ban	UPcIa5
+server_settings.moderation.search_bans_by_user_id_or_username	MiqUmf
+server_settings.moderation.server_ban_list	7OY0gJ
+server_settings.moderation.this_is_awkward	Ww5Tjy
+server_settings.moderation.this_option_is_not_available_for_communi	j9WtHx
+server_settings.moderation.unrestricted	nDQy0p
+server_settings.moderation.we_broke_something_come_back_later	tzkaD7
+server_settings.moderation.you_haven_t_banned_anybody_nbut_if_and_w	zfCsAw
+server_settings.ownership.check_your_email_we_sent_you_a_verificat	SZJowy
+server_settings.ownership.didn_t_receive_a_code_or_it_expired_rese	K0NPQ6
+server_settings.ownership.partnered_or_verified_servers_must_reach	wDkfrN
+server_settings.ownership.verification_code_sent	84yeoz
+server_settings.ownership.you_didn_t_enter_the_server_name_correct	c2/DS/
+server_settings.people.12_hours	LOQ0j6
+server_settings.people.1_day_ago	
+server_settings.people.24_hours	W0+LsV
+server_settings.people.2_hours	+rHFej
+server_settings.people.6_hours	oQ4PNE
+server_settings.people.before_searching_we_need_to_index_this_s	AXPbZr
+server_settings.people.bot_invite	HumZAi
+server_settings.people.create_an_invite_link_anyone_can_use_to	gn3Poi
+server_settings.people.create_invite_link	KmK3q4
+server_settings.people.enable_invites	/dbw3H
+server_settings.people.engaged_in_suspected_spam_activity	PK9FQ2
+server_settings.people.expires	duzYEL
+server_settings.people.integration	gmCUFw
+server_settings.people.just_now	FsBhl/
+server_settings.people.manual_verification	vdu7oS
+server_settings.people.more_options	PdRCRg
+server_settings.people.no_members_match_these_search_results	wdyR52
+server_settings.people.pause_dms	wrDmA/
+server_settings.people.pause_invites	Uwsjn6
+server_settings.people.recent_members	y12ALM
+server_settings.people.search_by_username_or_id	NVoAM+
+server_settings.people.security_actions	EPlEdu
+server_settings.people.sent_excessive_dms_to_non_friend_server	QrfVTp
+server_settings.people.showing	
+server_settings.people.sort	FLgBG/
+server_settings.people.student_hub	Op8B3O
+server_settings.people.temporarily_stop_new_direct_messages_fro	UQbJW7
+server_settings.people.temporarily_stop_new_members_from_joinin	qPJkZh
+server_settings.people.twitch_integration	AVGAkw
+server_settings.people.user_can_t_talk_in_server_until_they_cha	qOVbaX
+server_settings.people.youtube_integration	PHSAsn
+server_settings.profile.no_inactive_channel	wGiHkK
+server_settings.profile.no_level	LcKgJd
+server_settings.profile.no_system_messages	ibUhoa
+server_settings.profile.prompt_members_to_reply_to_welcome_messa	72k7jf
+server_settings.profile.remove_background	oKuPwe
+server_settings.profile.send_a_message_when_someone_boosts_this	2L8NCN
+server_settings.profile.send_a_random_welcome_message_when_someo	+f0bXQ
+server_settings.profile.send_helpful_tips_for_server_setup	NvnW+V
+server_settings.profile.server_invite_background	tzGY0q
+server_settings.profile.show_boost_progress_bar	Dl4mJS
+server_settings.profile.this_is_the_channel_we_send_system_event	
+server_settings.profile.this_progress_bar_will_display_in_your_c	
+server_settings.profile.this_will_determine_whether_members_who	U4LwWC
+server_settings.profile.upload_background	yG2pUi
+server_settings.profile.we_recommend_an_image_of_at_least_512x51	KjkA0W
+server_settings.role_is_locked_because_it_is_a_higher_ra	UGIjx9
+server_settings.role_is_locked_because_it_is_your_highes	PQylOR
+settings.accessibility	G0neg7
+settings.account	ldCE/p
+settings.account.account_info	apNo4l
+settings.account.close_your_account	gIpzR+
+settings.account.delete_account	8lQ2rR
+settings.account.disable_account	jf5GGb
+settings.account.disable_your_account	p/Tjtp
+settings.account.hide	fgq1gs
+settings.account.multi_factor_authentication	m0FidJ
+settings.account.password_and_security	0iH2vc
+settings.account.permanently_close_your_account	Bd6dOf
+settings.account.reveal	dcztdU
+settings.account.status	GI2mea
+settings.account.temporarily_disable_your_account	YvDmKb
+settings.activity.allow_friends_to_receive_a_push_notifica	vHX6RG
+settings.activity.allow_members_that_you_interact_with_the	QcmgBF
+settings.activity.automatically_share_my_activity_when_joi	/LHVbt
+settings.activity.do_not_share_in_any_servers	egr+VZ
+settings.activity.server_settings_ignored_when_not_sharing	xxI0/W
+settings.activity.share_activity_information_from_games_an	UQ9RHJ
+settings.activity.share_in_all_servers	m3oL7Q
+settings.activity.share_in_servers_with_200_or_fewer_membe	5+lnTA
+settings.activity.share_my_activity	WhdCGP
+settings.activity.share_when_i_come_online	A0FVCV
+settings.activity.share_when_i_start_streaming	9l5u6A
+settings.activity.show_fewer_servers	BRjBVV
+settings.activity.toggle_all_off	zh6UEs
+settings.activity.toggle_all_on	7lxcLO
+settings.activity.what_activity_i_share	WmsPis
+settings.activity.where_i_share_activity	bwqjL9
+settings.activity.your_activity_is_always_shared_with_your	L5IdzV
+settings.activity_privacy	Cq98yL
+settings.advanced.show_diagnostic_settings	BTlsWH
+settings.appearance.app_icon	N4YDao
+settings.appearance.chat_box	Ob7VMB
+settings.appearance.colours	8ZcEfj
+settings.appearance.default_themes	0EzVst
+settings.appearance.select_a_language	mx+sp7
+settings.appearance.show_send_message_button	I/5LyL
+settings.appearance.streamer_mode	S5GfOW
+settings.billing	oeUm2s
+settings.billing.payment_methods	W26xGQ
+settings.blocked.blocked_accounts	PFOUKW
+settings.blocked.ignore_block	+Iryf3
+settings.blocked.ignored_accounts	93ZDWE
+settings.camera.test_video	JIf4v7
+settings.close_settings	bA4VU5
+settings.connected_apps	lrVuZO
+settings.data_privacy	OAuOHD
+settings.data_privacy.how_discord_uses_data	QDAriI
+settings.default_keybinds.add_reaction	lfIHs4
+settings.default_keybinds.default_keybinds	Lz5KHI
+settings.default_keybinds.drag_and_drop	69j6+4
+settings.default_keybinds.edit_message	fsBWmS
+settings.default_keybinds.miscellaneous	0Bg9La
+settings.default_keybinds.navigate_forward_and_backward_in_page_hi	+2fcdz
+settings.default_keybinds.navigation	QndOVA
+settings.default_keybinds.open_context_menu	FiWl/T
+settings.default_keybinds.show_keyboard_shortcuts_list	sMWLBj
+settings.default_keybinds.start_drag_and_drop	Lns0Fc
+settings.default_keybinds.these_shortcuts_work_when_focused_on_a_m	iepGDn
+settings.default_keybinds.toggle_emoji_picker	JoxNnl
+settings.default_keybinds.toggle_gif_picker	3PHxo8
+settings.default_keybinds.toggle_mute	PlkYKD
+settings.default_keybinds.toggle_quickswitcher	yYsRlD
+settings.default_keybinds.upload_a_file	d3+iYs
+settings.default_keybinds.voice_and_video	bI8F5u
+settings.developer.developer_mode	ObIb1Q
+settings.devices.mic_test	JdUas1
+settings.devices.microphone_volume	Rtsr6w
+settings.devices.playing_back_your_beautiful_voice	bp3JOV
+settings.devices.speaker_volume	aUJ062
+settings.devices.stop_testing	I6OnJ3
+settings.edit_profiles	Ip9nBS
+settings.editor.back_to_settings	Olc2K3
+settings.editor.color_intensity	xlXkaL
+settings.editor.dark_mode	Dk+OWY
+settings.editor.gradient_direction	dZkwgx
+settings.editor.light_mode	5vlJkY
+settings.experience	gcyH1J
+settings.footer.whats_new	WUqUmO
+settings.games.add_game	E3l3Zx
+settings.games.added_games	jCOdvx
+settings.games.current_game	MY9/Oe
+settings.games.no_games_added	1yiJwn
+settings.games.now_playing	VbV5dv
+settings.games_apps	BA9200
+settings.general.enable_hardware_acceleration	/HIxyY
+settings.general.hardware_acceleration_is_disabled_which	j7S6IX
+settings.gift_inventory.redeem_codes	il+VCo
+settings.keybinds.add_a_keybind	zk6Xbs
+settings.keybinds.custom_keybinds	069nVT
+settings.keybinds.disable_keybind	pNYGbx
+settings.keybinds.edit_keybind	bUtubv
+settings.keybinds.enable_keybind	51DGkH
+settings.keybinds.keybind	1La4tC
+settings.keybinds.keybind_action	XH5b12
+settings.keybinds.keybinds_are_custom_keyboard_shortcuts_t	T4LZVL
+settings.keybinds.remove_keybind	qEHmmB
+settings.keybinds.you_haven_t_added_any_custom_keybinds_ye	vyYgWp
+settings.language_time	KyFVyi
+settings.log_out_question	SUnWBB
+settings.messages.12_hour	p8NOwi
+settings.messages.24_hour	+o/sOo
+settings.messages.adjust_the_size_of_the_chat_font	LXUhen
+settings.messages.adjust_the_spacing_between_message_group	p7eUrb
+settings.messages.always_animate	Xp+X2U
+settings.messages.always_underline_links	OLZFB8
+settings.messages.animate_on_interaction	IlLT7e
+settings.messages.apply_saturation_setting_to_custom_color	OCJg5f
+settings.messages.enable_reduced_motion	b3XBzg
+settings.messages.faster	ZSZEdS
+settings.messages.in_names	eDdMzJ
+settings.messages.make_links_stand_out_more	DIX3ke
+settings.messages.minimum_notification_duration	3oxlia
+settings.messages.never_animate	IGu8x3
+settings.messages.play_animated_emoji	iIaOlc
+settings.messages.play_sticker_animations	sBHIh0
+settings.messages.reduced_motion	e3TR1b
+settings.messages.saturation	5PWWCY
+settings.messages.show_embeds_and_link_previews	5bK9vw
+settings.messages.show_emoji_reactions	zge/fP
+settings.messages.show_image_descriptions	XYvMIX
+settings.messages.show_on_off_indicators	S3z+pV
+settings.messages.slower	493lwX
+settings.messages.space_between_message_groups	Q6lKkg
+settings.messages.spacious	4cuYHx
+settings.messages.text_readability	bxh/R7
+settings.messages.text_size_in_chat	rT3Pq5
+settings.messages.time_format	dyamEI
+settings.messages.visual_density	VKYWk8
+settings.messages.what_happened_to_all_the_beans	BknJRT
+settings.messaging.all_servers	32u1Dx
+settings.messaging.allow_dms_and_friend_requests_from_other	F9WY3f
+settings.messaging.allow_dms_and_friend_requests_from_other_2	XXGmuB
+settings.messaging.allow_dms_from_other_members_in_this_ser	G7c3Xo
+settings.messaging.allow_friend_requests_from	wTdS6S
+settings.messaging.authorised_apps	f6kk+r
+settings.messaging.automatically_filter_suspected_spam_mess	puwSkY
+settings.messaging.connected_games	YpCiMt
+settings.messaging.content_filters	3upKU8
+settings.messaging.control_who_can_send_you_friend_requests	QVbF3l
+settings.messaging.direct_message_dm_permissions	Y5GYcX
+settings.messaging.direct_messages_and_friend_requests	PMsfcH
+settings.messaging.discord_can_filter_out_some_messages_tha	+sXN3T
+settings.messaging.do_you_want_to_also_apply_this_change_to	hjGJBp
+settings.messaging.do_you_want_to_also_apply_this_change_to_2	Ry2z74
+settings.messaging.don_t_filter_spam	FEXKsv
+settings.messaging.everyone	7x9dyE
+settings.messaging.filter_all_spam	+w5yKk
+settings.messaging.filter_messages_from_non_friends_recomme	yAPg6r
+settings.messaging.filter_messages_from_server_members_you	Sy3qan
+settings.messaging.friend_of_friends	NfeuZ3
+settings.messaging.friend_request_permissions	5gxWrt
+settings.messaging.manage_your_games_in_authorised_apps	O65dzZ
+settings.messaging.message_requests_2	3o2ojh
+settings.messaging.messaging_in_connected_games	RyvebU
+settings.messaging.server_members	qsMfsH
+settings.messaging.server_members_can_only_send_you_friend	6DqAp0
+settings.messaging.server_privacy	uUr+GR
+settings.messaging.spam_filters	Qwuoic
+settings.messaging_permissions	Cz07t8
+settings.nitro	0ModIv
+settings.notifications.badges	l6w3Vj
+settings.notifications.enable_desktop_notifications	/0WCll
+settings.notifications.enable_taskbar_flashing	xSmFQG
+settings.notifications.enable_unread_message_badge	VH8AIJ
+settings.notifications.friends_come_online	sQQgFj
+settings.notifications.hide_advanced_notification_settings	RyimDk
+settings.notifications.mobile_notification_delay	8rHeOr
+settings.notifications.show_advanced_notification_settings	CUICbO
+settings.notifications.shows_a_red_badge_on_the_app_icon_when_y	9K4qwX
+settings.plugins.installed	f9vqg1
+settings.profile.advanced_mode_give_me_all_the_buttons_an	SnBmuY
+settings.profile.automatic_gain_control	cUMdH0
+settings.profile.automatically_adjust_microphone_volume_t	6EjbvA
+settings.profile.bypass_system_audio_input_processing	DFPXIG
+settings.profile.controls_how_much_sound_discord_transmits	MLmyMY
+settings.profile.echo_cancellation	iWTwu6
+settings.profile.hide_advanced_voice_settings	KHsSWK
+settings.profile.input_profile	LM3U3k
+settings.profile.input_sensitivity	sqUm+k
+settings.profile.noise_suppression	TtE6v5
+settings.profile.pure_audio_open_mic_with_no_processing	ZaJksS
+settings.profile.push_to_talk_keybind	o+BJQR
+settings.profile.sending	
+settings.profile.show_advanced_voice_settings	PPDo5V
+settings.profile.studio	VZPR0R
+settings.profile.voice_isolation	cjPbpT
+settings.registered_games	AVDyEj
+settings.soundboard.choose_a_server	Q0PsXX
+settings.soundboard.soundboard_volume	kbFsAD
+settings.soundboard.the_sound_used_has_been_removed_from_the	WkPsFR
+settings.sounds.disable_all_notification_sounds	2ZhCOd
+settings.sounds.enable_disable_sounds_for_new_messages_a	eyGEE4
+settings.sounds.incoming_ring	XBrJT6
+settings.sounds.new_message	jD1qzM
+settings.sounds.stream_started	Nd8P5y
+settings.sounds.stream_stopped	9bYj+G
+settings.sounds.user_join	9JB1Ck
+settings.sounds.user_leave	KUBBNt
+settings.sounds.viewer_join	KccUI1
+settings.sounds.viewer_leave	dsjkiN
+settings.sounds.volume	cyOg4I
+settings.streaming.allows_others_to_see_a_preview_of_your_s	RztTjP
+settings.streaming.show_stream_previews	e3Zz3F
+settings.system	VJ/qKo
+settings.view.make_discord_yours_only_with_nitro	np0X/u
+settings.view.preview_theme	E+COuA
+settings.voice_video	B1fFpf
+sidebar.dms.official	70CJbT
+sidebar.top.boost_goal	NI6Ihe
+sidebar.top.channels_and_roles	h9mGOP
+sidebar.top.find_a_conversation	
+sidebar.voice.connected_on_another_client	IyYqqY
+signin.account_disabled	j3rC+U
+signin.account_scheduled_for_deletion	ZFWofo
+signin.check_your_phone	apGCUT
+signin.email_or_phone	tUjnxr
+signin.enter_2fa_verification_code	NLnWfg
+signin.field_required	eJEUvD
+signin.forgot_your_password	wWIufs
+signin.log_in_with_qr_code	UPiHaL
+signin.multi_factor_authentication	m0FidJ
+signin.need_an_account	tmE73r
+signin.not_me_start_over	nOOhwo
+signin.or_sign_in_with_a_passkey	/kpMDt
+signin.password	CIGa+7
+signin.register	pV8xeR
+signin.restore_account	v51oiN
+signin.so_excited_to_see_you_again	euS7r4
+signin.use_a_backup_code	vhSRKf
+signin.use_a_code_sent_to_your_phone	ZbVwZW
+signin.welcome_back	7fNJgA
+spelling.add_to_dictionary	HJmG1G
+standard_theme.ash	SMPT1k
+status.dnd_description	tq/fMK
+status.do_not_disturb	jaNpQH
+status.for_15_minutes	8ot6gv
+status.for_1_hour	UMWBZr
+status.for_24_hours	755t4q
+status.for_3_days	f3/1ch
+status.for_8_hours	EpAXPC
+status.forever	46dqJY
+status.idle	qWbtVU
+status.invisible	bg24HO
+status.invisible_description	zPc6Mc
+status.playing	BMTj28
+status.user_settings	cduTBL
+suggest.voice_channels	gRNv14
+switcher.1_week	Lmq+rj
+switcher.2_weeks	mb8A/O
+switcher.3_days	Xn5rX3
+switcher.add_another_answer	B2Uvme
+switcher.allow_multiple_answers	Ux+iQU
+switcher.create_a_poll	GD/8X8
+switcher.previous_channels	80lOZ1
+switcher.what_question_do_you_want_to_ask	/uQqJW
+switcher.where_would_you_like_to_go	VtvewW
+tag_card.private_server	T7AWtb
+tag_card.the_server_has_limited_who_can_see_this	8mfCqY
+tag_card.unable_to_load_server_profile	tmGHjc
+tag_card.unknown_server	6Kwwuo
+text_preview.collapse	iTcuma
+text_preview.download	1WjMbC
+text_preview.expand	dcl9MQ
+text_preview.more	UKOtz+
+text_preview.render_markdown	zstmkn
+text_preview.view_whole_file	0PQYk3
+text_preview.wrap	AMKNT1
+thread.any_changes_you_made_will_be_lost_if_you	NgS9jX
+thread.are_you_sure_you_want_to_go	6kDZh1
+thread.back_to_editing	+WYo0m
+thread.enter_a_message_to_start_the_conversatio	taZfIC
+thread.exit	7WGI4H
+thread.new_thread	4WNcpu
+thread.only_people_you_invite_and_moderators_ca	TRPp3g
+thread.private_thread	F1zyvU
+timeline.view.jump_to_original_message	k3RM8z
+timeline.view.jump_to_present	gpoQsB
+timeline.view.this_is_the_beginning_of_this_server	gwyU/J
+timeline.view.you_are_viewing_a_reply	1J6Xq7
+timeline.view.you_re_viewing_older_messages	4EvBbw
+uploads.you_can_add_comments_before_uploading	lpgkzq
+window_bar.help	cqEoj/
+window_bar.inbox	GSmTKJ
+window_bar.jump_to_message	+TSRGD
+window_bar.mark_all_as_read	8k+6QY
+window_bar.unreads	sRUdB8
+image_viewer.zoom_in	Kt4gZ6
+image_viewer.zoom_out	vOFof8
+image_viewer.previous	vgfxaA
+image_viewer.open_in_browser	q5jLJB
+image_viewer.copy_media_link	92CPQ+
+image_viewer.view_details	sqBLa9
+image_viewer.filename	ILJuBq
+image_viewer.size	3Nf9u2
+image_viewer.copy_attachment_id	nwg3lR
+image_viewer.dimensions	
+image_viewer.megabytes	

@@ -179,7 +179,7 @@ The layers of a profile effect a [`Profile::effect`] names.
 
 ## `Event::ProfileFrame`
 
-The layers of the frame of `user`'s profile, which the shop
+The frame of `user`'s profile, its layers and measures, which the shop
 described after [`Event::Profile`] came.
 
 ## `Event::ActivityFeed`

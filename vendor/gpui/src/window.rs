@@ -3086,6 +3086,10 @@ impl Window {
         let element_opacity = self.element_opacity();
         let scale_factor = self.scale_factor();
         let glyph_origin = origin.scale(scale_factor);
+        let glyph_origin = point(
+            glyph_origin.x + ScaledPixels(0.5 / SUBPIXEL_VARIANTS_X as f32),
+            glyph_origin.y.round(),
+        );
 
         let subpixel_variant = Point {
             x: (glyph_origin.x.0.fract() * SUBPIXEL_VARIANTS_X as f32).floor() as u8,

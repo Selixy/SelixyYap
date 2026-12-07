@@ -5,7 +5,10 @@ use selixyyap_core::{
 };
 use selixyyap_layout::Layout;
 
-use crate::common::{Toggle, Ui, divided, link};
+use crate::{
+    common::{Toggle, Ui, divided, link, related_block},
+    pages::Section,
+};
 
 struct Row {
     id: &'static str,
@@ -73,6 +76,20 @@ fn sound_row(ui: Ui<'_>, row: &Row, silenced: bool) -> AnyElement {
     )
 }
 
+fn voice_related(ui: Ui<'_>) -> AnyElement {
+    related_block(
+        ui,
+        "sounds-related-voice",
+        (
+            Section::VoiceVideo.icon(),
+            Section::VoiceVideo.title().into(),
+            tr("settings.sounds.related_voice").into(),
+        ),
+        ui.handle
+            .act(|screen, _, cx| screen.select(Section::VoiceVideo, cx)),
+    )
+}
+
 pub(crate) fn notification_sounds(ui: Ui<'_>) -> Vec<AnyElement> {
     let session = ui.handle.session();
     let silenced = session.read(ui.cx).layout().prefs.disable_all_sounds;
@@ -99,5 +116,5 @@ pub(crate) fn notification_sounds(ui: Ui<'_>) -> Vec<AnyElement> {
             ),
         ),
     );
-    vec![divided(rows)]
+    vec![divided(rows), voice_related(ui)]
 }

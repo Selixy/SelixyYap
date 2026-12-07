@@ -3,14 +3,467 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language: hi\n"
 
+msgid "Add Reactions"
+msgstr "रिएक्शन ऐड करें"
+
+msgid "Administrator"
+msgstr "एडमिनिस्ट्रेटर"
+
+msgid "Advanced Permissions"
+msgstr "एडवांस्ड परमिशन"
+
+msgid "Allow members to change this server's name, switch regions, view all invites, add apps to this server and create and update AutoMod rules."
+msgstr "मेंबर्स को इस सर्वर का नाम बदलने, रीजन स्विच करने, सभी इनवाइट देखने और इस सर्वर में ऐप्स ऐड करने और AutoMod के नियम बनाने और उन्हें अपडेट करने की परमिशन दें."
+
+msgid "Allow members to create invite-only threads in this channel."
+msgstr "मेम्बर्स को इस चैनल में इनवाइट-ओनली थ्रेड्स क्रिएट करने की अनुमति दें."
+
+msgid "Allow members to create invite-only threads."
+msgstr "मेम्बर्स को इनवाइट-ओनली थ्रेड्स क्रिएट करने की अनुमति दें."
+
+msgid "Allow members to create threads that everyone in a channel can view."
+msgstr "मेम्बर्स को ऐसी थ्रेड्स क्रिएट करने की अनुमति दें जिन्हें चैनल में सभी लोग देख सकें."
+
+msgid "Allow members to create threads that everyone in this channel can view."
+msgstr "मेम्बर्स को ऐसी थ्रेड्स क्रिएट करने की अनुमति दें जिन्हें इस चैनल में सभी लोग देख सकें."
+
+msgid "Allow members to send messages in text channels and create posts in forum channels."
+msgstr "मेम्बर्स को टैक्स्ट चैनल में मैसेज भेजने और फोरम चैनलों में पोस्ट्स क्रिएट करने की अनुमति दें."
+
+msgid "Allow members to send messages in threads and in posts on forum channels."
+msgstr "मेम्बर्स को फ़ोरम चैनलों में थ्रेड्स और पोस्ट्स में मैसेज भेजने की अनुमति दें."
+
+msgid "Allow members to send messages in threads under this channel."
+msgstr "मेम्बर्स को इस चैनल में थ्रेड्स में मैसेज भेजने की अनुमति दें."
+
+msgid "Allows apps that members have added to their account to post messages in this channel. When disabled, the messages will be private."
+msgstr "मेंबर्स द्वारा अपने अकाउंट में ऐड किए गए ऐप को इस चैनल में मैसेज पोस्ट करने देता है. डिसेबल होने पर, मैसेज निजी रहेंगे."
+
+msgid "Allows apps that members have added to their account to post messages. When disabled, the messages will be private."
+msgstr "मेंबर्स द्वारा अपने अकाउंट में ऐड किए गए ऐप को मैसेज पोस्ट करने देता है. डिसेबल होने पर, मैसेज निजी रहेंगे."
+
+msgid "Allows links that members share to show embedded content in text channels."
+msgstr "वो लिंक्स जिन्हें मेम्बर्स टैक्स्ट चैनल्स में एम्बेडेड कॉन्टेंट को दिखाने के लिए शेयर करते हैं उनकी परमिशन देता है."
+
+msgid "Allows links that members share to show embedded content in this channel."
+msgstr "वो लिंक्स जिन्हें मेम्बर्स इस चैनल में एम्बेडेड कॉन्टेंट को दिखाने के लिए शेयर करते हैं उनकी परमिशन देता है."
+
+msgid "Allows members to add custom emoji, stickers, and sounds in this server."
+msgstr "मेंबर्स को इस सर्वर में कस्टम इमोजी, स्टिकर्स और साउंड जोड़ने की अनुमति देता है."
+
+msgid "Allows members to add new emoji reactions to a message in this channel. If this permission is disabled, members can still react using any existing reactions on a message."
+msgstr "मेम्बर्स को इस चैनल में मैसेज पर नए इमोजी रिएक्शन ऐड करने की परमिशन देता है. अगर यह परमिशन डिसएबल है, तो मेम्बर्स मैसेज पर फिर भी पहले से मौजूद इमोजी का इस्तेमाल करके रिएक्ट कर सकते हैं."
+
+msgid "Allows members to add new emoji reactions to a message. If this permission is disabled, members can still react using any existing reactions on a message."
+msgstr "मेम्बर्स को मैसेज पर नए इमोजी रिएक्शन ऐड करने की परमिशन देता है. अगर यह परमिशन डिसएबल है, तो मेम्बर्स मैसेज पर फिर भी पहले से मौजूद इमोजी का इस्तेमाल करके रिएक्ट कर सकते हैं."
+
+msgid "Allows members to change the nicknames of other members."
+msgstr "मेम्बर्स को दूसरे मेम्बर्स के निकनेम बदलने की परमिशन देता है."
+
+msgid "Allows members to change their own nickname, a custom name for just this server."
+msgstr "मेम्बर्स को अपने खुद के निकनेम बदलने की परमिशन देता है जो नाम सिर्फ़ और सिर्फ़ इस सर्वर के लिए ही है."
+
+msgid "Allows members to change this channel’s name, description, and text settings. They can also delete the channel."
+msgstr "मेम्बर्स को इस चैनल का नाम, डिस्क्रिप्शन, और टैक्स्ट सेटिंग्स बदलने की परमिशन देता है. ये चैनल भी डिलीट कर सकते हैं."
+
+msgid "Allows members to change this channel’s permissions."
+msgstr "मेम्बर्स को इस चैनल की परमिशन बदलने की परमिशन देता है."
+
+msgid "Allows members to create and edit voice channel status."
+msgstr "मेंबर्स को वॉयस चैनल स्टेटस क्रिएट या एडिट करने की अनुमति देता है."
+
+msgid "Allows members to create new roles and edit or delete roles lower than their highest role. Also allows members to change permissions of individual channels that they have access to."
+msgstr "मेम्बर्स को नए रोल्स क्रिएट करने और उनके हाईएस्ट रोल से कम वाले रोल्स को एडिट या डिलीट करने की परमिशन देता है. साथ ही मेम्बर्स को उन इंडिविजुअल चैनलों की परमिशन बदलने की परमिशन देता है जिनका उनके पास एक्सेस होता है."
+
+msgid "Allows members to create polls in this channel."
+msgstr "इस चैनल में मेंबर्स को पोल क्रिएट करने की अनुमति देता है."
+
+msgid "Allows members to create, edit, or delete channels."
+msgstr "मेम्बर्स को चैनल क्रिएट, एडिट करने, या डिलीट करने की परमिशन देता है."
+
+msgid "Allows members to create, edit, or delete webhooks in this channel, which can post messages from other apps or sites."
+msgstr "मेम्बर्स को इस चैनल में ऐसे वेबहुक्स क्रिएट, एडिट करने, या डिलीट करने की परमिशन देता है जो दूसरी ऐप्स या साइट्स से मैसेज पोस्ट कर सकते हैं."
+
+msgid "Allows members to create, edit, or delete webhooks, which can post messages from other apps or sites into this server."
+msgstr "मेम्बर्स को ऐसे वेबहुक्स क्रिएट, एडिट करने, या डिलीट करने की परमिशन देता है जो इस सर्वर में दूसरी ऐप्स या साइट्स से मैसेज पोस्ट कर सकते हैं."
+
+msgid "Allows members to deafen other members in voice channels, which means they won’t be able to speak or hear others."
+msgstr "मेम्बर्स को वॉइस चैनलों में दूसरे मेम्बर्स को ध्वनि बंद करने की परमिशन देता है जिसका मतलब है कि ना तो वो बोल पाएंगे और न ही वो सुन पाएंगे."
+
+msgid "Allows members to delete or remove embeds from messages by other members in this channel."
+msgstr "ये इस चैनल में मेंबर को दूसरे मेंबर्स के मैसेज से एम्बेड को हटाने या डिलीट करने की परमिशन देता है."
+
+msgid "Allows members to delete or remove embeds from messages by other members."
+msgstr "ये मेंबर को दूसरे मेंबर्स के मैसेज से एम्बेड को हटाने या डिलीट करने की परमिशन देता है."
+
+msgid "Allows members to disconnect or move other members between voice channels that the member with this permission has access to."
+msgstr "ऐसे मेंबर्स को वॉयस चैनलों में दूसरे मेंबर्स को मूव या डिस्कनेक्ट करने की परमिशन देता है जिनके पास ऐसे करने की परमिशन होती है."
+
+msgid "Allows members to edit and cancel events."
+msgstr "मेंबर्स को इवेंट एडिट और कैंसल करने की अनुमति देता है."
+
+msgid "Allows members to edit or remove custom emoji, stickers, and sounds in this server."
+msgstr "मेंबर्स को इस सर्वर में कस्टम इमोजी, स्टिकर्स और साउंड एडिट करने या हटाने की अनुमति देता है."
+
+msgid "Allows members to invite new people to this server via a direct invite link to this channel."
+msgstr "मेम्बर्स को इस चैनल पर डायरेक्ट इनवाइट लिंक के ज़रिए इस सर्वर में लोगों को इनवाइट करने की परमिशन देता है."
+
+msgid "Allows members to invite new people to this server."
+msgstr "मेम्बर्स को इस सर्वर में लोगों को इनवाइट करने की परमिशन देता है."
+
+msgid "Allows members to join voice channels and hear others."
+msgstr "मेम्बर्स को वॉइस चैनलों को जॉइन करने और दूसरों को सुन पाने की परमिशन देता है."
+
+msgid "Allows members to mute other members in voice channels for everyone."
+msgstr "मेम्बर्स को वॉयस चैनलों में सभी के लिए दूसरे मेम्बर्स को म्यूट करने की परमिशन देता है."
+
+msgid "Allows members to permanently ban and delete the message history of other members from this server."
+msgstr "मेंबर्स को इस सर्वर से अन्य मेंबर्स के मैसेज की हिस्ट्री को हमेशा के लिए बैन करने और हटाने की अनुमति देता है."
+
+msgid "Allows members to pin or unpin any message in this channel."
+msgstr "इस चैनल में मेंबर्स को किसी भी मैसेज को पिन या अनपिन करने की अनुमति देता है."
+
+msgid "Allows members to pin or unpin any message."
+msgstr "मेंबर्स को किसी भी मैसेज को पिन या अनपिन करने की अनुमति देता है."
+
+msgid "Allows members to read previous messages sent in channels. If this permission is disabled, members only see messages sent when they are online. This does not fully apply to threads and forum posts."
+msgstr "मेंबर्स को चैनल पर भेजे गए पुराने मैसेज पढ़ने की परमिशन देता है. अगर ये परमिशन डिसेबल होती है, तो मेंबर्स सिर्फ़ ऑनलाइन होने पर मैसेज देख पाएंगे. ये थ्रेड्स और फ़ोरम पोस्ट पर पूरी तरह से लागू नहीं होता."
+
+msgid "Allows members to read previous messages sent in this channel. If this permission is disabled, members only see messages sent when they are online."
+msgstr "मेंबर्स को इस चैनल पर भेजे गए पुराने मैसेज पढ़ने की परमिशन देता है. अगर ये परमिशन डिसेबल होती है, तो मेंबर्स सिर्फ़ ऑनलाइन होने पर मैसेज देख पाएंगे."
+
+msgid "Allows members to rename, delete, close, and turn on slow mode for threads and posts. They can also view private threads."
+msgstr "मेम्बर्स को थ्रेड्स और पोस्ट्स के लिए नाम बदलने, डिलीट करने, बंद करने और स्लो मोड चालू करने की अनुमति देता है. वे प्राइवेट थ्रेड्स भी देख सकते हैं."
+
+msgid "Allows members to rename, delete, close, and turn on slow mode for threads in this channel. They can also view private threads."
+msgstr "मेम्बर्स को इस चैनल में थ्रेड्स के नाम बदलने, डिलीट करने, बंद करने और स्लो मोड चालू करने की अनुमति देता है. वे प्राइवेट थ्रेड्स भी देख सकते हैं."
+
+msgid "Allows members to send messages in this channel without being affected by slowmode."
+msgstr "स्लोमोड के बिना किसी असर के मेंबर को इस चैनल में मैसेज भेजने की अनुमति देता है."
+
+msgid "Allows members to send messages in this channel."
+msgstr "मेम्बर्स को इस चैनल में मैसेज भेजने की परमिशन देता है."
+
+msgid "Allows members to send messages without being affected by slowmode."
+msgstr "स्लोमोड के बिना किसी असर के मेंबर को मैसेज भेजने की अनुमति देता है."
+
+msgid "Allows members to send sounds from server soundboard."
+msgstr "ये मेंबर्स को सर्वर साउंडबोर्ड से साउंड भेजने की अनुमति देता है."
+
+msgid "Allows members to send text-to-speech messages by starting a message with /tts. These messages can be heard by anyone focused on the channel."
+msgstr "मेम्बर्स को /tts से मैसेज शुरू करके टैक्स्ट-टू-स्पीच मैसेज भेजने की परमिशन देता है. ये मैसेज चैनल पर मौजूद सभी लोगों सुनाई दे सकते हैं."
+
+msgid "Allows members to send text-to-speech messages in this channel by starting a message with /tts. These messages can be heard by anyone focused on this channel."
+msgstr "मेम्बर्स को इस चैनल में /tts से मैसेज शुरू करके टैक्स्ट-टू-स्पीच मैसेज भेजने की परमिशन देता है. ये मैसेज इस चैनल पर मौजूद सभी लोगों सुनाई दे सकते हैं."
+
+msgid "Allows members to send voice messages in this channel. Requires the \"Attach Files\" permission as well."
+msgstr "मेंबर्स को इस चैनल में वॉयस मैसेज भेजने की परमिशन देता है. इसके लिए \"फ़ाइलें अटैच करें\" की परमिशन की भी ज़रूरत होती है."
+
+msgid "Allows members to send voice messages."
+msgstr "मेंबर्स को वॉयस मैसेज भेजने दें."
+
+msgid "Allows members to share their video, screen share, or stream a game in this server."
+msgstr "मेम्बर्स को इस सर्वर में उनकी वीडियो शेयर करने, स्क्रीनशेयर करने, या गेम स्ट्रीम करने की परमिशन देता है."
+
+msgid "Allows members to speak in voice channels by simply talking. If this permission is disabled, members are required to use Push-to-talk. Good for controlling background noise or noisy members."
+msgstr "मेम्बर्स को वॉइस चैनलों में आसानी से बात करके बोलने की परमिशन देता है. अगर यह परमिशन डिसएबल होती है, मेम्बर्स को पुश-टू-टॉक इस्तेमाल करने की ज़रूरत होती है. यह बैकग्राउंड नॉइस या आवाज़ करने वाले मेम्बर्स को कंट्रोल करने के लिए अच्छा होता है."
+
+msgid "Allows members to talk in voice channels. If this permission is disabled, members are default muted until somebody with the “Mute Members” permission un-mutes them."
+msgstr "मेम्बर्स को वॉयस चैनलों में बात करने की परमिशन देता है. अगर यह परमिशन डिसएबल होती है, तो मेम्बर तब तक डिफ़ॉल्ट तरीके से म्यूट रहते हैं जब तक \"मेम्बर्स को म्यूट करें\" परमिशन वाला कोई व्यक्ति उन्हें अनम्यूट न कर दे."
+
+msgid "Allows members to upload files or media in text channels."
+msgstr "मेम्बर्स को टैक्स्ट चैनल में फाइल्स या मीडिया अपलोड करने की परमिशन देता है."
+
+msgid "Allows members to upload files or media in this channel."
+msgstr "मेम्बर्स को इस चैनल में फाइल्स या मीडिया अपलोड करने की परमिशन देता है."
+
+msgid "Allows members to use @everyone (everyone in the server) or @here (only online members in that channel). They can also @mention all roles, even if the role’s “Allow anyone to mention this role” permission is disabled."
+msgstr "मेम्बर्स को @everyone (सर्वर में सभी लोग) या @here (सिर्फ़ उस चैनल में मौजूद ऑनलाइन मेम्बर्स) इस्तेमाल करने की परमिशन देता है. वे सभी रोल को @mention कर सकते हैं, उन रोल्स को भी जिनपे \"कोई भी यह रोल मेंशन कर सकता है\" परमिशन डिसएबल हो."
+
+msgid "Allows members to use @everyone or @here (only online members) in this channel. They can also @mention all roles in this channel, even if the role’s “Allow anyone to mention this role” permission is disabled."
+msgstr "मेम्बर्स को इस चैनल में @everyone या @here (सिर्फ़ ऑनलाइन मेम्बर्स) इस्तेमाल करने की परमिशन देता है. वे इस चैनल में सभी रोल को @mention कर सकते हैं, उन रोल्स को भी जिनपे \"कोई भी यह रोल मेंशन कर सकता है\" परमिशन डिसएबल हो."
+
+msgid "Allows members to use Activities in this channel."
+msgstr "मेंबर्स को इस चैनल में एक्टिविटीज़ का इस्तेमाल करने की अनुमति देता है."
+
+msgid "Allows members to use commands from applications in this channel, including slash commands and context menu commands."
+msgstr "स्लैश कमांड्स और कॉंटेक्स्ट मेन्यू कमांड्स के साथ इस चैनल में एप्लीकेशन से कमांड्स का इस्तेमाल करने के लिए मेम्बर्स को अनुमति देता है."
+
+msgid "Allows members to use commands from applications, including slash commands and context menu commands."
+msgstr "स्लैश कमांड्स और कॉंटेक्स्ट मेन्यू कमांड्स के साथ एप्लीकेशन से कमांड्स का इस्तेमाल करने के लिए मेम्बर्स को अनुमति देता है."
+
+msgid "Allows members to use emoji from other servers in this channel, if they’re a Discord Nitro member."
+msgstr "अगर Discord Nitro के मेम्बर हैं तो इस चैनल में मेम्बर्स को दूसरे सर्वर से इमोजी इस्तेमाल करने की परमिशन देता है."
+
+msgid "Allows members to use emoji from other servers, if they’re a Discord Nitro member."
+msgstr "अगर Discord Nitro के मेम्बर हैं तो मेम्बर्स को दूसरे सर्वर से इमोजी इस्तेमाल करने की परमिशन देता है."
+
+msgid "Allows members to use sounds from other servers, if they're a Discord Nitro member."
+msgstr "Discord Nitro के मेंबर होने पर मेंबर्स को दूसरे सर्वर से साउंड इस्तेमाल करने की परमिशन देता है."
+
+msgid "Allows members to use stickers from other servers in this channel, if they’re a Discord Nitro member."
+msgstr "अगर Discord Nitro के मेम्बर हैं तो इस चैनल में मेम्बर्स को दूसरे सर्वर से स्टिकर इस्तेमाल करने की परमिशन देता है."
+
+msgid "Allows members to use stickers from other servers, if they’re a Discord Nitro member."
+msgstr "अगर Discord Nitro के मेम्बर हैं तो मेम्बर्स को दूसरे सर्वर से स्टिकर इस्तेमाल करने की परमिशन देता है."
+
+msgid "Allows members to view a record of who made which changes in this server."
+msgstr "मेम्बर्स को इस सर्वर में किसने बदलाव किए इस बात का रिकॉर्ड देखने की परमिशन देता है."
+
+msgid "Allows members to view channels by default (excluding private channels)."
+msgstr "मेम्बर्स को डिफ़ॉल्ट तरीके से चैनल्स देखने की परमिशन देता है (प्राइवेट चैनल को छोड़कर)."
+
+msgid "Allows members to view this channel by default."
+msgstr "मेम्बर्स को डिफ़ॉल्ट तरीके से इस चैनल को देखने की परमिशन देता है."
+
+msgid "Allows members to view this channel by default. Disabling this for @everyone will make this channel private."
+msgstr "मेम्बर्स को डिफ़ॉल्ट तरीके से इस चैनल को देखने की परमिशन देता है. @everyone के लिए इसे डिसएबल करने से यह चैनल प्राइवेट हो जाएगा."
+
+msgid "Apps Permissions"
+msgstr "ऐप परमिशन"
+
+msgid "Ban Members"
+msgstr "मेम्बर बैन करें"
+
+msgid "Bypass Slowmode"
+msgstr "बाईपास स्लोमोड"
+
+msgid "Change Nickname"
+msgstr "निकनेम बदलें"
+
+msgid "Connect"
+msgstr "कनेक्ट करें"
+
+msgid "Create Expressions"
+msgstr "एक्सप्रेशंस क्रिएट करें"
+
+msgid "Create Polls"
+msgstr "पोल क्रिएट करें"
+
+msgid "Create Private Threads"
+msgstr "प्राइवेट थ्रेड्स क्रिएट करें"
+
+msgid "Create Public Threads"
+msgstr "पब्लिक थ्रेड्स क्रिएट करें"
+
+msgid "Deafen Members"
+msgstr "मेम्बर की आवाज़ बंद करें"
+
+msgid "Embed Links"
+msgstr "लिंक एम्बेड करें"
+
+msgid "Events Permissions"
+msgstr "इवेंट्स की परमिशन"
+
+msgid "General Channel Permissions"
+msgstr "जनरल चैनल परमिशन"
+
+msgid "General Server Permissions"
+msgstr "जनरल सर्वर परमिशन"
+
+msgid "Joined Discord (Newest first)"
+msgstr "Discord जॉइन किया (सबसे नया पहले)"
+
+msgid "Joined Discord (Oldest first)"
+msgstr "Discord जॉइन किया (सबसे पुराना पहले)"
+
+msgid "Kick will remove other members from this server. Kicked members will be able to rejoin if they have another invite. If the server enables Member Requirements, this permission enables the ability to approve or reject members who request to join."
+msgstr "किक करें इस सर्वर से अन्य मेम्बर्स को रिमूव कर देगा. किक किए गए मेम्बर्स दोबारा जॉइन कर सकते हैं अगर उनके पास दूसरा इनवाइट है. अगर सर्वर मेम्बर के लिए शर्तों को इनेबल करता है, तो यह परमिशन जॉइन करने की रिक्वेस्ट करने वाले मेम्बर्स को अप्रूव या रिजेक्ट करने की अनुमति देती है."
+
+msgid "Kick, Approve, and Reject Members"
+msgstr "मेम्बर्स को किक करें, अप्रूव करें और रिजेक्ट करें"
+
+msgid "Manage Channel"
+msgstr "चैनल को मैनेज करें"
+
+msgid "Manage Channels"
+msgstr "मैनेज चैनल"
+
+msgid "Manage Events"
+msgstr "इवेंट्स मैनेज करें"
+
+msgid "Manage Expressions"
+msgstr "एक्सप्रेशन मैनेज करें"
+
+msgid "Manage Nicknames"
+msgstr "निकनेम को मैनेज करें"
+
+msgid "Manage Permissions"
+msgstr "परमिशन मैनेज करें"
+
+msgid "Manage Server"
+msgstr "सर्वर मैनेज करें"
+
+msgid "Manage Threads"
+msgstr "थ्रेड्स मैनेज करें"
+
+msgid "Manage Threads and Posts"
+msgstr "थ्रेड्स और पोस्ट्स को मैनेज करें"
+
+msgid "Manage Webhooks"
+msgstr "वेबहुक को मैनेज करें"
+
+msgid "Member Since (Newest first)"
+msgstr "से मेंबर हैं (सबसे नया पहले)"
+
+msgid "Member Since (Oldest first)"
+msgstr "से मेंबर हैं (सबसे पुराना पहले)"
+
+msgid "Membership Permissions"
+msgstr "मेम्बरशिप परमिशन"
+
+msgid "Move Members"
+msgstr "मेम्बर को मूव करें"
+
+msgid "Mute Members"
+msgstr "मेम्बर्स को म्यूट करें"
+
+msgid "Pin Messages"
+msgstr "पिन मैसेज"
+
+msgid "Read Message History"
+msgstr "मैसेज हिस्ट्री को पढ़ें"
+
+msgid "Send Messages"
+msgstr "मैसेज भेजें"
+
+msgid "Send Messages and Create Posts"
+msgstr "मैसेज भेजें और पोस्ट्स क्रिएट करें"
+
+msgid "Send Messages in Threads"
+msgstr "थ्रेड्स में मैसेज भेजें"
+
+msgid "Send Messages in Threads and Posts"
+msgstr "थ्रेड्स और पोस्ट्स में मैसेज भेजें"
+
+msgid "Send Text-to-Speech Messages"
+msgstr "टेक्सट-टू-स्पीच मैसेज भेजें"
+
+msgid "Send Voice Messages"
+msgstr "वॉयस मैसेज भेजें"
+
+msgid "Set Voice Channel Status"
+msgstr "वॉयस चैनल स्टेटस सेट करें"
+
+msgid "Speak"
+msgstr "बोलें"
+
+msgid "Text Channel Permissions"
+msgstr "टेक्स्ट चैनल परमिशन"
+
+msgid "Timeout Members"
+msgstr "टाइमआउट मेम्बर्स"
+
+msgid "Use Activities"
+msgstr "एक्टिविटी का इस्तेमाल करना"
+
+msgid "Use External Apps"
+msgstr "एक्सटर्नल ऐप इस्तेमाल करें"
+
+msgid "Use External Emoji"
+msgstr "बाहरी इमोजी का इस्तेमाल करें"
+
+msgid "Use External Sounds"
+msgstr "बाहरी साउंड का इस्तेमाल करें"
+
+msgid "Use Soundboard"
+msgstr "साउंडबोर्ड इस्तेमाल करें"
+
+msgid "Use Voice Activity"
+msgstr "वॉयस एक्टिविटी का इस्तेमाल करें"
+
+msgid "View Audit Log"
+msgstr "ऑडिट लॉग देखें"
+
+msgid "View Channel"
+msgstr "चैनल देखें"
+
+msgid "View Channels"
+msgstr "चैनल्स देखें"
+
+msgid "Voice Channel Permissions"
+msgstr "वॉइस चैनल परमिशन"
+
+msgid "When you put a user in timeout they will not be able to send messages in chat, reply within threads, react to messages, or speak in voice or Stage channels."
+msgstr "किसी यूज़र को टाइम आउट में डालने पर वो चैट में मैसेज भेजने, थ्रेड्स में रिप्लाई करने, मैसेज का जवाब देने, या वॉइस या स्टेज चैनल में बोलने जैसे काम नहीं कर सकेंगे."
+
+msgid "account.active_account"
+msgstr "एक्टिव अकाउंट"
+
+msgid "account.add_an_account"
+msgstr "अकाउंट ऐड करें"
+
+msgid "account.log_out"
+msgstr "लॉग आउट करें"
+
+msgid "account.manage_accounts"
+msgstr "अकाउंट्स मैनेज करें"
+
 msgid "account.settings"
 msgstr "सेटिंग"
+
+msgid "account.switch_accounts"
+msgstr "अकाउंट स्विच करें"
+
+msgid "active_now.in_a_voice_channel"
+msgstr "वॉयस चैनल में"
+
+msgid "active_now.it_s_quiet_for_now"
+msgstr "यह अभी के लिए शांत है..."
+
+msgid "app.screens.manage_privacy"
+msgstr "प्राइवेसी मैनेज करें"
+
+msgid "app.screens.view_all_activity"
+msgstr "सभी एक्टिविटी देखें"
 
 msgid "bot_modal.choose_files"
 msgstr "फ़ाइलें चुनें"
 
+msgid "bot_modal.make_a_selection"
+msgstr "सलेक्शन करें"
+
 msgid "bot_modal.submit"
 msgstr "सबमिट करें"
+
+msgid "browse_channels.search_channels"
+msgstr "चैनल सर्च करें"
+
+msgid "browse_channels.you_must_unfollow_this_category_to_add_o"
+msgstr "खास चैनल को जोड़ने या हटाने के लिए आपको इस कैटेगरी को अनफ़ॉलो करना होगा."
+
+msgid "call.details.end_to_end_encrypted"
+msgstr "एंड-टू-एंड एन्क्रिप्ट किया हुआ"
+
+msgid "call.details.voice_privacy_code"
+msgstr "वॉयस प्राइवेसी कोड"
+
+msgid "call.device.input"
+msgstr "इनपुट डिवाइस"
+
+msgid "call.device.output"
+msgstr "आउटपुट डिवाइस"
+
+msgid "call.device.voice_settings"
+msgstr "वॉयस सेटिंग"
+
+msgid "call.dm.join_the_call"
+msgstr "कॉल में जॉइन हों"
+
+msgid "call.dock.joining_voice"
+msgstr "RTC कनेक्ट हो रहा है"
+
+msgid "call.dock.reconnecting_voice"
+msgstr "RTC कनेक्ट हो रहा है"
+
+msgid "call.dock.voice_connected"
+msgstr "वॉयस कनेक्ट हो गई है"
+
+msgid "call.dock.voice_disconnected"
+msgstr "वॉयस डिस्कनेक्ट हो गई है"
+
+msgid "call.layout.listening"
+msgstr "सुन रहे हैं"
 
 msgid "call.layout.live"
 msgstr "लाइव"
@@ -18,23 +471,152 @@ msgstr "लाइव"
 msgid "call.layout.muted"
 msgstr "आवाज़ बंद की गई"
 
+msgid "call.person.user_volume"
+msgstr "यूज़र वॉल्यूम"
+
+msgid "call.share.source"
+msgstr "सोर्स"
+
 msgid "call.share.switch"
 msgstr "स्विच करें"
+
+msgid "call.soundboard.soundboard_disabled_when_deafened"
+msgstr "बहरा होने पर साउंडबोर्ड बंद हो गया"
+
+msgid "call.soundboard.soundboard_disabled_when_server_muted"
+msgstr "सर्वर के म्यूट होने पर साउंडबोर्ड बंद हो गया"
+
+msgid "channel_settings.add"
+msgstr "ऐड करें:"
+
+msgid "channel_settings.age_restricted_channel"
+msgstr "उम्र-प्रतिबंधित चैनल"
+
+msgid "channel_settings.by_making_a_category_private_only_select"
+msgstr "कैटेगरी को प्राइवेट बनाने से सिर्फ़ सलेक्ट लिए गए मेंबर्स और रोल ही इस कैटेगरी को देख पाएंगे. इस कैटेगरी में लिंक हुए चैनल इस सेटिंग में ऑटोमैटिक तरीके से मैच हो जाएंगे."
+
+msgid "channel_settings.by_making_a_channel_private_only_select"
+msgstr "चैनल को प्राइवेट बनाने से सिर्फ सलेक्ट लिए गए मेम्बर्स और रोल ही इस चैनल को देख पाएंगे."
+
+msgid "channel_settings.by_making_a_channel_private_only_select_2"
+msgstr "चैनल को प्राइवेट बनाने से सिर्फ सलेक्ट किए गए मेम्बर्स और रोल के पास ही इस चैनल को देखने या उससे कनेक्ट करने का एक्सेस होगा."
+
+msgid "channel_settings.category_settings"
+msgstr "कैटेगरी सेटिंग"
+
+msgid "channel_settings.channel_permissions"
+msgstr "चैनल परमिशन"
+
+msgid "channel_settings.delete_category"
+msgstr "कैटेगरी डिलीट करें"
+
+msgid "channel_settings.delete_permission_settings"
+msgstr "परमिशन सेटिंग हटाएं"
+
+msgid "channel_settings.let_everyone_know_how_to_use_this_channe"
+msgstr "इस चैनल को इस्तेमाल करने का तरीका सीखें!"
+
+msgid "channel_settings.okay"
+msgstr "ठीक है"
+
+msgid "channel_settings.pretty_sure_you_don_t_want_to_do_this"
+msgstr "पूरा यकीन है कि आप ऐसा नहीं करना चाहते हैं"
+
+msgid "channel_settings.private_category"
+msgstr "प्राइवेट कैटेगरी"
+
+msgid "channel_settings.private_channel"
+msgstr "प्राइवेट चैनल"
+
+msgid "channel_settings.role_member"
+msgstr "रोल/मेम्बर"
+
+msgid "channel_settings.slowmode_1h"
+msgstr "1 घंटा"
+
+msgid "channel_settings.slowmode_2h"
+msgstr "2 घंटे"
+
+msgid "channel_settings.slowmode_6h"
+msgstr "6 घंटे"
+
+msgid "channel_settings.sync_now"
+msgstr "अभी सिंक करें"
+
+msgid "channel_settings.use_permissions_to_customize_who_can_do"
+msgstr "इस कैटेगरी में कौन क्या कर सकता है ये कस्टमाइज़ करने के लिए परमिशन्स का इस्तेमाल करें."
+
+msgid "channel_settings.use_permissions_to_customize_who_can_do_2"
+msgstr "इस चैनल में कौन क्या कर सकता है ये कस्टमाइज़ करने के लिए परमिशन्स का इस्तेमाल करें."
+
+msgid "common.1_hour"
+msgstr "1 घंटा"
+
+msgid "common.4_hours"
+msgstr "4 घंटे"
+
+msgid "common.add_reaction"
+msgstr "रिएक्शन जोड़ें"
 
 msgid "common.advanced"
 msgstr "ऐडवांस सेटिंग"
 
+msgid "common.appearance"
+msgstr "अपीरंस"
+
 msgid "common.block"
 msgstr "ब्लॉक करें"
+
+msgid "common.boost_perks"
+msgstr "बूस्ट पर्क्स"
 
 msgid "common.cancel"
 msgstr "अभी नहीं"
 
+msgid "common.category_name"
+msgstr "कैटेगरी नाम"
+
+msgid "common.change_banner"
+msgstr "बैनर बदलें"
+
+msgid "common.change_custom_status"
+msgstr "कस्टम स्टेटस बदलें"
+
+msgid "common.change_server_icon"
+msgstr "सर्वर आइकन बदलें"
+
+msgid "common.channel"
+msgstr "चैनल"
+
+msgid "common.channel_name"
+msgstr "चैनल का नाम"
+
+msgid "common.click_to_add_a_note"
+msgstr "नोट ऐड करने के लिए क्लिक करें"
+
 msgid "common.close"
 msgstr "बंद करें"
 
+msgid "common.connecting"
+msgstr "कनेक्ट हो रहा है..."
+
+msgid "common.copied"
+msgstr "कॉपी किया गया"
+
 msgid "common.copy"
-msgstr "प्रतिलिपि बनाएं"
+msgstr "कॉपी करें"
+
+msgid "common.copy_link"
+msgstr "लिंक कॉपी करें"
+
+msgid "common.copy_user_id"
+msgstr "यूज़र ID कॉपी करें"
+
+msgid "common.create_thread"
+msgstr "थ्रेड क्रिएट करें"
+
+msgid "common.custom_theme"
+msgstr "कस्टम थीम"
 
 msgid "common.dark"
 msgstr "गहरा"
@@ -42,8 +624,17 @@ msgstr "गहरा"
 msgid "common.default"
 msgstr "डिफ़ॉल्ट"
 
+msgid "common.default_permissions"
+msgstr "डिफ़ॉल्ट परमिशन्श"
+
 msgid "common.delete"
 msgstr "हटाएं"
+
+msgid "common.delete_message"
+msgstr "मैसेज को डिलीट करें"
+
+msgid "common.delete_server"
+msgstr "सर्वर डिलीट करें"
 
 msgid "common.edit"
 msgstr "संपादित करें"
@@ -51,17 +642,41 @@ msgstr "संपादित करें"
 msgid "common.emoji"
 msgstr "इमोजी"
 
+msgid "common.end_poll_now"
+msgstr "पोल खत्म करें"
+
+msgid "common.engagement"
+msgstr "एंगेजमेंट"
+
 msgid "common.exit_full_screen"
 msgstr "फ़ुल स्क्रीन से बाहर निकलें"
 
+msgid "common.forward"
+msgstr "फ़ॉरवर्ड"
+
+msgid "common.full_screen"
+msgstr "फुलस्क्रीन"
+
+msgid "common.keep_current_permissions"
+msgstr "मौजूदा परमिशन बनाए रखें"
+
+msgid "common.leave_voice"
+msgstr "वॉयस छोड़ दें"
+
 msgid "common.light"
-msgstr "हल्का"
+msgstr "लाइट"
 
 msgid "common.link"
 msgstr "लिंक"
 
+msgid "common.mark_unread"
+msgstr "पढ़ा नहीं गया के रूप में मार्क करें"
+
 msgid "common.medium"
 msgstr "मीडियम"
+
+msgid "common.member_since"
+msgstr "से मेम्बर हैं"
 
 msgid "common.name"
 msgstr "नाम"
@@ -81,20 +696,77 @@ msgstr "अगला"
 msgid "common.none"
 msgstr "कुछ भी नहीं"
 
+msgid "common.note_only_visible_to_you"
+msgstr "नोट (सिर्फ़ आपको दिखाई देगा)"
+
 msgid "common.off"
 msgstr "बंद है"
+
+msgid "common.only_mentions"
+msgstr "सिर्फ @mentions"
+
+msgid "common.password"
+msgstr "पासवर्ड"
 
 msgid "common.preview"
 msgstr "झलक"
 
+msgid "common.reconnect"
+msgstr "फिर से कनेक्ट करें"
+
+msgid "common.reply"
+msgstr "जवाब दें"
+
+msgid "common.roles_2"
+msgstr "रोल्स"
+
+msgid "common.safety_setup"
+msgstr "सेफ़्टी सेटअप"
+
 msgid "common.search"
 msgstr "search"
+
+msgid "common.searching"
+msgstr "सर्च कर रहे हैं…"
 
 msgid "common.send"
 msgstr "भेजें"
 
+msgid "common.sending"
+msgstr "भेज रहा है..."
+
+msgid "common.server_profile"
+msgstr "सर्वर प्रोफ़ाइल"
+
+msgid "common.server_settings"
+msgstr "सर्वर सेटिंग्स"
+
+msgid "common.set_a_custom_status"
+msgstr "कस्टम स्टेटस सेट करें"
+
 msgid "common.show_more"
 msgstr "और दिखाएं"
+
+msgid "common.soundboard"
+msgstr "साउंडबोर्ड"
+
+msgid "common.sounds"
+msgstr "साउंड"
+
+msgid "common.stop_watching"
+msgstr "देखना बंद करें"
+
+msgid "common.sync_permissions"
+msgstr "परमिशन सिंक करें"
+
+msgid "common.sync_permissions_2"
+msgstr "परमिशन सिंक करें?"
+
+msgid "common.threads"
+msgstr "थ्रेड्स"
+
+msgid "common.transfer_ownership"
+msgstr "ओनरशिप ट्रांसफर करें"
 
 msgid "common.turn_off_camera"
 msgstr "कैमरा बंद करें"
@@ -105,20 +777,230 @@ msgstr "कैमरा चालू करें"
 msgid "common.unknown"
 msgstr "अज्ञात"
 
+msgid "common.upload_emoji"
+msgstr "इमोजी अपलोड करें"
+
+msgid "common.upload_sticker"
+msgstr "स्टीकर अपलोड करें"
+
+msgid "common.watch_stream"
+msgstr "स्ट्रीम देखें"
+
+msgid "common.wishlist"
+msgstr "विशलिस्ट"
+
+msgid "common.you_cannot_modify_this_permission_becaus"
+msgstr "आप इस परमिशन को बदल नहीं सकते क्योंकि आपके किसी भी रोल में यह नहीं है."
+
+msgid "composer.cancel_reply"
+msgstr "जवाब को कैंसल करें"
+
+msgid "composer.create_poll"
+msgstr "पोल क्रिएट करें"
+
 msgid "composer.cut"
-msgstr "काटें"
+msgstr "कट करें"
+
+msgid "composer.more_message_options"
+msgstr "ज़्यादा मैसेज के ऑप्शन"
 
 msgid "composer.more_options"
-msgstr "ज़्यादा विकल्प"
+msgstr "ज़्यादा ऑप्शन"
+
+msgid "composer.open_gif_picker"
+msgstr "GIF पिकर खोलें"
+
+msgid "composer.open_sticker_picker"
+msgstr "स्टीकर पिकर खोलें"
 
 msgid "composer.paste"
-msgstr "चिपकाएं"
+msgstr "पेस्ट करें"
+
+msgid "composer.paste_plain"
+msgstr "प्लेन टेक्स्ट के तौर पर पेस्ट करें"
 
 msgid "composer.select_all"
 msgstr "सभी को चुनें"
 
+msgid "composer.send_message_button"
+msgstr "मैसेज भेजें बटन"
+
+msgid "composer.slash_commands"
+msgstr "स्लैश कमांड्स"
+
+msgid "composer.spell_languages"
+msgstr "भाषाएं"
+
+msgid "composer.spellcheck"
+msgstr "स्पेलचेक"
+
+msgid "composer.upload_a_file"
+msgstr "फ़ाइल अपलोड करें"
+
+msgid "composer.use_apps"
+msgstr "ऐप्स इस्तेमाल करें"
+
+msgid "composer.you_do_not_have_permission_to_send_messa"
+msgstr "आपको इस चैनल में मैसेज भेजने की परमिशन नहीं है."
+
+msgid "connecting.connection_problems_let_us_know"
+msgstr "कनेक्शन से जुड़ी समस्याएं? हमें बताएं!"
+
+msgid "connecting.did_you_know"
+msgstr "क्या आप जानते हैं"
+
+msgid "connecting.tip.a_red_mic_icon_means_that"
+msgstr "लाल माइक आइकॉन का मतलब होता है कि उस व्यक्ति को किसी सर्वर के एडमिन ने म्यूट किया गया है."
+
+msgid "connecting.tip.adjust_color_saturation_in_accessibility_settings"
+msgstr "एक्सेसिबिलिटी सेटिंग्स में कलर सेचुरेशन एडजस्ट करें."
+
+msgid "connecting.tip.change_each_participants_volume_by_right"
+msgstr "किसी कॉल में राइट क्लिक करके हरेक पार्टिसिपेंट की वॉल्यूम को बदलें."
+
+msgid "connecting.tip.change_text_to_speech_speed_in"
+msgstr "एक्सेसिबिलिटी सेटिंग्स में टेक्स्ट-टू-स्पीच की स्पीड को बदलें."
+
+msgid "connecting.tip.characters_like_and_will_narrow_quick"
+msgstr "@, #,!, और * जैसे कैरेक्टर क्विक स्विचर रिज़ल्ट को नैरो कर देंगे."
+
+msgid "connecting.tip.click_a_server_name_in_the"
+msgstr "इमोजी पिकर में किसी सर्वर का नाम क्लिक करें ताकि उस सर्वर का इमोजी छिपाया जा सके."
+
+msgid "connecting.tip.click_the_compass_in_your_server"
+msgstr "नए सर्वर्स को ढ़ूंढ़ने के लिए अपनी सर्वर लिस्ट में कम्पास पर क्लिक करें."
+
+msgid "connecting.tip.click_your_avatar_in_the_lower"
+msgstr "आप कस्टम स्टेटस सेट करने के लिए नीचे के बाएं कॉर्नर में अपने अवतार पर क्लिक करें."
+
+msgid "connecting.tip.customize_discords_appearance_in_the_user"
+msgstr "यूज़र सेटिंग मेनु में Discord की अपीरंस को कस्टमाइज़ करें."
+
+msgid "connecting.tip.discord_started_as_a_game_company"
+msgstr "Discord ने अपनी शुरुआत मोबाइल गेम \"Fates Forever\" को बनाकर गेम कंपनी की तरह की थी."
+
+msgid "connecting.tip.discord_was_almost_called_bonfire_before"
+msgstr "Discord का मौजूदा नाम चुनने से पहले इसका नाम Bonfire फाइनल करते-करते रह गया था. उसका मतलब अच्छा और आरामदेह था."
+
+msgid "connecting.tip.discord_was_almost_called_wyvern_before"
+msgstr "Discord का मौजूदा नाम चुनने से पहले इसका नाम Wyvern फाइनल करते-करते रह गया था. वो नाम कुछ ज़्यादा अच्छा नहीं लगा था."
+
+msgid "connecting.tip.discords_official_birthday_is_may_13"
+msgstr "Discord का ऑफ़िशियल बर्थडे 13 मई 2015 को होता है."
+
+msgid "connecting.tip.drag_and_drop_servers_on_top"
+msgstr "सर्वर फोल्डर क्रिएट करने के लिए हरेक सर्वर के टॉप पर ड्रैग और ड्रॉप करें."
+
+msgid "connecting.tip.group_dms_can_have_up_to"
+msgstr "ग्रुप के डीएम में दस मेम्बर तक हो सकते हैं."
+
+msgid "connecting.tip.hide_muted_channels_in_a_server"
+msgstr "सर्वर के नाम पर राइट क्लिक करके म्यूट किए गये चैनल्स छिपाएं."
+
+msgid "connecting.tip.highlight_text_in_your_chat_bar"
+msgstr "बोल्ड, इटैलिक्स, और बहुत कुछ के लिए अपनी चैट बार में टेक्सट को बोल्ड करें."
+
+msgid "connecting.tip.hover_a_gif_and_click_the"
+msgstr "GIF को हॉवर करें और अपने फेवरेट के तौर पर सेव करने के लिए स्टार क्लिक करें."
+
+msgid "connecting.tip.in_discords_early_days_light_theme"
+msgstr "Discord के शुरुआती दिनों में, बस लाइट थीम ही थी. डार्क थीम अगस्त 2015 तक नहीं आई थी."
+
+msgid "connecting.tip.in_the_ancient_days_discord_started"
+msgstr "Discord की शुरुआत बस ब्राउज़र पर चलने वाली ऐप की तरह हुई थी."
+
+msgid "connecting.tip.link_your_favorite_social_media_accounts"
+msgstr "कनेक्शन्स सेटिंग्स में अपने पसंदीदा सोशल मीडिया अकाउंट को लिंक करें."
+
+msgid "connecting.tip.make_images_accessible_to_everyone_add"
+msgstr "इमेज को सभी के लिए ऐक्सेस करने योग्य बनाएं. अपलोड के साथ एक डिस्क्रिप्शन ऐड करें."
+
+msgid "connecting.tip.make_roles_with_unique_colors_easier"
+msgstr "एक्सेसिबिलिटी सेटिंग्स में पढ़ने में आसान यूनिक कलर्स के साथ रोल्स बनाएं."
+
+msgid "connecting.tip.no_keyboard_enable_the_send_message"
+msgstr "कीबोर्ड नहीं है? चैट करने के लिए अपीयरेंस सेटिंग में मैसेज भेजें बटन को चालू करें."
+
+msgid "connecting.tip.our_mascot_wumpus_was_originally_created"
+msgstr "हमारे मैस्कॉट Wumpus को शुरुआत में बिना फ्रेंड्स वाले कैरेक्टर की तरह बनाया गया था :("
+
+msgid "connecting.tip.our_old_partner_mascot_was_an"
+msgstr "हमारा पुराना पार्टनर मैस्कॉट का नाम Springle था. वो हाल ही में रिटायर हुआ है."
+
+msgid "connecting.tip.pick_light_or_dark_theme_in"
+msgstr "एपीयरेंस सेटिंग्स में लाइट या डार्क थीम पिक करें."
+
+msgid "connecting.tip.right_click_to_pin_messages_in"
+msgstr "किसी चैनल में मैसेज को पिन करने के लिए राइट क्लिक करें या उन्हें बाद के लिए सेव करने के लिए डीएम करें."
+
+msgid "connecting.tip.scale_chat_font_size_in_accessibility"
+msgstr "एक्सेसिबिलिटी सेटिंग्स में चैट फ़ॉन्ट साइज़ को स्केल करें."
+
+msgid "connecting.tip.share_what_youre_playing_by_using"
+msgstr "गेम एक्टिविटी सेटिंग्स का इस्तेमाल करके वह शेयर करें जो आप प्ले कर रहे हैं."
+
+msgid "connecting.tip.the_character_on_our_404_page"
+msgstr "हमारे 404 पेज पर दिखने वाला कैरेक्टर रोबोट हैम्सटर है जिसका नाम Nelly है."
+
+msgid "connecting.tip.the_top_most_role_for_a"
+msgstr "किसी यूज़र के लिए टॉप-मॉस्ट रोल के हिसाब से ही यूज़र को कलर मिलता है."
+
+msgid "connecting.tip.there_are_a_bunch_of_hidden"
+msgstr "ऐप के अंदर छुपे हैं कुछ \"ईस्टर एग्स\" जो आपको तब मिलते हैं जब आप कुछ चीज़ों पर क्लिक करते हैं..."
+
+msgid "connecting.tip.theres_a_very_small_and_we"
+msgstr "किसी को कॉल करते समय आपको सीक्रेट रिंगटोन मिलने का कम-मतलब-बहुत कम चांस है! शुभकामनाएं!"
+
+msgid "connecting.tip.turn_off_animations_with_reduced_motion"
+msgstr "एक्सेसिबिलिटी सेटिंग्स में रिड्यूस मोशन वाले एनिमेशन्स बंद करें."
+
+msgid "connecting.tip.type_a_plus_sign_before_an"
+msgstr "किसी इमोजी को रिएक्शन में बदलने के लिए उससे पहले प्लस का साइन टाइप करें."
+
+msgid "connecting.tip.type_gif_anything_to_find_a"
+msgstr "उस टॉपिक के लिए GIF को ढूंढ़ने के लिए /जिफ़ + कुछ भी टाइप करें!"
+
+msgid "connecting.tip.we_came_up_with_the_idea"
+msgstr "हमें Discord Nitro का आईडिया ऐसे ही नाश्ते पर बैठे-बैठे आ गया था."
+
+msgid "connecting.tip.you_can_create_channel_categories_to"
+msgstr "आप ग्रुप में चैनल कैटेगरी क्रिएट कर सकते हैं और अपने चैनल को ऑर्गेनाइज़ कर सकते हैं."
+
+msgid "connecting.tip.you_can_drag_and_drop_files"
+msgstr "आप फाइल को अपलोड करने के लिए उन्हें Discord पर ड्रैग और ड्रॉप कर सकते हैं."
+
+msgid "connecting.tip.you_can_join_up_to_100"
+msgstr "आप 100 सर्वर तक और Nitro के साथ 200 तक में शामिल हो सकते हैं!"
+
+msgid "connecting.tip.you_can_temporarily_mute_a_server"
+msgstr "आप किसी सर्वर या चैनल पर राइट क्लिक करके उसे कुछ समय के लिए म्यूट कर सकते हैं."
+
+msgid "connecting.tip.you_can_type_nick_to_quickly"
+msgstr "आप सर्वर में अपना निकनेम को तेजी से बदलने के लिए /nick टाइप कर सकते हैं."
+
+msgid "connecting.tip.you_can_type_tableflip_and_unflip"
+msgstr "आप अपने मैसेज को स्पाइस अप करने ते लिए टाइप/टेबलफ्लिप और /अनफ्लिप कर सकते हैं."
+
+msgid "connecting.tip.you_can_type_to_view_bot"
+msgstr "आप बॉट कमांड और दूसरे बिल्ट-इन कमांड को देखने के लिए टाइप / कर सकते हैं"
+
+msgid "connecting.tip.you_can_use_streamer_mode_to"
+msgstr "आप स्ट्रीम करते समय स्ट्रीमर मोड का इस्तेमाल पर्सनल जानकारी छिपाने के लिए कर सकते हैं."
+
+msgid "connecting.tweet_us"
+msgstr "हमें ट्वीट करें"
+
+msgid "contacts.add.description"
+msgstr "आप फ़्रेंड्स को उनके Discord यूज़रनेम के साथ जोड़ सकते हैं."
+
+msgid "contacts.header.new_group_dm"
+msgstr "नए ग्रुप DM"
+
 msgid "contacts.requests.new"
 msgstr "नया"
+
+msgid "dialogs.are_you_sure_you_want_to_delete_this_mes"
+msgstr "क्या आप वाकई में इस मैसेज को डिलीट करना चाहते हैं?"
 
 msgid "dialogs.go_back"
 msgstr "वापस जाएं"
@@ -126,62 +1008,1949 @@ msgstr "वापस जाएं"
 msgid "edit.cancel"
 msgstr "अभी नहीं"
 
+msgid "emoji.flags"
+msgstr "फ्लैग"
+
 msgid "emoji.food_drink"
 msgstr "खाने-पीने की चीज़ें"
+
+msgid "emoji.objects"
+msgstr "ऑब्जेक्ट"
+
+msgid "emoji.symbols"
+msgstr "चिह्न"
+
+msgid "forum.add_tags"
+msgstr "टैग्स ऐड करें"
+
+msgid "forum.date_posted"
+msgstr "पोस्ट करने की तारीख"
+
+msgid "forum.enter_a_message"
+msgstr "कोई मैसेज डालें..."
+
+msgid "forum.new_post"
+msgstr "नई पोस्ट"
+
+msgid "forum.original_message_was_deleted"
+msgstr "ओरिजनल मैसेज डिलीट हो गया"
+
+msgid "forum.post_guidelines"
+msgstr "पोस्ट की गाइडलाइन"
+
+msgid "forum.sort_and_view"
+msgstr "सॉर्ट करके देखें"
+
+msgid "forum.sort_by"
+msgstr "ऐसे सॉर्ट करें"
+
+msgid "forum.title"
+msgstr "टाइटल"
+
+msgid "forward.add_an_optional_message"
+msgstr "ऑप्शनल मैसेज जोड़ें..."
+
+msgid "forward.forward_to"
+msgstr "के लिए फ़ॉरवर्ड करें"
+
+msgid "forward.select_where_you_want_to_share_this_mess"
+msgstr "आप इस मैसेज को जहां शेयर करना चाहते हैं, उसे सलेक्ट करें."
+
+msgid "forward.we_searched_far_and_wide_unfortunately_n"
+msgstr "हमने दूर-दूर तक खोज की. बदकिस्मती से कोई नतीजा नहीं मिला."
 
 msgid "found.jump"
 msgstr "जाएं"
 
+msgid "gradient.aurora"
+msgstr "ऑरोरा"
+
+msgid "gradient.blurple_twilight"
+msgstr "ब्लरपल ट्वाइलाइट"
+
+msgid "gradient.chroma_glow"
+msgstr "क्रोमा ग्लो"
+
+msgid "gradient.citrus_sherbert"
+msgstr "साइट्रस शेरबर्ट"
+
+msgid "gradient.cotton_candy"
+msgstr "कॉटन कैंडी"
+
+msgid "gradient.crimson_moon"
+msgstr "क्रिमसन मून"
+
+msgid "gradient.desert_khaki"
+msgstr "डेज़र्ट खाकी"
+
+msgid "gradient.forest"
+msgstr "जंगल"
+
+msgid "gradient.hanami"
+msgstr "हनामी"
+
+msgid "gradient.lofi_vibes"
+msgstr "लोफ़ाई वाइब"
+
+msgid "gradient.mars"
+msgstr "मार्स"
+
+msgid "gradient.memory_lane"
+msgstr "मेमरी लेन"
+
+msgid "gradient.midnight_blurple"
+msgstr "मिडनाइट ब्लरपल"
+
+msgid "gradient.mint_apple"
+msgstr "मिंट एप्पल"
+
+msgid "gradient.neon_nights"
+msgstr "नियॉन नाइट्स"
+
+msgid "gradient.retro_raincloud"
+msgstr "रेट्रो रेनक्लाउड"
+
+msgid "gradient.retro_storm"
+msgstr "रेट्रो स्टॉर्म"
+
 msgid "gradient.sepia"
-msgstr "Sepia"
+msgstr "सेपिया"
+
+msgid "gradient.strawberry_lemonade"
+msgstr "स्ट्रॉबेरी लेमनेड"
+
+msgid "gradient.under_the_sea"
+msgstr "समुद्र का नज़ारा"
+
+msgid "gradient.vice_city_theme"
+msgstr "Vice City थीम"
+
+msgid "header.join_voice_call"
+msgstr "वॉयस कॉल को जॉइन करें"
+
+msgid "header.start_video_call"
+msgstr "वीडियो कॉल स्टार्ट करें"
+
+msgid "header.start_voice_call"
+msgstr "वॉयस कॉल को स्टार्ट करें"
+
+msgid "header_popovers.add_to_group"
+msgstr "ग्रुप में जोड़े"
+
+msgid "header_popovers.no_recent_messages"
+msgstr "हाल में कोई मैसेज नहीं आए हैं"
+
+msgid "header_popovers.pinned_messages"
+msgstr "पिन किए गए मैसेज"
+
+msgid "header_popovers.protip"
+msgstr "प्रोटिप:"
+
+msgid "header_popovers.search_for_thread_name"
+msgstr "थ्रेड के नाम को सर्च करें"
+
+msgid "header_popovers.stay_focused_on_a_conversation_with_a_th"
+msgstr "थ्रेड यानी अस्थायी टेक्स्ट चैनल की मदद से किसी बातचीत पर पूरा ध्यान दें."
+
+msgid "header_popovers.there_are_no_threads"
+msgstr "यहां कोई थ्रेड्स नहीं हैं."
+
+msgid "header_popovers.this_channel_doesn_t_have_any_pinned_mes"
+msgstr "इस चैनल में कोई भी\nपिन किए गए मैसेज नहीं हैं...अभी तक."
+
+msgid "header_popovers.this_conversation_doesn_t_have_any_pinne"
+msgstr "डायरेक्ट मैसेज में भी\nकोई पिन किए गए मैसेज नहीं हैं...अभी तक."
+
+msgid "header_popovers.users_with_pin_messages_can_pin_from_menu"
+msgstr "'मैसेज पिन करें' वाली परमिशन वाले यूज़र अपने कॉंटेक्स्ट मेन्यू से भी मैसेज पिन कर सकते हैं."
+
+msgid "image_viewer.save_video"
+msgstr "वीडियो सेव करें"
+
+msgid "keybinds.any_key"
+msgstr "कोई भी की"
+
+msgid "keybinds.escape"
+msgstr "Esc"
+
+msgid "keybinds.hold_to_temporarily_disable_your_microph"
+msgstr "वॉयस एक्टिविटी मोड में होने के पर अपने माइक्रोफ़ोन को कुछ समय के लिए ऑफ करने हेतु होल्ड करें."
+
+msgid "keybinds.hold_to_temporarily_enable_your_micropho"
+msgstr "पुश टू टॉक मोड में होन पर अपने माइक्रोफ़ोन को कुछ समय के लिए ऑन करने हेतु होल्ड करें."
+
+msgid "keybinds.push_to_mute"
+msgstr "म्यूट करने के लिए पुश करें"
+
+msgid "keybinds.push_to_talk_normal"
+msgstr "पुश टू टॉक (नॉर्मल)"
+
+msgid "keybinds.this_action_doesn_t_do_anything_please_c"
+msgstr "इस एक्शन से कुछ भी नहीं होता है! कृपया ड्रॉप डाउन में से किसी एक को चुनें."
+
+msgid "keybinds.toggle_deafen"
+msgstr "आवाज़ बंद करने के लिए टॉगल करें"
+
+msgid "keybinds.toggle_mute"
+msgstr "म्यूट करने के लिए टॉगल करें"
+
+msgid "keybinds.toggle_to_switch_between_push_to_talk_an"
+msgstr "पुश टू टॉक और वॉयस एक्टिविटी मोड के बीच स्विच करने के लिए टॉगल करें."
+
+msgid "keybinds.toggle_vad"
+msgstr "VAD को टॉगल करें"
+
+msgid "keybinds.toggle_your_microphone_s_transmission_on"
+msgstr "अपने माइक्रोफ़ोन के ट्रांसमिशन को ऑन और ऑफ करने के लिए टॉगल करें."
+
+msgid "keybinds.toggle_your_speaker_s_playback_on_and_of"
+msgstr "अपने स्पीकर के प्लेबैक को ऑन और ऑफ़ करने के लिए टॉगल करें. इससे आपके माइक्रोफ़ोन के म्यूट पर होने के दौरान आवाज़ बंद भी हो जाएगी."
+
+msgid "keybinds.unassigned"
+msgstr "असाइन नहीं किए गए"
+
+msgid "looks.app"
+msgstr "ऐप"
+
+msgid "members.hide_activity_cards"
+msgstr "एक्टिविटी कार्ड्स छिपाएं"
+
+msgid "menus.copy_message_id"
+msgstr "मैसेज ID कॉपी करें"
+
+msgid "menus.copy_message_link"
+msgstr "मैसेज लिंक कॉपी करें"
+
+msgid "menus.create_thread"
+msgstr "थ्रेड क्रिएट करें"
+
+msgid "menus.delete_message"
+msgstr "मैसेज को डिलीट करें"
+
+msgid "menus.edit_message"
+msgstr "मैसेज को एडिट करें"
+
+msgid "menus.forward"
+msgstr "फ़ॉरवर्ड"
+
+msgid "menus.pin_message"
+msgstr "मैसेज को पिन करें"
+
+msgid "menus.report_message"
+msgstr "मैसेज रिपोर्ट करें"
+
+msgid "menus.view_reactions"
+msgstr "रिएक्शन देखें"
+
+msgid "menus.view_thread"
+msgstr "थ्रेड देखें"
+
+msgid "message.cancel_upload"
+msgstr "अपलोड कैंसल करें"
+
+msgid "message.forwarded"
+msgstr "फ़ॉरवर्ड किया गया"
+
+msgid "message.op"
+msgstr "OP"
 
 msgid "message.show_less"
 msgstr "कम दिखाएं"
 
+msgid "message.the_application_did_not_respond"
+msgstr "एप्लिकेशन ने रीस्पांड नहीं किया"
+
 msgid "mfa.confirm"
-msgstr "पुष्टि करें"
+msgstr "कन्फर्म करें"
+
+msgid "mfa.multi_factor_authentication"
+msgstr "मल्टी-फ़ैक्टर ऑथेंटिकेशन"
+
+msgid "mfa.resend_code"
+msgstr "कोड फिर से भेजें"
+
+msgid "mfa.slow_down_are_you_sure"
+msgstr "आराम से! क्या आपको यकीन है?"
+
+msgid "mfa.use_a_backup_code"
+msgstr "बैकअप कोड इस्तेमाल करें"
+
+msgid "mfa.use_a_code_sent_to_your_phone"
+msgstr "अपने फ़ोन पर भेजे गए कोड का इस्तेमाल करें"
+
+msgid "mfa.use_a_passkey_or_security_key"
+msgstr "पास की या सुरक्षा की इस्तेमाल करें"
+
+msgid "mfa.use_your_authenticator_app"
+msgstr "अपने ऑथेंटिकेटर ऐप का इस्तेमाल करें"
+
+msgid "mfa.use_your_password"
+msgstr "अपने पासवर्ड का इस्तेमाल करें"
+
+msgid "mfa.verify_with_something_else"
+msgstr "कुछ और के साथ वेरीफ़ाई करें"
+
+msgid "new_dm.create_dm"
+msgstr "DM क्रिएट करें"
+
+msgid "notice.voice_disconnected_elsewhere"
+msgstr "आपकी वॉयस डिस्कनेक्ट हो गई है क्योंकि आपने किसी दूसरी लोकेशन पर कनेक्ट किया है."
+
+msgid "person_menu.don_t_ask_again"
+msgstr "फिर से न पूछे"
+
+msgid "person_menu.enjoy_this_moment_then_jump_in_when_you"
+msgstr "इस पल का मज़ा लें. फिर तैयार होने पर इसे जॉइन करें."
+
+msgid "person_menu.only_visible_to_you"
+msgstr "सिर्फ़ आपको दिखाई देगा"
+
+msgid "person_menu.ready_to_start_a_call"
+msgstr "कॉल शुरू करने के लिए तैयार हैं?"
+
+msgid "person_menu.start_call"
+msgstr "कॉल को स्टार्ट करें"
+
+msgid "picker.emoji.find_the_perfect_emoji"
+msgstr "परफेक्ट इमोजी ढूंढें"
+
+msgid "picker.emoji.find_the_perfect_reaction"
+msgstr "परफ़ेक्ट रिएक्शन ढूंढें"
+
+msgid "picker.gifs.no_favorite_gifs_match_your_search"
+msgstr "आपकी सर्च से मेल खाने वाला कोई पसंदीदा GIF नहीं मिला."
+
+msgid "picker.gifs.no_gifs_match_your_search"
+msgstr "कोई भी GIF आपके सर्च से मैच नहीं करती है."
+
+msgid "picker.gifs.search_klipy"
+msgstr "Klipy सर्च करें"
+
+msgid "picker.gifs.trending_gifs"
+msgstr "ट्रेंडिंग GIF"
+
+msgid "picker.gifs.your_perfect_gif_is_in_another_castle_tr"
+msgstr "आपका परफेक्ट GIF किसी दूसरी जगह है. नीचे सुझाए गए कीवर्ड ट्राई करके देखें!"
+
+msgid "picker.kit.gifs"
+msgstr "GIFs"
+
+msgid "picker.stickers.find_the_perfect_sticker"
+msgstr "परफेक्ट स्टीकर ढूंढें"
+
+msgid "place_menus.close_all_folders"
+msgstr "सभी फ़ोल्डर बंद करें"
+
+msgid "place_menus.close_dm"
+msgstr "DM बंद करें"
+
+msgid "place_menus.collapse_all_categories"
+msgstr "सभी कैटेगरी को छोटा करें"
+
+msgid "place_menus.collapse_category"
+msgstr "कैटेगरी को छोटा करें"
+
+msgid "place_menus.copy_category_id"
+msgstr "कैटेगरी ID कॉपी करें"
+
+msgid "place_menus.copy_channel_id"
+msgstr "चैनल ID कॉपी करें"
+
+msgid "place_menus.copy_link"
+msgstr "लिंक कॉपी करें"
+
+msgid "place_menus.copy_server_icon_link"
+msgstr "सर्वर आइकन इमेज लिंक को कॉपी करें"
+
+msgid "place_menus.copy_server_id"
+msgstr "सर्वर ID कॉपी करें"
+
+msgid "place_menus.copy_server_info"
+msgstr "सर्वर जानकारी कॉपी करें"
+
+msgid "place_menus.copy_user_id"
+msgstr "यूज़र ID कॉपी करें"
+
+msgid "place_menus.create_event"
+msgstr "इवेंट क्रिएट करें"
+
+msgid "place_menus.edit_channel"
+msgstr "चैनल एडिट करें"
+
+msgid "place_menus.for_15_minutes"
+msgstr "15 मिनट के लिए"
+
+msgid "place_menus.for_1_hour"
+msgstr "1 घंटे के लिए"
+
+msgid "place_menus.hide_muted_channels"
+msgstr "म्यूट किए गए चैनल छिपाएं"
+
+msgid "place_menus.mark_folder_as_read"
+msgstr "फ़ोल्डर को रीड कर लिया गया है के तौर पर मार्क करें"
+
+msgid "place_menus.mention"
+msgstr "मेंशन"
+
+msgid "place_menus.move_to"
+msgstr "पर मूव करें"
+
+msgid "place_menus.mute_category"
+msgstr "कैटेगरी म्यूट करें"
+
+msgid "place_menus.mute_channel"
+msgstr "चैनल म्यूट करें"
+
+msgid "place_menus.mute_conversation"
+msgstr "कन्वर्सेशन को म्यूट करें"
+
+msgid "place_menus.mute_server"
+msgstr "सर्वर म्यूट करें"
+
+msgid "place_menus.mute_soundboard"
+msgstr "साउंडबोर्ड म्यूट करें"
+
+msgid "place_menus.nothing"
+msgstr "कुछ नहीं"
+
+msgid "place_menus.privacy_settings"
+msgstr "प्राइवेसी सेटिंग"
+
+msgid "place_menus.profile"
+msgstr "प्रोफ़ाइल"
+
+msgid "place_menus.start_call"
+msgstr "कॉल को स्टार्ट करें"
+
+msgid "place_menus.unmute_category"
+msgstr "कैटेगरी अनम्यूट करें"
+
+msgid "place_menus.unmute_channel"
+msgstr "चैनल अनम्यूट करें"
+
+msgid "place_menus.unmute_conversation"
+msgstr "कन्वर्सेशन को अनम्यूट करें"
+
+msgid "place_menus.unmute_server"
+msgstr "सर्वर अनम्यूट करें"
+
+msgid "place_menus.until_i_turn_it_back_on"
+msgstr "जब तक मैं इसे दोबारा ऑन नहीं करता"
+
+msgid "place_menus.use_category_default"
+msgstr "कैटेगरी डिफ़ॉल्ट का इस्तेमाल करें"
+
+msgid "place_menus.use_server_default"
+msgstr "सर्वर डिफ़ॉल्ट को इस्तेमाल करें"
+
+msgid "polls.go_back_to_vote"
+msgstr "वोट करने के लिए वापस जाएं"
+
+msgid "polls.poll_closed"
+msgstr "पोल बंद हुआ"
+
+msgid "polls.remove_vote"
+msgstr "वोट हटाएं"
+
+msgid "polls.select_one_answer"
+msgstr "एक जवाब चुनें"
+
+msgid "polls.select_one_or_more_answers"
+msgstr "एक या ज़्यादा जवाब चुनें"
+
+msgid "polls.show_results"
+msgstr "नतीजे दिखाएं"
+
+msgid "polls.view_original_message_to_interact"
+msgstr "बातचीत करने के लिए ओरिजिनल मैसेज देखें"
+
+msgid "polls.vote"
+msgstr "वोट"
+
+msgid "preview.channel.announcements"
+msgstr "अनाउंसमेंट"
+
+msgid "preview.channel.games"
+msgstr "गेम्स"
+
+msgid "preview.channel.general"
+msgstr "जनरल"
+
+msgid "preview.poll.racing"
+msgstr "रेसिंग"
+
+msgid "preview.you"
+msgstr "आप"
+
+msgid "profile.body.last_seen"
+msgstr "आखिरी बार देखा गया"
 
 msgid "profile.body.more_actions"
 msgstr "और क्रियाएं"
 
+msgid "profile.card.add_pronouns"
+msgstr "प्रोनाउन ऐड करें"
+
+msgid "profile.card.add_your_pronouns"
+msgstr "अपने प्रोनाउन ऐड करें"
+
+msgid "profile.card.bio"
+msgstr "मेरे बारे में"
+
+msgid "profile.card.customize_your_profile_for_every_server"
+msgstr "अवतार डेकोरेशन से लेकर बायो तक अपने हर सर्वर के लिए प्रोफ़ाइल कस्टमाइज़ करें. सिर्फ़ Nitro के साथ."
+
+msgid "profile.card.don_t_forget_to_save_your_changes"
+msgstr "अपने किए बदलावों को सहेजना न भूलें!"
+
+msgid "profile.card.make_unique_profiles_for_each_server"
+msgstr "हर सर्वर के लिए अलग प्रोफ़ाइल बनाएं"
+
+msgid "profile.card.upgrade_nitro"
+msgstr "Nitro पर अपग्रेड करें"
+
+msgid "profile.editor.avatar_decoration"
+msgstr "अवतार और डेकोरेशन"
+
+msgid "profile.editor.effect_frame"
+msgstr "प्रोफ़ाइल इफ़ेक्ट और फ़्रेम"
+
+msgid "profile.editor.main_profile"
+msgstr "मेन प्रोफ़ाइल"
+
+msgid "profile.editor.unsaved_changes"
+msgstr "सावधान — आपके पास सेव न किए गए बदलाव हैं!"
+
+msgid "profile.face.game_collection"
+msgstr "गेम कलेक्शन"
+
 msgid "profile.full.application"
 msgstr "ऐप्लिकेशन"
 
+msgid "profile.full.clips_gallery"
+msgstr "क्लिप्स गैलरी"
+
+msgid "profile.full.connect_your_accounts_to_share_your_in_g"
+msgstr "अपने इन-गेम स्टेटस और एक्टिविटी शेयर करने के लिए अपने अकाउंट कनेक्ट करें. आप जो शेयर करते हैं, उसका कंट्रोल आपके पास है."
+
+msgid "profile.full.current_activity"
+msgstr "मौजूदा एक्टिविटी"
+
+msgid "profile.full.favorite_game"
+msgstr "पसंदीदा गेम"
+
+msgid "profile.full.games_i_like"
+msgstr "मेरी पसंद के गेम्स"
+
+msgid "profile.full.games_in_rotation"
+msgstr "गेम्स इन रोटेशन"
+
+msgid "profile.full.looks_like_this_profile_is_still_a_work"
+msgstr "ऐसा लगता है कि इस प्रोफ़ाइल पर अभी भी काम चल रहा है - उन्हें मैसेज भेजकर हैलो कहें!"
+
+msgid "profile.full.no_mutual_friends_yet_perfect_time_to_ma"
+msgstr "अभी तक कोई म्यूचुअल फ़्रेंड्स नहीं हैं – नया कनेक्शन बनाने का ये सही समय है"
+
+msgid "profile.full.recent_activity"
+msgstr "हाल की एक्टिविटी"
+
+msgid "profile.full.time_to_impress_them_with_your_taste_dro"
+msgstr "अब उन्हें अपनी पसंद से इम्प्रेस करने का समय है...अपने पसंदीदा सर्वर का इनवाइट लिंक भेजें"
+
+msgid "profile.full.unknown_game"
+msgstr "अनजान गेम"
+
+msgid "profile.full.want_to_play"
+msgstr "खेलना चाहते हैं"
+
+msgid "profile.full.you_don_t_have_any_activity_here"
+msgstr "आपके पास यहां कोई एक्टिविटी नहीं है"
+
+msgid "profile.full.you_don_t_have_any_friends_in_common"
+msgstr "आपके कोई समान फ़्रेंड्स नहीं हैं"
+
+msgid "profile.full.you_don_t_have_any_servers_in_common"
+msgstr "आपका कोई भी समान सर्वर नहीं है"
+
+msgid "profile.full.your_widgets"
+msgstr "आपके Widget"
+
+msgid "profile.look.accept_friend_request"
+msgstr "फ़्रेंड रिक्वेस्ट एक्सेप्ट करें"
+
+msgid "profile.look.just_now"
+msgstr "अभी-अभी"
+
+msgid "profile.look.mutual_friends"
+msgstr "म्युचुअल फ्रेंड्स"
+
+msgid "profile.look.mutual_servers"
+msgstr "म्युचुअल सर्वर"
+
+msgid "profile.look.no_mutual_friends"
+msgstr "कोई म्युचुअल फ़्रेंड्स नहीं है"
+
+msgid "profile.look.no_mutual_servers"
+msgstr "कोई म्युचुअल सर्वर नहीं है"
+
+msgid "profile.menus.no_server_tag"
+msgstr "कोई सर्वर टैग नहीं"
+
+msgid "profile.menus.remove_avatar"
+msgstr "अवतार रिमूव करें"
+
+msgid "profile.menus.remove_banner"
+msgstr "बैनर रिमूव करें"
+
+msgid "profile.menus.reset_avatar"
+msgstr "अवतार रीसेट करें"
+
+msgid "profile.menus.reset_banner"
+msgstr "बैनर रीसेट करें"
+
+msgid "profile.menus.server_tag"
+msgstr "सर्वर का टैग"
+
+msgid "profile.name_style.8bit"
+msgstr "8Bit"
+
+msgid "profile.name_style.effect"
+msgstr "इफ़ेक्ट"
+
 msgid "profile.name_style.font"
-msgstr "फ़ॉन्ट"
+msgstr "फ़ॉन्ट"
+
+msgid "profile.name_style.gummy"
+msgstr "गमी"
+
+msgid "profile.name_style.headbang"
+msgstr "हेडबैंग"
+
+msgid "profile.name_style.jellybean"
+msgstr "जेलीबीन"
+
+msgid "profile.name_style.journal"
+msgstr "जर्नल"
+
+msgid "profile.name_style.medieval"
+msgstr "मिडीवल"
+
+msgid "profile.name_style.modern"
+msgstr "मॉडर्न"
+
+msgid "profile.name_style.monkey_bars"
+msgstr "मंकी बार्स"
+
+msgid "profile.name_style.neon"
+msgstr "निऑन"
+
+msgid "profile.name_style.pop"
+msgstr "पॉप"
+
+msgid "profile.name_style.surprise_me"
+msgstr "सरप्राइज़ करें"
+
+msgid "profile.name_style.tempo"
+msgstr "टेम्पो"
+
+msgid "profile.name_style.toon"
+msgstr "टून"
+
+msgid "profile.name_style.vampyre"
+msgstr "वैम्पायर"
+
+msgid "profile.styles.display_name_style"
+msgstr "नेम स्टाइल डिस्प्ले करें"
+
+msgid "profile.styles.hide_styles"
+msgstr "स्टाइल छिपाएं"
+
+msgid "profile.styles.main_profile"
+msgstr "यूज़र प्रोफ़ाइल"
+
+msgid "profile.styles.show_styles"
+msgstr "स्टाइल दिखाएं"
+
+msgid "profile.styles.theme_banner"
+msgstr "थीम और बैनर"
+
+msgid "profile.view_full_profile"
+msgstr "पूरा प्रोफ़ाइल देखें"
+
+msgid "rail.direct_messages"
+msgstr "डायरेक्ट मैसेज"
+
+msgid "reactions.remove_reaction"
+msgstr "रिएक्शन रिमूव करें"
+
+msgid "reactions.votes"
+msgstr "वोट"
+
+msgid "search.clear_search"
+msgstr "सर्च क्लीन करें"
+
+msgid "search.from_user"
+msgstr "किसी खास यूज़र से"
+
+msgid "search.has_type"
+msgstr "एक खास तरह का डेटा शामिल है"
+
+msgid "search.in_channel"
+msgstr "किसी खास चैनल में भेजा गया"
+
+msgid "search.mentions_user"
+msgstr "खास यूज़र का मेंशन"
+
+msgid "server_dialogs.channel"
+msgstr "चैनल"
+
+msgid "server_dialogs.channel_type"
+msgstr "चैनल प्रकार"
+
+msgid "server_dialogs.community"
+msgstr "कम्युनिटी"
+
+msgid "server_dialogs.create_a_server"
+msgstr "एक सर्वर क्रिएट करें"
+
+msgid "server_dialogs.create_category"
+msgstr "कैटेगरी क्रिएट करें"
+
+msgid "server_dialogs.create_my_own"
+msgstr "अपने लिए टेम्पलेट क्रिएट करें"
+
+msgid "server_dialogs.for_a_club"
+msgstr "क्लब या कम्युनिटी के लिए"
+
+msgid "server_dialogs.for_me_and_my_friends"
+msgstr "मेरे और मेरे फ्रेंड्स के लिए"
+
+msgid "server_dialogs.forum"
+msgstr "फोरम"
+
+msgid "server_dialogs.generate_a_new_link"
+msgstr "नया लिंक जेनरेट करें"
+
+msgid "server_dialogs.invite_link"
+msgstr "इनवाइट लिंक"
+
+msgid "server_dialogs.invites_should_look_like"
+msgstr "इनवाइट ऐसे दिखने चाहिए"
+
+msgid "server_dialogs.leave_without_notifying_other_members"
+msgstr "दूसरे मेम्बर्स को नोटिफ़ाय किए बिना लीव करें"
+
+msgid "server_dialogs.link_expires_in_30_minutes"
+msgstr "आपका इनवाइट लिंक 30 मिनट में एक्स्पायर हो जाता है."
+
+msgid "server_dialogs.max_number_of_uses"
+msgstr "इस्तेमाल की ज़्यादातम संख्या"
+
+msgid "server_dialogs.new_category"
+msgstr "नई कैटेगरी"
+
+msgid "server_dialogs.new_channel"
+msgstr "नया-चैनल"
+
+msgid "server_dialogs.paste_an_invite_link_or_code_to_join_a_s"
+msgstr "किसी मौजूदा सर्वर को जॉइन करने के लिए नीचे दिए गए इनवाइट पर एंटर करें"
+
+msgid "server_dialogs.search_friends"
+msgstr "फ्रेंड्स के लिए सर्च करें"
+
+msgid "server_dialogs.text_channel_detail"
+msgstr "मैसेज, इमेज, GIF, स्टिकर, अपनी राय और जोक पोस्ट करें"
+
+msgid "server_dialogs.voice_channel_detail"
+msgstr "वॉइस, वीडियो और स्क्रीन शेयर करके साथ में हैंगआउट करें"
+
+msgid "server_dialogs.you_ve_been_invited_to_join_a_server"
+msgstr "आपको सर्वर में जॉइन करने के लिए इनवाइट किया गया है"
+
+msgid "server_settings.audit_log.unknown_integration"
+msgstr "अनजान इंटीग्रेशन"
+
+msgid "server_settings.audit_log.unknown_user"
+msgstr "अनजान यूज़र"
+
+msgid "server_settings.bans"
+msgstr "बैन"
+
+msgid "server_settings.editor.choose_image"
+msgstr "इमेज चुनें"
+
+msgid "server_settings.editor.clear_permissions"
+msgstr "परमिशन क्लीयर करें"
+
+msgid "server_settings.editor.display_role_members_separately_from_onl"
+msgstr "ऑनलाइन मेम्बर को रोल वाले मेम्बर से अलग डिस्प्ले करें"
+
+msgid "server_settings.editor.members_use_the_color_of_the_highest_rol"
+msgstr "मेम्बर इस रोल्स लिस्ट में अपने हाईएस्ट रोल के कलर का इस्तेमाल करते हैं."
+
+msgid "server_settings.editor.no_permissions_found"
+msgstr "कोई परमिशन नहीं मिली"
+
+msgid "server_settings.editor.note_members_with_the_mention_everyone_h"
+msgstr "नोट: “@everyone, @here और सभी रोल्स के परमिशन से mention\" किये गए मेम्बर हमेशा इस रोल को पिंग कर सकेंगे."
+
+msgid "server_settings.editor.search_permissions"
+msgstr "परमिशन सर्च करें"
+
+msgid "server_settings.editor.this_role_is_automatically_managed_by_di"
+msgstr "सर्वर बूस्टिंग के लिए इस रोल को ऑटोमैटिक तौर पर Discord की तरफ से मैनेज किया जाता है. इसे मैन्युअल तौर पर मेम्बर को असाइन या डिलीट नहीं किया जा सकता है."
+
+msgid "server_settings.editor.you_cannot_clear_permissions_because_it"
+msgstr "आप परमिशन को क्लियर नहीं कर सकते क्योंकि ऐसा करने से आपके उससे एक या उससे ज़्यादा परमिशन रिमूव हो जाएंगी."
+
+msgid "server_settings.editor.you_cannot_modify_this_permission_becaus"
+msgstr "आप इस परमिशन को बदल नहीं सकते क्योंकि इसे रिमूव करने से यह आपके यहां से इसे रिमूव कर देगा."
+
+msgid "server_settings.engagement.system_messages"
+msgstr "सिस्टम मैसेज"
+
+msgid "server_settings.expressions.animated_emoji"
+msgstr "एनिमेटेड इमोजी"
+
+msgid "server_settings.expressions.free_slots"
+msgstr "फ़्री स्लॉट्स"
+
+msgid "server_settings.expressions.get_the_party_started_by_uploading_an_em"
+msgstr "इमोजी अपलोड करके मजे करें"
 
 msgid "server_settings.expressions.upload"
 msgstr "अपलोड करें"
 
+msgid "server_settings.expressions.uploading"
+msgstr "अपलोड हो रहा है..."
+
+msgid "server_settings.list.copy_role_id"
+msgstr "रोल ID कॉपी करें"
+
+msgid "server_settings.list.duplicate_role"
+msgstr "रोल डुप्लीकेट करें"
+
+msgid "server_settings.list.members_use_the_color_of_the_highest_rol"
+msgstr "मेम्बर इस लिस्ट में अपने सबसे बड़े रोल के कलर का इस्तेमाल करते हैं. रोल को दोबारा ऑर्डर में लाने के लिए उन्हें ड्रैग करें."
+
+msgid "server_settings.list.need_help_with_permissions"
+msgstr "परमिशन पाने में मदद चाहिए?"
+
+msgid "server_settings.list.no_roles"
+msgstr "कोई रोल नहीं है"
+
+msgid "server_settings.list.organize_your_members"
+msgstr "अपने मेम्बर्स को ऑर्गनाइज़ करें"
+
+msgid "server_settings.list.search_roles"
+msgstr "रोल्स सर्च करें"
+
+msgid "server_settings.members.add_members"
+msgstr "मेम्बर्स ऐड करें"
+
+msgid "server_settings.members.add_members_2"
+msgstr "मेम्बर्स ऐड करें"
+
+msgid "server_settings.members.members_cannot_be_manually_added_or_remo"
+msgstr "इस रोल से मेम्बर्स को मैन्युअली ऐड या रिमूव नहीं किया जा सकता"
+
+msgid "server_settings.members.not_all_members_are_shown_use_search_to"
+msgstr "सभी मेम्बर्स नहीं दिखाए गए हैं, खास मेम्बर्स को ढूंढने के लिए सर्च का इस्तेमाल करें"
+
+msgid "server_settings.members.search_members_2"
+msgstr "मेम्बर्स सर्च करें"
+
+msgid "server_settings.moderation.all_actions"
+msgstr "सभी एक्शन"
+
+msgid "server_settings.moderation.all_messages_will_be_filtered_for_sensit"
+msgstr "सभी मैसेज इमेज-आधारित संवेदनशील मीडिया के लिए फ़िल्टर किए जाएंगे."
+
+msgid "server_settings.moderation.all_users"
+msgstr "सभी यूज़र"
+
+msgid "server_settings.moderation.ban_reason"
+msgstr "बैन करने की वजह"
+
+msgid "server_settings.moderation.filter_by_action"
+msgstr "एक्शन द्वारा फ़िल्टर करें"
+
+msgid "server_settings.moderation.filter_by_user"
+msgstr "यूज़र द्वारा फ़िल्टर करें"
+
+msgid "server_settings.moderation.filter_messages_from_all_members"
+msgstr "सभी मेंबर्स के मैसेज को फ़िल्टर करें"
+
+msgid "server_settings.moderation.filter_messages_from_server_members_with"
+msgstr "बिना रोल्स वाले सर्वर मेंबर्स के मैसेज को फ़िल्टर करें"
+
+msgid "server_settings.moderation.high"
+msgstr "ज़्यादा"
+
+msgid "server_settings.moderation.highest"
+msgstr "सबसे ज़्यादा"
+
+msgid "server_settings.moderation.load_more"
+msgstr "ज़्यादा लोड करें"
+
+msgid "server_settings.moderation.low"
+msgstr "कम"
+
+msgid "server_settings.moderation.members_of_the_server_must_meet_the_foll_2"
+msgstr "सर्वर के मेंबर्स को मैसेज भेजने से पहले नीचे दिए गए क्राइटेरिया को पूरा करना होगा. अगर किसी मेंबर को कोई रोल असाइन किया गया है और सर्वर ऑनबोर्डिंग इनेबल नहीं है, तो ये लागू नहीं होता है."
+
+msgid "server_settings.moderation.messages_from_server_members_without_a_r"
+msgstr "बिना किसी रोल वाले सर्वर मेंबर के मैसेज को संवेदनशील इमेज-आधारित मीडिया के लिए फ़िल्टर किया जाएगा."
+
+msgid "server_settings.moderation.messages_will_not_be_filtered_for_sensit"
+msgstr "मैसेज इमेज-आधारित संवेदनशील मीडिया के लिए फ़िल्टर नहीं किए जाएंगे."
+
+msgid "server_settings.moderation.moderators_must_have_two_factor_authenti"
+msgstr "मेंबर्स को बैन, किक या टाइमआउट करने और मैसेज डिलीट करने के लिए मॉडरेटर्स को टू-फ़ैक्टर ऑथेंटिकेशन को इनेबल करना होगा."
+
+msgid "server_settings.moderation.must_have_a_verified_email_on_their_disc"
+msgstr "उनके Discord अकाउंट पर एक वेरीफाई की गई ईमेल होनी चाहिए."
+
+msgid "server_settings.moderation.must_have_a_verified_phone_on_their_disc"
+msgstr "उनके Discord अकाउंट पर एक वेरीफाई किया गया फ़ोन नंबर होना चाहिए."
+
+msgid "server_settings.moderation.no_bans"
+msgstr "कोई बैन नहीं"
+
+msgid "server_settings.moderation.no_logs_yet"
+msgstr "अभी तक कोई लॉग नहीं"
+
+msgid "server_settings.moderation.no_reason_provided"
+msgstr "कोई वजह नहीं बताई गई"
+
+msgid "server_settings.moderation.once_moderators_begin_moderating_you_can"
+msgstr "मॉडरेटर द्वारा मॉडरेट करना शुरू करने के बाद, आप यहां मॉडरेशन मॉडरेट कर सकते हैं."
+
+msgid "server_settings.moderation.previous"
+msgstr "पिछला"
+
+msgid "server_settings.moderation.require_2fa_for_moderator_actions"
+msgstr "मॉडरेटर के एक्शन्स के लिए 2FA ज़रूरी है"
+
+msgid "server_settings.moderation.revoke_ban"
+msgstr "बैन को रीवोक करें"
+
+msgid "server_settings.moderation.search_bans_by_user_id_or_username"
+msgstr "यूज़ज़रनेमर Id या यू से बैन्स ढूंढें"
+
+msgid "server_settings.moderation.server_ban_list"
+msgstr "सर्वर पर बैन यूज़र की लिस्ट"
+
+msgid "server_settings.moderation.this_is_awkward"
+msgstr "यह अजीब है"
+
+msgid "server_settings.moderation.this_option_is_not_available_for_communi"
+msgstr "ये ऑप्शन कम्युनिटी सर्वर के लिए उपलब्ध नहीं है."
+
+msgid "server_settings.moderation.unrestricted"
+msgstr "प्रतिबंधित नहीं है"
+
+msgid "server_settings.moderation.we_broke_something_come_back_later"
+msgstr "हमसे कुछ गड़बड़ी हो गई है. बाद में आएं."
+
+msgid "server_settings.moderation.you_haven_t_banned_anybody_nbut_if_and_w"
+msgstr "आपने किसी को भी बैन नहीं किया है...\nलेकिन अगर आपको कभी भी ऐसा करना पड़े, तो हिचकिचाए नहीं!"
+
+msgid "server_settings.ownership.check_your_email_we_sent_you_a_verificat"
+msgstr "अपना ईमेल चेक करें: हमने आपको एक वेरिफ़िकेशन कोड भेजा है. क्या यह वाकई आपका वेरिफ़िकेशन कोड है ये वेरीफ़ाई करने के लिए इसे यहां डालें."
+
+msgid "server_settings.ownership.didn_t_receive_a_code_or_it_expired_rese"
+msgstr "कोड नहीं मिला या एक्सपायर हो गया? इसे दोबारा भेजें."
+
+msgid "server_settings.ownership.partnered_or_verified_servers_must_reach"
+msgstr "पार्टनर या वेरीफ़ाई किए गए सर्वर को ओनरशिप ट्रांसफ़र रिक्वेस्ट के लिए कम्युनिटी टीम से बात करनी होगी. हालांकि, हमारे पार्टनर और वेरीफ़ाई किए गए सर्वर कार्यक्रम फ़िलहाल पॉज़ किए गए हैं और किसी भी रिक्वेस्ट को पूरा नहीं कर सकते."
+
+msgid "server_settings.ownership.verification_code_sent"
+msgstr "वेरिफ़िकेशन कोड भेज दिया गया."
+
+msgid "server_settings.ownership.you_didn_t_enter_the_server_name_correct"
+msgstr "आपने सर्वर का नाम सही तरह से डाला नहीं है"
+
+msgid "server_settings.people.12_hours"
+msgstr "12 घंटे"
+
+msgid "server_settings.people.24_hours"
+msgstr "24 घंटे"
+
+msgid "server_settings.people.2_hours"
+msgstr "2 घंटे"
+
+msgid "server_settings.people.6_hours"
+msgstr "6 घंटे"
+
+msgid "server_settings.people.before_searching_we_need_to_index_this_s"
+msgstr "खोज करने से पहले हमें इस सर्वर की सूची बनानी होगी. हमें थोड़ा सा समय दें."
+
+msgid "server_settings.people.bot_invite"
+msgstr "बॉट इनवाइट"
+
+msgid "server_settings.people.create_an_invite_link_anyone_can_use_to"
+msgstr "ऐसा इनवाइट लिंक क्रिएट करें, जिसका इस्तेमाल कोई भी जॉइन करने के लिए कर सके, या फ़्रेंड्स को सीधे इनवाइट करें."
+
+msgid "server_settings.people.create_invite_link"
+msgstr "इनवाइट लिंक क्रिएट करें"
+
+msgid "server_settings.people.enable_invites"
+msgstr "इनवाइट को चालू करें"
+
+msgid "server_settings.people.engaged_in_suspected_spam_activity"
+msgstr "संदिग्ध स्पैम एक्टिविटी में शामिल"
+
+msgid "server_settings.people.integration"
+msgstr "इंटीग्रेशन"
+
+msgid "server_settings.people.just_now"
+msgstr "अभी-अभी"
+
+msgid "server_settings.people.manual_verification"
+msgstr "मैनुअल वेरिफ़िकेशन"
+
 msgid "server_settings.people.more_options"
-msgstr "ज़्यादा विकल्प"
+msgstr "ज्यादा ऑप्शन"
+
+msgid "server_settings.people.no_members_match_these_search_results"
+msgstr "सर्च किए गए इन नतीजों से कोई भी मेंबर मेल नहीं खाता."
+
+msgid "server_settings.people.pause_dms"
+msgstr "DM को पॉज़ करें"
+
+msgid "server_settings.people.pause_invites"
+msgstr "इनवाइट पॉज़ करें"
+
+msgid "server_settings.people.recent_members"
+msgstr "हाल ही के मेंबर"
+
+msgid "server_settings.people.search_by_username_or_id"
+msgstr "यूज़रनेम या id से सर्च करें"
+
+msgid "server_settings.people.security_actions"
+msgstr "सिक्योरिटी एक्शन"
+
+msgid "server_settings.people.sent_excessive_dms_to_non_friend_server"
+msgstr "पिछले 24 घंटों में नॉन-फ़्रेंड सर्वर मेंबर्स को ज़्यादा DM भेजे गए"
+
+msgid "server_settings.people.sort"
+msgstr "सॉर्ट करें"
+
+msgid "server_settings.people.student_hub"
+msgstr "स्टूडेंट हब"
+
+msgid "server_settings.people.temporarily_stop_new_direct_messages_fro"
+msgstr "टेम्पररी तौर पर नए डायरेक्ट मैसेज को आपके सर्वर में मेंबर्स के बीच भेजे जाने से रोकें. फ़्रेंड्स अभी भी एक दूसरे को DM कर सकते हैं, मॉडरेटर अभी भी मेंबर्स को DM कर सकते हैं और आपके ऐप अभी भी मेंबर्स को DM कर सकते हैं."
+
+msgid "server_settings.people.temporarily_stop_new_members_from_joinin"
+msgstr "इनवाइट या वैनिटी लिंक्स के ज़रिए नए मेंबर्स को टेम्पररी तौर पर इस सर्वर को जॉइन करने से रोकें."
+
+msgid "server_settings.people.twitch_integration"
+msgstr "Twitch (इंटीग्रेशन)"
+
+msgid "server_settings.people.user_can_t_talk_in_server_until_they_cha"
+msgstr "मेंबर का नाम बदलने तक यूज़र सर्वर में बात नहीं कर सकते"
+
+msgid "server_settings.people.youtube_integration"
+msgstr "YouTube (इंटीग्रेशन)"
+
+msgid "server_settings.profile.no_inactive_channel"
+msgstr "कोई इनएक्टिव चैनल नहीं है"
+
+msgid "server_settings.profile.no_level"
+msgstr "कोई लेवल नहीं"
+
+msgid "server_settings.profile.no_system_messages"
+msgstr "कोई सिस्टम का मैसेज नहीं है"
+
+msgid "server_settings.profile.prompt_members_to_reply_to_welcome_messa"
+msgstr "मेम्बर्स को स्टिकर के साथ वेलकम मैसेज का जवाब देने के लिए कहें."
+
+msgid "server_settings.profile.remove_background"
+msgstr "बैकग्राउंड रिमूव करें"
+
+msgid "server_settings.profile.send_a_message_when_someone_boosts_this"
+msgstr "जब कोई इस सर्वर को बूस्ट करता है, तो उसे मैसेज भेजें."
+
+msgid "server_settings.profile.send_a_random_welcome_message_when_someo"
+msgstr "जब कोई इस सर्वर को जॉइन करता है, तो रैंडम वेलकम मैसेज भेजें."
+
+msgid "server_settings.profile.send_helpful_tips_for_server_setup"
+msgstr "सर्वर सेटअप करने के लिए मददगार टिप्स भेजें."
+
+msgid "server_settings.profile.server_invite_background"
+msgstr "सर्वर इनवाइट बैकग्राउंड"
+
+msgid "server_settings.profile.show_boost_progress_bar"
+msgstr "बूस्ट प्रोग्रेस बार दिखाएं"
+
+msgid "server_settings.profile.this_will_determine_whether_members_who"
+msgstr "इससे यह तय होगा कि जिन मेम्बर्स ने अपनी नोटिफिकेशन सेटिंग साफ़-साफ़ सेट नहीं की हैं, उन्हें इस सर्वर में भेजे गए हरेक मैसेज के लिए एक नोटिफिकेशन मिलेगा या नहीं."
+
+msgid "server_settings.profile.upload_background"
+msgstr "बैकग्राउंड अपलोड करें"
+
+msgid "server_settings.profile.we_recommend_an_image_of_at_least_512x51"
+msgstr "हम कम से कम 512x512 की इमेज का सुझाव देते हैं."
+
+msgid "server_settings.role_is_locked_because_it_is_a_higher_ra"
+msgstr "रोल को लॉक कर दिया गया है क्योंकि यह आपके सबसे बड़े रोल से एक रैंक ज़्यादा है."
+
+msgid "server_settings.role_is_locked_because_it_is_your_highes"
+msgstr "रोल को लॉक कर दिया गया है क्योंकि यह आपकी सबसे बड़ी रैंक का रोल है. सहायता के लिए एक बड़ी रैंक वाले या सर्वर के ओनर से पूछें."
+
+msgid "settings.accessibility"
+msgstr "एक्सेसिबिलिटी"
 
 msgid "settings.account"
-msgstr "Account"
+msgstr "अकाउंट"
+
+msgid "settings.account.account_info"
+msgstr "अकाउंट की जानकारी"
+
+msgid "settings.account.close_your_account"
+msgstr "अपने अकाउंट को बंद करें"
+
+msgid "settings.account.delete_account"
+msgstr "अकाउंट को डिलीट करें"
+
+msgid "settings.account.disable_account"
+msgstr "अकाउंट को ऑफ करें"
+
+msgid "settings.account.disable_your_account"
+msgstr "अपना अकाउंट डिसेबल करें"
+
+msgid "settings.account.hide"
+msgstr "छिपाएं"
+
+msgid "settings.account.multi_factor_authentication"
+msgstr "मल्टी-फ़ैक्टर ऑथेंटिकेशन"
+
+msgid "settings.account.password_and_security"
+msgstr "पासवर्ड और सुरक्षा"
+
+msgid "settings.account.permanently_close_your_account"
+msgstr "अपने अकाउंट को हमेशा के लिए बंद करें."
+
+msgid "settings.account.reveal"
+msgstr "बताएं"
+
+msgid "settings.account.status"
+msgstr "अकाउंट स्टेटस"
+
+msgid "settings.account.temporarily_disable_your_account"
+msgstr "कुछ समय के लिए अपना अकाउंट डिसेबल करें."
+
+msgid "settings.activity.allow_friends_to_receive_a_push_notifica"
+msgstr "आपके ऑनलाइन अपने पर अपने फ़्रेंड्स को पुश नोटिफिकेशन मिलने दें."
+
+msgid "settings.activity.allow_members_that_you_interact_with_the"
+msgstr "जिन मेंबर से आप सबसे ज़्यादा बातचीत करते हैं, उन्हें छोटे सर्वरों में आपके स्ट्रीमिंग शुरू करने पर नोटिफ़िकेशन पाने की इजाज़त दें."
+
+msgid "settings.activity.automatically_share_my_activity_when_joi"
+msgstr "सर्वर में जुड़ते ही मेरी एक्टिविटी ऑटोमैटिक तरह से शेयर करें"
+
+msgid "settings.activity.do_not_share_in_any_servers"
+msgstr "सर्वर में शेयर नहीं करें"
+
+msgid "settings.activity.server_settings_ignored_when_not_sharing"
+msgstr "शेयरिंग नहीं होने पर सर्वर सेटिंग्स इग्नोर की जाती हैं"
+
+msgid "settings.activity.share_activity_information_from_games_an"
+msgstr "मेरे द्वारा इस्तेमाल किए जाने वाले गेम और कनेक्ट किए गए ऐप्स से जुड़ी एक्टिविटी की जानकारी शेयर करें, जिसमें मेरे कब और कैसे एक्टिव होने की जानकारी शामिल है."
+
+msgid "settings.activity.share_in_all_servers"
+msgstr "सभी सर्वर में शेयर करें"
+
+msgid "settings.activity.share_in_servers_with_200_or_fewer_membe"
+msgstr "200 या कम मेंबर्स वाले सर्वर में शेयर करें"
+
+msgid "settings.activity.share_my_activity"
+msgstr "मेरी एक्टिविटी शेयर करें"
+
+msgid "settings.activity.share_when_i_come_online"
+msgstr "जब मैं ऑनलाइन आऊं तो शेयर करें"
+
+msgid "settings.activity.share_when_i_start_streaming"
+msgstr "जब मैं स्ट्रीमिंग शुरू करूं, तब शेयर करें"
+
+msgid "settings.activity.show_fewer_servers"
+msgstr "कुछ ही सर्वर दिखाएं"
+
+msgid "settings.activity.toggle_all_off"
+msgstr "सभी बंद टॉगल करें"
+
+msgid "settings.activity.toggle_all_on"
+msgstr "सभी ऑन टॉगल करें"
+
+msgid "settings.activity.what_activity_i_share"
+msgstr "मैं कौन सी एक्टिविटी शेयर करता/करती हूं"
+
+msgid "settings.activity.where_i_share_activity"
+msgstr "मैं एक्टिविटी कहां शेयर करूं"
+
+msgid "settings.activity.your_activity_is_always_shared_with_your"
+msgstr "आपकी एक्टिविटी हमेशा आपके फ़्रेंड्स के साथ शेयर होती है."
+
+msgid "settings.activity_privacy"
+msgstr "एक्टिविटी प्राइवेसी"
+
+msgid "settings.advanced.show_diagnostic_settings"
+msgstr "डायग्नोस्टिक सेटिंग्स दिखाएं"
+
+msgid "settings.appearance.app_icon"
+msgstr "ऐप आइकन"
+
+msgid "settings.appearance.chat_box"
+msgstr "चैट बॉक्स"
+
+msgid "settings.appearance.colours"
+msgstr "कलर"
+
+msgid "settings.appearance.default_themes"
+msgstr "डिफ़ॉल्ट थीम"
+
+msgid "settings.appearance.select_a_language"
+msgstr "लैंग्वेज को सलेक्ट करें"
+
+msgid "settings.appearance.show_send_message_button"
+msgstr "मैसेज भेजें बटन दिखाएं"
+
+msgid "settings.appearance.streamer_mode"
+msgstr "स्ट्रीमर मोड"
+
+msgid "settings.billing"
+msgstr "बिलिंग"
+
+msgid "settings.billing.payment_methods"
+msgstr "पेमेंट के तरीके"
+
+msgid "settings.blocked.blocked_accounts"
+msgstr "ब्लॉक किए गए अकाउंट"
+
+msgid "settings.blocked.ignore_block"
+msgstr "इग्नोर करें और ब्लॉक करें"
+
+msgid "settings.blocked.ignored_accounts"
+msgstr "इग्नोर किए गए अकाउंट"
+
+msgid "settings.camera.test_video"
+msgstr "टेस्ट की वीडियो"
+
+msgid "settings.connected_apps"
+msgstr "कनेक्ट किए गए ऐप"
+
+msgid "settings.data_privacy"
+msgstr "डेटा और प्राइवेसी"
+
+msgid "settings.data_privacy.how_discord_uses_data"
+msgstr "Discord मेरे डेटा का इस्तेमाल कैसे करता है"
+
+msgid "settings.default_keybinds.add_reaction"
+msgstr "रिएक्शन जोड़ें"
+
+msgid "settings.default_keybinds.default_keybinds"
+msgstr "डिफ़ॉल्ट कीबाइंड्स"
+
+msgid "settings.default_keybinds.drag_and_drop"
+msgstr "ड्रैग करके ड्रॉप करें"
+
+msgid "settings.default_keybinds.edit_message"
+msgstr "मैसेज को एडिट करें"
+
+msgid "settings.default_keybinds.miscellaneous"
+msgstr "मिसलेनिअस"
+
+msgid "settings.default_keybinds.navigate_forward_and_backward_in_page_hi"
+msgstr "पेज हिस्ट्री में आगे और पीछे की ओर नेविगेट करें"
 
 msgid "settings.default_keybinds.navigation"
-msgstr "मार्गदर्शक"
+msgstr "नेवीगेशन"
+
+msgid "settings.default_keybinds.open_context_menu"
+msgstr "कॉन्टेक्स्ट मेन्यू खोलें"
+
+msgid "settings.default_keybinds.show_keyboard_shortcuts_list"
+msgstr "कीबोर्ड शोर्टकट लिस्ट दिखाएं"
+
+msgid "settings.default_keybinds.start_drag_and_drop"
+msgstr "ड्रैग शुरू करें और ड्रॉप करें"
+
+msgid "settings.default_keybinds.these_shortcuts_work_when_focused_on_a_m"
+msgstr "ये शोर्टकट मैसेज पर फोकस होने पर काम करते हैं."
+
+msgid "settings.default_keybinds.toggle_emoji_picker"
+msgstr "इमोजी पिकर को टॉगल करें"
+
+msgid "settings.default_keybinds.toggle_gif_picker"
+msgstr "GIF पिकर को टॉगल करें"
+
+msgid "settings.default_keybinds.toggle_mute"
+msgstr "म्यूट करने के लिए टॉगल करें"
+
+msgid "settings.default_keybinds.toggle_quickswitcher"
+msgstr "QuickSwitcher को टॉगल करें"
+
+msgid "settings.default_keybinds.upload_a_file"
+msgstr "फ़ाइल अपलोड करें"
+
+msgid "settings.default_keybinds.voice_and_video"
+msgstr "वॉयस और वीडियो"
+
+msgid "settings.developer.developer_mode"
+msgstr "डेवलपर मोड"
+
+msgid "settings.devices.mic_test"
+msgstr "माइक टेस्ट"
+
+msgid "settings.devices.microphone_volume"
+msgstr "माइक्रोफ़ोन वॉल्यूम"
+
+msgid "settings.devices.playing_back_your_beautiful_voice"
+msgstr "आपकी मीठी आवाज़ वापस प्ले कर रहा है"
+
+msgid "settings.devices.speaker_volume"
+msgstr "स्पीकर वॉल्यूम"
+
+msgid "settings.devices.stop_testing"
+msgstr "टेस्ट करना बंद करें"
+
+msgid "settings.edit_profiles"
+msgstr "प्रोफ़ाइल्स एडिट करें"
+
+msgid "settings.editor.back_to_settings"
+msgstr "सेटिंग्स पर वापस जाएं"
+
+msgid "settings.editor.color_intensity"
+msgstr "कलर इंटेंसिटी"
+
+msgid "settings.editor.dark_mode"
+msgstr "डार्क मोड"
+
+msgid "settings.editor.gradient_direction"
+msgstr "ग्रेडिएंट डायरेक्शन"
+
+msgid "settings.editor.light_mode"
+msgstr "लाइट मोड"
 
 msgid "settings.editor.reset"
 msgstr "रीसेट करें"
 
+msgid "settings.experience"
+msgstr "एक्सपीरियंस"
+
+msgid "settings.footer.whats_new"
+msgstr "इसमें नया क्या है?"
+
+msgid "settings.games.add_game"
+msgstr "गेम ऐड करें"
+
+msgid "settings.games.added_games"
+msgstr "गेम ऐड किए गए"
+
+msgid "settings.games.current_game"
+msgstr "मौजूदा गेम"
+
+msgid "settings.games.no_games_added"
+msgstr "कोई गेम ऐड नहीं किया गया"
+
+msgid "settings.games.now_playing"
+msgstr "अब प्ले हो रहा है!"
+
+msgid "settings.games_apps"
+msgstr "गेम और ऐप"
+
+msgid "settings.general.enable_hardware_acceleration"
+msgstr "हार्डवेयर एक्सलरेशन इनेबल करें"
+
+msgid "settings.general.hardware_acceleration_is_disabled_which"
+msgstr "हार्डवेयर एक्सलरेशन डिसेबल है, जो सिस्टम परफ़ॉरमेंस और विज़ुअल क्वालिटी को खराब करता है."
+
+msgid "settings.gift_inventory.redeem_codes"
+msgstr "कोड रिडीम करें"
+
+msgid "settings.keybinds.add_a_keybind"
+msgstr "कीबाइंड को ऐड करें"
+
+msgid "settings.keybinds.custom_keybinds"
+msgstr "कस्टम कीबाइंड्स"
+
+msgid "settings.keybinds.disable_keybind"
+msgstr "कीबाइंड डिसेबल करें"
+
+msgid "settings.keybinds.edit_keybind"
+msgstr "कीबाइंड एडिट करें"
+
+msgid "settings.keybinds.enable_keybind"
+msgstr "कीबाइंड इनेबल करें"
+
+msgid "settings.keybinds.keybind"
+msgstr "कीबाइंड"
+
+msgid "settings.keybinds.keybind_action"
+msgstr "कीबाइंड एक्शन"
+
+msgid "settings.keybinds.keybinds_are_custom_keyboard_shortcuts_t"
+msgstr "कीबाइंड्स कस्टम कीबोर्ड शॉर्टकट हैं जो आपको मेन्यू पर क्लिक किए बिना Discord में खास काम करने देते हैं."
+
+msgid "settings.keybinds.remove_keybind"
+msgstr "कीबाइंड रिमूव करें"
+
+msgid "settings.keybinds.you_haven_t_added_any_custom_keybinds_ye"
+msgstr "आपने अभी तक कोई कस्टम कीबाइंड्स नहीं जोड़ा है."
+
+msgid "settings.language_time"
+msgstr "भाषा और टाइम"
+
+msgid "settings.log_out_question"
+msgstr "क्या आप वाकई में लॉग आउट करना चाहते हैं?"
+
+msgid "settings.messages.12_hour"
+msgstr "12-घंटे"
+
+msgid "settings.messages.24_hour"
+msgstr "24-घंटे"
+
+msgid "settings.messages.adjust_the_size_of_the_chat_font"
+msgstr "चैट फ़ॉन्ट का साइज़ एडजस्ट करें."
+
+msgid "settings.messages.adjust_the_spacing_between_message_group"
+msgstr "मैसेज ग्रुप के बीच स्पेसिंग एडजस्ट करें."
+
+msgid "settings.messages.always_animate"
+msgstr "हमेशा एनिमेट करें"
+
+msgid "settings.messages.always_underline_links"
+msgstr "हमेशा लिंक को अंडरलाइन करें"
+
+msgid "settings.messages.animate_on_interaction"
+msgstr "इंटरेक्शन पर एनिमेट करें"
+
+msgid "settings.messages.apply_saturation_setting_to_custom_color"
+msgstr "कस्टम कलर पर सेचुरेशन सेटिंग लागू करें"
+
+msgid "settings.messages.enable_reduced_motion"
+msgstr "गति को कम करने के लिए इनेबल करें"
+
+msgid "settings.messages.faster"
+msgstr "तेज"
+
+msgid "settings.messages.in_names"
+msgstr "नाम में"
+
+msgid "settings.messages.make_links_stand_out_more"
+msgstr "लिंक को और ज़्यादा अलग दिखाएं."
+
+msgid "settings.messages.minimum_notification_duration"
+msgstr "नोटिफ़िकेशन का न्यूनतम समय"
+
+msgid "settings.messages.never_animate"
+msgstr "कभी एनिमेट न करें"
+
+msgid "settings.messages.play_animated_emoji"
+msgstr "एनिमेटेड इमोजी चलाएं"
+
+msgid "settings.messages.play_sticker_animations"
+msgstr "स्टिकर एनिमेशन प्ले करें"
+
+msgid "settings.messages.reduced_motion"
+msgstr "मोशन घटाना"
+
+msgid "settings.messages.saturation"
+msgstr "सेचुरेशन"
+
+msgid "settings.messages.show_embeds_and_link_previews"
+msgstr "एम्बेड्स और लिंक प्रीव्यू दिखाएं"
+
+msgid "settings.messages.show_emoji_reactions"
+msgstr "इमोजी रिएक्शन दिखाएं"
+
+msgid "settings.messages.show_image_descriptions"
+msgstr "इमेज डिस्क्रिप्शन दिखाएं"
+
+msgid "settings.messages.show_on_off_indicators"
+msgstr "ऑन/ऑफ़ इंडिकेटर दिखाएं"
+
+msgid "settings.messages.slower"
+msgstr "धीमा"
+
+msgid "settings.messages.space_between_message_groups"
+msgstr "मैसेज ग्रुप के बीच में स्पेस"
+
+msgid "settings.messages.spacious"
+msgstr "बड़ा"
+
+msgid "settings.messages.text_readability"
+msgstr "टेक्स्ट रीडेबिलिटी"
+
+msgid "settings.messages.text_size_in_chat"
+msgstr "चैट में टेक्स्ट साइज़"
+
+msgid "settings.messages.time_format"
+msgstr "टाइम फ़ॉर्मेट"
+
+msgid "settings.messages.visual_density"
+msgstr "विज़ुअल डेंसिटी"
+
+msgid "settings.messages.what_happened_to_all_the_beans"
+msgstr "सभी बीन्स का क्या हुआ"
+
 msgid "settings.messages.zoom_level"
 msgstr "ज़ूम लेवल"
+
+msgid "settings.messaging.all_servers"
+msgstr "सभी सर्वर"
+
+msgid "settings.messaging.allow_dms_and_friend_requests_from_other"
+msgstr "इस सर्वर में दूसरे मेंबर्स से DM और फ़्रेंड रिक्वेस्ट की अनुमति दें"
+
+msgid "settings.messaging.allow_dms_and_friend_requests_from_other_2"
+msgstr "दूसरे सर्वर मेंबर्स से DM और फ़्रेंड रिक्वेस्ट की अनुमति दें"
+
+msgid "settings.messaging.allow_dms_from_other_members_in_this_ser"
+msgstr "इस सर्वर में दूसरे मेंबर से DM की अनुमति दें"
+
+msgid "settings.messaging.allow_friend_requests_from"
+msgstr "...से फ़्रेंड रिक्वेस्ट की अनुमति दें"
+
+msgid "settings.messaging.authorised_apps"
+msgstr "ऑथराइज़्ड ऐप"
+
+msgid "settings.messaging.automatically_filter_suspected_spam_mess"
+msgstr "शक पैदा करने वाले स्पैम मैसेज को अपने-आप फ़िल्टर करें"
+
+msgid "settings.messaging.connected_games"
+msgstr "कनेक्ट किए गए गेम"
+
+msgid "settings.messaging.content_filters"
+msgstr "कॉन्टेंट फ़िल्टर"
+
+msgid "settings.messaging.control_who_can_send_you_friend_requests"
+msgstr "कंट्रोल करें कि कौन आपको फ़्रेंड रिक्वेस्ट भेज सकता है और वो कैसे दिखेंगी."
+
+msgid "settings.messaging.direct_message_dm_permissions"
+msgstr "डायरेक्ट मैसेज (DM) परमिशन"
+
+msgid "settings.messaging.direct_messages_and_friend_requests"
+msgstr "डायरेक्ट मैसेज और फ़्रेंड रिक्वेस्ट"
+
+msgid "settings.messaging.discord_can_filter_out_some_messages_tha"
+msgstr "Discord कुछ ऐसे मैसेज फ़िल्टर कर सकता है जिनमें स्पैम होता है. ये मैसेज आपके स्पैम इनबॉक्स में चले जाते हैं."
+
+msgid "settings.messaging.do_you_want_to_also_apply_this_change_to"
+msgstr "क्या आप इस बदलाव को अपने सभी मौजूदा सर्वर पर भी लागू करना चाहते हैं? आप हर सर्वर के सेटिंग पेज पर जाकर उस सर्वर के लिए DM को बंद भी कर सकते हैं."
+
+msgid "settings.messaging.do_you_want_to_also_apply_this_change_to_2"
+msgstr "क्या आप इस बदलाव को अपने सभी मौजूदा सर्वर पर भी लागू करना चाहते हैं? आप हर सर्वर के सेटिंग पेज पर जाकर उस सर्वर के लिए मैसेज रिक्वेट्स बंद भी कर सकते हैं."
+
+msgid "settings.messaging.don_t_filter_spam"
+msgstr "स्पैम फ़िल्टर न करें"
+
+msgid "settings.messaging.everyone"
+msgstr "सभी"
+
+msgid "settings.messaging.filter_all_spam"
+msgstr "सभी स्पैम फ़िल्टर करें"
+
+msgid "settings.messaging.filter_messages_from_non_friends_recomme"
+msgstr "नॉन-फ़्रेंड्स के मैसेज फ़िल्टर करें (सुझाया गया)"
+
+msgid "settings.messaging.filter_messages_from_server_members_you"
+msgstr "आप जिन सर्वर मेंबर्स को नहीं जानते हैं उनके मैसेज फ़िल्टर करें."
+
+msgid "settings.messaging.friend_of_friends"
+msgstr "फ़्रेंड्स के फ़्रेंड"
+
+msgid "settings.messaging.friend_request_permissions"
+msgstr "फ्रेंड रिक्वेस्ट परमिशन"
+
+msgid "settings.messaging.manage_your_games_in_authorised_apps"
+msgstr "ऑथराइज़्ड ऐप में अपने गेम मैनेज करें"
+
+msgid "settings.messaging.message_requests_2"
+msgstr "मैसेज रिक्वेस्ट"
+
+msgid "settings.messaging.messaging_in_connected_games"
+msgstr "कनेक्टेड गेम्स में मैसेजिंग"
 
 msgid "settings.messaging.no"
 msgstr "नहीं"
 
+msgid "settings.messaging.server_members"
+msgstr "सर्वर मेंबर"
+
+msgid "settings.messaging.server_members_can_only_send_you_friend"
+msgstr "सर्वर मेंबर्स आपको सिर्फ़ उन्हीं सर्वरों से फ़्रेंड रिक्वेस्ट भेज सकते हैं, जहां आपने डायरेक्ट मैसेज की अनुमति भी दी हुई है."
+
+msgid "settings.messaging.server_privacy"
+msgstr "सर्वर प्राइवेसी"
+
+msgid "settings.messaging.spam_filters"
+msgstr "स्पैम फ़िल्टर"
+
 msgid "settings.messaging.yes"
 msgstr "हां"
+
+msgid "settings.messaging_permissions"
+msgstr "मैसेजिंग परमिशन्स"
 
 msgid "settings.messengers.code"
 msgstr "कोड"
 
+msgid "settings.nitro"
+msgstr "Nitro"
+
+msgid "settings.notifications.badges"
+msgstr "बैज"
+
+msgid "settings.notifications.enable_desktop_notifications"
+msgstr "डेस्कटॉप नोटिफिकेशन इनैबल करें"
+
+msgid "settings.notifications.enable_taskbar_flashing"
+msgstr "टास्कबार फ्लैशिंग ऑन करें"
+
+msgid "settings.notifications.enable_unread_message_badge"
+msgstr "न पढ़े गए मैसेज बैज ऑन करें"
+
+msgid "settings.notifications.friends_come_online"
+msgstr "फ़्रेंड्स ऑनलाइन आते हैं"
+
+msgid "settings.notifications.hide_advanced_notification_settings"
+msgstr "एडवांस्ड नोटिफ़िकेशन सेटिंग छिपाएं"
+
+msgid "settings.notifications.mobile_notification_delay"
+msgstr "मोबाइल नोटिफ़िकेशन डिले"
+
+msgid "settings.notifications.show_advanced_notification_settings"
+msgstr "एडवांस्ड नोटिफ़िकेशन सेटिंग दिखाएं"
+
+msgid "settings.notifications.shows_a_red_badge_on_the_app_icon_when_y"
+msgstr "आपके पास न पढ़े गए मैसेज होने पर ऐप आइकन पर लाल बैज दिखाता है."
+
+msgid "settings.plugins.installed"
+msgstr "इंस्टॉल किया गया"
+
+msgid "settings.profile.advanced_mode_give_me_all_the_buttons_an"
+msgstr "एडवांस मोड: मुझे सभी बटन और डायल दें!"
+
+msgid "settings.profile.automatic_gain_control"
+msgstr "ऑटोमेटिक गेन कंट्रोल"
+
+msgid "settings.profile.automatically_adjust_microphone_volume_t"
+msgstr "आवाज़ को साफ़ और बिना कम ज़्यादा हुए सुनने के लिए माइक्रोफ़ोन का वॉल्यूम ऑटोमैटिक तरीके से एडजस्ट करें."
+
+msgid "settings.profile.bypass_system_audio_input_processing"
+msgstr "बाईपास सिस्टम ऑडियो इनपुट प्रोसेसिंग"
+
+msgid "settings.profile.controls_how_much_sound_discord_transmits"
+msgstr "ये कंट्रोल करता है कि Discord आपके माइक से कितनी साउंड ट्रांसमिट करता है."
+
+msgid "settings.profile.echo_cancellation"
+msgstr "इको कैंसलेशन"
+
+msgid "settings.profile.hide_advanced_voice_settings"
+msgstr "एडवांस्ड वॉयस सेटिंग्स छिपाएं"
+
+msgid "settings.profile.input_profile"
+msgstr "इनपुट प्रोफ़ाइल"
+
+msgid "settings.profile.input_sensitivity"
+msgstr "इनपुट सेन्सिटिविटी"
+
+msgid "settings.profile.noise_suppression"
+msgstr "नॉइज़ सप्रेस करना"
+
+msgid "settings.profile.pure_audio_open_mic_with_no_processing"
+msgstr "सिर्फ़ ऑडियो: बिना प्रोसेसिंग के माइक खोलें"
+
+msgid "settings.profile.push_to_talk_keybind"
+msgstr "पुश टू टॉक कीबाइंड"
+
+msgid "settings.profile.show_advanced_voice_settings"
+msgstr "एडवांस्ड वॉयस सेटिंग दिखाएं"
+
+msgid "settings.profile.studio"
+msgstr "स्टूडियो"
+
+msgid "settings.profile.voice_isolation"
+msgstr "वॉयस आइसोलेशन"
+
+msgid "settings.registered_games"
+msgstr "रज़िस्टर्ड गेम्स"
+
+msgid "settings.soundboard.choose_a_server"
+msgstr "एक सर्वर चुनें"
+
+msgid "settings.soundboard.soundboard_volume"
+msgstr "साउंडबोर्ड वॉल्यूम"
+
+msgid "settings.soundboard.the_sound_used_has_been_removed_from_the"
+msgstr "इस्तेमाल किया गया साउंड उसके असली सर्वर से हटा दिया गया है. कोई और साउंड चुनें."
+
+msgid "settings.sounds.disable_all_notification_sounds"
+msgstr "नोटिफ़िकेशन से जुड़े सभी साउंड बंद करें"
+
+msgid "settings.sounds.enable_disable_sounds_for_new_messages_a"
+msgstr "नए मैसेज और इनकमिंग कॉल्स के लिए साउंड ऑन/ऑफ़ करें."
+
+msgid "settings.sounds.incoming_ring"
+msgstr "इनकमिंग रिंग"
+
+msgid "settings.sounds.new_message"
+msgstr "नया मैसेज"
+
+msgid "settings.sounds.stream_started"
+msgstr "स्ट्रीम शूरू हो गई"
+
+msgid "settings.sounds.stream_stopped"
+msgstr "स्ट्रीम रोकी गई"
+
+msgid "settings.sounds.user_join"
+msgstr "यूज़र ने जॉइन किया"
+
+msgid "settings.sounds.user_leave"
+msgstr "यूज़र ने छोड़ दिया"
+
+msgid "settings.sounds.viewer_join"
+msgstr "व्यूअर ने जॉइन किया"
+
+msgid "settings.sounds.viewer_leave"
+msgstr "व्यूअर ने छोड़ दिया"
+
+msgid "settings.sounds.volume"
+msgstr "वॉल्यूम"
+
+msgid "settings.streaming.allows_others_to_see_a_preview_of_your_s"
+msgstr "दूसरों को जॉइन करने से पहले आपकी स्ट्रीम का एक प्रीव्यू देखने की इजाज़त देता है."
+
+msgid "settings.streaming.show_stream_previews"
+msgstr "स्ट्रीम प्रीव्यू दिखाएं"
+
 msgid "settings.system"
 msgstr "सिस्टम"
+
+msgid "settings.view.make_discord_yours_only_with_nitro"
+msgstr "Discord को अपना बना लें. सिर्फ़ Nitro के साथ."
+
+msgid "settings.view.preview_theme"
+msgstr "थीम का प्रीव्यू"
+
+msgid "settings.voice_video"
+msgstr "वॉयस और वीडियो"
+
+msgid "sidebar.dms.official"
+msgstr "ऑफ़िशियल"
+
+msgid "sidebar.top.boost_goal"
+msgstr "बूस्ट गोल"
+
+msgid "sidebar.top.channels_and_roles"
+msgstr "चैनल्स और रोल्स"
+
+msgid "sidebar.voice.connected_on_another_client"
+msgstr "दूसरे क्लाइंट पर कनेक्ट किया गया है"
+
+msgid "signin.account_disabled"
+msgstr "अकाउंट बंद हो गया है"
+
+msgid "signin.account_scheduled_for_deletion"
+msgstr "अकाउंट डिलीट करने के लिए शेड्यूल किया गया"
+
+msgid "signin.check_your_phone"
+msgstr "अपना फ़ोन को चेक करें!"
+
+msgid "signin.email_or_phone"
+msgstr "ईमेल या फ़ोन नंबर"
+
+msgid "signin.enter_2fa_verification_code"
+msgstr "2FA वेरिफ़िकेशन कोड एंटर करें"
+
+msgid "signin.field_required"
+msgstr "ये फ़ील्ड भरना ज़रूरी है."
+
+msgid "signin.forgot_your_password"
+msgstr "क्या आप पासवर्ड भूल गए हैं?"
+
+msgid "signin.log_in_with_qr_code"
+msgstr "QR कोड से लॉग इन करें"
+
+msgid "signin.multi_factor_authentication"
+msgstr "मल्टी-फ़ैक्टर ऑथेंटिकेशन"
+
+msgid "signin.need_an_account"
+msgstr "आपको अकाउंट की ज़रूरत है?"
+
+msgid "signin.not_me_start_over"
+msgstr "मैं नहीं हूं, दोबारा स्टार्ट करें"
+
+msgid "signin.or_sign_in_with_a_passkey"
+msgstr "या पासकी के साथ साइन इन करें"
+
+msgid "signin.password"
+msgstr "पासवर्ड"
+
+msgid "signin.register"
+msgstr "रजिस्टर करें"
+
+msgid "signin.restore_account"
+msgstr "अकाउंट को रीस्टोर करें"
+
+msgid "signin.so_excited_to_see_you_again"
+msgstr "हम आपको फिर से देखने के लिए बहुत खुश हैं!"
+
+msgid "signin.use_a_backup_code"
+msgstr "बैकअप कोड इस्तेमाल करें"
+
+msgid "signin.use_a_code_sent_to_your_phone"
+msgstr "अपने फ़ोन पर भेजे गए कोड का इस्तेमाल करें"
+
+msgid "signin.welcome_back"
+msgstr "आपका फिर से स्वागत है!"
+
+msgid "spelling.add_to_dictionary"
+msgstr "डिक्शनरी में जोड़ें"
+
+msgid "standard_theme.ash"
+msgstr "ऐश"
+
+msgid "status.dnd_description"
+msgstr "आपको डेस्कटॉप पर नोटिफ़िकेशन नहीं मिलेगी"
+
+msgid "status.do_not_disturb"
+msgstr "डिस्टर्ब न करें"
+
+msgid "status.for_15_minutes"
+msgstr "15 मिनट के लिए"
+
+msgid "status.for_1_hour"
+msgstr "1 घंटे के लिए"
+
+msgid "status.for_24_hours"
+msgstr "24 घंटे के लिए"
+
+msgid "status.for_3_days"
+msgstr "3 दिन के लिए"
+
+msgid "status.for_8_hours"
+msgstr "8 घंटे के लिए"
+
+msgid "status.forever"
+msgstr "हमेशा"
+
+msgid "status.idle"
+msgstr "एक्टिव नहीं"
+
+msgid "status.invisible"
+msgstr "इनविजिबल"
+
+msgid "status.invisible_description"
+msgstr "आप ऑफ़लाइन दिखाई देंगे"
+
+msgid "status.playing"
+msgstr "खेल रहे हैं"
 
 msgid "status.today"
 msgstr "आज"
 
+msgid "status.user_settings"
+msgstr "यूज़र सेटिंग"
+
+msgid "switcher.1_week"
+msgstr "1 हफ्ता"
+
+msgid "switcher.2_weeks"
+msgstr "2 हफ़्ते"
+
+msgid "switcher.3_days"
+msgstr "3 दिन"
+
+msgid "switcher.add_another_answer"
+msgstr "एक और जवाब ऐड करें"
+
+msgid "switcher.allow_multiple_answers"
+msgstr "एक से ज़्यादा जवाब की अनुमति दें"
+
+msgid "switcher.create_a_poll"
+msgstr "पोल क्रिएट करें"
+
+msgid "switcher.previous_channels"
+msgstr "पिछले चैनल"
+
+msgid "switcher.what_question_do_you_want_to_ask"
+msgstr "आप क्या सवाल पूछना चाहते हैं?"
+
+msgid "switcher.where_would_you_like_to_go"
+msgstr "आप कहाँ जाना चाहेंगे?"
+
+msgid "tag_card.private_server"
+msgstr "प्राइवेट सर्वर"
+
+msgid "tag_card.the_server_has_limited_who_can_see_this"
+msgstr "सर्वर ने ये सीमित कर दिया है कि इस प्रोफ़ाइल को कौन देख सकता है."
+
+msgid "tag_card.unable_to_load_server_profile"
+msgstr "सर्वर प्रोफ़ाइल लोड नहीं कर सके"
+
+msgid "tag_card.unknown_server"
+msgstr "अनजान सर्वर"
+
+msgid "thread.any_changes_you_made_will_be_lost_if_you"
+msgstr "अगर आप अभी बाहर निकल गए, तो आपके किए हुए बदलाव नहीं रहेंगे."
+
+msgid "thread.are_you_sure_you_want_to_go"
+msgstr "क्या आप वाकई जाना चाहते हैं?"
+
+msgid "thread.back_to_editing"
+msgstr "एडिटिंग पर वापस जाएं"
+
+msgid "thread.enter_a_message_to_start_the_conversatio"
+msgstr "बात-चीत शुरू करने के लिए मैसेज लिखें!"
+
+msgid "thread.exit"
+msgstr "बाहर निकलें"
+
+msgid "thread.new_thread"
+msgstr "नया थ्रेड"
+
+msgid "thread.only_people_you_invite_and_moderators_ca"
+msgstr "आपके द्वारा इनवाइट किए गए लोग और मॉडरेटर्स ही इस थ्रेड को देख सकते हैं"
+
+msgid "thread.private_thread"
+msgstr "प्राइवेट थ्रेड"
+
+msgid "timeline.view.jump_to_original_message"
+msgstr "ओरिजनल मैसेज पर जाएं"
+
+msgid "timeline.view.jump_to_present"
+msgstr "प्रेज़ेंट करने के लिए जंप करें"
+
+msgid "timeline.view.this_is_the_beginning_of_this_server"
+msgstr "यह इस सर्वर की शुरुआत है."
+
+msgid "timeline.view.you_are_viewing_a_reply"
+msgstr "आप एक जवाब देख रहे हैं."
+
+msgid "timeline.view.you_re_viewing_older_messages"
+msgstr "आप पुराने मैसेज देख रहे हैं"
+
 msgid "uploads.got_it"
 msgstr "समझ लिया"
+
+msgid "uploads.you_can_add_comments_before_uploading"
+msgstr "अपलोड करने से पहले आप कमैंट्स ऐड कर सकते है."
+
+msgid "window_bar.help"
+msgstr "सहायता"
+
+msgid "window_bar.inbox"
+msgstr "इनबॉक्स"
+
+msgid "window_bar.jump_to_message"
+msgstr "मैसेज पर जाएं"
+
+msgid "window_bar.mark_all_as_read"
+msgstr "रीड किए गए के तौर पर मार्क करें?"
+
+msgid "window_bar.unreads"
+msgstr "पढ़े नहीं गए मैसेज"

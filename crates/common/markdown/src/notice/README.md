@@ -56,3 +56,5 @@ Discord's client shows large.
 #### `ends_in_text`
 
 Whether part `index` is the body's last and is text a word can follow.
+
+`title.rs` : `poll_title`, la question d'un sondage clos coupée à 50 caractères comme le web.

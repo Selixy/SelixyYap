@@ -3,7 +3,7 @@ use selixyyap_chat::{ChatContext, people::Avatar};
 use selixyyap_core::i18n::{self, tr};
 use selixyyap_gpui_kit::{Glyph, Icon, color, metrics, theme};
 
-use super::Scene;
+use super::{Scene, guild::server_intro};
 use crate::timeline::model::Intro;
 
 const FACE: f32 = 80.0;
@@ -61,6 +61,9 @@ fn sentence(intro: &Intro, empty: bool) -> String {
 
 pub(in crate::timeline::view) fn start(scene: &Scene, empty: bool, cx: &App) -> AnyElement {
     let intro = &scene.marks.intro;
+    if let Some(name) = intro.guild.as_deref() {
+        return server_intro(name, cx);
+    }
     let theme = theme(cx);
     div()
         .flex()

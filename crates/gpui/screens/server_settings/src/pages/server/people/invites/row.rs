@@ -2,7 +2,7 @@
 
 use gpui::{
     AnyElement, FontWeight, InteractiveElement, IntoElement, ParentElement, SharedString, Styled,
-    div, px,
+    div, prelude::FluentBuilder, px,
 };
 use selixyyap_core::{
     application::{Action, InviteInput},
@@ -15,17 +15,17 @@ use selixyyap_server_settings::{INVITE_COLUMNS, countdown};
 
 use crate::{
     common::{Ui, avatar, line, reveal},
-    pages::server::people::table::{ROW, column, columns, role_chip, text_cell},
+    pages::server::people::table::{column, role_chip},
 };
 
 const FACE: f32 = 24.0;
+const ROW_HEIGHT: f32 = 62.0;
+pub(super) const INVITE_GAP: f32 = 20.0;
+pub(super) const REVOKE_SLOT: f32 = metrics::ICON_SMALL + metrics::SPACE_XS;
 
 fn who(ui: Ui<'_>, index: usize, listed: &ServerInvite) -> AnyElement {
     let (name, picture) = listed.inviter.as_ref().map_or(("", ""), |inviter| {
-        (
-            inviter.username.as_deref().unwrap_or(&inviter.name),
-            inviter.avatar.as_str(),
-        )
+        (inviter.name.as_str(), inviter.avatar.as_str())
     });
     let names = div()
         .flex()
@@ -35,22 +35,38 @@ fn who(ui: Ui<'_>, index: usize, listed: &ServerInvite) -> AnyElement {
             div()
                 .truncate()
                 .text_size(px(metrics::TEXT_SIZE))
-                .font_weight(FontWeight::SEMIBOLD)
+                .font_weight(FontWeight::NORMAL)
                 .child(SharedString::from(name.to_owned())),
         )
         .child(
             div()
                 .truncate()
                 .text_size(px(metrics::TIME_TEXT_SIZE))
-                .text_color(ui.ink(|theme| theme.secondary))
+                .text_color(ui.ink(|theme| theme.text))
                 .child(SharedString::from(listed.channel.clone())),
         );
     column(INVITE_COLUMNS[0].1)
+        .mr(px(INVITE_GAP / 2.0))
         .child(
             line()
                 .child(avatar(ui, ("invite-face", index), (picture, name), FACE))
                 .child(names),
         )
+        .into_any_element()
+}
+
+fn mono_cell(
+    ui: Ui<'_>,
+    words: String,
+    mono: Option<&SharedString>,
+    share: u16,
+) -> AnyElement {
+    column(share)
+        .mx(px(INVITE_GAP / 2.0))
+        .text_size(px(metrics::SMALL_TEXT_SIZE))
+        .text_color(ui.ink(|theme| theme.text))
+        .when_some(mono.cloned(), |cell, family| cell.font_family(family))
+        .child(div().min_w_0().truncate().child(words))
         .into_any_element()
 }
 
@@ -61,7 +77,7 @@ fn revoke(ui: Ui<'_>, index: usize, listed: &ServerInvite, group: &SharedString)
         .send(move || Action::Invites(InviteInput::Revoke(code.clone())));
     reveal(
         group,
-        IconButton::new(("invite-revoke", index), Icon::X)
+        IconButton::new(("invite-revoke", index), Icon::CircleX)
             .size(ButtonSize::Sm)
             .tooltip(tr("common.remove"))
             .on_click(press),
@@ -73,37 +89,49 @@ pub(super) fn invite_row(
     ui: Ui<'_>,
     index: usize,
     listed: &ServerInvite,
-    (roles, paused): (&[ServerRole], bool),
+    (roles, paused, mono): (&[ServerRole], bool, Option<&SharedString>),
 ) -> AnyElement {
     let uses = if listed.max_uses > 0 {
         format!("{}/{}", listed.uses, listed.max_uses)
     } else {
         listed.uses.to_string()
     };
-    let size = metrics::SMALL_TEXT_SIZE;
-    let ink = ui.ink(|theme| theme.text);
-    let cells = vec![
-        who(ui, index, listed),
-        text_cell(listed.code.clone(), (size, ink), INVITE_COLUMNS[1].1),
-        text_cell(uses, (size, ink), INVITE_COLUMNS[2].1),
-        text_cell(
-            countdown(listed.expires, clock::now_ms() / 1000),
-            (size, ink),
-            INVITE_COLUMNS[3].1,
-        ),
-        column(INVITE_COLUMNS[4].1)
-            .children(role_chip(ui, &listed.roles, roles))
-            .into_any_element(),
-    ];
     let group = SharedString::from(format!("invite-{index}"));
     let end = revoke(ui, index, listed, &group);
     let hover = ui.ink(|theme| theme.row_hover);
-    let row = columns(cells, Some(end))
+    let row = div()
+        .flex()
+        .flex_row()
+        .items_center()
+        .w_full()
         .id(("invite", index))
         .group(group)
-        .h(px(ROW))
-        .rounded(px(metrics::RADIUS_SM))
-        .hover(move |style| style.bg(hover));
+        .h(px(ROW_HEIGHT))
+        .border_b(px(metrics::BORDER))
+        .border_color(ui.ink(|theme| theme.line))
+        .hover(move |style| style.bg(hover))
+        .child(who(ui, index, listed))
+        .child(mono_cell(ui, listed.code.clone(), mono, INVITE_COLUMNS[1].1))
+        .child(mono_cell(ui, uses, mono, INVITE_COLUMNS[2].1))
+        .child(mono_cell(
+            ui,
+            countdown(listed.expires, clock::now_ms() / 1000),
+            mono,
+            INVITE_COLUMNS[3].1,
+        ))
+        .child(
+            column(INVITE_COLUMNS[4].1)
+                .mx(px(INVITE_GAP / 2.0))
+                .children(role_chip(ui, &listed.roles, roles)),
+        )
+        .child(
+            div()
+                .flex()
+                .flex_none()
+                .justify_end()
+                .w(px(REVOKE_SLOT))
+                .child(end),
+        );
     if paused {
         row.opacity(metrics::MUTED_OPACITY).into_any_element()
     } else {

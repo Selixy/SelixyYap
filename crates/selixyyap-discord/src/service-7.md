@@ -80,12 +80,12 @@ Drops this account's kept profiles, so they're fetched afresh: in
 
 ## `Discord::kept_frame`
 
-The layers of the profile frame sold as `sku`, if they were asked
+The profile frame sold as `sku`, if it was asked
 for already: `Some(None)` for a SKU that isn't a frame.
 
 ## `Discord::profile_frame`
 
-The layers of the profile frame sold as `sku`, from the shop's
+The profile frame sold as `sku`, from the shop's
 `GET /collectibles-products/{sku}`, asked for once and kept. None for
 a SKU that isn't one.
 

@@ -12,7 +12,7 @@ pub enum Ink {
 pub enum Ground {
     None,
     Tint(f32),
-    Panel,
+    Code,
     Cover,
 }
 
@@ -26,8 +26,8 @@ pub struct Spec {
 }
 
 const MENTION_TINT: f32 = 0.16;
-const MENTION_RADIUS: f32 = 4.0;
-const CODE_RADIUS: f32 = 3.0;
+const MENTION_RADIUS: f32 = 3.0;
+const CODE_RADIUS: f32 = 4.0;
 const SPOILER_RADIUS: f32 = 3.0;
 const INLINE_PAD_X: f32 = 2.0;
 
@@ -46,7 +46,7 @@ impl Class {
             },
             Class::Code => Spec {
                 ink: Ink::Text,
-                ground: Ground::Panel,
+                ground: Ground::Code,
                 radius: CODE_RADIUS,
                 pad_x: INLINE_PAD_X,
                 pad_y: 0.0,

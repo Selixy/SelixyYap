@@ -1,18 +1,19 @@
-use std::sync::Arc;
+use std::{cell::Cell, rc::Rc, sync::Arc, time::Duration};
 
 use gpui::{
-    Corners, Div, ElementId, InteractiveElement, ObjectFit, ParentElement, RenderImage, Stateful,
-    Styled, canvas, div, px,
+    Animation, AnimationExt, Corners, Div, ElementId, HitboxBehavior, InteractiveElement,
+    IntoElement, MouseMoveEvent, ObjectFit, ParentElement, RenderImage, Stateful, Styled, canvas,
+    div, ease_in_out, px,
 };
-use selixyyap_chat::{Playback, moving_with};
 use selixyyap_core::{application::ProfileView, chat::EffectAnimation};
-use selixyyap_gpui_kit::metrics;
+use selixyyap_gpui_kit::{Playback, animated_with, metrics};
 use selixyyap_profile::{EFFECT_FADED, layer_origin, layer_shown, time_of, wait_for_change};
 
 use super::run::{Run, arm};
 use crate::people::profile::SheetLook;
 
 pub const SHEET: &str = "profile-sheet";
+const FADE: Duration = Duration::from_millis(600);
 
 fn placed(
     id: impl Into<ElementId>,
@@ -32,10 +33,49 @@ fn placed(
     } else {
         Corners::all(px(0.))
     };
-    let mut layer = div().absolute().left(px(at.0 as f32)).top(px(at.1 as f32)).w_full();
+    let mut layer = div()
+        .absolute()
+        .left(px(at.0 as f32))
+        .top(px(at.1 as f32))
+        .w_full();
     let ratio = i32::from(size.width) as f32 / i32::from(size.height).max(1) as f32;
     layer.style().aspect_ratio = Some(ratio);
-    layer.child(moving_with(id, image, ObjectFit::Fill, corners, playback))
+    layer.child(animated_with(id, image, ObjectFit::Fill, corners, playback))
+}
+
+fn faded(layers: Div, hovered: Rc<Cell<Option<bool>>>) -> Div {
+    let state = hovered.get();
+    let watch = canvas(
+        |bounds, window, _| window.insert_hitbox(bounds, HitboxBehavior::Normal),
+        move |_, hitbox, window, _| {
+            window.on_mouse_event(move |_: &MouseMoveEvent, phase, window, _| {
+                let over = hitbox.is_hovered(window);
+                if phase.bubble() && over != hovered.get().unwrap_or(false) {
+                    hovered.set(Some(over));
+                    window.refresh();
+                }
+            });
+        },
+    )
+    .absolute()
+    .size_full();
+    let layers = match state {
+        None => layers.into_any_element(),
+        Some(over) => {
+            let (from, to) = if over {
+                (1.0, EFFECT_FADED)
+            } else {
+                (EFFECT_FADED, 1.0)
+            };
+            let fade = Animation::new(FADE).with_easing(ease_in_out);
+            layers
+                .with_animation(("effect-fade", usize::from(over)), fade, move |layers, done| {
+                    layers.opacity(from + (to - from) * done)
+                })
+                .into_any_element()
+        }
+    };
+    div().size_full().child(watch).child(layers)
 }
 
 pub fn effect_overlay(
@@ -54,8 +94,7 @@ pub fn effect_overlay(
         .top_0()
         .left_0()
         .size_full()
-        .overflow_hidden()
-        .group_hover(SHEET, |style| style.opacity(EFFECT_FADED));
+        .overflow_hidden();
     if !look.cosmetics.moving {
         *run = None;
         if effect.animation == EffectAnimation::Intermittent && !look.silent {
@@ -66,12 +105,12 @@ pub fn effect_overlay(
             origin: None,
             plays: 0,
         };
+        let overlay = overlay.group_hover(SHEET, |style| style.opacity(EFFECT_FADED));
         return Some(overlay.child(placed("effect-still", image, (0, 0), still)));
     }
-    let ready = effect
-        .layers
-        .iter()
-        .fold(true, |ready, layer| pictures.get(&layer.src).is_some() && ready);
+    let ready = effect.layers.iter().fold(true, |ready, layer| {
+        pictures.get(&layer.src).is_some() && ready
+    });
     if !ready {
         *run = None;
         return None;
@@ -92,7 +131,12 @@ pub fn effect_overlay(
                 origin: Some(layer_origin(layer, run.began, time)),
                 plays: pictures.plays(&layer.src),
             };
-            Some(placed(("effect-layer", index), image, (layer.x, layer.y), playback))
+            Some(placed(
+                ("effect-layer", index),
+                image,
+                (layer.x, layer.y),
+                playback,
+            ))
         });
     let waker = run.waker();
     let tick = wait_for_change(effect, run.began).map(|wait| {
@@ -103,5 +147,6 @@ pub fn effect_overlay(
         .w(px(0.))
         .h(px(0.))
     });
-    Some(overlay.children(shown).children(tick))
+    let layers = div().relative().size_full().children(shown);
+    Some(overlay.child(faded(layers, Rc::clone(&run.hovered))).children(tick))
 }

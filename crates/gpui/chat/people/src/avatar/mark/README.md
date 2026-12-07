@@ -9,9 +9,9 @@ La marque dans le coin d'un avatar.
 - `status.rs` : `status_mark`, en ligne, inactif, occupé et hors ligne ;
   `presence_glyph`, la même pastille seule, sans anneau, devant une entrée de menu.
 - `logo.rs` : `logo_mark`, le logo d'une messagerie à la place de la pastille,
-  et `set_logos`.
+  lu parmi les images récupérées (`fetched_file` du kit).
 
 ## Comment
 
-La fenêtre appelle `set_logos` avec le dossier `logos/` des données. Sans
+La fenêtre donne au kit le dossier `logos/` des données (`set_fetched`). Sans
 fichier `<messagerie>.svg` ou `.png`, la marque est l'initiale de la messagerie.

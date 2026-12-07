@@ -3,14 +3,467 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language: lt\n"
 
+msgid "Add Reactions"
+msgstr "Pridėti Reakcijas"
+
+msgid "Administrator"
+msgstr "Administratorius"
+
+msgid "Advanced Permissions"
+msgstr "Išplėstiniai leidimai"
+
+msgid "Allow members to change this server's name, switch regions, view all invites, add apps to this server and create and update AutoMod rules."
+msgstr "Nariams leidžiama keisti šio serverio pavadinimą, sukeisti regionus, peržiūrėti visus kvietimus, į šį serverį įtraukti programėlių ir atnaujinti AutoMod taisykles."
+
+msgid "Allow members to create invite-only threads in this channel."
+msgstr "Liesti nariams kurti tik su pakvietimu pasiekiamas gijas šiame kanale."
+
+msgid "Allow members to create invite-only threads."
+msgstr "Liesti nariams kurti tik su pakvietimu pasiekiamas gijas."
+
+msgid "Allow members to create threads that everyone in a channel can view."
+msgstr "Leisti nariams kurti gijas, kurias matys kiekvienas kanalo dalyvis."
+
+msgid "Allow members to create threads that everyone in this channel can view."
+msgstr "Leisti nariams kurti gijas, kurias matys kiekvienas šio kanalo dalyvis."
+
+msgid "Allow members to send messages in text channels and create posts in forum channels."
+msgstr "Leisti nariams siųsti žinutes tekstinių pokalbių kanaluose ir kurti įrašus forumo kanaluose."
+
+msgid "Allow members to send messages in threads and in posts on forum channels."
+msgstr "Leisti nariams siųsti žinutes forumo kanalų gijose ir įrašuose."
+
+msgid "Allow members to send messages in threads under this channel."
+msgstr "Leisti nariams siųsti žinutes šio kanalo gijose."
+
+msgid "Allows apps that members have added to their account to post messages in this channel. When disabled, the messages will be private."
+msgstr "Programėlėms, kurias nariai pridėjo prie savo paskyrų, leidžiama skelbti žinutes šiame kanale. Jei išjungta, žinutės bus privačios."
+
+msgid "Allows apps that members have added to their account to post messages. When disabled, the messages will be private."
+msgstr "Programėlėms, kurias nariai pridėjo prie savo paskyrų, leidžiama skelbti žinutes. Jei išjungta, žinutės bus privačios."
+
+msgid "Allows links that members share to show embedded content in text channels."
+msgstr "Leidžiama naudoti nuorodas, kuriomis dalijasi nariai, kad įterptasis turinys būtų rodomas teksto kanaluose."
+
+msgid "Allows links that members share to show embedded content in this channel."
+msgstr "Leidžiama naudoti nuorodas, kuriomis dalijasi nariai, kad įterptasis turinys būtų rodomas šiame kanale."
+
+msgid "Allows members to add custom emoji, stickers, and sounds in this server."
+msgstr "Šiame serveryje nariams bus leidžiama įtraukti tinkintus jaustukus, lipdukus ir garsus."
+
+msgid "Allows members to add new emoji reactions to a message in this channel. If this permission is disabled, members can still react using any existing reactions on a message."
+msgstr "Nariams leidžiama į šio kanalo žinutes įtraukti naujų jaustukų reakcijų. Išjungus šį leidimą, žinutėse nariai vis tiek gali reaguoti naudodami bet kokias esamas reakcijas."
+
+msgid "Allows members to add new emoji reactions to a message. If this permission is disabled, members can still react using any existing reactions on a message."
+msgstr "Nariams leidžiama į žinutę įtraukti jaustukų reakcijų. Išjungus šį leidimą, žinutėje nariai vis tiek gali reaguoti naudodami bet kokias esamas reakcijas."
+
+msgid "Allows members to change the nicknames of other members."
+msgstr "Nariams leidžiama keisti kitų narių slapyvardžius."
+
+msgid "Allows members to change their own nickname, a custom name for just this server."
+msgstr "Nariams leidžiama keisti savo slapyvardį (pasirinktinį vardą, naudojamą tik šiame serveryje)."
+
+msgid "Allows members to change this channel’s name, description, and text settings. They can also delete the channel."
+msgstr "Nariams leidžiama keisti šio kanalo pavadinimą, aprašą ir teksto nustatymus. Jie taip pat gali šalinti kanalą."
+
+msgid "Allows members to change this channel’s permissions."
+msgstr "Nariams leidžiama keisti šio kanalo leidimus."
+
+msgid "Allows members to create and edit voice channel status."
+msgstr "Nariams leidžiama kurti ir redaguoti balso kanalo būseną."
+
+msgid "Allows members to create new roles and edit or delete roles lower than their highest role. Also allows members to change permissions of individual channels that they have access to."
+msgstr "Nariams leidžiama kurti naujus vaidmenis, taip pat redaguoti ar šalinti vaidmenis, žemesnius už jų aukščiausią vaidmenį. Nariams taip pat leidžiama keisti atskirų kanalų, kuriuos jie gali pasiekti, leidimus."
+
+msgid "Allows members to create polls in this channel."
+msgstr "Nariams leidžiama kurti apklausas šiame kanale."
+
+msgid "Allows members to create, edit, or delete channels."
+msgstr "Nariams leidžiama kurti, redaguoti ar šalinti kanalus."
+
+msgid "Allows members to create, edit, or delete webhooks in this channel, which can post messages from other apps or sites."
+msgstr "Nariams leidžiama kurti, redaguoti ar šalinti šio kanalo webhook, kuris gali skelbti kitų programėlių ar svetainių žinutes."
+
+msgid "Allows members to create, edit, or delete webhooks, which can post messages from other apps or sites into this server."
+msgstr "Nariams leidžiama kurti, redaguoti ar šalinti webhook, kuris gali skelbti kitų programėlių ar svetainių žinutes šiame serveryje."
+
+msgid "Allows members to deafen other members in voice channels, which means they won’t be able to speak or hear others."
+msgstr "Nariams leidžiama išjungti kitų narių garsą balso kanaluose. Tai reiškia, kad jie negalės nei kalbėti, nei girdėti kitų."
+
+msgid "Allows members to delete or remove embeds from messages by other members in this channel."
+msgstr "Nariams leidžiama šiame kanale ištrinti arba pašalinti intarpus iš kitų narių žinučių."
+
+msgid "Allows members to delete or remove embeds from messages by other members."
+msgstr "Nariams leidžiama ištrinti arba pašalinti intarpus iš kitų narių žinučių."
+
+msgid "Allows members to disconnect or move other members between voice channels that the member with this permission has access to."
+msgstr "Nariams leidžiama kitus narius atjungti arba perkelti iš vieno balso kanalo į kitą balso kanalą, kurį gali pasiekti šį leidimą turintis narys."
+
+msgid "Allows members to edit and cancel events."
+msgstr "Nariams leidžiama redaguoti ir atšaukti renginius."
+
+msgid "Allows members to edit or remove custom emoji, stickers, and sounds in this server."
+msgstr "Šiame serveryje nariams leidžiama redaguoti ar šalinti tinkintus jaustukus, lipdukus ir garsus."
+
+msgid "Allows members to invite new people to this server via a direct invite link to this channel."
+msgstr "Nariams leidžiama į serverį pakviesti naujų žmonių, išsiunčiant tiesioginę kvietimo nuorodą į šį kanalą."
+
+msgid "Allows members to invite new people to this server."
+msgstr "Nariams leidžiama į serverį pakviesti naujų žmonių."
+
+msgid "Allows members to join voice channels and hear others."
+msgstr "Nariams leidžiama prisijungti prie balso kanalų ir girdėti kitus."
+
+msgid "Allows members to mute other members in voice channels for everyone."
+msgstr "Nariams leidžiama nutildyti kitus narius visiems skirtuose balso kanaluose."
+
+msgid "Allows members to permanently ban and delete the message history of other members from this server."
+msgstr "Nariams leidžiama visam laikui užblokuoti kitus šio serverio narius ir ištrinti jų žinučių istoriją."
+
+msgid "Allows members to pin or unpin any message in this channel."
+msgstr "Nariams leidžiama prisegti arba atsegti bet kokią žinutę šiame kanale."
+
+msgid "Allows members to pin or unpin any message."
+msgstr "Nariams leidžiama prisegti arba atsegti bet kokią žinutę."
+
+msgid "Allows members to read previous messages sent in channels. If this permission is disabled, members only see messages sent when they are online. This does not fully apply to threads and forum posts."
+msgstr "Nariams leidžiama skaityti anksčiau kanaluose išsiųstas žinutes. Išjungus šį leidimą, nariai žinutes mato tik tada, kai prisijungia. Tai nėra visiškai tolygiai taikoma gijoms ir forumų įrašams."
+
+msgid "Allows members to read previous messages sent in this channel. If this permission is disabled, members only see messages sent when they are online."
+msgstr "Nariams leidžiama skaityti anksčiau šiame kanale išsiųstas žinutes. Išjungus šį leidimą, nariai žinutes mato tik tada, kai prisijungia."
+
+msgid "Allows members to rename, delete, close, and turn on slow mode for threads and posts. They can also view private threads."
+msgstr "Nariams leidžiama pervadinti, ištrinti, uždaryti ir įjungti lėtąjį režimą gijose ir įrašuose. Jie taip pat gali matyti privačias gijas."
+
+msgid "Allows members to rename, delete, close, and turn on slow mode for threads in this channel. They can also view private threads."
+msgstr "Nariams leidžiama pervadinti, ištrinti, uždaryti ir įjungti lėtąjį režimą šio kanalo gijose. Jie taip pat gali matyti privačias gijas."
+
+msgid "Allows members to send messages in this channel without being affected by slowmode."
+msgstr "Nariams leidžiama siųsti žinutes šiame kanale, nepaisant lėtojo režimo."
+
+msgid "Allows members to send messages in this channel."
+msgstr "Nariams leidžiama siųsti žinutes šiame kanale."
+
+msgid "Allows members to send messages without being affected by slowmode."
+msgstr "Nariams leidžiama siųsti žinutes, nepaisant lėtojo režimo."
+
+msgid "Allows members to send sounds from server soundboard."
+msgstr "Nariams leidžiama siųsti garsus iš serverio garsų grotuvo."
+
+msgid "Allows members to send text-to-speech messages by starting a message with /tts. These messages can be heard by anyone focused on the channel."
+msgstr "Nariams leidžiama siųsti teksto vertimo į kalbą žinutes, pradedant žinutę /tts. Šias žinutes gali girdėti visi, kurie yra šiame kanale."
+
+msgid "Allows members to send text-to-speech messages in this channel by starting a message with /tts. These messages can be heard by anyone focused on this channel."
+msgstr "Nariams leidžiama siųsti teksto vertimo į kalbą žinutes šiame kanale, pradedant žinutę /tts. Šias žinutes gali girdėti visi, kurie yra šiame kanale."
+
+msgid "Allows members to send voice messages in this channel. Requires the \"Attach Files\" permission as well."
+msgstr "Nariams leidžiama siųsti balso žinutes šiame kanale. Taip pat reikalingas leidimas pridėti failus."
+
+msgid "Allows members to send voice messages."
+msgstr "Nariams leidžiama siųsti balso žinutes."
+
+msgid "Allows members to share their video, screen share, or stream a game in this server."
+msgstr "Nariams leidžiama dalytis vaizdo įrašais, žaidimo ekranu arba transliuoti žaidimą šiame serveryje."
+
+msgid "Allows members to speak in voice channels by simply talking. If this permission is disabled, members are required to use Push-to-talk. Good for controlling background noise or noisy members."
+msgstr "Nariams leidžiama kalbėti balso kanaluose, tiesiog šnekant. Išjungus šį leidimą, nariai privalo naudoti valdiklį Spausti ir kalbėti. Naudinga norint kontroliuoti foninį triukšmą ar triukšmingus narius."
+
+msgid "Allows members to talk in voice channels. If this permission is disabled, members are default muted until somebody with the “Mute Members” permission un-mutes them."
+msgstr "Nariams leidžiama kalbėti balso kanaluose. Išjungus šį leidimą, pagal numatytuosius nustatymus narių garsas būna nutildytas, kol kas nors, turintis leidimą nutildyti narius, nutildymą išjungia."
+
+msgid "Allows members to upload files or media in text channels."
+msgstr "Nariams leidžiama įkelti failų ar medijos į teksto kanalus."
+
+msgid "Allows members to upload files or media in this channel."
+msgstr "Nariams leidžiama įkelti failų ar medijos į šį kanalą."
+
+msgid "Allows members to use @everyone (everyone in the server) or @here (only online members in that channel). They can also @mention all roles, even if the role’s “Allow anyone to mention this role” permission is disabled."
+msgstr "Nariams leidžiama naudoti komandas @everyone (visi asmenys serveryje) arba @here (tik prisijungę nariai tame kanale). Jie taip pat gali naudoti komandą @paminėti visiems vaidmenims, net jei vaidmens leidimas Leisti bet kam minėti šį vaidmenį išjungtas."
+
+msgid "Allows members to use @everyone or @here (only online members) in this channel. They can also @mention all roles in this channel, even if the role’s “Allow anyone to mention this role” permission is disabled."
+msgstr "Nariams leidžiama naudoti komandas @everyone arba @here (tik prisijungę nariai) šiame kanale. Jie taip pat gali naudoti komandą @paminėti visiems vaidmenims, net jei išjungtas vaidmens leidimas Leisti bet kam minėti šį vaidmenį."
+
+msgid "Allows members to use Activities in this channel."
+msgstr "Nariams leidžiama naudoti veiklas šiame kanale."
+
+msgid "Allows members to use commands from applications in this channel, including slash commands and context menu commands."
+msgstr "Nariams leidžiama naudoti programėlių komandas šiame kanale, įskaitant komandas su pasviruoju brūkšniu ir kontekstinio meniu komandas."
+
+msgid "Allows members to use commands from applications, including slash commands and context menu commands."
+msgstr "Nariams leidžiama naudoti programėlių komandas, įskaitant komandas su pasviruoju brūkšniu ir kontekstinio meniu komandas."
+
+msgid "Allows members to use emoji from other servers in this channel, if they’re a Discord Nitro member."
+msgstr "Discord Nitro nariams leidžiama naudoti jaustukus iš kitų serverių šiame kanale."
+
+msgid "Allows members to use emoji from other servers, if they’re a Discord Nitro member."
+msgstr "Discord Nitro nariams leidžiama naudoti jaustukus iš kitų serverių."
+
+msgid "Allows members to use sounds from other servers, if they're a Discord Nitro member."
+msgstr "Nariams leidžiama naudoti garsus iš kitų serverių, jei jie turi Discord Nitro."
+
+msgid "Allows members to use stickers from other servers in this channel, if they’re a Discord Nitro member."
+msgstr "Discord Nitro nariams šiame kanale leidžiama naudoti lipdukus iš kitų serverių."
+
+msgid "Allows members to use stickers from other servers, if they’re a Discord Nitro member."
+msgstr "Discord Nitro nariams leidžiama naudoti lipdukus iš kitų serverių."
+
+msgid "Allows members to view a record of who made which changes in this server."
+msgstr "Nariams leidžiama peržiūrėti įrašus, kas ir kokius pakeitimus atliko serveryje."
+
+msgid "Allows members to view channels by default (excluding private channels)."
+msgstr "Pagal numatytuosius nustatymus nariams leidžiama peržiūrėti kanalus, išskyrus privačiuosius."
+
+msgid "Allows members to view this channel by default."
+msgstr "Pagal numatytuosius nustatymus nariams leidžiama peržiūrėti šį kanalą."
+
+msgid "Allows members to view this channel by default. Disabling this for @everyone will make this channel private."
+msgstr "Pagal numatytuosius nustatymus nariams leidžiama peržiūrėti šį kanalą. Jei išjungiant naudojama komanda @everyone, kanalas bus privatus."
+
+msgid "Apps Permissions"
+msgstr "Programėlių leidimai"
+
+msgid "Ban Members"
+msgstr "Užblokuoti Narius"
+
+msgid "Bypass Slowmode"
+msgstr "Nepaisyti lėtojo režimo"
+
+msgid "Change Nickname"
+msgstr "Pakeisti slapyvardį"
+
+msgid "Connect"
+msgstr "Prisijungti"
+
+msgid "Create Expressions"
+msgstr "Kurti išraiškas"
+
+msgid "Create Polls"
+msgstr "Kurti apklausas"
+
+msgid "Create Private Threads"
+msgstr "Privačių gijų kūrimas"
+
+msgid "Create Public Threads"
+msgstr "Sukurti viešas gijas"
+
+msgid "Deafen Members"
+msgstr "Išjungti Nariams Garsą"
+
+msgid "Embed Links"
+msgstr "Prisegti Nuorodas"
+
+msgid "Events Permissions"
+msgstr "Renginių leidimai"
+
+msgid "General Channel Permissions"
+msgstr "Bendrieji kanalo leidimai"
+
+msgid "General Server Permissions"
+msgstr "Bendrieji serverio leidimai"
+
+msgid "Joined Discord (Newest first)"
+msgstr "Prisijungė prie Discord (naujausi viršuje)"
+
+msgid "Joined Discord (Oldest first)"
+msgstr "Prisijungė prie Discord (seniausi viršuje)"
+
+msgid "Kick will remove other members from this server. Kicked members will be able to rejoin if they have another invite. If the server enables Member Requirements, this permission enables the ability to approve or reject members who request to join."
+msgstr "Išmetimas reiškia kitų šio serverio narių pašalinimą. Išmesti nariai galės vėl prisijungti, jei gaus kitą kvietimą. Jei serveryje įjungti nariams taikomi reikalavimai, šis leidimas suteikia galimybę patvirtinti arba atmesti narius, norinčius prisijungti."
+
+msgid "Kick, Approve, and Reject Members"
+msgstr "Išmesti, patvirtinti ir atmesti narius"
+
+msgid "Manage Channel"
+msgstr "Redaguoti Kanalą"
+
+msgid "Manage Channels"
+msgstr "Tvarkyti Kanalus"
+
+msgid "Manage Events"
+msgstr "Tvarkyti renginius"
+
+msgid "Manage Expressions"
+msgstr "Tvarkyti išraiškos priemones"
+
+msgid "Manage Nicknames"
+msgstr "Tvarkyti slapyvardžius"
+
+msgid "Manage Permissions"
+msgstr "Redaguoti Leidimus"
+
+msgid "Manage Server"
+msgstr "Tvarkyti serverį"
+
+msgid "Manage Threads"
+msgstr "Valdyti gijas"
+
+msgid "Manage Threads and Posts"
+msgstr "Tvarkyti gijas ir įrašus"
+
+msgid "Manage Webhooks"
+msgstr "Tvarkyti Webhooks"
+
+msgid "Member Since (Newest first)"
+msgstr "Narys (-ė) nuo (naujausi viršuje)"
+
+msgid "Member Since (Oldest first)"
+msgstr "Narys (-ė) nuo (seniausi viršuje)"
+
+msgid "Membership Permissions"
+msgstr "Narystės leidimai"
+
+msgid "Move Members"
+msgstr "Perkelti Narius"
+
+msgid "Mute Members"
+msgstr "Nutildyti narius"
+
+msgid "Pin Messages"
+msgstr "Prisegti žinutes"
+
+msgid "Read Message History"
+msgstr "Skaityti Pranešimų Istoriją"
+
+msgid "Send Messages"
+msgstr "Siųsti Pranešimus"
+
+msgid "Send Messages and Create Posts"
+msgstr "Siųsti žinutes ir kurti įrašus"
+
+msgid "Send Messages in Threads"
+msgstr "Siųsti žinutes gijose"
+
+msgid "Send Messages in Threads and Posts"
+msgstr "Siųsti žinutes gijose ir įrašuose"
+
+msgid "Send Text-to-Speech Messages"
+msgstr "Siųsti teksto vertimo į kalbą žinutes"
+
+msgid "Send Voice Messages"
+msgstr "Siųsti balso žinutes"
+
+msgid "Set Voice Channel Status"
+msgstr "Nustatyk balso kanalo būseną"
+
+msgid "Speak"
+msgstr "Kalbėti"
+
+msgid "Text Channel Permissions"
+msgstr "Teksto kanalo leidimai"
+
+msgid "Timeout Members"
+msgstr "Laikinai nutildyti narius"
+
+msgid "Use Activities"
+msgstr "Naudoti veiklas"
+
+msgid "Use External Apps"
+msgstr "Naudoti išorines programėles"
+
+msgid "Use External Emoji"
+msgstr "Naudoti išorinius jaustukus"
+
+msgid "Use External Sounds"
+msgstr "Naudoti išorinius garsus"
+
+msgid "Use Soundboard"
+msgstr "Naudoti garsų grotuvą"
+
+msgid "Use Voice Activity"
+msgstr "Naudoti Balso Veiklą"
+
+msgid "View Audit Log"
+msgstr "Peržiūrėti Audito Žurnalą"
+
+msgid "View Channel"
+msgstr "Rodyti Kanalą"
+
+msgid "View Channels"
+msgstr "Rodyti kanalus"
+
+msgid "Voice Channel Permissions"
+msgstr "Balso kanalo leidimai"
+
+msgid "When you put a user in timeout they will not be able to send messages in chat, reply within threads, react to messages, or speak in voice or Stage channels."
+msgstr "Kai naudotoją laikinai nutildai, jis nebegali siųsti pranešimų pokalbyje, atsakyti į žinutes gijose, reaguoti į pranešimus ir kalbėti balso ar Scenos kanaluose."
+
+msgid "account.active_account"
+msgstr "Aktyvi paskyra"
+
+msgid "account.add_an_account"
+msgstr "Pridėti paskyrą"
+
+msgid "account.log_out"
+msgstr "Atsijungti"
+
+msgid "account.manage_accounts"
+msgstr "Tvarkyti paskyras"
+
 msgid "account.settings"
 msgstr "Nustatymai"
+
+msgid "account.switch_accounts"
+msgstr "Perjungti kitą paskyrą"
+
+msgid "active_now.in_a_voice_channel"
+msgstr "Balso kanale"
+
+msgid "active_now.it_s_quiet_for_now"
+msgstr "Kol kas tylu."
+
+msgid "app.screens.manage_privacy"
+msgstr "Tvarkyti privatumą"
+
+msgid "app.screens.view_all_activity"
+msgstr "Peržiūrėti visas veiklas"
 
 msgid "bot_modal.choose_files"
 msgstr "Pasirinkti failus"
 
+msgid "bot_modal.make_a_selection"
+msgstr "Pasirinkti"
+
 msgid "bot_modal.submit"
 msgstr "Pateikti"
+
+msgid "browse_channels.search_channels"
+msgstr "Ieškok kanalų"
+
+msgid "browse_channels.you_must_unfollow_this_category_to_add_o"
+msgstr "Kad pridėtum arba pašalintum konkrečius kanalus, privalai nebesekti šios kategorijos."
+
+msgid "call.details.end_to_end_encrypted"
+msgstr "Taikomas ištisinis užšifravimas"
+
+msgid "call.details.voice_privacy_code"
+msgstr "Balso skambučio privatumo kodas"
+
+msgid "call.device.input"
+msgstr "Įvesties Įrenginys"
+
+msgid "call.device.output"
+msgstr "Išvesties Įrenginys"
+
+msgid "call.device.voice_settings"
+msgstr "Balso Nustatymai"
+
+msgid "call.dm.join_the_call"
+msgstr "Prisijungti prie skambučio"
+
+msgid "call.dock.joining_voice"
+msgstr "Jungiama RTC"
+
+msgid "call.dock.reconnecting_voice"
+msgstr "Jungiama RTC"
+
+msgid "call.dock.voice_connected"
+msgstr "Prisijungta Prie Pokalbio"
+
+msgid "call.dock.voice_disconnected"
+msgstr "Balso Ryšys Atjungtas"
+
+msgid "call.layout.listening"
+msgstr "Klausosi"
 
 msgid "call.layout.live"
 msgstr "TIESIOGIAI"
@@ -18,23 +471,152 @@ msgstr "TIESIOGIAI"
 msgid "call.layout.muted"
 msgstr "Išjungta"
 
+msgid "call.person.user_volume"
+msgstr "Vartotojo Garsumas"
+
+msgid "call.share.source"
+msgstr "Šaltinis"
+
 msgid "call.share.switch"
 msgstr "jungiklis"
+
+msgid "call.soundboard.soundboard_disabled_when_deafened"
+msgstr "Kai išjungtas garsas, garsų grotuvas išjungtas"
+
+msgid "call.soundboard.soundboard_disabled_when_server_muted"
+msgstr "Kai serveris nutildytas, garsų grotuvas išjungtas"
+
+msgid "channel_settings.add"
+msgstr "Pridėti:"
+
+msgid "channel_settings.age_restricted_channel"
+msgstr "Pagal amžių ribojamas kanalas"
+
+msgid "channel_settings.by_making_a_category_private_only_select"
+msgstr "Nustačius kategoriją kaip privačią, tik pasirinkti naudotojai ir vaidmenys galės peržiūrėti šią kategoriją. Nustatymas bus automatiškai pritaikytas šios kategorijos susietiems kanalams."
+
+msgid "channel_settings.by_making_a_channel_private_only_select"
+msgstr "Nustačius kanalą kaip privatų, tik pasirinkti naudotojai ir vaidmenys galės peržiūrėti šį kanalą."
+
+msgid "channel_settings.by_making_a_channel_private_only_select_2"
+msgstr "Nustačius kanalą kaip privatų, tik pasirinkti naudotojai ir vaidmenys galės peržiūrėti šį kanalą ir prie jo prisijungti."
+
+msgid "channel_settings.category_settings"
+msgstr "Kategorijų Nustatymai"
+
+msgid "channel_settings.channel_permissions"
+msgstr "Kanalo Leidimai"
+
+msgid "channel_settings.delete_category"
+msgstr "Ištrinti Kategoriją"
+
+msgid "channel_settings.delete_permission_settings"
+msgstr "Panaikinti leidimo parametrus"
+
+msgid "channel_settings.let_everyone_know_how_to_use_this_channe"
+msgstr "Informuok visus, kaip naudoti šį kanalą!"
+
+msgid "channel_settings.okay"
+msgstr "Gerai"
+
+msgid "channel_settings.pretty_sure_you_don_t_want_to_do_this"
+msgstr "Aš tikrai manau, kad tu nenori to daryti"
+
+msgid "channel_settings.private_category"
+msgstr "Privati kategorija"
+
+msgid "channel_settings.private_channel"
+msgstr "Privatus Kanalas"
+
+msgid "channel_settings.role_member"
+msgstr "Rolė/Narys"
+
+msgid "channel_settings.slowmode_1h"
+msgstr "1 val."
+
+msgid "channel_settings.slowmode_2h"
+msgstr "2 val."
+
+msgid "channel_settings.slowmode_6h"
+msgstr "6 val."
+
+msgid "channel_settings.sync_now"
+msgstr "Sinchronizuoti Dabar"
+
+msgid "channel_settings.use_permissions_to_customize_who_can_do"
+msgstr "Naudodamas leidimus nustatyk, kas ką gali daryti šioje kategorijoje."
+
+msgid "channel_settings.use_permissions_to_customize_who_can_do_2"
+msgstr "Naudodamas leidimus nustatyk, kas ką gali daryti šiame kanale."
+
+msgid "common.1_hour"
+msgstr "1 val."
+
+msgid "common.4_hours"
+msgstr "4 val."
+
+msgid "common.add_reaction"
+msgstr "Sureaguoti"
 
 msgid "common.advanced"
 msgstr "Išplėstiniai"
 
+msgid "common.appearance"
+msgstr "Išvaizda"
+
 msgid "common.block"
 msgstr "Blokuoti"
+
+msgid "common.boost_perks"
+msgstr "Stiprinimo pranašumai"
 
 msgid "common.cancel"
 msgstr "Atšaukti"
 
+msgid "common.category_name"
+msgstr "Kategorijos Pavadinimas"
+
+msgid "common.change_banner"
+msgstr "Keisti reklamjuostę"
+
+msgid "common.change_custom_status"
+msgstr "Keisti pritaikytą būseną"
+
+msgid "common.change_server_icon"
+msgstr "Keisti serverio piktogramą"
+
+msgid "common.channel"
+msgstr "Kanalas"
+
+msgid "common.channel_name"
+msgstr "Kanalo Pavadinimas"
+
+msgid "common.click_to_add_a_note"
+msgstr "Spustelėk, kad pridėtum užrašą"
+
 msgid "common.close"
 msgstr "Uždaryti"
 
+msgid "common.connecting"
+msgstr "Jungiamasi..."
+
+msgid "common.copied"
+msgstr "Nukopijuota"
+
 msgid "common.copy"
 msgstr "Kopijuoti"
+
+msgid "common.copy_link"
+msgstr "Kopijuoti Nuorodą"
+
+msgid "common.copy_user_id"
+msgstr "Kopijuoti naudotojo ID"
+
+msgid "common.create_thread"
+msgstr "Sukurti giją"
+
+msgid "common.custom_theme"
+msgstr "Tinkinta tema"
 
 msgid "common.dark"
 msgstr "Tamsi"
@@ -42,8 +624,17 @@ msgstr "Tamsi"
 msgid "common.default"
 msgstr "Numatytasis"
 
+msgid "common.default_permissions"
+msgstr "Numatytieji leidimai"
+
 msgid "common.delete"
 msgstr "Pašalinti"
+
+msgid "common.delete_message"
+msgstr "Ištrinti žinutę"
+
+msgid "common.delete_server"
+msgstr "Panaikinti Serverį"
 
 msgid "common.edit"
 msgstr "Redaguoti"
@@ -51,17 +642,41 @@ msgstr "Redaguoti"
 msgid "common.emoji"
 msgstr "Jaustukai"
 
+msgid "common.end_poll_now"
+msgstr "Užbaigti apklausą dabar"
+
+msgid "common.engagement"
+msgstr "Įtraukimas"
+
 msgid "common.exit_full_screen"
 msgstr "išeiti iš viso ekrano režimo"
 
+msgid "common.forward"
+msgstr "Persiųsti"
+
+msgid "common.full_screen"
+msgstr "Visas ekranas"
+
+msgid "common.keep_current_permissions"
+msgstr "Išlaikyti Dabartinius Leidimus"
+
+msgid "common.leave_voice"
+msgstr "Išeinu iš balso pokalbio"
+
 msgid "common.light"
-msgstr "Šviesi"
+msgstr "Šviesus"
 
 msgid "common.link"
 msgstr "nuoroda"
 
+msgid "common.mark_unread"
+msgstr "Pažymėti kaip neskaitytą"
+
 msgid "common.medium"
 msgstr "Vidutinis"
+
+msgid "common.member_since"
+msgstr "Narys (-ė) nuo"
 
 msgid "common.mute"
 msgstr "nutildyti"
@@ -76,7 +691,7 @@ msgid "common.never"
 msgstr "Niekada"
 
 msgid "common.new"
-msgstr "NAUJ."
+msgstr "NAUJI"
 
 msgid "common.next"
 msgstr "Kitas"
@@ -84,20 +699,77 @@ msgstr "Kitas"
 msgid "common.none"
 msgstr "Nėra"
 
+msgid "common.note_only_visible_to_you"
+msgstr "Pastaba (ją matai tik tu)"
+
+msgid "common.only_mentions"
+msgstr "Tik @paminėjimai"
+
 msgid "common.open"
 msgstr "atidaryti"
+
+msgid "common.password"
+msgstr "Slaptažodis"
 
 msgid "common.preview"
 msgstr "PERŽIŪRA"
 
+msgid "common.reconnect"
+msgstr "Prisijungti"
+
+msgid "common.reply"
+msgstr "Atsakyti"
+
+msgid "common.roles_2"
+msgstr "Rolės"
+
+msgid "common.safety_setup"
+msgstr "Saugos sąranka"
+
 msgid "common.search"
 msgstr "ieškoti"
+
+msgid "common.searching"
+msgstr "Ieškoma..."
 
 msgid "common.send"
 msgstr "Siųsti"
 
+msgid "common.sending"
+msgstr "Siunčiama..."
+
+msgid "common.server_profile"
+msgstr "Serverio profilis"
+
+msgid "common.server_settings"
+msgstr "Serverio nustatymai"
+
+msgid "common.set_a_custom_status"
+msgstr "Nustatyti pritaikytą būseną"
+
 msgid "common.show_more"
 msgstr "Rodyti daugiau"
+
+msgid "common.soundboard"
+msgstr "Garsų grotuvas"
+
+msgid "common.sounds"
+msgstr "Garsai"
+
+msgid "common.stop_watching"
+msgstr "Nebestebėti"
+
+msgid "common.sync_permissions"
+msgstr "Sinchronizuoti Leidimus"
+
+msgid "common.sync_permissions_2"
+msgstr "Sinchronizuoti leidimus?"
+
+msgid "common.threads"
+msgstr "Gijos"
+
+msgid "common.transfer_ownership"
+msgstr "Perduoti nuosavybę"
 
 msgid "common.turn_off_camera"
 msgstr "Išjungti fotoaparatą"
@@ -111,20 +783,230 @@ msgstr "Nežinoma"
 msgid "common.unmute"
 msgstr "įjungti garsą"
 
+msgid "common.upload_emoji"
+msgstr "Įkelti Jaustuką"
+
+msgid "common.upload_sticker"
+msgstr "Įkelti lipduką"
+
+msgid "common.watch_stream"
+msgstr "Stebėti transliaciją"
+
+msgid "common.wishlist"
+msgstr "Pageidavimų sąrašas"
+
+msgid "common.you_cannot_modify_this_permission_becaus"
+msgstr "Tu negali modifikuoti šios teisės, nes nė viena iš tavo rolių neturi jos."
+
+msgid "composer.cancel_reply"
+msgstr "Atšaukti atsakymą"
+
+msgid "composer.create_poll"
+msgstr "Sukurti apklausą"
+
 msgid "composer.cut"
 msgstr "Iškirpti"
 
+msgid "composer.more_message_options"
+msgstr "Daugiau žinutės parinkčių"
+
 msgid "composer.more_options"
-msgstr "daugiau parinkčių"
+msgstr "Daugiau parinkčių"
+
+msgid "composer.open_gif_picker"
+msgstr "Atidaryti GIF paieškos priemonę"
+
+msgid "composer.open_sticker_picker"
+msgstr "Atidaryti lipdukų paieškos priemonę"
 
 msgid "composer.paste"
 msgstr "Įklijuoti"
 
+msgid "composer.paste_plain"
+msgstr "Įklijuoti kaip grynąjį tekstą"
+
 msgid "composer.select_all"
 msgstr "Pasirinkti viską"
 
+msgid "composer.send_message_button"
+msgstr "Pranešimo siuntimo mygtukas"
+
+msgid "composer.slash_commands"
+msgstr "Komandos su pasviruoju brūkšniu"
+
+msgid "composer.spell_languages"
+msgstr "Kalbos"
+
+msgid "composer.spellcheck"
+msgstr "Rašybos tikrinimas"
+
+msgid "composer.upload_a_file"
+msgstr "Įkelti failą"
+
+msgid "composer.use_apps"
+msgstr "Naudoti programėles"
+
+msgid "composer.you_do_not_have_permission_to_send_messa"
+msgstr "Neturi leidimo siųsti žinutes šiame kanale."
+
+msgid "connecting.connection_problems_let_us_know"
+msgstr "Ryšio problemos? Praneškite mums!"
+
+msgid "connecting.did_you_know"
+msgstr "Ar žinojai"
+
+msgid "connecting.tip.a_red_mic_icon_means_that"
+msgstr "Raudono mikrofono piktograma reiškia, kad tą žmogų nutildė serverio administratorius."
+
+msgid "connecting.tip.adjust_color_saturation_in_accessibility_settings"
+msgstr "Spalvų sodrumą gali reguliuoti pritaikymo neįgaliesiems nustatymuose."
+
+msgid "connecting.tip.change_each_participants_volume_by_right"
+msgstr "Norėdamas pakeisti dalyvio garsumą, paspausk jį dešiniuoju klavišu pokalbyje."
+
+msgid "connecting.tip.change_text_to_speech_speed_in"
+msgstr "Teksto į kalbą greitį pakeisi pritaikymo neįgaliesiems nustatymuose."
+
+msgid "connecting.tip.characters_like_and_will_narrow_quick"
+msgstr "Simboliai, tokie kaip @, #, ! ir *, susiaurins Quick Switcher rezultatus."
+
+msgid "connecting.tip.click_a_server_name_in_the"
+msgstr "Norėdamas paslėpti serverio emoji, spustelėk to serverio pavadinimą emoji parinkiklyje."
+
+msgid "connecting.tip.click_the_compass_in_your_server"
+msgstr "Norėdamas rasti naujų serverių, spustelėk kompasą savo serverių sąraše."
+
+msgid "connecting.tip.click_your_avatar_in_the_lower"
+msgstr "Norėdamas nustatyti pritaikytą būseną, spustelėk savo avatarą apatiniame kairiajame kampe."
+
+msgid "connecting.tip.customize_discords_appearance_in_the_user"
+msgstr "Pritaikyk Discord išvaizdą naudotojo nustatymų meniu."
+
+msgid "connecting.tip.discord_started_as_a_game_company"
+msgstr "Discord pradėjo veiklą kaip žaidimo Fates Forever kūrėja."
+
+msgid "connecting.tip.discord_was_almost_called_bonfire_before"
+msgstr "Vienas mūsų svarstytų Discord pavadinimų – Bonfire. Norėjome, kad visiems čia būtų jauku."
+
+msgid "connecting.tip.discord_was_almost_called_wyvern_before"
+msgstr "Vienas mūsų svarstytų Discord pavadinimų – Wyvern. Juo pernelyg nesididžiuojame."
+
+msgid "connecting.tip.discords_official_birthday_is_may_13"
+msgstr "Oficiali Discord gimimo diena – 2015 m. gegužės 13 d."
+
+msgid "connecting.tip.drag_and_drop_servers_on_top"
+msgstr "Norėdamas sukurti serverių aplankus, nuvilk serverius vieną ant kito."
+
+msgid "connecting.tip.group_dms_can_have_up_to"
+msgstr "Grupinėje AŽ gali būti iki dešimties narių."
+
+msgid "connecting.tip.hide_muted_channels_in_a_server"
+msgstr "Paslėpk nutildytus kanalus serveryje, dešiniuoju klavišu spustelėdamas serverio pavadinimą."
+
+msgid "connecting.tip.highlight_text_in_your_chat_bar"
+msgstr "Pažymėk tekstą pokalbyje, norėdamas jį paryškinti, pakreipti ir kt."
+
+msgid "connecting.tip.hover_a_gif_and_click_the"
+msgstr "Palaikyk žymeklį virš GIF ir spustelėk žvaigždutę, norėdamas išsaugoti jį savo mėgstamiausiųjų sąraše."
+
+msgid "connecting.tip.in_discords_early_days_light_theme"
+msgstr "Pirmomis Discord dienomis šviesus dizainas buvo vienintelis pasiekiamas dizainas. Tamsus dizainas buvo pristatytas tik 2015 m. rugpjūčio mėnesį."
+
+msgid "connecting.tip.in_the_ancient_days_discord_started"
+msgstr "Senovėje Discord buvo galima naudoti tik kaip naršyklės programėlę."
+
+msgid "connecting.tip.link_your_favorite_social_media_accounts"
+msgstr "Susiek savo mėgstamiausių socialinių tinklų paskyras jungčių nustatymuose."
+
+msgid "connecting.tip.make_images_accessible_to_everyone_add"
+msgstr "Padaryk vaizdus prieinamus visiems. Kai įkeli failą, pridėk jo aprašą."
+
+msgid "connecting.tip.make_roles_with_unique_colors_easier"
+msgstr "Unikaliomis spalvomis paryškintus vaidmenis padarysi lengviau įskaitomus pritaikymo neįgaliesiems nustatymuose."
+
+msgid "connecting.tip.no_keyboard_enable_the_send_message"
+msgstr "Neturi klaviatūros? Kad galėtum bendrauti, išvaizdos nustatymuose įjunk žinutės siuntimo mygtuką."
+
+msgid "connecting.tip.our_mascot_wumpus_was_originally_created"
+msgstr "Mūsų talismanas Wumpus iš pradžių buvo sukurtas kaip veikėjas, neturintis draugų :("
+
+msgid "connecting.tip.our_old_partner_mascot_was_an"
+msgstr "Mūsų senasis partnerių talismanas buvo elfas, vardu Springle. Jis neseniai išėjo į pensiją."
+
+msgid "connecting.tip.pick_light_or_dark_theme_in"
+msgstr "Pasirink šviesią arba tamsią temą išvaizdos nustatymuose."
+
+msgid "connecting.tip.right_click_to_pin_messages_in"
+msgstr "Dešiniuoju klavišu prisek žinutes kanale arba AŽ, norėdamas jas išsaugoti vėlesniam laikui."
+
+msgid "connecting.tip.scale_chat_font_size_in_accessibility"
+msgstr "Pasirink pokalbio šrifto dydžio mastelį pritaikymo neįgaliesiems nustatymuose."
+
+msgid "connecting.tip.share_what_youre_playing_by_using"
+msgstr "Parodyk kitiems, ką žaidi, naudodamas žaidimų veiklos nustatymus."
+
+msgid "connecting.tip.the_character_on_our_404_page"
+msgstr "Mūsų 404 puslapio veikėjas – robotas žiurkėnas, vardu Nelly."
+
+msgid "connecting.tip.the_top_most_role_for_a"
+msgstr "Aukščiausias naudotojo vaidmuo nustato to naudotojo spalvą."
+
+msgid "connecting.tip.there_are_a_bunch_of_hidden"
+msgstr "Kai spusteli tam tikrus dalykus, gali sužinoti visokių įdomybių..."
+
+msgid "connecting.tip.theres_a_very_small_and_we"
+msgstr "Yra labai maža – na tikrai, labai maža – tikimybė, kad kam nors skambindamas (-a) girdėsi slaptą skambėjimo toną. Sėkmės!"
+
+msgid "connecting.tip.turn_off_animations_with_reduced_motion"
+msgstr "Pritaikymo neįgaliesiems nustatymuose rinkis sumažintą judėjimą ir išjungsi animacijas."
+
+msgid "connecting.tip.type_a_plus_sign_before_an"
+msgstr "Norėdamas paversti emoji į reakciją, prieš emoji pavadinimą įvesk pliuso ženklą."
+
+msgid "connecting.tip.type_gif_anything_to_find_a"
+msgstr "Gali įvesti /gif + ką nors, kad rastum tos temos GIF!"
+
+msgid "connecting.tip.we_came_up_with_the_idea"
+msgstr "Discord Nitro idėja mums gimė valgant keptas bulves pusryčiams."
+
+msgid "connecting.tip.you_can_create_channel_categories_to"
+msgstr "Gali kurti kanalų kategorijas, kad sugrupuotum ir organizuotum savo kanalus."
+
+msgid "connecting.tip.you_can_drag_and_drop_files"
+msgstr "Norėdamas įkelti failus, gali juos nuvilkti į Discord."
+
+msgid "connecting.tip.you_can_join_up_to_100"
+msgstr "Gali prisijungti iki 100 serverių, o su Nitro – iki 200!"
+
+msgid "connecting.tip.you_can_temporarily_mute_a_server"
+msgstr "Spustelėdamas dešiniuoju klavišu gali laikinai nutildyti serverį ar kanalą."
+
+msgid "connecting.tip.you_can_type_nick_to_quickly"
+msgstr "Norėdamas greitai pakeisti savo slapyvardį serveryje, įvesk /nick."
+
+msgid "connecting.tip.you_can_type_tableflip_and_unflip"
+msgstr "Norėdamas pagerinti savo žinutes, gali įvesti /tableflip ir /unflip."
+
+msgid "connecting.tip.you_can_type_to_view_bot"
+msgstr "Gali įvesti / peržiūrėti boto komandas ir kitas įtaisytąsias komandas"
+
+msgid "connecting.tip.you_can_use_streamer_mode_to"
+msgstr "Gali naudoti transliavimo režimą, norėdamas paslėpti asmeninius duomenis, kai transliuoji."
+
+msgid "connecting.tweet_us"
+msgstr "Išsiųsk Twitter žinutę Mums"
+
+msgid "contacts.add.description"
+msgstr "Gali pridėti draugus naudodamas (-a) jų Discord naudotojo vardą."
+
+msgid "contacts.header.new_group_dm"
+msgstr "Nauja grupinė AŽ"
+
 msgid "contacts.requests.new"
 msgstr "NAUJ."
+
+msgid "dialogs.are_you_sure_you_want_to_delete_this_mes"
+msgstr "Ar tikrai nori pašalinti šią žinutę?"
 
 msgid "dialogs.go_back"
 msgstr "Grįžti"
@@ -132,26 +1014,446 @@ msgstr "Grįžti"
 msgid "edit.cancel"
 msgstr "Atšaukti"
 
+msgid "emoji.flags"
+msgstr "Vėliavos"
+
 msgid "emoji.food_drink"
 msgstr "Maistas ir gėrimai"
+
+msgid "emoji.objects"
+msgstr "Objektai"
+
+msgid "emoji.symbols"
+msgstr "Simboliai"
+
+msgid "forum.add_tags"
+msgstr "Pridėti žymių"
+
+msgid "forum.date_posted"
+msgstr "Įkėlimo data"
+
+msgid "forum.enter_a_message"
+msgstr "Įvesk žinutę..."
+
+msgid "forum.new_post"
+msgstr "Naujas įrašas"
+
+msgid "forum.original_message_was_deleted"
+msgstr "Pradinė žinutė pašalinta"
+
+msgid "forum.post_guidelines"
+msgstr "Įrašų gairės"
+
+msgid "forum.sort_and_view"
+msgstr "Rūšiuoti ir peržiūrėti"
+
+msgid "forum.sort_by"
+msgstr "Rūšiuoti pagal"
+
+msgid "forum.title"
+msgstr "Pavadinimas"
+
+msgid "forward.add_an_optional_message"
+msgstr "Pridėk papildomą žinutę (pasirinktinai)..."
+
+msgid "forward.forward_to"
+msgstr "Persiųsti gavėjui (-ams)"
+
+msgid "forward.select_where_you_want_to_share_this_mess"
+msgstr "Pasirink, kur nori bendrinti šią žinutę."
+
+msgid "forward.we_searched_far_and_wide_unfortunately_n"
+msgstr "Mes ieškojome skersai ir išilgai. Tačiau, nieko neradome."
 
 msgid "found.jump"
 msgstr "peršokti"
 
+msgid "gradient.aurora"
+msgstr "Pašvaistė"
+
+msgid "gradient.blurple_twilight"
+msgstr "Blurple sutemos"
+
+msgid "gradient.chroma_glow"
+msgstr "Chromo švytėjimas"
+
+msgid "gradient.citrus_sherbert"
+msgstr "Citrusinių vaisių šerbetas"
+
+msgid "gradient.cotton_candy"
+msgstr "Cukraus vata"
+
+msgid "gradient.crimson_moon"
+msgstr "Raudonas mėnulis"
+
+msgid "gradient.desert_khaki"
+msgstr "Smėlinė chaki"
+
+msgid "gradient.forest"
+msgstr "Miškas"
+
+msgid "gradient.hanami"
+msgstr "Hanami"
+
+msgid "gradient.lofi_vibes"
+msgstr "LoFi"
+
+msgid "gradient.mars"
+msgstr "Marsas"
+
+msgid "gradient.memory_lane"
+msgstr "Prisiminimai"
+
+msgid "gradient.midnight_blurple"
+msgstr "Tamsiai mėlyna-violetinė"
+
+msgid "gradient.mint_apple"
+msgstr "Mėtinė žalia"
+
+msgid "gradient.neon_nights"
+msgstr "Neoninės naktys"
+
+msgid "gradient.retro_raincloud"
+msgstr "Retro lietaus debesis"
+
+msgid "gradient.retro_storm"
+msgstr "Retro audra"
+
 msgid "gradient.sepia"
 msgstr "Sepija"
+
+msgid "gradient.strawberry_lemonade"
+msgstr "Braškių limonadas"
+
+msgid "gradient.under_the_sea"
+msgstr "Jūros dugnas"
+
+msgid "gradient.vice_city_theme"
+msgstr "Vice City tema"
+
+msgid "header.join_voice_call"
+msgstr "Prisijungti prie skambučio"
+
+msgid "header.start_video_call"
+msgstr "Pradėti vaizdo skambutį"
+
+msgid "header.start_voice_call"
+msgstr "Pradėti skambutį"
+
+msgid "header_popovers.add_to_group"
+msgstr "Pridėti į grupę"
+
+msgid "header_popovers.no_recent_messages"
+msgstr "Nėra nesenų žinučių"
+
+msgid "header_popovers.pinned_messages"
+msgstr "Prisegtos Žinutės"
+
+msgid "header_popovers.protip"
+msgstr "Patarimas:"
+
+msgid "header_popovers.search_for_thread_name"
+msgstr "Ieškoti gijos pavadinimo"
+
+msgid "header_popovers.stay_focused_on_a_conversation_with_a_th"
+msgstr "Išlik susikoncentravęs (-usi) į pokalbį gijose – laikinuose tekstinių pokalbių kanaluose."
+
+msgid "header_popovers.there_are_no_threads"
+msgstr "Gijų nėra."
+
+msgid "header_popovers.this_channel_doesn_t_have_any_pinned_mes"
+msgstr "Šis kanalas neturi jokių\nprisegtų žinučių... Kol kas."
+
+msgid "header_popovers.this_conversation_doesn_t_have_any_pinne"
+msgstr "Ši tiesioginė žinutė neturi\njokių prisegtų žinučių... Kol kas."
+
+msgid "header_popovers.users_with_pin_messages_can_pin_from_menu"
+msgstr "Naudotojai su leidimu „Prisegti žinutes“ gali prisegti žinutę naudodami jos kontekstinį meniu."
+
+msgid "image_viewer.save_video"
+msgstr "Išsaugoti vaizdo įrašą"
+
+msgid "keybinds.any_key"
+msgstr "Bet koks klavišas"
+
+msgid "keybinds.escape"
+msgstr "Esc"
+
+msgid "keybinds.hold_to_temporarily_disable_your_microph"
+msgstr "Laikyk, kad laikinai išjungtum savo mikrofoną, kol esi Balso Aktyvumo režime."
+
+msgid "keybinds.hold_to_temporarily_enable_your_micropho"
+msgstr "Palaikyk, kad laikinai įjungtum savo mikrofoną, kol esi režime Kalbėjimas paspaudus."
+
+msgid "keybinds.push_to_mute"
+msgstr "Funkcija Push to talk"
+
+msgid "keybinds.push_to_talk_normal"
+msgstr "Kalbėjimas paspaudus (įprastas)"
+
+msgid "keybinds.this_action_doesn_t_do_anything_please_c"
+msgstr "Šis veiksmas nieko nedaro! Pasirink vieną iš išskleidžiamojo meniu."
+
+msgid "keybinds.toggle_deafen"
+msgstr "Įjungti / išjungti Garsus"
+
+msgid "keybinds.toggle_mute"
+msgstr "Įjungti Nutildymą"
+
+msgid "keybinds.toggle_to_switch_between_push_to_talk_an"
+msgstr "Perjungti tarp Paspausti kad Kalbėti ir Balso Aktyvumo režimų."
+
+msgid "keybinds.toggle_vad"
+msgstr "Įjungti Balso Aptikimą"
+
+msgid "keybinds.toggle_your_microphone_s_transmission_on"
+msgstr "Perjunk savo mikrofono perdavimą (įjungti ir išjungti)."
+
+msgid "keybinds.toggle_your_speaker_s_playback_on_and_of"
+msgstr "Įjunk arba išjunk savo jūsų garsiakalbių garso atkūrimą. Taip pat išjungia tavo mikrofoną, kol esi nutildytas."
+
+msgid "keybinds.unassigned"
+msgstr "Nepriskirta"
+
+msgid "looks.app"
+msgstr "APP"
+
+msgid "members.hide_activity_cards"
+msgstr "Slėpti veiklos kortas"
+
+msgid "menus.copy_message_id"
+msgstr "Kopijuoti žinutės ID"
+
+msgid "menus.copy_message_link"
+msgstr "Kopijuoti pranešimo nuorodą"
+
+msgid "menus.create_thread"
+msgstr "Sukurti giją"
+
+msgid "menus.delete_message"
+msgstr "Ištrinti žinutę"
+
+msgid "menus.edit_message"
+msgstr "Redaguoti žinutę"
+
+msgid "menus.forward"
+msgstr "Persiųsti"
+
+msgid "menus.pin_message"
+msgstr "Prisegti Pranešimą"
+
+msgid "menus.report_message"
+msgstr "Pranešti apie žinutę"
+
+msgid "menus.view_reactions"
+msgstr "Peržiūrėti reakcijas"
+
+msgid "menus.view_thread"
+msgstr "Peržiūrėti giją"
 
 msgid "message.attachments.download"
 msgstr "Atsisiųsti"
 
+msgid "message.cancel_upload"
+msgstr "Atšaukti įkėlimą"
+
+msgid "message.forwarded"
+msgstr "Persiųsta"
+
+msgid "message.op"
+msgstr "PP"
+
 msgid "message.show_less"
 msgstr "Rodyti mažiau"
+
+msgid "message.the_application_did_not_respond"
+msgstr "Programėle nesuveikė"
 
 msgid "mfa.confirm"
 msgstr "Patvirtinti"
 
+msgid "mfa.multi_factor_authentication"
+msgstr "Tapatybės patvirtinimas keliais veiksniais"
+
+msgid "mfa.resend_code"
+msgstr "Atsiųsti kodą iš naujo"
+
+msgid "mfa.slow_down_are_you_sure"
+msgstr "Neskubėk! Esi tikras (-a)?"
+
+msgid "mfa.use_a_backup_code"
+msgstr "Panaudoti atkūrimo kodą"
+
+msgid "mfa.use_a_code_sent_to_your_phone"
+msgstr "Naudok į tavo telefoną atsiųstą kodą"
+
+msgid "mfa.use_a_passkey_or_security_key"
+msgstr "Naudoti prieigos arba saugumo raktą"
+
+msgid "mfa.use_your_authenticator_app"
+msgstr "Naudok savo tapatybės patvirtinimo programėlę"
+
+msgid "mfa.use_your_password"
+msgstr "Naudok savo slaptažodį"
+
+msgid "mfa.verify_with_something_else"
+msgstr "Patvirtinti tapatybę kitu būdu"
+
+msgid "new_dm.create_dm"
+msgstr "Rašyti AŽ"
+
+msgid "notice.voice_disconnected_elsewhere"
+msgstr "Tavo balsas buvo atjungtas, nes prisijungei kitoje vietoje."
+
+msgid "person_menu.don_t_ask_again"
+msgstr "Daugiau neklausti"
+
+msgid "person_menu.enjoy_this_moment_then_jump_in_when_you"
+msgstr "Mėgaukis šia akimirka ir prisijunk, kai būsi pasiruošęs (-usi)."
+
 msgid "person_menu.note"
 msgstr "pastaba"
+
+msgid "person_menu.only_visible_to_you"
+msgstr "Matai tik tu"
+
+msgid "person_menu.ready_to_start_a_call"
+msgstr "Norėtum paskambinti?"
+
+msgid "person_menu.start_call"
+msgstr "Pradėti pokalbį"
+
+msgid "picker.emoji.find_the_perfect_emoji"
+msgstr "Rasti tinkama jaustuką"
+
+msgid "picker.emoji.find_the_perfect_reaction"
+msgstr "Rasti tobulą reakciją"
+
+msgid "picker.gifs.no_favorite_gifs_match_your_search"
+msgstr "Pagal tavo paiešką nerasta mėgstamų GIF."
+
+msgid "picker.gifs.no_gifs_match_your_search"
+msgstr "Nerasta GIF pagal tavo paiešką."
+
+msgid "picker.gifs.search_klipy"
+msgstr "Ieškoti Klipy"
+
+msgid "picker.gifs.trending_gifs"
+msgstr "Madingi GIF"
+
+msgid "picker.gifs.your_perfect_gif_is_in_another_castle_tr"
+msgstr "Tavo tobulas GIF yra kitoje pilyje. Išbandyk toliau siūlomus raktažodžius!"
+
+msgid "picker.kit.gifs"
+msgstr "GIF"
+
+msgid "picker.stickers.find_the_perfect_sticker"
+msgstr "Rask tinkamiausią lipduką"
+
+msgid "place_menus.close_all_folders"
+msgstr "Uždaryti visus aplankus"
+
+msgid "place_menus.close_dm"
+msgstr "Uždaryti AŽ"
+
+msgid "place_menus.collapse_all_categories"
+msgstr "Suskleisti visas kategorijas"
+
+msgid "place_menus.collapse_category"
+msgstr "Sutraukti Kategoriją"
+
+msgid "place_menus.copy_category_id"
+msgstr "Kopijuoti kategorijos ID"
+
+msgid "place_menus.copy_channel_id"
+msgstr "Kopijuoti kanalo ID"
+
+msgid "place_menus.copy_link"
+msgstr "Kopijuoti nuorodą"
+
+msgid "place_menus.copy_server_icon_link"
+msgstr "Kopijuoti serverio piktogramos vaizdo nuorodą"
+
+msgid "place_menus.copy_server_id"
+msgstr "Kopijuoti serverio ID"
+
+msgid "place_menus.copy_server_info"
+msgstr "Kopijuoti serverio informaciją"
+
+msgid "place_menus.copy_user_id"
+msgstr "Kopijuoti naudotojo ID"
+
+msgid "place_menus.create_event"
+msgstr "Sukurti renginį"
+
+msgid "place_menus.edit_channel"
+msgstr "Redaguoti kanalą"
+
+msgid "place_menus.for_15_minutes"
+msgstr "15 minučių"
+
+msgid "place_menus.for_1_hour"
+msgstr "1 valandai"
+
+msgid "place_menus.hide_muted_channels"
+msgstr "Paslėpti nutildytus kanalus"
+
+msgid "place_menus.mark_folder_as_read"
+msgstr "Pažymėti aplanką kaip perskaitytą"
+
+msgid "place_menus.mention"
+msgstr "Paminėti"
+
+msgid "place_menus.move_to"
+msgstr "Perkelti į"
+
+msgid "place_menus.mute_category"
+msgstr "Nutildyti kategoriją"
+
+msgid "place_menus.mute_channel"
+msgstr "Nutildyti kanalą"
+
+msgid "place_menus.mute_conversation"
+msgstr "Nutildyti pokalbį"
+
+msgid "place_menus.mute_server"
+msgstr "Nutildyti serverį"
+
+msgid "place_menus.mute_soundboard"
+msgstr "Nutildyti garsų grotuvą"
+
+msgid "place_menus.nothing"
+msgstr "Nieko"
+
+msgid "place_menus.privacy_settings"
+msgstr "Privatumo nustatymai"
+
+msgid "place_menus.profile"
+msgstr "Profilis"
+
+msgid "place_menus.start_call"
+msgstr "Pradėti pokalbį"
+
+msgid "place_menus.unmute_category"
+msgstr "Nutildyti kategoriją"
+
+msgid "place_menus.unmute_channel"
+msgstr "Atšaukti kanalo nutildymą"
+
+msgid "place_menus.unmute_conversation"
+msgstr "Atšaukti pokalbio nutildymą"
+
+msgid "place_menus.unmute_server"
+msgstr "Atšaukti serverio nutildymą"
+
+msgid "place_menus.until_i_turn_it_back_on"
+msgstr "Iki kol vėl įjungsiu"
+
+msgid "place_menus.use_category_default"
+msgstr "Naudoti numatytąjį kategorijos nustatymą"
+
+msgid "place_menus.use_server_default"
+msgstr "Naudoti serverio numatytąjį nustatymą"
 
 msgid "playback.pause"
 msgstr "pristabdyti"
@@ -159,56 +1461,1523 @@ msgstr "pristabdyti"
 msgid "playback.play"
 msgstr "paleisti"
 
+msgid "polls.go_back_to_vote"
+msgstr "Grįžti į balsavimą"
+
+msgid "polls.poll_closed"
+msgstr "Apklausa uždaryta"
+
+msgid "polls.remove_vote"
+msgstr "Pašalinti balsą"
+
+msgid "polls.select_one_answer"
+msgstr "Pasirink vieną atsakymą"
+
+msgid "polls.select_one_or_more_answers"
+msgstr "Pasirink vieną ar daugiau atsakymus"
+
+msgid "polls.show_results"
+msgstr "Rodyti rezultatus"
+
+msgid "polls.view_original_message_to_interact"
+msgstr "Norėdamas (-a) sąveikauti, peržiūrėk pradinę žinutę"
+
+msgid "polls.vote"
+msgstr "Balsuoti"
+
+msgid "preview.channel.announcements"
+msgstr "pranešimai"
+
+msgid "preview.channel.games"
+msgstr "žaidimai"
+
+msgid "preview.channel.general"
+msgstr "bendra"
+
+msgid "preview.poll.racing"
+msgstr "Lenktynės"
+
+msgid "preview.you"
+msgstr "Tu"
+
+msgid "profile.body.last_seen"
+msgstr "Paskutinį kartą matytas"
+
 msgid "profile.body.more_actions"
 msgstr "Daugiau veiksmų"
+
+msgid "profile.card.add_pronouns"
+msgstr "Pridėti įvardžių"
+
+msgid "profile.card.add_your_pronouns"
+msgstr "Pridėti savo įvardžius"
+
+msgid "profile.card.bio"
+msgstr "Apie mane"
+
+msgid "profile.card.customize_your_profile_for_every_server"
+msgstr "Tinkink savo profilį kiekvienam serveriui – nuo pseudoportreto papuošimų iki aprašų. Prieinama tik su Nitro."
+
+msgid "profile.card.don_t_forget_to_save_your_changes"
+msgstr "Nepamiršk išsaugoti pakeitimų!"
+
+msgid "profile.card.make_unique_profiles_for_each_server"
+msgstr "Susikurk unikalius profilius kiekvienam serveriui"
+
+msgid "profile.card.upgrade_nitro"
+msgstr "Naujovinti į Nitro"
+
+msgid "profile.editor.avatar_decoration"
+msgstr "Pseudoportretas ir papuošimas"
+
+msgid "profile.editor.effect_frame"
+msgstr "Profilio efektas ir rėmelis"
+
+msgid "profile.editor.main_profile"
+msgstr "Pagrindinis profilis"
+
+msgid "profile.editor.unsaved_changes"
+msgstr "Atsargiai — turi neišsaugotų pakeitimų!"
+
+msgid "profile.face.game_collection"
+msgstr "Žaidimų kolekcija"
 
 msgid "profile.full.application"
 msgstr "programa"
 
+msgid "profile.full.clips_gallery"
+msgstr "Klipų galerija"
+
+msgid "profile.full.connect_your_accounts_to_share_your_in_g"
+msgstr "Susiek savo paskyras, kad bendrintum savo žaidimo būseną ir veiklą. Galėsi bendrinti tai, ką nori."
+
+msgid "profile.full.current_activity"
+msgstr "Dabartinė veikla"
+
+msgid "profile.full.favorite_game"
+msgstr "Mėgstamiausias žaidimas"
+
+msgid "profile.full.games_i_like"
+msgstr "Mėgstami žaidimai"
+
+msgid "profile.full.games_in_rotation"
+msgstr "Žaidžiami žaidimai"
+
+msgid "profile.full.looks_like_this_profile_is_still_a_work"
+msgstr "Panašu, kad profilis vis dar ruošiamas – nusiųsk žinutę, pasakyk labas!"
+
+msgid "profile.full.no_mutual_friends_yet_perfect_time_to_ma"
+msgstr "Bendrų draugų kol kas neturite – pats laikas užmegzti ryšį"
+
+msgid "profile.full.recent_activity"
+msgstr "Pastaroji veikla"
+
+msgid "profile.full.time_to_impress_them_with_your_taste_dro"
+msgstr "Laikas sužavėti tavo skoniu... numesk pakvietimo nuorodą į tavo mėgstamiausią serverį"
+
+msgid "profile.full.unknown_game"
+msgstr "Nežinomas žaidimas"
+
+msgid "profile.full.want_to_play"
+msgstr "Noriu žaisti"
+
+msgid "profile.full.you_don_t_have_any_activity_here"
+msgstr "Čia neturi jokios veiklos"
+
+msgid "profile.full.you_don_t_have_any_friends_in_common"
+msgstr "Bendrų draugų neturite"
+
+msgid "profile.full.you_don_t_have_any_servers_in_common"
+msgstr "Bendrų serverių neturite"
+
+msgid "profile.full.your_widgets"
+msgstr "Tavo valdikliai"
+
+msgid "profile.look.accept_friend_request"
+msgstr "Priimti prašymą draugauti"
+
+msgid "profile.look.just_now"
+msgstr "Ką tik"
+
+msgid "profile.look.mutual_friends"
+msgstr "Bendri draugai"
+
+msgid "profile.look.mutual_servers"
+msgstr "Bendri Serveriai"
+
+msgid "profile.look.no_mutual_friends"
+msgstr "Jokių bendrų draugų"
+
+msgid "profile.look.no_mutual_servers"
+msgstr "Jokių bendrų serverių"
+
+msgid "profile.menus.no_server_tag"
+msgstr "Nėra serverio žymės"
+
+msgid "profile.menus.remove_avatar"
+msgstr "Šalinti pseudoportretą"
+
+msgid "profile.menus.remove_banner"
+msgstr "Šalinti reklamjuostę"
+
+msgid "profile.menus.reset_avatar"
+msgstr "Iš naujo nustatyti pseudoportretą"
+
+msgid "profile.menus.reset_banner"
+msgstr "Iš naujo nustatyti reklamjuostę"
+
+msgid "profile.menus.server_tag"
+msgstr "Serverio žymė"
+
+msgid "profile.name_style.8bit"
+msgstr "8 bitų"
+
+msgid "profile.name_style.effect"
+msgstr "Efektas"
+
 msgid "profile.name_style.font"
 msgstr "Šriftas"
+
+msgid "profile.name_style.gummy"
+msgstr "Guminukas"
+
+msgid "profile.name_style.headbang"
+msgstr "Metalo"
+
+msgid "profile.name_style.jellybean"
+msgstr "Guminukų"
+
+msgid "profile.name_style.journal"
+msgstr "Užrašinės"
+
+msgid "profile.name_style.medieval"
+msgstr "Viduramžių"
+
+msgid "profile.name_style.modern"
+msgstr "Modernus"
+
+msgid "profile.name_style.monkey_bars"
+msgstr "Karstyklių"
+
+msgid "profile.name_style.neon"
+msgstr "Neoninis"
+
+msgid "profile.name_style.pop"
+msgstr "Pop"
+
+msgid "profile.name_style.surprise_me"
+msgstr "Nustebink mane"
+
+msgid "profile.name_style.tempo"
+msgstr "Tempo"
+
+msgid "profile.name_style.toon"
+msgstr "Animacinis"
+
+msgid "profile.name_style.vampyre"
+msgstr "Vampyrų"
+
+msgid "profile.styles.display_name_style"
+msgstr "Rodomo vardo stilius"
+
+msgid "profile.styles.hide_styles"
+msgstr "Slėpti stilius"
+
+msgid "profile.styles.main_profile"
+msgstr "Naudotojo profilis"
+
+msgid "profile.styles.show_styles"
+msgstr "Rodyti stilius"
+
+msgid "profile.styles.theme_banner"
+msgstr "Tema ir reklamjuostė"
+
+msgid "profile.view_full_profile"
+msgstr "Peržiūrėti visą profilį"
+
+msgid "rail.direct_messages"
+msgstr "Asmeninės žinutės"
+
+msgid "reactions.remove_reaction"
+msgstr "Šalinti reakciją"
+
+msgid "reactions.votes"
+msgstr "Balsai"
+
+msgid "search.clear_search"
+msgstr "Išvalyti paiešką"
+
+msgid "search.from_user"
+msgstr "Nuo konkretaus naudotojo"
+
+msgid "search.has_type"
+msgstr "Turi konkretaus tipo duomenis"
+
+msgid "search.in_channel"
+msgstr "Išsiųsta konkrečiame kanale"
+
+msgid "search.mentions_user"
+msgstr "Paminėtas konkretus naudotojas"
+
+msgid "server_dialogs.channel"
+msgstr "kanalas"
+
+msgid "server_dialogs.channel_type"
+msgstr "Kanalo Tipas"
+
+msgid "server_dialogs.community"
+msgstr "bendruomenė"
+
+msgid "server_dialogs.create_a_server"
+msgstr "Sukurti serverį"
+
+msgid "server_dialogs.create_category"
+msgstr "Sukurti Kategoriją"
+
+msgid "server_dialogs.create_my_own"
+msgstr "Sukurti savo"
+
+msgid "server_dialogs.for_a_club"
+msgstr "Klubui arba bendruomenei"
+
+msgid "server_dialogs.for_me_and_my_friends"
+msgstr "Man ir mano draugams"
+
+msgid "server_dialogs.forum"
+msgstr "Forumas"
+
+msgid "server_dialogs.generate_a_new_link"
+msgstr "Sukurti naują nuorodą"
+
+msgid "server_dialogs.invite_link"
+msgstr "Pakvietimo nuoroda"
+
+msgid "server_dialogs.invites_should_look_like"
+msgstr "Kvietimų pavyzdžiai"
+
+msgid "server_dialogs.leave_without_notifying_other_members"
+msgstr "Palikti neinformuojant kitų narių"
+
+msgid "server_dialogs.link_expires_in_30_minutes"
+msgstr "Tavo pakvietimo nuoroda nustos galioti po 30 minučių."
+
+msgid "server_dialogs.max_number_of_uses"
+msgstr "Maksimalus panaudojimų skaičius"
+
+msgid "server_dialogs.new_category"
+msgstr "Nauja kategorija"
+
+msgid "server_dialogs.new_channel"
+msgstr "naujas-kanalas"
+
+msgid "server_dialogs.paste_an_invite_link_or_code_to_join_a_s"
+msgstr "Norėdamas prisijungti prie esamo serverio, įvesk kvietimą toliau"
+
+msgid "server_dialogs.search_friends"
+msgstr "Ieškoti draugų"
+
+msgid "server_dialogs.text_channel_detail"
+msgstr "Siųsk žinutes, vaizdus, GIF, jaustukus, nuomones ir juokelius"
+
+msgid "server_dialogs.voice_channel_detail"
+msgstr "Bendrauk balso bei vaizdo pokalbiuose ir bendrink ekraną"
+
+msgid "server_dialogs.you_ve_been_invited_to_join_a_server"
+msgstr "Tu buvai pakviestas prisijungti prie serverio"
+
+msgid "server_settings.audit_log.unknown_integration"
+msgstr "Nežinoma integracija"
+
+msgid "server_settings.audit_log.unknown_user"
+msgstr "Nežinomas naudotojas"
+
+msgid "server_settings.bans"
+msgstr "Draudimai"
+
+msgid "server_settings.editor.choose_image"
+msgstr "Pasirinkti vaizdą"
+
+msgid "server_settings.editor.clear_permissions"
+msgstr "Valyti leidimus"
+
+msgid "server_settings.editor.display_role_members_separately_from_onl"
+msgstr "Rodyti narius turinčius roles atskirai nuo prisijungusių narių"
+
+msgid "server_settings.editor.members_use_the_color_of_the_highest_rol"
+msgstr "Nariai naudos aukščiausio turimo vaidmens šiame vaidmenų sąraše spalvą."
+
+msgid "server_settings.editor.no_permissions_found"
+msgstr "Leidimų nerasta"
+
+msgid "server_settings.editor.note_members_with_the_mention_everyone_h"
+msgstr "Pastaba: nariai, turintys leidimą „Minėti @everyone, @here ir visus vaidmenis“, visada galės pakibinti šį vaidmenį."
+
+msgid "server_settings.editor.search_permissions"
+msgstr "Ieškoti leidimų"
+
+msgid "server_settings.editor.this_role_is_automatically_managed_by_di"
+msgstr "Šis serverių stiprinimo vaidmuo automatiškai valdomas Discord. Jo negalima rankiniu būdu priskirti nariams ar ištrinti."
+
+msgid "server_settings.editor.you_cannot_clear_permissions_because_it"
+msgstr "Negali išvalyti leidimų, nes taip būtų pašalintas vienas ar daugiau tavo leidimų."
+
+msgid "server_settings.editor.you_cannot_modify_this_permission_becaus"
+msgstr "Tu negali keisti šios teisės, nes pašalinant ją, ji bus atimta iš tavęs."
+
+msgid "server_settings.engagement.system_messages"
+msgstr "Sistemos pranešimai"
+
+msgid "server_settings.expressions.animated_emoji"
+msgstr "Animacinis jaustukas"
+
+msgid "server_settings.expressions.free_slots"
+msgstr "Nemokamos lipdukų vietos"
+
+msgid "server_settings.expressions.get_the_party_started_by_uploading_an_em"
+msgstr "Pradėkite vakarėlį įkeldami jaustuką"
 
 msgid "server_settings.expressions.upload"
 msgstr "Įkelti"
 
+msgid "server_settings.expressions.uploading"
+msgstr "Įkeliama..."
+
+msgid "server_settings.list.copy_role_id"
+msgstr "Kopijuoti vaidmens ID"
+
+msgid "server_settings.list.duplicate_role"
+msgstr "Sukurti vaidmens dublikatą"
+
+msgid "server_settings.list.members_use_the_color_of_the_highest_rol"
+msgstr "Nariai turės tokią aukščiausio rango spalvą, kuri jiems priskiriama šiame sąraše. Nuvilk vaidmenis, jei nori juos pertvarkyti."
+
+msgid "server_settings.list.need_help_with_permissions"
+msgstr "Reikia pagalbos su leidimais?"
+
+msgid "server_settings.list.no_roles"
+msgstr "Be vaidmenų"
+
+msgid "server_settings.list.organize_your_members"
+msgstr "Sutelk narius"
+
+msgid "server_settings.list.search_roles"
+msgstr "Ieškoti Rolių"
+
+msgid "server_settings.members.add_members"
+msgstr "Pridėti narių"
+
+msgid "server_settings.members.add_members_2"
+msgstr "Pridėti narių"
+
+msgid "server_settings.members.members_cannot_be_manually_added_or_remo"
+msgstr "Narių negalima rankiniu būdu pridėti prie šio vaidmens ar iš jo pašalinti"
+
+msgid "server_settings.members.not_all_members_are_shown_use_search_to"
+msgstr "Rodomi ne visi nariai. Naudok paiešką, kad rastum konkrečius narius"
+
+msgid "server_settings.members.search_members_2"
+msgstr "Ieškoti narių"
+
+msgid "server_settings.moderation.all_actions"
+msgstr "Visi Veiksmai"
+
+msgid "server_settings.moderation.all_messages_will_be_filtered_for_sensit"
+msgstr "Visose žinutėse bus filtruojama jautri vaizdinė medija."
+
+msgid "server_settings.moderation.all_users"
+msgstr "Visus Naudotojus"
+
+msgid "server_settings.moderation.ban_reason"
+msgstr "Užblokavimo Priežastis"
+
+msgid "server_settings.moderation.filter_by_action"
+msgstr "Filtruoti pagal veiksmą"
+
+msgid "server_settings.moderation.filter_by_user"
+msgstr "Filtruoti pagal naudotoją"
+
+msgid "server_settings.moderation.filter_messages_from_all_members"
+msgstr "Filtruoti visų narių žinutes"
+
+msgid "server_settings.moderation.filter_messages_from_server_members_with"
+msgstr "Filtruoti žinutes iš vaidmenų neturinčių serverio narių"
+
+msgid "server_settings.moderation.high"
+msgstr "Aukštas"
+
+msgid "server_settings.moderation.highest"
+msgstr "Aukščiausias"
+
+msgid "server_settings.moderation.load_more"
+msgstr "Užkrauti Daugiau"
+
+msgid "server_settings.moderation.low"
+msgstr "Žemas"
+
+msgid "server_settings.moderation.members_of_the_server_must_meet_the_foll_2"
+msgstr "Kad galėtų siųsti žinutes, serverio nariai privalo atitikti toliau nurodytus kriterijus. Ši sąlyga netaikoma tais atvejais, kai narys turi priskirtą vaidmenį arba neįjungtas naujų narių įvedimas."
+
+msgid "server_settings.moderation.messages_from_server_members_without_a_r"
+msgstr "Bus tikrinama, ar žinutėse iš vaidmenų neturinčių serverio narių nėra jautrios vaizdinės medijos."
+
+msgid "server_settings.moderation.messages_will_not_be_filtered_for_sensit"
+msgstr "Žinutėse nebus filtruojama jautri vaizdinė medija."
+
+msgid "server_settings.moderation.moderators_must_have_two_factor_authenti"
+msgstr "Norėdami užblokuoti, išmesti ar laikinai nutildyti narius bei šalinti žinutes, moderatoriai privalo įsijungti tapatybės patvirtinimą dviem veiksniais."
+
+msgid "server_settings.moderation.must_have_a_verified_email_on_their_disc"
+msgstr "Discord paskyra privalo būti patvirtinta el. pašte."
+
+msgid "server_settings.moderation.must_have_a_verified_phone_on_their_disc"
+msgstr "Privalo turėti patvirtintą telefoną savo Discord paskyroje."
+
+msgid "server_settings.moderation.no_bans"
+msgstr "Nėra Užblokuotų Naudotojų"
+
+msgid "server_settings.moderation.no_logs_yet"
+msgstr "Žurnalų Kol Kas Nėra"
+
+msgid "server_settings.moderation.no_reason_provided"
+msgstr "Jokios priežasties neįrašei"
+
+msgid "server_settings.moderation.once_moderators_begin_moderating_you_can"
+msgstr "Kai moderatoriai pradės moderuoti, tu galėsi moderuoti moderavimą čia."
+
+msgid "server_settings.moderation.previous"
+msgstr "Ankstesnis"
+
+msgid "server_settings.moderation.require_2fa_for_moderator_actions"
+msgstr "Moderatorių veiksmams reikalauti tapatybės patvirtinimo dviem veiksniais"
+
+msgid "server_settings.moderation.revoke_ban"
+msgstr "Atblokuoti"
+
+msgid "server_settings.moderation.search_bans_by_user_id_or_username"
+msgstr "Ieškok užblokuotų narių pagal naudotojo ID ir naudotojo vardą"
+
+msgid "server_settings.moderation.server_ban_list"
+msgstr "Serverio užblokuotųjų sąrašas"
+
+msgid "server_settings.moderation.this_is_awkward"
+msgstr "Atsitiko Nepatogi Situacija"
+
+msgid "server_settings.moderation.this_option_is_not_available_for_communi"
+msgstr "Ši parinktis negalima bendruomenės serveriams."
+
+msgid "server_settings.moderation.unrestricted"
+msgstr "Be apribojimų"
+
+msgid "server_settings.moderation.we_broke_something_come_back_later"
+msgstr "Mes kažką sulaužėme. Grįžk atgal vėliau."
+
+msgid "server_settings.moderation.you_haven_t_banned_anybody_nbut_if_and_w"
+msgstr "Tu dar nieko neužblokavai...\nbet jei turi tai padaryti, nedvejok!"
+
+msgid "server_settings.ownership.check_your_email_we_sent_you_a_verificat"
+msgstr "Pasitikrink savo el. paštą: tau nusiuntėme patvirtinimo kodą. Įvesk jį čia, kad įsitikintume, jog tai iš tiesų tu."
+
+msgid "server_settings.ownership.didn_t_receive_a_code_or_it_expired_rese"
+msgstr "Negavai kodo arba jis nebegalioja? Gauk iš naujo."
+
+msgid "server_settings.ownership.partnered_or_verified_servers_must_reach"
+msgstr "Norėdami pateikti nuosavybės perdavimo užklausas, partneriais paskelbtų arba patvirtintų serverių savininkai turi susisiekti su bendruomenės komanda. Tačiau šiuo metu mūsų partnerių ir patvirtintų serverių programos yra laikinai sustabdytos, todėl užklausos nėra nagrinėjamos."
+
+msgid "server_settings.ownership.verification_code_sent"
+msgstr "Patvirtinimo kodas išsiųstas."
+
+msgid "server_settings.ownership.you_didn_t_enter_the_server_name_correct"
+msgstr "Neįvedei serverio pavadinimo teisingai"
+
+msgid "server_settings.people.12_hours"
+msgstr "12 val."
+
+msgid "server_settings.people.24_hours"
+msgstr "24 val."
+
+msgid "server_settings.people.2_hours"
+msgstr "2 val."
+
+msgid "server_settings.people.6_hours"
+msgstr "6 val."
+
+msgid "server_settings.people.before_searching_we_need_to_index_this_s"
+msgstr "Prieš pradedant paiešką, mums reikia indeksuoti šį serverį. Duokite šiek tiek laiko."
+
+msgid "server_settings.people.bot_invite"
+msgstr "Boto kvietimas"
+
+msgid "server_settings.people.create_an_invite_link_anyone_can_use_to"
+msgstr "Sukurk kvietimo nuorodą, su kuria galės prisijungti bet kas, arba pakviesk draugus tiesiogiai."
+
+msgid "server_settings.people.create_invite_link"
+msgstr "Sukurti kvietimo nuorodą"
+
+msgid "server_settings.people.enable_invites"
+msgstr "Įjungti kvietimus"
+
+msgid "server_settings.people.engaged_in_suspected_spam_activity"
+msgstr "Dalyvauja įtartinoje šlamšto siuntimo veikloje"
+
+msgid "server_settings.people.integration"
+msgstr "Integracija"
+
+msgid "server_settings.people.just_now"
+msgstr "ką tik"
+
+msgid "server_settings.people.manual_verification"
+msgstr "Rankinis patvirtinimas"
+
 msgid "server_settings.people.more_options"
-msgstr "daugiau parinkčių"
+msgstr "Daugiau parinkčių"
+
+msgid "server_settings.people.no_members_match_these_search_results"
+msgstr "Jokie nariai neatitinka šių paieškos rezultatų."
+
+msgid "server_settings.people.pause_dms"
+msgstr "Pristabdyti AŽ"
+
+msgid "server_settings.people.pause_invites"
+msgstr "Laikinai sustabdyti kvietimus"
+
+msgid "server_settings.people.recent_members"
+msgstr "Paskutiniai nauji nariai"
+
+msgid "server_settings.people.search_by_username_or_id"
+msgstr "Ieškoti pagal naudotojo vardą arba ID"
+
+msgid "server_settings.people.security_actions"
+msgstr "Saugumo veiksmai"
+
+msgid "server_settings.people.sent_excessive_dms_to_non_friend_server"
+msgstr "Per paskutines 24 val. išsiuntė perteklinį AŽ kiekį serverio nariams, kurie nėra draugai"
+
+msgid "server_settings.people.sort"
+msgstr "Rūšiuoti"
+
+msgid "server_settings.people.student_hub"
+msgstr "Student Hub"
+
+msgid "server_settings.people.temporarily_stop_new_direct_messages_fro"
+msgstr "Laikinai sustabdyti naujų asmeninių žinučių siuntimą tarp tavo serverio narių. Draugai ir toliau gali siųsti AŽ vieni kitiems, o moderatoriai ir tavo programėlės – nariams."
+
+msgid "server_settings.people.temporarily_stop_new_members_from_joinin"
+msgstr "Laikinai sustabdyti naujų narių prisijungimą prie šio serverio su kvietimu arba unikaliomis nuorodomis."
+
+msgid "server_settings.people.twitch_integration"
+msgstr "Twitch (integracija)"
+
+msgid "server_settings.people.user_can_t_talk_in_server_until_they_cha"
+msgstr "Naudotojas negali kalbėti serveryje, kol nepasikeis nario vardo"
+
+msgid "server_settings.people.youtube_integration"
+msgstr "YouTube (integracija)"
+
+msgid "server_settings.profile.no_inactive_channel"
+msgstr "Nėra neaktyvaus kanalo"
+
+msgid "server_settings.profile.no_level"
+msgstr "Lygio nėra"
+
+msgid "server_settings.profile.no_system_messages"
+msgstr "Sistemos pranešimų nėra"
+
+msgid "server_settings.profile.prompt_members_to_reply_to_welcome_messa"
+msgstr "Paskatink narius atsakyti į pasveikinimo žinutes lipduku."
+
+msgid "server_settings.profile.remove_background"
+msgstr "Šalinti foną"
+
+msgid "server_settings.profile.send_a_message_when_someone_boosts_this"
+msgstr "Nusiųsk pranešimą, kai kas nors sustiprina šį serverį."
+
+msgid "server_settings.profile.send_a_random_welcome_message_when_someo"
+msgstr "Nusiųsk atsitiktinį pasveikinimo pranešimą, kai kas nors prisijungia prie serverio."
+
+msgid "server_settings.profile.send_helpful_tips_for_server_setup"
+msgstr "Siųsk naudingų patarimų apie serverio sąranką."
+
+msgid "server_settings.profile.server_invite_background"
+msgstr "Serverio pakvietimo fonas"
+
+msgid "server_settings.profile.show_boost_progress_bar"
+msgstr "Rodyti stiprinimų progreso juostą"
+
+msgid "server_settings.profile.this_will_determine_whether_members_who"
+msgstr "Tai lems, ar nariai, kurie nėra aiškiai nustatę savo pranešimų nustatymų, gaus pranešimą dėl kiekvienos naujos žinutės, išsiunčiamos šiame serveryje, arba ne."
+
+msgid "server_settings.profile.upload_background"
+msgstr "Įkelti Foną"
+
+msgid "server_settings.profile.we_recommend_an_image_of_at_least_512x51"
+msgstr "Rekomenduojame bent 512 x 512 vaizdą."
+
+msgid "server_settings.role_is_locked_because_it_is_a_higher_ra"
+msgstr "Rolė užrakinta, nes ji yra aukštesnio rango negu tavo aukščiausia rolė."
+
+msgid "server_settings.role_is_locked_because_it_is_your_highes"
+msgstr "Rolė užrakinta nes ji yra tavo aukščiausio rango rolė. Paklausk aukštesnio rango arba Serverio Savininko dėl pagalbos."
+
+msgid "settings.accessibility"
+msgstr "Pritaikymas neįgaliesiems"
 
 msgid "settings.account"
-msgstr "Account"
+msgstr "Paskyra"
+
+msgid "settings.account.account_info"
+msgstr "Paskyros informacija"
+
+msgid "settings.account.close_your_account"
+msgstr "Uždaryti savo paskyrą"
+
+msgid "settings.account.delete_account"
+msgstr "Panaikinti Paskyrą"
+
+msgid "settings.account.disable_account"
+msgstr "Išjungti Paskyrą"
+
+msgid "settings.account.disable_your_account"
+msgstr "Išjungti savo paskyrą"
+
+msgid "settings.account.hide"
+msgstr "Paslėpti"
+
+msgid "settings.account.multi_factor_authentication"
+msgstr "Tapatybės patvirtinimas keliais veiksniais"
+
+msgid "settings.account.password_and_security"
+msgstr "Slaptažodis ir saugumas"
+
+msgid "settings.account.permanently_close_your_account"
+msgstr "Visam laikui uždaryti savo paskyrą."
+
+msgid "settings.account.reveal"
+msgstr "Atskleisti"
+
+msgid "settings.account.status"
+msgstr "Paskyros būsena"
+
+msgid "settings.account.temporarily_disable_your_account"
+msgstr "Laikinai išjungti savo paskyrą."
+
+msgid "settings.activity.allow_friends_to_receive_a_push_notifica"
+msgstr "Leisk draugams gauti iššokančiuosius pranešimus, kai prisijungi."
+
+msgid "settings.activity.allow_members_that_you_interact_with_the"
+msgstr "Leisti nariams, su kuriais daugiausia sąveikauji, gauti pranešimą, kai pradedi transliuoti mažuose serveriuose."
+
+msgid "settings.activity.automatically_share_my_activity_when_joi"
+msgstr "Automatiškai bendrinti mano veiklą prisijungiant prie serverio"
+
+msgid "settings.activity.do_not_share_in_any_servers"
+msgstr "Nebendrinti jokiose serveriuose"
+
+msgid "settings.activity.server_settings_ignored_when_not_sharing"
+msgstr "Serverio nustatymai ignoruojami, kai nebendrinama"
+
+msgid "settings.activity.share_activity_information_from_games_an"
+msgstr "Bendrinti mano naudojamų žaidimų ir prijungtų programėlių veiklos informaciją, įskaitant informaciją, kada ir kaip įsitraukiu."
+
+msgid "settings.activity.share_in_all_servers"
+msgstr "Bendrinti visuose serveriuose"
+
+msgid "settings.activity.share_in_servers_with_200_or_fewer_membe"
+msgstr "Bendrinti serveriuose su 200 ar mažiau narių"
+
+msgid "settings.activity.share_my_activity"
+msgstr "Bendrinti veiklą"
+
+msgid "settings.activity.share_when_i_come_online"
+msgstr "Bendrinti, kai prisijungiu"
+
+msgid "settings.activity.share_when_i_start_streaming"
+msgstr "Bendrinti, kai pradedu transliuoti"
+
+msgid "settings.activity.show_fewer_servers"
+msgstr "Rodyti mažiau serverių"
+
+msgid "settings.activity.toggle_all_off"
+msgstr "Viską išjungti"
+
+msgid "settings.activity.toggle_all_on"
+msgstr "Viską įjungti"
+
+msgid "settings.activity.what_activity_i_share"
+msgstr "Kokią veiklą bendrinu"
+
+msgid "settings.activity.where_i_share_activity"
+msgstr "Kur bendrinu veiklą"
+
+msgid "settings.activity.your_activity_is_always_shared_with_your"
+msgstr "Tavo veikla visada bendrinama su draugais."
+
+msgid "settings.activity_privacy"
+msgstr "Veiklos privatumas"
+
+msgid "settings.advanced.show_diagnostic_settings"
+msgstr "Rodyti diagnostikos nustatymus"
+
+msgid "settings.appearance.app_icon"
+msgstr "Programėlės piktograma"
+
+msgid "settings.appearance.chat_box"
+msgstr "Pokalbio langas"
+
+msgid "settings.appearance.colours"
+msgstr "Spalvos"
+
+msgid "settings.appearance.default_themes"
+msgstr "Numatytosios temos"
+
+msgid "settings.appearance.select_a_language"
+msgstr "Pasirink kalbą"
+
+msgid "settings.appearance.show_send_message_button"
+msgstr "Rodyti žinutės siuntimo mygtuką"
+
+msgid "settings.appearance.streamer_mode"
+msgstr "Transliavimo režimas"
+
+msgid "settings.billing"
+msgstr "Atsiskaitymas"
+
+msgid "settings.billing.payment_methods"
+msgstr "Mokėjimo Būdai"
+
+msgid "settings.blocked.blocked_accounts"
+msgstr "Užblokuotos paskyros"
+
+msgid "settings.blocked.ignore_block"
+msgstr "Ignoruoti ir blokuoti"
+
+msgid "settings.blocked.ignored_accounts"
+msgstr "Ignoruojamos paskyros"
 
 msgid "settings.camera.camera"
 msgstr "Kamera"
 
+msgid "settings.camera.test_video"
+msgstr "Tikrinti Vaizdą"
+
+msgid "settings.connected_apps"
+msgstr "Susietos programėlės"
+
+msgid "settings.data_privacy"
+msgstr "Duomenys ir privatumas"
+
+msgid "settings.data_privacy.how_discord_uses_data"
+msgstr "Kaip Discord naudoja mano duomenis"
+
+msgid "settings.default_keybinds.add_reaction"
+msgstr "Pridėti reakciją"
+
+msgid "settings.default_keybinds.default_keybinds"
+msgstr "Numatytieji spartieji klavišai"
+
+msgid "settings.default_keybinds.drag_and_drop"
+msgstr "Nuvilkti"
+
+msgid "settings.default_keybinds.edit_message"
+msgstr "Redaguoti žinutę"
+
+msgid "settings.default_keybinds.miscellaneous"
+msgstr "Įvairūs"
+
+msgid "settings.default_keybinds.navigate_forward_and_backward_in_page_hi"
+msgstr "Eiti pirmyn arba atgal puslapių istorijoje"
+
 msgid "settings.default_keybinds.navigation"
-msgstr "naršymas"
+msgstr "Navigacija"
+
+msgid "settings.default_keybinds.open_context_menu"
+msgstr "Atidaryti kontekstinį meniu"
+
+msgid "settings.default_keybinds.show_keyboard_shortcuts_list"
+msgstr "Rodyti klaviatūros sparčiųjų klavišų sąrašą"
+
+msgid "settings.default_keybinds.start_drag_and_drop"
+msgstr "Pradėti vilkti"
+
+msgid "settings.default_keybinds.these_shortcuts_work_when_focused_on_a_m"
+msgstr "Šie spartieji klavišai veikia, kai žinutė suaktyvinta."
+
+msgid "settings.default_keybinds.toggle_emoji_picker"
+msgstr "Įjungti jaustukų paiešką"
+
+msgid "settings.default_keybinds.toggle_gif_picker"
+msgstr "Įjungti GIF paiešką"
+
+msgid "settings.default_keybinds.toggle_mute"
+msgstr "Įjungti Nutildymą"
+
+msgid "settings.default_keybinds.toggle_quickswitcher"
+msgstr "Įjungti/išjungti Greitąjį Perjungimą"
+
+msgid "settings.default_keybinds.upload_a_file"
+msgstr "Įkelti failą"
+
+msgid "settings.default_keybinds.voice_and_video"
+msgstr "Balsas ir vaizdas"
+
+msgid "settings.developer.developer_mode"
+msgstr "Programuotojo režimas"
+
+msgid "settings.devices.mic_test"
+msgstr "Mikrofono patikrinimas"
 
 msgid "settings.devices.microphone"
 msgstr "Mikrofonas"
 
+msgid "settings.devices.microphone_volume"
+msgstr "Mikrofono garsumas"
+
+msgid "settings.devices.playing_back_your_beautiful_voice"
+msgstr "Atkuriamas tavo gražus balsas"
+
+msgid "settings.devices.speaker_volume"
+msgstr "Garsiakalbio garsumas"
+
+msgid "settings.devices.stop_testing"
+msgstr "Sustabdyti patikrinimą"
+
+msgid "settings.edit_profiles"
+msgstr "Redaguoti profilius"
+
+msgid "settings.editor.back_to_settings"
+msgstr "Grįžti į nustatymus"
+
+msgid "settings.editor.color_intensity"
+msgstr "Spalvos intensyvumas"
+
+msgid "settings.editor.dark_mode"
+msgstr "Tamsusis režimas"
+
+msgid "settings.editor.gradient_direction"
+msgstr "Pereinančios spalvos kryptis"
+
+msgid "settings.editor.light_mode"
+msgstr "Šviesusis režimas"
+
 msgid "settings.editor.reset"
 msgstr "Nustatyti iš naujo"
+
+msgid "settings.experience"
+msgstr "Patirtis"
+
+msgid "settings.footer.whats_new"
+msgstr "Kas naujo?"
+
+msgid "settings.games.add_game"
+msgstr "Pridėti žaidimą"
+
+msgid "settings.games.added_games"
+msgstr "Pridėti Žaidimai"
+
+msgid "settings.games.current_game"
+msgstr "Dabartinis žaidimas"
+
+msgid "settings.games.no_games_added"
+msgstr "Nėra pridėtų žaidimų"
+
+msgid "settings.games.now_playing"
+msgstr "Dabar žaidžiama!"
+
+msgid "settings.games_apps"
+msgstr "Žaidimai ir programėlės"
+
+msgid "settings.general.enable_hardware_acceleration"
+msgstr "Įjungti aparatūros spartinimą"
+
+msgid "settings.general.hardware_acceleration_is_disabled_which"
+msgstr "Aparatūros spartinimas išjungtas, todėl suprastės sistemos našumas ir vaizdo kokybė."
+
+msgid "settings.gift_inventory.redeem_codes"
+msgstr "Panaudoti kodus"
+
+msgid "settings.keybinds.add_a_keybind"
+msgstr "Pridėti Greitąjį Klavišą"
+
+msgid "settings.keybinds.custom_keybinds"
+msgstr "Tinkinti spartieji klavišai"
+
+msgid "settings.keybinds.disable_keybind"
+msgstr "Išjungti klavišų trumpinį"
+
+msgid "settings.keybinds.edit_keybind"
+msgstr "Redaguoti klavišų trumpinį"
+
+msgid "settings.keybinds.enable_keybind"
+msgstr "Įjungti klavišų trumpinį"
+
+msgid "settings.keybinds.keybind"
+msgstr "Klavišų Trumpinys"
+
+msgid "settings.keybinds.keybind_action"
+msgstr "Klavišų trumpinio veiksmas"
+
+msgid "settings.keybinds.keybinds_are_custom_keyboard_shortcuts_t"
+msgstr "Spartieji klavišai yra tinkinti klaviatūros trumpiniai, leidžiantys atlikti tam tikrus veiksmus platformoje Discord nespaudinėjant visų meniu."
+
+msgid "settings.keybinds.remove_keybind"
+msgstr "Panaikinti Klavišų Trumpinį"
+
+msgid "settings.keybinds.you_haven_t_added_any_custom_keybinds_ye"
+msgstr "Kol kas nepridėjai jokių tinkintų sparčiųjų klavišų."
+
+msgid "settings.language_time"
+msgstr "Kalba ir laikas"
+
+msgid "settings.log_out_question"
+msgstr "Ar tikrai nori atsijungti?"
+
+msgid "settings.messages.12_hour"
+msgstr "12 val."
+
+msgid "settings.messages.24_hour"
+msgstr "24 val."
+
+msgid "settings.messages.adjust_the_size_of_the_chat_font"
+msgstr "Keisti pokalbio šrifto dydį."
+
+msgid "settings.messages.adjust_the_spacing_between_message_group"
+msgstr "Koreguok tarpus tarp žinučių grupių."
+
+msgid "settings.messages.always_animate"
+msgstr "Visada rodyti animaciją"
+
+msgid "settings.messages.always_underline_links"
+msgstr "Visada pabraukti nuorodas"
+
+msgid "settings.messages.animate_on_interaction"
+msgstr "Rodyti animaciją sąveikaujant"
+
+msgid "settings.messages.apply_saturation_setting_to_custom_color"
+msgstr "Taikyti sodrumo nustatymą tinkintoms spalvoms"
+
+msgid "settings.messages.enable_reduced_motion"
+msgstr "Įjungti sumažintą judėjimą"
+
+msgid "settings.messages.faster"
+msgstr "Greičiau"
+
+msgid "settings.messages.in_names"
+msgstr "Varduose"
+
+msgid "settings.messages.make_links_stand_out_more"
+msgstr "Padaryti, kad nuorodos labiau išsiskirtų."
+
+msgid "settings.messages.minimum_notification_duration"
+msgstr "Minimali pranešimų trukmė"
+
+msgid "settings.messages.never_animate"
+msgstr "Niekada nerodyti animacijos"
+
+msgid "settings.messages.play_animated_emoji"
+msgstr "Įjungti animuotus jaustukus"
+
+msgid "settings.messages.play_sticker_animations"
+msgstr "Paleisti lipdukų animacijas"
+
+msgid "settings.messages.reduced_motion"
+msgstr "Sumažintas judėjimas"
+
+msgid "settings.messages.saturation"
+msgstr "Sodrumas"
+
+msgid "settings.messages.show_embeds_and_link_previews"
+msgstr "Rodyti intarpus ir nuorodų peržiūras"
+
+msgid "settings.messages.show_emoji_reactions"
+msgstr "Rodyti jaustukų reakcijas"
+
+msgid "settings.messages.show_image_descriptions"
+msgstr "Rodyti vaizdų aprašus"
+
+msgid "settings.messages.show_on_off_indicators"
+msgstr "Rodyti įjungimo / išjungimo indikatorius"
+
+msgid "settings.messages.slower"
+msgstr "Lėčiau"
+
+msgid "settings.messages.space_between_message_groups"
+msgstr "Tarpas tarp žinučių grupių"
+
+msgid "settings.messages.spacious"
+msgstr "Erdvus"
+
+msgid "settings.messages.text_readability"
+msgstr "Teksto skaitomumas"
+
+msgid "settings.messages.text_size_in_chat"
+msgstr "Pokalbio teksto dydis"
+
+msgid "settings.messages.time_format"
+msgstr "Laiko formatas"
+
+msgid "settings.messages.visual_density"
+msgstr "Vizualus tankumas"
+
+msgid "settings.messages.what_happened_to_all_the_beans"
+msgstr "kur dingo visos pupelės"
 
 msgid "settings.messages.zoom_level"
 msgstr "Mastelio keitimo lygis"
 
+msgid "settings.messaging.all_servers"
+msgstr "Visi serveriai"
+
+msgid "settings.messaging.allow_dms_and_friend_requests_from_other"
+msgstr "Leisti AŽ ir prašymus draugauti iš kitų šio serverio narių"
+
+msgid "settings.messaging.allow_dms_and_friend_requests_from_other_2"
+msgstr "Leidžiamos AŽ ir prašymai draugauti iš kitų serverių narių"
+
+msgid "settings.messaging.allow_dms_from_other_members_in_this_ser"
+msgstr "Leisti AŽ iš kitų šio serverio narių"
+
+msgid "settings.messaging.allow_friend_requests_from"
+msgstr "Leisti prašymus draugauti iš..."
+
+msgid "settings.messaging.authorised_apps"
+msgstr "Autorizuotos Programėlės"
+
+msgid "settings.messaging.automatically_filter_suspected_spam_mess"
+msgstr "Automatiškai filtruoti įtariamas brukalo žinutes"
+
+msgid "settings.messaging.connected_games"
+msgstr "Susieti žaidimai"
+
+msgid "settings.messaging.content_filters"
+msgstr "Turinio filtrai"
+
+msgid "settings.messaging.control_who_can_send_you_friend_requests"
+msgstr "Valdyk, kas gali tau siųsti prašymus draugauti ir kaip jie atrodys."
+
+msgid "settings.messaging.direct_message_dm_permissions"
+msgstr "Asmeninių žinučių (AŽ) leidimai"
+
+msgid "settings.messaging.direct_messages_and_friend_requests"
+msgstr "Asmeninės žinutės ir prašymai draugauti"
+
+msgid "settings.messaging.discord_can_filter_out_some_messages_tha"
+msgstr "Discord gali išfiltruoti žinutes su brukalu. Šios žinutės keliauja į brukalo aplanką."
+
+msgid "settings.messaging.do_you_want_to_also_apply_this_change_to"
+msgstr "Ar nori ši pakeitimą taikyti visiems savo esamiems serveriams? Taip pat gali išjungti asmenines žinutes atskiruose serveriuose, apsilankydamas (-a) to serverio nustatymų puslapyje."
+
+msgid "settings.messaging.do_you_want_to_also_apply_this_change_to_2"
+msgstr "Ar nori ši pakeitimą taikyti visiems savo esamiems serveriams? Taip pat gali išjungti žinučių užklausas atskiruose serveriuose, apsilankydamas (-a) to serverio nustatymų puslapyje."
+
+msgid "settings.messaging.don_t_filter_spam"
+msgstr "Nefiltruoti brukalo"
+
+msgid "settings.messaging.everyone"
+msgstr "Visi"
+
+msgid "settings.messaging.filter_all_spam"
+msgstr "Filtruoti visą brukalą"
+
+msgid "settings.messaging.filter_messages_from_non_friends_recomme"
+msgstr "Filtruoti žinutes ne iš draugų (rekomenduojama)"
+
+msgid "settings.messaging.filter_messages_from_server_members_you"
+msgstr "Filtruoti žinutes iš serverio narių, kurių galimai nepažįsti."
+
+msgid "settings.messaging.friend_of_friends"
+msgstr "Draugų draugas (-ė)"
+
+msgid "settings.messaging.friend_request_permissions"
+msgstr "Prašymų draugauti leidimai"
+
+msgid "settings.messaging.manage_your_games_in_authorised_apps"
+msgstr "Tvarkyk žaidimus autorizuotose programėlėse"
+
+msgid "settings.messaging.message_requests_2"
+msgstr "Žinučių užklausos"
+
+msgid "settings.messaging.messaging_in_connected_games"
+msgstr "Žinutės susietuose žaidimuose"
+
 msgid "settings.messaging.no"
 msgstr "Ne"
+
+msgid "settings.messaging.server_members"
+msgstr "Serverio nariai"
+
+msgid "settings.messaging.server_members_can_only_send_you_friend"
+msgstr "Serverio nariai tau gali atsiųsti prašymus draugauti iš serverių, kuriuose tu taip pat leidi asmenines žinutes."
+
+msgid "settings.messaging.server_privacy"
+msgstr "Serverio privatumas"
+
+msgid "settings.messaging.spam_filters"
+msgstr "Brukalo filtrai"
 
 msgid "settings.messaging.yes"
 msgstr "Taip"
 
+msgid "settings.messaging_permissions"
+msgstr "Žinučių leidimai"
+
 msgid "settings.messengers.code"
 msgstr "kodas"
+
+msgid "settings.nitro"
+msgstr "Nitro"
 
 msgid "settings.notifications"
 msgstr "pranešimai"
 
+msgid "settings.notifications.badges"
+msgstr "Ženkleliai"
+
+msgid "settings.notifications.enable_desktop_notifications"
+msgstr "Įgalinti Darbalaukio Pranešimus"
+
+msgid "settings.notifications.enable_taskbar_flashing"
+msgstr "Įgalinti Užduočių Juostos Blykčiojimą"
+
+msgid "settings.notifications.enable_unread_message_badge"
+msgstr "Įjungti Neskaitytų Pranešimų Ženkliuką"
+
+msgid "settings.notifications.friends_come_online"
+msgstr "Draugai prisijungia"
+
+msgid "settings.notifications.hide_advanced_notification_settings"
+msgstr "Slėpti išplėstinius pranešimų nustatymus"
+
+msgid "settings.notifications.mobile_notification_delay"
+msgstr "Mobiliųjų pranešimų atidėjimas"
+
+msgid "settings.notifications.show_advanced_notification_settings"
+msgstr "Rodyti išplėstinius pranešimų nustatymus"
+
+msgid "settings.notifications.shows_a_red_badge_on_the_app_icon_when_y"
+msgstr "Rodo raudoną ženkliuką ant programėlės ikonos, kai turi neperskaitytų žinučių."
+
+msgid "settings.plugins.installed"
+msgstr "Įdiegta"
+
+msgid "settings.profile.advanced_mode_give_me_all_the_buttons_an"
+msgstr "Išplėstinis režimas: noriu matyti visus mygtukus ir valdiklius!"
+
+msgid "settings.profile.automatic_gain_control"
+msgstr "Automatinis Balso Reguliavimas"
+
+msgid "settings.profile.automatically_adjust_microphone_volume_t"
+msgstr "Automatinis mikrofono garso koregavimas, kad garsas būtų aiškus ir nuoseklus."
+
+msgid "settings.profile.bypass_system_audio_input_processing"
+msgstr "Apeiti sistemos garso įvesties apdorojimą"
+
+msgid "settings.profile.controls_how_much_sound_discord_transmits"
+msgstr "Valdoma, kiek garso Discord perduoda iš tavo mikrofono."
+
+msgid "settings.profile.echo_cancellation"
+msgstr "Aido Slopinimas"
+
+msgid "settings.profile.hide_advanced_voice_settings"
+msgstr "Slėpti išplėstinius balso nustatymus"
+
+msgid "settings.profile.input_profile"
+msgstr "Įvesties profilis"
+
+msgid "settings.profile.input_sensitivity"
+msgstr "Įvesties Jautrumas"
+
+msgid "settings.profile.noise_suppression"
+msgstr "Triukšmo slopinimas"
+
+msgid "settings.profile.pure_audio_open_mic_with_no_processing"
+msgstr "Tikras garsas: atidaryk mikrofoną be jokio apdorojimo"
+
+msgid "settings.profile.push_to_talk_keybind"
+msgstr "Funkcijos Push to Talk trumpinys"
+
+msgid "settings.profile.show_advanced_voice_settings"
+msgstr "Rodyti išplėstinius balso nustatymus"
+
+msgid "settings.profile.studio"
+msgstr "Studija"
+
+msgid "settings.profile.voice_isolation"
+msgstr "Balso išskyrimas"
+
+msgid "settings.registered_games"
+msgstr "Registruoti žaidimai"
+
+msgid "settings.soundboard.choose_a_server"
+msgstr "Pasirink serverį"
+
+msgid "settings.soundboard.soundboard_volume"
+msgstr "Garsų grotuvo garsas"
+
+msgid "settings.soundboard.the_sound_used_has_been_removed_from_the"
+msgstr "Šis garsas buvo pašalintas iš serverio, kuriame jis atsirado. Pasirink kitą garsą."
+
+msgid "settings.sounds.disable_all_notification_sounds"
+msgstr "Išjungti visus pranešimų garsus"
+
+msgid "settings.sounds.enable_disable_sounds_for_new_messages_a"
+msgstr "Įjungti / išjungti naujų žinučių ir gaunamų skambučių garsus."
+
+msgid "settings.sounds.incoming_ring"
+msgstr "Gaunamas Skambutis"
+
+msgid "settings.sounds.new_message"
+msgstr "Nauja žinutė"
+
+msgid "settings.sounds.stream_started"
+msgstr "Transliacija prasidėjo"
+
+msgid "settings.sounds.stream_stopped"
+msgstr "Transliacija sustabdyta"
+
+msgid "settings.sounds.user_join"
+msgstr "Nario Prisijungimas"
+
+msgid "settings.sounds.user_leave"
+msgstr "Nario Atsijungimas"
+
+msgid "settings.sounds.viewer_join"
+msgstr "Stebėtojo prisijungimas"
+
+msgid "settings.sounds.viewer_leave"
+msgstr "Stebėtojo išėjimas"
+
+msgid "settings.sounds.volume"
+msgstr "Garsumas"
+
+msgid "settings.streaming.allows_others_to_see_a_preview_of_your_s"
+msgstr "Leidžiama kitiems matyti transliacijos peržiūrą prieš prisijungiant."
+
+msgid "settings.streaming.show_stream_previews"
+msgstr "Rodyti transliacijų peržiūras"
+
 msgid "settings.system"
 msgstr "Sistema"
+
+msgid "settings.view.make_discord_yours_only_with_nitro"
+msgstr "Nuspalvink Discord pagal savo skonį. Tik su Nitro."
+
+msgid "settings.view.preview_theme"
+msgstr "Peržiūrėti temą"
+
+msgid "settings.voice_video"
+msgstr "Garsas ir Vaizdas"
+
+msgid "sidebar.dms.official"
+msgstr "OFICIALUS"
+
+msgid "sidebar.top.boost_goal"
+msgstr "Stiprinimų tikslas"
+
+msgid "sidebar.top.channels_and_roles"
+msgstr "Kanalai ir vaidmenys"
+
+msgid "sidebar.voice.connected_on_another_client"
+msgstr "Prisijungta prie kito kliento"
+
+msgid "signin.account_disabled"
+msgstr "Paskyra Išjungta"
+
+msgid "signin.account_scheduled_for_deletion"
+msgstr "Suplanuotas Paskyros Naikinimas"
+
+msgid "signin.check_your_phone"
+msgstr "Patikrink savo telefoną!"
+
+msgid "signin.email_or_phone"
+msgstr "El. laiškas arba telefono numeris"
+
+msgid "signin.enter_2fa_verification_code"
+msgstr "Įvesk tapatybės patvirtinimo dviem veiksniais kodą"
+
+msgid "signin.field_required"
+msgstr "Šis laukelis privalomas."
+
+msgid "signin.forgot_your_password"
+msgstr "Pamiršai slaptažodį?"
+
+msgid "signin.log_in_with_qr_code"
+msgstr "Prisijungti su QR kodu"
+
+msgid "signin.multi_factor_authentication"
+msgstr "Tapatybės patvirtinimas keliais veiksniais"
+
+msgid "signin.need_an_account"
+msgstr "Reikia paskyros?"
+
+msgid "signin.not_me_start_over"
+msgstr "Ne aš, pradėti iš naujo"
+
+msgid "signin.or_sign_in_with_a_passkey"
+msgstr "Arba prisijunk su prieigos raktu"
+
+msgid "signin.password"
+msgstr "Slaptažodis"
+
+msgid "signin.register"
+msgstr "Užsiregistruoti"
+
+msgid "signin.restore_account"
+msgstr "Atkurti paskyrą"
+
+msgid "signin.so_excited_to_see_you_again"
+msgstr "Mums taip malonu matyti tave ir vėl!"
+
+msgid "signin.use_a_backup_code"
+msgstr "Panaudoti atkūrimo kodą"
+
+msgid "signin.use_a_code_sent_to_your_phone"
+msgstr "Naudok į tavo telefoną atsiųstą kodą"
+
+msgid "signin.welcome_back"
+msgstr "Sveikas sugrįžęs!"
+
+msgid "spelling.add_to_dictionary"
+msgstr "Įtraukti į žodyną"
+
+msgid "standard_theme.ash"
+msgstr "Pelenų"
+
+msgid "status.dnd_description"
+msgstr "Darbalaukio pranešimų negausi"
+
+msgid "status.do_not_disturb"
+msgstr "Netrukdyti"
+
+msgid "status.for_15_minutes"
+msgstr "15 minučių"
+
+msgid "status.for_1_hour"
+msgstr "1 valandai"
+
+msgid "status.for_24_hours"
+msgstr "24 valandoms"
+
+msgid "status.for_3_days"
+msgstr "3 dienas"
+
+msgid "status.for_8_hours"
+msgstr "8 valandoms"
+
+msgid "status.forever"
+msgstr "Amžinai"
+
+msgid "status.idle"
+msgstr "Pasitraukęs"
+
+msgid "status.invisible"
+msgstr "Nematomas"
+
+msgid "status.invisible_description"
+msgstr "Bus rodoma, kad esi neprisijungęs (-usi)"
+
+msgid "status.playing"
+msgstr "Žaidžia"
 
 msgid "status.today"
 msgstr "Šiandien"
 
+msgid "status.user_settings"
+msgstr "Naudotojo Nustatymai"
+
+msgid "switcher.1_week"
+msgstr "1 sav."
+
+msgid "switcher.2_weeks"
+msgstr "2 sav."
+
+msgid "switcher.3_days"
+msgstr "3 dienos"
+
+msgid "switcher.add_another_answer"
+msgstr "Pridėti kitą atsakymą"
+
+msgid "switcher.allow_multiple_answers"
+msgstr "Leisti daugiau nei vieną atsakymą"
+
+msgid "switcher.create_a_poll"
+msgstr "Apklausos kūrimas"
+
+msgid "switcher.previous_channels"
+msgstr "Ankstesni kanalai"
+
+msgid "switcher.what_question_do_you_want_to_ask"
+msgstr "Kokį klausimą nori užduoti?"
+
+msgid "switcher.where_would_you_like_to_go"
+msgstr "Kur norėtum eiti toliau?"
+
+msgid "tag_card.private_server"
+msgstr "Privatus serveris"
+
+msgid "tag_card.the_server_has_limited_who_can_see_this"
+msgstr "Serveris riboja, kas gali matyti šį profilį."
+
+msgid "tag_card.unable_to_load_server_profile"
+msgstr "Nepavyko įkelti serverio profilio"
+
+msgid "tag_card.unknown_server"
+msgstr "Nežinomas Serveris"
+
+msgid "thread.any_changes_you_made_will_be_lost_if_you"
+msgstr "Jei dabar išeisi, visi atlikti pakeitimai bus prarasti."
+
+msgid "thread.are_you_sure_you_want_to_go"
+msgstr "Ar tikrai nori išeiti?"
+
+msgid "thread.back_to_editing"
+msgstr "Grįžti redaguoti"
+
+msgid "thread.enter_a_message_to_start_the_conversatio"
+msgstr "Įvesk žinutę, kad pradėtum pokalbį!"
+
+msgid "thread.exit"
+msgstr "Išeiti"
+
+msgid "thread.new_thread"
+msgstr "Nauja gija"
+
+msgid "thread.only_people_you_invite_and_moderators_ca"
+msgstr "Matyti gali tik tavo pakviesti žmonės ir moderatoriai"
+
+msgid "thread.private_thread"
+msgstr "Privati gija"
+
+msgid "timeline.view.jump_to_original_message"
+msgstr "Peršokti į pradinę žinutę"
+
+msgid "timeline.view.jump_to_present"
+msgstr "Peršokti į Dabartį"
+
+msgid "timeline.view.this_is_the_beginning_of_this_server"
+msgstr "This is the beginning of this server."
+
+msgid "timeline.view.you_are_viewing_a_reply"
+msgstr "Tu peržiūri atsakymą."
+
+msgid "timeline.view.you_re_viewing_older_messages"
+msgstr "Tu žiūri senesnes žinutes"
+
 msgid "uploads.got_it"
 msgstr "Supratau"
+
+msgid "uploads.you_can_add_comments_before_uploading"
+msgstr "Prieš įkeldamas (-a) gali pridėti komentarus."
+
+msgid "window_bar.help"
+msgstr "Pagalba"
+
+msgid "window_bar.inbox"
+msgstr "Gautos žinutės"
+
+msgid "window_bar.jump_to_message"
+msgstr "Pereiti prie žinutės"
+
+msgid "window_bar.mark_all_as_read"
+msgstr "Žymėti viską kaip skaitytą"
+
+msgid "window_bar.unreads"
+msgstr "Neskaitytos žinutės"

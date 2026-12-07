@@ -1,4 +1,4 @@
-// Le bloc « Collection de jeux » de la carte du compte : les icônes des jeux de ses widgets.
+// Le bloc « Collection de jeux » d'une fiche : les icônes des jeux de ses widgets.
 use gpui::{
     AnyElement, App, Entity, ImageSource, InteractiveElement, IntoElement, ObjectFit,
     ParentElement, StatefulInteractiveElement, Styled, StyledImage, black, div, img, px, white,
@@ -51,13 +51,16 @@ fn tile(game: &ProfileGame, chat: &ChatContext, more: Option<usize>) -> AnyEleme
 pub fn game_collection(
     profile: &Profile,
     chat: &ChatContext,
-    session: &Entity<Session>,
+    (size, line): (f32, f32),
+    open: impl Fn(&mut App) + 'static,
     cx: &App,
 ) -> Option<AnyElement> {
+    let mut seen = std::collections::HashSet::new();
     let games = profile
         .widgets
         .iter()
         .flat_map(|widget| &widget.games)
+        .filter(|game| seen.insert(game.id.as_str()))
         .collect::<Vec<_>>();
     if games.is_empty() {
         return None;
@@ -68,7 +71,6 @@ pub fn game_collection(
         let last = index + 1 == shown && more > 0;
         tile(game, chat, last.then_some(more))
     });
-    let session = session.clone();
     let theme = theme(cx);
     Some(
         div()
@@ -81,18 +83,30 @@ pub fn game_collection(
             .rounded(px(metrics::RADIUS_SM))
             .bg(card_block_color())
             .cursor_pointer()
-            .text_size(px(metrics::TIME_TEXT_SIZE))
-            .line_height(px(metrics::TINY_LINE_HEIGHT))
+            .text_size(px(size))
+            .line_height(px(line))
             .font_weight(gpui::FontWeight::MEDIUM)
             .text_color(color(theme.text))
-            .on_click(move |_, _, cx| {
-                session.update(cx, |session, cx| {
-                    session.dispatch(Action::EnlargeProfile, cx);
-                    session.dispatch(Action::OpenProfileTab(ProfileTab::Board), cx);
-                });
-            })
+            .on_click(move |_, _, cx| open(cx))
             .child(tr("profile.face.game_collection"))
             .child(div().flex().gap(px(metrics::SPACE_XXS)).children(tiles))
             .into_any_element(),
     )
+}
+
+pub fn card_games(
+    session: &Entity<Session>,
+    profile: &Profile,
+    chat: &ChatContext,
+    cx: &App,
+) -> Option<AnyElement> {
+    let session = session.clone();
+    let board = move |cx: &mut App| {
+        session.update(cx, |session, cx| {
+            session.dispatch(Action::EnlargeProfile, cx);
+            session.dispatch(Action::OpenProfileTab(ProfileTab::Board), cx);
+        });
+    };
+    let label = (metrics::TIME_TEXT_SIZE, metrics::TINY_LINE_HEIGHT);
+    game_collection(profile, chat, label, board, cx)
 }

@@ -6,12 +6,14 @@ const ROOM: &str = "wa:acc:alice";
 
 fn picture(fetch: Fetch) -> Attachment {
     Attachment {
+        id: None,
         name: "Picture".into(),
         size: Some(1000),
         image: true,
         dimensions: None,
         preview: None,
         preview_failed: false,
+        text: Default::default(),
         fetch,
         placement: chat::Placement::Message,
         gif: None,

@@ -17,6 +17,7 @@ pub struct NavSection {
     pub label: SharedString,
     pub icon: Icon,
     pub selected: bool,
+    pub danger: bool,
     pub press: Press,
     pub anchor: Option<ScrollAnchor>,
     pub subs: Vec<NavSubSection>,

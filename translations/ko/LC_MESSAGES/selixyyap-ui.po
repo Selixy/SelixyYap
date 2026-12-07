@@ -3,11 +3,464 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language: ko\n"
 
+msgid "Add Reactions"
+msgstr "반응 추가하기"
+
+msgid "Administrator"
+msgstr "관리자"
+
+msgid "Advanced Permissions"
+msgstr "고급 권한"
+
+msgid "Allow members to change this server's name, switch regions, view all invites, add apps to this server and create and update AutoMod rules."
+msgstr "멤버들이 이 서버의 이름을 변경하고, 지역을 바꾸고, 모든 초대를 확인하고, 이 서버에 앱을 추가하고, AutoMod 규칙을 만들거나 업데이트할 수 있도록 허용해요."
+
+msgid "Allow members to create invite-only threads in this channel."
+msgstr "멤버들이 이 채널에서 초대 전용 스레드를 만들 수 있어요."
+
+msgid "Allow members to create invite-only threads."
+msgstr "멤버들이 초대 전용 스레드를 만들 수 있어요."
+
+msgid "Allow members to create threads that everyone in a channel can view."
+msgstr "멤버들이 채널에 있는 모두가 볼 수 있는 스레드를 만들 수 있어요."
+
+msgid "Allow members to create threads that everyone in this channel can view."
+msgstr "멤버들이 이 채널에 있는 모두가 볼 수 있는 스레드를 만들 수 있어요."
+
+msgid "Allow members to send messages in text channels and create posts in forum channels."
+msgstr "멤버들이 채팅 채널에서 메시지를 보내고 포럼 채널에서 포스트를 만들 수 있도록 허용합니다."
+
+msgid "Allow members to send messages in threads and in posts on forum channels."
+msgstr "멤버들이 포럼 채널의 스레드와 포스트에서 메시지를 보낼 수 있어요."
+
+msgid "Allow members to send messages in threads under this channel."
+msgstr "멤버들이 이 채널에 있는 스레드에서 메시지를 보낼 수 있어요."
+
+msgid "Allows apps that members have added to their account to post messages in this channel. When disabled, the messages will be private."
+msgstr "멤버가 자신의 계정에 추가한 앱이 이 채널에 메시지를 포스트할 수 있도록 허용해요. 비활성화하면 메시지는 비공개가 돼요."
+
+msgid "Allows apps that members have added to their account to post messages. When disabled, the messages will be private."
+msgstr "멤버가 자신의 계정에 추가한 앱이 메시지를 포스트할 수 있도록 허용해요. 비활성화하면 메시지는 비공개가 돼요."
+
+msgid "Allows links that members share to show embedded content in text channels."
+msgstr "멤버들이 이 채팅 채널에 임베드된 콘텐츠의 링크를 공유할 수 있도록 허용합니다."
+
+msgid "Allows links that members share to show embedded content in this channel."
+msgstr "멤버들이 이 채널에 임베드된 콘텐츠의 링크를 공유할 수 있도록 허용합니다."
+
+msgid "Allows members to add custom emoji, stickers, and sounds in this server."
+msgstr "멤버들이 이 서버에서 사용자 지정 이모지, 스티커, 사운드를 추가할 수 있도록 허용합니다."
+
+msgid "Allows members to add new emoji reactions to a message in this channel. If this permission is disabled, members can still react using any existing reactions on a message."
+msgstr "멤버들이 이 채널에서 메시지에 새 이모지 반응을 추가할 수 있도록 허용합니다. 이 권한이 꺼져있더라도, 멤버들은 기존의 반응을 메시지에서 사용할 수 있습니다."
+
+msgid "Allows members to add new emoji reactions to a message. If this permission is disabled, members can still react using any existing reactions on a message."
+msgstr "멤버들이 메시지에 새 이모지 반응을 추가할 수 있도록 허용합니다. 이 권한이 꺼져있더라도, 멤버들은 기존의 반응을 메시지에서 사용할 수 있습니다."
+
+msgid "Allows members to change the nicknames of other members."
+msgstr "멤버들이 다른 멤버들의 별명을 바꿀 수 있도록 허용합니다."
+
+msgid "Allows members to change their own nickname, a custom name for just this server."
+msgstr "멤버들이 이 서버에서 사용될 자신의 별명을 바꿀 수 있도록 허용합니다."
+
+msgid "Allows members to change this channel’s name, description, and text settings. They can also delete the channel."
+msgstr "멤버들이 이 채널의 이름, 설명, 그리고 텍스트 설정을 바꿀 수 있도록 허용합니다. 또한 멤버들이 채널을 삭제할 수 있습니다."
+
+msgid "Allows members to change this channel’s permissions."
+msgstr "멤버들이 이 채널의 권한을 바꿀 수 있도록 허용합니다."
+
+msgid "Allows members to create and edit voice channel status."
+msgstr "멤버들이 음성 채널 상태를 생성하고 편집할 수 있어요."
+
+msgid "Allows members to create new roles and edit or delete roles lower than their highest role. Also allows members to change permissions of individual channels that they have access to."
+msgstr "멤버들이 새 역할을 만들거나, 자신의 가장 높은 역할보다 낮은 역할을 수정하거나 제거할 수 있도록 허용합니다. 또한 액세스가 가능한 개별 채널의 권한을 변경할 수 있도록 허용합니다."
+
+msgid "Allows members to create polls in this channel."
+msgstr "이 채널에서 멤버들이 투표를 만들 수 있어요."
+
+msgid "Allows members to create, edit, or delete channels."
+msgstr "멤버들이 채널을 생성, 수정, 혹은 삭제할 수 있도록 허용합니다."
+
+msgid "Allows members to create, edit, or delete webhooks in this channel, which can post messages from other apps or sites."
+msgstr "멤버들이 이 채널에서 웹후크를 생성, 수정, 혹은 삭제할 수 있도록 허용합니다. 웹후크는 다른 앱이나 사이트로부터 메시지를 포스팅할 수 있도록 해줍니다."
+
+msgid "Allows members to create, edit, or delete webhooks, which can post messages from other apps or sites into this server."
+msgstr "멤버들이 웹후크를 생성, 수정, 혹은 삭제할 수 있도록 허용합니다. 웹후크는 다른 앱이나 사이트에서 이 서버로 메시지를 포스팅할 수 있도록 해줍니다."
+
+msgid "Allows members to deafen other members in voice channels, which means they won’t be able to speak or hear others."
+msgstr "음성 채널에서 멤버들이 다른 멤버를 음소거할 수 있도록 허용합니다. 음소거된 멤버는 말할 수도, 들을 수도 없게 돼요."
+
+msgid "Allows members to delete or remove embeds from messages by other members in this channel."
+msgstr "멤버들이 이 채널에서 다른 멤버의 메시지에 있는 임베드를 삭제하거나 제거할 수 있게 합니다."
+
+msgid "Allows members to delete or remove embeds from messages by other members."
+msgstr "멤버들이 다른 멤버의 메시지에서 임베드를 삭제하거나 제거할 수 있도록 허용해요."
+
+msgid "Allows members to disconnect or move other members between voice channels that the member with this permission has access to."
+msgstr "멤버들이 이 권한을 가진 멤버가 액세스할 수 있는 다른 음성 채널로 다른 멤버를 이동하거나 연결을 차단할 수 있도록 허용해요."
+
+msgid "Allows members to edit and cancel events."
+msgstr "멤버들이 이벤트를 편집하고 취소할 수 있어요."
+
+msgid "Allows members to edit or remove custom emoji, stickers, and sounds in this server."
+msgstr "멤버들이 이 서버에서 사용자 지정 이모지, 스티커, 사운드를 편집하거나 삭제할 수 있도록 허용합니다."
+
+msgid "Allows members to invite new people to this server via a direct invite link to this channel."
+msgstr "멤버들이 이 채널로 직접 연결된 초대 링크를 통해 이 서버에 새로운 친구를 초대할 수 있도록 허용합니다."
+
+msgid "Allows members to invite new people to this server."
+msgstr "멤버들이 이 서버에 새로운 친구를 초대할 수 있도록 허용합니다."
+
+msgid "Allows members to join voice channels and hear others."
+msgstr "멤버들이 음성 채널에 참가해 다른 사람을 들을 수 있도록 허용합니다."
+
+msgid "Allows members to mute other members in voice channels for everyone."
+msgstr "음성 채널에서 멤버들이 다른 멤버의 마이크를 끌 수 있도록 허용해요."
+
+msgid "Allows members to permanently ban and delete the message history of other members from this server."
+msgstr "멤버들이 이 서버 내 다른 멤버의 메시지 기록을 영구적으로 차단하고 삭제하는 것을 허용해요."
+
+msgid "Allows members to pin or unpin any message in this channel."
+msgstr "이 채널에서 멤버들이 메시지를 고정하거나 고정 해제할 수 있도록 허용해요."
+
+msgid "Allows members to pin or unpin any message."
+msgstr "멤버들이 메시지를 고정하거나 고정 해제할 수 있도록 허용해요."
+
+msgid "Allows members to read previous messages sent in channels. If this permission is disabled, members only see messages sent when they are online. This does not fully apply to threads and forum posts."
+msgstr "멤버들이 채널 내에서 전송된 이전 메시지들을 읽을 수 있도록 허용합니다. 이 권한이 꺼져 있으면, 멤버들은 온라인일 때에만 전송된 메시지를 볼 수 있어요. 스레드와 포럼 포스트에는 완전히 적용되지 않아요."
+
+msgid "Allows members to read previous messages sent in this channel. If this permission is disabled, members only see messages sent when they are online."
+msgstr "멤버들이 이 채널에서 전송된 이전 메시지들을 읽을 수 있도록 허용합니다. 이 권한이 꺼져 있으면, 멤버들은 온라인일 때에만 전송된 메시지를 볼 수 있어요."
+
+msgid "Allows members to rename, delete, close, and turn on slow mode for threads and posts. They can also view private threads."
+msgstr "멤버들이 스레드 및 포스트의 이름을 변경하거나, 삭제하거나, 닫거나, 슬로우 모드를 켤 수 있어요. 비공개 스레드도 볼 수 있어요."
+
+msgid "Allows members to rename, delete, close, and turn on slow mode for threads in this channel. They can also view private threads."
+msgstr "멤버들이 이 채널에서 스레드의 이름 변경, 삭제, 보관/보관 해제, 슬로우 모드 켜기를 할 수 있어요. 비공개 스레드도 볼 수 있어요."
+
+msgid "Allows members to send messages in this channel without being affected by slowmode."
+msgstr "멤버들이 슬로우 모드의 영향을 받지 않고 이 채널에서 메시지를 보낼 수 있도록 허용해요."
+
+msgid "Allows members to send messages in this channel."
+msgstr "멤버들이 이 채널에서 메시지를 보낼 수 있도록 허용합니다."
+
+msgid "Allows members to send messages without being affected by slowmode."
+msgstr "멤버가 슬로우 모드의 영향을 받지 않고 메시지를 보낼 수 있도록 허용해요."
+
+msgid "Allows members to send sounds from server soundboard."
+msgstr "멤버들이 서버 사운드보드에서 사운드를 전송할 수 있어요."
+
+msgid "Allows members to send text-to-speech messages by starting a message with /tts. These messages can be heard by anyone focused on the channel."
+msgstr "멤버들이 /tts 명령어를 사용해 텍스트 음성 변환(TTS) 메시지를 보낼 수 있도록 허용합니다. 이 메시지는 채널을 보고 있는 모든 사람에게 전달돼요."
+
+msgid "Allows members to send text-to-speech messages in this channel by starting a message with /tts. These messages can be heard by anyone focused on this channel."
+msgstr "멤버들이 이 채널에서 /tts 명령어를 사용해 텍스트 음성 변환(TTS) 메시지를 보낼 수 있도록 허용합니다. 이 메시지는 이 채널을 보고 있는 모든 사람에게 전달돼요."
+
+msgid "Allows members to send voice messages in this channel. Requires the \"Attach Files\" permission as well."
+msgstr "멤버들이 이 채널에서 음성 메시지를 보낼 수 있도록 허용합니다. \"파일 첨부\" 권한도 필요합니다."
+
+msgid "Allows members to send voice messages."
+msgstr "멤버들이 음성 메시지를 보낼 수 있도록 허용합니다."
+
+msgid "Allows members to share their video, screen share, or stream a game in this server."
+msgstr "멤버들이 이 서버에서 동영상을 공유하고, 화면 공유 및 게임 방송 기능을 사용할 수 있도록 허용합니다."
+
+msgid "Allows members to speak in voice channels by simply talking. If this permission is disabled, members are required to use Push-to-talk. Good for controlling background noise or noisy members."
+msgstr "멤버들이 말을 꺼내는 것만으로도 음성 채널에서 말할 수 있도록 허용합니다. 이 권한을 끄면, 멤버들은 눌러서 말하기 기능을 사용해야 해요. 주변 소음이나 시끄러운 멤버를 통제하기에 좋은 기능이랍니다."
+
+msgid "Allows members to talk in voice channels. If this permission is disabled, members are default muted until somebody with the “Mute Members” permission un-mutes them."
+msgstr "멤버들이 음성 채널에서 이야기할 수 있도록 허용해요. 이 권한이 꺼져 있으면, \"멤버 마이크 음소거\" 권한을 가진 사람이 허용하기 전까지 멤버들의 마이크는 기본으로 꺼져있어요."
+
+msgid "Allows members to upload files or media in text channels."
+msgstr "멤버들이 채팅 채널에서 파일이나 미디어를 업로드할 수 있도록 허용합니다."
+
+msgid "Allows members to upload files or media in this channel."
+msgstr "멤버들이 이 채널에서 파일이나 미디어를 업로드할 수 있도록 허용합니다."
+
+msgid "Allows members to use @everyone (everyone in the server) or @here (only online members in that channel). They can also @mention all roles, even if the role’s “Allow anyone to mention this role” permission is disabled."
+msgstr "멤버들이 @everyone(이 서버 내의 모든 사람)과 @here(해당 채널에 접속 중인 멤버들)를 사용할 수 있도록 허용합니다. 또한, \"아무나 이 역할에 멘션 허용\" 권한이 꺼져 있는 역할을 포함한 모든 역할을 @mention할 수도 있답니다."
+
+msgid "Allows members to use @everyone or @here (only online members) in this channel. They can also @mention all roles in this channel, even if the role’s “Allow anyone to mention this role” permission is disabled."
+msgstr "멤버들이 이 채널에서 @everyone과 @here(접속 중인 멤버들)를 사용할 수 있도록 허용합니다. 또한, \"아무나 이 역할에 멘션 허용\" 권한이 꺼져 있는 역할을 포함한, 이 채널의 모든 역할을 @mention할 수도 있답니다."
+
+msgid "Allows members to use Activities in this channel."
+msgstr "멤버들이 이 채널에서 활동을 사용하도록 허용해요."
+
+msgid "Allows members to use commands from applications in this channel, including slash commands and context menu commands."
+msgstr "멤버들이 이 채널에서 애플리케이션 명령어(빗금 명령어, 컨텍스트 메뉴 명령어 등)를 사용할 수 있어요."
+
+msgid "Allows members to use commands from applications, including slash commands and context menu commands."
+msgstr "멤버들이 애플리케이션 명령어(빗금 명령어, 컨텍스트 메뉴 명령어 등)를 사용할 수 있어요."
+
+msgid "Allows members to use emoji from other servers in this channel, if they’re a Discord Nitro member."
+msgstr "Discord Nitro를 구독 중인 멤버는 이 채널에서 다른 서버의 이모지를 사용할 수 있도록 허용합니다."
+
+msgid "Allows members to use emoji from other servers, if they’re a Discord Nitro member."
+msgstr "Discord Nitro를 구독 중인 멤버에 한해, 이들이 다른 서버의 이모지를 사용할 수 있도록 허용합니다."
+
+msgid "Allows members to use sounds from other servers, if they're a Discord Nitro member."
+msgstr "Discord Nitro 멤버에 한해, 다른 서버의 사운드를 사용할 수 있도록 허용합니다."
+
+msgid "Allows members to use stickers from other servers in this channel, if they’re a Discord Nitro member."
+msgstr "Discord Nitro를 구독 중인 멤버는 이 채널에서 다른 서버의 스티커를 사용할 수 있어요."
+
+msgid "Allows members to use stickers from other servers, if they’re a Discord Nitro member."
+msgstr "Discord Nitro를 구독 중인 멤버는 다른 서버의 스티커를 사용할 수 있어요."
+
+msgid "Allows members to view a record of who made which changes in this server."
+msgstr "멤버들이 이 서버에 변경 사항을 적용한 멤버들에 대한 기록을 볼 수 있도록 허용합니다."
+
+msgid "Allows members to view channels by default (excluding private channels)."
+msgstr "멤버들이 기본값으로 채널을 볼 수 있도록 허용합니다. (비공개 채널 제외)"
+
+msgid "Allows members to view this channel by default."
+msgstr "멤버들이 기본값으로 이 채널을 볼 수 있도록 허용합니다."
+
+msgid "Allows members to view this channel by default. Disabling this for @everyone will make this channel private."
+msgstr "멤버들이 기본값으로 이 채널을 볼 수 있도록 허용합니다. @everyone을 대상으로 이 권한을 끄면 이 채널은 비공개로 전환됩니다."
+
+msgid "Apps Permissions"
+msgstr "앱 권한"
+
+msgid "Ban Members"
+msgstr "멤버 차단하기"
+
+msgid "Bypass Slowmode"
+msgstr "슬로우 모드 우회"
+
+msgid "Change Nickname"
+msgstr "별명 변경하기"
+
+msgid "Connect"
+msgstr "연결"
+
+msgid "Create Expressions"
+msgstr "표현 생성하기"
+
+msgid "Create Polls"
+msgstr "투표 만들기"
+
+msgid "Create Private Threads"
+msgstr "비공개 스레드 만들기"
+
+msgid "Create Public Threads"
+msgstr "공개 스레드 만들기"
+
+msgid "Deafen Members"
+msgstr "멤버의 헤드셋 음소거하기"
+
+msgid "Embed Links"
+msgstr "링크 첨부"
+
+msgid "Events Permissions"
+msgstr "이벤트 권한"
+
+msgid "General Channel Permissions"
+msgstr "채널 일반 권한"
+
+msgid "General Server Permissions"
+msgstr "서버 일반 권한"
+
+msgid "Joined Discord (Newest first)"
+msgstr "Discord 계정 생성일(최신순)"
+
+msgid "Joined Discord (Oldest first)"
+msgstr "Discord 계정 생성일(오래된 순)"
+
+msgid "Kick will remove other members from this server. Kicked members will be able to rejoin if they have another invite. If the server enables Member Requirements, this permission enables the ability to approve or reject members who request to join."
+msgstr "추방으로 다른 멤버를 이 서버에서 제거할 수 있어요. 추방된 멤버들도 초대를 받는다면 다시 이 서버에 가입할 수 있어요. 서버에 멤버 요구사항이 있다면 이 권한으로 가입을 요청하는 멤버를 승인하거나 거부할 수 있어요."
+
+msgid "Kick, Approve, and Reject Members"
+msgstr "멤버 추방, 승인, 거부"
+
+msgid "Manage Channel"
+msgstr "채널 관리"
+
+msgid "Manage Channels"
+msgstr "채널 관리하기"
+
+msgid "Manage Events"
+msgstr "이벤트 관리"
+
+msgid "Manage Expressions"
+msgstr "표현 관리하기"
+
+msgid "Manage Nicknames"
+msgstr "별명 관리하기"
+
+msgid "Manage Permissions"
+msgstr "권한 관리"
+
+msgid "Manage Server"
+msgstr "서버 관리하기"
+
+msgid "Manage Threads"
+msgstr "스레드 관리하기"
+
+msgid "Manage Threads and Posts"
+msgstr "스레드 및 포스트 관리하기"
+
+msgid "Manage Webhooks"
+msgstr "웹후크 관리하기"
+
+msgid "Member Since (Newest first)"
+msgstr "가입 시기(최신순)"
+
+msgid "Member Since (Oldest first)"
+msgstr "가입 시기(오래된 순)"
+
+msgid "Membership Permissions"
+msgstr "멤버십 권한"
+
+msgid "Move Members"
+msgstr "멤버 이동"
+
+msgid "Mute Members"
+msgstr "멤버들의 마이크 음소거하기"
+
+msgid "Pin Messages"
+msgstr "메시지 고정"
+
+msgid "Read Message History"
+msgstr "메시지 기록 보기"
+
+msgid "Send Messages"
+msgstr "메시지 보내기"
+
+msgid "Send Messages and Create Posts"
+msgstr "메시지 보내기 및 포스트 만들기"
+
+msgid "Send Messages in Threads"
+msgstr "스레드에서 메시지 보내기"
+
+msgid "Send Messages in Threads and Posts"
+msgstr "스레드와 포스트에서 메시지 보내기"
+
+msgid "Send Text-to-Speech Messages"
+msgstr "텍스트 음성 변환 메시지 전송"
+
+msgid "Send Voice Messages"
+msgstr "음성 메시지 보내기"
+
+msgid "Set Voice Channel Status"
+msgstr "음성 채널 상태 설정"
+
+msgid "Speak"
+msgstr "말하기"
+
+msgid "Text Channel Permissions"
+msgstr "채팅 채널 권한"
+
+msgid "Timeout Members"
+msgstr "타임아웃 멤버"
+
+msgid "Use Activities"
+msgstr "활동 사용하기"
+
+msgid "Use External Apps"
+msgstr "외부 앱 사용"
+
+msgid "Use External Emoji"
+msgstr "외부 이모지 사용"
+
+msgid "Use External Sounds"
+msgstr "외부 사운드 사용"
+
+msgid "Use Soundboard"
+msgstr "사운드보드 사용"
+
+msgid "Use Voice Activity"
+msgstr "음성 감지 사용"
+
+msgid "View Audit Log"
+msgstr "감사 로그 보기"
+
+msgid "View Channel"
+msgstr "채널 보기"
+
+msgid "View Channels"
+msgstr "채널 보기"
+
+msgid "Voice Channel Permissions"
+msgstr "음성 채널 권한"
+
+msgid "When you put a user in timeout they will not be able to send messages in chat, reply within threads, react to messages, or speak in voice or Stage channels."
+msgstr "타임아웃이 적용된 사용자는 채팅에서 메시지를 보내거나, 스레드에 답장하거나, 메시지에 반응하거나, 음성 및 스테이지 채널에서 발언을 할 수 없어요."
+
+msgid "account.active_account"
+msgstr "활성 계정"
+
+msgid "account.add_an_account"
+msgstr "계정 추가하기"
+
+msgid "account.log_out"
+msgstr "로그아웃"
+
+msgid "account.manage_accounts"
+msgstr "계정 관리"
+
 msgid "account.settings"
 msgstr "설정"
 
+msgid "account.switch_accounts"
+msgstr "계정 바꾸기"
+
+msgid "active_now.in_a_voice_channel"
+msgstr "음성 채널 참여 중"
+
+msgid "active_now.it_s_quiet_for_now"
+msgstr "지금은 조용하네요..."
+
+msgid "app.screens.manage_privacy"
+msgstr "개인정보 관리"
+
+msgid "app.screens.view_all_activity"
+msgstr "모든 활동 보기"
+
+msgid "bot_modal.make_a_selection"
+msgstr "선택하기"
+
 msgid "bot_modal.submit"
 msgstr "제출"
+
+msgid "browse_channels.search_channels"
+msgstr "채널 검색"
+
+msgid "browse_channels.you_must_unfollow_this_category_to_add_o"
+msgstr "특정 채널을 추가하거나 제거하려면 이 카테고리를 팔로우 취소하세요."
+
+msgid "call.details.end_to_end_encrypted"
+msgstr "종단 간 암호화 완료"
+
+msgid "call.details.voice_privacy_code"
+msgstr "음성 개인정보 보호 코드"
+
+msgid "call.device.input"
+msgstr "녹음 장치"
+
+msgid "call.device.output"
+msgstr "출력 장치"
+
+msgid "call.device.voice_settings"
+msgstr "음성 설정"
+
+msgid "call.dm.join_the_call"
+msgstr "통화에 참가하기"
+
+msgid "call.dock.joining_voice"
+msgstr "실시간 통신 서버 연결 중"
+
+msgid "call.dock.reconnecting_voice"
+msgstr "실시간 통신 서버 연결 중"
+
+msgid "call.dock.voice_connected"
+msgstr "음성 연결됨"
+
+msgid "call.dock.voice_disconnected"
+msgstr "음성 채널과 연결 끊김"
+
+msgid "call.layout.listening"
+msgstr "듣는 중"
 
 msgid "call.layout.live"
 msgstr "라이브"
@@ -15,23 +468,152 @@ msgstr "라이브"
 msgid "call.layout.muted"
 msgstr "음소거됨"
 
+msgid "call.person.user_volume"
+msgstr "사용자 음량"
+
+msgid "call.share.source"
+msgstr "출처"
+
 msgid "call.share.switch"
 msgstr "전환"
+
+msgid "call.soundboard.soundboard_disabled_when_deafened"
+msgstr "음소거되면 사운드보드 비활성화"
+
+msgid "call.soundboard.soundboard_disabled_when_server_muted"
+msgstr "서버 음소거되면 사운드보드 비활성화"
+
+msgid "channel_settings.add"
+msgstr "추가:"
+
+msgid "channel_settings.age_restricted_channel"
+msgstr "연령 제한 채널"
+
+msgid "channel_settings.by_making_a_category_private_only_select"
+msgstr "카테고리를 비공개로 만들면 선택한 멤버들과 역할만 이 카테고리를 볼 수 있어요. 이 설정은 이 카테고리에 연결된 채널들에도 자동으로 적용돼요."
+
+msgid "channel_settings.by_making_a_channel_private_only_select"
+msgstr "채널을 비공개로 만들면 선택한 멤버들과 역할만 이 채널을 볼 수 있어요."
+
+msgid "channel_settings.by_making_a_channel_private_only_select_2"
+msgstr "채널을 비공개로 만들면 선택한 멤버들과 역할만 이 채널을 보거나 연결할 수 있어요."
+
+msgid "channel_settings.category_settings"
+msgstr "카테고리 설정"
+
+msgid "channel_settings.channel_permissions"
+msgstr "채널 권한"
+
+msgid "channel_settings.delete_category"
+msgstr "카테고리 삭제"
+
+msgid "channel_settings.delete_permission_settings"
+msgstr "권한 설정 삭제하기"
+
+msgid "channel_settings.let_everyone_know_how_to_use_this_channe"
+msgstr "이 채널을 어떻게 사용하면 좋을지 모두에게 알려줍시다!"
+
+msgid "channel_settings.okay"
+msgstr "확인"
+
+msgid "channel_settings.pretty_sure_you_don_t_want_to_do_this"
+msgstr "실수로 누르신 거죠?"
+
+msgid "channel_settings.private_category"
+msgstr "비공개 카테고리"
+
+msgid "channel_settings.private_channel"
+msgstr "비공개 채널"
+
+msgid "channel_settings.role_member"
+msgstr "역할 및 멤버"
+
+msgid "channel_settings.slowmode_1h"
+msgstr "1시간"
+
+msgid "channel_settings.slowmode_2h"
+msgstr "2시간"
+
+msgid "channel_settings.slowmode_6h"
+msgstr "6시간"
+
+msgid "channel_settings.sync_now"
+msgstr "지금 동기화하기"
+
+msgid "channel_settings.use_permissions_to_customize_who_can_do"
+msgstr "다양한 권한을 통해 이 카테고리에서 누가 무엇을 할 수 있는지 설정할 수 있어요."
+
+msgid "channel_settings.use_permissions_to_customize_who_can_do_2"
+msgstr "다양한 권한을 통해 이 채널에서 누가 무엇을 할 수 있는지 설정할 수 있어요."
+
+msgid "common.1_hour"
+msgstr "1시간"
+
+msgid "common.4_hours"
+msgstr "4시간"
+
+msgid "common.add_reaction"
+msgstr "반응 추가"
 
 msgid "common.advanced"
 msgstr "고급"
 
+msgid "common.appearance"
+msgstr "디스플레이"
+
 msgid "common.block"
 msgstr "차단"
+
+msgid "common.boost_perks"
+msgstr "부스트 혜택"
 
 msgid "common.cancel"
 msgstr "취소"
 
+msgid "common.category_name"
+msgstr "카테고리 이름"
+
+msgid "common.change_banner"
+msgstr "배너 변경"
+
+msgid "common.change_custom_status"
+msgstr "사용자 지정 상태 변경"
+
+msgid "common.change_server_icon"
+msgstr "서버 아이콘 변경"
+
+msgid "common.channel"
+msgstr "채널"
+
+msgid "common.channel_name"
+msgstr "채널 이름"
+
+msgid "common.click_to_add_a_note"
+msgstr "클릭하여 메모 추가하기"
+
 msgid "common.close"
 msgstr "닫기"
 
+msgid "common.connecting"
+msgstr "연결 중..."
+
+msgid "common.copied"
+msgstr "복사됨"
+
 msgid "common.copy"
-msgstr "복사(C)"
+msgstr "복사"
+
+msgid "common.copy_link"
+msgstr "링크 복사하기"
+
+msgid "common.copy_user_id"
+msgstr "사용자 ID 복사하기"
+
+msgid "common.create_thread"
+msgstr "스레드 만들기"
+
+msgid "common.custom_theme"
+msgstr "사용자 정의 테마"
 
 msgid "common.dark"
 msgstr "어둡게"
@@ -39,8 +621,17 @@ msgstr "어둡게"
 msgid "common.default"
 msgstr "기본값"
 
+msgid "common.default_permissions"
+msgstr "기본 권한"
+
 msgid "common.delete"
 msgstr "삭제(D)"
+
+msgid "common.delete_message"
+msgstr "메시지 삭제하기"
+
+msgid "common.delete_server"
+msgstr "서버 삭제"
 
 msgid "common.edit"
 msgstr "편집(E)"
@@ -48,17 +639,41 @@ msgstr "편집(E)"
 msgid "common.emoji"
 msgstr "그림 이모티콘"
 
+msgid "common.end_poll_now"
+msgstr "지금 투표 종료"
+
+msgid "common.engagement"
+msgstr "참여"
+
 msgid "common.exit_full_screen"
 msgstr "전체화면 닫기"
 
+msgid "common.forward"
+msgstr "전달"
+
+msgid "common.full_screen"
+msgstr "전체 화면"
+
+msgid "common.keep_current_permissions"
+msgstr "현재 권한 유지하기"
+
+msgid "common.leave_voice"
+msgstr "음성 채널에서 나가기"
+
 msgid "common.light"
-msgstr "밝게"
+msgstr "밝은 테마"
 
 msgid "common.link"
 msgstr "링크"
 
+msgid "common.mark_unread"
+msgstr "읽지 않음으로 표시"
+
 msgid "common.medium"
 msgstr "보통"
+
+msgid "common.member_since"
+msgstr "가입 시기:"
 
 msgid "common.name"
 msgstr "이름"
@@ -70,7 +685,7 @@ msgid "common.never"
 msgstr "사용하지 않음"
 
 msgid "common.new"
-msgstr "NEW"
+msgstr "신규"
 
 msgid "common.next"
 msgstr "다음"
@@ -78,20 +693,77 @@ msgstr "다음"
 msgid "common.none"
 msgstr "없음"
 
+msgid "common.note_only_visible_to_you"
+msgstr "참고 (나에게만 보여요)"
+
 msgid "common.off"
 msgstr "꺼짐"
+
+msgid "common.only_mentions"
+msgstr "@mentions만"
+
+msgid "common.password"
+msgstr "비밀번호"
 
 msgid "common.preview"
 msgstr "프리뷰"
 
+msgid "common.reconnect"
+msgstr "다시 연결"
+
+msgid "common.reply"
+msgstr "답장"
+
+msgid "common.roles_2"
+msgstr "역할"
+
+msgid "common.safety_setup"
+msgstr "보안 설정"
+
 msgid "common.search"
 msgstr "검색"
+
+msgid "common.searching"
+msgstr "찾는 중…"
 
 msgid "common.send"
 msgstr "보내기"
 
+msgid "common.sending"
+msgstr "전송 중..."
+
+msgid "common.server_profile"
+msgstr "서버 프로필"
+
+msgid "common.server_settings"
+msgstr "서버 설정"
+
+msgid "common.set_a_custom_status"
+msgstr "사용자 지정 상태 설정하기"
+
 msgid "common.show_more"
 msgstr "더보기"
+
+msgid "common.soundboard"
+msgstr "사운드보드"
+
+msgid "common.sounds"
+msgstr "소리"
+
+msgid "common.stop_watching"
+msgstr "그만 보기"
+
+msgid "common.sync_permissions"
+msgstr "권한 동기화하기"
+
+msgid "common.sync_permissions_2"
+msgstr "권한을 동기화할까요?"
+
+msgid "common.threads"
+msgstr "스레드"
+
+msgid "common.transfer_ownership"
+msgstr "소유권 이전하기"
 
 msgid "common.turn_off_camera"
 msgstr "카메라 끄기"
@@ -102,20 +774,230 @@ msgstr "카메라 켜기"
 msgid "common.unknown"
 msgstr "알 수 없음"
 
+msgid "common.upload_emoji"
+msgstr "이모지 업로드하기"
+
+msgid "common.upload_sticker"
+msgstr "스티커 업로드"
+
+msgid "common.watch_stream"
+msgstr "스트리밍 보기"
+
+msgid "common.wishlist"
+msgstr "찜 목록"
+
+msgid "common.you_cannot_modify_this_permission_becaus"
+msgstr "이 권한을 수정할 수 있는 권한이 없어요."
+
+msgid "composer.cancel_reply"
+msgstr "답장 취소"
+
+msgid "composer.create_poll"
+msgstr "투표 만들기"
+
 msgid "composer.cut"
-msgstr "잘라내기(T)"
+msgstr "잘라내기"
+
+msgid "composer.more_message_options"
+msgstr "더 많은 메시지 옵션"
 
 msgid "composer.more_options"
-msgstr "옵션 더보기"
+msgstr "더 많은 옵션"
+
+msgid "composer.open_gif_picker"
+msgstr "GIF 선택기 열기"
+
+msgid "composer.open_sticker_picker"
+msgstr "스티커 선택기 열기"
 
 msgid "composer.paste"
-msgstr "붙여넣기(P)"
+msgstr "붙여넣기"
+
+msgid "composer.paste_plain"
+msgstr "일반 텍스트로 붙여넣기"
 
 msgid "composer.select_all"
 msgstr "전체 선택(A)"
 
+msgid "composer.send_message_button"
+msgstr "메시지 보내기 버튼"
+
+msgid "composer.slash_commands"
+msgstr "빗금 명령어"
+
+msgid "composer.spell_languages"
+msgstr "언어"
+
+msgid "composer.spellcheck"
+msgstr "맞춤법 검사"
+
+msgid "composer.upload_a_file"
+msgstr "파일 업로드"
+
+msgid "composer.use_apps"
+msgstr "앱 사용"
+
+msgid "composer.you_do_not_have_permission_to_send_messa"
+msgstr "이 채널 내에서 메시지를 보낼 권한이 없어요."
+
+msgid "connecting.connection_problems_let_us_know"
+msgstr "연결하는 데 문제가 있나요? 저희에게 알려주세요!"
+
+msgid "connecting.did_you_know"
+msgstr "알고 계셨나요?"
+
+msgid "connecting.tip.a_red_mic_icon_means_that"
+msgstr "서버 관리자가 누군가의 마이크를 끄면 그 사람의 마이크 아이콘이 빨간색으로 표시돼요."
+
+msgid "connecting.tip.adjust_color_saturation_in_accessibility_settings"
+msgstr "접근성 설정에서 색상 채도를 조정할 수 있습니다."
+
+msgid "connecting.tip.change_each_participants_volume_by_right"
+msgstr "통화 중에 참여자를 오른쪽 클릭하면 음량을 변경할 수 있어요."
+
+msgid "connecting.tip.change_text_to_speech_speed_in"
+msgstr "접근성 설정에서 텍스트 음성 변환(TTS) 속도를 바꿀 수 있습니다."
+
+msgid "connecting.tip.characters_like_and_will_narrow_quick"
+msgstr "@, #, !, *와 같은 문자를 사용하면 Quick Switcher 결과를 좁힐 수 있어요."
+
+msgid "connecting.tip.click_a_server_name_in_the"
+msgstr "이모지 선택기에서 서버 이름을 클릭하면 그 서버의 이모지를 숨길 수 있어요."
+
+msgid "connecting.tip.click_the_compass_in_your_server"
+msgstr "새 서버를 찾으려면 서버 목록에서 나침반을 클릭하세요."
+
+msgid "connecting.tip.click_your_avatar_in_the_lower"
+msgstr "사용자 지정 상태를 설정하려면 왼쪽 아래에 있는 아바타를 클릭하세요."
+
+msgid "connecting.tip.customize_discords_appearance_in_the_user"
+msgstr "사용자 설정 메뉴에서 Discord의 디자인을 마음대로 바꿀 수 있어요."
+
+msgid "connecting.tip.discord_started_as_a_game_company"
+msgstr "Discord는 원래 Fates Forever라는 모바일 게임을 만드는 개발사로 시작했어요."
+
+msgid "connecting.tip.discord_was_almost_called_bonfire_before"
+msgstr "원래 Discord의 유력한 이름 후보 중에는 모닥불(Bonfire)도 있었어요. 따뜻하고 편안한 느낌을 주기 위해서요."
+
+msgid "connecting.tip.discord_was_almost_called_wyvern_before"
+msgstr "원래 Discord의 유력한 이름 후보 중에는 와이번(Wyvern)도 있었어요. 이런 이름이 유력 후보였다는 사실이 좀 부끄럽네요."
+
+msgid "connecting.tip.discords_official_birthday_is_may_13"
+msgstr "Discord의 공식적인 생일은 2015년 5월 13일이에요."
+
+msgid "connecting.tip.drag_and_drop_servers_on_top"
+msgstr "서버 폴더를 생성하려면 서버를 다른 서버 위에 끌어다 놓으세요."
+
+msgid "connecting.tip.group_dms_can_have_up_to"
+msgstr "그룹 메시지에는 최대 10명까지 참여할 수 있어요."
+
+msgid "connecting.tip.hide_muted_channels_in_a_server"
+msgstr "서버 이름을 오른쪽 클릭하면 서버에서 알림을 끈 채널이 숨겨져요."
+
+msgid "connecting.tip.highlight_text_in_your_chat_bar"
+msgstr "입력바에서 텍스트를 선택하면 굵게나 기울이기 등 효과를 사용할 수 있어요."
+
+msgid "connecting.tip.hover_a_gif_and_click_the"
+msgstr "GIF 위에 마우스를 올리고 별을 클릭하면 즐겨찾기에 저장돼요."
+
+msgid "connecting.tip.in_discords_early_days_light_theme"
+msgstr "Discord 초기에는 밝은 테마밖에 없었어요. 어두운 테마는 2015년 8월이 돼서야 추가되었답니다."
+
+msgid "connecting.tip.in_the_ancient_days_discord_started"
+msgstr "예에전 Discord는 브라우저 전용 앱이었답니다."
+
+msgid "connecting.tip.link_your_favorite_social_media_accounts"
+msgstr "연결 설정에서 좋아하는 SNS 계정을 연동해보세요."
+
+msgid "connecting.tip.make_images_accessible_to_everyone_add"
+msgstr "이미지 접근성을 높이려면 업로드 시 설명을 추가하세요."
+
+msgid "connecting.tip.make_roles_with_unique_colors_easier"
+msgstr "접근성 설정에서 고유 색상이 지정된 역할의 가독성을 높일 수 있습니다."
+
+msgid "connecting.tip.no_keyboard_enable_the_send_message"
+msgstr "키보드가 없나요? 디스플레이 설정에서 메시지 보내기 버튼을 켜면 채팅할 수 있어요."
+
+msgid "connecting.tip.our_mascot_wumpus_was_originally_created"
+msgstr "마스코트인 Wumpus는 원래 친구가 없는 캐릭터였답니다 :("
+
+msgid "connecting.tip.our_old_partner_mascot_was_an"
+msgstr "예전 파트너 마스코트는 Springle이라는 엘프였어요. 얼마 전에 은퇴했죠."
+
+msgid "connecting.tip.pick_light_or_dark_theme_in"
+msgstr "디스플레이 설정에서 밝은 테마 또는 어두운 테마를 고를 수 있습니다."
+
+msgid "connecting.tip.right_click_to_pin_messages_in"
+msgstr "채널이나 개인 메시지를 고정하고 나중에 확인하려면 오른쪽 클릭하세요."
+
+msgid "connecting.tip.scale_chat_font_size_in_accessibility"
+msgstr "접근성 설정에서 채팅 글꼴 크기를 조정하세요."
+
+msgid "connecting.tip.share_what_youre_playing_by_using"
+msgstr "게임 활동을 설정하면 플레이 중인 게임을 공유할 수 있어요."
+
+msgid "connecting.tip.the_character_on_our_404_page"
+msgstr "404 오류 페이지에 등장하는 캐릭터는 Nelly라는 로봇 햄스터에요."
+
+msgid "connecting.tip.the_top_most_role_for_a"
+msgstr "가장 많이 지정된 역할이 사용자의 역할 색상이 돼요."
+
+msgid "connecting.tip.there_are_a_bunch_of_hidden"
+msgstr "무언가를 클릭하면 나타나는 숨겨진 \"이스터 에그\"가 엄청나게 많답니다..."
+
+msgid "connecting.tip.theres_a_very_small_and_we"
+msgstr "다른 사람한테 전화하면 정말로, 정말로 낮은 확률로 비밀 벨소리를 들을 수 있답니다. 행운을 빌어요!"
+
+msgid "connecting.tip.turn_off_animations_with_reduced_motion"
+msgstr "접근성 설정의 움직임 감소로 애니메이션을 끌 수 있습니다."
+
+msgid "connecting.tip.type_a_plus_sign_before_an"
+msgstr "이모지를 반응으로 쓰려면 이모지 이름 앞에 더하기 기호를 입력하세요."
+
+msgid "connecting.tip.type_gif_anything_to_find_a"
+msgstr "/gif + 아무 단어나 입력하여 해당 주제의 GIF를 찾아보세요!"
+
+msgid "connecting.tip.we_came_up_with_the_idea"
+msgstr "Discord Nitro에 대한 아이디어는 아침에 감자를 삶아 먹다가 생각해낸 것이랍니다."
+
+msgid "connecting.tip.you_can_create_channel_categories_to"
+msgstr "채널 카테고리를 생성하면 채널을 그룹화하고 관리할 수 있어요."
+
+msgid "connecting.tip.you_can_drag_and_drop_files"
+msgstr "파일을 업로드하려면 Discord에 파일을 끌어다 놓으세요."
+
+msgid "connecting.tip.you_can_join_up_to_100"
+msgstr "서버는 100개까지 참여할 수 있고, Nitro라면 200개까지 참여할 수 있어요!"
+
+msgid "connecting.tip.you_can_temporarily_mute_a_server"
+msgstr "서버나 채널을 오른쪽 클릭하면 일시적으로 알림을 끌 수 있어요."
+
+msgid "connecting.tip.you_can_type_nick_to_quickly"
+msgstr "/nick을 입력하면 서버에서 별명을 바로 바꿀 수 있어요."
+
+msgid "connecting.tip.you_can_type_tableflip_and_unflip"
+msgstr "/tableflip이나 /unflip이라고 입력하면 메시지를 재밌게 만들 수 있어요."
+
+msgid "connecting.tip.you_can_type_to_view_bot"
+msgstr "/키를 누르면 봇 명령어 및 다른 내장 명령어를 확인할 수 있어요"
+
+msgid "connecting.tip.you_can_use_streamer_mode_to"
+msgstr "방송 모드를 사용하면 방송 중에 개인 정보가 숨겨져요."
+
+msgid "connecting.tweet_us"
+msgstr "Twitter를 통해 알려주세요"
+
+msgid "contacts.add.description"
+msgstr "Discord 사용자명을 사용하여 친구를 추가할 수 있어요."
+
+msgid "contacts.header.new_group_dm"
+msgstr "새로운 그룹 메시지"
+
 msgid "contacts.requests.new"
 msgstr "NEW"
+
+msgid "dialogs.are_you_sure_you_want_to_delete_this_mes"
+msgstr "정말 이 메시지를 삭제할까요?"
 
 msgid "dialogs.go_back"
 msgstr "뒤로 이동"
@@ -123,62 +1005,1934 @@ msgstr "뒤로 이동"
 msgid "edit.cancel"
 msgstr "취소"
 
+msgid "emoji.flags"
+msgstr "국기"
+
 msgid "emoji.food_drink"
 msgstr "식음료"
+
+msgid "emoji.objects"
+msgstr "사물"
+
+msgid "emoji.symbols"
+msgstr "기호"
+
+msgid "forum.add_tags"
+msgstr "태그 추가"
+
+msgid "forum.date_posted"
+msgstr "포스트 날짜"
+
+msgid "forum.enter_a_message"
+msgstr "메시지를 입력하세요..."
+
+msgid "forum.new_post"
+msgstr "새 게시물"
+
+msgid "forum.original_message_was_deleted"
+msgstr "원본 메시지가 삭제되었어요"
+
+msgid "forum.post_guidelines"
+msgstr "포스트 가이드라인"
+
+msgid "forum.sort_and_view"
+msgstr "정렬 및 보기"
+
+msgid "forum.sort_by"
+msgstr "정렬 기준"
+
+msgid "forum.title"
+msgstr "제목"
+
+msgid "forward.add_an_optional_message"
+msgstr "선택 메시지 추가..."
+
+msgid "forward.forward_to"
+msgstr "전달 대상"
+
+msgid "forward.select_where_you_want_to_share_this_mess"
+msgstr "이 메시지를 공유할 곳을 선택하세요."
+
+msgid "forward.we_searched_far_and_wide_unfortunately_n"
+msgstr "아주 넓고 먼 범위를 검색했지만, 아무것도 찾을 수 없었어요."
+
+msgid "gradient.aurora"
+msgstr "오로라"
+
+msgid "gradient.blurple_twilight"
+msgstr "파랑보라 새벽녘"
+
+msgid "gradient.chroma_glow"
+msgstr "크로마 글로우"
+
+msgid "gradient.citrus_sherbert"
+msgstr "시트러스 셔벗"
+
+msgid "gradient.cotton_candy"
+msgstr "솜사탕"
+
+msgid "gradient.crimson_moon"
+msgstr "진홍빛 달"
+
+msgid "gradient.desert_khaki"
+msgstr "사막 카키"
+
+msgid "gradient.forest"
+msgstr "숲"
+
+msgid "gradient.hanami"
+msgstr "하나미"
+
+msgid "gradient.lofi_vibes"
+msgstr "LoFi 바이브"
+
+msgid "gradient.mars"
+msgstr "화성"
+
+msgid "gradient.memory_lane"
+msgstr "추억 회상"
+
+msgid "gradient.midnight_blurple"
+msgstr "한밤중 파랑보라"
+
+msgid "gradient.mint_apple"
+msgstr "민트 애플"
+
+msgid "gradient.neon_nights"
+msgstr "네온 나이트"
+
+msgid "gradient.retro_raincloud"
+msgstr "복고풍 비구름"
+
+msgid "gradient.retro_storm"
+msgstr "레트로 스톰"
 
 msgid "gradient.sepia"
 msgstr "세피아"
 
+msgid "gradient.strawberry_lemonade"
+msgstr "딸기 레모네이드"
+
+msgid "gradient.under_the_sea"
+msgstr "바다 아래"
+
+msgid "gradient.vice_city_theme"
+msgstr "Vice City 테마"
+
+msgid "header.join_voice_call"
+msgstr "음성 통화 참가하기"
+
+msgid "header.start_video_call"
+msgstr "영상 통화 시작하기"
+
+msgid "header.start_voice_call"
+msgstr "음성 통화 시작하기"
+
+msgid "header_popovers.add_to_group"
+msgstr "그룹에 추가하기"
+
+msgid "header_popovers.no_recent_messages"
+msgstr "새 메시지 없음"
+
+msgid "header_popovers.pinned_messages"
+msgstr "고정된 메시지"
+
+msgid "header_popovers.protip"
+msgstr "유용한 팁:"
+
+msgid "header_popovers.search_for_thread_name"
+msgstr "스레드 이름 검색하기"
+
+msgid "header_popovers.stay_focused_on_a_conversation_with_a_th"
+msgstr "임시 채팅 채널인 스레드로 대화에 집중해보세요."
+
+msgid "header_popovers.there_are_no_threads"
+msgstr "스레드가 없어요."
+
+msgid "header_popovers.this_channel_doesn_t_have_any_pinned_mes"
+msgstr "이 채널에는\n고정된 메시지가 없네요... 아직은."
+
+msgid "header_popovers.this_conversation_doesn_t_have_any_pinne"
+msgstr "이 다이렉트 메시지에는\n고정된 메시지가 없네요... 아직은."
+
+msgid "header_popovers.users_with_pin_messages_can_pin_from_menu"
+msgstr "\"메시지 고정\" 권한이 있는 사용자는 컨텍스트 메뉴에서 메시지를 고정할 수 있어요."
+
+msgid "image_viewer.save_video"
+msgstr "영상 저장"
+
+msgid "keybinds.any_key"
+msgstr "아무 키"
+
+msgid "keybinds.escape"
+msgstr "Esc"
+
+msgid "keybinds.hold_to_temporarily_disable_your_microph"
+msgstr "음성 감지 모드일 때 단축키를 누르고 있는 동안 잠시 마이크를 꺼요."
+
+msgid "keybinds.hold_to_temporarily_enable_your_micropho"
+msgstr "눌러서 말하기 모드일 때 단축키를 누르고 있는 동안 잠시 마이크를 켜요."
+
+msgid "keybinds.push_to_mute"
+msgstr "눌러서 마이크 끄기"
+
+msgid "keybinds.push_to_talk_normal"
+msgstr "눌러서 말하기(보통)"
+
+msgid "keybinds.this_action_doesn_t_do_anything_please_c"
+msgstr "이 작업은 아무 소용이 없어요! 드롭다운 목록에서 다른 옵션을 선택해 주세요."
+
+msgid "keybinds.toggle_deafen"
+msgstr "헤드셋 음소거 전환하기"
+
+msgid "keybinds.toggle_mute"
+msgstr "마이크 음소거 전환하기"
+
+msgid "keybinds.toggle_to_switch_between_push_to_talk_an"
+msgstr "녹음 모드를 눌러서 말하기와 음성 감지 사이에서 전환해요."
+
+msgid "keybinds.toggle_vad"
+msgstr "음성 입력 방식 전환"
+
+msgid "keybinds.toggle_your_microphone_s_transmission_on"
+msgstr "마이크 전송을 켜거나 끄기."
+
+msgid "keybinds.toggle_your_speaker_s_playback_on_and_of"
+msgstr "스피커 재생상태를 전환해요. 음소거 상태일때는 마이크도 꺼져요."
+
+msgid "keybinds.unassigned"
+msgstr "미지정"
+
+msgid "looks.app"
+msgstr "앱"
+
+msgid "members.hide_activity_cards"
+msgstr "활동 카드 숨기기"
+
+msgid "menus.copy_message_id"
+msgstr "메시지 ID 복사하기"
+
+msgid "menus.copy_message_link"
+msgstr "메시지 링크 복사"
+
+msgid "menus.create_thread"
+msgstr "스레드 만들기"
+
+msgid "menus.delete_message"
+msgstr "메시지 삭제하기"
+
+msgid "menus.edit_message"
+msgstr "메시지 편집"
+
+msgid "menus.forward"
+msgstr "전달"
+
+msgid "menus.pin_message"
+msgstr "메시지 고정하기"
+
+msgid "menus.report_message"
+msgstr "메시지 신고"
+
+msgid "menus.view_reactions"
+msgstr "반응 보기"
+
+msgid "menus.view_thread"
+msgstr "스레드 보기"
+
+msgid "message.cancel_upload"
+msgstr "업로드 취소"
+
+msgid "message.forwarded"
+msgstr "전달됨"
+
+msgid "message.op"
+msgstr "작성자"
+
 msgid "message.show_less"
 msgstr "간략히 보기"
+
+msgid "message.the_application_did_not_respond"
+msgstr "애플리케이션이 응답하지 않았어요"
 
 msgid "mfa.confirm"
 msgstr "확인"
 
+msgid "mfa.multi_factor_authentication"
+msgstr "다단계 인증"
+
+msgid "mfa.resend_code"
+msgstr "코드 재전송"
+
+msgid "mfa.slow_down_are_you_sure"
+msgstr "천천히 하세요! 정말 이렇게 진행하시겠어요?"
+
+msgid "mfa.use_a_backup_code"
+msgstr "복구 코드 사용하기"
+
+msgid "mfa.use_a_code_sent_to_your_phone"
+msgstr "휴대폰에 전송된 코드 사용"
+
+msgid "mfa.use_a_passkey_or_security_key"
+msgstr "패스키 또는 보안 키를 사용합니다"
+
+msgid "mfa.use_your_authenticator_app"
+msgstr "인증 앱을 사용하세요"
+
+msgid "mfa.use_your_password"
+msgstr "비밀번호 사용"
+
+msgid "mfa.verify_with_something_else"
+msgstr "다른 방법으로 인증"
+
+msgid "new_dm.create_dm"
+msgstr "DM 생성"
+
+msgid "notice.voice_disconnected_elsewhere"
+msgstr "다른 곳에서 접속해 음성 채널과 연결이 끊어졌어요."
+
+msgid "person_menu.don_t_ask_again"
+msgstr "다시 묻지 않기"
+
+msgid "person_menu.enjoy_this_moment_then_jump_in_when_you"
+msgstr "이 순간을 즐기세요. 그리고 준비가 완료되면 참가하세요."
+
 msgid "person_menu.note"
 msgstr "note"
+
+msgid "person_menu.only_visible_to_you"
+msgstr "나에게만 보여요"
+
+msgid "person_menu.ready_to_start_a_call"
+msgstr "통화를 시작할까요?"
+
+msgid "person_menu.start_call"
+msgstr "통화 시작하기"
+
+msgid "picker.emoji.find_the_perfect_emoji"
+msgstr "딱 맞는 이모지 찾기"
+
+msgid "picker.emoji.find_the_perfect_reaction"
+msgstr "딱 맞는 반응 찾기"
+
+msgid "picker.gifs.no_favorite_gifs_match_your_search"
+msgstr "검색어와 일치하는 즐겨찾기 GIF가 없어요."
+
+msgid "picker.gifs.no_gifs_match_your_search"
+msgstr "검색과 일치하는 GIF가 없어요."
+
+msgid "picker.gifs.search_klipy"
+msgstr "Klipy 검색"
+
+msgid "picker.gifs.trending_gifs"
+msgstr "인기 GIF"
+
+msgid "picker.gifs.your_perfect_gif_is_in_another_castle_tr"
+msgstr "찾으시는 완벽한 GIF는 다른 성에 있어요. 아래의 제안 검색어를 사용해보세요!"
+
+msgid "picker.kit.gifs"
+msgstr "GIF"
+
+msgid "picker.stickers.find_the_perfect_sticker"
+msgstr "딱 맞는 스티커 찾기"
+
+msgid "place_menus.all_messages"
+msgstr "모든 메시지"
+
+msgid "place_menus.close_all_folders"
+msgstr "폴더 모두 닫기"
+
+msgid "place_menus.close_dm"
+msgstr "개인 메시지 닫기"
+
+msgid "place_menus.collapse_all_categories"
+msgstr "모든 카테고리 접기"
+
+msgid "place_menus.collapse_category"
+msgstr "카테고리 접기"
+
+msgid "place_menus.copy_category_id"
+msgstr "카테고리 ID 복사하기"
+
+msgid "place_menus.copy_channel_id"
+msgstr "채널 ID 복사하기"
+
+msgid "place_menus.copy_link"
+msgstr "링크 복사하기"
+
+msgid "place_menus.copy_server_icon_link"
+msgstr "서버 아이콘 이미지 링크 복사"
+
+msgid "place_menus.copy_server_id"
+msgstr "서버 ID 복사하기"
+
+msgid "place_menus.copy_server_info"
+msgstr "서버 정보 복사"
+
+msgid "place_menus.copy_user_id"
+msgstr "사용자 ID 복사하기"
+
+msgid "place_menus.create_event"
+msgstr "이벤트 만들기"
+
+msgid "place_menus.edit_channel"
+msgstr "채널 편집"
+
+msgid "place_menus.for_15_minutes"
+msgstr "15분"
+
+msgid "place_menus.for_1_hour"
+msgstr "1시간"
+
+msgid "place_menus.hide_muted_channels"
+msgstr "알림 끈 채널 숨기기"
+
+msgid "place_menus.mark_folder_as_read"
+msgstr "폴더 읽음으로 표시하기"
+
+msgid "place_menus.mention"
+msgstr "멘션"
+
+msgid "place_menus.move_to"
+msgstr "이동하기:"
+
+msgid "place_menus.mute_category"
+msgstr "카테고리 알림 끄기"
+
+msgid "place_menus.mute_channel"
+msgstr "채널 알림 끄기"
+
+msgid "place_menus.mute_conversation"
+msgstr "대화 알림 끄기"
+
+msgid "place_menus.mute_server"
+msgstr "서버 알림 끄기"
+
+msgid "place_menus.mute_soundboard"
+msgstr "사운드보드 음소거"
+
+msgid "place_menus.nothing"
+msgstr "없음"
+
+msgid "place_menus.privacy_settings"
+msgstr "개인정보 보호 설정"
+
+msgid "place_menus.profile"
+msgstr "프로필"
+
+msgid "place_menus.start_call"
+msgstr "통화 시작하기"
+
+msgid "place_menus.unmute_category"
+msgstr "카테고리 알림 켜기"
+
+msgid "place_menus.unmute_channel"
+msgstr "채널 알림 켜기"
+
+msgid "place_menus.unmute_conversation"
+msgstr "대화 알림 켜기"
+
+msgid "place_menus.unmute_server"
+msgstr "서버 알림 켜기"
+
+msgid "place_menus.until_i_turn_it_back_on"
+msgstr "다시 활성화할 때까지"
+
+msgid "place_menus.use_category_default"
+msgstr "카테고리 기본값 사용"
+
+msgid "place_menus.use_server_default"
+msgstr "서버 기본값 사용"
+
+msgid "polls.go_back_to_vote"
+msgstr "투표로 돌아가기"
+
+msgid "polls.poll_closed"
+msgstr "투표 종료됨"
+
+msgid "polls.remove_vote"
+msgstr "투표 삭제"
+
+msgid "polls.select_one_answer"
+msgstr "한 가지 답변을 선택해주세요"
+
+msgid "polls.select_one_or_more_answers"
+msgstr "하나 이상의 답변을 선택해주세요"
+
+msgid "polls.show_results"
+msgstr "결과 표시"
+
+msgid "polls.view_original_message_to_interact"
+msgstr "상호작용하려면 원본 메시지를 보세요"
+
+msgid "polls.vote"
+msgstr "투표하기"
+
+msgid "preview.channel.announcements"
+msgstr "공지"
+
+msgid "preview.channel.games"
+msgstr "게임"
+
+msgid "preview.channel.general"
+msgstr "일반"
+
+msgid "preview.poll.racing"
+msgstr "레이싱"
+
+msgid "preview.you"
+msgstr "나"
+
+msgid "profile.body.last_seen"
+msgstr "마지막으로 접속한 지"
 
 msgid "profile.body.more_actions"
 msgstr "추가 작업"
 
+msgid "profile.card.add_pronouns"
+msgstr "대명사 추가"
+
+msgid "profile.card.add_your_pronouns"
+msgstr "대명사를 추가해보세요"
+
+msgid "profile.card.bio"
+msgstr "내 소개"
+
+msgid "profile.card.customize_your_profile_for_every_server"
+msgstr "아바타 장식부터 소개글까지, 모든 서버에서 프로필을 사용자 지정하세요. Nitro를 구독해야 가능합니다."
+
+msgid "profile.card.don_t_forget_to_save_your_changes"
+msgstr "잊지 말고 변경 사항을 저장하세요!"
+
+msgid "profile.card.make_unique_profiles_for_each_server"
+msgstr "서버별 고유 프로필 만들기"
+
+msgid "profile.card.upgrade_nitro"
+msgstr "Nitro로 업그레이드"
+
+msgid "profile.editor.avatar_decoration"
+msgstr "아바타 및 장식"
+
+msgid "profile.editor.effect_frame"
+msgstr "프로필 효과 및 프레임"
+
+msgid "profile.editor.main_profile"
+msgstr "메인 프로필"
+
+msgid "profile.editor.unsaved_changes"
+msgstr "조심하세요! 저장하지 않은 변경 사항이 있어요!"
+
+msgid "profile.face.game_collection"
+msgstr "게임 컬렉션"
+
 msgid "profile.full.application"
 msgstr "애플리케이션"
+
+msgid "profile.full.clips_gallery"
+msgstr "클립 갤러리"
+
+msgid "profile.full.connect_your_accounts_to_share_your_in_g"
+msgstr "계정을 연결하여 게임 내 상태와 활동을 공유하세요. 공유할 내용을 직접 선택할 수 있어요."
+
+msgid "profile.full.current_activity"
+msgstr "현재 활동"
+
+msgid "profile.full.favorite_game"
+msgstr "즐겨찾기한 게임"
+
+msgid "profile.full.games_i_like"
+msgstr "좋아하는 게임"
+
+msgid "profile.full.games_in_rotation"
+msgstr "로테이션 중인 게임"
+
+msgid "profile.full.looks_like_this_profile_is_still_a_work"
+msgstr "이 프로필은 아직 작업 중인 것 같아요. 메시지를 보내서 인사해 보세요!"
+
+msgid "profile.full.no_mutual_friends_yet_perfect_time_to_ma"
+msgstr "아직 같이 아는 친구가 없어요. 새로운 인맥을 형성하기에 최고의 타이밍이네요"
+
+msgid "profile.full.recent_activity"
+msgstr "최근 활동"
+
+msgid "profile.full.time_to_impress_them_with_your_taste_dro"
+msgstr "취향을 마음껏 뽐낼 시간이에요... 좋아하는 서버 초대 링크를 공유하세요"
+
+msgid "profile.full.unknown_game"
+msgstr "알 수 없는 게임"
+
+msgid "profile.full.want_to_play"
+msgstr "플레이하고 싶은 게임"
+
+msgid "profile.full.you_don_t_have_any_activity_here"
+msgstr "이곳에서는 아무 활동이 없어요"
+
+msgid "profile.full.you_don_t_have_any_friends_in_common"
+msgstr "함께 알고 계신 친구가 없어요"
+
+msgid "profile.full.you_don_t_have_any_servers_in_common"
+msgstr "함께 속해 있는 서버가 없어요"
+
+msgid "profile.full.your_widgets"
+msgstr "당신의 위젯"
+
+msgid "profile.look.accept_friend_request"
+msgstr "친구 요청 수락하기"
+
+msgid "profile.look.just_now"
+msgstr "방금"
+
+msgid "profile.look.mutual_friends"
+msgstr "같이 아는 친구"
+
+msgid "profile.look.mutual_servers"
+msgstr "같이 있는 서버"
+
+msgid "profile.look.no_mutual_friends"
+msgstr "같이 아는 친구 없음"
+
+msgid "profile.look.no_mutual_servers"
+msgstr "같이 있는 서버 없음"
+
+msgid "profile.menus.no_server_tag"
+msgstr "서버 태그 없음"
+
+msgid "profile.menus.remove_avatar"
+msgstr "아바타 제거"
+
+msgid "profile.menus.remove_banner"
+msgstr "배너 제거"
+
+msgid "profile.menus.reset_avatar"
+msgstr "아바타 초기화"
+
+msgid "profile.menus.reset_banner"
+msgstr "배너 초기화"
+
+msgid "profile.menus.server_tag"
+msgstr "서버 태그"
+
+msgid "profile.name_style.8bit"
+msgstr "8비트"
+
+msgid "profile.name_style.effect"
+msgstr "효과"
 
 msgid "profile.name_style.font"
 msgstr "글꼴"
 
+msgid "profile.name_style.gummy"
+msgstr "젤리"
+
+msgid "profile.name_style.headbang"
+msgstr "Headbang"
+
+msgid "profile.name_style.jellybean"
+msgstr "젤리빈"
+
+msgid "profile.name_style.journal"
+msgstr "Journal"
+
+msgid "profile.name_style.medieval"
+msgstr "중세"
+
+msgid "profile.name_style.modern"
+msgstr "현대"
+
+msgid "profile.name_style.monkey_bars"
+msgstr "Monkey Bars"
+
+msgid "profile.name_style.neon"
+msgstr "네온"
+
+msgid "profile.name_style.pop"
+msgstr "팝"
+
+msgid "profile.name_style.surprise_me"
+msgstr "무엇이든 좋아요"
+
+msgid "profile.name_style.tempo"
+msgstr "템포"
+
+msgid "profile.name_style.toon"
+msgstr "만화"
+
+msgid "profile.name_style.vampyre"
+msgstr "뱀파이어"
+
+msgid "profile.styles.display_name_style"
+msgstr "표시 이름 스타일"
+
+msgid "profile.styles.hide_styles"
+msgstr "스타일 숨기기"
+
+msgid "profile.styles.main_profile"
+msgstr "사용자 프로필"
+
+msgid "profile.styles.show_styles"
+msgstr "스타일 표시"
+
+msgid "profile.styles.theme_banner"
+msgstr "테마 및 배너"
+
+msgid "profile.view_full_profile"
+msgstr "전체 프로필 보기"
+
+msgid "rail.direct_messages"
+msgstr "다이렉트 메시지"
+
+msgid "reactions.remove_reaction"
+msgstr "반응 제거"
+
+msgid "reactions.votes"
+msgstr "투표"
+
+msgid "search.clear_search"
+msgstr "검색 지우기"
+
+msgid "search.from_user"
+msgstr "특정 사용자 전송"
+
+msgid "search.has_type"
+msgstr "특정 유형의 데이터 포함"
+
+msgid "search.in_channel"
+msgstr "특정 채널에서 전송"
+
+msgid "search.mentions_user"
+msgstr "특정 사용자에게만 멘션 전송"
+
+msgid "server_dialogs.channel"
+msgstr "채널"
+
+msgid "server_dialogs.channel_type"
+msgstr "채널 유형"
+
+msgid "server_dialogs.community"
+msgstr "커뮤니티"
+
+msgid "server_dialogs.create_a_server"
+msgstr "서버 만들기"
+
+msgid "server_dialogs.create_category"
+msgstr "카테고리 만들기"
+
+msgid "server_dialogs.create_my_own"
+msgstr "직접 만들기"
+
+msgid "server_dialogs.for_a_club"
+msgstr "클럽, 혹은 커뮤니티용 서버"
+
+msgid "server_dialogs.for_me_and_my_friends"
+msgstr "나와 친구들을 위한 서버"
+
+msgid "server_dialogs.forum"
+msgstr "포럼"
+
+msgid "server_dialogs.generate_a_new_link"
+msgstr "새 링크 만들기"
+
+msgid "server_dialogs.invite_link"
+msgstr "초대 링크"
+
+msgid "server_dialogs.invites_should_look_like"
+msgstr "초대는 다음 형태여야 해요."
+
+msgid "server_dialogs.leave_without_notifying_other_members"
+msgstr "다른 멤버에게 알리지 않고 떠나기"
+
+msgid "server_dialogs.link_expires_in_30_minutes"
+msgstr "초대 링크가 30분 후 만료돼요."
+
+msgid "server_dialogs.max_number_of_uses"
+msgstr "최대 사용 횟수"
+
+msgid "server_dialogs.new_category"
+msgstr "새로운 카테고리"
+
+msgid "server_dialogs.new_channel"
+msgstr "새로운 채널"
+
+msgid "server_dialogs.paste_an_invite_link_or_code_to_join_a_s"
+msgstr "아래에 초대 코드를 입력하여 서버에 참가하세요."
+
+msgid "server_dialogs.search_friends"
+msgstr "친구 찾기"
+
+msgid "server_dialogs.text_channel_detail"
+msgstr "메시지, 이미지, GIF, 이모지, 의견, 농담을 전송하세요"
+
+msgid "server_dialogs.voice_channel_detail"
+msgstr "음성, 영상, 화면 공유로 함께 어울리세요"
+
+msgid "server_dialogs.you_ve_been_invited_to_join_a_server"
+msgstr "서버에 초대받았어요"
+
+msgid "server_settings.audit_log.unknown_integration"
+msgstr "알 수 없는 연동"
+
+msgid "server_settings.audit_log.unknown_user"
+msgstr "알 수 없는 사용자"
+
+msgid "server_settings.bans"
+msgstr "차단"
+
+msgid "server_settings.editor.choose_image"
+msgstr "이미지 선택하기"
+
+msgid "server_settings.editor.clear_permissions"
+msgstr "권한 지우기"
+
+msgid "server_settings.editor.display_role_members_separately_from_onl"
+msgstr "역할 멤버를 온라인 멤버와 분리하여 표시하기"
+
+msgid "server_settings.editor.members_use_the_color_of_the_highest_rol"
+msgstr "멤버의 이름은 역할 목록에서 가장 높은 역할의 색상으로 표시돼요."
+
+msgid "server_settings.editor.no_permissions_found"
+msgstr "권한을 찾지 못했어요"
+
+msgid "server_settings.editor.note_members_with_the_mention_everyone_h"
+msgstr "주의: \"@everyone, @here, 모든 역할 멘션\" 권한이 있는 멤버는 언제든 이 역할을 핑할 수 있어요."
+
+msgid "server_settings.editor.search_permissions"
+msgstr "권한 검색"
+
+msgid "server_settings.editor.this_role_is_automatically_managed_by_di"
+msgstr "이 역할은 서버 부스팅을 위해 Discord가 자동으로 관리해요. 수동으로 멤버에게 할당하거나 제거할 수 없어요."
+
+msgid "server_settings.editor.you_cannot_clear_permissions_because_it"
+msgstr "내 권한도 하나 이상 사라져서 권한을 지울 수 없어요."
+
+msgid "server_settings.editor.you_cannot_modify_this_permission_becaus"
+msgstr "이 권한을 수정하면 당신의 권한에서도 제거되므로 수정할 수 없어요."
+
+msgid "server_settings.engagement.system_messages"
+msgstr "시스템 메시지"
+
+msgid "server_settings.expressions.animated_emoji"
+msgstr "움직이는 이모지"
+
+msgid "server_settings.expressions.free_slots"
+msgstr "무료 슬롯"
+
+msgid "server_settings.expressions.get_the_party_started_by_uploading_an_em"
+msgstr "이모지를 업로드하여 이 서버에 생기를 불어 넣으세요"
+
 msgid "server_settings.expressions.upload"
 msgstr "업로드"
 
+msgid "server_settings.expressions.uploading"
+msgstr "업로드하는 중..."
+
+msgid "server_settings.list.copy_role_id"
+msgstr "역할 ID 복사하기"
+
+msgid "server_settings.list.duplicate_role"
+msgstr "역할 복제"
+
+msgid "server_settings.list.members_use_the_color_of_the_highest_rol"
+msgstr "멤버의 이름은 가장 높은 역할의 색상으로 표시돼요. 역할을 드래그해서 재배치하세요."
+
+msgid "server_settings.list.need_help_with_permissions"
+msgstr "권한 설정에 도움이 필요하신가요?"
+
+msgid "server_settings.list.no_roles"
+msgstr "역할 없음"
+
+msgid "server_settings.list.organize_your_members"
+msgstr "멤버 정리하기"
+
+msgid "server_settings.list.search_roles"
+msgstr "역할 검색"
+
+msgid "server_settings.members.add_members"
+msgstr "멤버 추가"
+
+msgid "server_settings.members.add_members_2"
+msgstr "멤버 추가"
+
+msgid "server_settings.members.members_cannot_be_manually_added_or_remo"
+msgstr "이 역할에 멤버를 수동으로 추가하거나 제거할 수 없어요"
+
+msgid "server_settings.members.not_all_members_are_shown_use_search_to"
+msgstr "모든 멤버가 표시되지는 않아요. 특정 멤버를 찾으려면 검색을 사용하세요"
+
+msgid "server_settings.members.search_members_2"
+msgstr "멤버 검색"
+
+msgid "server_settings.moderation.all_actions"
+msgstr "모든 작업"
+
+msgid "server_settings.moderation.all_messages_will_be_filtered_for_sensit"
+msgstr "모든 메시지에서 민감한 이미지 기반 미디어를 필터링할 거예요."
+
+msgid "server_settings.moderation.all_users"
+msgstr "모든 사용자"
+
+msgid "server_settings.moderation.ban_reason"
+msgstr "차단 사유"
+
+msgid "server_settings.moderation.filter_by_action"
+msgstr "작업별 필터링"
+
+msgid "server_settings.moderation.filter_by_user"
+msgstr "사용자별 필터링"
+
+msgid "server_settings.moderation.filter_messages_from_all_members"
+msgstr "모든 멤버의 메시지 필터링하기"
+
+msgid "server_settings.moderation.filter_messages_from_server_members_with"
+msgstr "역할이 없는 서버 멤버가 보내는 메시지 필터링하기"
+
+msgid "server_settings.moderation.high"
+msgstr "높음"
+
+msgid "server_settings.moderation.highest"
+msgstr "매우 높음"
+
+msgid "server_settings.moderation.load_more"
+msgstr "더 불러오기"
+
+msgid "server_settings.moderation.low"
+msgstr "낮음"
+
+msgid "server_settings.moderation.members_of_the_server_must_meet_the_foll_2"
+msgstr "서버 멤버들은 다음 조건을 만족해야만 메시지를 보낼 수 있어요. 멤버에게 역할이 지정되어 있고 서버 온보딩이 활성화되지 않은 경우는 적용되지 않아요."
+
+msgid "server_settings.moderation.messages_from_server_members_without_a_r"
+msgstr "역할이 없는 서버 멤버가 보낸 메시지에서 민감한 이미지 기반 미디어를 필터링할 거예요."
+
+msgid "server_settings.moderation.messages_will_not_be_filtered_for_sensit"
+msgstr "메시지에서 민감한 이미지 기반 미디어가 필터링되지 않을 거예요."
+
+msgid "server_settings.moderation.moderators_must_have_two_factor_authenti"
+msgstr "운영자는 2단계 인증을 활성화해야 멤버 차단, 추방, 타임아웃, 메시지 삭제 기능을 이용할 수 있어요."
+
+msgid "server_settings.moderation.must_have_a_verified_email_on_their_disc"
+msgstr "이메일 인증이 완료된 Discord 계정이어야 해요."
+
+msgid "server_settings.moderation.must_have_a_verified_phone_on_their_disc"
+msgstr "휴대폰 인증이 완료된 Discord 계정이어야 해요."
+
+msgid "server_settings.moderation.no_bans"
+msgstr "차단 없음"
+
+msgid "server_settings.moderation.no_logs_yet"
+msgstr "로그 없음"
+
+msgid "server_settings.moderation.no_reason_provided"
+msgstr "사유 없음"
+
+msgid "server_settings.moderation.once_moderators_begin_moderating_you_can"
+msgstr "운영자가 운영을 시작하면 이곳에서 관리 내역을 관리할 수 있어요."
+
+msgid "server_settings.moderation.previous"
+msgstr "이전"
+
+msgid "server_settings.moderation.require_2fa_for_moderator_actions"
+msgstr "운영자 활동을 수행하려면 2단계 인증이 필요해요"
+
+msgid "server_settings.moderation.revoke_ban"
+msgstr "차단 해제하기"
+
+msgid "server_settings.moderation.search_bans_by_user_id_or_username"
+msgstr "사용자 ID 또는 사용자명으로 차단 목록 검색하기"
+
+msgid "server_settings.moderation.server_ban_list"
+msgstr "서버 차단 목록"
+
+msgid "server_settings.moderation.this_is_awkward"
+msgstr "이거 좀 민망하네요"
+
+msgid "server_settings.moderation.this_option_is_not_available_for_communi"
+msgstr "커뮤니티 서버에서는 사용할 수 없어요."
+
+msgid "server_settings.moderation.unrestricted"
+msgstr "제한 없음"
+
+msgid "server_settings.moderation.we_broke_something_come_back_later"
+msgstr "뭔가 잘못됐네요. 나중에 다시 확인해 주세요."
+
+msgid "server_settings.moderation.you_haven_t_banned_anybody_nbut_if_and_w"
+msgstr "아무도 차단하지 않으셨군요...\n하지만 차단을 해야 할 때는 망설이지 말고 차단하세요!"
+
+msgid "server_settings.ownership.check_your_email_we_sent_you_a_verificat"
+msgstr "이메일 확인: 방금 인증 코드를 보냈어요. 해당 코드를 입력하여 본인임을 인증하세요."
+
+msgid "server_settings.ownership.didn_t_receive_a_code_or_it_expired_rese"
+msgstr "코드를 받지 못했거나 코드가 만료되었나요? 다시 보내세요."
+
+msgid "server_settings.ownership.partnered_or_verified_servers_must_reach"
+msgstr "파트너 서버나 인증 서버는 커뮤니티 팀에 연락하여 소유권 이전을 요청해야 해요. 하지만 현재 파트너와 인증 서버 프로그램이 중단되어 요청을 처리할 수 없어요."
+
+msgid "server_settings.ownership.verification_code_sent"
+msgstr "인증 코드를 전송했어요."
+
+msgid "server_settings.ownership.you_didn_t_enter_the_server_name_correct"
+msgstr "서버 이름을 정확하게 입력하지 않았어요"
+
+msgid "server_settings.people.12_hours"
+msgstr "12시간"
+
+msgid "server_settings.people.24_hours"
+msgstr "24시간"
+
+msgid "server_settings.people.2_hours"
+msgstr "2시간"
+
+msgid "server_settings.people.6_hours"
+msgstr "6시간"
+
+msgid "server_settings.people.before_searching_we_need_to_index_this_s"
+msgstr "검색을 시작하기 전에 이 서버를 색인해야 하니 잠시만 기다려 주세요."
+
+msgid "server_settings.people.bot_invite"
+msgstr "봇 초대"
+
+msgid "server_settings.people.create_an_invite_link_anyone_can_use_to"
+msgstr "누구나 사용하여 참가할 수 있는 초대 링크를 만들거나, 친구를 직접 초대하세요."
+
+msgid "server_settings.people.create_invite_link"
+msgstr "초대 링크 만들기"
+
+msgid "server_settings.people.enable_invites"
+msgstr "초대 활성화"
+
+msgid "server_settings.people.engaged_in_suspected_spam_activity"
+msgstr "스팸으로 의심되는 활동에 참여함"
+
+msgid "server_settings.people.integration"
+msgstr "연동"
+
+msgid "server_settings.people.just_now"
+msgstr "방금"
+
+msgid "server_settings.people.manual_verification"
+msgstr "수동 검증"
+
 msgid "server_settings.people.more_options"
-msgstr "옵션 더보기"
+msgstr "더 많은 옵션"
+
+msgid "server_settings.people.no_members_match_these_search_results"
+msgstr "검색 결과와 일치하는 멤버가 없어요."
+
+msgid "server_settings.people.pause_dms"
+msgstr "DM 일시 정지"
+
+msgid "server_settings.people.pause_invites"
+msgstr "초대 일시 정지"
+
+msgid "server_settings.people.recent_members"
+msgstr "최근 멤버"
+
+msgid "server_settings.people.search_by_username_or_id"
+msgstr "사용자명 또는 id로 검색하기"
+
+msgid "server_settings.people.security_actions"
+msgstr "보안 조치"
+
+msgid "server_settings.people.sent_excessive_dms_to_non_friend_server"
+msgstr "지난 24시간 동안 친구가 아닌 서버 멤버에게 과도한 DM 전송"
+
+msgid "server_settings.people.sort"
+msgstr "정렬"
+
+msgid "server_settings.people.student_hub"
+msgstr "학생 허브"
+
+msgid "server_settings.people.temporarily_stop_new_direct_messages_fro"
+msgstr "서버 내 멤버 사이에 새 개인 메시지가 오가는 것을 일시적으로 멈춰요. 멈춘 동안에도 서로 친구라면 여전히 개인 메시지를 보낼 수 있고, 운영자도 멤버에게 개인 메시지를 보낼 수 있고, 앱도 멤버에게 개인 메시지를 보낼 수 있어요."
+
+msgid "server_settings.people.temporarily_stop_new_members_from_joinin"
+msgstr "새 멤버가 초대나 고유 링크를 통해 이 서버에 가입하는 것을 일시적으로 멈춰요."
+
+msgid "server_settings.people.twitch_integration"
+msgstr "Twitch(연동)"
+
+msgid "server_settings.people.user_can_t_talk_in_server_until_they_cha"
+msgstr "사용자는 멤버 이름을 변경하기 전까지 서버에서 대화할 수 없어요"
+
+msgid "server_settings.people.youtube_integration"
+msgstr "YouTube(연동)"
+
+msgid "server_settings.profile.no_inactive_channel"
+msgstr "비활성화 채널 없음"
+
+msgid "server_settings.profile.no_level"
+msgstr "레벨 없음"
+
+msgid "server_settings.profile.no_system_messages"
+msgstr "시스템 메시지 없음"
+
+msgid "server_settings.profile.prompt_members_to_reply_to_welcome_messa"
+msgstr "멤버들이 환영 메시지에 스티커로 답장할 수 있게 해주세요."
+
+msgid "server_settings.profile.remove_background"
+msgstr "배경 제거"
+
+msgid "server_settings.profile.send_a_message_when_someone_boosts_this"
+msgstr "누군가 이 서버를 부스트하면 메시지를 보내요."
+
+msgid "server_settings.profile.send_a_random_welcome_message_when_someo"
+msgstr "누군가 서버에 참가하면 랜덤 환영 메시지를 보내요."
+
+msgid "server_settings.profile.send_helpful_tips_for_server_setup"
+msgstr "서버 설정을 위한 유용한 팁을 보냅니다."
+
+msgid "server_settings.profile.server_invite_background"
+msgstr "서버 초대 배경"
+
+msgid "server_settings.profile.show_boost_progress_bar"
+msgstr "부스트 진행도 막대 표시"
+
+msgid "server_settings.profile.this_will_determine_whether_members_who"
+msgstr "서버 멤버가 채널 알림을 설정하지 않았을 경우, 서버 내 모든 메시지의 알림 수신 여부를 결정해요."
+
+msgid "server_settings.profile.upload_background"
+msgstr "배경 업로드"
+
+msgid "server_settings.profile.we_recommend_an_image_of_at_least_512x51"
+msgstr "최소 512x512 크기의 이미지 사용을 권장해요."
+
+msgid "server_settings.role_is_locked_because_it_is_a_higher_ra"
+msgstr "자신보다 상위 역할은 수정할 수 없어요."
+
+msgid "server_settings.role_is_locked_because_it_is_your_highes"
+msgstr "현재 역할이 최상위 등급이므로 역할이 잠겨 있어요. 서버 주인이나 더 상위 역할의 사람들에게 도움을 청하세요."
+
+msgid "settings.accessibility"
+msgstr "접근성"
 
 msgid "settings.account"
-msgstr "Account"
+msgstr "계정"
+
+msgid "settings.account.account_info"
+msgstr "계정 정보"
+
+msgid "settings.account.close_your_account"
+msgstr "계정 닫기"
+
+msgid "settings.account.delete_account"
+msgstr "계정 삭제하기"
+
+msgid "settings.account.disable_account"
+msgstr "계정 비활성화"
+
+msgid "settings.account.disable_your_account"
+msgstr "계정 비활성화"
+
+msgid "settings.account.hide"
+msgstr "숨기기"
+
+msgid "settings.account.multi_factor_authentication"
+msgstr "다단계 인증"
+
+msgid "settings.account.password_and_security"
+msgstr "비밀번호 및 보안"
+
+msgid "settings.account.permanently_close_your_account"
+msgstr "계정을 영구적으로 삭제해요."
+
+msgid "settings.account.reveal"
+msgstr "보이기"
+
+msgid "settings.account.status"
+msgstr "계정 상태"
+
+msgid "settings.account.temporarily_disable_your_account"
+msgstr "계정을 일시적으로 비활성화해요."
+
+msgid "settings.activity.allow_friends_to_receive_a_push_notifica"
+msgstr "내가 온라인 상태가 될 때 친구가 푸시 알림을 받을 수 있도록 허용합니다."
+
+msgid "settings.activity.allow_members_that_you_interact_with_the"
+msgstr "소규모 서버에서 스트리밍을 시작할 때, 가장 많이 교류하는 멤버들에게 알림을 보냅니다."
+
+msgid "settings.activity.automatically_share_my_activity_when_joi"
+msgstr "서버 참가 시 자동으로 내 활동 공유"
+
+msgid "settings.activity.do_not_share_in_any_servers"
+msgstr "어느 서버와도 공유하지 않음"
+
+msgid "settings.activity.server_settings_ignored_when_not_sharing"
+msgstr "공유하지 않을 때 서버 설정 무시"
+
+msgid "settings.activity.share_activity_information_from_games_an"
+msgstr "게임이나 연결된 앱에서의 활동 내역(언제, 어떻게 사용하는지 포함)을 공유해요."
+
+msgid "settings.activity.share_in_all_servers"
+msgstr "모든 서버에 공유"
+
+msgid "settings.activity.share_in_servers_with_200_or_fewer_membe"
+msgstr "멤버가 200명 이하인 서버와 공유"
+
+msgid "settings.activity.share_my_activity"
+msgstr "내 활동 공유"
+
+msgid "settings.activity.share_when_i_come_online"
+msgstr "온라인 상태가 되면 공유하기"
+
+msgid "settings.activity.share_when_i_start_streaming"
+msgstr "스트리밍 시작 시 공유"
+
+msgid "settings.activity.show_fewer_servers"
+msgstr "서버 더 적게 보기"
+
+msgid "settings.activity.toggle_all_off"
+msgstr "모두 끄기"
+
+msgid "settings.activity.toggle_all_on"
+msgstr "모두 켜기"
+
+msgid "settings.activity.what_activity_i_share"
+msgstr "공유할 활동"
+
+msgid "settings.activity.where_i_share_activity"
+msgstr "활동을 공유할 공간"
+
+msgid "settings.activity.your_activity_is_always_shared_with_your"
+msgstr "내 활동은 항상 친구와 공유돼요."
+
+msgid "settings.activity_privacy"
+msgstr "활동 개인정보"
+
+msgid "settings.advanced.show_diagnostic_settings"
+msgstr "진단 설정 표시"
+
+msgid "settings.appearance.app_icon"
+msgstr "앱 아이콘"
+
+msgid "settings.appearance.chat_box"
+msgstr "입력칸"
+
+msgid "settings.appearance.colours"
+msgstr "색상"
+
+msgid "settings.appearance.default_themes"
+msgstr "기본 테마"
+
+msgid "settings.appearance.select_a_language"
+msgstr "언어 선택하기"
+
+msgid "settings.appearance.show_send_message_button"
+msgstr "메시지 전송 버튼 표시"
+
+msgid "settings.appearance.streamer_mode"
+msgstr "방송 모드"
+
+msgid "settings.billing"
+msgstr "청구"
+
+msgid "settings.billing.payment_methods"
+msgstr "결제 방식"
+
+msgid "settings.blocked.blocked_accounts"
+msgstr "차단된 계정"
+
+msgid "settings.blocked.ignore_block"
+msgstr "무시 및 차단"
+
+msgid "settings.blocked.ignored_accounts"
+msgstr "무시된 계정"
+
+msgid "settings.camera.test_video"
+msgstr "영상 테스트"
+
+msgid "settings.connected_apps"
+msgstr "연결된 앱"
+
+msgid "settings.data_privacy"
+msgstr "데이터 및 개인정보"
+
+msgid "settings.data_privacy.how_discord_uses_data"
+msgstr "Discord가 내 데이터를 사용하는 방법"
+
+msgid "settings.default_keybinds.add_reaction"
+msgstr "반응 추가하기"
+
+msgid "settings.default_keybinds.default_keybinds"
+msgstr "기본 단축키"
+
+msgid "settings.default_keybinds.drag_and_drop"
+msgstr "끌어다 놓기"
+
+msgid "settings.default_keybinds.edit_message"
+msgstr "메시지 수정하기"
+
+msgid "settings.default_keybinds.miscellaneous"
+msgstr "기타"
+
+msgid "settings.default_keybinds.navigate_forward_and_backward_in_page_hi"
+msgstr "페이지 기록에서 앞뒤로 이동하기"
 
 msgid "settings.default_keybinds.navigation"
-msgstr "탐색"
+msgstr "내비게이션"
+
+msgid "settings.default_keybinds.open_context_menu"
+msgstr "컨텍스트 메뉴 열기"
+
+msgid "settings.default_keybinds.show_keyboard_shortcuts_list"
+msgstr "키보드 단축키 목록 표시"
+
+msgid "settings.default_keybinds.start_drag_and_drop"
+msgstr "끌어다 놓기 시작"
+
+msgid "settings.default_keybinds.these_shortcuts_work_when_focused_on_a_m"
+msgstr "메시지를 볼 때 사용하는 단축키입니다."
+
+msgid "settings.default_keybinds.toggle_emoji_picker"
+msgstr "이모지 선택기 전환하기"
+
+msgid "settings.default_keybinds.toggle_gif_picker"
+msgstr "GIF 선택기 전환하기"
+
+msgid "settings.default_keybinds.toggle_mute"
+msgstr "마이크 음소거 전환하기"
+
+msgid "settings.default_keybinds.toggle_quickswitcher"
+msgstr "QuickSwitcher 전환하기"
+
+msgid "settings.default_keybinds.upload_a_file"
+msgstr "파일 업로드"
+
+msgid "settings.default_keybinds.voice_and_video"
+msgstr "음성 및 비디오"
+
+msgid "settings.developer.developer_mode"
+msgstr "개발자 모드"
+
+msgid "settings.devices.mic_test"
+msgstr "마이크 테스트"
+
+msgid "settings.devices.microphone_volume"
+msgstr "마이크 음량"
+
+msgid "settings.devices.playing_back_your_beautiful_voice"
+msgstr "멋진 목소리를 재생하고 있어요"
+
+msgid "settings.devices.speaker_volume"
+msgstr "스피커 음량"
+
+msgid "settings.devices.stop_testing"
+msgstr "테스트 정지하기"
+
+msgid "settings.edit_profiles"
+msgstr "프로필 편집"
+
+msgid "settings.editor.back_to_settings"
+msgstr "설정으로 돌아가기"
+
+msgid "settings.editor.color_intensity"
+msgstr "채도"
+
+msgid "settings.editor.dark_mode"
+msgstr "다크 모드"
+
+msgid "settings.editor.gradient_direction"
+msgstr "그라데이션 방향"
+
+msgid "settings.editor.light_mode"
+msgstr "밝은 테마"
 
 msgid "settings.editor.reset"
 msgstr "초기화"
 
+msgid "settings.experience"
+msgstr "경험"
+
+msgid "settings.footer.whats_new"
+msgstr "새로운 소식은?"
+
+msgid "settings.games.add_game"
+msgstr "게임 추가"
+
+msgid "settings.games.added_games"
+msgstr "추가된 게임"
+
+msgid "settings.games.current_game"
+msgstr "현재 게임"
+
+msgid "settings.games.no_games_added"
+msgstr "추가한 게임 없음"
+
+msgid "settings.games.now_playing"
+msgstr "플레이 중!"
+
+msgid "settings.games_apps"
+msgstr "게임 및 앱"
+
+msgid "settings.general.enable_hardware_acceleration"
+msgstr "하드웨어 가속 활성화"
+
+msgid "settings.general.hardware_acceleration_is_disabled_which"
+msgstr "하드웨어 가속이 비활성화되어 있어 시스템 성능과 시각적 품질이 저하되어요."
+
+msgid "settings.gift_inventory.redeem_codes"
+msgstr "코드 교환"
+
+msgid "settings.keybinds.add_a_keybind"
+msgstr "단축키 추가하기"
+
+msgid "settings.keybinds.custom_keybinds"
+msgstr "사용자 지정 단축키"
+
+msgid "settings.keybinds.disable_keybind"
+msgstr "단축키 비활성화"
+
+msgid "settings.keybinds.edit_keybind"
+msgstr "단축키 편집"
+
+msgid "settings.keybinds.enable_keybind"
+msgstr "단축키 활성화"
+
+msgid "settings.keybinds.keybind"
+msgstr "단축키"
+
+msgid "settings.keybinds.keybind_action"
+msgstr "단축키 작업"
+
+msgid "settings.keybinds.keybinds_are_custom_keyboard_shortcuts_t"
+msgstr "단축키는 메뉴를 클릭할 필요 없이 Discord에서 특정 작업을 수행할 수 있게 해주는 사용자 지정 키보드 단축키예요."
+
+msgid "settings.keybinds.remove_keybind"
+msgstr "단축키 제거하기"
+
+msgid "settings.keybinds.you_haven_t_added_any_custom_keybinds_ye"
+msgstr "아직 사용자 지정 단축키를 추가하지 않았어요."
+
+msgid "settings.language_time"
+msgstr "언어 및 시간"
+
+msgid "settings.log_out_question"
+msgstr "정말로 로그아웃하시겠어요?"
+
+msgid "settings.messages.12_hour"
+msgstr "12시간"
+
+msgid "settings.messages.24_hour"
+msgstr "24시간"
+
+msgid "settings.messages.adjust_the_size_of_the_chat_font"
+msgstr "채팅 글꼴 크기를 조정해요."
+
+msgid "settings.messages.adjust_the_spacing_between_message_group"
+msgstr "메시지 그룹 간의 간격을 조정합니다."
+
+msgid "settings.messages.always_animate"
+msgstr "항상 움직임"
+
+msgid "settings.messages.always_underline_links"
+msgstr "항상 링크 밑줄 치기"
+
+msgid "settings.messages.animate_on_interaction"
+msgstr "건드리면 움직임"
+
+msgid "settings.messages.apply_saturation_setting_to_custom_color"
+msgstr "사용자 지정 색상에 채도 설정 적용"
+
+msgid "settings.messages.enable_reduced_motion"
+msgstr "움직임 감소 활성화"
+
+msgid "settings.messages.faster"
+msgstr "더 빠르게"
+
+msgid "settings.messages.in_names"
+msgstr "이름에서"
+
+msgid "settings.messages.make_links_stand_out_more"
+msgstr "링크가 더 돋보이게 해요."
+
+msgid "settings.messages.minimum_notification_duration"
+msgstr "최소 알림 지속 시간"
+
+msgid "settings.messages.never_animate"
+msgstr "움직이지 않음"
+
+msgid "settings.messages.play_animated_emoji"
+msgstr "움직이는 이모지 재생하기"
+
+msgid "settings.messages.play_sticker_animations"
+msgstr "스티커 애니메이션 재생"
+
+msgid "settings.messages.reduced_motion"
+msgstr "움직임 감소"
+
+msgid "settings.messages.saturation"
+msgstr "채도"
+
+msgid "settings.messages.show_embeds_and_link_previews"
+msgstr "임베드 및 링크 미리 보기 표시하기"
+
+msgid "settings.messages.show_emoji_reactions"
+msgstr "이모지 반응 보여주기"
+
+msgid "settings.messages.show_image_descriptions"
+msgstr "이미지 설명 표시"
+
+msgid "settings.messages.show_on_off_indicators"
+msgstr "표시기 켜기/끄기"
+
+msgid "settings.messages.slower"
+msgstr "더 느리게"
+
+msgid "settings.messages.space_between_message_groups"
+msgstr "메시지 그룹 사이 간격"
+
+msgid "settings.messages.spacious"
+msgstr "넓음"
+
+msgid "settings.messages.text_readability"
+msgstr "문자 가독성"
+
+msgid "settings.messages.text_size_in_chat"
+msgstr "채팅 내 문자 크기"
+
+msgid "settings.messages.time_format"
+msgstr "시간 형식"
+
+msgid "settings.messages.visual_density"
+msgstr "시각적 밀도"
+
+msgid "settings.messages.what_happened_to_all_the_beans"
+msgstr "콩들은 다 어떻게 된 걸까요?"
+
 msgid "settings.messages.zoom_level"
 msgstr "확대/축소 수준"
+
+msgid "settings.messaging.all_servers"
+msgstr "모든 서버"
+
+msgid "settings.messaging.allow_dms_and_friend_requests_from_other"
+msgstr "이 서버의 다른 멤버가 보내는 DM과 친구 요청을 허용해요"
+
+msgid "settings.messaging.allow_dms_and_friend_requests_from_other_2"
+msgstr "다른 서버 멤버의 DM 및 친구 요청 허용"
+
+msgid "settings.messaging.allow_dms_from_other_members_in_this_ser"
+msgstr "이 서버의 다른 멤버가 보내는 DM 허용하기"
+
+msgid "settings.messaging.allow_friend_requests_from"
+msgstr "다음에 대한 친구 요청 허용..."
+
+msgid "settings.messaging.authorised_apps"
+msgstr "승인한 앱"
+
+msgid "settings.messaging.automatically_filter_suspected_spam_mess"
+msgstr "의심되는 스팸 메시지 자동 필터링"
+
+msgid "settings.messaging.connected_games"
+msgstr "연결된 게임"
+
+msgid "settings.messaging.content_filters"
+msgstr "콘텐츠 필터"
+
+msgid "settings.messaging.control_who_can_send_you_friend_requests"
+msgstr "친구 요청을 보낼 수 있는 사용자, 그리고 이 사용자가 표시되는 방식을 관리해요."
+
+msgid "settings.messaging.direct_message_dm_permissions"
+msgstr "다이렉트 메시지(DM) 권한"
+
+msgid "settings.messaging.direct_messages_and_friend_requests"
+msgstr "다이렉트 메시지와 친구 요청"
+
+msgid "settings.messaging.discord_can_filter_out_some_messages_tha"
+msgstr "Discord는 스팸이 포함된 일부 메시지를 필터링할 수 있습니다. 이 메시지는 스팸 받은 편지함으로 이동합니다."
+
+msgid "settings.messaging.do_you_want_to_also_apply_this_change_to"
+msgstr "기존에 접속해 있던 서버에도 변경 사항을 적용하시겠어요? 서버의 설정 페이지를 열어서 서버별로 다이렉트 메시지를 비활성화할 수도 있어요."
+
+msgid "settings.messaging.do_you_want_to_also_apply_this_change_to_2"
+msgstr "기존에 접속해있던 서버에도 변경 사항을 적용하시겠어요? 서버의 설정 페이지를 열어서 서버별로 메시지 요청을 비활성화할 수도 있어요."
+
+msgid "settings.messaging.don_t_filter_spam"
+msgstr "스팸 필터링하지 않음"
+
+msgid "settings.messaging.everyone"
+msgstr "누구나"
+
+msgid "settings.messaging.filter_all_spam"
+msgstr "모든 스팸 필터링"
+
+msgid "settings.messaging.filter_messages_from_non_friends_recomme"
+msgstr "친구가 아닌 사용자의 메시지 필터링(권장)"
+
+msgid "settings.messaging.filter_messages_from_server_members_you"
+msgstr "모르는 서버 멤버의 메시지를 필터링해요."
+
+msgid "settings.messaging.friend_of_friends"
+msgstr "친구의 친구"
+
+msgid "settings.messaging.friend_request_permissions"
+msgstr "친구 요청 권한"
+
+msgid "settings.messaging.manage_your_games_in_authorised_apps"
+msgstr "승인된 앱에서 게임 관리"
+
+msgid "settings.messaging.message_requests_2"
+msgstr "메시지 요청"
+
+msgid "settings.messaging.messaging_in_connected_games"
+msgstr "연결된 게임에서 메시지 보내기"
 
 msgid "settings.messaging.no"
 msgstr "아니요"
 
+msgid "settings.messaging.server_members"
+msgstr "서버 멤버"
+
+msgid "settings.messaging.server_members_can_only_send_you_friend"
+msgstr "서버 멤버는 회원님이 다이렉트 메시지를 허용하는 서버에서만 친구 요청을 보낼 수 있어요."
+
+msgid "settings.messaging.server_privacy"
+msgstr "서버 개인정보 보호 정책"
+
+msgid "settings.messaging.spam_filters"
+msgstr "스팸 필터"
+
 msgid "settings.messaging.yes"
 msgstr "예"
+
+msgid "settings.messaging_permissions"
+msgstr "메시징 권한"
 
 msgid "settings.messengers.code"
 msgstr "코드"
 
+msgid "settings.nitro"
+msgstr "Nitro"
+
+msgid "settings.notifications.badges"
+msgstr "배지"
+
+msgid "settings.notifications.enable_desktop_notifications"
+msgstr "PC 알림 활성화"
+
+msgid "settings.notifications.enable_taskbar_flashing"
+msgstr "작업표시줄 점멸 활성화"
+
+msgid "settings.notifications.enable_unread_message_badge"
+msgstr "읽지 않은 메시지 배지 활성화하기"
+
+msgid "settings.notifications.friends_come_online"
+msgstr "친구가 온라인일 때"
+
+msgid "settings.notifications.hide_advanced_notification_settings"
+msgstr "고급 알림 설정 숨기기"
+
+msgid "settings.notifications.mobile_notification_delay"
+msgstr "모바일 알림 지연"
+
+msgid "settings.notifications.show_advanced_notification_settings"
+msgstr "고급 알림 설정 보기"
+
+msgid "settings.notifications.shows_a_red_badge_on_the_app_icon_when_y"
+msgstr "읽지 않은 메시지가 있을 때 앱 아이콘에 붉은 배지가 표시돼요."
+
+msgid "settings.plugins.installed"
+msgstr "설치됨"
+
+msgid "settings.profile.advanced_mode_give_me_all_the_buttons_an"
+msgstr "고급 모드: 모든 버튼과 다이얼을 주세요!"
+
+msgid "settings.profile.automatic_gain_control"
+msgstr "자동 증폭 조절"
+
+msgid "settings.profile.automatically_adjust_microphone_volume_t"
+msgstr "마이크 볼륨을 자동으로 조정하여 깔끔하고 일관된 소리를 유지하세요."
+
+msgid "settings.profile.bypass_system_audio_input_processing"
+msgstr "시스템 오디오 입력 프로세싱을 우회합니다"
+
+msgid "settings.profile.controls_how_much_sound_discord_transmits"
+msgstr "Discord가 마이크에서 전송하는 소리의 양을 조절해요."
+
+msgid "settings.profile.echo_cancellation"
+msgstr "에코 억제"
+
+msgid "settings.profile.hide_advanced_voice_settings"
+msgstr "고급 음성 설정 숨기기"
+
+msgid "settings.profile.input_profile"
+msgstr "입력 프로필"
+
+msgid "settings.profile.input_sensitivity"
+msgstr "입력 감도"
+
+msgid "settings.profile.noise_suppression"
+msgstr "잡음 제거"
+
+msgid "settings.profile.pure_audio_open_mic_with_no_processing"
+msgstr "순수 오디오: 프로세싱 없이 마이크 열기"
+
+msgid "settings.profile.push_to_talk_keybind"
+msgstr "눌러서 말하기 단축키"
+
+msgid "settings.profile.show_advanced_voice_settings"
+msgstr "고급 음성 설정 보기"
+
+msgid "settings.profile.studio"
+msgstr "스튜디오"
+
+msgid "settings.profile.voice_isolation"
+msgstr "음성 격리"
+
+msgid "settings.registered_games"
+msgstr "등록된 게임"
+
+msgid "settings.soundboard.choose_a_server"
+msgstr "서버 선택하기"
+
+msgid "settings.soundboard.soundboard_volume"
+msgstr "사운드보드 음량"
+
+msgid "settings.soundboard.the_sound_used_has_been_removed_from_the"
+msgstr "사용했던 사운드가 해당 사운드를 제공했던 서버에서 제거되었어요. 다른 사운드를 선택하세요."
+
+msgid "settings.sounds.disable_all_notification_sounds"
+msgstr "모든 알림 소리 비활성화"
+
+msgid "settings.sounds.enable_disable_sounds_for_new_messages_a"
+msgstr "새 메시지 및 수신 전화에 대한 알림음을 켜거나 꺼요."
+
+msgid "settings.sounds.incoming_ring"
+msgstr "수신음"
+
+msgid "settings.sounds.new_message"
+msgstr "새로운 메시지"
+
+msgid "settings.sounds.stream_started"
+msgstr "방송 시작됨"
+
+msgid "settings.sounds.stream_stopped"
+msgstr "방송 중지됨"
+
+msgid "settings.sounds.user_join"
+msgstr "사용자 참가"
+
+msgid "settings.sounds.user_leave"
+msgstr "사용자 퇴장"
+
+msgid "settings.sounds.viewer_join"
+msgstr "시청자 참가하기"
+
+msgid "settings.sounds.viewer_leave"
+msgstr "시청자 나가기"
+
+msgid "settings.sounds.volume"
+msgstr "음량"
+
+msgid "settings.streaming.allows_others_to_see_a_preview_of_your_s"
+msgstr "다른 사람들이 참가하기 전에 내 방송을 미리 보기로 볼 수 있도록 허용해요."
+
+msgid "settings.streaming.show_stream_previews"
+msgstr "방송 미리 보기 표시"
+
 msgid "settings.system"
 msgstr "시스템"
 
+msgid "settings.view.make_discord_yours_only_with_nitro"
+msgstr "Discord를 내 것으로 만드세요. Nitro 구독 시에만 가능합니다."
+
+msgid "settings.view.preview_theme"
+msgstr "테마 미리 보기"
+
+msgid "settings.voice_video"
+msgstr "음성 및 비디오"
+
+msgid "sidebar.dms.official"
+msgstr "공식"
+
+msgid "sidebar.top.boost_goal"
+msgstr "부스트 목표"
+
+msgid "sidebar.top.channels_and_roles"
+msgstr "채널 및 역할"
+
+msgid "sidebar.voice.connected_on_another_client"
+msgstr "다른 클라이언트에 연결됨"
+
+msgid "signin.account_disabled"
+msgstr "계정 비활성화됨"
+
+msgid "signin.account_scheduled_for_deletion"
+msgstr "삭제 예정 계정"
+
+msgid "signin.check_your_phone"
+msgstr "핸드폰을 확인하세요!"
+
+msgid "signin.email_or_phone"
+msgstr "이메일 또는 전화번호"
+
+msgid "signin.enter_2fa_verification_code"
+msgstr "2단계 인증 코드 입력"
+
+msgid "signin.field_required"
+msgstr "이 필드는 필수 항목이에요."
+
+msgid "signin.forgot_your_password"
+msgstr "비밀번호를 잊으셨나요?"
+
+msgid "signin.log_in_with_qr_code"
+msgstr "QR 코드로 로그인"
+
+msgid "signin.multi_factor_authentication"
+msgstr "다단계 인증"
+
+msgid "signin.need_an_account"
+msgstr "계정이 필요한가요?"
+
+msgid "signin.not_me_start_over"
+msgstr "본인이 아닐 경우 다시 하기"
+
+msgid "signin.or_sign_in_with_a_passkey"
+msgstr "또는 패스키로 로그인"
+
+msgid "signin.password"
+msgstr "비밀번호"
+
+msgid "signin.register"
+msgstr "가입하기"
+
+msgid "signin.restore_account"
+msgstr "계정 복구하기"
+
+msgid "signin.so_excited_to_see_you_again"
+msgstr "다시 만나다니 너무 반가워요!"
+
+msgid "signin.use_a_backup_code"
+msgstr "복구 코드 사용하기"
+
+msgid "signin.use_a_code_sent_to_your_phone"
+msgstr "휴대폰에 전송된 코드 사용"
+
+msgid "signin.welcome_back"
+msgstr "돌아오신 것을 환영해요!"
+
+msgid "spelling.add_to_dictionary"
+msgstr "사전에 추가하기"
+
+msgid "standard_theme.ash"
+msgstr "애시"
+
+msgid "status.dnd_description"
+msgstr "PC 알림을 받지 않기"
+
+msgid "status.do_not_disturb"
+msgstr "방해 금지"
+
+msgid "status.for_15_minutes"
+msgstr "15분"
+
+msgid "status.for_1_hour"
+msgstr "1시간"
+
+msgid "status.for_24_hours"
+msgstr "24시간"
+
+msgid "status.for_3_days"
+msgstr "3일 동안"
+
+msgid "status.for_8_hours"
+msgstr "8시간"
+
+msgid "status.forever"
+msgstr "무기한"
+
+msgid "status.idle"
+msgstr "자리 비움"
+
+msgid "status.invisible"
+msgstr "오프라인 표시"
+
+msgid "status.invisible_description"
+msgstr "오프라인으로 표시돼요"
+
+msgid "status.playing"
+msgstr "플레이 중"
+
 msgid "status.today"
 msgstr "오늘"
+
+msgid "status.user_settings"
+msgstr "사용자 설정"
+
+msgid "switcher.1_week"
+msgstr "1주일"
+
+msgid "switcher.2_weeks"
+msgstr "2주"
+
+msgid "switcher.3_days"
+msgstr "3일"
+
+msgid "switcher.add_another_answer"
+msgstr "다른 응답 추가하기"
+
+msgid "switcher.allow_multiple_answers"
+msgstr "중복 응답 허용"
+
+msgid "switcher.create_a_poll"
+msgstr "투표 만들기"
+
+msgid "switcher.previous_channels"
+msgstr "이전 채널"
+
+msgid "switcher.what_question_do_you_want_to_ask"
+msgstr "어떤 질문을 하고 싶으신가요?"
+
+msgid "switcher.where_would_you_like_to_go"
+msgstr "어디로 가고 싶은가요?"
+
+msgid "tag_card.private_server"
+msgstr "비공개 서버"
+
+msgid "tag_card.the_server_has_limited_who_can_see_this"
+msgstr "서버에서 이 프로필을 볼 수 있는 사람이 제한되어 있어요."
+
+msgid "tag_card.unable_to_load_server_profile"
+msgstr "서버 프로필을 불러올 수 없어요"
+
+msgid "tag_card.unknown_server"
+msgstr "알 수 없는 서버"
+
+msgid "thread.any_changes_you_made_will_be_lost_if_you"
+msgstr "지금 나가면 변경 사항이 유실돼요."
+
+msgid "thread.are_you_sure_you_want_to_go"
+msgstr "정말 떠나고 싶으신가요?"
+
+msgid "thread.back_to_editing"
+msgstr "편집으로 돌아가기"
+
+msgid "thread.enter_a_message_to_start_the_conversatio"
+msgstr "메시지를 입력하면 대화가 시작돼요!"
+
+msgid "thread.exit"
+msgstr "나가기"
+
+msgid "thread.new_thread"
+msgstr "새 스레드"
+
+msgid "thread.only_people_you_invite_and_moderators_ca"
+msgstr "내가 초대한 사람들과 운영자만 볼 수 있어요"
+
+msgid "thread.private_thread"
+msgstr "비공개 스레드"
+
+msgid "timeline.view.jump_to_original_message"
+msgstr "원본 메시지로 이동"
+
+msgid "timeline.view.jump_to_present"
+msgstr "최근으로 이동하기"
+
+msgid "timeline.view.this_is_the_beginning_of_this_server"
+msgstr "이 서버가 시작된 곳이에요."
+
+msgid "timeline.view.you_are_viewing_a_reply"
+msgstr "답장을 보고 계세요."
+
+msgid "timeline.view.you_re_viewing_older_messages"
+msgstr "오래된 메시지를 보고 있어요"
 
 
 msgid "typing.one"
@@ -192,3 +2946,21 @@ msgstr "{0}, {1}, {2} 님이 입력 중..."
 
 msgid "typing.several"
 msgstr "여러 명이 입력 중..."
+
+msgid "uploads.you_can_add_comments_before_uploading"
+msgstr "올리기 전에 코멘트를 추가할 수 있어요."
+
+msgid "window_bar.help"
+msgstr "도움말"
+
+msgid "window_bar.inbox"
+msgstr "받은 편지함"
+
+msgid "window_bar.jump_to_message"
+msgstr "메시지로 이동하기"
+
+msgid "window_bar.mark_all_as_read"
+msgstr "모두 읽음으로 표시"
+
+msgid "window_bar.unreads"
+msgstr "읽지 않음"

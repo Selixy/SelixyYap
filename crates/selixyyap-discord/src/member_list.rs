@@ -15,6 +15,7 @@ pub const ROWS: usize = 100;
 pub struct ListedMember {
     pub user_id: String,
     pub bot: bool,
+    pub verified_app: bool,
     pub name: String,
     pub username: Option<String>,
     pub avatar: String,
@@ -259,6 +260,7 @@ impl MemberList {
                     members.push(ListedMember {
                         user_id: user.clone(),
                         bot: names.is_bot(user),
+                        verified_app: names.has_verified_app(user),
                         name: names
                             .name(&self.guild, user)
                             .unwrap_or("Discord user")

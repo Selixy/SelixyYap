@@ -1,5 +1,8 @@
 # look
 
-- `layout.rs` : la portée d'un menu (serveur, catégorie, salon, conversation privée, en-tête) et ses groupes de choix dans l'ordre de Discord.
-- `labels.rs` : le libellé et l'icône de chaque choix ; seuls l'identifiant et l'en-tête de serveur ont des icônes.
-- `notify.rs` : les durées de sourdine et les niveaux de notification des sous-menus.
+- `layout.rs` : la portée d'un menu (serveur, catégorie, salon, conversation privée, en-tête) et ses groupes de choix dans l'ordre de Discord ; l'en-tête du serveur a aussi ses groupes.
+- `labels.rs` : le libellé et l'icône de chaque choix ; seuls les identifiants (sauf « Copier les infos du serveur », sans icône sur le menu de l'icône et avec l'icône d'information sur l'en-tête), les épingles du MP et l'en-tête de serveur ont des icônes. Le menu d'un MP finit par l'identifiant de la personne puis celui du salon, comme le client web. Un salon vocal propose « Créer un salon vocal », un dossier « Marquer le dossier comme lu » (`items/entry.rs`).
+- Un groupe de MP a sa portée (`Group`) : « Marquer comme lu », « Épingler », « Rendre cette conversation muette », « Quitter le groupe », « Copier l'identifiant du salon », dans l'ordre du code du client web (`navId:"gdm-context"`) ; ni appel ni identifiant d'utilisateur. Manquent faute d'action dans le cœur : « Ajouter aux favoris », « Invitations », « Modifier le groupe », les activités.
+- `plan.rs` : `Plan`, ce qu'assemble un menu : sa portée, ses groupes, les choix qu'il saute (la sourdine du MP dans le menu d'une personne) et ce qu'il replie (`Folding`).
+- Le menu d'une catégorie a, sous « Marquer comme lu », le groupe « Réduire la catégorie » / « Réduire toutes les catégories » ; celui d'un dossier (portée `Folder`) finit par « Fermer tous les dossiers », dans l'ordre du code du client web (« Déplacer vers… » et « Paramètres du dossier » manquent).
+- `notify.rs` : les durées de sourdine et les niveaux de notification des sous-menus. « Paramètres de notification » écrit son niveau dessous, sauf dans le menu de l'en-tête du serveur, comme sur le web.

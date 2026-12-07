@@ -8,6 +8,6 @@
 
 - `clock/` : `layer_shown`, `next_change`, `time_of`, `wait_for_change`, `layer_origin` (l'instant où la ronde de la couche a commencé), `INTRO` et `EFFECT_FADED`, la cadence des couches d'un effet.
 - `worn.rs` : `worn_effect`, `worn_effect_shared`, `effect_pictures`, ce qu'un profil porte et les images qui vont avec.
-- `frame/` : les couches du cadre (`frame_slots`), leurs mesures (`frame_side`, `layer_height`, `room_for_frame`) et la place des agrafes (`staple_top`, `staple_foot`).
+- `frame/` : les couches du cadre (`frame_slots`), leurs débords à la largeur de la fiche (`frame_overflow`), la hauteur d'une couche (`layer_height`) et la place qu'il faut (`room_for_frame`).
 - `light.rs` : `light_profile`, la fiche passe en thème clair quand sa couleur primaire est claire (clarté perçue de 0,5 ou plus), comme le web.
 - `plate.rs` : `plate_color`, la couleur de la plaque selon le thème, `plate_ramp` et `account_ramp`, sa force de gauche à droite, `plate_end`, sa force à droite selon la ligne.

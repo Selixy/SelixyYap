@@ -9,7 +9,7 @@ use selixyyap_core::{
     clock,
     i18n::{fill, tr},
 };
-use selixyyap_gpui_kit::{Glyph, Icon, RichText, color, metrics, rgb_color, theme};
+use selixyyap_gpui_kit::{Glyph, Icon, color, metrics, rgb_color, theme};
 use selixyyap_gpui_session::Session;
 
 use super::state::Entry;
@@ -57,12 +57,7 @@ fn line(thread: &ListedThread, twelve_hour: bool, chat: &ChatContext, cx: &App) 
             .min_w_0()
             .child(person(&recent.author, None, cx))
             .child(div().flex_none().child(": "))
-            .child(
-                div()
-                    .min_w_0()
-                    .truncate()
-                    .child(RichText::new(recent.text.clone())),
-            ),
+            .child(div().min_w_0().truncate().child(recent.text.clone())),
         (_, Some(owner), true) => {
             let id = SharedString::from(format!("thread-owner-{}", thread.room));
             let face = Avatar::new(id, "", chat.clone())
@@ -136,7 +131,7 @@ pub(super) fn entry(found: &Entry, session: &Entity<Session>, cx: &App) -> Div {
                 .line_height(px(metrics::ICON_MEDIUM))
                 .font_weight(FontWeight::SEMIBOLD)
                 .text_color(color(theme(cx).text))
-                .child(RichText::new(thread.name.clone())),
+                .child(thread.name.clone()),
         );
     let words = div()
         .flex()

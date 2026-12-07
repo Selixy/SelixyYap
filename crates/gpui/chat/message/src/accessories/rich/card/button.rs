@@ -4,7 +4,7 @@ use selixyyap_core::{
     chat::{ButtonStyle, CardButton},
     links::leave,
 };
-use selixyyap_gpui_kit::{Button, ButtonKind, ButtonSize, Icon, color, theme};
+use selixyyap_gpui_kit::{Button, ButtonKind, ButtonSize, Icon, color, lone_emoji, metrics, theme};
 
 pub(super) fn button(ctx: &ChatContext, key: String, found: &CardButton, cx: &App) -> AnyElement {
     let kind = match found.style {
@@ -19,13 +19,19 @@ pub(super) fn button(ctx: &ChatContext, key: String, found: &CardButton, cx: &Ap
         .kind(kind)
         .size(ButtonSize::Sm)
         .disabled(found.disabled);
+    if let Some(emoji) = &found.emoji {
+        shown = shown.emoji(lone_emoji(emoji.clone(), metrics::BUTTON_EMOJI));
+    }
     if found.style == ButtonStyle::Success {
         shown = shown.bg(color(theme(cx).live));
     }
     if let Some(url) = &found.url {
         shown = shown.trailing_icon(Icon::ExternalLink);
         if ctx.surface != Surface::Preview {
-            let (ctx, event) = (ctx.clone(), ChatEvent::Url(leave(&found.label, url).into_owned()));
+            let (ctx, event) = (
+                ctx.clone(),
+                ChatEvent::Url(leave(&found.label, url).into_owned()),
+            );
             shown = shown.on_click(move |_, window, cx| {
                 cx.stop_propagation();
                 ctx.emit(&event, window, cx);

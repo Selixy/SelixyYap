@@ -1,27 +1,33 @@
-use gpui::{AnyElement, IntoElement, ParentElement, Styled, div, px};
+use gpui::{AnyElement, FontWeight, IntoElement, ParentElement, Styled, div, px};
 use selixyyap_core::{
     application::{Action, BanInput, BansPage, SettingsPage},
+    chat::SettingsSection,
     i18n::tr,
 };
-use selixyyap_gpui_kit::{Button, ButtonKind, ButtonSize, Glyph, Icon, ScrolledList, metrics};
+use selixyyap_gpui_kit::{Glyph, Icon, ScrolledList, metrics};
 
-use super::{fields::SEARCH, row::ban_row};
-use crate::common::{Env, Pager, Ui, entry, intro, line, note, page, pager, stack, title};
+use super::{fields::search, row::ban_row};
+use crate::common::{
+    Env, Pager, Ui, heading, linked, note, page, pager, stack, title,
+};
 
-fn search(ui: Ui<'_>, page_: &BansPage) -> AnyElement {
-    let press = (!page_.fetching).then(|| ui.handle.send(|| Action::Bans(BanInput::Search)));
-    let go = Button::new("bans-search-go", tr("server_settings.moderation.search"))
-        .kind(ButtonKind::Primary)
-        .size(ButtonSize::Md);
-    let go = match press {
-        Some(press) => go.on_click(press),
-        None => go.disabled(true),
-    };
-    line()
-        .gap(px(metrics::SPACE_XS))
-        .child(Glyph::new(Icon::Search).size(metrics::ICON_SMALL).color(ui.ink(|theme| theme.muted)))
-        .child(div().flex_1().min_w_0().child(entry(ui, (SEARCH, ""), "", true)))
-        .child(go)
+fn head(ui: Ui<'_>) -> AnyElement {
+    let words = tr("server_settings.moderation.bans_by_default_are_by_account_and_ip_na");
+    let safety = tr("common.safety_setup");
+    let about = linked(ui, "bans-safety", (words.into(), safety), || {
+        Action::ServerSettingsSection(SettingsSection::Safety)
+    });
+    div()
+        .flex()
+        .flex_col()
+        .child(title(ui, tr("server_settings.moderation.server_ban_list")))
+        .child(
+            div()
+                .text_size(px(metrics::SMALL_TEXT_SIZE))
+                .line_height(px(metrics::SMALL_LINE_HEIGHT))
+                .text_color(ui.ink(|theme| theme.text))
+                .child(about),
+        )
         .into_any_element()
 }
 
@@ -37,11 +43,20 @@ fn none(ui: Ui<'_>) -> AnyElement {
         .border(px(metrics::BORDER))
         .border_color(ui.ink(|theme| theme.outline))
         .child(Glyph::new(Icon::Gavel).size(metrics::EMPTY_ART).color(ui.ink(|theme| theme.muted)))
-        .child(title(ui, tr("server_settings.moderation.no_bans")))
-        .child(note(
-            ui,
-            tr("server_settings.moderation.you_haven_t_banned_anybody_nbut_if_and_w"),
-        ))
+        .child(
+            title(ui, tr("server_settings.moderation.no_bans"))
+                .text_color(ui.ink(|theme| theme.muted)),
+        )
+        .child(
+            heading(
+                ui,
+                tr("server_settings.moderation.you_haven_t_banned_anybody_nbut_if_and_w")
+                    .replace('\n', " "),
+            )
+            .w(px(metrics::EMPTY_TEXT_WIDTH))
+            .font_weight(FontWeight::NORMAL)
+            .text_color(ui.ink(|theme| theme.muted)),
+        )
         .into_any_element()
 }
 
@@ -92,11 +107,7 @@ pub(crate) fn bans_page(ui: Ui<'_>, page_: &BansPage) -> AnyElement {
         .flex_1()
         .min_h_0()
         .px(px(metrics::BANS_INSET))
-        .child(title(ui, tr("server_settings.moderation.server_ban_list")))
-        .child(intro(
-            ui,
-            tr("server_settings.moderation.bans_by_default_are_by_account_and_ip_na"),
-        ))
+        .child(head(ui))
         .child(search(ui, page_))
         .child(list(ui, page_))
         .children((pages > 1).then(|| {

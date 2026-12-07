@@ -29,7 +29,7 @@ pub(crate) struct Direct {
     pub(crate) presence: Option<Presence>,
     pub(crate) status: Option<SharedString>,
     pub(crate) activities: Activities,
-    pub(crate) voice: Option<SharedString>,
+    pub(crate) voice: Option<(Arc<str>, bool)>,
     pub(crate) typing: bool,
     pub(crate) selected: bool,
     pub(crate) unread: bool,

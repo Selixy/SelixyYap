@@ -1,9 +1,11 @@
 use gpui::{
-    App, IntoElement, ObjectFit, ParentElement, RenderOnce, SharedString, Styled, StyledImage,
+    App, Div, IntoElement, ObjectFit, ParentElement, RenderOnce, SharedString, Styled, StyledImage,
     Window, div, img, px,
 };
 
 use selixyyap_gpui_constants::image;
+
+use crate::metrics;
 
 #[derive(IntoElement)]
 pub struct Twemoji {
@@ -33,4 +35,12 @@ impl RenderOnce for Twemoji {
                 .child(self.emoji),
         }
     }
+}
+
+pub fn lone_emoji(emoji: impl Into<SharedString>, side: f32) -> Div {
+    div()
+        .flex_none()
+        .text_size(px(side / metrics::INLINE_EMOJI_SCALE))
+        .line_height(px(side))
+        .child(emoji.into())
 }

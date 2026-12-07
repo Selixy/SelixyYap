@@ -19,7 +19,7 @@ fn badges(look: &RowLook, member: &ChatMember) -> impl Iterator<Item = BadgeKind
             .tag(member.tag.as_ref())
             .cloned()
             .map(BadgeKind::Tag),
-        member.bot.then_some(BadgeKind::Bot),
+        member.bot.then(|| BadgeKind::app(member.verified_app)),
         boosting,
         timed_out.then_some(BadgeKind::TimedOut),
     ]

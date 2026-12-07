@@ -23,10 +23,10 @@ use crate::{discord::{self, KEPT_CHANNELS, KEPT_MESSAGES}};
 
 use selixyyap_model::chat::{
         Attachment, Beside, ButtonStyle, Card, CardButton, CardRow, ChatMember, ChatMessage,
-        Command, Contact, CustomEmoji, Delivery, Direction, DiscordCommand, Embed, EmbedField,
+        Command, Contact, CustomEmoji, Delivery, Direction, DiscordCommand,
         Event, History, MAX_PREVIEW_DOWNLOAD_BYTES, MentionGroup, Notification, OutgoingFile,
         Picture, Placement, Poll, PollAnswer, Profile, ProfileBadge, ProfileBadgeLevel,
-        ProfileConnection, ProfileFriend, ProfileRole, ProfileServer, Reaction, Reply, Role,
+        ProfileConnection, ProfileFriend, ProfileRole, Reaction, Reply, Role,
         SearchHit, ThreadLink, Topic, Video, VideoCommand, VoicePlayback, plain_snippet,
     };
 
@@ -37,12 +37,18 @@ use selixyyap_model::network::Network;
 mod account;
 mod app_commands;
 mod audit_log;
+mod boost;
+mod template;
 mod channels;
+mod clyde;
 mod commands;
+mod embed;
 mod expressions;
 mod history_prefetch;
 mod gifs;
 mod mentions;
+mod mutual_servers;
+mod nickname;
 mod interactions;
 mod local_media;
 mod open_channel;
@@ -50,11 +56,15 @@ mod overwrites;
 mod own_profile;
 mod ownership;
 mod people;
+mod poll_votes;
+mod emails;
 mod privacy;
 mod render;
 mod roles;
+mod source;
 mod server_create;
 mod server_settings;
+mod text_previews;
 mod stickers;
 
 pub use channels::Channels;
@@ -85,7 +95,7 @@ pub enum Done {
     Sent {
         room: String,
         nonce: String,
-        result: Result<Message, String>,
+        result: Result<Message, clyde::SendError>,
     },
     Edited {
         room: String,
@@ -102,6 +112,11 @@ pub enum Done {
         id: String,
         pinned: bool,
         result: Result<(), String>,
+    },
+    Text {
+        room: String,
+        url: String,
+        preview: Option<Arc<selixyyap_model::text_preview::TextPreview>>,
     },
     Picture {
         room: String,
@@ -135,6 +150,12 @@ pub enum Done {
         picture: Result<Vec<u8>, &'static str>,
     },
     Failed { room: String, message: String },
+    VoteRefused {
+        room: String,
+        id: String,
+        before: Vec<u64>,
+        reason: Option<String>,
+    },
     ReactionRefused {
         room: String,
         id: String,

@@ -39,6 +39,11 @@ fn action(
             location: tr("place_menus.context_menu"),
         },
         MenuChoice::CloseDm => Action::CloseDm(place),
+        MenuChoice::LeaveGroup => Action::AskLeaveGroup(place),
+        MenuChoice::Pin | MenuChoice::Unpin => Action::Pin {
+            room: place,
+            pinned: choice == MenuChoice::Pin,
+        },
         MenuChoice::Invite => Action::OpenInvite(place),
         MenuChoice::ServerSettings => Action::OpenServerSettings(place),
         MenuChoice::EditServerProfile => Action::EditServerProfile(place),
@@ -139,7 +144,11 @@ fn person_of(session: &Entity<Session>, place: &str, cx: &App) -> Option<String>
 pub(crate) fn perform(session: &Entity<Session>, place: &str, choice: MenuChoice, cx: &mut App) {
     let copied = match choice {
         MenuChoice::CopyLink => Some(network_link(place)),
-        MenuChoice::CopyId => Some(network_id(place).to_owned()),
+        MenuChoice::CopyId => {
+            let own = person_of(session, place, cx).unwrap_or_else(|| place.to_owned());
+            Some(network_id(&own).to_owned())
+        }
+        MenuChoice::CopyChannelId => Some(network_id(place).to_owned()),
         _ => None,
     };
     if let Some(text) = copied {

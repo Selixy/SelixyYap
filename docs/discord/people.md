@@ -495,6 +495,13 @@ shown as the badge's tooltip above everything else, with
 Discord's own values: 200px wide, 8px corners, the picture 64px high, the
 kind and progress in 14px medium and the level in 16px black.
 
+In the full profile, mutual servers follow the server list's order, folders
+unfolded, and mutual friends are sorted by username. Discord's client then
+moves the friends it has an affinity with to the top; SelixyYap doesn't read
+affinities. A mutual friend's row takes its status dot, avatar decoration,
+name style, server tag and activity, custom status or voice line from this
+account's friend list.
+
 ## The Activity panel
 
 Above a server channel's member list, as Discord's own client, the panel shows
@@ -522,9 +529,13 @@ live and the feed's otherwise. Cards say:
 Times step by the minute, on a timer that runs while there are cards, where
 Discord's client ticks seconds. Other content types and the feed's badges (new
 player, streak, marathon and so on) don't show. Three cards show until the
-header opens the rest, whose pictures aren't asked for until then, and the eye
-in the header hides them all, as Discord's "Hide Activity Cards" does. SelixyYap
-remembers that in `layout.json`, and clicking the header brings them back.
+header opens the rest, whose pictures aren't asked for until then. The gear in
+the header opens a menu: "About Recent Activity" explains the panel, and "Hide
+Activity Cards" hides the cards. The explanation's last line has Discord's two
+links: "activity privacy" closes it and opens the user settings on Activity
+Privacy, and "learn more" opens Discord's help article in the browser.
+SelixyYap remembers that in `layout.json`, and clicking the header brings them
+back.
 
 SelixyYap asks for the feed only while a server's channel shows, when the window
 is focused, the gateway connected and someone used SelixyYap in the last 15
@@ -546,7 +557,7 @@ rules:
 | --- | --- |
 | Board | It's one's own, or they have widgets |
 | Activity | Always |
-| Wishlist | It's one's own, or it's public and they're a friend or share a server |
+| Wishlist | It's one's own, or it's public and has something on it |
 | Mutual friends | It's someone else's on Discord, and not a bot's |
 | Mutual servers | It's someone else's on Discord |
 
@@ -568,21 +579,27 @@ have any friends in common" or "servers in common". Activity lists their activit
 activity", from `GET /content-inventory/users/{id}/outbox` when the tab first
 opens, what they listened to (`extra.entries[0].media`: its `title`, first
 artist and `image_url`), watched (`extra.media_title`) and played
-(`extra.game_name`), each with how long ago, from `ended_at`, else
+(`extra.game_name`, with the icon of `extra.application_id`), each with how long ago, from `ended_at`, else
 `started_at`, else the snowflake of a listening session's `id`.
 
-Board and Wishlist come only for the full profile, and only when their tab
-opens, read-only: a small card and the DM's panel ask for neither. A
-wishlist that failed is asked for again when its tab next opens, and a
-profile that arrives after a tab opened asks then. The client fetches a
-wishlist when the window opens, and hides the tab if it's empty; SelixyYap
-asks when the tab opens, and an empty one says so in a line. It leaves out
-the wishlist's age check (`nsfwAllowed`), Filter and Browse the Shop.
+The Wishlist comes only for the full profile, read-only: a public one is asked
+for as the window opens, to know whether to show its tab, as the client does.
+The names and icons of the Board's games are asked for when the Board tab
+opens, and by a card or the DM's panel for their game collection. A wishlist
+that failed is asked for again when its tab next opens, and a profile that
+arrives after a tab opened asks then. SelixyYap leaves out the wishlist's age
+check (`nsfwAllowed`), Filter and Browse the Shop.
 
 The Board comes with the profile: `widgets`, each `{id, data: {type,
 ...}}`. A game list's `data` holds `games: [{game_id, comment, tags}]`, read
 as the client reads them, a game listed twice showing once and an unknown
 type left out. Their headings are the client's:
+
+Each game keeps its `tags`, and its catalogue cover (`media.cover`, else
+`cover_image_hash`) besides its icon. A cover given as a hash is asked with
+`keep_aspect_ratio=true`, as the CDN squares it otherwise. The full profile draws the game lists
+with those covers, Favorite Game with its tags in the client's words, and
+eight games before Show More; the other widgets aren't drawn there.
 
 | `type` | Heading | Shows |
 | --- | --- | --- |
@@ -746,20 +763,24 @@ of type 3 (`profile_frame` in some answers), in `guild_member_profile` before
 `GET /collectibles-products/{sku}`, as for an effect, and takes the item with
 `layers`, each `{id, type, order, anchor}` and a still at
 `/media/v1/collectibles-shop/{sku}/{id}/static`; the client has no moving
-version of these. `Discord::profile_frame` keeps each SKU's layers, a few
-addresses, for as long as the session runs, so a frame seen once comes with
-its card; the first time, `Event::ProfileFrame` brings it after the card.
+version of these. The item also gives the frame's measures: `inner_width`,
+the card's width the pictures are drawn for, and `overflow_top`,
+`overflow_bottom` and `overflow_horizontal`, how far the frame reaches past
+that card, in the same pixels; each frame has its own, and one without
+`inner_width` is not drawn. `Discord::profile_frame` keeps each SKU's frame, a
+few addresses and numbers, for as long as the session runs, so a frame seen
+once comes with its card; the first time, `Event::ProfileFrame` brings it
+after the card.
 
-The card draws the layers as Discord's stylesheet does, from 12px past each
-side of a small card and 16px past a full one's: a `staple` once past the
-end it's anchored to; a `rail` the card's height with its picture at its
-anchor; a `border` repeated down the card. Frames are drawn 1312 wide, and a
-staple keeps the same part over the card whatever its height, 412 at the top
-and 212 at the foot, as Discord's frame maker lays them out, so a short one
-hangs out less. The `back` layers go behind the card's contents and the
-others over them. The full profile leaves out the staple at the foot, and
-shows none in a window under 785 pixels tall, which leaves no room above
-the card. The DM's panel and the editor's preview show none, and the panel
+The card draws the layers as Discord's stylesheet does, with the frame's
+measures scaled from `inner_width` to the card's width: the layers reach
+`overflow_horizontal` past each side; a `staple` sits `overflow_top` above the
+top or `overflow_bottom` below the foot it's anchored to; a `rail` the card's
+height with its picture at its anchor; a `border` repeated down the card. The
+`back` layers go behind the card's contents and the others over them. The full
+profile leaves out the staple at the foot, and shows none in a window under 785
+pixels tall, which leaves no room above the card. The DM's panel draws its
+frame and leaves room for it around itself; the editor's preview shows none and
 asks for none. Each layer decodes at up to 460 by 1600 (`FRAME_SIZE`), as wide
 as a card draws it.
 
@@ -1273,3 +1294,26 @@ dialog does: one friend opens their DM, and two or more make a group with
 same request as the group's own "Create group" in the header). Matrix contacts
 can't be ticked. The dialog closes and the group opens once Discord answers;
 a refusal stays in the dialog.
+
+## Logged-in devices
+
+The account page of the user settings shows how many devices are logged in, as
+Discord does. Opening the page sends `Action::CountDevices`; the answer is the
+length of `user_sessions` in `GET /auth/sessions`. A click on the row opens
+Discord in the browser: SelixyYap has no list of devices.
+
+## Account standing
+
+The account page of the user settings has Discord's "Account Standing" section.
+Opening the page sends `Action::ReadStanding`; the answer is
+`account_standing.state` of `GET /safety-hub/@me` (100 is "All good!"). The
+"Age Group" row and its banner show for an account with `nsfw_allowed`; the
+banner's cross hides it until the settings close. A click on the standing row
+opens Discord in the browser: SelixyYap has no standing page.
+
+## Email settings
+
+The notifications page of the user settings has Discord's "Email" section.
+Opening the page sends `Action::ReadEmails` (`GET /users/@me/email-settings`).
+A switch or "Unsubscribe" sends `Action::SetEmails`, a
+`PATCH /users/@me/email-settings` with only the categories that change.

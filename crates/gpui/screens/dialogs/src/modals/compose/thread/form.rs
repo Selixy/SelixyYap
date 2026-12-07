@@ -1,10 +1,11 @@
-use gpui::{Context, Entity, ParentElement};
+use gpui::{Context, Entity, ParentElement, div};
 use selixyyap_core::{
     application::{Action, NewThread as Asked},
     i18n::tr,
 };
 use selixyyap_gpui_kit::{ButtonKind, TextInput};
 use selixyyap_gpui_session::Session;
+use selixyyap_gpui_words::WordBubble;
 
 use super::NewThread;
 use crate::common::{
@@ -86,7 +87,7 @@ pub(super) fn form(
         .children(starter)
         .child(labeled(name, shown.name.clone()))
         .children(asked.can_private.then(|| private(asked, cx)))
-        .child(shown.first.clone())
+        .child(WordBubble::keyed(&shown.words, div(), cx).child(shown.first.clone()))
         .children(asked.error.clone().map(|error| problem(error, cx)))
         .footer(closing(tr("common.cancel"), cx))
         .footer(confirming(create, ButtonKind::Primary, ready, cx))

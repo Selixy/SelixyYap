@@ -4,7 +4,7 @@ use selixyyap_core::{
 };
 use selixyyap_notify::{inherited_name, level_name, muting_name};
 
-use super::Scope;
+use super::{Scope, names_level};
 
 pub(crate) struct Choice {
     pub(crate) label: String,
@@ -25,12 +25,16 @@ pub(crate) fn mute_times() -> Vec<Choice> {
         .collect()
 }
 
-pub(crate) fn level_of(app: &Application, place: &str, scope: Scope) -> Option<NotifyLevel> {
+fn level_of(app: &Application, place: &str, scope: Scope) -> Option<NotifyLevel> {
     let known = match scope {
         Scope::Server | Scope::Header => app.server_notifications(place)?.own,
         _ => app.notifications(place)?,
     };
     Some(known.level.unwrap_or(known.inherited))
+}
+
+pub(crate) fn shown_level(app: &Application, place: &str, scope: Scope) -> Option<NotifyLevel> {
+    level_of(app, place, scope).filter(|_| names_level(scope))
 }
 
 pub(crate) fn levels(app: &Application, place: &str, scope: Scope) -> Vec<Choice> {
@@ -39,10 +43,15 @@ pub(crate) fn levels(app: &Application, place: &str, scope: Scope) -> Vec<Choice
         Scope::Server | Scope::Header => app.server_notifications(place).map(|known| known.own),
         _ => app.notifications(place),
     };
+    let filed = app
+        .state
+        .rooms
+        .iter()
+        .any(|room| room.id == place && room.category_id.is_some());
     let mut rows = Vec::new();
     if scope != Scope::Server && scope != Scope::Header {
         rows.push(Choice {
-            label: inherited_name(scope != Scope::Category).into(),
+            label: inherited_name(scope != Scope::Category && filed).into(),
             detail: own.map(|known| level_name(known.inherited).into()),
             change: NotificationChange::Level(None),
             current: own.is_some_and(|known| known.level.is_none()),

@@ -38,6 +38,7 @@ pub(crate) struct Row {
     pub grouped: bool,
     pub fresh: bool,
     pub replying: bool,
+    pub editing: bool,
     pub above: Option<Edge>,
     pub below: Option<Edge>,
 }
@@ -50,6 +51,7 @@ impl PartialEq for Row {
             && self.grouped == other.grouped
             && self.fresh == other.fresh
             && self.replying == other.replying
+            && self.editing == other.editing
             && self.above == other.above
             && self.below == other.below
     }
@@ -88,6 +90,7 @@ pub(crate) fn rows(messages: &[Arc<ChatMessage>], marks: &Marks) -> Rc<[Row]> {
             grouped: !day && !unread && grouped(before, message),
             fresh: index >= first_new,
             replying: marks.reply.as_ref() == Some(&message.item),
+            editing: marks.edit.as_ref() == Some(&message.item),
             above: marks.above().filter(|_| index == 0),
             below: marks.below().filter(|_| index + 1 == messages.len()),
         });

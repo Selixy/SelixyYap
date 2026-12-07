@@ -1,6 +1,6 @@
 use std::sync::Arc;
 
-use gpui::{App, Context, Entity, IntoElement, ParentElement, Styled, px};
+use gpui::{App, Context, Entity, IntoElement, ParentElement, Styled, div, px};
 use selixyyap_chat::{
     Surface,
     text::{Look, RichText, markdown_body},
@@ -11,6 +11,7 @@ use selixyyap_core::{
 };
 use selixyyap_gpui_kit::{ButtonKind, Scroller, TextInput};
 use selixyyap_gpui_session::Session;
+use selixyyap_gpui_words::WordBubble;
 
 use super::{NewPost, attach::attachments, tags::tags};
 use crate::common::{FieldShape, Host, Sheet, closing, confirming, field, labeled, problem};
@@ -79,7 +80,7 @@ pub(super) fn form(
         .child(labeled(tr("forum.post_title"), shown.title.clone()))
         .children(tags(post, session, cx))
         .children(guidelines(session, cx))
-        .child(shown.body.clone())
+        .child(WordBubble::keyed(&shown.words, div(), cx).child(shown.body.clone()))
         .child(attachments(post, state, cx))
         .children(post.error.clone().map(|error| problem(error, cx)))
         .footer(closing(tr("common.cancel"), cx))

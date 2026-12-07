@@ -8,12 +8,11 @@ use crate::{
     conversation::overlay::{AddReaction, Insert, MessageMenu, Picker, PickerTab, Request, Target},
 };
 
-const PICKER_LIFT: f32 = 10.0;
-const PICKER_SHIFT: f32 = 23.0;
+const PICKER_LIFT: f32 = 9.0;
+const PICKER_SHIFT: f32 = 24.0;
 
-pub(super) fn wire(
+fn picks(
     composer: &Entity<Composer>,
-    menu: &Entity<MessageMenu>,
     picker: &Entity<Picker>,
     window: &Window,
     cx: &mut Context<'_, Conversation>,
@@ -23,7 +22,11 @@ pub(super) fn wire(
         let lift = px(PICKER_LIFT);
         let shift = px(PICKER_SHIFT);
         let request = Request {
-            target: Target::Composer,
+            target: if pick.inline {
+                Target::Editor
+            } else {
+                Target::Composer
+            },
             tab: pick.tab,
             position: point(pick.corner.x - shift, pick.corner.y - lift),
             anchor: Corner::BottomRight,
@@ -33,6 +36,17 @@ pub(super) fn wire(
         });
     })
     .detach();
+}
+
+pub(super) fn wire(
+    (composer, editor): (&Entity<Composer>, &Entity<Composer>),
+    menu: &Entity<MessageMenu>,
+    picker: &Entity<Picker>,
+    window: &Window,
+    cx: &mut Context<'_, Conversation>,
+) {
+    picks(composer, picker, window, cx);
+    picks(editor, picker, window, cx);
     let opened = picker.clone();
     cx.subscribe_in(
         menu,
@@ -48,9 +62,10 @@ pub(super) fn wire(
         },
     )
     .detach();
-    let written = composer.clone();
+    let (written, edited) = (composer.clone(), editor.clone());
     cx.subscribe_in(picker, window, move |_, _, insert: &Insert, window, cx| {
-        written.update(cx, |composer, cx| composer.insert(&insert.0, window, cx));
+        let into = if insert.editor { &edited } else { &written };
+        into.update(cx, |composer, cx| composer.insert(&insert.text, window, cx));
     })
     .detach();
 }

@@ -6,4 +6,4 @@
 - `devices/` : choix du micro et du haut-parleur, curseurs de volume d'entrée et de sortie.
 - `profile.rs` : profil d'entrée (Isolement de la voix, Studio, Personnalisés), suppression du bruit, annulation d'écho, appuyer pour parler.
 - `test.rs` : le bouton Test du micro (désactivé) et la ligne d'aide vers le guide de dépannage.
-- `tuning.rs` : contrôle automatique de gain.
+- `levels/` : sensibilité de la détection de la voix et contrôle automatique de gain.

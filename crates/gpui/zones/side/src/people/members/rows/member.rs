@@ -33,7 +33,7 @@ pub(super) fn member_row(look: &RowLook, member: &ChatMember) -> ListItem {
         .h(px(ROW_INNER))
         .min_h(px(ROW_INNER))
         .gap(px(FACE_GAP));
-    match status(look, member) {
+    match status(member) {
         Some(status) => item.sublabel(status),
         None => item,
     }

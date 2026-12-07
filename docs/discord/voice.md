@@ -594,9 +594,10 @@ speech, DeepFilterNet turns clicks down far less than in pauses; the declicker,
 below, takes out more. Levels are RMS over the block, after gain control and
 at the microphone's volume, so at 0% the gate stays shut and a boosted quiet
 microphone opens it sooner.
-"Input sensitivity in Discord calls" sets it from -80 to 0 dBFS
-(`input_sensitivity`); behind its handle, the microphone's level goes from
-green through orange at -18 dBFS to red at -6, with whether the gate is open.
+"Input sensitivity in Discord calls" sets it from -100 to 0 dBFS, as
+Discord's slider does (`input_sensitivity`); behind its handle, the
+microphone's level goes from green through orange at -18 dBFS to red at -6,
+with whether the gate is open.
 While the setting shows, SelixyYap runs the chosen microphone through a call's
 processing on a thread of its own, `selixyyap-gate-meter`, and sends nothing; in
 a call that's a second copy of the processing. DeepFilterNet takes a block for

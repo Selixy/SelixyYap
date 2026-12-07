@@ -27,6 +27,17 @@ Nothing but one to thirty emoji: they show large.
 
 Its text as it shows, parts on lines of their own.
 
+#### `Body::copied`
+
+Le texte donné à la copie d'un message : `:nom:` à la place d'un émoji
+personnalisé, comme la copie d'une sélection. `plain` garde l'espace
+large, dont dépend le grand format.
+
+#### `Body::is_blank`
+
+Nothing to draw. A custom emoji keeps its room with a wide space, so
+trimming `plain` would call a message of custom emoji alone empty.
+
 ### `part.rs`
 
 #### `Shape`

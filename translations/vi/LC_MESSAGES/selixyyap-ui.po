@@ -3,8 +3,461 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language: vi\n"
 
+msgid "Add Reactions"
+msgstr "Thêm Biểu Cảm"
+
+msgid "Administrator"
+msgstr "Người Quản Lý"
+
+msgid "Advanced Permissions"
+msgstr "Quyền Nâng Cao"
+
+msgid "Allow members to change this server's name, switch regions, view all invites, add apps to this server and create and update AutoMod rules."
+msgstr "Cho phép thành viên thay đổi tên máy chủ, đổi vùng, xem tất cả các lời mời, thêm ứng dụng vào máy chủ này và tạo cũng như cập nhật các quy tắc AutoMod."
+
+msgid "Allow members to create invite-only threads in this channel."
+msgstr "Cho phép thành viên được tạo chủ đề theo chỉ được mời trong kênh này."
+
+msgid "Allow members to create invite-only threads."
+msgstr "Cho phép thành viên được tạo chủ đề theo chỉ được mời."
+
+msgid "Allow members to create threads that everyone in a channel can view."
+msgstr "Cho phép thành viên được tạo chủ đề mà mọi người trong kênh đều có thể xem."
+
+msgid "Allow members to create threads that everyone in this channel can view."
+msgstr "Cho phép thành viên được tạo chủ đề mà mọi người trong kênh này đều có thể xem."
+
+msgid "Allow members to send messages in text channels and create posts in forum channels."
+msgstr "Cho phép thành viên gửi tin nhắn trong các kênh văn bản và tạo bài đăng trong các kênh diễn đàn."
+
+msgid "Allow members to send messages in threads and in posts on forum channels."
+msgstr "Cho phép các thành viên gửi tin nhắn trong chủ đề và trong bài đăng trên các kênh diễn đàn."
+
+msgid "Allow members to send messages in threads under this channel."
+msgstr "Cho phép thành viên được gửi tin nhắn trong chủ đề dưới kênh này."
+
+msgid "Allows apps that members have added to their account to post messages in this channel. When disabled, the messages will be private."
+msgstr "Cho phép các ứng dụng mà thành viên đã thêm vào tài khoản của họ được đăng tin nhắn trong kênh này. Khi tắt, tin nhắn sẽ ở dạng riêng tư."
+
+msgid "Allows apps that members have added to their account to post messages. When disabled, the messages will be private."
+msgstr "Cho phép các ứng dụng mà thành viên đã thêm vào tài khoản của họ được đăng tin nhắn. Khi tắt, tin nhắn sẽ ở dạng riêng tư."
+
+msgid "Allows links that members share to show embedded content in text channels."
+msgstr "Cho phép hiển thị nội dung nhúng của liên kết do thành viên chia sẻ trong các kênh chat."
+
+msgid "Allows links that members share to show embedded content in this channel."
+msgstr "Cho phép hiển thị nội dung nhúng của liên kết do thành viên chia sẻ trong kênh này."
+
+msgid "Allows members to add custom emoji, stickers, and sounds in this server."
+msgstr "Cho phép thành viên thêm emoji, sticker và âm thanh tùy chỉnh trong máy chủ này."
+
+msgid "Allows members to add new emoji reactions to a message in this channel. If this permission is disabled, members can still react using any existing reactions on a message."
+msgstr "Cho phép thành viên thêm hiệu ứng tương tác emoji mới với tin nhắn trong kênh này. Nếu không cấp quyền, thành viên vẫn có thể sử dụng các tương tác có sẵn."
+
+msgid "Allows members to add new emoji reactions to a message. If this permission is disabled, members can still react using any existing reactions on a message."
+msgstr "Cho phép thành viên thêm hiệu ứng tương tác emoji mới vào tin nhắn. Nếu không cấp quyền này, thành viên vẫn có thể sử dụng các tương tác có sẵn trong tin nhắn."
+
+msgid "Allows members to change the nicknames of other members."
+msgstr "Cho phép thành viên thay đổi biệt danh của thành viên khác."
+
+msgid "Allows members to change their own nickname, a custom name for just this server."
+msgstr "Cho phép thành viên tùy ý thay đổi biệt danh trong máy chủ này."
+
+msgid "Allows members to change this channel’s name, description, and text settings. They can also delete the channel."
+msgstr "Cho phép thành viên đổi tên, nội dung mô tả và cài đặt chat của kênh. Thành viên cũng có quyền xóa kênh."
+
+msgid "Allows members to change this channel’s permissions."
+msgstr "Cho phép thành viên thay đổi quyền trong kênh này."
+
+msgid "Allows members to create and edit voice channel status."
+msgstr "Cho phép thành viên tạo và chỉnh sửa trạng thái kênh thoại."
+
+msgid "Allows members to create new roles and edit or delete roles lower than their highest role. Also allows members to change permissions of individual channels that they have access to."
+msgstr "Cho phép thành viên tạo vai trò mới và chỉnh sửa hoặc xóa vai trò thấp hơn vai trò cao nhất của họ. Đồng thời cho phép thành viên thay đổi quyền hạn của các kênh riêng lẻ mà họ có quyền truy cập."
+
+msgid "Allows members to create polls in this channel."
+msgstr "Cho phép thành viên tạo khảo sát trong kênh này."
+
+msgid "Allows members to create, edit, or delete channels."
+msgstr "Cho phép thành viên tạo, chỉnh sửa, hoặc xóa kênh."
+
+msgid "Allows members to create, edit, or delete webhooks in this channel, which can post messages from other apps or sites."
+msgstr "Cho phép thành viên tạo, chỉnh sửa hoặc xóa webhook trong kênh này, webhook cho phép người dùng đăng tin nhắn từ các ứng dụng hoặc trang web khác."
+
+msgid "Allows members to create, edit, or delete webhooks, which can post messages from other apps or sites into this server."
+msgstr "Cho phép thành viên tạo, chỉnh sửa, hoặc xóa webhook, bao gồm cả việc có thể đăng tin nhắn từ các ứng dụng hoặc trang web khác vào máy chủ này."
+
+msgid "Allows members to deafen other members in voice channels, which means they won’t be able to speak or hear others."
+msgstr "Cho phép thành viên tắt âm của thành viên khác trong kênh thoại khiến họ không thể nói hoặc nghe thấy người khác nói."
+
+msgid "Allows members to delete or remove embeds from messages by other members in this channel."
+msgstr "Cho phép thành viên xóa hoặc gỡ bỏ các nội dung nhúng khỏi tin nhắn của các thành viên khác trong kênh này."
+
+msgid "Allows members to delete or remove embeds from messages by other members."
+msgstr "Cho phép thành viên xóa hoặc gỡ bỏ các nội dung nhúng khỏi tin nhắn của thành viên khác."
+
+msgid "Allows members to disconnect or move other members between voice channels that the member with this permission has access to."
+msgstr "Cho phép thành viên ngắt kết nối hoặc di chuyển các thành viên khác qua lại giữa các kênh thoại mà thành viên giữ quyền này có quyền truy cập."
+
+msgid "Allows members to edit and cancel events."
+msgstr "Cho phép thành viên chỉnh sửa và hủy sự kiện."
+
+msgid "Allows members to edit or remove custom emoji, stickers, and sounds in this server."
+msgstr "Cho phép thành viên chỉnh sửa hoặc xóa emoji, sticker và âm thanh tùy chỉnh trong máy chủ này."
+
+msgid "Allows members to invite new people to this server via a direct invite link to this channel."
+msgstr "Cho phép thành viên mời người mới vào máy chủ thông qua liên kết mời trực tiếp đến kênh này."
+
+msgid "Allows members to invite new people to this server."
+msgstr "Cho phép thành viên mời người mới vào máy chủ này."
+
+msgid "Allows members to join voice channels and hear others."
+msgstr "Cho phép thành viên tham gia kênh thoại và nghe các thành viên khác nói."
+
+msgid "Allows members to mute other members in voice channels for everyone."
+msgstr "Cho phép thành viên tắt âm của thành viên khác trong các kênh thoại dành cho tất cả mọi người."
+
+msgid "Allows members to permanently ban and delete the message history of other members from this server."
+msgstr "Cho phép thành viên cấm vĩnh viễn và xóa lịch sử tin nhắn của các thành viên khác từ máy chủ này."
+
+msgid "Allows members to pin or unpin any message in this channel."
+msgstr "Cho phép các thành viên ghim hoặc bỏ ghim tin nhắn bất kỳ trong kênh này."
+
+msgid "Allows members to pin or unpin any message."
+msgstr "Cho phép thành viên ghim hoặc bỏ ghim tin nhắn bất kỳ."
+
+msgid "Allows members to read previous messages sent in channels. If this permission is disabled, members only see messages sent when they are online. This does not fully apply to threads and forum posts."
+msgstr "Cho phép thành viên đọc các tin nhắn đã được gửi trước đó trong kênh. Nếu không cấp quyền này, thành viên sẽ chỉ nhìn thấy các tin nhắn được gửi khi họ đang trực tuyến. Tùy chọn này không áp dụng hoàn toàn với các bài đăng chủ đề và diễn đàn."
+
+msgid "Allows members to read previous messages sent in this channel. If this permission is disabled, members only see messages sent when they are online."
+msgstr "Cho phép thành viên đọc các tin nhắn đã được gửi trước đó trong kênh này. Nếu không cấp quyền này, thành viên sẽ chỉ nhìn thấy các tin nhắn được gửi khi họ đang trực tuyến."
+
+msgid "Allows members to rename, delete, close, and turn on slow mode for threads and posts. They can also view private threads."
+msgstr "Cho phép các thành viên đổi tên, xóa, đóng và bật chế độ chậm cho chủ đề và bài đăng. Họ cũng có thể xem các chủ đề riêng tư."
+
+msgid "Allows members to rename, delete, close, and turn on slow mode for threads in this channel. They can also view private threads."
+msgstr "Cho phép các thành viên đổi tên, xóa, đóng và bật chế độ chậm cho chủ đề trong kênh này. Họ cũng có thể xem các chủ đề riêng tư."
+
+msgid "Allows members to send messages in this channel without being affected by slowmode."
+msgstr "Cho phép thành viên gửi tin nhắn trong kênh này mà không chịu ảnh hưởng từ chế độ chậm."
+
+msgid "Allows members to send messages in this channel."
+msgstr "Cho phép thành viên gửi tin nhắn trong kênh này."
+
+msgid "Allows members to send messages without being affected by slowmode."
+msgstr "Cho phép thành viên gửi tin nhắn mà không chịu ảnh hưởng từ chế độ chậm."
+
+msgid "Allows members to send sounds from server soundboard."
+msgstr "Cho phép thành viên gửi âm thanh từ Biểu Cảm Tiếng từ máy chủ."
+
+msgid "Allows members to send text-to-speech messages by starting a message with /tts. These messages can be heard by anyone focused on the channel."
+msgstr "Cho phép thành viên gửi tin nhắn \"văn bản thành giọng nói\" bằng cách nhập lệnh /tts vào đầu tin nhắn. Tất cả thành viên đang hoạt động trong kênh đều có thể nghe được tin nhắn này."
+
+msgid "Allows members to send text-to-speech messages in this channel by starting a message with /tts. These messages can be heard by anyone focused on this channel."
+msgstr "Cho phép thành viên gửi tin nhắn \"văn bản thành giọng nói\" trong kênh này bằng cách nhập lệnh /tts vào đầu tin nhắn. Tất cả thành viên đang hoạt động trong kênh đều có thể nghe được tin nhắn này."
+
+msgid "Allows members to send voice messages in this channel. Requires the \"Attach Files\" permission as well."
+msgstr "Cho phép thành viên gửi tin nhắn thoại trong kênh này. Cần có quyền hạn \"Đính kèm tập tin\"."
+
+msgid "Allows members to send voice messages."
+msgstr "Cho phép thành viên gửi tin nhắn thoại."
+
+msgid "Allows members to share their video, screen share, or stream a game in this server."
+msgstr "Cho phép thành viên chia sẻ video, chia sẻ màn hình, hoặc stream game trong máy chủ này."
+
+msgid "Allows members to speak in voice channels by simply talking. If this permission is disabled, members are required to use Push-to-talk. Good for controlling background noise or noisy members."
+msgstr "Cho phép thành viên chỉ cần nói là những thành viên khác trong các kênh thoại đều có thể nghe được. Nếu không cấp quyền này, thành viên sẽ phải sử dụng tính năng \"Nhấn để nói\" (Push-to-talk) để nói chuyện. Tính năng này phù hợp với các thành viên có không gian xung quanh ồn ào."
+
+msgid "Allows members to talk in voice channels. If this permission is disabled, members are default muted until somebody with the “Mute Members” permission un-mutes them."
+msgstr "Cho phép thành viên trò chuyện trong kênh thoại. Nếu không cấp quyền này, thành viên đó sẽ bị mặc định tắt âm cho đến khi một thành viên nào đó có quyền \"Tắt Âm Thành Viên\" bỏ tắt mic cho họ."
+
+msgid "Allows members to upload files or media in text channels."
+msgstr "Cho phép thành viên tải lên tệp hoặc tệp media trong kênh chat."
+
+msgid "Allows members to upload files or media in this channel."
+msgstr "Cho phép thành viên tải lên tệp hoặc tệp media trong kênh này."
+
+msgid "Allows members to use @everyone (everyone in the server) or @here (only online members in that channel). They can also @mention all roles, even if the role’s “Allow anyone to mention this role” permission is disabled."
+msgstr "Cho phép thành viên dùng @everyone (tất cả thành viên trong máy chủ) hoặc @here (chỉ các thành viên đang trực tuyến trong kênh đó). Thành viên cũng có thể sử dụng @mention tất cả các vai trò, ngay cả khi quyền \"Cho phép tất cả mọi người đề cập vai trò này\" của vai trò không được cấp."
+
+msgid "Allows members to use @everyone or @here (only online members) in this channel. They can also @mention all roles in this channel, even if the role’s “Allow anyone to mention this role” permission is disabled."
+msgstr "Cho phép thành viên dùng @everyone hoặc @here (chỉ các thành viên đang trực tuyến) trong kênh này. Thành viên cũng có thể dùng @mention cho tất cả các vai trò trong kênh này, ngay cả khi quyền \"Cho phép tất cả mọi người đề cập vai trò này\" của vai trò không được cấp."
+
+msgid "Allows members to use Activities in this channel."
+msgstr "Cho phép thành viên sử dụng Hoạt Động trong kênh này."
+
+msgid "Allows members to use commands from applications in this channel, including slash commands and context menu commands."
+msgstr "Cho phép thành viên sử dụng câu lệnh từ ứng dụng trong kênh này, bao gồm lệnh slash và lệnh menu ngữ cảnh."
+
+msgid "Allows members to use commands from applications, including slash commands and context menu commands."
+msgstr "Cho phép thành viên sử dụng câu lệnh từ ứng dụng, bao gồm lệnh slash và lệnh menu ngữ cảnh."
+
+msgid "Allows members to use emoji from other servers in this channel, if they’re a Discord Nitro member."
+msgstr "Cho phép thành viên sử dụng emoji của máy chủ khác trong kênh này, nếu thành viên đó có đăng ký Nitro."
+
+msgid "Allows members to use emoji from other servers, if they’re a Discord Nitro member."
+msgstr "Cho phép thành viên sử dụng emoji của máy chủ khác, nếu thành viên đó có đăng ký Nitro."
+
+msgid "Allows members to use sounds from other servers, if they're a Discord Nitro member."
+msgstr "Cho phép thành viên sử dụng âm thanh từ máy chủ khác, nếu thành viên đó có đăng ký Nitro."
+
+msgid "Allows members to use stickers from other servers in this channel, if they’re a Discord Nitro member."
+msgstr "Cho phép thành viên sử dụng sticker của máy chủ khác trong kênh này, nếu thành viên đó có đăng ký Nitro."
+
+msgid "Allows members to use stickers from other servers, if they’re a Discord Nitro member."
+msgstr "Cho phép thành viên sử dụng sticker của máy chủ khác, nếu thành viên đó có đăng ký Nitro."
+
+msgid "Allows members to view a record of who made which changes in this server."
+msgstr "Cho phép thành viên xem lịch sử thay đổi trong máy chủ này."
+
+msgid "Allows members to view channels by default (excluding private channels)."
+msgstr "Cho phép thành viên mặc định xem kênh (không tính kênh riêng tư)."
+
+msgid "Allows members to view this channel by default."
+msgstr "Cho phép thành viên xem được kênh này theo mặc định."
+
+msgid "Allows members to view this channel by default. Disabling this for @everyone will make this channel private."
+msgstr "Cho phép thành viên xem được kênh này theo mặc định. Nếu không cấp cho @everyone quyền này, kênh sẽ bị chuyển thành kênh riêng tư."
+
+msgid "Apps Permissions"
+msgstr "Quyền Hạn Ứng Dụng"
+
+msgid "Ban Members"
+msgstr "Cấm Thành Viên"
+
+msgid "Bypass Slowmode"
+msgstr "Bỏ Qua Chế Độ Chậm"
+
+msgid "Change Nickname"
+msgstr "Đổi Biệt Danh"
+
+msgid "Connect"
+msgstr "Kết nối"
+
+msgid "Create Expressions"
+msgstr "Tạo Biểu Cảm"
+
+msgid "Create Polls"
+msgstr "Tạo khảo sát"
+
+msgid "Create Private Threads"
+msgstr "Tạo Các Chủ Đề Riêng Tư"
+
+msgid "Create Public Threads"
+msgstr "Tạo Chủ Đề Công Khai"
+
+msgid "Deafen Members"
+msgstr "Tắt nghe thành viên"
+
+msgid "Embed Links"
+msgstr "Nhúng liên kết"
+
+msgid "Events Permissions"
+msgstr "Quyền Hạn trong Sự Kiện"
+
+msgid "General Channel Permissions"
+msgstr "Quyền Tổng Quát Kênh"
+
+msgid "General Server Permissions"
+msgstr "Quyền Tổng Quát Máy Chủ"
+
+msgid "Joined Discord (Newest first)"
+msgstr "Đã tham gia Discord (mới nhất trước)"
+
+msgid "Joined Discord (Oldest first)"
+msgstr "Đã tham gia Discord (lâu nhất trước)"
+
+msgid "Kick will remove other members from this server. Kicked members will be able to rejoin if they have another invite. If the server enables Member Requirements, this permission enables the ability to approve or reject members who request to join."
+msgstr "Tính năng Đuổi sẽ xóa các thành viên khác khỏi máy chủ này. Thành viên bị đuổi có thể tham gia lại nếu nhận được lời mời khác. Nếu máy chủ kích hoạt Yêu Cầu Đối Với Thành Viên, quyền này cho phép chấp thuận hoặc từ chối các thành viên yêu cầu tham gia vào máy chủ."
+
+msgid "Kick, Approve, and Reject Members"
+msgstr "Đuổi, Chấp thuận và Từ chối Thành viên"
+
+msgid "Manage Channel"
+msgstr "Quản lý kênh"
+
+msgid "Manage Channels"
+msgstr "Quản Lý Kênh"
+
+msgid "Manage Events"
+msgstr "Quản Lý Sự Kiện"
+
+msgid "Manage Expressions"
+msgstr "Quản lý biểu cảm"
+
+msgid "Manage Nicknames"
+msgstr "Quản Lý Biệt Danh"
+
+msgid "Manage Permissions"
+msgstr "Quản lý quyền hạn"
+
+msgid "Manage Server"
+msgstr "Quản lý phòng"
+
+msgid "Manage Threads"
+msgstr "Quản Lý Chủ Đề"
+
+msgid "Manage Threads and Posts"
+msgstr "Quản lý chủ đề và bài đăng"
+
+msgid "Manage Webhooks"
+msgstr "Quản lý Webhook"
+
+msgid "Member Since (Newest first)"
+msgstr "Gia nhập từ (mới nhất trước)"
+
+msgid "Member Since (Oldest first)"
+msgstr "Gia nhập từ (lâu nhất trước)"
+
+msgid "Membership Permissions"
+msgstr "Quyền Thành Viên"
+
+msgid "Move Members"
+msgstr "Di chuyển thành viên"
+
+msgid "Mute Members"
+msgstr "Tắt âm thành viên"
+
+msgid "Pin Messages"
+msgstr "Ghim Tin Nhắn"
+
+msgid "Read Message History"
+msgstr "Xem lịch sử tin nhắn"
+
+msgid "Send Messages"
+msgstr "Gửi tin nhắn"
+
+msgid "Send Messages and Create Posts"
+msgstr "Gửi tin nhắn và tạo bài đăng"
+
+msgid "Send Messages in Threads"
+msgstr "Gửi Tin Nhắn trong Chủ Đề"
+
+msgid "Send Messages in Threads and Posts"
+msgstr "Gửi tin nhắn trong chủ đề và bài đăng"
+
+msgid "Send Text-to-Speech Messages"
+msgstr "Gửi Tin Nhắn Văn Bản Thành Giọng Nói"
+
+msgid "Send Voice Messages"
+msgstr "Gửi tin nhắn thoại"
+
+msgid "Set Voice Channel Status"
+msgstr "Đặt trạng thái Kênh Thoại"
+
+msgid "Speak"
+msgstr "Nói"
+
+msgid "Text Channel Permissions"
+msgstr "Quyền Kênh Tin Nhắn"
+
+msgid "Timeout Members"
+msgstr "Hạn chế thành viên"
+
+msgid "Use Activities"
+msgstr "Sử dụng Hoạt động"
+
+msgid "Use External Apps"
+msgstr "Dùng ứng dụng mở rộng"
+
+msgid "Use External Emoji"
+msgstr "Dùng Emoji Mở Rộng"
+
+msgid "Use External Sounds"
+msgstr "Dùng âm thanh bên ngoài"
+
+msgid "Use Soundboard"
+msgstr "Dùng Biểu Cảm Tiếng"
+
+msgid "Use Voice Activity"
+msgstr "Sử dụng chế độ tự động nhận diện giọng nói"
+
+msgid "View Audit Log"
+msgstr "Xem Nhật Ký Chỉnh Sửa"
+
+msgid "View Channel"
+msgstr "Xem Kênh"
+
+msgid "View Channels"
+msgstr "Xem Các Kênh"
+
+msgid "Voice Channel Permissions"
+msgstr "Quyền Kênh Thoại"
+
+msgid "When you put a user in timeout they will not be able to send messages in chat, reply within threads, react to messages, or speak in voice or Stage channels."
+msgstr "Khi bạn đặt một người dùng về trạng thái chờ (timeout) thì họ sẽ không thể gửi tin nhắn trò chuyện, trả lời chủ đề thảo luận, tương tác với tin nhắn, hoặc nói trong kênh thoại hoặc kênh Sân Khấu."
+
+msgid "account.active_account"
+msgstr "Tài khoản hiện hoạt"
+
+msgid "account.add_an_account"
+msgstr "Thêm tài khoản"
+
+msgid "account.log_out"
+msgstr "Đăng xuất"
+
+msgid "account.manage_accounts"
+msgstr "Quản Lý Tài Khoản"
+
 msgid "account.settings"
 msgstr "Cài đặt"
+
+msgid "account.switch_accounts"
+msgstr "Đổi Tài Khoản"
+
+msgid "active_now.in_a_voice_channel"
+msgstr "Trên Kênh Thoại"
+
+msgid "active_now.it_s_quiet_for_now"
+msgstr "Hiện tại không có cập nhật mới nào cả…"
+
+msgid "app.screens.manage_privacy"
+msgstr "Quản lý bảo mật"
+
+msgid "app.screens.view_all_activity"
+msgstr "Xem tất cả hoạt động"
+
+msgid "bot_modal.make_a_selection"
+msgstr "Đưa ra lựa chọn"
+
+msgid "browse_channels.search_channels"
+msgstr "Tìm kênh"
+
+msgid "browse_channels.you_must_unfollow_this_category_to_add_o"
+msgstr "Bạn cần phải bỏ theo dõi danh mục này để thêm hoặc gỡ bỏ các kênh cụ thể."
+
+msgid "call.details.end_to_end_encrypted"
+msgstr "Đã mã hóa đầu cuối"
+
+msgid "call.details.voice_privacy_code"
+msgstr "Mã Bảo Mật Giọng Nói"
+
+msgid "call.device.input"
+msgstr "Thiết Bị Đầu Vào"
+
+msgid "call.device.output"
+msgstr "Thiết Bị Đầu Ra"
+
+msgid "call.device.voice_settings"
+msgstr "Cài Đặt Giọng Nói"
+
+msgid "call.dm.join_the_call"
+msgstr "Tham gia cuộc gọi"
+
+msgid "call.dock.joining_voice"
+msgstr "Đang kết nối RTC"
+
+msgid "call.dock.reconnecting_voice"
+msgstr "Đang kết nối RTC"
+
+msgid "call.dock.voice_connected"
+msgstr "Đã Kết Nối Giọng Nói"
+
+msgid "call.dock.voice_disconnected"
+msgstr "Ngắt Kết Nối Giọng Nói"
+
+msgid "call.layout.listening"
+msgstr "Đang nghe"
 
 msgid "call.layout.live"
 msgstr "TRỰC TIẾP"
@@ -12,20 +465,149 @@ msgstr "TRỰC TIẾP"
 msgid "call.layout.muted"
 msgstr "Đã ẩn"
 
+msgid "call.person.user_volume"
+msgstr "Âm Lượng Người Dùng"
+
+msgid "call.share.source"
+msgstr "Nguồn"
+
+msgid "call.soundboard.soundboard_disabled_when_deafened"
+msgstr "Biểu Cảm Tiếng sẽ tắt khi bị tắt tiếng"
+
+msgid "call.soundboard.soundboard_disabled_when_server_muted"
+msgstr "Biểu Cảm Tiếng sẽ tắt khi máy chủ bị tắt âm"
+
+msgid "channel_settings.add"
+msgstr "Thêm:"
+
+msgid "channel_settings.age_restricted_channel"
+msgstr "Kênh giới hạn độ tuổi"
+
+msgid "channel_settings.by_making_a_category_private_only_select"
+msgstr "Nếu đặt danh mục ở chế độ riêng tư, chỉ có thành viên và vai trò được chọn mới có thể xem danh mục này. Các kênh đã liên kết trong danh mục này cũng sẽ tự động được chuyển sang trạng thái riêng tư."
+
+msgid "channel_settings.by_making_a_channel_private_only_select"
+msgstr "Nếu đặt kênh ở chế độ riêng tư, chỉ có thành viên và vai trò được chọn mới có thể nhìn thấy kênh này."
+
+msgid "channel_settings.by_making_a_channel_private_only_select_2"
+msgstr "Nếu đặt kênh ở chế độ riêng tư, chỉ có thành viên và vai trò được chọn mới có quyền truy cập để xem hoặc kết nối với kênh này."
+
+msgid "channel_settings.category_settings"
+msgstr "Cài Đặt Danh Mục"
+
+msgid "channel_settings.channel_permissions"
+msgstr "Quyền Của Kênh"
+
+msgid "channel_settings.delete_category"
+msgstr "Xóa mục"
+
+msgid "channel_settings.delete_permission_settings"
+msgstr "Xóa Cài Đặt Quyền"
+
+msgid "channel_settings.let_everyone_know_how_to_use_this_channe"
+msgstr "Hãy hướng dẫn mọi người cách sử dụng kênh này!"
+
+msgid "channel_settings.okay"
+msgstr "Đồng ý"
+
+msgid "channel_settings.pretty_sure_you_don_t_want_to_do_this"
+msgstr "Chắc chắn bạn không muốn làm điều này"
+
+msgid "channel_settings.private_category"
+msgstr "Danh Mục Riêng"
+
+msgid "channel_settings.private_channel"
+msgstr "Kênh Riêng"
+
+msgid "channel_settings.role_member"
+msgstr "Vai trò/Thành viên"
+
+msgid "channel_settings.slowmode_1h"
+msgstr "1 giờ"
+
+msgid "channel_settings.slowmode_2h"
+msgstr "2 giờ"
+
+msgid "channel_settings.slowmode_6h"
+msgstr "6 giờ"
+
+msgid "channel_settings.sync_now"
+msgstr "Đồng Bộ Ngay"
+
+msgid "channel_settings.use_permissions_to_customize_who_can_do"
+msgstr "Sử dụng quyền để tùy chỉnh ai có thể thực hiện những gì trong danh mục này."
+
+msgid "channel_settings.use_permissions_to_customize_who_can_do_2"
+msgstr "Sử dụng quyền để tùy chỉnh ai có thể thực hiện những gì trong kênh này."
+
+msgid "common.1_hour"
+msgstr "1 giờ"
+
+msgid "common.4_hours"
+msgstr "4 giờ"
+
+msgid "common.add_reaction"
+msgstr "Thêm biểu cảm"
+
 msgid "common.advanced"
 msgstr "Nâng cao"
+
+msgid "common.appearance"
+msgstr "Hiển thị"
 
 msgid "common.block"
 msgstr "Chặn"
 
+msgid "common.boost_perks"
+msgstr "Đặc Quyền Nâng Cấp"
+
 msgid "common.cancel"
 msgstr "Huỷ"
+
+msgid "common.category_name"
+msgstr "Tên Danh Mục"
+
+msgid "common.change_banner"
+msgstr "Thay Biểu Ngữ"
+
+msgid "common.change_custom_status"
+msgstr "Thay đổi trạng thái tùy chỉnh"
+
+msgid "common.change_server_icon"
+msgstr "Thay Đổi Biểu Tượng Máy Chủ"
+
+msgid "common.channel"
+msgstr "Kênh"
+
+msgid "common.channel_name"
+msgstr "Tên kênh"
+
+msgid "common.click_to_add_a_note"
+msgstr "Nhấp để thêm ghi chú"
 
 msgid "common.close"
 msgstr "Đóng"
 
+msgid "common.connecting"
+msgstr "Đang kết nối..."
+
+msgid "common.copied"
+msgstr "Đã sao chép"
+
 msgid "common.copy"
 msgstr "Sao chép"
+
+msgid "common.copy_link"
+msgstr "Sao Chép Link"
+
+msgid "common.copy_user_id"
+msgstr "Sao chép ID Người Dùng"
+
+msgid "common.create_thread"
+msgstr "Tạo Chủ Đề"
+
+msgid "common.custom_theme"
+msgstr "Tùy chỉnh Chủ đề"
 
 msgid "common.dark"
 msgstr "Tối"
@@ -33,8 +615,17 @@ msgstr "Tối"
 msgid "common.default"
 msgstr "Mặc định"
 
+msgid "common.default_permissions"
+msgstr "Quyền mặc định"
+
 msgid "common.delete"
 msgstr "Xoá"
+
+msgid "common.delete_message"
+msgstr "Xoá tin nhắn"
+
+msgid "common.delete_server"
+msgstr "Xóa máy chủ"
 
 msgid "common.edit"
 msgstr "Chỉnh sửa"
@@ -42,8 +633,26 @@ msgstr "Chỉnh sửa"
 msgid "common.emoji"
 msgstr "Biểu tượng cảm xúc"
 
+msgid "common.end_poll_now"
+msgstr "Kết thúc khảo sát ngay"
+
+msgid "common.engagement"
+msgstr "Tương Tác"
+
 msgid "common.exit_full_screen"
 msgstr "thoát khỏi chế độ toàn màn hình"
+
+msgid "common.forward"
+msgstr "Chuyển tiếp"
+
+msgid "common.full_screen"
+msgstr "Toàn màn hình"
+
+msgid "common.keep_current_permissions"
+msgstr "Giữ Các Quyền Hiện Tại"
+
+msgid "common.leave_voice"
+msgstr "Rời trò chuyện thoại"
 
 msgid "common.light"
 msgstr "Sáng"
@@ -51,8 +660,14 @@ msgstr "Sáng"
 msgid "common.link"
 msgstr "liên kết"
 
+msgid "common.mark_unread"
+msgstr "Đánh Dấu Chưa Đọc"
+
 msgid "common.medium"
 msgstr "Trung bình"
+
+msgid "common.member_since"
+msgstr "Gia Nhập Từ"
 
 msgid "common.mute"
 msgstr "tắt tiếng"
@@ -75,23 +690,80 @@ msgstr "Tiếp theo"
 msgid "common.none"
 msgstr "Không có"
 
+msgid "common.note_only_visible_to_you"
+msgstr "Ghi chú (chỉ hiển thị cho bạn)"
+
 msgid "common.off"
 msgstr "Tắt"
+
+msgid "common.only_mentions"
+msgstr "Chỉ @mentions"
 
 msgid "common.open"
 msgstr "mở"
 
+msgid "common.password"
+msgstr "Mật khẩu"
+
 msgid "common.preview"
 msgstr "XEM TRƯỚC"
+
+msgid "common.reconnect"
+msgstr "Kết nối lại"
+
+msgid "common.reply"
+msgstr "Trả lời"
+
+msgid "common.roles_2"
+msgstr "Vai trò"
+
+msgid "common.safety_setup"
+msgstr "Thiết lập An toàn"
 
 msgid "common.search"
 msgstr "search"
 
+msgid "common.searching"
+msgstr "Đang tìm kiếm..."
+
 msgid "common.send"
 msgstr "Gửi"
 
+msgid "common.sending"
+msgstr "Đang gửi..."
+
+msgid "common.server_profile"
+msgstr "Hồ Sơ Máy Chủ"
+
+msgid "common.server_settings"
+msgstr "Cài đặt máy chủ"
+
+msgid "common.set_a_custom_status"
+msgstr "Đặt trạng thái tùy chỉnh"
+
 msgid "common.show_more"
 msgstr "Xem thêm"
+
+msgid "common.soundboard"
+msgstr "Biểu Cảm Tiếng"
+
+msgid "common.sounds"
+msgstr "Âm thanh"
+
+msgid "common.stop_watching"
+msgstr "Ngừng xem"
+
+msgid "common.sync_permissions"
+msgstr "Đồng bộ các quyền"
+
+msgid "common.sync_permissions_2"
+msgstr "Đồng bộ các quyền?"
+
+msgid "common.threads"
+msgstr "Chủ Đề"
+
+msgid "common.transfer_ownership"
+msgstr "Chuyển Quyền Sở Hữu"
 
 msgid "common.turn_off_camera"
 msgstr "Tắt máy ảnh"
@@ -105,20 +777,230 @@ msgstr "Không xác định"
 msgid "common.unmute"
 msgstr "bật tiếng"
 
+msgid "common.upload_emoji"
+msgstr "Tải lên emoji"
+
+msgid "common.upload_sticker"
+msgstr "Tải Lên Sticker"
+
+msgid "common.watch_stream"
+msgstr "Xem stream"
+
+msgid "common.wishlist"
+msgstr "Danh Sách Mong Muốn"
+
+msgid "common.you_cannot_modify_this_permission_becaus"
+msgstr "Bạn không thể điều chỉnh quyền này vì không có thẩm quyền."
+
+msgid "composer.cancel_reply"
+msgstr "Hủy phản hồi"
+
+msgid "composer.create_poll"
+msgstr "Tạo khảo sát"
+
 msgid "composer.cut"
 msgstr "Cắt"
 
+msgid "composer.more_message_options"
+msgstr "Thêm tùy chọn tin nhắn"
+
 msgid "composer.more_options"
-msgstr "tùy chọn khác"
+msgstr "Thêm tùy chọn"
+
+msgid "composer.open_gif_picker"
+msgstr "Mở trình chọn ảnh GIF"
+
+msgid "composer.open_sticker_picker"
+msgstr "Mở trình chọn sticker"
 
 msgid "composer.paste"
 msgstr "Dán"
 
+msgid "composer.paste_plain"
+msgstr "Dán dưới dạng Văn Bản Thuần Túy"
+
 msgid "composer.select_all"
 msgstr "Chọn tất cả"
 
+msgid "composer.send_message_button"
+msgstr "Nút Gửi tin nhắn"
+
+msgid "composer.slash_commands"
+msgstr "Lệnh slash"
+
+msgid "composer.spell_languages"
+msgstr "Ngôn ngữ"
+
+msgid "composer.spellcheck"
+msgstr "Kiểm tra chính tả"
+
+msgid "composer.upload_a_file"
+msgstr "Tải Lên Tệp"
+
+msgid "composer.use_apps"
+msgstr "Dùng các Ứng dụng"
+
+msgid "composer.you_do_not_have_permission_to_send_messa"
+msgstr "Bạn không có quyền gửi tin nhắn vào kênh này."
+
+msgid "connecting.connection_problems_let_us_know"
+msgstr "Bạn gặp vấn đề về kết nối? Hãy báo cho chúng tôi biết!"
+
+msgid "connecting.did_you_know"
+msgstr "Bạn có biết rằng"
+
+msgid "connecting.tip.a_red_mic_icon_means_that"
+msgstr "Biểu tượng mic màu đỏ có nghĩa là người đó đã bị quản trị viên máy chủ tắt âm."
+
+msgid "connecting.tip.adjust_color_saturation_in_accessibility_settings"
+msgstr "Tùy chỉnh độ bão hòa màu trong Cài Đặt Trợ Năng."
+
+msgid "connecting.tip.change_each_participants_volume_by_right"
+msgstr "Thay đổi âm lượng của từng thành viên tham gia bằng cách nhấn chuột phải vào họ trong giao diện cuộc gọi."
+
+msgid "connecting.tip.change_text_to_speech_speed_in"
+msgstr "Thay đổi tốc độ Chuyển Văn Bản Thành Giọng Nói trong Cài Đặt Trợ Năng."
+
+msgid "connecting.tip.characters_like_and_will_narrow_quick"
+msgstr "Các ký tự như @, #, !, và * giúp thu hẹp kết quả của tính năng Quick Switcher."
+
+msgid "connecting.tip.click_a_server_name_in_the"
+msgstr "Nhấn vào tên máy chủ trong trình chọn emoji để ẩn emoji của máy chủ đó."
+
+msgid "connecting.tip.click_the_compass_in_your_server"
+msgstr "Nhấn vào hình la bàn trong danh sách máy chủ của bạn để tìm máy chủ mới."
+
+msgid "connecting.tip.click_your_avatar_in_the_lower"
+msgstr "Nhấn vào ảnh đại diện ở góc dưới bên trái để đặt trạng thái tùy chỉnh."
+
+msgid "connecting.tip.customize_discords_appearance_in_the_user"
+msgstr "Tùy biến giao diện của Discord trong menu cài đặt người dùng."
+
+msgid "connecting.tip.discord_started_as_a_game_company"
+msgstr "Discord khởi đầu là một công ty game, với sản phẩm là tựa game di động có tên Fates Forever."
+
+msgid "connecting.tip.discord_was_almost_called_bonfire_before"
+msgstr "Suýt chút nữa thì Discord có tên là Bonfire. Cái tên biểu thị sự dễ chịu và ấm áp."
+
+msgid "connecting.tip.discord_was_almost_called_wyvern_before"
+msgstr "Suýt chút nữa thì Discord có tên là Wyvern. Thật may là chúng tôi đã không dùng tên đó…"
+
+msgid "connecting.tip.discords_official_birthday_is_may_13"
+msgstr "Sinh nhật chính thức của Discord là ngày 13 tháng 5 năm 2015."
+
+msgid "connecting.tip.drag_and_drop_servers_on_top"
+msgstr "Kéo và thả máy chủ lên trên máy chủ khác để tạo thư mục máy chủ."
+
+msgid "connecting.tip.group_dms_can_have_up_to"
+msgstr "DM Nhóm có thể có tối đa 10 thành viên."
+
+msgid "connecting.tip.hide_muted_channels_in_a_server"
+msgstr "Ẩn các kênh bị tắt âm trong máy chủ bằng cách nhấn chuột phải vào tên máy chủ."
+
+msgid "connecting.tip.highlight_text_in_your_chat_bar"
+msgstr "Làm nổi bật chữ trong khung chat bằng cách in đậm, in nghiêng và các định dạng khác."
+
+msgid "connecting.tip.hover_a_gif_and_click_the"
+msgstr "Di chuột lên ảnh GIF và nhấn vào ngôi sao để lưu ảnh đó vào mục yêu thích."
+
+msgid "connecting.tip.in_discords_early_days_light_theme"
+msgstr "Discord ngày xưa chỉ có duy nhất giao diện sáng màu. Mãi cho đến tháng 8 năm 2015, giao diện tối mới được ra mắt."
+
+msgid "connecting.tip.in_the_ancient_days_discord_started"
+msgstr "Xưa ơi là xưa, Discord khởi nguồn là một ứng dụng trình duyệt đơn giản."
+
+msgid "connecting.tip.link_your_favorite_social_media_accounts"
+msgstr "Liên kết tài khoản mạng xã hội ưa thích của bạn trong mục cài đặt kết nối."
+
+msgid "connecting.tip.make_images_accessible_to_everyone_add"
+msgstr "Tạo ảnh để tất cả mọi người cùng xem. Thêm phần mô tả khi tải lên."
+
+msgid "connecting.tip.make_roles_with_unique_colors_easier"
+msgstr "Tạo các vai trò với màu riêng biệt để dễ dàng nhận biết trong Cài Đặt Trợ Năng."
+
+msgid "connecting.tip.no_keyboard_enable_the_send_message"
+msgstr "Không có bàn phím? Bật nút Gửi Tin Nhắn trong Cài Đặt Giao Diện để trò chuyện."
+
+msgid "connecting.tip.our_mascot_wumpus_was_originally_created"
+msgstr "Wumpus, linh vật của Discord ban đầu vốn là một nhân vật cô đơn :("
+
+msgid "connecting.tip.our_old_partner_mascot_was_an"
+msgstr "Linh vật Đối Tác cũ của Discord là chàng tiên Springle. Chàng ta vừa mới nghỉ hưu rồi."
+
+msgid "connecting.tip.pick_light_or_dark_theme_in"
+msgstr "Chọn nền sáng hoặc tối trong Cài Đặt Hiển Thị."
+
+msgid "connecting.tip.right_click_to_pin_messages_in"
+msgstr "Nhấn chuột phải để ghim tin nhắn trong kênh hoặc DM để lưu lại tin nhắn đó."
+
+msgid "connecting.tip.scale_chat_font_size_in_accessibility"
+msgstr "Thay đổi kích thước phông chữ trò chuyện trong Cài Đặt Trợ Năng."
+
+msgid "connecting.tip.share_what_youre_playing_by_using"
+msgstr "Chia sẻ game mà bạn đang chơi bằng cách sử dụng cài đặt Hoạt Động Game."
+
+msgid "connecting.tip.the_character_on_our_404_page"
+msgstr "Nhân vật trên trang báo lỗi 404 của chúng tôi là chú chuột máy Nelly."
+
+msgid "connecting.tip.the_top_most_role_for_a"
+msgstr "Vai trò cao nhất của người dùng quyết định màu của người dùng đó."
+
+msgid "connecting.tip.there_are_a_bunch_of_hidden"
+msgstr "Có rất nhiều \"Easter Egg\" ẩn bên trong Discord mà bạn sẽ tìm được khi nhấn chuột vào một số thứ nhất định…"
+
+msgid "connecting.tip.theres_a_very_small_and_we"
+msgstr "Khi bạn gọi điện cho ai đó, có một xác suất nhỏ xíu xìu xiu là bạn sẽ nghe được một tiếng chuông báo bí mật. Chúc may mắn!"
+
+msgid "connecting.tip.turn_off_animations_with_reduced_motion"
+msgstr "Tắt hiệu ứng động bằng tùy chọn Giảm Hiệu Ứng Động trong Cài Đặt Trợ Năng."
+
+msgid "connecting.tip.type_a_plus_sign_before_an"
+msgstr "Thêm ký tự + vào phía trước tên emoji để biến emoji đó thành biểu tượng phản ứng."
+
+msgid "connecting.tip.type_gif_anything_to_find_a"
+msgstr "Gõ /gif + bất kỳ từ gì để tìm GIF theo chủ đề đó!"
+
+msgid "connecting.tip.we_came_up_with_the_idea"
+msgstr "Chúng tôi nảy ra ý tưởng về Discord Nitro khi thưởng thức bữa sáng là món khoai tây."
+
+msgid "connecting.tip.you_can_create_channel_categories_to"
+msgstr "Bạn có thể tạo danh mục kênh để nhóm và sắp xếp các kênh của mình."
+
+msgid "connecting.tip.you_can_drag_and_drop_files"
+msgstr "Bạn có thể kéo và thả các tệp vào Discord để tải chúng lên."
+
+msgid "connecting.tip.you_can_join_up_to_100"
+msgstr "Bạn có thể tham gia tối đa 100 máy chủ và tối đa 200 với Nitro!"
+
+msgid "connecting.tip.you_can_temporarily_mute_a_server"
+msgstr "Bạn có thể tạm thời tắt âm từ máy chủ hoặc kênh bằng cách nhấn chuột phải vào đó."
+
+msgid "connecting.tip.you_can_type_nick_to_quickly"
+msgstr "Bạn có thể gõ /nick để đổi nhanh biệt danh của mình trong máy chủ."
+
+msgid "connecting.tip.you_can_type_tableflip_and_unflip"
+msgstr "Gõ /tableflip và /unflip để làm tin nhắn của mình thú vị hơn."
+
+msgid "connecting.tip.you_can_type_to_view_bot"
+msgstr "Bạn có thể nhập / để xem các lệnh bot và các lệnh cài sẵn khác"
+
+msgid "connecting.tip.you_can_use_streamer_mode_to"
+msgstr "Sử dụng Chế Độ Streamer để ẩn thông tin cá nhân khi đang stream."
+
+msgid "connecting.tweet_us"
+msgstr "Hãy Tweet Cho Chúng Tôi"
+
+msgid "contacts.add.description"
+msgstr "Bạn có thể thêm bạn bè bằng tên người dùng Discord của họ."
+
+msgid "contacts.header.new_group_dm"
+msgstr "Nhóm DM Mới"
+
 msgid "contacts.requests.new"
 msgstr "MỚI"
+
+msgid "dialogs.are_you_sure_you_want_to_delete_this_mes"
+msgstr "Bạn có chắc bạn muốn xóa tin nhắn này?"
 
 msgid "dialogs.go_back"
 msgstr "Quay lại"
@@ -126,26 +1008,449 @@ msgstr "Quay lại"
 msgid "edit.cancel"
 msgstr "Huỷ"
 
+msgid "emoji.flags"
+msgstr "Đánh dấu"
+
 msgid "emoji.food_drink"
 msgstr "Thực phẩm và đồ uống"
+
+msgid "emoji.objects"
+msgstr "Các đối tượng"
+
+msgid "emoji.symbols"
+msgstr "Biểu tượng"
+
+msgid "forum.add_tags"
+msgstr "Thêm tag"
+
+msgid "forum.date_posted"
+msgstr "Ngày đăng bài"
+
+msgid "forum.enter_a_message"
+msgstr "Nhập tin nhắn..."
+
+msgid "forum.new_post"
+msgstr "Bài đăng mới"
+
+msgid "forum.original_message_was_deleted"
+msgstr "Tin nhắn gốc đã bị xóa"
+
+msgid "forum.post_guidelines"
+msgstr "Hướng dẫn đăng bài"
+
+msgid "forum.sort_and_view"
+msgstr "Sắp xếp & Hiển thị"
+
+msgid "forum.sort_by"
+msgstr "Sắp xếp theo"
+
+msgid "forum.title"
+msgstr "Tiêu đề"
+
+msgid "forward.add_an_optional_message"
+msgstr "Thêm một tin nhắn không bắt buộc..."
+
+msgid "forward.forward_to"
+msgstr "Chuyển tiếp tới"
+
+msgid "forward.select_where_you_want_to_share_this_mess"
+msgstr "Chọn nơi bạn muốn chia sẻ tin nhắn này."
+
+msgid "forward.we_searched_far_and_wide_unfortunately_n"
+msgstr "Chúng tôi đã tìm kiếm rất nhiều. Nhưng xui xẻo là không tìm thấy kết quả nào cả."
 
 msgid "found.jump"
 msgstr "chuyển"
 
+msgid "gradient.aurora"
+msgstr "Cực Quang"
+
+msgid "gradient.blurple_twilight"
+msgstr "Hoàng Hôn Blurple"
+
+msgid "gradient.chroma_glow"
+msgstr "Hào quang xanh tím"
+
+msgid "gradient.citrus_sherbert"
+msgstr "Kem cam mọng"
+
+msgid "gradient.cotton_candy"
+msgstr "Kẹo bông"
+
+msgid "gradient.crimson_moon"
+msgstr "Mặt Trăng Ửng Đỏ"
+
+msgid "gradient.desert_khaki"
+msgstr "Kaki sa mạc"
+
+msgid "gradient.forest"
+msgstr "Rừng rậm"
+
+msgid "gradient.hanami"
+msgstr "Ngắm hoa"
+
+msgid "gradient.lofi_vibes"
+msgstr "LoFi"
+
+msgid "gradient.mars"
+msgstr "Sao Hỏa"
+
+msgid "gradient.memory_lane"
+msgstr "Miền Ký Ức"
+
+msgid "gradient.midnight_blurple"
+msgstr "Blurple nửa đêm"
+
+msgid "gradient.mint_apple"
+msgstr "Táo the mát"
+
+msgid "gradient.neon_nights"
+msgstr "Đêm Neon"
+
+msgid "gradient.retro_raincloud"
+msgstr "Mây mưa hoài cổ"
+
+msgid "gradient.retro_storm"
+msgstr "Bão Retro"
+
 msgid "gradient.sepia"
-msgstr "Màu nâu đỏ"
+msgstr "Nâu Đỏ"
+
+msgid "gradient.strawberry_lemonade"
+msgstr "Nước Chanh Vị Dâu"
+
+msgid "gradient.under_the_sea"
+msgstr "Biển sâu"
+
+msgid "gradient.vice_city_theme"
+msgstr "Chủ đề Vice City"
+
+msgid "header.join_voice_call"
+msgstr "Tham Gia Cuộc Gọi Thoại"
+
+msgid "header.start_video_call"
+msgstr "Bắt Đầu Cuộc Gọi Video"
+
+msgid "header.start_voice_call"
+msgstr "Bắt Đầu Cuộc Gọi Thoại"
+
+msgid "header_popovers.add_to_group"
+msgstr "Thêm vào Nhóm"
+
+msgid "header_popovers.no_recent_messages"
+msgstr "Không có tin nhắn nào gần đây"
+
+msgid "header_popovers.pinned_messages"
+msgstr "Tin Nhắn Đã Được Ghim"
+
+msgid "header_popovers.protip"
+msgstr "Mẹo:"
+
+msgid "header_popovers.search_for_thread_name"
+msgstr "Tìm kiếm Tên Chủ Đề"
+
+msgid "header_popovers.stay_focused_on_a_conversation_with_a_th"
+msgstr "Tập trung vào cuộc trò chuyện với một chủ đề - một kênh văn bản tạm thời."
+
+msgid "header_popovers.there_are_no_threads"
+msgstr "Không có chủ đề."
+
+msgid "header_popovers.this_channel_doesn_t_have_any_pinned_mes"
+msgstr "Kênh này không có bất cứ\ntin nhắn nào được ghim."
+
+msgid "header_popovers.this_conversation_doesn_t_have_any_pinne"
+msgstr "Tin nhắn trực tiếp này chưa có bất cứ\ntin nhắn nào được ghim."
+
+msgid "header_popovers.users_with_pin_messages_can_pin_from_menu"
+msgstr "Người dùng có quyền 'Ghim Tin Nhắn' có thể ghim một tin nhắn từ menu ngữ cảnh của nó."
+
+msgid "image_viewer.save_video"
+msgstr "Lưu Video"
+
+msgid "keybinds.any_key"
+msgstr "Phím Bất Kỳ"
+
+msgid "keybinds.escape"
+msgstr "Esc"
+
+msgid "keybinds.hold_to_temporarily_disable_your_microph"
+msgstr "Nhấn giữ để tắt tạm thời mic của bạn trong khi đang ở chế độ Kích Hoạt Giọng Nói."
+
+msgid "keybinds.hold_to_temporarily_enable_your_micropho"
+msgstr "Nhấn giữ để tắt tạm thời mic của bạn trong khi đang ở chế độ Nhấn Để Nói."
+
+msgid "keybinds.push_to_mute"
+msgstr "Nhấn Để Tắt Âm"
+
+msgid "keybinds.push_to_talk_normal"
+msgstr "Nhấn Để Nói (Thông thường)"
+
+msgid "keybinds.this_action_doesn_t_do_anything_please_c"
+msgstr "Hành động này không có ảnh hưởng gì cả! Vui lòng chọn một hành động từ danh sách đổ xuống."
+
+msgid "keybinds.toggle_deafen"
+msgstr "Bật/tắt âm"
+
+msgid "keybinds.toggle_mute"
+msgstr "Bật/tắt âm"
+
+msgid "keybinds.toggle_to_switch_between_push_to_talk_an"
+msgstr "Nhấn để chuyển giữa hai chế độ Nhấn Để Nói và Kích Hoạt Giọng Nói."
+
+msgid "keybinds.toggle_vad"
+msgstr "Bật/tắt VAD"
+
+msgid "keybinds.toggle_your_microphone_s_transmission_on"
+msgstr "Nhấn để bật hoặc tắt truyền tín hiệu cho mic của bạn."
+
+msgid "keybinds.toggle_your_speaker_s_playback_on_and_of"
+msgstr "Nhấn để bật hoặc tắt chế độ phát lại trên loa của bạn. Nó cũng sẽ đồng thời tắt mic khi đang ở chế độ tắt âm."
+
+msgid "keybinds.unassigned"
+msgstr "Chưa chỉ định"
+
+msgid "looks.app"
+msgstr "APP"
+
+msgid "members.hide_activity_cards"
+msgstr "Ẩn Thẻ Hoạt Động"
+
+msgid "menus.copy_message_id"
+msgstr "Sao chép ID Tin Nhắn"
+
+msgid "menus.copy_message_link"
+msgstr "Sao Chép Đường Dẫn Tin Nhắn"
+
+msgid "menus.create_thread"
+msgstr "Tạo Chủ Đề"
+
+msgid "menus.delete_message"
+msgstr "Xoá tin nhắn"
+
+msgid "menus.edit_message"
+msgstr "Chỉnh sửa tin nhắn"
+
+msgid "menus.forward"
+msgstr "Chuyển tiếp"
+
+msgid "menus.pin_message"
+msgstr "Ghim tin nhắn"
+
+msgid "menus.report_message"
+msgstr "Báo Cáo Tin Nhắn"
+
+msgid "menus.view_reactions"
+msgstr "Xem Biểu Cảm"
+
+msgid "menus.view_thread"
+msgstr "Xem Chủ Đề"
 
 msgid "message.attachments.download"
 msgstr "Tải xuống"
 
+msgid "message.cancel_upload"
+msgstr "Hủy tải lên"
+
+msgid "message.forwarded"
+msgstr "Đã chuyển tiếp"
+
+msgid "message.op"
+msgstr "CT"
+
 msgid "message.show_less"
 msgstr "Ẩn bớt"
+
+msgid "message.the_application_did_not_respond"
+msgstr "Ứng dụng không phản hồi"
 
 msgid "mfa.confirm"
 msgstr "Xác nhận"
 
+msgid "mfa.multi_factor_authentication"
+msgstr "Xác Thực Đa Nhân Tố"
+
+msgid "mfa.resend_code"
+msgstr "Gửi Lại Mã"
+
+msgid "mfa.slow_down_are_you_sure"
+msgstr "Chậm lại đã! Bạn có chắc không?"
+
+msgid "mfa.use_a_backup_code"
+msgstr "Dùng mã dự phòng"
+
+msgid "mfa.use_a_code_sent_to_your_phone"
+msgstr "Sử dụng mã được gửi qua điện thoại"
+
+msgid "mfa.use_a_passkey_or_security_key"
+msgstr "Sử dụng mã khóa hoặc mã bảo mật"
+
+msgid "mfa.use_your_authenticator_app"
+msgstr "Sử dụng ứng dụng xác thực của bạn"
+
+msgid "mfa.use_your_password"
+msgstr "Sử dụng mật khẩu của bạn"
+
+msgid "mfa.verify_with_something_else"
+msgstr "Xác minh bằng tính năng khác"
+
+msgid "new_dm.create_dm"
+msgstr "Tạo DM"
+
+msgid "notice.voice_disconnected_elsewhere"
+msgstr "Giọng nói đã bị ngắt vì bạn đã kết nối tại một địa điểm khác."
+
+msgid "person_menu.don_t_ask_again"
+msgstr "Không hỏi lại"
+
+msgid "person_menu.enjoy_this_moment_then_jump_in_when_you"
+msgstr "Hãy tận hưởng thời khắc này. Sau đó hãy tham gia khi bạn đã sẵn sàng nhé."
+
 msgid "person_menu.note"
 msgstr "ghi chú"
+
+msgid "person_menu.only_visible_to_you"
+msgstr "Chỉ hiển thị cho bạn"
+
+msgid "person_menu.ready_to_start_a_call"
+msgstr "Sẵn sàng bắt đầu cuộc gọi?"
+
+msgid "person_menu.start_call"
+msgstr "Bắt Đầu Cuộc Gọi"
+
+msgid "picker.emoji.find_the_perfect_emoji"
+msgstr "Tìm emoji hợp lý nhất"
+
+msgid "picker.emoji.find_the_perfect_reaction"
+msgstr "Tìm biểu cảm phù hợp nhất"
+
+msgid "picker.gifs.no_favorite_gifs_match_your_search"
+msgstr "Không có ảnh GIF nào khớp với tìm kiếm của bạn."
+
+msgid "picker.gifs.no_gifs_match_your_search"
+msgstr "Không có ảnh GIF nào phù hợp với tìm kiếm của bạn."
+
+msgid "picker.gifs.search_klipy"
+msgstr "Tìm kiếm Klipy"
+
+msgid "picker.gifs.trending_gifs"
+msgstr "Các ảnh GIF đang là xu hướng"
+
+msgid "picker.gifs.your_perfect_gif_is_in_another_castle_tr"
+msgstr "Ảnh GIF bạn muốn tìm nằm ở chỗ khác cơ. Hãy thử các từ khóa gợi ý dưới đây!"
+
+msgid "picker.kit.gifs"
+msgstr "Ảnh động"
+
+msgid "picker.stickers.find_the_perfect_sticker"
+msgstr "Tìm sticker phù hợp nhất"
+
+msgid "place_menus.all_messages"
+msgstr "Tất cả các tin nhắn"
+
+msgid "place_menus.close_all_folders"
+msgstr "Đóng tất cả các thư mục"
+
+msgid "place_menus.close_dm"
+msgstr "Đóng trò chuyện"
+
+msgid "place_menus.collapse_all_categories"
+msgstr "Thu Gọn Tất Cả Danh Mục"
+
+msgid "place_menus.collapse_category"
+msgstr "Thu Gọn Danh Mục"
+
+msgid "place_menus.copy_category_id"
+msgstr "Sao Chép ID Danh Mục"
+
+msgid "place_menus.copy_channel_id"
+msgstr "Sao chép ID Kênh"
+
+msgid "place_menus.copy_link"
+msgstr "Sao chép liên kết"
+
+msgid "place_menus.copy_server_icon_link"
+msgstr "Sao Chép Liên Kết Hình Ảnh Biểu Tượng Máy Chủ"
+
+msgid "place_menus.copy_server_id"
+msgstr "Sao chép ID Máy Chủ"
+
+msgid "place_menus.copy_server_info"
+msgstr "Sao Chép Thông Tin Máy Chủ"
+
+msgid "place_menus.copy_user_id"
+msgstr "Sao chép ID Người Dùng"
+
+msgid "place_menus.create_event"
+msgstr "Tạo Sự kiện"
+
+msgid "place_menus.edit_channel"
+msgstr "Sửa kênh"
+
+msgid "place_menus.for_15_minutes"
+msgstr "Trong vòng 15 Phút"
+
+msgid "place_menus.for_1_hour"
+msgstr "Trong vòng 1 Giờ"
+
+msgid "place_menus.hide_muted_channels"
+msgstr "Ẩn Các Kênh Bị Tắt Âm"
+
+msgid "place_menus.mark_folder_as_read"
+msgstr "Đánh Dấu Thư Mục Là Đã Đọc"
+
+msgid "place_menus.mention"
+msgstr "Đề cập"
+
+msgid "place_menus.move_to"
+msgstr "Chuyển tới"
+
+msgid "place_menus.mute_category"
+msgstr "Tắt Âm Danh Mục"
+
+msgid "place_menus.mute_channel"
+msgstr "Tắt Âm Kênh"
+
+msgid "place_menus.mute_conversation"
+msgstr "Tắt Âm Cuộc Trò Chuyện"
+
+msgid "place_menus.mute_server"
+msgstr "Tắt âm Máy chủ"
+
+msgid "place_menus.mute_soundboard"
+msgstr "Tắt âm Biểu Cảm Tiếng"
+
+msgid "place_menus.nothing"
+msgstr "Không có"
+
+msgid "place_menus.privacy_settings"
+msgstr "Cài Đặt Bảo Mật"
+
+msgid "place_menus.profile"
+msgstr "Hồ sơ"
+
+msgid "place_menus.start_call"
+msgstr "Bắt Đầu Cuộc Gọi"
+
+msgid "place_menus.unmute_category"
+msgstr "Bỏ tắt âm Danh mục"
+
+msgid "place_menus.unmute_channel"
+msgstr "Bỏ tắt âm Kênh"
+
+msgid "place_menus.unmute_conversation"
+msgstr "Bỏ tắt âm Cuộc trò chuyện"
+
+msgid "place_menus.unmute_server"
+msgstr "Bỏ tắt âm Máy chủ"
+
+msgid "place_menus.until_i_turn_it_back_on"
+msgstr "Cho đến khi bật lại"
+
+msgid "place_menus.use_category_default"
+msgstr "Mặc Định Dùng Danh Mục"
+
+msgid "place_menus.use_server_default"
+msgstr "Sử dụng Mặc Định Máy Chủ"
 
 msgid "playback.pause"
 msgstr "tạm dừng"
@@ -153,56 +1458,1523 @@ msgstr "tạm dừng"
 msgid "playback.play"
 msgstr "phát"
 
+msgid "polls.go_back_to_vote"
+msgstr "Quay lại mục bỏ phiếu"
+
+msgid "polls.poll_closed"
+msgstr "Bảng thăm dò ý kiến đã đóng"
+
+msgid "polls.remove_vote"
+msgstr "Xóa phiếu bầu"
+
+msgid "polls.select_one_answer"
+msgstr "Chọn một câu trả lời"
+
+msgid "polls.select_one_or_more_answers"
+msgstr "Chọn một hoặc nhiều câu trả lời"
+
+msgid "polls.show_results"
+msgstr "Hiện kết quả"
+
+msgid "polls.view_original_message_to_interact"
+msgstr "Xem tin nhắn gốc để tương tác"
+
+msgid "polls.vote"
+msgstr "Bỏ phiếu"
+
+msgid "preview.channel.announcements"
+msgstr "thông-báo"
+
+msgid "preview.channel.games"
+msgstr "trò-chơi"
+
+msgid "preview.channel.general"
+msgstr "chung"
+
+msgid "preview.poll.racing"
+msgstr "Đua-xe"
+
+msgid "preview.you"
+msgstr "Bạn"
+
+msgid "profile.body.last_seen"
+msgstr "Lần cuối nhìn thấy"
+
 msgid "profile.body.more_actions"
 msgstr "Thao tác khác"
+
+msgid "profile.card.add_pronouns"
+msgstr "Thêm đại từ nhân xưng"
+
+msgid "profile.card.add_your_pronouns"
+msgstr "Thêm đại từ nhân xưng của bạn"
+
+msgid "profile.card.bio"
+msgstr "Giới thiệu về tôi"
+
+msgid "profile.card.customize_your_profile_for_every_server"
+msgstr "Tùy chỉnh hồ sơ của bạn cho mọi máy chủ, từ trang trí ảnh đại diện đến tiểu sử. Chỉ có khi đăng ký Nitro."
+
+msgid "profile.card.don_t_forget_to_save_your_changes"
+msgstr "Đừng quên lưu thay đổi của bạn nhé!"
+
+msgid "profile.card.make_unique_profiles_for_each_server"
+msgstr "Tạo hồ sơ riêng cho từng máy chủ"
+
+msgid "profile.card.upgrade_nitro"
+msgstr "Nâng cấp lên Nitro"
+
+msgid "profile.editor.avatar_decoration"
+msgstr "Ảnh Đại Diện & Trang Trí"
+
+msgid "profile.editor.effect_frame"
+msgstr "Hiệu Ứng & Khung Hồ Sơ"
+
+msgid "profile.editor.main_profile"
+msgstr "Hồ Sơ Chính"
+
+msgid "profile.editor.unsaved_changes"
+msgstr "Hãy cẩn thận – bạn chưa lưu các thay đổi!"
+
+msgid "profile.face.game_collection"
+msgstr "Bộ Sưu Tập Trò Chơi"
 
 msgid "profile.full.application"
 msgstr "ứng dụng"
 
+msgid "profile.full.clips_gallery"
+msgstr "Bộ sưu tập Clip"
+
+msgid "profile.full.connect_your_accounts_to_share_your_in_g"
+msgstr "Kết nối tài khoản của bạn để chia sẻ trạng thái và hoạt động trong trò chơi. Bạn có quyền kiểm soát những nội dung mà mình chia sẻ."
+
+msgid "profile.full.current_activity"
+msgstr "Hoạt động hiện tại"
+
+msgid "profile.full.favorite_game"
+msgstr "Trò chơi ưa thích"
+
+msgid "profile.full.games_i_like"
+msgstr "Trò Chơi Tôi Thích"
+
+msgid "profile.full.games_in_rotation"
+msgstr "Trò Chơi Luân Phiên"
+
+msgid "profile.full.looks_like_this_profile_is_still_a_work"
+msgstr "Có vẻ như hồ sơ này vẫn đang trong thời gian hoàn thiện - gửi cho họ một tin nhắn để chào đi nào!"
+
+msgid "profile.full.no_mutual_friends_yet_perfect_time_to_ma"
+msgstr "Chưa có bạn chung nào - thời điểm hoàn hảo để tạo kết nối mới đấy"
+
+msgid "profile.full.recent_activity"
+msgstr "Hoạt động gần đây"
+
+msgid "profile.full.time_to_impress_them_with_your_taste_dro"
+msgstr "Đã đến lúc để gu của bạn gây ấn tượng với mọi người... thả một liên kết mời đến máy chủ ưa thích của bạn thôi"
+
+msgid "profile.full.unknown_game"
+msgstr "Trò chơi không xác định"
+
+msgid "profile.full.want_to_play"
+msgstr "Muốn Chơi"
+
+msgid "profile.full.you_don_t_have_any_activity_here"
+msgstr "Bạn không có hoạt động nào ở đây"
+
+msgid "profile.full.you_don_t_have_any_friends_in_common"
+msgstr "Các bạn không có bạn chung nào"
+
+msgid "profile.full.you_don_t_have_any_servers_in_common"
+msgstr "Các bạn không có máy chủ chung nào cả"
+
+msgid "profile.full.your_widgets"
+msgstr "Widget của Bạn"
+
+msgid "profile.look.accept_friend_request"
+msgstr "Chấp Nhận Yêu Cầu Kết Bạn"
+
+msgid "profile.look.just_now"
+msgstr "Vừa xong"
+
+msgid "profile.look.mutual_friends"
+msgstr "Bạn Chung"
+
+msgid "profile.look.mutual_servers"
+msgstr "Máy Chủ Chung"
+
+msgid "profile.look.no_mutual_friends"
+msgstr "Không có bạn chung"
+
+msgid "profile.look.no_mutual_servers"
+msgstr "Không có máy chủ chung"
+
+msgid "profile.menus.no_server_tag"
+msgstr "Không có Tag Máy Chủ"
+
+msgid "profile.menus.remove_avatar"
+msgstr "Xóa Ảnh Đại Diện"
+
+msgid "profile.menus.remove_banner"
+msgstr "Xóa Biểu Ngữ"
+
+msgid "profile.menus.reset_avatar"
+msgstr "Đặt Lại Ảnh Đại Diện"
+
+msgid "profile.menus.reset_banner"
+msgstr "Đặt Lại Biểu Ngữ"
+
+msgid "profile.menus.server_tag"
+msgstr "Số Nhận Diện Máy Chủ"
+
+msgid "profile.name_style.8bit"
+msgstr "8 bit"
+
+msgid "profile.name_style.effect"
+msgstr "Hiệu Ứng"
+
 msgid "profile.name_style.font"
-msgstr "Phông chữ"
+msgstr "Phông Chữ"
+
+msgid "profile.name_style.gummy"
+msgstr "Gummy"
+
+msgid "profile.name_style.headbang"
+msgstr "Giật đầu"
+
+msgid "profile.name_style.jellybean"
+msgstr "Kẹo dẻo"
+
+msgid "profile.name_style.journal"
+msgstr "Nhật ký"
+
+msgid "profile.name_style.medieval"
+msgstr "Trung cổ"
+
+msgid "profile.name_style.modern"
+msgstr "Hiện đại"
+
+msgid "profile.name_style.monkey_bars"
+msgstr "Xà treo"
+
+msgid "profile.name_style.neon"
+msgstr "Neon"
+
+msgid "profile.name_style.pop"
+msgstr "Pop"
+
+msgid "profile.name_style.surprise_me"
+msgstr "Làm tôi bất ngờ đi"
+
+msgid "profile.name_style.tempo"
+msgstr "Nhịp"
+
+msgid "profile.name_style.toon"
+msgstr "Hoạt Hình"
+
+msgid "profile.name_style.vampyre"
+msgstr "Ma cà rồng"
+
+msgid "profile.styles.display_name_style"
+msgstr "Kiểu tên hiển thị"
+
+msgid "profile.styles.hide_styles"
+msgstr "Ẩn Phong Cách"
+
+msgid "profile.styles.main_profile"
+msgstr "Hồ Sơ Người dùng"
+
+msgid "profile.styles.show_styles"
+msgstr "Hiện Phong Cách"
+
+msgid "profile.styles.theme_banner"
+msgstr "Chủ Đề & Biểu Ngữ"
+
+msgid "profile.view_full_profile"
+msgstr "Xem hồ sơ đầy đủ"
+
+msgid "rail.direct_messages"
+msgstr "Tin nhắn trực tiếp"
+
+msgid "reactions.remove_reaction"
+msgstr "Loại Bỏ Phản Ứng"
+
+msgid "reactions.votes"
+msgstr "Bỏ phiếu"
+
+msgid "search.clear_search"
+msgstr "Xóa tìm kiếm"
+
+msgid "search.from_user"
+msgstr "Từ một người dùng cụ thể"
+
+msgid "search.has_type"
+msgstr "Bao gồm một loại dữ liệu cụ thể"
+
+msgid "search.in_channel"
+msgstr "Được gửi trong một kênh cụ thể"
+
+msgid "search.mentions_user"
+msgstr "Đề cập một người dùng cụ thể"
+
+msgid "server_dialogs.channel"
+msgstr "kênh"
+
+msgid "server_dialogs.channel_type"
+msgstr "Loại Kênh"
+
+msgid "server_dialogs.community"
+msgstr "cộng-đồng"
+
+msgid "server_dialogs.create_a_server"
+msgstr "Tạo máy chủ"
+
+msgid "server_dialogs.create_category"
+msgstr "Tạo Danh Mục"
+
+msgid "server_dialogs.create_my_own"
+msgstr "Tạo Mẫu Riêng"
+
+msgid "server_dialogs.for_a_club"
+msgstr "Dành cho một câu lạc bộ hoặc cộng đồng"
+
+msgid "server_dialogs.for_me_and_my_friends"
+msgstr "Dành cho tôi và bạn bè tôi"
+
+msgid "server_dialogs.forum"
+msgstr "Diễn Đàn"
+
+msgid "server_dialogs.generate_a_new_link"
+msgstr "Tạo Link Mới"
+
+msgid "server_dialogs.invite_link"
+msgstr "Liên kết mời"
+
+msgid "server_dialogs.invites_should_look_like"
+msgstr "Lời mời trông giống như"
+
+msgid "server_dialogs.leave_without_notifying_other_members"
+msgstr "Rời đi mà không thông báo cho các thành viên khác"
+
+msgid "server_dialogs.link_expires_in_30_minutes"
+msgstr "Link mời của bạn sẽ hết hạn sau 30 phút."
+
+msgid "server_dialogs.max_number_of_uses"
+msgstr "Số Lượng Sử Dụng Tối Đa"
+
+msgid "server_dialogs.new_category"
+msgstr "Danh Mục Mới"
+
+msgid "server_dialogs.new_channel"
+msgstr "kênh-mới"
+
+msgid "server_dialogs.paste_an_invite_link_or_code_to_join_a_s"
+msgstr "Nhập nội dung lời mời ở bên dưới để tham gia một máy chủ có sẵn"
+
+msgid "server_dialogs.search_friends"
+msgstr "Tìm kiếm bạn bè"
+
+msgid "server_dialogs.text_channel_detail"
+msgstr "Gửi tin nhắn, hình ảnh, ảnh GIF, emoji, ý kiến, và chơi chữ"
+
+msgid "server_dialogs.voice_channel_detail"
+msgstr "Cùng gặp mặt bằng gọi thoại, video, và chia sẻ màn hình"
+
+msgid "server_dialogs.you_ve_been_invited_to_join_a_server"
+msgstr "Bạn đã được mời tham gia máy chủ"
+
+msgid "server_settings.audit_log.unknown_integration"
+msgstr "Tích Hợp Không Xác Định"
+
+msgid "server_settings.audit_log.unknown_user"
+msgstr "Người Dùng Vô Danh"
+
+msgid "server_settings.bans"
+msgstr "Chặn"
+
+msgid "server_settings.editor.choose_image"
+msgstr "Chọn Hình Ảnh"
+
+msgid "server_settings.editor.clear_permissions"
+msgstr "Xóa quyền"
+
+msgid "server_settings.editor.display_role_members_separately_from_onl"
+msgstr "Hiển thị vai trò thành viên riêng biệt với các thành viên trực tuyến"
+
+msgid "server_settings.editor.members_use_the_color_of_the_highest_rol"
+msgstr "Các thành viên sử dụng màu của vai trò cao nhất mà họ có trong danh sách vai trò."
+
+msgid "server_settings.editor.no_permissions_found"
+msgstr "Không tìm thấy quyền nào"
+
+msgid "server_settings.editor.note_members_with_the_mention_everyone_h"
+msgstr "Ghi chú: Thành viên có quyền sử dụng \"Đề cập @everyone, @here và Tất Cả Vai Trò\" sẽ luôn có thể đề cập người có vai trò này."
+
+msgid "server_settings.editor.search_permissions"
+msgstr "Quyền tìm kiếm"
+
+msgid "server_settings.editor.this_role_is_automatically_managed_by_di"
+msgstr "Vai trò này được Discord tự động quản lý trong mục Nâng Cấp Máy Chủ. Không thể xóa hoặc phân công vai trò này cho các thành viên theo cách thủ công được."
+
+msgid "server_settings.editor.you_cannot_clear_permissions_because_it"
+msgstr "Bạn không thể xóa các quyền hạn vì điều đó sẽ xóa đi một hoặc nhiều quyền của bạn."
+
+msgid "server_settings.editor.you_cannot_modify_this_permission_becaus"
+msgstr "Bạn không thể điều chỉnh quyền này vì xóa nó đồng nghĩa với việc quyền của bạn cũng sẽ bị xóa."
+
+msgid "server_settings.engagement.system_messages"
+msgstr "Tin Nhắn Hệ Thống"
+
+msgid "server_settings.expressions.animated_emoji"
+msgstr "Emoji Hoạt Hình"
+
+msgid "server_settings.expressions.free_slots"
+msgstr "Ô miễn phí"
+
+msgid "server_settings.expressions.get_the_party_started_by_uploading_an_em"
+msgstr "Hãy bắt đầu bằng cách tải lên một emoji"
 
 msgid "server_settings.expressions.upload"
 msgstr "Tải lên"
 
+msgid "server_settings.expressions.uploading"
+msgstr "Đang tải lên…"
+
+msgid "server_settings.list.copy_role_id"
+msgstr "Sao chép ID Vai Trò"
+
+msgid "server_settings.list.duplicate_role"
+msgstr "Sao chép vai trò"
+
+msgid "server_settings.list.members_use_the_color_of_the_highest_rol"
+msgstr "Các thành viên sử dụng màu của vai trò cao nhất trong danh sách. Kéo và thả vai trò để sắp xếp lại."
+
+msgid "server_settings.list.need_help_with_permissions"
+msgstr "Cần giúp về Quyền hạn?"
+
+msgid "server_settings.list.no_roles"
+msgstr "Không có vai trò"
+
+msgid "server_settings.list.organize_your_members"
+msgstr "Quản lý thành viên"
+
+msgid "server_settings.list.search_roles"
+msgstr "Tìm kiếm vai trò"
+
+msgid "server_settings.members.add_members"
+msgstr "Thêm Thành Viên"
+
+msgid "server_settings.members.add_members_2"
+msgstr "Thêm thành viên"
+
+msgid "server_settings.members.members_cannot_be_manually_added_or_remo"
+msgstr "Không thể thêm hoặc xóa thành viên khỏi vai trò này theo cách thủ công"
+
+msgid "server_settings.members.not_all_members_are_shown_use_search_to"
+msgstr "Không phải tất cả thành viên đều được hiển thị, hãy sử dụng công cụ Tìm Kiếm để tìm các thành viên cụ thể"
+
+msgid "server_settings.members.search_members_2"
+msgstr "Tìm kiếm thành viên"
+
+msgid "server_settings.moderation.all_actions"
+msgstr "Tất cả Hành Động"
+
+msgid "server_settings.moderation.all_messages_will_be_filtered_for_sensit"
+msgstr "Tất cả tin nhắn sẽ được lọc để phát hiện nội dung đa phương tiện có hình ảnh nhạy cảm."
+
+msgid "server_settings.moderation.all_users"
+msgstr "Tất cả Người Dùng"
+
+msgid "server_settings.moderation.ban_reason"
+msgstr "Lý Do Cấm"
+
+msgid "server_settings.moderation.filter_by_action"
+msgstr "Lọc theo Hành Động"
+
+msgid "server_settings.moderation.filter_by_user"
+msgstr "Lọc theo Người Dùng"
+
+msgid "server_settings.moderation.filter_messages_from_all_members"
+msgstr "Lọc tin nhắn từ tất cả thành viên"
+
+msgid "server_settings.moderation.filter_messages_from_server_members_with"
+msgstr "Lọc tin nhắn từ các thành viên máy chủ không giữ vai trò"
+
+msgid "server_settings.moderation.high"
+msgstr "Cao"
+
+msgid "server_settings.moderation.highest"
+msgstr "Cao nhất"
+
+msgid "server_settings.moderation.load_more"
+msgstr "Tải Thêm"
+
+msgid "server_settings.moderation.low"
+msgstr "Thấp"
+
+msgid "server_settings.moderation.members_of_the_server_must_meet_the_foll_2"
+msgstr "Thành viên của máy chủ phải đáp ứng được các tiêu chí sau trước khi có thể gửi tin nhắn. Nếu thành viên đã được chỉ định vai trò và hướng dẫn làm quen máy chủ chưa bật, thì không cần sử dụng các tiêu chí này nữa."
+
+msgid "server_settings.moderation.messages_from_server_members_without_a_r"
+msgstr "Các tin nhắn từ những thành viên máy chủ không giữ vai trò sẽ bị lọc để phát hiện nội dung đa phương tiện có hình ảnh nhạy cảm."
+
+msgid "server_settings.moderation.messages_will_not_be_filtered_for_sensit"
+msgstr "Các tin nhắn sẽ không bị lọc đối với nội dung đa phương tiện có hình ảnh nhạy cảm."
+
+msgid "server_settings.moderation.moderators_must_have_two_factor_authenti"
+msgstr "Điều phối viên phải bật xác thực hai lớp để có thể thực hiện các hành động cấm, đuổi hoặc hạn chế thành viên và xóa tin nhắn."
+
+msgid "server_settings.moderation.must_have_a_verified_email_on_their_disc"
+msgstr "Bạn cần xác nhận email đăng kí Discord."
+
+msgid "server_settings.moderation.must_have_a_verified_phone_on_their_disc"
+msgstr "Phải có số điện thoại đã được xác nhận trên tài khoản Discord."
+
+msgid "server_settings.moderation.no_bans"
+msgstr "Không Cấm"
+
+msgid "server_settings.moderation.no_logs_yet"
+msgstr "Chưa Có Nhật Ký"
+
+msgid "server_settings.moderation.no_reason_provided"
+msgstr "Chưa cung cấp lý do"
+
+msgid "server_settings.moderation.once_moderators_begin_moderating_you_can"
+msgstr "Một khi quản trị viên bắt đầu công việc, bạn có thể tùy chỉnh việc quản trị tại đây."
+
+msgid "server_settings.moderation.previous"
+msgstr "Trở lại"
+
+msgid "server_settings.moderation.require_2fa_for_moderator_actions"
+msgstr "Yêu cầu Xác Minh Hai Bước cho các thao tác của điều phối viên"
+
+msgid "server_settings.moderation.revoke_ban"
+msgstr "Thu hồi lệnh cấm"
+
+msgid "server_settings.moderation.search_bans_by_user_id_or_username"
+msgstr "Tìm kiếm lệnh cấm theo ID người dùng hoặc Tên người dùng"
+
+msgid "server_settings.moderation.server_ban_list"
+msgstr "Danh Sách Người Dùng Bị Cấm Của Máy Chủ"
+
+msgid "server_settings.moderation.this_is_awkward"
+msgstr "Ngại Quá"
+
+msgid "server_settings.moderation.this_option_is_not_available_for_communi"
+msgstr "Tùy chọn này không có trên Máy Chủ Cộng Đồng."
+
+msgid "server_settings.moderation.unrestricted"
+msgstr "Không giới hạn"
+
+msgid "server_settings.moderation.we_broke_something_come_back_later"
+msgstr "Hình như chúng ta vừa làm hỏng thứ gì đó rồi. Quay lại sau nhé."
+
+msgid "server_settings.moderation.you_haven_t_banned_anybody_nbut_if_and_w"
+msgstr "Bạn chưa cấm một ai cả...\nnhưng nếu và khi bắt buộc phải làm như vậy, đừng do dự!"
+
+msgid "server_settings.ownership.check_your_email_we_sent_you_a_verificat"
+msgstr "Hãy kiểm tra email: chúng tôi đã gửi mã xác minh cho bạn. Nhấn vào đây để xác minh đó là bạn."
+
+msgid "server_settings.ownership.didn_t_receive_a_code_or_it_expired_rese"
+msgstr "Không nhận được mã hoặc mã đã hết hạn? Nhấn gửi lại."
+
+msgid "server_settings.ownership.partnered_or_verified_servers_must_reach"
+msgstr "Các máy chủ Đối Tác hoặc máy chủ Đã Xác Thực cần phải liên hệ với đội ngũ Cộng Đồng để gửi yêu cầu chuyển quyền sở hữu. Tuy nhiên, Chương Trình Máy Chủ Đối Tác và Máy Chủ Đã Xác Thực của chúng tôi hiện đang tạm ngưng và không thể xử lý yêu cầu."
+
+msgid "server_settings.ownership.verification_code_sent"
+msgstr "Mã xác minh đã được gửi."
+
+msgid "server_settings.ownership.you_didn_t_enter_the_server_name_correct"
+msgstr "Bạn chưa nhập đúng tên máy chủ"
+
+msgid "server_settings.people.12_hours"
+msgstr "12 giờ"
+
+msgid "server_settings.people.24_hours"
+msgstr "24 giờ"
+
+msgid "server_settings.people.2_hours"
+msgstr "2 giờ"
+
+msgid "server_settings.people.6_hours"
+msgstr "6 giờ"
+
+msgid "server_settings.people.before_searching_we_need_to_index_this_s"
+msgstr "Trước khi tìm kiếm, chúng ta cần lập chỉ mục cho máy chủ này. Hãy chờ một chút."
+
+msgid "server_settings.people.bot_invite"
+msgstr "Lời mời bot"
+
+msgid "server_settings.people.create_an_invite_link_anyone_can_use_to"
+msgstr "Tạo liên kết mời để bất kỳ ai cũng có thể dùng để tham gia hoặc mời bạn bè trực tiếp."
+
+msgid "server_settings.people.create_invite_link"
+msgstr "Tạo liên kết mời"
+
+msgid "server_settings.people.enable_invites"
+msgstr "Mở Lời Mời"
+
+msgid "server_settings.people.engaged_in_suspected_spam_activity"
+msgstr "Đã tham gia hoạt động spam đáng ngờ"
+
+msgid "server_settings.people.integration"
+msgstr "Tích hợp"
+
+msgid "server_settings.people.just_now"
+msgstr "vừa nãy"
+
+msgid "server_settings.people.manual_verification"
+msgstr "Xác Minh Thủ Công"
+
 msgid "server_settings.people.more_options"
-msgstr "tùy chọn khác"
+msgstr "Mở Thêm Tùy Chọn"
+
+msgid "server_settings.people.no_members_match_these_search_results"
+msgstr "Không có thành viên khớp với kết quả tìm kiếm."
+
+msgid "server_settings.people.pause_dms"
+msgstr "Tạm dừng DM"
+
+msgid "server_settings.people.pause_invites"
+msgstr "Tạm Dừng Lời Mời"
+
+msgid "server_settings.people.recent_members"
+msgstr "Thành viên gần đây"
+
+msgid "server_settings.people.search_by_username_or_id"
+msgstr "Tìm theo tên người dùng hoặc id"
+
+msgid "server_settings.people.security_actions"
+msgstr "Hành Động Bảo Mật"
+
+msgid "server_settings.people.sent_excessive_dms_to_non_friend_server"
+msgstr "Đã gửi quá nhiều DM tới các thành viên máy chủ không phải bạn bè trong 24 giờ qua"
+
+msgid "server_settings.people.sort"
+msgstr "Sắp xếp"
+
+msgid "server_settings.people.student_hub"
+msgstr "Student Hub"
+
+msgid "server_settings.people.temporarily_stop_new_direct_messages_fro"
+msgstr "Tạm thời chặn tin nhắn trực tiếp mới giữa các thành viên trong máy chủ của bạn. Bạn bè vẫn có thể DM lẫn nhau, điều phối viên vẫn có thể DM các thành viên và ứng dụng của bạn vẫn có thể DM các thành viên."
+
+msgid "server_settings.people.temporarily_stop_new_members_from_joinin"
+msgstr "Tạm thời không cho các thành viên mới tham gia vào máy chủ này thông qua lời mời hoặc liên kết ảo."
+
+msgid "server_settings.people.twitch_integration"
+msgstr "Twitch (Tích hợp)"
+
+msgid "server_settings.people.user_can_t_talk_in_server_until_they_cha"
+msgstr "Người dùng không thể trò chuyện trong máy chủ cho đến khi họ thay đổi tên thành viên"
+
+msgid "server_settings.people.youtube_integration"
+msgstr "YouTube (Tích hợp)"
+
+msgid "server_settings.profile.no_inactive_channel"
+msgstr "Không có Kênh Không Hoạt Động nào"
+
+msgid "server_settings.profile.no_level"
+msgstr "Không Có Cấp"
+
+msgid "server_settings.profile.no_system_messages"
+msgstr "Không có Tin Nhắn Hệ Thống"
+
+msgid "server_settings.profile.prompt_members_to_reply_to_welcome_messa"
+msgstr "Giúp thành viên trả lời thông báo chào mừng bằng sticker."
+
+msgid "server_settings.profile.remove_background"
+msgstr "Gỡ bỏ nền"
+
+msgid "server_settings.profile.send_a_message_when_someone_boosts_this"
+msgstr "Gửi một tin nhắn khi ai đó tăng cường máy chủ."
+
+msgid "server_settings.profile.send_a_random_welcome_message_when_someo"
+msgstr "Gửi một tin nhắn chào mừng đến những người mới tham gia vào máy chủ này."
+
+msgid "server_settings.profile.send_helpful_tips_for_server_setup"
+msgstr "Gửi các chỉ dẫn hữu ích cho việc thiết lập máy chủ."
+
+msgid "server_settings.profile.server_invite_background"
+msgstr "Ảnh Nền Lời Mời Vào Máy Chủ"
+
+msgid "server_settings.profile.show_boost_progress_bar"
+msgstr "Hiển thị thanh tiến trình Nâng Cấp"
+
+msgid "server_settings.profile.this_will_determine_whether_members_who"
+msgstr "Điều này sẽ xác định liệu thành viên đã cài đặt rõ ràng để nhận thông báo cho mỗi tin nhắn được gửi trong máy chủ hay chưa."
+
+msgid "server_settings.profile.upload_background"
+msgstr "Tải Lên Ảnh Nền"
+
+msgid "server_settings.profile.we_recommend_an_image_of_at_least_512x51"
+msgstr "Chúng tôi khuyến nghị sử dụng hình ảnh có kích thước tối thiểu 512x512."
+
+msgid "server_settings.role_is_locked_because_it_is_a_higher_ra"
+msgstr "Vai trò đã bị khóa vì bạn không đủ thẩm quyền."
+
+msgid "server_settings.role_is_locked_because_it_is_your_highes"
+msgstr "Vai trò đã bị khóa vì bạn không đủ thẩm quyền. Vui lòng hỏi người quản lý cấp cao hơn hoặc Chủ Sở Hữu Máy Chủ để được hỗ trợ."
+
+msgid "settings.accessibility"
+msgstr "Trợ Năng"
 
 msgid "settings.account"
-msgstr "Account"
+msgstr "Tài Khoản"
+
+msgid "settings.account.account_info"
+msgstr "Thông Tin Tài Khoản"
+
+msgid "settings.account.close_your_account"
+msgstr "Đóng tài khoản của bạn"
+
+msgid "settings.account.delete_account"
+msgstr "Xóa Tài Khoản"
+
+msgid "settings.account.disable_account"
+msgstr "Vô Hiệu Hóa Tài Khoản"
+
+msgid "settings.account.disable_your_account"
+msgstr "Vô hiệu hóa tài khoản của bạn"
+
+msgid "settings.account.hide"
+msgstr "Ẩn"
+
+msgid "settings.account.multi_factor_authentication"
+msgstr "Xác Thực Đa Nhân Tố"
+
+msgid "settings.account.password_and_security"
+msgstr "Mật Khẩu & Bảo Mật"
+
+msgid "settings.account.permanently_close_your_account"
+msgstr "Đóng vĩnh viễn tài khoản của bạn."
+
+msgid "settings.account.reveal"
+msgstr "Hiển thị"
+
+msgid "settings.account.status"
+msgstr "Trạng thái tài khoản"
+
+msgid "settings.account.temporarily_disable_your_account"
+msgstr "Vô hiệu hóa tạm thời tài khoản của bạn."
+
+msgid "settings.activity.allow_friends_to_receive_a_push_notifica"
+msgstr "Cho phép bạn bè nhận thông báo đẩy khi bạn trực tuyến."
+
+msgid "settings.activity.allow_members_that_you_interact_with_the"
+msgstr "Cho phép những thành viên bạn tương tác nhiều nhất nhận thông báo khi bạn bắt đầu stream trong các máy chủ nhỏ."
+
+msgid "settings.activity.automatically_share_my_activity_when_joi"
+msgstr "Tự động chia sẻ hoạt động của tôi khi tham gia vào một máy chủ"
+
+msgid "settings.activity.do_not_share_in_any_servers"
+msgstr "Không chia sẻ trong bất kỳ máy chủ nào"
+
+msgid "settings.activity.server_settings_ignored_when_not_sharing"
+msgstr "Cài đặt máy chủ bị bỏ qua khi không chia sẻ"
+
+msgid "settings.activity.share_activity_information_from_games_an"
+msgstr "Chia sẻ thông tin hoạt động từ các trò chơi và ứng dụng được kết nối mà tôi sử dụng, bao gồm thông tin về thời điểm và cách tôi tham gia."
+
+msgid "settings.activity.share_in_all_servers"
+msgstr "Chia sẻ trong tất cả các máy chủ"
+
+msgid "settings.activity.share_in_servers_with_200_or_fewer_membe"
+msgstr "Chia sẻ trong các máy chủ có 200 thành viên hoặc ít hơn"
+
+msgid "settings.activity.share_my_activity"
+msgstr "Chia sẻ hoạt động của tôi"
+
+msgid "settings.activity.share_when_i_come_online"
+msgstr "Chia sẻ khi tôi trực tuyến"
+
+msgid "settings.activity.share_when_i_start_streaming"
+msgstr "Chia sẻ khi tôi bắt đầu stream"
+
+msgid "settings.activity.show_fewer_servers"
+msgstr "Hiển thị ít máy chủ hơn"
+
+msgid "settings.activity.toggle_all_off"
+msgstr "Tắt Tất Cả"
+
+msgid "settings.activity.toggle_all_on"
+msgstr "Bật Tất Cả"
+
+msgid "settings.activity.what_activity_i_share"
+msgstr "Hoạt Động Nào Tôi Chia Sẻ"
+
+msgid "settings.activity.where_i_share_activity"
+msgstr "Nơi tôi chia sẻ hoạt động"
+
+msgid "settings.activity.your_activity_is_always_shared_with_your"
+msgstr "Hoạt động của bạn luôn được chia sẻ với bạn bè."
+
+msgid "settings.activity_privacy"
+msgstr "Tính bảo mật của Hoạt động"
+
+msgid "settings.advanced.show_diagnostic_settings"
+msgstr "Hiển Thị Cài Đặt Chẩn Đoán"
+
+msgid "settings.appearance.app_icon"
+msgstr "Biểu tượng ứng dụng"
+
+msgid "settings.appearance.chat_box"
+msgstr "Khung Trò Chuyện"
+
+msgid "settings.appearance.colours"
+msgstr "Màu sắc"
+
+msgid "settings.appearance.default_themes"
+msgstr "Nền Chủ Đề Mặc Định"
+
+msgid "settings.appearance.select_a_language"
+msgstr "Chọn Ngôn ngữ"
+
+msgid "settings.appearance.show_send_message_button"
+msgstr "Hiển thị nút gửi tin nhắn"
+
+msgid "settings.appearance.streamer_mode"
+msgstr "Chế độ streamer"
+
+msgid "settings.billing"
+msgstr "Thanh toán"
+
+msgid "settings.billing.payment_methods"
+msgstr "Phương thức thanh toán"
+
+msgid "settings.blocked.blocked_accounts"
+msgstr "Tài khoản đã bị chặn"
+
+msgid "settings.blocked.ignore_block"
+msgstr "Bỏ Qua & Chặn"
+
+msgid "settings.blocked.ignored_accounts"
+msgstr "Tài khoản bị bỏ qua"
 
 msgid "settings.camera.camera"
 msgstr "Camera"
 
+msgid "settings.camera.test_video"
+msgstr "Video Kiểm Tra"
+
+msgid "settings.connected_apps"
+msgstr "Ứng Dụng Đã Kết Nối"
+
+msgid "settings.data_privacy"
+msgstr "Dữ Liệu & Bảo Mật"
+
+msgid "settings.data_privacy.how_discord_uses_data"
+msgstr "Cách Discord Sử Dụng Dữ Liệu Của Tôi"
+
+msgid "settings.default_keybinds.add_reaction"
+msgstr "Thêm Biểu Cảm"
+
+msgid "settings.default_keybinds.default_keybinds"
+msgstr "Phím Tắt Mặc Định"
+
+msgid "settings.default_keybinds.drag_and_drop"
+msgstr "Kéo và Thả"
+
+msgid "settings.default_keybinds.edit_message"
+msgstr "Chỉnh Sửa Tin Nhắn"
+
+msgid "settings.default_keybinds.miscellaneous"
+msgstr "Hỗn Hợp"
+
+msgid "settings.default_keybinds.navigate_forward_and_backward_in_page_hi"
+msgstr "Điều hướng chuyển tiếp và quay lại trong mục lịch sử trang"
+
 msgid "settings.default_keybinds.navigation"
-msgstr "điều hướng"
+msgstr "Điều Hướng"
+
+msgid "settings.default_keybinds.open_context_menu"
+msgstr "Mở menu ngữ cảnh"
+
+msgid "settings.default_keybinds.show_keyboard_shortcuts_list"
+msgstr "Hiện Danh Sách Phím Tắt"
+
+msgid "settings.default_keybinds.start_drag_and_drop"
+msgstr "Bắt Đầu Kéo và Thả"
+
+msgid "settings.default_keybinds.these_shortcuts_work_when_focused_on_a_m"
+msgstr "Những phím tắt này sẽ có tác dụng khi sử dụng trong tin nhắn."
+
+msgid "settings.default_keybinds.toggle_emoji_picker"
+msgstr "Chuyển đổi công cụ chọn emoji"
+
+msgid "settings.default_keybinds.toggle_gif_picker"
+msgstr "Chuyển đổi công cụ chọn ảnh GIF"
+
+msgid "settings.default_keybinds.toggle_mute"
+msgstr "Bật/tắt âm"
+
+msgid "settings.default_keybinds.toggle_quickswitcher"
+msgstr "Công Tắc Chuyển Đổi Nhanh"
+
+msgid "settings.default_keybinds.upload_a_file"
+msgstr "Tải Lên Tệp"
+
+msgid "settings.default_keybinds.voice_and_video"
+msgstr "Thoại và Video"
+
+msgid "settings.developer.developer_mode"
+msgstr "Chế Độ Nhà Phát Triển"
+
+msgid "settings.devices.mic_test"
+msgstr "Kiểm tra Mic"
 
 msgid "settings.devices.microphone"
 msgstr "Micrô"
 
+msgid "settings.devices.microphone_volume"
+msgstr "Âm Lượng Microphone"
+
+msgid "settings.devices.playing_back_your_beautiful_voice"
+msgstr "Đang phát lại giọng nói ngọt ngào của bạn đó"
+
+msgid "settings.devices.speaker_volume"
+msgstr "Âm Lượng Loa Ngoài"
+
+msgid "settings.devices.stop_testing"
+msgstr "Dừng Kiểm Tra"
+
+msgid "settings.edit_profiles"
+msgstr "Sửa Hồ Sơ"
+
+msgid "settings.editor.back_to_settings"
+msgstr "Quay lại Cài Đặt"
+
+msgid "settings.editor.color_intensity"
+msgstr "Cường Độ Màu"
+
+msgid "settings.editor.dark_mode"
+msgstr "Chế Độ Tối"
+
+msgid "settings.editor.gradient_direction"
+msgstr "Hướng Chuyển Màu"
+
+msgid "settings.editor.light_mode"
+msgstr "Chế Độ Sáng"
+
 msgid "settings.editor.reset"
 msgstr "Đặt lại"
+
+msgid "settings.experience"
+msgstr "Trải Nghiệm"
+
+msgid "settings.footer.whats_new"
+msgstr "Những nội dung mới?"
+
+msgid "settings.games.add_game"
+msgstr "Thêm trò chơi"
+
+msgid "settings.games.added_games"
+msgstr "Trò chơi đã thêm"
+
+msgid "settings.games.current_game"
+msgstr "Trò Chơi Hiện Tại"
+
+msgid "settings.games.no_games_added"
+msgstr "Không có trò chơi nào được thêm"
+
+msgid "settings.games.now_playing"
+msgstr "Đang chơi!"
+
+msgid "settings.games_apps"
+msgstr "Trò Chơi & Ứng Dụng"
+
+msgid "settings.general.enable_hardware_acceleration"
+msgstr "Bật Tăng Tốc Phần Cứng"
+
+msgid "settings.general.hardware_acceleration_is_disabled_which"
+msgstr "Tăng tốc phần cứng đã tắt, khiến hiệu suất hệ thống và chất lượng hình ảnh giảm xuống."
+
+msgid "settings.gift_inventory.redeem_codes"
+msgstr "Đổi Mã"
+
+msgid "settings.keybinds.add_a_keybind"
+msgstr "Thêm Phím Nóng"
+
+msgid "settings.keybinds.custom_keybinds"
+msgstr "Phím Tắt Tùy Chỉnh"
+
+msgid "settings.keybinds.disable_keybind"
+msgstr "Vô hiệu hóa phím tắt"
+
+msgid "settings.keybinds.edit_keybind"
+msgstr "Chỉnh sửa phím tắt"
+
+msgid "settings.keybinds.enable_keybind"
+msgstr "Kích hoạt phím tắt"
+
+msgid "settings.keybinds.keybind"
+msgstr "Phím nóng"
+
+msgid "settings.keybinds.keybind_action"
+msgstr "Hành động phím tắt"
+
+msgid "settings.keybinds.keybinds_are_custom_keyboard_shortcuts_t"
+msgstr "Phím tắt là các tổ hợp phím tùy chỉnh cho phép bạn thực hiện các hành động cụ thể trong Discord mà không cần nhấp qua menu."
+
+msgid "settings.keybinds.remove_keybind"
+msgstr "Xóa Phím Nóng"
+
+msgid "settings.keybinds.you_haven_t_added_any_custom_keybinds_ye"
+msgstr "Bạn chưa thêm bất kỳ phím tắt tùy chỉnh nào."
+
+msgid "settings.language_time"
+msgstr "Ngôn Ngữ & Thời Gian"
+
+msgid "settings.log_out_question"
+msgstr "Bạn có chắc muốn đăng xuất không?"
+
+msgid "settings.messages.12_hour"
+msgstr "12 giờ"
+
+msgid "settings.messages.24_hour"
+msgstr "24 giờ"
+
+msgid "settings.messages.adjust_the_size_of_the_chat_font"
+msgstr "Điều chỉnh kích thước của phông chữ trò chuyện."
+
+msgid "settings.messages.adjust_the_spacing_between_message_group"
+msgstr "Điều chỉnh khoảng trống giữa các nhóm tin nhắn."
+
+msgid "settings.messages.always_animate"
+msgstr "Luôn chạy hiệu ứng động"
+
+msgid "settings.messages.always_underline_links"
+msgstr "Luôn gạch chân với các liên kết"
+
+msgid "settings.messages.animate_on_interaction"
+msgstr "Hiển thị hiệu ứng động khi tương tác"
+
+msgid "settings.messages.apply_saturation_setting_to_custom_color"
+msgstr "Áp dụng thiết lập độ bão hòa cho màu tùy chỉnh"
+
+msgid "settings.messages.enable_reduced_motion"
+msgstr "Kích Hoạt Giảm Hiệu Ứng Động"
+
+msgid "settings.messages.faster"
+msgstr "Nhanh hơn"
+
+msgid "settings.messages.in_names"
+msgstr "Trong tên"
+
+msgid "settings.messages.make_links_stand_out_more"
+msgstr "Làm cho các liên kết nổi bật hơn."
+
+msgid "settings.messages.minimum_notification_duration"
+msgstr "Thời lượng thông báo tối thiểu"
+
+msgid "settings.messages.never_animate"
+msgstr "Không chạy hiệu ứng động"
+
+msgid "settings.messages.play_animated_emoji"
+msgstr "Chạy emoji động"
+
+msgid "settings.messages.play_sticker_animations"
+msgstr "Phát hoạt ảnh sticker"
+
+msgid "settings.messages.reduced_motion"
+msgstr "Giảm Hiệu Ứng Động"
+
+msgid "settings.messages.saturation"
+msgstr "Độ Bão Hòa"
+
+msgid "settings.messages.show_embeds_and_link_previews"
+msgstr "Hiện xem trước cho liên kết và nội dung nhúng"
+
+msgid "settings.messages.show_emoji_reactions"
+msgstr "Hiển thị tương tác emoji"
+
+msgid "settings.messages.show_image_descriptions"
+msgstr "Hiển thị mô tả hình ảnh"
+
+msgid "settings.messages.show_on_off_indicators"
+msgstr "Hiển thị chỉ báo bật/tắt"
+
+msgid "settings.messages.slower"
+msgstr "Chậm hơn"
+
+msgid "settings.messages.space_between_message_groups"
+msgstr "Khoảng Cách Giữa Các Nhóm Tin Nhắn"
+
+msgid "settings.messages.spacious"
+msgstr "Rộng Rãi"
+
+msgid "settings.messages.text_readability"
+msgstr "Khả Năng Đọc Văn Bản"
+
+msgid "settings.messages.text_size_in_chat"
+msgstr "Kích thước văn bản trong trò chuyện"
+
+msgid "settings.messages.time_format"
+msgstr "Định dạng thời gian"
+
+msgid "settings.messages.visual_density"
+msgstr "Mật Độ Hiển Thị"
+
+msgid "settings.messages.what_happened_to_all_the_beans"
+msgstr "chuyện gì đã xảy ra với tất cả hạt đậu"
 
 msgid "settings.messages.zoom_level"
 msgstr "Mức thu phóng"
 
+msgid "settings.messaging.all_servers"
+msgstr "Tất cả máy chủ"
+
+msgid "settings.messaging.allow_dms_and_friend_requests_from_other"
+msgstr "Cho phép tin nhắn trực tiếp và yêu cầu kết bạn từ các thành viên khác trong máy chủ này"
+
+msgid "settings.messaging.allow_dms_and_friend_requests_from_other_2"
+msgstr "Cho phép các tin nhắn trực tiếp và yêu cầu kết bạn từ những thành viên máy chủ khác"
+
+msgid "settings.messaging.allow_dms_from_other_members_in_this_ser"
+msgstr "Cho phép DM từ các thành viên khác trong máy chủ này"
+
+msgid "settings.messaging.allow_friend_requests_from"
+msgstr "Cho phép Yêu Cầu Kết Bạn từ..."
+
+msgid "settings.messaging.authorised_apps"
+msgstr "Ứng Dụng Được Cho Phép"
+
+msgid "settings.messaging.automatically_filter_suspected_spam_mess"
+msgstr "Tự động lọc các tin nhắn nghi ngờ spam"
+
+msgid "settings.messaging.connected_games"
+msgstr "Trò Chơi Đã Kết Nối"
+
+msgid "settings.messaging.content_filters"
+msgstr "Bộ Lọc Nội Dung"
+
+msgid "settings.messaging.control_who_can_send_you_friend_requests"
+msgstr "Kiểm soát những ai có thể gửi yêu cầu kết bạn cho bạn và cách chúng hiển thị."
+
+msgid "settings.messaging.direct_message_dm_permissions"
+msgstr "Quyền Hạn Tin Nhắn Trực Tiếp (DM)"
+
+msgid "settings.messaging.direct_messages_and_friend_requests"
+msgstr "Tin nhắn trực tiếp và Yêu cầu kết bạn"
+
+msgid "settings.messaging.discord_can_filter_out_some_messages_tha"
+msgstr "Discord có thể lọc ra một số tin nhắn chứa spam. Các tin nhắn này đi vào hộp thư Spam của bạn."
+
+msgid "settings.messaging.do_you_want_to_also_apply_this_change_to"
+msgstr "Bạn có muốn áp dụng thay đổi này cho tất cả các máy chủ hiện tại của mình không? Bạn cũng có thể tắt tin nhắn trực tiếp cho từng máy chủ bằng cách truy cập vào trang cài đặt của máy chủ đó."
+
+msgid "settings.messaging.do_you_want_to_also_apply_this_change_to_2"
+msgstr "Bạn có muốn áp dụng thay đổi này cho tất cả các máy chủ hiện tại của bạn không? Bạn cũng có thể tắt yêu cầu tin nhắn cho từng máy chủ riêng bằng cách truy cập vào trang cài đặt của máy chủ đó."
+
+msgid "settings.messaging.don_t_filter_spam"
+msgstr "Đừng lọc spam"
+
+msgid "settings.messaging.everyone"
+msgstr "Tất cả mọi người"
+
+msgid "settings.messaging.filter_all_spam"
+msgstr "Lọc tất cả spam"
+
+msgid "settings.messaging.filter_messages_from_non_friends_recomme"
+msgstr "Lọc tin nhắn từ người không phải bạn bè (Đề xuất)"
+
+msgid "settings.messaging.filter_messages_from_server_members_you"
+msgstr "Lọc tin nhắn từ các thành viên máy chủ mà bạn không biết."
+
+msgid "settings.messaging.friend_of_friends"
+msgstr "Bạn của bạn bè"
+
+msgid "settings.messaging.friend_request_permissions"
+msgstr "Quyền Hạn Yêu Cầu Kết Bạn"
+
+msgid "settings.messaging.manage_your_games_in_authorised_apps"
+msgstr "Quản lý các trò chơi của bạn trong Ứng Dụng Được Cho Phép"
+
+msgid "settings.messaging.message_requests_2"
+msgstr "Yêu cầu tin nhắn"
+
+msgid "settings.messaging.messaging_in_connected_games"
+msgstr "Nhắn tin trong Trò Chơi Đã Kết Nối"
+
 msgid "settings.messaging.no"
 msgstr "Không"
+
+msgid "settings.messaging.server_members"
+msgstr "Thành viên máy chủ"
+
+msgid "settings.messaging.server_members_can_only_send_you_friend"
+msgstr "Thành viên máy chủ chỉ có thể gửi yêu cầu kết bạn cho bạn từ những máy chủ mà bạn cũng cho phép Tin Nhắn Trực Tiếp."
+
+msgid "settings.messaging.server_privacy"
+msgstr "Bảo Mật Máy Chủ"
+
+msgid "settings.messaging.spam_filters"
+msgstr "Bộ Lọc Spam"
 
 msgid "settings.messaging.yes"
 msgstr "Có"
 
+msgid "settings.messaging_permissions"
+msgstr "Quyền Hạn Tin Nhắn"
+
 msgid "settings.messengers.code"
 msgstr "mã"
+
+msgid "settings.nitro"
+msgstr "Nitro"
 
 msgid "settings.notifications"
 msgstr "thông báo"
 
+msgid "settings.notifications.badges"
+msgstr "Huy hiệu"
+
+msgid "settings.notifications.enable_desktop_notifications"
+msgstr "Cho Phép Thông Báo Máy Tính Bàn"
+
+msgid "settings.notifications.enable_taskbar_flashing"
+msgstr "Bật Thanh Tác Vụ Nhấp Nháy"
+
+msgid "settings.notifications.enable_unread_message_badge"
+msgstr "Bật Huy Hiệu Tin Nhắn Chưa Đọc"
+
+msgid "settings.notifications.friends_come_online"
+msgstr "Bạn bè trực tuyến"
+
+msgid "settings.notifications.hide_advanced_notification_settings"
+msgstr "Ẩn Cài Đặt Thông Báo Nâng Cao"
+
+msgid "settings.notifications.mobile_notification_delay"
+msgstr "Độ Trễ Thông Báo Di Động"
+
+msgid "settings.notifications.show_advanced_notification_settings"
+msgstr "Hiển Thị Cài Đặt Thông Báo Nâng Cao"
+
+msgid "settings.notifications.shows_a_red_badge_on_the_app_icon_when_y"
+msgstr "Hiển Thị Huy Hiệu Màu Đỏ Trên Biểu Tượng Ứng Dụng Khi Bạn Có Tin Nhắn Chưa Đọc."
+
+msgid "settings.plugins.installed"
+msgstr "Đã cài đặt"
+
+msgid "settings.profile.advanced_mode_give_me_all_the_buttons_an"
+msgstr "Chế độ nâng cao: đưa hết nút và số cho tôi!"
+
+msgid "settings.profile.automatic_gain_control"
+msgstr "Tự Động Nhận Điều Khiển"
+
+msgid "settings.profile.automatically_adjust_microphone_volume_t"
+msgstr "Tự động điều chỉnh âm lượng micro để đảm bảo độ rõ ràng và độ ổn định."
+
+msgid "settings.profile.bypass_system_audio_input_processing"
+msgstr "Bỏ qua Đầu vào Âm thanh của Hệ thống"
+
+msgid "settings.profile.controls_how_much_sound_discord_transmits"
+msgstr "Kiểm soát âm lượng âm thanh mà Discord truyền từ mic của bạn."
+
+msgid "settings.profile.echo_cancellation"
+msgstr "Huỷ Tiếng Vang"
+
+msgid "settings.profile.hide_advanced_voice_settings"
+msgstr "Ẩn Cài Đặt Giọng Nói Nâng Cao"
+
+msgid "settings.profile.input_profile"
+msgstr "Nhập thông tin Hồ sơ"
+
+msgid "settings.profile.input_sensitivity"
+msgstr "Độ Nhạy Đầu Vào"
+
+msgid "settings.profile.noise_suppression"
+msgstr "Chặn Tiếng Ồn"
+
+msgid "settings.profile.pure_audio_open_mic_with_no_processing"
+msgstr "Âm thanh nguyên bản: mở mic không xử lý"
+
+msgid "settings.profile.push_to_talk_keybind"
+msgstr "Phím Tắt Nhấn Để Nói"
+
+msgid "settings.profile.show_advanced_voice_settings"
+msgstr "Hiển Thị Cài Đặt Giọng Nói Nâng Cao"
+
+msgid "settings.profile.studio"
+msgstr "Studio"
+
+msgid "settings.profile.voice_isolation"
+msgstr "Tách giọng nói"
+
+msgid "settings.registered_games"
+msgstr "Trò chơi đã đăng ký"
+
+msgid "settings.soundboard.choose_a_server"
+msgstr "Chọn một máy chủ"
+
+msgid "settings.soundboard.soundboard_volume"
+msgstr "Âm lượng Biểu Cảm Tiếng"
+
+msgid "settings.soundboard.the_sound_used_has_been_removed_from_the"
+msgstr "Âm thanh sử dụng đã bị xóa khỏi máy chủ nơi nó bắt đầu. Hãy chọn âm thanh khác."
+
+msgid "settings.sounds.disable_all_notification_sounds"
+msgstr "Tắt tất cả Âm thanh thông báo"
+
+msgid "settings.sounds.enable_disable_sounds_for_new_messages_a"
+msgstr "Bật/tắt âm thanh cho các tin nhắn mới và các cuộc gọi đến."
+
+msgid "settings.sounds.incoming_ring"
+msgstr "Chuông Đến"
+
+msgid "settings.sounds.new_message"
+msgstr "Tin Nhắn Mới"
+
+msgid "settings.sounds.stream_started"
+msgstr "Stream Đã Bắt Đầu"
+
+msgid "settings.sounds.stream_stopped"
+msgstr "Stream Đã Ngừng"
+
+msgid "settings.sounds.user_join"
+msgstr "Người Dùng Tham Gia"
+
+msgid "settings.sounds.user_leave"
+msgstr "Người Dùng Thoát Ra"
+
+msgid "settings.sounds.viewer_join"
+msgstr "Người Xem Tham Gia"
+
+msgid "settings.sounds.viewer_leave"
+msgstr "Người Xem Rời Đi"
+
+msgid "settings.sounds.volume"
+msgstr "Âm Lượng"
+
+msgid "settings.streaming.allows_others_to_see_a_preview_of_your_s"
+msgstr "Cho phép người khác xem trước stream của bạn trước khi tham gia."
+
+msgid "settings.streaming.show_stream_previews"
+msgstr "Hiển Thị Xem Trước Stream"
+
 msgid "settings.system"
-msgstr "Hệ thống"
+msgstr "Hệ Thống"
+
+msgid "settings.view.make_discord_yours_only_with_nitro"
+msgstr "Cá nhân hóa Discord của bạn. Chỉ có khi đăng ký Nitro."
+
+msgid "settings.view.preview_theme"
+msgstr "Xem Trước Chủ Đề"
+
+msgid "settings.voice_video"
+msgstr "Giọng nói và Video"
+
+msgid "sidebar.dms.official"
+msgstr "CHÍNH THỨC"
+
+msgid "sidebar.top.boost_goal"
+msgstr "Nâng Cấp Mục Tiêu"
+
+msgid "sidebar.top.channels_and_roles"
+msgstr "Kênh & Vai trò"
+
+msgid "sidebar.voice.connected_on_another_client"
+msgstr "Đã kết nối trên một thiết bị khác"
+
+msgid "signin.account_disabled"
+msgstr "Vô Hiệu Hóa Tài Khoản"
+
+msgid "signin.account_scheduled_for_deletion"
+msgstr "Lịch Xóa Tài Khoản"
+
+msgid "signin.check_your_phone"
+msgstr "Kiểm tra điện thoại đi!"
+
+msgid "signin.email_or_phone"
+msgstr "Email hoặc Số Điện Thoại"
+
+msgid "signin.enter_2fa_verification_code"
+msgstr "Nhập mã Xác Minh Hai Bước 2FA"
+
+msgid "signin.field_required"
+msgstr "Đây là trường bắt buộc."
+
+msgid "signin.forgot_your_password"
+msgstr "Quên mật khẩu?"
+
+msgid "signin.log_in_with_qr_code"
+msgstr "Đăng nhập bằng Mã QR"
+
+msgid "signin.multi_factor_authentication"
+msgstr "Xác Thực Đa Nhân Tố"
+
+msgid "signin.need_an_account"
+msgstr "Cần một tài khoản?"
+
+msgid "signin.not_me_start_over"
+msgstr "Không phải tôi, bắt đầu lại"
+
+msgid "signin.or_sign_in_with_a_passkey"
+msgstr "Hoặc đăng nhập bằng mã khóa"
+
+msgid "signin.password"
+msgstr "Mật khẩu"
+
+msgid "signin.register"
+msgstr "Đăng ký"
+
+msgid "signin.restore_account"
+msgstr "Phục Hồi Tài Khoản"
+
+msgid "signin.so_excited_to_see_you_again"
+msgstr "Rất vui mừng khi được gặp lại bạn!"
+
+msgid "signin.use_a_backup_code"
+msgstr "Dùng mã dự phòng"
+
+msgid "signin.use_a_code_sent_to_your_phone"
+msgstr "Sử dụng mã được gửi qua điện thoại"
+
+msgid "signin.welcome_back"
+msgstr "Chào mừng trở lại!"
+
+msgid "spelling.add_to_dictionary"
+msgstr "Thêm Vào Từ Điển"
+
+msgid "standard_theme.ash"
+msgstr "Xám Tro"
+
+msgid "status.dnd_description"
+msgstr "Bạn sẽ không nhận được thông báo trên màn hình"
+
+msgid "status.do_not_disturb"
+msgstr "Vui Lòng Không Làm Phiền"
+
+msgid "status.for_15_minutes"
+msgstr "Trong vòng 15 Phút"
+
+msgid "status.for_1_hour"
+msgstr "Trong vòng 1 Giờ"
+
+msgid "status.for_24_hours"
+msgstr "Trong vòng 24 Giờ"
+
+msgid "status.for_3_days"
+msgstr "Trong 3 Ngày"
+
+msgid "status.for_8_hours"
+msgstr "Trong vòng 8 Giờ"
+
+msgid "status.forever"
+msgstr "Vĩnh viễn"
+
+msgid "status.idle"
+msgstr "Chờ"
+
+msgid "status.invisible"
+msgstr "Vô hình"
+
+msgid "status.invisible_description"
+msgstr "Bạn sẽ xuất hiện ngoại tuyến"
+
+msgid "status.playing"
+msgstr "Đang chơi"
 
 msgid "status.today"
 msgstr "Hôm nay"
 
+msgid "status.user_settings"
+msgstr "Cài đặt người dùng"
+
+msgid "switcher.1_week"
+msgstr "1 tuần"
+
+msgid "switcher.2_weeks"
+msgstr "2 tuần"
+
+msgid "switcher.3_days"
+msgstr "3 ngày"
+
+msgid "switcher.add_another_answer"
+msgstr "Thêm một câu trả lời khác"
+
+msgid "switcher.allow_multiple_answers"
+msgstr "Cho phép nhiều câu trả lời"
+
+msgid "switcher.create_a_poll"
+msgstr "Tạo một khảo sát"
+
+msgid "switcher.previous_channels"
+msgstr "Kênh trước"
+
+msgid "switcher.what_question_do_you_want_to_ask"
+msgstr "Câu hỏi bạn muốn đặt ra là gì?"
+
+msgid "switcher.where_would_you_like_to_go"
+msgstr "Bạn muốn đi đâu?"
+
+msgid "tag_card.private_server"
+msgstr "Máy Chủ Riêng Tư"
+
+msgid "tag_card.the_server_has_limited_who_can_see_this"
+msgstr "Máy chủ đã giới hạn những người có thể xem hồ sơ này."
+
+msgid "tag_card.unable_to_load_server_profile"
+msgstr "Không thể tải hồ sơ máy chủ"
+
+msgid "tag_card.unknown_server"
+msgstr "Máy Chủ Chưa Xác Định"
+
+msgid "thread.any_changes_you_made_will_be_lost_if_you"
+msgstr "Những thay đổi bạn đã thực hiện sẽ bị mất nếu bạn thoát lúc này."
+
+msgid "thread.are_you_sure_you_want_to_go"
+msgstr "Bạn có chắc chắn muốn rời đi không?"
+
+msgid "thread.back_to_editing"
+msgstr "Trở về chỉnh sửa"
+
+msgid "thread.enter_a_message_to_start_the_conversatio"
+msgstr "Nhập một tin nhắn để bắt đầu cuộc trò chuyện!"
+
+msgid "thread.exit"
+msgstr "Thoát"
+
+msgid "thread.new_thread"
+msgstr "Chủ Đề Mới"
+
+msgid "thread.only_people_you_invite_and_moderators_ca"
+msgstr "Chỉ những người bạn mời và điều phối viên mới có thể xem"
+
+msgid "thread.private_thread"
+msgstr "Chủ Đề Riêng Tư"
+
+msgid "timeline.view.jump_to_original_message"
+msgstr "Đi Đến Tin Nhắn Gốc"
+
+msgid "timeline.view.jump_to_present"
+msgstr "Nhảy đến hiện tại"
+
+msgid "timeline.view.this_is_the_beginning_of_this_server"
+msgstr "Đây là khởi đầu của máy chủ này."
+
+msgid "timeline.view.you_are_viewing_a_reply"
+msgstr "Bạn Đang Xem Một Phản Hồi."
+
+msgid "timeline.view.you_re_viewing_older_messages"
+msgstr "Bạn Đang Xem Các Tin Nhắn Cũ"
+
 msgid "uploads.got_it"
 msgstr "Tôi hiểu"
+
+msgid "uploads.you_can_add_comments_before_uploading"
+msgstr "Bạn có thể thêm bình luận trước khi tải lên."
+
+msgid "window_bar.help"
+msgstr "Trợ giúp"
+
+msgid "window_bar.inbox"
+msgstr "Hộp thư đến"
+
+msgid "window_bar.jump_to_message"
+msgstr "Đi đến mục Tin Nhắn"
+
+msgid "window_bar.mark_all_as_read"
+msgstr "Đánh dấu đã đọc tất cả"
+
+msgid "window_bar.unreads"
+msgstr "Chưa đọc"

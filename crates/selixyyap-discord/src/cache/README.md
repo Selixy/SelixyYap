@@ -1,5 +1,12 @@
 # crates/selixyyap-discord/src/cache
 
+## `saved_notice.rs`
+
+Relit l'avis d'un message enregistré. Un salon se lit d'un bloc : un seul
+enregistrement refusé perdrait tout le salon. L'annonce de fin de sondage
+s'écrivait `"PollResult"`, sans résultat ; elle se relit avec un résultat
+vide, que le prochain chargement depuis Discord remplace.
+
 ## Notes des fichiers
 
 Les commentaires de documentation du code, repris tels quels (en anglais).

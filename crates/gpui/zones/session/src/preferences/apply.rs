@@ -7,13 +7,14 @@ use selixyyap_gpui_kit::set_theme;
 use selixyyap_layout::{Animate, Layout, Themes, load_translations};
 
 pub fn apply_language(root: &Path) {
-    load_translations(root);
-    read(root).prefs.apply_language();
+    let layout = read(root);
+    load_translations(root, layout.prefs.active_plugins());
+    layout.prefs.apply_language();
 }
 
 pub fn apply_preferences(cx: &mut App, root: &Path) {
-    load_translations(root);
     let layout = read(root);
+    load_translations(root, layout.prefs.active_plugins());
     layout.prefs.apply_language();
     set_theme(cx, Themes::read(&layout).palette().1);
     apply_motion(cx, &layout);

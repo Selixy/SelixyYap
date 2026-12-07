@@ -3,8 +3,6 @@ use std::sync::Arc;
 use gpui::RenderImage;
 use image::{Frame, RgbaImage, imageops};
 
-use crate::emoji::pack::png;
-
 const SOURCE_SIDE: u32 = 72;
 
 fn premultiplied(bitmap: &mut RgbaImage) {
@@ -28,8 +26,8 @@ fn straight(bitmap: &mut RgbaImage) {
     }
 }
 
-pub(super) fn render(emoji: &str, pixels: u32) -> Option<Arc<RenderImage>> {
-    let decoded = image::load_from_memory_with_format(png(emoji)?, image::ImageFormat::Png)
+pub(super) fn render(png: &[u8], pixels: u32) -> Option<Arc<RenderImage>> {
+    let decoded = image::load_from_memory_with_format(png, image::ImageFormat::Png)
         .ok()?
         .into_rgba8();
     let mut bitmap = if pixels < SOURCE_SIDE {

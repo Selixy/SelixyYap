@@ -1,7 +1,7 @@
 # connecting
 
-L'écran de connexion du client web de Discord : il couvre les zones sous la barre de titre tant que la
-session de la passerelle n'est pas établie.
+L'écran de connexion du client web de Discord : il couvre toute la fenêtre, barre de titre comprise,
+tant que la session de la passerelle n'est pas établie.
 
 ## Qui fait quoi
 

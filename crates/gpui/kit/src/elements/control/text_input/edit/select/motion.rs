@@ -1,6 +1,9 @@
 use gpui::{Pixels, point, px};
 
-use super::boundaries::{next_grapheme, next_word, previous_grapheme, previous_word};
+use super::{
+    boundaries::{next_word, previous_word},
+    emoji::{step_left, step_right},
+};
 use crate::TextInput;
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
@@ -22,8 +25,8 @@ impl TextInput {
         let (text, cursor) = (self.content.as_str(), self.cursor());
         let goal = self.goal.take();
         match motion {
-            TextMotion::Left => previous_grapheme(text, cursor),
-            TextMotion::Right => next_grapheme(text, cursor),
+            TextMotion::Left => step_left(text, cursor),
+            TextMotion::Right => step_right(text, cursor),
             TextMotion::WordLeft => previous_word(text, cursor),
             TextMotion::WordRight => next_word(text, cursor),
             TextMotion::Up => self.row_target(-1.0, goal),

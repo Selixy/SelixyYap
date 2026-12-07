@@ -2,21 +2,17 @@ use std::{cell::Cell, ops::Range, rc::Rc};
 
 use gpui::{
     App, AvailableSpace, Bounds, Element, ElementId, GlobalElementId, HighlightStyle,
-    InspectorElementId, IntoElement, LayoutId, Pixels, SharedString, Style, TextRun, Window,
-    point, px, relative, size,
+    InspectorElementId, IntoElement, LayoutId, Pixels, SharedString, Style, Window, point, px,
+    relative, size,
 };
+
+use super::line::Line;
 
 pub struct FitText {
     words: Line,
     fallback: Line,
     reserve: Pixels,
     strong: HighlightStyle,
-}
-
-#[derive(Clone)]
-struct Line {
-    text: SharedString,
-    marks: Vec<Range<usize>>,
 }
 
 impl FitText {
@@ -48,33 +44,6 @@ impl FitText {
     pub fn strong(mut self, strong: HighlightStyle) -> Self {
         self.strong = strong;
         self
-    }
-}
-
-impl Line {
-    fn runs(&self, base: &gpui::TextStyle, strong: HighlightStyle) -> Vec<TextRun> {
-        let bold = base.clone().highlight(strong);
-        let mut runs = Vec::new();
-        let mut from = 0;
-        for mark in &self.marks {
-            if mark.start > from {
-                runs.push(base.to_run(mark.start - from));
-            }
-            runs.push(bold.to_run(mark.len()));
-            from = mark.end;
-        }
-        if from < self.text.len() {
-            runs.push(base.to_run(self.text.len() - from));
-        }
-        runs
-    }
-
-    fn width(&self, base: &gpui::TextStyle, strong: HighlightStyle, window: &Window) -> Pixels {
-        let font = base.font_size.to_pixels(window.rem_size());
-        window
-            .text_system()
-            .shape_line(self.text.clone(), font, &self.runs(base, strong), None)
-            .width
     }
 }
 
@@ -150,12 +119,7 @@ impl Element for FitText {
         } else {
             &self.words
         };
-        let base = window.text_style();
-        let font = base.font_size.to_pixels(window.rem_size());
-        let runs = line.runs(&base, self.strong);
-        let shaped = window
-            .text_system()
-            .shape_line(line.text.clone(), font, &runs, None);
+        let shaped = line.shape(&window.text_style(), self.strong, window);
         let row = window.line_height();
         shaped
             .paint(point(bounds.origin.x, bounds.origin.y), row, window, cx)

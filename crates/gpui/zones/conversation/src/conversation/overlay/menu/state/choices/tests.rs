@@ -37,8 +37,8 @@ fn everything_allowed_lists_every_row() {
         Choice::Pin { pinned: false },
         Choice::MarkUnread,
         Choice::CopyLink,
-        Choice::Report,
         Choice::Delete,
+        Choice::Report,
         Choice::CopyId,
     ];
     assert_eq!(choices, Some(expected));
@@ -100,4 +100,14 @@ fn reactions_are_listed_only_when_the_message_has_some() {
     assert!(with.is_some_and(|rows| rows.contains(&Choice::ViewReactions)));
     let without = Choices::allowed(&message(), ALL).map(|choices| choices.rows);
     assert!(without.is_some_and(|rows| !rows.contains(&Choice::ViewReactions)));
+}
+
+#[test]
+fn a_message_that_failed_is_resent_or_deleted() {
+    let message = ChatMessage {
+        delivery: Delivery::Failed,
+        ..ChatMessage::default()
+    };
+    let rows = Choices::allowed(&message, Rights::default()).map(|choices| choices.rows);
+    assert_eq!(rows, Some(vec![Choice::Resend, Choice::Discard]));
 }

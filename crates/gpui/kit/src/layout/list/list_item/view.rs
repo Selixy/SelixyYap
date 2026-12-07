@@ -1,10 +1,10 @@
 use gpui::{
     AnyElement, App, Div, FontWeight, InteractiveElement, IntoElement, MouseButton, ParentElement,
-    Refineable, RenderOnce, SharedString, StatefulInteractiveElement, StyleRefinement, Styled, Window, div,
-    prelude::FluentBuilder, px,
+    Refineable, RenderOnce, SharedString, StatefulInteractiveElement, StyleRefinement, Styled,
+    Window, div, prelude::FluentBuilder, px,
 };
 
-use super::ListItem;
+use super::{ListInks, ListItem};
 use crate::{Theme, color, dwell, metrics, strong_text, theme};
 
 impl Styled for ListItem {
@@ -61,10 +61,15 @@ impl RenderOnce for ListItem {
         };
         let over = window.use_keyed_state((self.id.clone(), "hover"), cx, |_, _| false);
         let hovered = *over.read(cx);
+        let inks = self.inks.unwrap_or(ListInks {
+            idle: color(theme.muted),
+            hover: strong,
+            lit: text,
+        });
         let ink = match (lit, hovered) {
-            (true, _) => text,
-            (false, true) => strong,
-            (false, false) => color(theme.muted),
+            (true, _) => inks.lit,
+            (false, true) => inks.hover,
+            (false, false) => inks.idle,
         };
         let height = if self.sublabel.is_some() {
             metrics::LIST_ITEM_TALL_HEIGHT
