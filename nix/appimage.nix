@@ -24,6 +24,8 @@ let
     "libpulse.so.0" "libpulse-simple.so.0"
     # The window's X11 and keyboard libraries, on every X11 or Xwayland session.
     "libxcb.so.1" "libxkbcommon.so.0" "libxkbcommon-x11.so.0"
+    # FreeType draws the glyphs; every desktop has it (AppImage excludelist).
+    "libfreetype.so.6"
   ];
   # The official runtime, statically linked: it needs FUSE 3's fusermount3
   # but not libfuse, and runs with --appimage-extract-and-run without either.
