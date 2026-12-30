@@ -4,7 +4,7 @@ Les textes de l'interface et leur traduction, l'heure et les dates affichées, e
 
 ## Modules
 
-- `i18n` : les langues de l'interface, les 32 que Discord propose, et les mots que Rust écrit dans chacune. Les traductions se lisent dans `translations/<locale>/LC_MESSAGES/selixyyap-ui.po`.
+- `i18n` : les langues de l'interface, les 32 que Discord propose, et les mots que Rust écrit dans chacune. Les traductions se lisent dans `translations/<locale>/LC_MESSAGES/selixyyap-ui.po`, sinon dans les textes intégrés au programme (`set_built_in`).
 - `i18n_plugins` : les traductions que chaque plugin livre dans son dossier `lang/`, lues au démarrage des plugins et quand l'un est ajouté ou activé.
 - `clock` : les heures et les dates des messages, dans le fuseau local et le format de date choisi.
 - `reaction_words` : la phrase de l'infobulle d'une réaction (« X, Y et N autres ont réagi avec :nom: ») comme un texte et les plages des pseudos, à mettre en gras, pour que chaque fenêtre le mette en forme pareil.

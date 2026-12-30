@@ -2,6 +2,7 @@
 #![cfg_attr(windows, windows_subsystem = "windows")]
 
 mod build_info;
+mod translations;
 
 use anyhow::{Context, Result};
 use selixyyap_core::{cli, runtime::BackgroundRuntime};
@@ -30,7 +31,10 @@ fn main() -> Result<()> {
             println!("{}", help());
             Ok(())
         }
-        _ => selixyyap_gpui::run(&arguments, build_info::current()),
+        _ => {
+            selixyyap_core::i18n::set_built_in(translations::TEXTS);
+            selixyyap_gpui::run(&arguments, build_info::current())
+        }
     }
 }
 

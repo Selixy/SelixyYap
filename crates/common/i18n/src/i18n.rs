@@ -1,4 +1,5 @@
 use std::{
+    borrow::Cow,
     cell::Cell,
     collections::HashMap,
     path::PathBuf,
@@ -8,7 +9,8 @@ use std::{
     },
 };
 
-use crate::clock::DateFormat;
+pub use crate::built_in::set_built_in;
+use crate::{built_in::built_in, clock::DateFormat};
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Plural {
@@ -231,7 +233,9 @@ impl Language {
 
     pub fn is_offered(self) -> bool {
         let code = self.locale().code;
-        code.starts_with("en") || lang_dir().join(code).join("LC_MESSAGES").is_dir()
+        code.starts_with("en")
+            || lang_dir().join(code).join("LC_MESSAGES").is_dir()
+            || built_in(code).is_some()
     }
 
     pub fn offered() -> Vec<Language> {
@@ -330,7 +334,9 @@ static CATALOGS: LazyLock<RwLock<HashMap<String, Catalog>>> =
 
 fn read_catalog(code: &str) -> Catalog {
     let path = lang_dir().join(code).join("LC_MESSAGES").join("selixyyap-ui.po");
-    let text = std::fs::read_to_string(path).unwrap_or_default();
+    let text = std::fs::read_to_string(path)
+        .map(Cow::Owned)
+        .unwrap_or_else(|_| Cow::Borrowed(built_in(code).unwrap_or_default()));
     let forms = parse_po(&text)
         .into_iter()
         .map(|(text, forms)| {

@@ -31,7 +31,7 @@ de `SELIXYYAP_SIDECAR`, sinon à côté du binaire, sinon dans le `PATH`. La fea
 ## Les traductions
 
 Elles se lisent dans le dossier de `SELIXYYAP_LANG`, sinon dans `lang/` à côté du binaire, sinon dans
-`translations/` du dépôt qui l'a compilé.
+`translations/` du dépôt qui l'a compilé, sinon dans les textes intégrés au programme.
 
 ## Au repos
 
