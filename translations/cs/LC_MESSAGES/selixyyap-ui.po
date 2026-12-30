@@ -393,6 +393,9 @@ msgstr "Aktivní účet"
 msgid "account.add_an_account"
 msgstr "Přidat účet"
 
+msgid "account.log_in"
+msgstr "Přihlásit se"
+
 msgid "account.log_out"
 msgstr "Odhlásit se"
 
@@ -2784,6 +2787,9 @@ msgstr "Účet má být smazán"
 msgid "signin.check_your_phone"
 msgstr "Zkontroluj telefon!"
 
+msgid "signin.choose_an_account"
+msgstr "Vyber účet"
+
 msgid "signin.email_or_phone"
 msgstr "E-mail nebo telefonní číslo"
 
@@ -2814,11 +2820,17 @@ msgstr "Nebo se přihlas pomocí přístupového klíče"
 msgid "signin.password"
 msgstr "Heslo"
 
+msgid "signin.please_log_in_again"
+msgstr "Přihlas se prosím později."
+
 msgid "signin.register"
 msgstr "Registruj se"
 
 msgid "signin.restore_account"
 msgstr "Obnovit účet"
+
+msgid "signin.select_an_account_to_log_in_with"
+msgstr "Vyber účet pro přihlášení nebo přidej nový."
 
 msgid "signin.so_excited_to_see_you_again"
 msgstr "Moc rádi tě tu zase vidíme!"
@@ -2964,6 +2976,12 @@ msgstr "Hotovo"
 msgid "uploads.you_can_add_comments_before_uploading"
 msgstr "Před nahráním můžeš přidat komentář."
 
+msgid "window_bar.briefly_leave_voice"
+msgstr "Chceš na chvíli opustit hlasový kanál?"
+
+msgid "window_bar.downloading_update"
+msgstr "Stahování aktualizace"
+
 msgid "window_bar.help"
 msgstr "Nápověda"
 
@@ -2978,3 +2996,12 @@ msgstr "Označit vše jako přečtené"
 
 msgid "window_bar.unreads"
 msgstr "Nepřečtené"
+
+msgid "window_bar.update_anyway"
+msgstr "Chci aktualizovat!"
+
+msgid "window_bar.update_ready"
+msgstr "Aktualizace je připravena!"
+
+msgid "window_bar.updating_leaves_voice"
+msgstr "Jen jsme ti chtěli připomenout, že pokud jsi právě v hlasovém kanálu a rozhodneš se aktualizovat SelixyYap, tak kanál na chvíli opustíš. Opravdu chceš provést aktualizaci?"

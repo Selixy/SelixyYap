@@ -13,6 +13,10 @@ impl Client {
         self.events.take()
     }
 
+    pub fn take_saved_accounts(&mut self) -> Option<UnboundedReceiver<Event>> {
+        self.saved_events.take()
+    }
+
     pub fn dispatch(&mut self, action: Action) {
         let effects = self.app.dispatch(action);
         self.execute(effects);

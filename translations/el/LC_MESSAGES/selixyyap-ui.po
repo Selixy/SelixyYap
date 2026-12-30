@@ -393,6 +393,9 @@ msgstr "Ενεργός λογαριασμός"
 msgid "account.add_an_account"
 msgstr "Προσθήκη λογαριασμού"
 
+msgid "account.log_in"
+msgstr "Σύνδεση"
+
 msgid "account.log_out"
 msgstr "Αποσύνδεση"
 
@@ -2793,6 +2796,9 @@ msgstr "Ο λογαριασμός έχει προγραμματιστεί για
 msgid "signin.check_your_phone"
 msgstr "Τσέκαρε το κινητό σου!"
 
+msgid "signin.choose_an_account"
+msgstr "Διάλεξε έναν λογαριασμό"
+
 msgid "signin.email_or_phone"
 msgstr "Email ή αριθμός τηλεφώνου"
 
@@ -2823,11 +2829,17 @@ msgstr "Ή συνδέσου με passkey"
 msgid "signin.password"
 msgstr "Κωδικός πρόσβασης"
 
+msgid "signin.please_log_in_again"
+msgstr "Παρακαλούμε συνδέσου ξανά."
+
 msgid "signin.register"
 msgstr "Εγγραφή"
 
 msgid "signin.restore_account"
 msgstr "Επαναφορά λογαριασμού"
+
+msgid "signin.select_an_account_to_log_in_with"
+msgstr "Επίλεξε έναν λογαριασμό για να συνδεθείς ή πρόσθεσε έναν νέο."
 
 msgid "signin.so_excited_to_see_you_again"
 msgstr "Χαιρόμαστε πολύ που σε ξαναβλέπουμε!"
@@ -2973,6 +2985,12 @@ msgstr "Κατάλαβα!"
 msgid "uploads.you_can_add_comments_before_uploading"
 msgstr "Μπορείς να προσθέσεις σχόλια πριν από τη μεταφόρτωση."
 
+msgid "window_bar.briefly_leave_voice"
+msgstr "Θες να αποχωρήσεις για λίγο από το κανάλι ομιλίας;"
+
+msgid "window_bar.downloading_update"
+msgstr "Λήψη ενημέρωσης"
+
 msgid "window_bar.help"
 msgstr "Βοήθεια"
 
@@ -2987,3 +3005,12 @@ msgstr "Επισήμανση όλων ως αναγνωσμένων"
 
 msgid "window_bar.unreads"
 msgstr "Μη αναγνωσμένα"
+
+msgid "window_bar.update_anyway"
+msgstr "Ενημέρωση οπωσδήποτε!"
+
+msgid "window_bar.update_ready"
+msgstr "Ενημέρωση έτοιμη!"
+
+msgid "window_bar.updating_leaves_voice"
+msgstr "Εάν ενημερώσεις το SelixyYap ενώ βρίσκεσαι σε ένα κανάλι ομιλίας θα πρέπει να αποχωρήσεις για λίγο. Πιθανότατα θα το ενημερώσεις ούτως ή άλλως, εμείς απλώς σε προειδοποιούμε."

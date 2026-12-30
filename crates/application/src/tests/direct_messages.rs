@@ -310,6 +310,11 @@ fn discord_friends_are_listed_and_messaged() {
         ..Default::default()
     };
     let mut app = Application::default();
+    app.apply(Event::Connected {
+        user: "Discord".into(),
+        trusted: true,
+        storage: "test",
+    });
     app.apply(discord_event(snapshot(&[("30", "2")])));
     assert_eq!(
         app.state.friends[0],
@@ -431,6 +436,11 @@ fn discord_friend_requests_are_sent_answered_and_cancelled() {
         spam: false,
     };
     let mut app = Application::default();
+    app.apply(Event::Connected {
+        user: "Discord".into(),
+        trusted: true,
+        storage: "test",
+    });
     let effects = app.apply(discord_event(Snapshot {
         status: Status::Online,
         user_id: Some("1".into()),

@@ -1,4 +1,4 @@
-use gpui::{ClickEvent, ElementId, IntoElement, SharedString, StyleRefinement};
+use gpui::{ClickEvent, ElementId, Hsla, IntoElement, SharedString, StyleRefinement};
 
 use crate::{ButtonSize, Icon, Listener};
 
@@ -14,6 +14,7 @@ pub struct IconButton {
     pub(super) danger: bool,
     pub(super) hover_ground: bool,
     pub(super) glyph: Option<f32>,
+    pub(super) ink: Option<Hsla>,
     pub(super) tooltip: Option<SharedString>,
     pub(super) click: Option<Listener<ClickEvent>>,
     pub(super) style: StyleRefinement,
@@ -32,6 +33,7 @@ impl IconButton {
             danger: false,
             hover_ground: false,
             glyph: None,
+            ink: None,
             tooltip: None,
             click: None,
             style: StyleRefinement::default(),

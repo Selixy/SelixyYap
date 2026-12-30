@@ -11,6 +11,7 @@ const BREATH: Duration = Duration::from_millis(1);
 
 pub(super) fn pump_events(
     mut events: UnboundedReceiver<Event>,
+    backend: bool,
     cx: &mut Context<'_, Session>,
 ) -> Task<()> {
     cx.spawn(async move |session, cx| {
@@ -32,7 +33,9 @@ pub(super) fn pump_events(
                 cx.background_executor().timer(BREATH).await;
             }
         }
-        session.update(cx, Session::stopped).ok();
+        if backend {
+            session.update(cx, Session::stopped).ok();
+        }
     })
 }
 

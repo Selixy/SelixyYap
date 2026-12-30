@@ -393,6 +393,9 @@ msgstr "Aktiv konto"
 msgid "account.add_an_account"
 msgstr "Tilføj en konto"
 
+msgid "account.log_in"
+msgstr "Log ind"
+
 msgid "account.log_out"
 msgstr "Log ud"
 
@@ -2790,6 +2793,9 @@ msgstr "Konto planlagt til sletning"
 msgid "signin.check_your_phone"
 msgstr "Kontroller din telefon!"
 
+msgid "signin.choose_an_account"
+msgstr "Vælg en konto"
+
 msgid "signin.email_or_phone"
 msgstr "E-mailadresse eller telefonnummer"
 
@@ -2820,11 +2826,17 @@ msgstr "Eller log på med en adgangsnøgle"
 msgid "signin.password"
 msgstr "Adgangskode"
 
+msgid "signin.please_log_in_again"
+msgstr "Log ind igen."
+
 msgid "signin.register"
 msgstr "Registrer"
 
 msgid "signin.restore_account"
 msgstr "Gendan konto"
+
+msgid "signin.select_an_account_to_log_in_with"
+msgstr "Vælg en konto at logge ind med, eller tilføj en ny konto."
 
 msgid "signin.so_excited_to_see_you_again"
 msgstr "Vi er bare så glade for at se dig igen."
@@ -2983,6 +2995,12 @@ msgstr "Flere personer skriver..."
 msgid "uploads.you_can_add_comments_before_uploading"
 msgstr "Du kan tilføje kommentarer, før du uploader."
 
+msgid "window_bar.briefly_leave_voice"
+msgstr "Forlad talekanalen for en kort stund?"
+
+msgid "window_bar.downloading_update"
+msgstr "Downloader opdatering"
+
 msgid "window_bar.help"
 msgstr "Hjælp"
 
@@ -2997,3 +3015,12 @@ msgstr "Marker alle som læst"
 
 msgid "window_bar.unreads"
 msgstr "Ulæste"
+
+msgid "window_bar.update_anyway"
+msgstr "Opdater alligevel!"
+
+msgid "window_bar.update_ready"
+msgstr "Opdatering er klar."
+
+msgid "window_bar.updating_leaves_voice"
+msgstr "Opdatering af SelixyYap mens du sidder i en talekanal, vil vippe dig ud for en kort periode. Vi ved da godt, at du er bedøvende ligeglad og sandsynligvis opdaterer alligevel, men vi ville da lige være flinke og advare dig."

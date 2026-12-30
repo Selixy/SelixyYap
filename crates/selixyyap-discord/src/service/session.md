@@ -151,3 +151,8 @@ The activities of the next presence this session sends Discord.
 ## `tests::the_song_joins_the_presence_and_the_links_follow_discord`
 
 Over sockets, from READY's links and the song to what Discord hears.
+
+## `tests::a_refused_login_signs_out_and_other_final_closes_stay_offline`
+
+A gateway closed with 4004 signs out (`Status::SignedOut`); another final
+close stays offline with its reason; any other close reconnects.

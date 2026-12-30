@@ -11,9 +11,9 @@ use super::{
     card::{Head, card, head},
     empty::empty,
 };
-use crate::window::frame::title::inbox::panel::act;
+use crate::window::frame::title::tools::inbox::panel::act;
 
-pub(in crate::window::frame::title::inbox) fn unreads(
+pub(in crate::window::frame::title::tools::inbox) fn unreads(
     session: &Entity<Session>,
     state: &AppState,
     cx: &App,

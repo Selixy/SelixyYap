@@ -4,8 +4,8 @@
 
 ## Qui fait quoi
 
-- `events.rs` : les lectures d'événements et l'envoi d'une action (`server_owner`, `take_events`, `dispatch`, `apply`).
-- `linking.rs` : le lien d'un compte Discord, par code QR ou par mot de passe (`signing`, une tâche à part pour que le code QR reste affiché) : son avancement, son arrêt et l'exécution des effets.
+- `events.rs` : les lectures d'événements et l'envoi d'une action (`server_owner`, `take_events`, `take_saved_accounts`, `dispatch`, `apply`).
+- `linking.rs` : le lien d'un compte Discord, par code QR ou par mot de passe (`signing`, une tâche à part pour que le code QR reste affiché) : son avancement, son arrêt et l'exécution des effets, dont `Effect::SavedAccounts`, le travail sur les comptes enregistrés quand aucun n'est connecté, sur une tâche à part dont les évènements ont leur propre file.
 - `state.rs` : les constantes, la structure `Client` et ses lectures (`runtime`, `root`, `state`).
 - `takes.rs` : les files à vider : liens Discord (`take_linking`, `take_signing`), sons, alertes et image copiée.
 - `visible.rs` : les lignes en vue et les images à charger (`visible`, `want_pictures`).

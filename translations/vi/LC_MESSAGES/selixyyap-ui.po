@@ -393,6 +393,9 @@ msgstr "Tài khoản hiện hoạt"
 msgid "account.add_an_account"
 msgstr "Thêm tài khoản"
 
+msgid "account.log_in"
+msgstr "Đăng nhập"
+
 msgid "account.log_out"
 msgstr "Đăng xuất"
 
@@ -2784,6 +2787,9 @@ msgstr "Lịch Xóa Tài Khoản"
 msgid "signin.check_your_phone"
 msgstr "Kiểm tra điện thoại đi!"
 
+msgid "signin.choose_an_account"
+msgstr "Hãy chọn một tài khoản"
+
 msgid "signin.email_or_phone"
 msgstr "Email hoặc Số Điện Thoại"
 
@@ -2814,11 +2820,17 @@ msgstr "Hoặc đăng nhập bằng mã khóa"
 msgid "signin.password"
 msgstr "Mật khẩu"
 
+msgid "signin.please_log_in_again"
+msgstr "Vui lòng đăng nhập lại."
+
 msgid "signin.register"
 msgstr "Đăng ký"
 
 msgid "signin.restore_account"
 msgstr "Phục Hồi Tài Khoản"
+
+msgid "signin.select_an_account_to_log_in_with"
+msgstr "Hãy chọn một tài khoản để đăng nhập hoặc thêm tài khoản mới."
 
 msgid "signin.so_excited_to_see_you_again"
 msgstr "Rất vui mừng khi được gặp lại bạn!"
@@ -2964,6 +2976,12 @@ msgstr "Tôi hiểu"
 msgid "uploads.you_can_add_comments_before_uploading"
 msgstr "Bạn có thể thêm bình luận trước khi tải lên."
 
+msgid "window_bar.briefly_leave_voice"
+msgstr "Rời kênh thoại trong giây lát?"
+
+msgid "window_bar.downloading_update"
+msgstr "Đang Tải Cập nhật"
+
 msgid "window_bar.help"
 msgstr "Trợ giúp"
 
@@ -2978,3 +2996,12 @@ msgstr "Đánh dấu đã đọc tất cả"
 
 msgid "window_bar.unreads"
 msgstr "Chưa đọc"
+
+msgid "window_bar.update_anyway"
+msgstr "Vẫn cập nhật!"
+
+msgid "window_bar.update_ready"
+msgstr "Đã Cập Nhật Xong!"
+
+msgid "window_bar.updating_leaves_voice"
+msgstr "Cập nhật SelixyYap khi đang ở trong một kênh thoại sẽ khiến bạn rời kênh thoại trong giây lát. Có thể bạn vẫn sẽ cập nhật nhưng chúng tôi chỉ báo trước vậy thôi."

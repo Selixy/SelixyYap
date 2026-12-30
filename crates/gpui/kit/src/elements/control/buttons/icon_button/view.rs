@@ -62,6 +62,7 @@ impl RenderOnce for IconButton {
         } else {
             (ink, self.glyph.unwrap_or_else(|| self.size.icon()))
         };
+        let (ink, lit) = self.ink.map_or((ink, lit), |ink| (ink, ink));
         let mut glyph = Glyph::new(self.icon).size(glyph_size).color(ink);
         if !self.disabled {
             glyph = glyph.group_hover(group.clone(), lit);

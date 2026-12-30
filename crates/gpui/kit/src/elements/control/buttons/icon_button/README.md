@@ -5,6 +5,6 @@
 ## Qui fait quoi
 
 - `builder.rs` : le bouton et ses réglages.
-- `glyph.rs` : `glyph_size`.
+- `glyph.rs` : `glyph_size`, et `ink`, la couleur de l'icône gardée au survol (le vert de la mise à jour).
 - `ground.rs` : `hover_ground`.
 - `view.rs` : le clic et le dessin ; l'identifiant sert aussi de groupe de survol.

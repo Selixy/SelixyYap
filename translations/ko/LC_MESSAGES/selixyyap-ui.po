@@ -393,6 +393,9 @@ msgstr "활성 계정"
 msgid "account.add_an_account"
 msgstr "계정 추가하기"
 
+msgid "account.log_in"
+msgstr "로그인"
+
 msgid "account.log_out"
 msgstr "로그아웃"
 
@@ -2760,6 +2763,9 @@ msgstr "삭제 예정 계정"
 msgid "signin.check_your_phone"
 msgstr "핸드폰을 확인하세요!"
 
+msgid "signin.choose_an_account"
+msgstr "계정 선택하기"
+
 msgid "signin.email_or_phone"
 msgstr "이메일 또는 전화번호"
 
@@ -2790,11 +2796,17 @@ msgstr "또는 패스키로 로그인"
 msgid "signin.password"
 msgstr "비밀번호"
 
+msgid "signin.please_log_in_again"
+msgstr "다시 로그인해주세요."
+
 msgid "signin.register"
 msgstr "가입하기"
 
 msgid "signin.restore_account"
 msgstr "계정 복구하기"
+
+msgid "signin.select_an_account_to_log_in_with"
+msgstr "로그인할 계정을 선택하거나 새 계정을 추가하세요."
 
 msgid "signin.so_excited_to_see_you_again"
 msgstr "다시 만나다니 너무 반가워요!"
@@ -2950,6 +2962,12 @@ msgstr "여러 명이 입력 중..."
 msgid "uploads.you_can_add_comments_before_uploading"
 msgstr "올리기 전에 코멘트를 추가할 수 있어요."
 
+msgid "window_bar.briefly_leave_voice"
+msgstr "잠시 음성 채널에서 나갈까요?"
+
+msgid "window_bar.downloading_update"
+msgstr "업데이트 다운로드 중"
+
 msgid "window_bar.help"
 msgstr "도움말"
 
@@ -2964,3 +2982,12 @@ msgstr "모두 읽음으로 표시"
 
 msgid "window_bar.unreads"
 msgstr "읽지 않음"
+
+msgid "window_bar.update_anyway"
+msgstr "그래도 업데이트하기!"
+
+msgid "window_bar.update_ready"
+msgstr "업데이트 준비 완료!"
+
+msgid "window_bar.updating_leaves_voice"
+msgstr "SelixyYap를 업데이트하면 잠시 음성 채널에서 나가야 해요. 업데이트는 반드시 진행해야 한다는 점을 잊지 마세요."

@@ -393,6 +393,9 @@ msgstr "Aktivni račun"
 msgid "account.add_an_account"
 msgstr "Dodaj račun"
 
+msgid "account.log_in"
+msgstr "Prijava"
+
 msgid "account.log_out"
 msgstr "Odjava"
 
@@ -2784,6 +2787,9 @@ msgstr "Račun predviđen za brisanje"
 msgid "signin.check_your_phone"
 msgstr "Pogledaj što imaš na telefonu!"
 
+msgid "signin.choose_an_account"
+msgstr "Odaberi neki račun"
+
 msgid "signin.email_or_phone"
 msgstr "E-adresa ili broj telefona"
 
@@ -2814,11 +2820,17 @@ msgstr "Ili se prijavi pomoću pristupnog ključa"
 msgid "signin.password"
 msgstr "Lozinka"
 
+msgid "signin.please_log_in_again"
+msgstr "Prijavi se opet."
+
 msgid "signin.register"
 msgstr "Registriraj se"
 
 msgid "signin.restore_account"
 msgstr "Povrati račun"
+
+msgid "signin.select_an_account_to_log_in_with"
+msgstr "Odaberi račun na koji ćeš se prijaviti ili dodaj novi."
 
 msgid "signin.so_excited_to_see_you_again"
 msgstr "Jako smo uzbuđeni što te ponovno vidimo!"
@@ -2964,6 +2976,12 @@ msgstr "Shvaćam"
 msgid "uploads.you_can_add_comments_before_uploading"
 msgstr "Možeš dodati komentare prije prijenosa."
 
+msgid "window_bar.briefly_leave_voice"
+msgstr "Ideš nakratko van iz glasa?"
+
+msgid "window_bar.downloading_update"
+msgstr "Preuzimanje nadogradnje"
+
 msgid "window_bar.help"
 msgstr "Pomoć"
 
@@ -2978,3 +2996,12 @@ msgstr "Označi sve kao pročitano"
 
 msgid "window_bar.unreads"
 msgstr "Nepročitano"
+
+msgid "window_bar.update_anyway"
+msgstr "Svejedno ažuriraj!"
+
+msgid "window_bar.update_ready"
+msgstr "Ažuriranje spremno!"
+
+msgid "window_bar.updating_leaves_voice"
+msgstr "Ako ažuriraš dok si u glasovnom kanalu, nakratko ćeš biti izbačen iz njega. Znamo da ćeš vjerojatno svejedno nastaviti s ažuriranjem, ali da ne bude da nismo upozorili."

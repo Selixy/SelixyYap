@@ -393,6 +393,9 @@ msgstr "使用中的帳號"
 msgid "account.add_an_account"
 msgstr "新增帳號"
 
+msgid "account.log_in"
+msgstr "登入"
+
 msgid "account.log_out"
 msgstr "登出"
 
@@ -2754,6 +2757,9 @@ msgstr "帳號已計畫刪除"
 msgid "signin.check_your_phone"
 msgstr "查看您的手機！"
 
+msgid "signin.choose_an_account"
+msgstr "選擇帳號"
+
 msgid "signin.email_or_phone"
 msgstr "電子郵件或電話號碼"
 
@@ -2784,11 +2790,17 @@ msgstr "或者，使用密碼金鑰登入"
 msgid "signin.password"
 msgstr "密碼"
 
+msgid "signin.please_log_in_again"
+msgstr "請重新登入。"
+
 msgid "signin.register"
 msgstr "註冊"
 
 msgid "signin.restore_account"
 msgstr "還原帳號"
+
+msgid "signin.select_an_account_to_log_in_with"
+msgstr "選擇帳號登入或新增帳號。"
 
 msgid "signin.so_excited_to_see_you_again"
 msgstr "我們很高興又見到您了！"
@@ -2947,6 +2959,12 @@ msgstr "多人正在輸入..."
 msgid "uploads.you_can_add_comments_before_uploading"
 msgstr "您可以在上傳之前加入註解。"
 
+msgid "window_bar.briefly_leave_voice"
+msgstr "暫時退出語音？"
+
+msgid "window_bar.downloading_update"
+msgstr "正在下載更新"
+
 msgid "window_bar.help"
 msgstr "說明"
 
@@ -2961,3 +2979,12 @@ msgstr "全部標示為已讀"
 
 msgid "window_bar.unreads"
 msgstr "未讀訊息"
+
+msgid "window_bar.update_anyway"
+msgstr "開始更新！"
+
+msgid "window_bar.update_ready"
+msgstr "已準備更新！"
+
+msgid "window_bar.updating_leaves_voice"
+msgstr "當您在語音頻道中時更新 SelixyYap 會導致您暫時退出。無論如何您可能都需要更新，只是事先通知您一下。"

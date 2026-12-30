@@ -2,8 +2,8 @@
 // The first answer is the one asked for, shown last; Escape and the backdrop give the last one.
 use gpui::{
     App, AppContext, Context, EventEmitter, FocusHandle, Focusable, InteractiveElement,
-    IntoElement, KeyDownEvent, ParentElement, PromptButton, PromptResponse, Render, SharedString,
-    Styled, Window, div,
+    IntoElement, KeyDownEvent, ParentElement, PromptButton, PromptLevel, PromptResponse, Render,
+    SharedString, Styled, Window, div,
 };
 use selixyyap_gpui_kit::{Button, ButtonKind, ButtonSize, Modal, ModalSize};
 
@@ -11,6 +11,7 @@ struct Asked {
     title: SharedString,
     detail: Option<SharedString>,
     answers: Vec<SharedString>,
+    critical: bool,
     focus: FocusHandle,
 }
 
@@ -36,10 +37,10 @@ impl Render for Asked {
             modal = modal.subtitle(detail.clone());
         }
         for (index, label) in self.answers.iter().enumerate().rev() {
-            let kind = if index == 0 {
-                ButtonKind::Primary
-            } else {
-                ButtonKind::Secondary
+            let kind = match index {
+                0 if self.critical => ButtonKind::Danger,
+                0 => ButtonKind::Primary,
+                _ => ButtonKind::Secondary,
             };
             let button = Button::new(("prompt-answer", index), label.clone())
                 .kind(kind)
@@ -61,11 +62,12 @@ impl Render for Asked {
 }
 
 pub fn install_prompts(cx: &mut App) {
-    cx.set_prompt_builder(|_, title, detail, answers, handle, window, cx| {
+    cx.set_prompt_builder(|level, title, detail, answers, handle, window, cx| {
         let asked = cx.new(|cx| Asked {
             title: title.to_owned().into(),
             detail: detail.map(|detail| detail.to_owned().into()),
             answers: answers.iter().map(PromptButton::label).cloned().collect(),
+            critical: level == PromptLevel::Critical,
             focus: cx.focus_handle(),
         });
         handle.with_view(asked, window, cx)

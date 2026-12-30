@@ -32,6 +32,8 @@ mod discord_accounts;
 #[cfg(feature = "discord")]
 pub mod discord_link;
 #[cfg(feature = "discord")]
+mod discord_refused;
+#[cfg(feature = "discord")]
 pub mod discord_sign_in;
 #[cfg(feature = "discord")]
 pub use selixyyap_protocol_discord::discord_text;
@@ -76,6 +78,8 @@ pub mod push_to_talk;
 #[cfg(feature = "discord")]
 pub mod ring;
 pub use selixyyap_runtime as runtime;
+#[cfg(feature = "discord")]
+pub mod saved_accounts;
 pub use selixyyap_model::social;
 #[cfg(feature = "discord")]
 pub mod soundboard;

@@ -17,6 +17,7 @@ pub use wash::*;
 const LOCKED_UPLOAD: u32 = 0x4f505a;
 pub const SELECTION_ICON: u32 = 0x4d4f57;
 pub const UPLOAD_BADGE_INK: u32 = 0x80848e;
+pub const UPDATE_ICON: u32 = 0x23a55a;
 pub const GIFT_GLOW_PINK: u32 = 0x4c074e;
 pub const GIFT_GLOW_BLUE: u32 = 0x170972;
 pub const GIFT_PILL_PINK: u32 = 0x9b1da5;

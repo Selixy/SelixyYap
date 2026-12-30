@@ -393,6 +393,9 @@ msgstr "Aktiv konto"
 msgid "account.add_an_account"
 msgstr "Legg til en konto"
 
+msgid "account.log_in"
+msgstr "Logg inn"
+
 msgid "account.log_out"
 msgstr "Logg ut"
 
@@ -2790,6 +2793,9 @@ msgstr "Kontoen er planlagt for sletting"
 msgid "signin.check_your_phone"
 msgstr "Sjekk telefonen din!"
 
+msgid "signin.choose_an_account"
+msgstr "Velg en konto"
+
 msgid "signin.email_or_phone"
 msgstr "E-postadresse eller telefonnummer"
 
@@ -2820,11 +2826,17 @@ msgstr "Eller logg på med en passnøkkel"
 msgid "signin.password"
 msgstr "Passord"
 
+msgid "signin.please_log_in_again"
+msgstr "Logg inn på nytt."
+
 msgid "signin.register"
 msgstr "Registrer deg"
 
 msgid "signin.restore_account"
 msgstr "Gjenopprett konto"
+
+msgid "signin.select_an_account_to_log_in_with"
+msgstr "Velg en konto å logge på med, eller legg til en ny."
 
 msgid "signin.so_excited_to_see_you_again"
 msgstr "Vi er så glade for å se deg igjen!"
@@ -2983,6 +2995,12 @@ msgstr "Flere personer skriver..."
 msgid "uploads.you_can_add_comments_before_uploading"
 msgstr "Du kan legge til kommentarer før opplasting."
 
+msgid "window_bar.briefly_leave_voice"
+msgstr "Forlate tale midlertidig?"
+
+msgid "window_bar.downloading_update"
+msgstr "Laster ned oppdatering"
+
 msgid "window_bar.help"
 msgstr "Hjelp"
 
@@ -2997,3 +3015,12 @@ msgstr "Merk alle som lest"
 
 msgid "window_bar.unreads"
 msgstr "Uleste meldinger"
+
+msgid "window_bar.update_anyway"
+msgstr "Oppdater likevel!"
+
+msgid "window_bar.update_ready"
+msgstr "En oppdatering er klar!"
+
+msgid "window_bar.updating_leaves_voice"
+msgstr "Det å oppdatere SelixyYap mens du er i en talekanal, medfører et midlertidig avbrudd. Du har sikkert tenkt å oppdatere uansett, vi ville bare advare deg."

@@ -57,6 +57,12 @@ impl Client {
                     self.signing = Some(task);
                     self.sign_progress = Some(progress);
                 }
+                Effect::SavedAccounts(command) => {
+                    let (task, events) =
+                        selixyyap_core::saved_accounts::start(&self.runtime, command);
+                    self.saved = Some(task);
+                    self.saved_events = Some(events);
+                }
                 Effect::OpenPage(page) => crate::browser::open(&page),
                 Effect::Sound(sound) => self.sounds.push(sound),
                 Effect::Notify(alert) => self.alerts.push(alert),

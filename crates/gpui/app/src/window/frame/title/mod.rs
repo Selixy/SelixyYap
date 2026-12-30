@@ -1,6 +1,6 @@
 mod bar;
 mod caption;
-mod inbox;
 mod place;
+mod tools;
 
 pub use bar::*;

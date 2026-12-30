@@ -181,39 +181,35 @@ files on top of the commit, so a development build can't say it has them.
 
 ## Newer releases
 
-Settings' About page shows the build, as the lines under the sections do, and
-says whether a newer release is out. A line under the sections tells too:
-"Update available" with the release's tag, and a click opens About. About
-shows what's new in that release (see below) and offers Update and restart
-(when this copy can replace itself), View release, which opens the release's
-page in the browser, and Skip this version, which hides that release until a
-newer one comes. It also links to the website, the GitHub project and the
-Discord server, each button with its mark.
+As in Discord's desktop app, a green download icon in the title bar, after
+Help, tells of a newer release. It bounces, disabled, while the release
+downloads ("Downloading Update"), then waits for a click ("Update Ready!").
+The click installs the release and starts it. In a call, a dialog asks first,
+since the restart leaves the call briefly. A failed look or download shows no
+icon and is only logged; the next look tries again. A copy that can't replace
+itself (a portable ZIP, a folder it can't write to) shows the ready icon too,
+and the click opens the release's page. A package manager's copy shows none.
 
-The look is off until a person turns on Check for updates, so a fresh install
-makes no request to GitHub. On, SelixyYap looks when it starts and every six
-hours while it runs, with one request for the list of releases
-(`api.github.com/repos/Selixy/SelixyYap/releases`) that carries only
-`SelixyYap/VERSION` as its user agent and no account or identifier. A look nobody
-asked for tells of a newer release in a notification, once for each release
-(`announced_update` in `layout.json`), unless notifications are off or the
-release was skipped; clicking it opens About. Check now looks once, whatever
-the switch says, and doesn't notify. Nightlies count as newer only with
-Include nightly builds, so a stable install isn't offered one. A build from
-source is never offered an update: its version is that of the release it grew
-from, so every later release would look new. A nightly is offered the stable
-release that follows it.
+SelixyYap looks when it starts and every six hours while it runs, unless Check
+for updates, on Settings' System page, is turned off. A look is one request for
+the list of releases (`api.github.com/repos/Selixy/SelixyYap/releases`) that
+carries only `SelixyYap` as its user agent and no account or identifier.
+Nightlies count as newer only with `update_nightlies`, so a stable install
+isn't offered one. A build from source looks for nothing: its version is that
+of the release it grew from, so every later release would look new. A nightly
+is offered the stable release that follows it.
 
 `crates/common/desktop/update` compares versions as SemVer does and decides from the list
-what to offer, in functions the tests call without a network; no screen of the
-GPUI window asks for a look yet. The saved choices
+what to offer, in functions the tests call without a network;
+`crates/gpui/app/src/system/signals/updates` looks, downloads and installs for
+the window. The saved choices
 are `check_for_updates`,
 `update_nightlies` and `skipped_update` in `layout.json`.
 
 It also works out how SelixyYap was installed, from the program's path and the
 `APPIMAGE` and `FLATPAK_ID` variables: Scoop, Chocolatey, WinGet, the Microsoft
 Store, Nix, Snap, Homebrew, Flatpak and a distribution's `/usr` are managed, and
-About then says to update through that package manager.
+those copies are left to that package manager.
 
 ### What's new
 
@@ -228,19 +224,19 @@ page has the rest.
 
 ### Updating itself
 
-Update and restart is shown only when this copy can replace itself, and
-installs only what a person asked for: there is no automatic install, and
-About's "Install updates automatically" switch stays greyed out and off.
-`crates/common/desktop/update/src/install.rs` does the work, for two installs:
+A release is downloaded and checked on its own, and installed only by a click.
+Quitting without that click drops the download; the next start fetches it
+again.
+`crates/common/desktop/update/src/install/` does the work, for two installs:
 
 - **A Linux AppImage** that the person can write to. The release's AppImage
-  streams to `.selixyyap-update.part` beside the old one, hashed as it arrives.
+  streams into a `.selixyyap-update-` folder beside the old one, hashed as it arrives.
   Unless its SHA-256 matches the release's signed `SHA256SUMS.txt` it is
   deleted. It
   then runs once with `--smoke-test` (a minute at most), so a build that
-  can't start on this computer never replaces one that can. It is renamed
+  can't start on this computer never replaces one that can. The click renames it
   over the old file, which is atomic on one filesystem, and SelixyYap
-  restarts into that path. The running program keeps the old file open
+  restarts into that path, with the same data folder. The running program keeps the old file open
   until then.
 - **Windows' installer**, when `unins000.exe` is beside the program (the
   installer wrote it) and the folder can be written to. The release's
@@ -253,14 +249,14 @@ About's "Install updates automatically" switch stays greyed out and off.
   or `"` is refused, as `cmd` would read it as more than a name. If `cmd`
   can't start, the old SelixyYap starts again.
 
-Everything else is left alone, with the reason on the page: a package manager's
+Everything else is left alone, with the reason in the log: a package manager's
 or Flatpak's copy (it updates it), a portable ZIP or a build of one's own, a
 release without the file for this install (nightlies carry no Windows
-installer, so a Windows install is offered View release for them), a release
+installer, so on a Windows install the click opens their page), a release
 without `SHA256SUMS.txt` or its signature, and a folder that can't be written
 to. Any failure (no network, a signature or sum that doesn't match, a failed
-start-up check) is shown on the page with the old SelixyYap still running and
-the downloaded file removed. Cancel stops a download that is still going.
+start-up check) is logged, with the old SelixyYap still running and
+the downloaded file removed.
 Before anything is downloaded, `crates/common/desktop/update/src/signature.rs` checks the sums'
 signature, so a release someone changed on GitHub isn't installed; the sums
 then catch a broken or cut-off download.

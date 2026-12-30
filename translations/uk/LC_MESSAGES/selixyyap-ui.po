@@ -393,6 +393,9 @@ msgstr "Активний акаунт"
 msgid "account.add_an_account"
 msgstr "Додати акаунт"
 
+msgid "account.log_in"
+msgstr "Увійти"
+
 msgid "account.log_out"
 msgstr "Вийти"
 
@@ -2775,6 +2778,9 @@ msgstr "Акаунт у черзі на видалення"
 msgid "signin.check_your_phone"
 msgstr "Перевір свій телефон!"
 
+msgid "signin.choose_an_account"
+msgstr "Обрати акаунт"
+
 msgid "signin.email_or_phone"
 msgstr "Адреса електронної пошти або номер телефону"
 
@@ -2805,11 +2811,17 @@ msgstr "Або ввійдіть за допомогою ключа доступ�
 msgid "signin.password"
 msgstr "Пароль"
 
+msgid "signin.please_log_in_again"
+msgstr "Будь ласка, увійдіть ще раз."
+
 msgid "signin.register"
 msgstr "Зареєструватися"
 
 msgid "signin.restore_account"
 msgstr "Відновити акаунт"
+
+msgid "signin.select_an_account_to_log_in_with"
+msgstr "Оберіть акаунт, в який хочете увійти, або створіть новий."
 
 msgid "signin.so_excited_to_see_you_again"
 msgstr "Ми дійсно раді бачити тебе знову!"
@@ -2968,6 +2980,12 @@ msgstr "Кілька людей пишуть..."
 msgid "uploads.you_can_add_comments_before_uploading"
 msgstr "Можна додати команди перед завантаженням."
 
+msgid "window_bar.briefly_leave_voice"
+msgstr "Тимчасово вийти з голосового каналу?"
+
+msgid "window_bar.downloading_update"
+msgstr "Завантаження оновлення"
+
 msgid "window_bar.help"
 msgstr "Довідка"
 
@@ -2982,3 +3000,12 @@ msgstr "Позначити всі як прочитані"
 
 msgid "window_bar.unreads"
 msgstr "Непрочитані"
+
+msgid "window_bar.update_anyway"
+msgstr "Усе одно оновити!"
+
+msgid "window_bar.update_ready"
+msgstr "Оновлення готово!"
+
+msgid "window_bar.updating_leaves_voice"
+msgstr "Щоб оновити SelixyYap, тобі доведеться тимчасово вийти з голосового каналу. Це просто попередження, адже ти так чи інакше збираєшся виконати оновлення."

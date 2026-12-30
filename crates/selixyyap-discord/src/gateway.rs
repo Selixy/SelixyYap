@@ -1079,6 +1079,39 @@ mod tests {
     }
 
     #[tokio::test]
+    async fn discord_refusing_the_login_ends_the_session_for_good() {
+        let discord = Discord::new().await;
+        let mut reconnects = Reconnects::default();
+        let (connected, ()) = tokio::join!(
+            Gateway::connect_to(
+                &discord.url,
+                "refused",
+                json!({}),
+                &mut reconnects,
+                limiter()
+            ),
+            async {
+                let mut peer = discord.accept(SLOW_HEARTBEAT).await;
+                assert_eq!(peer.command().await["op"], IDENTIFY);
+                peer.close(4004).await;
+            },
+        );
+        let error = connected.err().unwrap();
+        assert_eq!(
+            error.downcast_ref::<Closed>().map(|closed| closed.code),
+            Some(4004)
+        );
+
+        let (mut gateway, mut peer) = discord.session(SLOW_HEARTBEAT, limiter()).await;
+        peer.close(4004).await;
+        let error = next(&mut gateway).await.err().unwrap();
+        assert_eq!(
+            error.downcast_ref::<Closed>().map(|closed| closed.code),
+            Some(4004)
+        );
+    }
+
+    #[tokio::test]
     async fn a_session_that_cant_resume_ends_after_a_few_tries() {
         let discord = Discord::new().await;
         let (mut gateway, peer) = discord.session(SLOW_HEARTBEAT, limiter()).await;

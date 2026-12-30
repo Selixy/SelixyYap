@@ -24,6 +24,7 @@ Les icônes de la liste ci-dessous remplacent celles de Solar ou de Lucide ; la 
 | `filter-blur.svg` | settings.messaging.filter_blur | Filtres de contenu : Flou |
 | `filter-show.svg` | settings.messaging.filter_show | Filtres de contenu : Montrer |
 | `chevron-right.svg` | — | Chevron droit (Actions du salon) |
+| `chevron-small-left.svg` | signin.go_back | Petit chevron gauche (`ChevronSmallLeftIcon`, « Retour » de la page de connexion) |
 | `chevron-up.svg` | — | Chevron haut (réponse ouverte de la FAQ des boosts) |
 | `circle-check-filled.svg` | — | Coche dans un rond plein (Tu as voté pour cette réponse) |
 | `circle-info-filled.svg` | common.permissions | Information dans un rond plein (Actions du serveur) |

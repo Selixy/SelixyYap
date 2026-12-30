@@ -4,7 +4,7 @@ La connexion au compte dans la fenêtre GPUI, copie de la page de connexion du c
 
 ## Qui fait quoi
 
-- `src/screen/` : `SignIn`, la page.
+- `src/screen/` : `SignIn`, la page, et « Choisir un compte » (`screen/choose/`).
 - `src/form/` : la colonne de gauche selon l'étape (mot de passe, double authentification, captcha, compte désactivé).
 - `src/link/` : la colonne du code QR.
 - `src/account/` : `Notices`.

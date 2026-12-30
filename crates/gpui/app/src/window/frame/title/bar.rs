@@ -1,21 +1,21 @@
 use gpui::{
-    Context, Entity, InteractiveElement, IntoElement, MouseButton, MouseDownEvent,
-    MouseMoveEvent, ParentElement, Render, Styled, Window, div, px,
+    Context, Entity, InteractiveElement, IntoElement, MouseButton, MouseDownEvent, MouseMoveEvent,
+    ParentElement, Render, Styled, Window, px,
 };
 use selixyyap_chat::Surface;
-use selixyyap_core::i18n::tr;
-use selixyyap_gpui_kit::{ButtonSize, Icon, IconButton, Level, ground, metrics, theme};
+use selixyyap_gpui_kit::{Level, ground, theme};
 use selixyyap_gpui_session::Session;
 use selixyyap_gpui_signin::signed_in;
 
+use crate::system::updates;
+
 use super::{
     caption::captions,
-    inbox::inbox_button,
     place::{Place, window_title},
+    tools::{help_button, inbox_button, update_button},
 };
 
 pub const TITLE_BAR_HEIGHT: f32 = 32.0;
-const HELP_URL: &str = "https://support.discord.com";
 
 pub struct TitleBar {
     session: Entity<Session>,
@@ -26,6 +26,9 @@ pub struct TitleBar {
 impl TitleBar {
     pub fn new(session: Entity<Session>, window: &mut Window, cx: &mut Context<'_, Self>) -> Self {
         cx.observe(&session, |_, _, cx| cx.notify()).detach();
+        if let Some(updates) = updates(cx) {
+            cx.observe(&updates, |_, _, cx| cx.notify()).detach();
+        }
         cx.observe_window_activation(window, |_, _, cx| cx.notify())
             .detach();
         Self {
@@ -67,20 +70,11 @@ impl Render for TitleBar {
         let middle = place.map(|place| place.label(&chat, window.is_window_active(), cx));
         let room = window.viewport_size().height;
         let inbox = signed_in(state).then(|| inbox_button(&self.session, room, cx));
-        let help = signed_in(state).then(|| {
-            div()
-                .flex()
-                .flex_none()
-                .px(px(metrics::SPACE_XXS))
-                .on_mouse_down(MouseButton::Left, |_, _, cx| cx.stop_propagation())
-                .child(
-                    IconButton::new("title-help", Icon::HelpCircle)
-                        .size(ButtonSize::Xs)
-                        .plain()
-                        .tooltip(tr("window_bar.help"))
-                        .on_click(|_, _, cx| cx.open_url(HELP_URL)),
-                )
-        });
+        let help = signed_in(state).then(help_button);
+        let update = match signed_in(state) {
+            true => update_button(cx),
+            false => None,
+        };
         ground(cx, Level::Higher, theme(cx).sidebar)
             .id("title-bar")
             .relative()
@@ -103,6 +97,7 @@ impl Render for TitleBar {
             .children(middle)
             .children(inbox)
             .children(help)
+            .children(update)
             .children(captions(window, cx))
     }
 }

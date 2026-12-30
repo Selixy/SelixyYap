@@ -1,10 +1,11 @@
 use std::rc::Rc;
 
 use gpui::{AppContext, Context, Entity, Focusable, Window};
-use selixyyap_core::application::{Action, DiscordLink};
+use selixyyap_core::application::{Action, AppState, DiscordLink};
 use selixyyap_gpui_kit::{TextInput, TextInputEvent};
 use selixyyap_gpui_session::Session;
 
+use super::choose::Opened;
 use crate::link::Qr;
 
 pub struct SignIn {
@@ -14,6 +15,8 @@ pub struct SignIn {
     pub(crate) code: Entity<TextInput>,
     pub(crate) revealed: bool,
     pub(crate) qr: Option<(String, Rc<Qr>)>,
+    pub(crate) dismissed_choice: bool,
+    pub(crate) menu: Option<Opened>,
 }
 
 impl SignIn {
@@ -35,8 +38,10 @@ impl SignIn {
             code,
             revealed: false,
             qr: None,
+            dismissed_choice: false,
+            menu: None,
         };
-        signin.sync(cx);
+        signin.set_choice(true, cx);
         signin
     }
 
@@ -52,7 +57,16 @@ impl SignIn {
             }
             _ => self.qr = None,
         }
-        if idle && linking {
+        let choosing = self.choosing(state);
+        if choosing && state.discord_link.is_some() {
+            let session = self.session.clone();
+            cx.defer(move |cx| {
+                session.update(cx, |session, cx| {
+                    session.dispatch(Action::CancelDiscordLink, cx);
+                });
+            });
+        }
+        if idle && linking && !choosing {
             let session = self.session.clone();
             cx.defer(move |cx| {
                 session.update(cx, |session, cx| {
@@ -74,5 +88,23 @@ impl SignIn {
             }
             TextInputEvent::Cancelled => {}
         }
+    }
+
+    pub(crate) fn choosing(&self, state: &AppState) -> bool {
+        !self.dismissed_choice && !state.adding_account && !state.discord_accounts.is_empty()
+    }
+
+    pub(crate) fn set_choice(&mut self, shown: bool, cx: &mut Context<'_, Self>) {
+        self.dismissed_choice = !shown;
+        self.menu = None;
+        if shown && !self.session.read(cx).state().adding_account {
+            let session = self.session.clone();
+            cx.defer(move |cx| {
+                session.update(cx, |session, cx| {
+                    session.dispatch(Action::CheckDiscordAccounts, cx);
+                });
+            });
+        }
+        self.sync(cx);
     }
 }

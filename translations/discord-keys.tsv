@@ -128,6 +128,7 @@ Voice Channel Permissions	46Ra1b
 When you put a user in timeout they will not be able to send messages in chat, reply within threads, react to messages, or speak in voice or Stage channels.	T6bZsX
 account.active_account	seV8yt
 account.add_an_account	9g2mqT
+account.log_in	DSN+hw
 account.log_out	lSLMaU
 account.manage_accounts	WbFpq4
 account.switch_accounts	oMNyYN
@@ -926,6 +927,7 @@ sidebar.voice.connected_on_another_client	IyYqqY
 signin.account_disabled	j3rC+U
 signin.account_scheduled_for_deletion	ZFWofo
 signin.check_your_phone	apGCUT
+signin.choose_an_account	bVbB63
 signin.email_or_phone	tUjnxr
 signin.enter_2fa_verification_code	NLnWfg
 signin.field_required	eJEUvD
@@ -936,8 +938,10 @@ signin.need_an_account	tmE73r
 signin.not_me_start_over	nOOhwo
 signin.or_sign_in_with_a_passkey	/kpMDt
 signin.password	CIGa+7
+signin.please_log_in_again	tYX2ps
 signin.register	pV8xeR
 signin.restore_account	v51oiN
+signin.select_an_account_to_log_in_with	0M5fN7
 signin.so_excited_to_see_you_again	euS7r4
 signin.use_a_backup_code	vhSRKf
 signin.use_a_code_sent_to_your_phone	ZbVwZW
@@ -992,11 +996,16 @@ timeline.view.this_is_the_beginning_of_this_server	gwyU/J
 timeline.view.you_are_viewing_a_reply	1J6Xq7
 timeline.view.you_re_viewing_older_messages	4EvBbw
 uploads.you_can_add_comments_before_uploading	lpgkzq
+window_bar.briefly_leave_voice	tiu1ly
+window_bar.downloading_update	zp9d/4
 window_bar.help	cqEoj/
 window_bar.inbox	GSmTKJ
 window_bar.jump_to_message	+TSRGD
 window_bar.mark_all_as_read	8k+6QY
 window_bar.unreads	sRUdB8
+window_bar.update_anyway	QDX/qu
+window_bar.update_ready	u18OXF
+window_bar.updating_leaves_voice	
 image_viewer.zoom_in	Kt4gZ6
 image_viewer.zoom_out	vOFof8
 image_viewer.previous	vgfxaA

@@ -9,7 +9,10 @@ impl Session {
             self.link.linking = None;
         }
         if let Some(events) = self.client.take_events() {
-            self.link.events = Some(pump_events(events, cx));
+            self.link.events = Some(pump_events(events, true, cx));
+        }
+        if let Some(events) = self.client.take_saved_accounts() {
+            self.link.saved = Some(pump_events(events, false, cx));
         }
         if let Some(progress) = self.client.take_linking() {
             self.link.linking = Some(pump_linking(progress, false, cx));

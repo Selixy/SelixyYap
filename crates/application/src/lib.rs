@@ -18,6 +18,7 @@ use selixyyap_model::network::Network;
 
 use selixyyap_model::voice::{self, JoinSound, Phase};
 
+mod account_logins;
 mod account_style;
 mod activity_panel;
 mod archive_folder;
@@ -460,6 +461,7 @@ pub struct AppState {
     pub discord_link: Option<DiscordLink>,
     pub discord_sign_in: DiscordSignIn,
     pub discord_accounts: Vec<chat::SavedAccount>,
+    pub discord_logins: HashMap<String, chat::AccountLogin>,
     pub discord_active: Option<String>,
     pub adding_account: bool,
     pub manage_accounts: bool,
@@ -1817,6 +1819,7 @@ pub enum Action {
     AddDiscordAccount(bool),
     SwitchDiscordAccount(String),
     ForgetDiscordAccount(String),
+    CheckDiscordAccounts,
     ManageDiscordAccounts(bool),
     BridgeWarn(Network),
     BridgeLink(Network),
@@ -1927,6 +1930,7 @@ pub enum Effect {
     LinkDiscord,
     LinkDiscordToken(String),
     StopDiscordLink,
+    SavedAccounts(chat::SavedAccountsCommand),
     SignInDiscord(selixyyap_model::discord_link::SignIn),
     OpenPage(String),
     CopyPicture(Vec<u8>),
@@ -3406,6 +3410,7 @@ impl Application {
             Action::AddDiscordAccount(adding) => self.add_account(adding),
             Action::SwitchDiscordAccount(id) => self.switch_account(id),
             Action::ForgetDiscordAccount(id) => self.forget_account(id),
+            Action::CheckDiscordAccounts => self.check_accounts(),
             Action::ManageDiscordAccounts(open) => {
                 self.state.manage_accounts = open && self.state.discord_linked;
                 vec![]
@@ -4170,6 +4175,7 @@ impl Application {
                 self.state.discord_active = active;
                 return self.name_account();
             }
+            Event::DiscordAccountChecked { id, valid } => self.account_checked(id, valid),
             Event::Note { user, result } => {
                 if let Ok(note) = &result {
                     for view in [&mut self.state.profile, &mut self.state.panel_profile]

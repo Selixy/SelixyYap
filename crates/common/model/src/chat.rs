@@ -1757,6 +1757,7 @@ pub enum Direction {
 
 pub enum Start {
     Restore,
+    Switch(String),
 }
 
 #[derive(Clone, Copy, Debug, Default, PartialEq, Eq)]
@@ -2145,6 +2146,19 @@ pub struct SavedAccount {
     pub id: String,
     pub name: String,
     pub avatar: Option<String>,
+}
+
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub enum AccountLogin {
+    Checking,
+    Valid,
+    Invalid,
+}
+
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub enum SavedAccountsCommand {
+    Check,
+    Forget(String),
 }
 
 #[derive(Clone)]
@@ -3167,6 +3181,10 @@ pub enum Event {
     DiscordAccounts {
         accounts: Vec<SavedAccount>,
         active: Option<String>,
+    },
+    DiscordAccountChecked {
+        id: String,
+        valid: bool,
     },
     Pins {
         room: String,

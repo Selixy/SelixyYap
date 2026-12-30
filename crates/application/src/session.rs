@@ -103,9 +103,11 @@ impl Application {
         let people_changes = self.state.people_changes.wrapping_add(1);
         let reaction_uses = std::mem::take(&mut self.reaction_uses);
         let pinned = std::mem::take(&mut self.state.pinned);
+        let drafts = std::mem::take(&mut self.state.drafts);
         *self = Self::default();
         self.reaction_uses = reaction_uses;
         self.state.pinned = pinned;
+        self.state.drafts = drafts;
         self.state.selection_version = selection_version;
         self.state.reset_version = reset_version;
         self.state.people_changes = people_changes;

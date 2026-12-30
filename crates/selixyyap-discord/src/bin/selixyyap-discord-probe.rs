@@ -148,6 +148,7 @@ async fn online(discord: &Discord) -> Result<Arc<Snapshot>> {
             Status::Online => return Ok(snapshot),
             Status::Offline(reason) => bail!("{reason}"),
             Status::Reconnecting => bail!("Can't reach Discord"),
+            Status::SignedOut => bail!("Discord refused the saved login"),
             Status::Connecting => {}
         }
     }

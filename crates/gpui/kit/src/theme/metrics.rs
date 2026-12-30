@@ -48,6 +48,7 @@ pub const ICON_MEDIUM: f32 = 20.0;
 pub const LANGUAGE_FLAG: f32 = 27.0;
 pub const LANGUAGE_FLAG_ROOM: f32 = 32.0;
 pub const ICON_SMALL: f32 = 16.0;
+pub const UPDATE_ICON_BOUNCE: f32 = 2.0;
 pub const ICON_TINY: f32 = 14.0;
 pub const HEADER_DIVIDER_HEIGHT: f32 = 24.0;
 pub const PROFILE_POPOUT_WIDTH: f32 = 300.0;

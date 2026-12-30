@@ -27,6 +27,8 @@ use crate::{
     token,
 };
 
+const AUTHENTICATION_FAILED: u16 = 4004;
+
 pub(super) struct Shared {
     pub(super) snapshots: watch::Sender<Arc<Snapshot>>,
     pub(super) live: broadcast::Sender<Live>,
@@ -97,19 +99,10 @@ pub(super) async fn run(
             Err(error) => (error, None),
         };
         tracing::warn!(%error, "Discord connection ended");
-        let stopped = if error.downcast_ref::<Closed>().is_some_and(Closed::is_final) {
-            Some("Discord refused the saved login. Link your Discord account again.")
-        } else if error.downcast_ref::<TooManyIdentifies>().is_some() {
-            Some(
-                "Discord keeps ending the connection, so SelixyYap stopped reconnecting. Restart SelixyYap to try again.",
-            )
-        } else {
-            None
-        };
-        if let Some(reason) = stopped {
+        if let Some(status) = stopped(&error) {
             snapshots.send_modify(|snapshot| {
                 let snapshot = Arc::make_mut(snapshot);
-                snapshot.status = Status::Offline(reason.into());
+                snapshot.status = status;
                 snapshot.voice.clear();
             });
             while let Some(request) = requests.recv().await {
@@ -134,6 +127,24 @@ pub(super) async fn run(
                 },
             }
         }
+    }
+}
+
+fn stopped(error: &anyhow::Error) -> Option<Status> {
+    let closed = error.downcast_ref::<Closed>();
+    if closed.is_some_and(|closed| closed.code == AUTHENTICATION_FAILED) {
+        Some(Status::SignedOut)
+    } else if closed.is_some_and(Closed::is_final) {
+        Some(Status::Offline(
+            "Discord refused the saved login. Link your Discord account again.".into(),
+        ))
+    } else if error.downcast_ref::<TooManyIdentifies>().is_some() {
+        Some(Status::Offline(
+            "Discord keeps ending the connection, so SelixyYap stopped reconnecting. Restart SelixyYap to try again."
+                .into(),
+        ))
+    } else {
+        None
     }
 }
 
@@ -938,5 +949,18 @@ mod tests {
         timeout(WAIT, accounts.changed()).await.unwrap().unwrap();
 
         session.abort();
+    }
+
+    #[test]
+    fn a_refused_login_signs_out_and_other_final_closes_stay_offline() {
+        let closed = |code| {
+            anyhow::Error::new(Closed {
+                code,
+                reason: String::new(),
+            })
+        };
+        assert_eq!(stopped(&closed(4004)), Some(Status::SignedOut));
+        assert!(matches!(stopped(&closed(4014)), Some(Status::Offline(_))));
+        assert_eq!(stopped(&closed(4000)), None);
     }
 }

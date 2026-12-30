@@ -393,6 +393,9 @@ msgstr "Aktiivinen tili"
 msgid "account.add_an_account"
 msgstr "Lisää tili"
 
+msgid "account.log_in"
+msgstr "Kirjaudu sisään"
+
 msgid "account.log_out"
 msgstr "Kirjaudu ulos"
 
@@ -2781,6 +2784,9 @@ msgstr "Tili on merkitty poistettavaksi"
 msgid "signin.check_your_phone"
 msgstr "Tarkista puhelimesi!"
 
+msgid "signin.choose_an_account"
+msgstr "Valitse tili"
+
 msgid "signin.email_or_phone"
 msgstr "Sähköposti tai puhelinnumero"
 
@@ -2811,11 +2817,17 @@ msgstr "Voit myös kirjautua pääsykoodilla"
 msgid "signin.password"
 msgstr "Salasana"
 
+msgid "signin.please_log_in_again"
+msgstr "Kirjaudu uudelleen."
+
 msgid "signin.register"
 msgstr "Rekisteröidy"
 
 msgid "signin.restore_account"
 msgstr "Palauta tili"
+
+msgid "signin.select_an_account_to_log_in_with"
+msgstr "Valitse tili, jolle haluat kirjautua, tai lisää uusi tili."
 
 msgid "signin.so_excited_to_see_you_again"
 msgstr "Olemme innoissamme nähdessämme sinut taas!"
@@ -2961,6 +2973,12 @@ msgstr "Ymmärretty"
 msgid "uploads.you_can_add_comments_before_uploading"
 msgstr "Voit lisätä kommentteja ennen tiedoston lataamista palvelimelle."
 
+msgid "window_bar.briefly_leave_voice"
+msgstr "Poistutaanko puhekeskustelusta hetkeksi?"
+
+msgid "window_bar.downloading_update"
+msgstr "Ladataan päivitystä"
+
 msgid "window_bar.help"
 msgstr "Ohjeet"
 
@@ -2975,3 +2993,12 @@ msgstr "Merkitse kaikki luetuiksi"
 
 msgid "window_bar.unreads"
 msgstr "Lukemattomat"
+
+msgid "window_bar.update_anyway"
+msgstr "Päivitä silti."
+
+msgid "window_bar.update_ready"
+msgstr "Päivitys valmiina"
+
+msgid "window_bar.updating_leaves_voice"
+msgstr "Jos päivität SelixyYapin samaan aikaan, kun olet puhekanavalla, sinut poistetaan hetkeksi kanavalta. Tämä on vain varoitus, sillä haluat todennäköisesti tehdä päivityksen heti."

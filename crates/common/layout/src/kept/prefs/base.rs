@@ -55,7 +55,7 @@ pub struct Prefs {
     pub sync_discord_reads: Option<bool>,
     pub show_idle: Option<bool>,
     pub game_executables: Vec<(String, String)>,
-    pub check_for_updates: bool,
+    pub check_for_updates: Option<bool>,
     pub update_nightlies: bool,
     pub skipped_update: Option<String>,
     pub announced_update: Option<String>,

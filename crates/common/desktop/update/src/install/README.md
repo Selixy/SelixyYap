@@ -1,7 +1,7 @@
-# `install.rs`
+# install
 
 Downloads a release and puts it in place of the running program, when a
-person presses Update and restart in Settings' About page.
+person clicks the title bar's update icon.
 
 Only two installs replace themselves, because only they own their files:
 
@@ -88,8 +88,7 @@ preview's, though both end the same.
 ## `target_for`
 
 The release's file for this install, of this build's `flavour`. The
-reason it has none is the text About shows beside Update and restart's
-absence.
+reason it has none is logged.
 
 ## `target`
 
@@ -118,11 +117,11 @@ marks as read in binary mode.
 
 ## `Stage`
 
-Where an update has got to, for About's progress line.
+Where an update has got to, for a progress line.
 
 ## `Progress`
 
-Progress the update task writes and About reads on a timer, so no event
+Progress the update task writes and a window can read on a timer, so no event
 loop call comes from the download.
 
 ## `Progress::read`
@@ -164,9 +163,9 @@ giving up after a minute.
 
 What [`prepare`] left ready, for the program to finish once it has quit.
 
-## `Prepared::Replaced`
+## `Prepared::AppImage`
 
-The AppImage was replaced; start this file.
+The new AppImage is checked and waiting beside the one it will replace.
 
 ## `Prepared::Installer`
 
@@ -175,9 +174,8 @@ The installer is checked and waiting; running it replaces the program.
 ## `prepare`
 
 Downloads `target`'s file, checks it against the release's sums, and gets
-it ready: an AppImage is tested, made `0755` and put in place, an installer
-waits in its folder. On a failure, and once an AppImage is in place, the
-download's folder is removed.
+it ready: an AppImage is tested and made `0755`; it or the installer waits in
+the download's folder, which a failure removes.
 
 ## `windows_command`
 
@@ -216,3 +214,16 @@ that isn't there, stops the update before the download.
 ## `tests::served_release`
 
 A release whose AppImage and sums are served from `base`.
+
+## `finish.rs`
+
+`Prepared::finish` puts the update in place and has the new program start once
+this one has quit; the caller quits right after. `Prepared::discard` removes a
+download nobody installed. `fetch` prepares a release with a client of its own,
+after removing the download folders a crash left behind more than a day ago.
+
+## `relaunch.rs`
+
+A shell waits for this process to end, then starts the new AppImage, without
+the variables of the old one's mount. `kept_arguments` hands it only the data
+folder: the click came from the window, so it doesn't start in the background.

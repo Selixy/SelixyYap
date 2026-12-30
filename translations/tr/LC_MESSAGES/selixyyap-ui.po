@@ -393,6 +393,9 @@ msgstr "Aktif hesap"
 msgid "account.add_an_account"
 msgstr "Bir hesap ekle"
 
+msgid "account.log_in"
+msgstr "Giriş yap"
+
 msgid "account.log_out"
 msgstr "Çıkış yap"
 
@@ -2784,6 +2787,9 @@ msgstr "Hesap Silinmek için Programlandı"
 msgid "signin.check_your_phone"
 msgstr "Telefonunu kontrol et!"
 
+msgid "signin.choose_an_account"
+msgstr "Hesap seç"
+
 msgid "signin.email_or_phone"
 msgstr "E-posta veya Telefon Numarası"
 
@@ -2814,11 +2820,17 @@ msgstr "Ya da geçiş anahtarıyla giriş yap"
 msgid "signin.password"
 msgstr "Şifre"
 
+msgid "signin.please_log_in_again"
+msgstr "Lütfen tekrar giriş yap."
+
 msgid "signin.register"
 msgstr "Kaydol"
 
 msgid "signin.restore_account"
 msgstr "Hesabı Geri Yükle"
+
+msgid "signin.select_an_account_to_log_in_with"
+msgstr "Giriş yapmak için bir hesap seç veya yeni hesap ekle."
 
 msgid "signin.so_excited_to_see_you_again"
 msgstr "Seni tekrar gördüğümüze çok sevindik!"
@@ -2977,6 +2989,12 @@ msgstr "Birden fazla kişi yazıyor..."
 msgid "uploads.you_can_add_comments_before_uploading"
 msgstr "Yüklemeden önce yorum ekleyebilirsin."
 
+msgid "window_bar.briefly_leave_voice"
+msgstr "Sesten kısa bir süreliğine ayrılmak istiyor musun?"
+
+msgid "window_bar.downloading_update"
+msgstr "Güncellemeler İndiriliyor"
+
 msgid "window_bar.help"
 msgstr "Yardım"
 
@@ -2991,3 +3009,12 @@ msgstr "Tümünü Okundu Olarak İşaretle"
 
 msgid "window_bar.unreads"
 msgstr "Okunmamışlar"
+
+msgid "window_bar.update_anyway"
+msgstr "Yine de güncelleştir!"
+
+msgid "window_bar.update_ready"
+msgstr "Güncelleme Hazır!"
+
+msgid "window_bar.updating_leaves_voice"
+msgstr "Bir ses kanalındayken SelixyYap'u güncelleştirmek, kısa bir süreliğine ayrılmana sebep olur. Yine de güncelleştirirsin muhtemelen ama işte, biz uyaralım."

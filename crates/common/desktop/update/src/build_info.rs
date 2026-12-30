@@ -29,6 +29,7 @@ impl Channel {
     }
 }
 
+#[derive(Clone, Copy, Debug)]
 pub struct BuildInfo<'a> {
     version: &'a str,
     release: bool,

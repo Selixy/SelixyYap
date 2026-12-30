@@ -258,7 +258,7 @@ impl OpenChannel {
         !self.synced
             && !matches!(
                 discord.snapshots().borrow().status,
-                Status::Offline(_) | Status::Reconnecting
+                Status::Offline(_) | Status::SignedOut | Status::Reconnecting
             )
     }
 

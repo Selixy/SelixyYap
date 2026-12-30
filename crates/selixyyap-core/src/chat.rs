@@ -104,6 +104,12 @@ pub async fn run(
     events: UnboundedSender<Event>,
 ) {
     register_moving_pictures();
+    #[cfg(feature = "discord")]
+    if let Start::Switch(id) = &start
+        && let Err(error) = crate::discord_accounts::switch(&root, Some(id))
+    {
+        tracing::warn!(%error, "could not switch to the saved Discord account");
+    }
     let remembered = root.join(voice::DEVICES);
     #[cfg(feature = "bridges")]
     let mut bridges = crate::bridges::Bridges::new(root.clone(), events.clone());
@@ -118,13 +124,13 @@ pub async fn run(
     {
         let refused = match start {
             #[cfg(feature = "discord")]
-            Start::Restore if discord.is_none() => Some(
+            Start::Restore | Start::Switch(_) if discord.is_none() => Some(
                 discord_error
                     .as_deref()
                     .unwrap_or("Link your Discord account to sign in."),
             ),
             #[cfg(not(feature = "discord"))]
-            Start::Restore => Some("This build of SelixyYap has no networks."),
+            Start::Restore | Start::Switch(_) => Some("This build of SelixyYap has no networks."),
             #[allow(
                 unreachable_patterns,
                 reason = "reached in builds without one of the networks"
@@ -273,6 +279,13 @@ pub async fn run(
             }
             #[cfg(feature = "discord")]
             Wake::Discord(wake) => {
+                if crate::discord_refused::refused(&wake) {
+                    unlink_discord(&mut discord, &linked, &voice, false);
+                    crate::discord_refused::sign_out();
+                    let _ = events.send(Event::LoggedOut);
+                    crate::discord_accounts::announce(&events);
+                    break;
+                }
                 if let Some(discord) = discord.as_mut() {
                     discord.handle(wake, &events);
                 }

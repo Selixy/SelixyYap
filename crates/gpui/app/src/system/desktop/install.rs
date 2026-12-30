@@ -7,10 +7,11 @@ use tokio::sync::mpsc::{UnboundedReceiver, UnboundedSender, unbounded_channel};
 use super::{Desktop, Heard, Running, Start};
 use crate::system::{
     input::Keys,
-    signals::{start_notifier, start_tray},
+    signals::{Updates, start_notifier, start_tray},
 };
 
 pub fn install(session: Entity<Session>, start: Start, cx: &mut App) {
+    Updates::start(session.clone(), start.build, cx);
     let root = session.read(cx).root().to_owned();
     let (heard, hearing) = unbounded_channel();
     if let Some(launches) = start.launches {

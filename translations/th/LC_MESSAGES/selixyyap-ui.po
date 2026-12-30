@@ -393,6 +393,9 @@ msgstr "บัญชีที่ใช้งานอยู่"
 msgid "account.add_an_account"
 msgstr "เพิ่มบัญชี"
 
+msgid "account.log_in"
+msgstr "เข้าสู่ระบบ"
+
 msgid "account.log_out"
 msgstr "ออกจากระบบ"
 
@@ -2748,6 +2751,9 @@ msgstr "บัญชีผู้ใช้กำหนดไว้ว่าจะ
 msgid "signin.check_your_phone"
 msgstr "ตรวจสอบโทรศัพท์มือถือของคุณ!"
 
+msgid "signin.choose_an_account"
+msgstr "เลือกบัญชี"
+
 msgid "signin.email_or_phone"
 msgstr "อีเมลหรือหมายเลขโทรศัพท์"
 
@@ -2778,11 +2784,17 @@ msgstr "หรือลงชื่อเข้าใช้ด้วยรหั
 msgid "signin.password"
 msgstr "รหัสผ่าน"
 
+msgid "signin.please_log_in_again"
+msgstr "กรุณาเข้าสู่ระบบใหม่อีกครั้ง"
+
 msgid "signin.register"
 msgstr "สมัครสมาชิก"
 
 msgid "signin.restore_account"
 msgstr "เปิดใช้บัญชีผู้ใช้อีกครั้ง"
+
+msgid "signin.select_an_account_to_log_in_with"
+msgstr "เลือกบัญชีที่จะเข้าสู่ระบบหรือเพิ่มบัญชีใหม่"
 
 msgid "signin.so_excited_to_see_you_again"
 msgstr "เย้ ยินดีต้อนรับกลับมา"
@@ -2928,6 +2940,12 @@ msgstr "รับทราบ"
 msgid "uploads.you_can_add_comments_before_uploading"
 msgstr "คุณสามารถเพิ่มความคิดเห็นก่อนอัปโหลดได้"
 
+msgid "window_bar.briefly_leave_voice"
+msgstr "ต้องการออกจากช่องสำหรับพูดเป็นการชั่วคราวหรือไม่"
+
+msgid "window_bar.downloading_update"
+msgstr "ดาวน์โหลดอัพเดท"
+
 msgid "window_bar.help"
 msgstr "ช่วยเหลือ"
 
@@ -2942,3 +2960,12 @@ msgstr "ทำเครื่องหมายทั้งหมดว่าอ
 
 msgid "window_bar.unreads"
 msgstr "ยังไม่อ่าน"
+
+msgid "window_bar.update_anyway"
+msgstr "อัปเดตเลย!"
+
+msgid "window_bar.update_ready"
+msgstr "พร้อมอัพเดท"
+
+msgid "window_bar.updating_leaves_voice"
+msgstr "การอัปเดต SelixyYap ขณะที่อยู่ในช่องสำหรับพูดจะส่งผลให้คุณต้องออกจากช่องเป็นการชั่วคราว เรารู้ว่ายังไงคุณก็จะดำเนินการอัปเดตอยู่ดี แต่ก็นะ เราก็แค่เตือนคุณไว้ก่อนเท่านั้นเอง"

@@ -9,6 +9,12 @@ join to the voice worker.
 
 Disconnected, with a reason a person can act on.
 
+## `Status::SignedOut`
+
+Discord closed the gateway with 4004 (authentication failed): it no longer
+accepts the saved login. The session stops for good, like Discord's own
+client, which then signs out and shows its login page.
+
 ## `VoiceMember::avatar`
 
 The address of the avatar Discord shows for them on this server.

@@ -393,6 +393,9 @@ msgstr "アカウント"
 msgid "account.add_an_account"
 msgstr "アカウントを追加"
 
+msgid "account.log_in"
+msgstr "ログイン"
+
 msgid "account.log_out"
 msgstr "ログアウト"
 
@@ -2757,6 +2760,9 @@ msgstr "削除予定のアカウント"
 msgid "signin.check_your_phone"
 msgstr "スマートフォンをご確認ください！"
 
+msgid "signin.choose_an_account"
+msgstr "アカウントを選択"
+
 msgid "signin.email_or_phone"
 msgstr "メールアドレスまたは電話番号"
 
@@ -2787,11 +2793,17 @@ msgstr "またはパスキーでサインイン"
 msgid "signin.password"
 msgstr "パスワード"
 
+msgid "signin.please_log_in_again"
+msgstr "もう一度ログインしてください。"
+
 msgid "signin.register"
 msgstr "登録"
 
 msgid "signin.restore_account"
 msgstr "アカウントを復元する"
+
+msgid "signin.select_an_account_to_log_in_with"
+msgstr "ログインするアカウントを選択するか、新しいアカウントを追加してください。"
 
 msgid "signin.so_excited_to_see_you_again"
 msgstr "またお会いしましたね！"
@@ -2950,6 +2962,12 @@ msgstr "複数人が入力中..."
 msgid "uploads.you_can_add_comments_before_uploading"
 msgstr "アップロードする前にコメントを追加できます。"
 
+msgid "window_bar.briefly_leave_voice"
+msgstr "ボイスから一時的に退出しますか？"
+
+msgid "window_bar.downloading_update"
+msgstr "アップデートをダウンロードしています"
+
 msgid "window_bar.help"
 msgstr "ヘルプ"
 
@@ -2964,3 +2982,12 @@ msgstr "すべて既読にする"
 
 msgid "window_bar.unreads"
 msgstr "未読"
+
+msgid "window_bar.update_anyway"
+msgstr "とにかくアップデートする！"
+
+msgid "window_bar.update_ready"
+msgstr "アップデートの準備完了!"
+
+msgid "window_bar.updating_leaves_voice"
+msgstr "ボイスチャンネルにてSelixyYapをアップデートすると、一時的に退出します。いずれにせよアップデートをするつもりかと思いますが、一応ご注意ください。"

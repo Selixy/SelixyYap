@@ -393,6 +393,9 @@ msgstr "Konto aktywne"
 msgid "account.add_an_account"
 msgstr "Dodaj konto"
 
+msgid "account.log_in"
+msgstr "Zaloguj się"
+
 msgid "account.log_out"
 msgstr "Wyloguj się"
 
@@ -2787,6 +2790,9 @@ msgstr "Konto oczekuje na usunięcie"
 msgid "signin.check_your_phone"
 msgstr "Sprawdź swój telefon!"
 
+msgid "signin.choose_an_account"
+msgstr "Wybierz konto"
+
 msgid "signin.email_or_phone"
 msgstr "Adres e-mail lub numer telefonu"
 
@@ -2817,11 +2823,17 @@ msgstr "Możesz też zalogować się kluczem dostępu"
 msgid "signin.password"
 msgstr "Hasło"
 
+msgid "signin.please_log_in_again"
+msgstr "Zaloguj się ponownie."
+
 msgid "signin.register"
 msgstr "Zarejestruj się"
 
 msgid "signin.restore_account"
 msgstr "Przywróć konto"
+
+msgid "signin.select_an_account_to_log_in_with"
+msgstr "Wybierz konto do zalogowania się lub dodaj nowe konto."
 
 msgid "signin.so_excited_to_see_you_again"
 msgstr "Cieszymy się, że znowu z nami jesteś!"
@@ -2980,6 +2992,12 @@ msgstr "Kilka osób pisze..."
 msgid "uploads.you_can_add_comments_before_uploading"
 msgstr "Możesz dodać komentarze przed wysłaniem."
 
+msgid "window_bar.briefly_leave_voice"
+msgstr "Opuścić chwilowo kanał głosowy?"
+
+msgid "window_bar.downloading_update"
+msgstr "Pobieranie aktualizacji"
+
 msgid "window_bar.help"
 msgstr "Pomoc"
 
@@ -2994,3 +3012,12 @@ msgstr "Oznacz wszystko jako przeczytane"
 
 msgid "window_bar.unreads"
 msgstr "Nieprzeczytane wiadomości"
+
+msgid "window_bar.update_anyway"
+msgstr "Aktualizuj!"
+
+msgid "window_bar.update_ready"
+msgstr "Aktualizacja gotowa!"
+
+msgid "window_bar.updating_leaves_voice"
+msgstr "Aktualizowanie SelixyYapa w czasie, gdy jesteś na kanale głosowym, sprawi, że na chwilę go opuścisz. Pewnie i tak zdecydujesz się na aktualizację, ale woleliśmy Cię przed tym ostrzec."

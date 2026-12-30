@@ -5,6 +5,7 @@ pub(crate) struct Link {
     pub(super) events: Option<Task<()>>,
     pub(super) linking: Option<Task<()>>,
     pub(super) signing: Option<Task<()>>,
+    pub(super) saved: Option<Task<()>>,
     pub(super) offline: bool,
     pub(crate) focused: bool,
     pub(super) bottom: Option<String>,

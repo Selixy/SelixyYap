@@ -30,7 +30,7 @@ fn main() -> Result<()> {
             println!("{}", help());
             Ok(())
         }
-        _ => selixyyap_gpui::run(&arguments),
+        _ => selixyyap_gpui::run(&arguments, build_info::current()),
     }
 }
 

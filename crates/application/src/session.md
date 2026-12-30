@@ -14,3 +14,8 @@ request, saving the custom status and fetching a profile fail.
 ## `Application::stopped`
 
 Call after the event stream closes. Error details from the last event survive.
+
+## `Application::reset`
+
+Forgets the signed-out account's state; drafts stay, as Discord's client
+keeps its `DraftStore` when it signs out.

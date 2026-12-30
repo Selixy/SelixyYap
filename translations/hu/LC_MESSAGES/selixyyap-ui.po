@@ -393,6 +393,9 @@ msgstr "Aktív fiók"
 msgid "account.add_an_account"
 msgstr "Felhasználói fiók hozzáadása"
 
+msgid "account.log_in"
+msgstr "Bejelentkezés"
+
 msgid "account.log_out"
 msgstr "Kijelentkezés"
 
@@ -2784,6 +2787,9 @@ msgstr "Fiók beütemezve törlésre"
 msgid "signin.check_your_phone"
 msgstr "Ellenőrizd a telefonod!"
 
+msgid "signin.choose_an_account"
+msgstr "Válassz fiókot"
+
 msgid "signin.email_or_phone"
 msgstr "E-mail-cím vagy telefonszám"
 
@@ -2814,11 +2820,17 @@ msgstr "Vagy jelentkezz be hozzáférési kulccsal"
 msgid "signin.password"
 msgstr "Jelszó"
 
+msgid "signin.please_log_in_again"
+msgstr "Jelentkezz be újra."
+
 msgid "signin.register"
 msgstr "Regisztráció"
 
 msgid "signin.restore_account"
 msgstr "Fiók visszaállítása"
+
+msgid "signin.select_an_account_to_log_in_with"
+msgstr "Válassz egy fiókot a bejelentkezéshez, vagy adj hozzá egy újat."
 
 msgid "signin.so_excited_to_see_you_again"
 msgstr "Nagyon örülünk, hogy újra láthatunk!"
@@ -2964,6 +2976,12 @@ msgstr "Értem"
 msgid "uploads.you_can_add_comments_before_uploading"
 msgstr "A feltöltés előtt hozzáadhatsz egy megjegyzést."
 
+msgid "window_bar.briefly_leave_voice"
+msgstr "Rövid időre elhagyod a hangcsatornát?"
+
+msgid "window_bar.downloading_update"
+msgstr "Frissítés letöltése"
+
 msgid "window_bar.help"
 msgstr "Segítség"
 
@@ -2978,3 +2996,12 @@ msgstr "Összes megjelölése olvasottként"
 
 msgid "window_bar.unreads"
 msgstr "Olvasatlan"
+
+msgid "window_bar.update_anyway"
+msgstr "Frissítés most!"
+
+msgid "window_bar.update_ready"
+msgstr "A frissítés kész!"
+
+msgid "window_bar.updating_leaves_voice"
+msgstr "Rövid időre el kell hagynod a hangcsatornát, ha frissíted a SelixyYapot. Nyilván így is frissíteni fogod, ezért szóltunk."

@@ -2,14 +2,14 @@
 
 Whether a newer SelixyYap has been released, and how this one was installed.
 
-Settings' About page can look the releases up on GitHub, say what it found
-and, when a person presses Update and restart, install it ([`install`]).
+The window looks the releases up on GitHub, downloads a newer one and installs
+it when a person clicks the title bar's icon ([`install`]).
 The decisions are pure functions of the release list, this build and where
 its program sits, so tests cover them without a network. [`check`] is the
-one small request when a person turns the check on or presses Check now.
+one small request of a look.
 
-The check is off until it's turned on: SelixyYap makes no request of its own
-to GitHub otherwise, and it installs only what a person asked for. See
+A person can turn the looks off, and SelixyYap installs only what a person
+asked for. See
 docs/packaging.md.
 
 ## `RELEASES`
@@ -69,7 +69,7 @@ The longest notes kept, in characters; the release's page has the rest.
 
 ## `notes_of`
 
-A release's description as plain lines for About: without the install
+A release's description as plain lines: without the install
 instructions, the commit list's folded part, links and the footer, and
 with a changelog line's `feat(scope): ` before and ` by @name in <sha>`
 after it taken off. Headings of the release's own sections stay as lines.

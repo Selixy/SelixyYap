@@ -393,6 +393,9 @@ msgstr "Cont activ"
 msgid "account.add_an_account"
 msgstr "Adaugă un cont"
 
+msgid "account.log_in"
+msgstr "Conectează-te"
+
 msgid "account.log_out"
 msgstr "Deconectează-te"
 
@@ -2778,6 +2781,9 @@ msgstr "Cont programat pentru ștergere"
 msgid "signin.check_your_phone"
 msgstr "Verifică-ți telefonul!"
 
+msgid "signin.choose_an_account"
+msgstr "Alege un cont"
+
 msgid "signin.email_or_phone"
 msgstr "E-mail sau număr de telefon"
 
@@ -2808,11 +2814,17 @@ msgstr "Sau autentifică-te cu o cheie de acces"
 msgid "signin.password"
 msgstr "Parolă"
 
+msgid "signin.please_log_in_again"
+msgstr "Te rugăm să te reconectezi."
+
 msgid "signin.register"
 msgstr "Înregistrează-te"
 
 msgid "signin.restore_account"
 msgstr "Restaurează-ți contul"
+
+msgid "signin.select_an_account_to_log_in_with"
+msgstr "Selectează un cont cu care să te conectezi sau adaugă unul nou."
 
 msgid "signin.so_excited_to_see_you_again"
 msgstr "Suntem atât de încântați să te revedem!"
@@ -2958,6 +2970,12 @@ msgstr "Am înțeles"
 msgid "uploads.you_can_add_comments_before_uploading"
 msgstr "Poți adăuga comentarii înainte de încărcare."
 
+msgid "window_bar.briefly_leave_voice"
+msgstr "Vrei să părăsești pentru scurt timp canalul de voce?"
+
+msgid "window_bar.downloading_update"
+msgstr "Se descarcă o actualizare"
+
 msgid "window_bar.help"
 msgstr "Ajutor"
 
@@ -2972,3 +2990,12 @@ msgstr "Marchează tot ca citit"
 
 msgid "window_bar.unreads"
 msgstr "Necitite"
+
+msgid "window_bar.update_anyway"
+msgstr "Actualizează oricum!"
+
+msgid "window_bar.update_ready"
+msgstr "Actualizare completă!"
+
+msgid "window_bar.updating_leaves_voice"
+msgstr "Dacă actualizezi SelixyYap în timp ce ești într-un canal de voce, îl vei părăsi pentru scurt timp. Probabil vei alege să faci actualizarea oricum, dar noi am zis să te avertizăm."

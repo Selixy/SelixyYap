@@ -12,6 +12,8 @@ use crate::{
 
 pub(super) fn password_form(signin: &SignIn, cx: &mut Context<'_, SignIn>) -> Div {
     let state = signin.session.read(cx).state();
+    let back = (!state.adding_account && !state.discord_accounts.is_empty()).then(|| go_back(cx));
+    let state = signin.session.read(cx).state();
     let page = &state.discord_sign_in;
     let (sending, adding) = (page.sending, state.adding_account);
     let eye = match signin.revealed {
@@ -55,6 +57,7 @@ pub(super) fn password_form(signin: &SignIn, cx: &mut Context<'_, SignIn>) -> Di
         .flex_col()
         .flex_1()
         .justify_center()
+        .children(back)
         .child(title(tr("signin.welcome_back")))
         .child(
             body(tr("signin.so_excited_to_see_you_again"))
@@ -101,4 +104,15 @@ fn need_account(adding: bool, cx: &mut Context<'_, SignIn>) -> Div {
             row.child(div().flex_1())
                 .child(link("signin-back", tr("signin.go_back"), back))
         })
+}
+
+fn go_back(cx: &Context<'_, SignIn>) -> Div {
+    let back = Button::new("signin-choose-account", tr("signin.go_back"))
+        .kind(ButtonKind::Secondary)
+        .icon(Icon::ChevronSmallLeft)
+        .on_click(cx.listener(|signin, _, _, cx| {
+            signin.send(Action::CancelDiscordLink, cx);
+            signin.set_choice(true, cx);
+        }));
+    div().flex().mb(px(auth_box::GO_BACK_GAP)).child(back)
 }

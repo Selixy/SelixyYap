@@ -10,7 +10,12 @@ use std::{
 };
 
 use sha2::{Digest, Sha256};
-use selixyyap_core::runtime::BackgroundRuntime;
+
+mod finish;
+mod relaunch;
+
+pub use finish::*;
+pub use relaunch::kept_arguments;
 
 use super::{Asset, Release, Source, signature};
 use selixyyap_core::i18n::{self, later, tr};
@@ -363,8 +368,10 @@ fn smoke_test(program: &Path) -> Result<(), String> {
 
 #[derive(Debug, PartialEq, Eq)]
 pub enum Prepared {
-    #[cfg_attr(not(unix), allow(dead_code))]
-    Replaced(PathBuf),
+    AppImage {
+        new: PathBuf,
+        current: PathBuf,
+    },
     Installer {
         installer: PathBuf,
         program: PathBuf,
@@ -372,22 +379,20 @@ pub enum Prepared {
 }
 
 pub async fn prepare(
-    runtime: &BackgroundRuntime,
     client: &reqwest::Client,
     release: &Release,
     target: &Target,
     progress: Arc<Progress>,
 ) -> Result<Prepared, String> {
     let workspace = target.workspace();
-    let result = prepare_in(runtime, client, release, target, &workspace, &progress).await;
-    if result.is_err() || matches!(target, Target::AppImage { .. }) {
+    let result = prepare_in(client, release, target, &workspace, &progress).await;
+    if result.is_err() {
         let _ = std::fs::remove_dir_all(&workspace);
     }
     result
 }
 
 async fn prepare_in(
-    runtime: &BackgroundRuntime,
     client: &reqwest::Client,
     release: &Release,
     target: &Target,
@@ -424,25 +429,26 @@ async fn prepare_in(
             #[cfg(unix)]
             {
                 use std::os::unix::fs::PermissionsExt;
-                let (new, to, expected) = (part, current.clone(), expected.clone());
-                runtime
-                    .spawn_blocking(move || {
-                        if hash_file(&new)? != expected {
-                            return Err(tr("The update changed on disk before it ran.").into());
-                        }
-                        smoke_test(&new)?;
-                        let shared = std::fs::Permissions::from_mode(0o755);
-                        std::fs::set_permissions(&new, shared).map_err(|error| error.to_string())?;
-                        std::fs::rename(&new, &to).map_err(|error| error.to_string())
-                    })
-                    .await
-                    .map_err(|_| tr("The update stopped partway.").to_owned())??;
+                let (new, expected) = (part.clone(), expected.clone());
+                tokio::task::spawn_blocking(move || {
+                    if hash_file(&new)? != expected {
+                        return Err(tr("The update changed on disk before it ran.").to_owned());
+                    }
+                    smoke_test(&new)?;
+                    let shared = std::fs::Permissions::from_mode(0o755);
+                    std::fs::set_permissions(&new, shared).map_err(|error| error.to_string())
+                })
+                .await
+                .map_err(|_| tr("The update stopped partway.").to_owned())??;
                 progress.stage(Stage::Installing);
-                Ok(Prepared::Replaced(current.clone()))
+                Ok(Prepared::AppImage {
+                    new: part,
+                    current: current.clone(),
+                })
             }
             #[cfg(not(unix))]
             {
-                let _ = (runtime, current);
+                let _ = current;
                 Err(tr("AppImages are for Linux.").into())
             }
         }
@@ -801,7 +807,7 @@ mod tests {
                     program: folder.path().join("selixyyap.exe"),
                 };
                 let progress = Arc::new(Progress::default());
-                let result = prepare(&runtime, &client(), &release, &target, progress.clone())
+                let result = prepare(&client(), &release, &target, progress.clone())
                     .await
                     .unwrap_err();
                 assert!(result.contains(error), "{result}");
@@ -851,10 +857,10 @@ mod tests {
     fn a_download_that_matches_its_sum_is_installed() {
         let _turn = INSTALLER_FOLDER.lock().unwrap_or_else(|e| e.into_inner());
         let runtime = BackgroundRuntime::new().unwrap();
-        runtime.block_on(matching_download(&runtime));
+        runtime.block_on(matching_download());
     }
 
-    async fn matching_download(runtime: &BackgroundRuntime) {
+    async fn matching_download() {
         let new = b"#!/bin/sh\nexit 0\n".to_vec();
         let name = "SelixyYap-0.4.1-windows-x64-setup.exe";
         let sums = format!("{}  {name}\n", sha(&new)).into_bytes();
@@ -876,7 +882,7 @@ mod tests {
             program: program.clone(),
         };
         let progress = Arc::new(Progress::default());
-        let prepared = prepare(runtime, &client(), &release, &target, progress.clone())
+        let prepared = prepare(&client(), &release, &target, progress.clone())
             .await
             .unwrap();
         let Prepared::Installer { installer, .. } = prepared else {
@@ -893,10 +899,10 @@ mod tests {
     fn a_download_that_does_not_match_leaves_nothing_behind() {
         let _turn = INSTALLER_FOLDER.lock().unwrap_or_else(|e| e.into_inner());
         let runtime = BackgroundRuntime::new().unwrap();
-        runtime.block_on(mismatched_download(&runtime));
+        runtime.block_on(mismatched_download());
     }
 
-    async fn mismatched_download(runtime: &BackgroundRuntime) {
+    async fn mismatched_download() {
         let name = "SelixyYap-0.4.1-windows-x64-setup.exe";
         let sums = format!("{}  {name}\n", sha(b"what was published")).into_bytes();
         let base = serve(vec![
@@ -918,15 +924,9 @@ mod tests {
                 .clone(),
             program: folder.path().join("selixyyap.exe"),
         };
-        let error = prepare(
-            runtime,
-            &client(),
-            &release,
-            &target,
-            Arc::new(Progress::default()),
-        )
-        .await
-        .unwrap_err();
+        let error = prepare(&client(), &release, &target, Arc::new(Progress::default()))
+            .await
+            .unwrap_err();
         assert!(error.contains("doesn't match"), "{error}");
         assert_eq!(leftovers(&target), 0);
         let base = serve(vec![
@@ -935,15 +935,9 @@ mod tests {
             ("SHA256SUMS.txt.minisig", signed("empty")),
         ]);
         let release = served_release(&base);
-        let error = prepare(
-            runtime,
-            &client(),
-            &release,
-            &target,
-            Arc::new(Progress::default()),
-        )
-        .await
-        .unwrap_err();
+        let error = prepare(&client(), &release, &target, Arc::new(Progress::default()))
+            .await
+            .unwrap_err();
         assert!(error.contains("couldn't be verified"), "{error}");
     }
 
@@ -951,11 +945,11 @@ mod tests {
     #[test]
     fn an_appimage_that_runs_replaces_the_old_one_and_one_that_does_not_is_dropped() {
         let runtime = BackgroundRuntime::new().unwrap();
-        runtime.block_on(appimage_download(&runtime));
+        runtime.block_on(appimage_download());
     }
 
     #[cfg(unix)]
-    async fn appimage_download(runtime: &BackgroundRuntime) {
+    async fn appimage_download() {
         use std::os::unix::fs::PermissionsExt;
         if !cfg!(target_arch = "x86_64") {
             return;
@@ -984,23 +978,24 @@ mod tests {
                     .clone(),
                 current: current.clone(),
             };
-            let result = prepare(
-                runtime,
-                &client(),
-                &release,
-                &target,
-                Arc::new(Progress::default()),
-            )
-            .await;
-            assert_eq!(leftovers(&target), 0);
+            let result = prepare(&client(), &release, &target, Arc::new(Progress::default())).await;
             if works {
-                assert_eq!(result, Ok(Prepared::Replaced(current.clone())));
+                let prepared = result.unwrap();
+                assert_ne!(
+                    std::fs::read(&current).unwrap(),
+                    script,
+                    "nothing is installed yet"
+                );
+                assert_eq!(leftovers(&target), 1);
+                prepared.put_in_place().unwrap();
+                assert_eq!(leftovers(&target), 0);
                 assert_eq!(std::fs::read(&current).unwrap(), script);
                 assert_eq!(
                     std::fs::metadata(&current).unwrap().permissions().mode() & 0o111,
                     0o111
                 );
             } else {
+                assert_eq!(leftovers(&target), 0);
                 assert!(result.unwrap_err().contains("start-up check"));
                 assert_ne!(std::fs::read(&current).unwrap(), script);
             }

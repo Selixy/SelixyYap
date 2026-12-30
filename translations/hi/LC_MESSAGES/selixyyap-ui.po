@@ -393,6 +393,9 @@ msgstr "एक्टिव अकाउंट"
 msgid "account.add_an_account"
 msgstr "अकाउंट ऐड करें"
 
+msgid "account.log_in"
+msgstr "लॉग इन"
+
 msgid "account.log_out"
 msgstr "लॉग आउट करें"
 
@@ -2760,6 +2763,9 @@ msgstr "अकाउंट डिलीट करने के लिए शे�
 msgid "signin.check_your_phone"
 msgstr "अपना फ़ोन को चेक करें!"
 
+msgid "signin.choose_an_account"
+msgstr "अकाउंट चुनें"
+
 msgid "signin.email_or_phone"
 msgstr "ईमेल या फ़ोन नंबर"
 
@@ -2790,11 +2796,17 @@ msgstr "या पासकी के साथ साइन इन करें
 msgid "signin.password"
 msgstr "पासवर्ड"
 
+msgid "signin.please_log_in_again"
+msgstr "कृपया फिर से लॉग इन करें."
+
 msgid "signin.register"
 msgstr "रजिस्टर करें"
 
 msgid "signin.restore_account"
 msgstr "अकाउंट को रीस्टोर करें"
+
+msgid "signin.select_an_account_to_log_in_with"
+msgstr "लॉग इन करने के लिए एक अकाउंट सलेक्ट या एक नया ऐड करें."
 
 msgid "signin.so_excited_to_see_you_again"
 msgstr "हम आपको फिर से देखने के लिए बहुत खुश हैं!"
@@ -2940,6 +2952,12 @@ msgstr "समझ लिया"
 msgid "uploads.you_can_add_comments_before_uploading"
 msgstr "अपलोड करने से पहले आप कमैंट्स ऐड कर सकते है."
 
+msgid "window_bar.briefly_leave_voice"
+msgstr "जल्दी से अपनी वॉइस छोड़ दें?"
+
+msgid "window_bar.downloading_update"
+msgstr "अपडेट डाउनलोड हो रहा है"
+
 msgid "window_bar.help"
 msgstr "सहायता"
 
@@ -2954,3 +2972,12 @@ msgstr "रीड किए गए के तौर पर मार्क क�
 
 msgid "window_bar.unreads"
 msgstr "पढ़े नहीं गए मैसेज"
+
+msgid "window_bar.update_anyway"
+msgstr "फिर भी अपडेट करें!"
+
+msgid "window_bar.update_ready"
+msgstr "अपडेट तैयार है!"
+
+msgid "window_bar.updating_leaves_voice"
+msgstr "वॉइस चैनल में रहते हुए SelixyYap को अपडेट करने से आपको जल्दी से बाहर कर देगा. आप अपडेट तो करेंगे ही, पर फिर भी बस आपको वॉर्निंग दे रहे हैं."

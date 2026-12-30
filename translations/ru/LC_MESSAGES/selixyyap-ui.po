@@ -393,6 +393,9 @@ msgstr "Активная учётная запись"
 msgid "account.add_an_account"
 msgstr "Добавить учётную запись"
 
+msgid "account.log_in"
+msgstr "Вход"
+
 msgid "account.log_out"
 msgstr "Выход"
 
@@ -2781,6 +2784,9 @@ msgstr "Учётная запись в очереди на удаление"
 msgid "signin.check_your_phone"
 msgstr "Проверьте телефон!"
 
+msgid "signin.choose_an_account"
+msgstr "Выбрать учётную запись"
+
 msgid "signin.email_or_phone"
 msgstr "Адрес электронной почты или номер телефона"
 
@@ -2811,11 +2817,17 @@ msgstr "Или войти с помощью ключа доступа"
 msgid "signin.password"
 msgstr "Пароль"
 
+msgid "signin.please_log_in_again"
+msgstr "Войдите ещё раз."
+
 msgid "signin.register"
 msgstr "Зарегистрироваться"
 
 msgid "signin.restore_account"
 msgstr "Восстановить учётную запись"
+
+msgid "signin.select_an_account_to_log_in_with"
+msgstr "Выберите учётную запись для входа или добавьте новую."
 
 msgid "signin.so_excited_to_see_you_again"
 msgstr "Мы так рады видеть вас снова!"
@@ -2974,6 +2986,12 @@ msgstr "Несколько человек печатают..."
 msgid "uploads.you_can_add_comments_before_uploading"
 msgstr "Вы можете добавить комментарий к загружаемому файлу."
 
+msgid "window_bar.briefly_leave_voice"
+msgstr "Временно покинуть голосовой канал?"
+
+msgid "window_bar.downloading_update"
+msgstr "Загрузка обновления"
+
 msgid "window_bar.help"
 msgstr "Помощь"
 
@@ -2988,3 +3006,12 @@ msgstr "Пометить все как прочитанные"
 
 msgid "window_bar.unreads"
 msgstr "Непрочитанные"
+
+msgid "window_bar.update_anyway"
+msgstr "Всё равно обновить!"
+
+msgid "window_bar.update_ready"
+msgstr "Обновление готово!"
+
+msgid "window_bar.updating_leaves_voice"
+msgstr "Если вы решите обновить SelixyYap во время общения на голосовом канале, то вам придётся ненадолго его покинуть. Вряд ли это вас остановит, но предупредить мы должны."

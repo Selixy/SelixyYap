@@ -38,6 +38,9 @@ impl Application {
         }
         self.state.manage_accounts = false;
         self.state.discord_active = Some(id.clone());
+        if self.state.account.is_none() {
+            return self.start(chat::Start::Switch(id));
+        }
         vec![Effect::Backend(Command::Discord(
             DiscordCommand::SwitchAccount(Some(id)),
         ))]
@@ -49,6 +52,11 @@ impl Application {
         }
         if !self.state.discord_accounts.iter().any(|account| account.id == id) {
             return vec![];
+        }
+        if self.state.account.is_none() {
+            return vec![Effect::SavedAccounts(chat::SavedAccountsCommand::Forget(
+                id,
+            ))];
         }
         vec![Effect::Backend(Command::Discord(
             DiscordCommand::ForgetAccount(id),

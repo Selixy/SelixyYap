@@ -49,7 +49,7 @@ impl Desk<'_> {
                 self.client.dispatch(Action::DeveloperMode(on));
             }
             Pref::CheckUpdates(on) => {
-                prefs.check_for_updates = on;
+                prefs.check_for_updates = Some(on);
                 self.keep("check_for_updates", on);
                 if on {
                     self.tell(Effect::LookForUpdates);

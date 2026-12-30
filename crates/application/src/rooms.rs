@@ -800,6 +800,9 @@ impl Application {
     }
 
     pub(super) fn load_pictures(&mut self, urls: Vec<String>) -> Vec<Effect> {
+        if self.state.account.is_none() {
+            return vec![];
+        }
         let wanted: Vec<String> = urls
             .into_iter()
             .filter(|url| self.requested_pictures.insert(url.clone()))
@@ -815,6 +818,9 @@ impl Application {
     }
 
     pub(super) fn load_pictures_first(&mut self, urls: Vec<String>) -> Vec<Effect> {
+        if self.state.account.is_none() {
+            return vec![];
+        }
         let wanted: Vec<String> = urls
             .into_iter()
             .filter(|url| !url.is_empty() && !self.state.pictures.contains_key(url))

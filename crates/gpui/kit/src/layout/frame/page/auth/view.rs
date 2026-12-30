@@ -1,6 +1,6 @@
 use gpui::{
-    AnyElement, App, FontWeight, IntoElement, ParentElement, RenderOnce, Styled, Window, div,
-    linear_color_stop, linear_gradient, px,
+    AnyElement, App, FontWeight, IntoElement, ParentElement, Refineable, RenderOnce,
+    StyleRefinement, Styled, Window, div, linear_color_stop, linear_gradient, px,
 };
 
 use super::palette::auth_box as auth;
@@ -9,11 +9,18 @@ use crate::{Glyph, Icon, floating_shadow, metrics, rgb_color as auth_color};
 #[derive(IntoElement, Default)]
 pub struct AuthPage {
     children: Vec<AnyElement>,
+    style: StyleRefinement,
 }
 
 impl AuthPage {
     pub fn new() -> Self {
         Self::default()
+    }
+}
+
+impl Styled for AuthPage {
+    fn style(&mut self) -> &mut StyleRefinement {
+        &mut self.style
     }
 }
 
@@ -48,7 +55,7 @@ impl RenderOnce for AuthPage {
             .text_color(auth_color(auth::TITLE))
             .child(Glyph::new(Icon::Discord).size(metrics::ICON))
             .child("Discord");
-        let card = div()
+        let mut card = div()
             .flex()
             .w(px(auth::CARD_WIDTH))
             .p(px(auth::CARD_PADDING))
@@ -57,6 +64,7 @@ impl RenderOnce for AuthPage {
             .bg(auth_color(auth::CARD))
             .shadow(floating_shadow())
             .children(self.children);
+        card.style().refine(&self.style);
         div()
             .relative()
             .flex()

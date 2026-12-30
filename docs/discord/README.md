@@ -17,6 +17,8 @@ settings](server-settings.md) with channel settings and two-factor
 authentication, and [DMs, friends and profiles](people.md) with presence, game
 detection and Spotify. The [later list](#later) has what's left to do, and
 [adding a feature](adding-a-feature.md) walks a new one through each layer.
+[When Discord refuses the saved login](signed-out.md) covers signing out on
+a 4004 close and the sign-in page's saved accounts.
 
 SelixyYap connects to Discord directly, so a person who links their Discord account
 doesn't need the Discord desktop app. SelixyYap joins Discord voice as that person,

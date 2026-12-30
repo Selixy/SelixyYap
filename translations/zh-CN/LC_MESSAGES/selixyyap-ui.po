@@ -393,6 +393,9 @@ msgstr "激活账号"
 msgid "account.add_an_account"
 msgstr "添加一个账户"
 
+msgid "account.log_in"
+msgstr "登录"
+
 msgid "account.log_out"
 msgstr "退出登录"
 
@@ -2757,6 +2760,9 @@ msgstr "帐户已计划删除"
 msgid "signin.check_your_phone"
 msgstr "请看看您的手机！"
 
+msgid "signin.choose_an_account"
+msgstr "选择一个账号"
+
 msgid "signin.email_or_phone"
 msgstr "电子邮箱地址或电话号码"
 
@@ -2787,11 +2793,17 @@ msgstr "或者使用通行密钥登录"
 msgid "signin.password"
 msgstr "密码"
 
+msgid "signin.please_log_in_again"
+msgstr "请再次登录。"
+
 msgid "signin.register"
 msgstr "注册"
 
 msgid "signin.restore_account"
 msgstr "恢复帐户"
+
+msgid "signin.select_an_account_to_log_in_with"
+msgstr "选择一个要登录的账号，或者添加一个新账号。"
 
 msgid "signin.so_excited_to_see_you_again"
 msgstr "很高兴再次见到您！"
@@ -2950,6 +2962,12 @@ msgstr "多人正在输入..."
 msgid "uploads.you_can_add_comments_before_uploading"
 msgstr "您可以在上传前添加注释。"
 
+msgid "window_bar.briefly_leave_voice"
+msgstr "暂时离开语音？"
+
+msgid "window_bar.downloading_update"
+msgstr "下载更新中"
+
 msgid "window_bar.help"
 msgstr "帮助"
 
@@ -2964,3 +2982,12 @@ msgstr "全部标记为已读"
 
 msgid "window_bar.unreads"
 msgstr "未读信息"
+
+msgid "window_bar.update_anyway"
+msgstr "继续更新！"
+
+msgid "window_bar.update_ready"
+msgstr "更新就绪！"
+
+msgid "window_bar.updating_leaves_voice"
+msgstr "在语音频道中时更新SelixyYap将会导致您暂时离开。您或许本来就打算更新，不过我们还是想提醒一下。"

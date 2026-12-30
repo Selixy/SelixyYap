@@ -393,6 +393,9 @@ msgstr "Aktyvi paskyra"
 msgid "account.add_an_account"
 msgstr "Pridėti paskyrą"
 
+msgid "account.log_in"
+msgstr "Prisijungti"
+
 msgid "account.log_out"
 msgstr "Atsijungti"
 
@@ -2787,6 +2790,9 @@ msgstr "Suplanuotas Paskyros Naikinimas"
 msgid "signin.check_your_phone"
 msgstr "Patikrink savo telefoną!"
 
+msgid "signin.choose_an_account"
+msgstr "Pasirinkti paskyrą"
+
 msgid "signin.email_or_phone"
 msgstr "El. laiškas arba telefono numeris"
 
@@ -2817,11 +2823,17 @@ msgstr "Arba prisijunk su prieigos raktu"
 msgid "signin.password"
 msgstr "Slaptažodis"
 
+msgid "signin.please_log_in_again"
+msgstr "Prisijunk dar kartą."
+
 msgid "signin.register"
 msgstr "Užsiregistruoti"
 
 msgid "signin.restore_account"
 msgstr "Atkurti paskyrą"
+
+msgid "signin.select_an_account_to_log_in_with"
+msgstr "Pasirink paskyrą, su kuria norėtum prisijungti, arba sukurk naują."
 
 msgid "signin.so_excited_to_see_you_again"
 msgstr "Mums taip malonu matyti tave ir vėl!"
@@ -2967,6 +2979,12 @@ msgstr "Supratau"
 msgid "uploads.you_can_add_comments_before_uploading"
 msgstr "Prieš įkeldamas (-a) gali pridėti komentarus."
 
+msgid "window_bar.briefly_leave_voice"
+msgstr "Trumpam palikti balso kanalą?"
+
+msgid "window_bar.downloading_update"
+msgstr "Atsiunčiamas Atnaujinimas"
+
 msgid "window_bar.help"
 msgstr "Pagalba"
 
@@ -2981,3 +2999,12 @@ msgstr "Žymėti viską kaip skaitytą"
 
 msgid "window_bar.unreads"
 msgstr "Neskaitytos žinutės"
+
+msgid "window_bar.update_anyway"
+msgstr "Atnaujinti bet kokiu atveju!"
+
+msgid "window_bar.update_ready"
+msgstr "Atnaujinimas Paruoštas!"
+
+msgid "window_bar.updating_leaves_voice"
+msgstr "Jei SelixyYap atnaujinamas, kol naudojamas balso kanalas, trumpam reikės palikti kanalą. Tikriausiai bet kuriuo atveju ketini atnaujinti programą, tačiau tiesiog įspėjame."

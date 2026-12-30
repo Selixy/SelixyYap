@@ -393,6 +393,9 @@ msgstr "Conta ativa"
 msgid "account.add_an_account"
 msgstr "Adicionar uma conta"
 
+msgid "account.log_in"
+msgstr "Entrar"
+
 msgid "account.log_out"
 msgstr "Sair"
 
@@ -2790,6 +2793,9 @@ msgstr "Conta agendada para exclusão"
 msgid "signin.check_your_phone"
 msgstr "Verifique seu telefone!"
 
+msgid "signin.choose_an_account"
+msgstr "Escolha uma conta"
+
 msgid "signin.email_or_phone"
 msgstr "E-mail ou número de telefone"
 
@@ -2820,11 +2826,17 @@ msgstr "Ou entre com uma passkey"
 msgid "signin.password"
 msgstr "Senha"
 
+msgid "signin.please_log_in_again"
+msgstr "Entre novamente."
+
 msgid "signin.register"
 msgstr "Registre-se"
 
 msgid "signin.restore_account"
 msgstr "Restaurar conta"
+
+msgid "signin.select_an_account_to_log_in_with"
+msgstr "Selecione uma conta para entrar ou adicione uma nova."
 
 msgid "signin.so_excited_to_see_you_again"
 msgstr "Estamos muito animados em te ver novamente!"
@@ -2983,6 +2995,12 @@ msgstr "Várias pessoas estão digitando..."
 msgid "uploads.you_can_add_comments_before_uploading"
 msgstr "Você pode adicionar comentários antes de enviar."
 
+msgid "window_bar.briefly_leave_voice"
+msgstr "Sair temporariamente do canal de voz?"
+
+msgid "window_bar.downloading_update"
+msgstr "Baixando atualização"
+
 msgid "window_bar.help"
 msgstr "Ajuda"
 
@@ -2997,3 +3015,12 @@ msgstr "Marcar tudo como lido"
 
 msgid "window_bar.unreads"
 msgstr "Não lidas"
+
+msgid "window_bar.update_anyway"
+msgstr "Atualizar mesmo assim!"
+
+msgid "window_bar.update_ready"
+msgstr "Atualização pronta!"
+
+msgid "window_bar.updating_leaves_voice"
+msgstr "Ao atualizar o SelixyYap enquanto está em um canal de voz, você sairá dele brevemente. Você provavelmente vai atualizar mesmo assim, mas estamos avisando só para você saber."

@@ -174,6 +174,9 @@ msgstr "Join calls unmuted"
 msgid "account.local_only"
 msgstr "Local only"
 
+msgid "account.log_in"
+msgstr "Log in"
+
 msgid "account.log_out"
 msgstr "Log out"
 
@@ -7372,7 +7375,7 @@ msgid "settings.updates.update_checks_are_turned_off"
 msgstr "Update checks are turned off."
 
 msgid "settings.updates.updates"
-msgstr "UPDATES"
+msgstr "Updates"
 
 msgid "settings.updates.view_release"
 msgstr "View release"
@@ -7511,6 +7514,9 @@ msgstr "An SMS was sent to {}."
 msgid "signin.check_your_phone"
 msgstr "Check your phone!"
 
+msgid "signin.choose_an_account"
+msgstr "Choose an account"
+
 msgid "signin.discord_mobile_app"
 msgstr "Discord mobile app"
 
@@ -7559,6 +7565,9 @@ msgstr "Or sign in with a passkey"
 msgid "signin.password"
 msgstr "Password"
 
+msgid "signin.please_log_in_again"
+msgstr "Please log in again."
+
 msgid "signin.refresh"
 msgstr "Refresh"
 
@@ -7570,6 +7579,9 @@ msgstr "Restore Account"
 
 msgid "signin.scan_this_with_the"
 msgstr "Scan this with the "
+
+msgid "signin.select_an_account_to_log_in_with"
+msgstr "Select an account to log in with or add a new one."
 
 msgid "signin.so_excited_to_see_you_again"
 msgstr "We're so excited to see you again!"
@@ -7974,6 +7986,12 @@ msgstr "Wednesday"
 msgid "window_bar.check_back_when_people_reply_or_tag_you"
 msgstr "Don't forget to check back when others reply or tag you."
 
+msgid "window_bar.briefly_leave_voice"
+msgstr "Briefly leave voice?"
+
+msgid "window_bar.downloading_update"
+msgstr "Downloading Update"
+
 msgid "window_bar.help"
 msgstr "Help"
 
@@ -7994,6 +8012,15 @@ msgstr "No Recent Mentions"
 
 msgid "window_bar.unreads"
 msgstr "Unreads"
+
+msgid "window_bar.update_anyway"
+msgstr "Update anyway!"
+
+msgid "window_bar.update_ready"
+msgstr "Update Ready!"
+
+msgid "window_bar.updating_leaves_voice"
+msgstr "Updating SelixyYap while in a voice channel will cause you to leave briefly. You're probably going to update anyway but, you know, just warning you."
 
 msgid "window_bar.you_re_all_caught_up"
 msgstr "You're all caught up!"

@@ -57,6 +57,7 @@ pub enum Status {
     Online,
     Reconnecting,
     Offline(String),
+    SignedOut,
 }
 
 #[derive(Clone, Debug, PartialEq, Eq)]

@@ -1,4 +1,5 @@
 use gpui::{App, AppContext, Application};
+use selixyyap_desktop_update::build_info::BuildInfo;
 use selixyyap_gpui_dialogs::install_prompts;
 use selixyyap_gpui_kit::{Assets, install_fonts, set_emoji_sources, set_fetched};
 use selixyyap_gpui_session::{Session, apply_preferences, flush_all};
@@ -9,7 +10,7 @@ use crate::{
     system::{Start, install},
 };
 
-pub fn run(launched: Launched) {
+pub fn run(launched: Launched, build: BuildInfo<'static>) {
     let Launched {
         client,
         mut instance,
@@ -34,6 +35,7 @@ pub fn run(launched: Launched) {
                 cx.activate(true);
             } else {
                 let start = Start {
+                    build,
                     background,
                     link,
                     launches,

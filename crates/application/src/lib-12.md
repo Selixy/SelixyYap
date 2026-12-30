@@ -153,7 +153,10 @@ How often this device added each reaction, for an adapter to keep across runs.
 
 ## `Application::requested_pictures`
 
-Pictures asked for once; they aren't asked for again.
+Pictures asked for once; they aren't asked for again. With no account
+signed in, nothing is asked for and nothing is noted: no backend could
+fetch them, and the window asks again for every picture still missing,
+so the sign-in page's avatars come once a session runs.
 
 ## `Application::let_go_emoji`
 

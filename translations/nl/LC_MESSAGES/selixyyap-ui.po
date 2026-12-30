@@ -393,6 +393,9 @@ msgstr "Actief account"
 msgid "account.add_an_account"
 msgstr "Voeg een account toe"
 
+msgid "account.log_in"
+msgstr "Inloggen"
+
 msgid "account.log_out"
 msgstr "Afmelden"
 
@@ -2790,6 +2793,9 @@ msgstr "Account ingepland voor verwijdering"
 msgid "signin.check_your_phone"
 msgstr "Check je telefoon!"
 
+msgid "signin.choose_an_account"
+msgstr "Kies een account"
+
 msgid "signin.email_or_phone"
 msgstr "E-mail of telefoonnummer"
 
@@ -2820,11 +2826,17 @@ msgstr "Of meld je aan met een passkey"
 msgid "signin.password"
 msgstr "Wachtwoord"
 
+msgid "signin.please_log_in_again"
+msgstr "Log opnieuw in."
+
 msgid "signin.register"
 msgstr "Registreren"
 
 msgid "signin.restore_account"
 msgstr "Account herstellen"
+
+msgid "signin.select_an_account_to_log_in_with"
+msgstr "Selecteer een account om mee in te loggen of voeg een nieuwe toe."
 
 msgid "signin.so_excited_to_see_you_again"
 msgstr "We zijn erg blij om je weer te zien!"
@@ -2983,6 +2995,12 @@ msgstr "Meerdere mensen zijn aan het typen..."
 msgid "uploads.you_can_add_comments_before_uploading"
 msgstr "Je kunt opmerkingen toevoegen vóór het uploaden."
 
+msgid "window_bar.briefly_leave_voice"
+msgstr "Spraakchat kort verlaten?"
+
+msgid "window_bar.downloading_update"
+msgstr "Bezig met downloaden van update"
+
 msgid "window_bar.help"
 msgstr "Hulp"
 
@@ -2997,3 +3015,12 @@ msgstr "Alles als ‘gelezen’ markeren"
 
 msgid "window_bar.unreads"
 msgstr "Ongelezen"
+
+msgid "window_bar.update_anyway"
+msgstr "Toch updaten!"
+
+msgid "window_bar.update_ready"
+msgstr "Update klaar!"
+
+msgid "window_bar.updating_leaves_voice"
+msgstr "Als je SelixyYap updatet terwijl je in een spraakkanaal bent, ben je daar kort weg. Je gaat vast toch wel updaten, maar dan weet je waar je aan toe bent."

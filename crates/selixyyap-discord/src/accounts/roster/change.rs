@@ -39,6 +39,11 @@ impl Roster {
         self.write(vault)
     }
 
+    pub fn sign_out(&mut self, vault: &dyn Vault) -> Result<()> {
+        self.active = None;
+        self.write(vault)
+    }
+
     pub fn rename(&mut self, vault: &dyn Vault, name: &str, avatar: Option<&str>) -> Result<()> {
         let active = self.active.clone();
         let Some(account) = self

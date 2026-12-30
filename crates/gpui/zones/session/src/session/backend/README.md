@@ -6,7 +6,7 @@ Ce que la `Session` fait du backend, par le cœur.
 
 - `state.rs` : `Link`, les tâches d'écoute, le focus de la fenêtre et le salon affiché en bas.
 - `follow.rs` : après chaque action ou évènement, reprend les évènements d'un backend redémarré et la progression de la liaison, abandonne une liaison arrêtée, envoie à chaque backend démarré les réglages que lui seul reçoit, rend au cœur les salons, réactions et stickers retenus et les écrit dans `layout.json`, et vide les sons, notifications et images copiées, qu'aucune partie de la fenêtre ne reçoit encore.
-- `pumps.rs` : l'écoute des évènements, par lots, et de la progression de la liaison, par code QR et par mot de passe (deux écoutes, pour que le code reste affiché pendant qu'on tape le mot de passe) ; la fin des évènements arrête le client.
+- `pumps.rs` : l'écoute des évènements, par lots, et de la progression de la liaison, par code QR et par mot de passe (deux écoutes, pour que le code reste affiché pendant qu'on tape le mot de passe) ; la fin des évènements du backend arrête le client, celle des évènements des comptes enregistrés (vérification et retrait d'un compte quand aucun n'est connecté, `Effect::SavedAccounts`) ne l'arrête pas.
 - `reading.rs` : `offline`, `set_focused` et `visible`.
 
 ## La lecture

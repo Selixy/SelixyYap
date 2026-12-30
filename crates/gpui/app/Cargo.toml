@@ -27,6 +27,7 @@ selixyyap-desktop-register = { path = "../../common/desktop/register" }
 selixyyap-desktop-policy = { path = "../../common/desktop/policy" }
 selixyyap-desktop-transfer = { path = "../../common/desktop/input/transfer" }
 selixyyap-desktop-tray = { path = "../../common/desktop/signals/tray" }
+selixyyap-desktop-update = { path = "../../common/desktop/update" }
 selixyyap-desktop-window = { path = "../../common/desktop/window" }
 selixyyap-gpui-call = { path = "../screens/call" }
 selixyyap-chat = { path = "../chat/message" }

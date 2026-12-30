@@ -175,6 +175,9 @@ msgstr "Rejoindre les appels micro actif"
 msgid "account.local_only"
 msgstr "Local uniquement"
 
+msgid "account.log_in"
+msgstr "Connexion"
+
 msgid "account.log_out"
 msgstr "Déconnexion"
 
@@ -7099,7 +7102,7 @@ msgid "settings.updates.update_checks_are_turned_off"
 msgstr "La recherche de mises à jour est désactivée."
 
 msgid "settings.updates.updates"
-msgstr "MISES À JOUR"
+msgstr "Mises à jour"
 
 msgid "settings.updates.view_release"
 msgstr "Voir la version"
@@ -7238,6 +7241,9 @@ msgstr "Un SMS a été envoyé au {}."
 msgid "signin.check_your_phone"
 msgstr "Regarde ton téléphone !"
 
+msgid "signin.choose_an_account"
+msgstr "Choisir un compte"
+
 msgid "signin.discord_mobile_app"
 msgstr "application mobile Discord"
 
@@ -7286,6 +7292,9 @@ msgstr "Ou connecte-toi avec une clé d'accès"
 msgid "signin.password"
 msgstr "Mot de passe"
 
+msgid "signin.please_log_in_again"
+msgstr "Essaie de te reconnecter."
+
 msgid "signin.refresh"
 msgstr "Actualiser"
 
@@ -7297,6 +7306,9 @@ msgstr "Restaurer le compte"
 
 msgid "signin.scan_this_with_the"
 msgstr "Scanne-le avec l'"
+
+msgid "signin.select_an_account_to_log_in_with"
+msgstr "Sélectionne un compte sur lequel te connecter ou ajoutes-en un nouveau."
 
 msgid "signin.so_excited_to_see_you_again"
 msgstr "Nous sommes si heureux de te revoir !"
@@ -7692,6 +7704,12 @@ msgstr "mercredi"
 msgid "window_bar.check_back_when_people_reply_or_tag_you"
 msgstr "N'oublie pas de revenir quand les autres te répondent ou te taguent."
 
+msgid "window_bar.briefly_leave_voice"
+msgstr "Quitter le salon vocal brièvement ?"
+
+msgid "window_bar.downloading_update"
+msgstr "Téléchargement de la mise à jour"
+
 msgid "window_bar.help"
 msgstr "Aide"
 
@@ -7712,6 +7730,15 @@ msgstr "Aucune mention récente"
 
 msgid "window_bar.unreads"
 msgstr "Messages non lus"
+
+msgid "window_bar.update_anyway"
+msgstr "Mettre à jour quand même !"
+
+msgid "window_bar.update_ready"
+msgstr "Mise à jour prête !"
+
+msgid "window_bar.updating_leaves_voice"
+msgstr "Mettre à jour SelixyYap pendant que tu es dans un salon vocal actuel te le fera quitter brièvement. Tu vas probablement quand même faire la mise à jour, mais bon, on te prévient au cas où."
 
 msgid "window_bar.you_re_all_caught_up"
 msgstr "Tu as tout lu !"

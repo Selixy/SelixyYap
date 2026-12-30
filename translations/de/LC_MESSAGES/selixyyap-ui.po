@@ -411,6 +411,9 @@ msgstr "Anrufen nicht stummgeschaltet beitreten"
 msgid "account.local_only"
 msgstr "Nur lokal"
 
+msgid "account.log_in"
+msgstr "Anmelden"
+
 msgid "account.log_out"
 msgstr "Abmelden"
 
@@ -5002,7 +5005,7 @@ msgid "settings.updates.update_checks_are_turned_off"
 msgstr "Die Suche nach Updates ist ausgeschaltet."
 
 msgid "settings.updates.updates"
-msgstr "UPDATES"
+msgstr "Updates"
 
 msgid "settings.updates.view_release"
 msgstr "Release ansehen"
@@ -5109,6 +5112,9 @@ msgstr "Schau auf dein Handy!"
 msgid "signin.checking_the_token"
 msgstr "Token wird geprüft ..."
 
+msgid "signin.choose_an_account"
+msgstr "Account auswählen"
+
 msgid "signin.confirm_on_your_phone"
 msgstr "Auf dem Handy bestätigen"
 
@@ -5160,6 +5166,9 @@ msgstr "Oder melde dich mit einem Passkey an"
 msgid "signin.password"
 msgstr "Passwort"
 
+msgid "signin.please_log_in_again"
+msgstr "Bitte melde dich erneut an."
+
 msgid "signin.register"
 msgstr "Registrieren"
 
@@ -5171,6 +5180,9 @@ msgstr "Scanne ihn mit der Discord-App"
 
 msgid "signin.scanned"
 msgstr "Gescannt"
+
+msgid "signin.select_an_account_to_log_in_with"
+msgstr "Wähle einen Account aus oder füge einen neuen hinzu."
 
 msgid "signin.show_the_code"
 msgstr "Den Code anzeigen"
@@ -5505,6 +5517,12 @@ msgstr "{} nicht mehr verdecken"
 msgid "uploads.you_can_add_comments_before_uploading"
 msgstr "Du kannst noch Kommentare vor dem Hochladen hinzufügen."
 
+msgid "window_bar.briefly_leave_voice"
+msgstr "Sprachkanal kurzzeitig verlassen?"
+
+msgid "window_bar.downloading_update"
+msgstr "Update wird heruntergeladen"
+
 msgid "window_bar.help"
 msgstr "Hilfe"
 
@@ -5528,6 +5546,15 @@ msgstr "Ungelesene Nachrichten aus deinen nicht stummgeschalteten Kanälen ersch
 
 msgid "window_bar.unreads"
 msgstr "Ungelesene Nachrichten"
+
+msgid "window_bar.update_anyway"
+msgstr "Trotzdem aktualisieren!"
+
+msgid "window_bar.update_ready"
+msgstr "Update heruntergeladen!"
+
+msgid "window_bar.updating_leaves_voice"
+msgstr "Wenn du SelixyYap aktualisierst, während du in einem Sprachkanal bist, wird die Verbindung kurzzeitig getrennt. SelixyYap wird höchstwahrscheinlich trotzdem aktualisiert, aber wir wollten dich kurz vorwarnen."
 
 
 msgid "typing.one"

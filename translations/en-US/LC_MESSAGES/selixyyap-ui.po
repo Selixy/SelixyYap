@@ -4730,7 +4730,7 @@ msgid "settings.updates.update_checks_are_turned_off"
 msgstr "Update checks are turned off."
 
 msgid "settings.updates.updates"
-msgstr "UPDATES"
+msgstr "Updates"
 
 msgid "settings.updates.view_release"
 msgstr "View release"
@@ -5188,6 +5188,12 @@ msgstr "Upload to"
 msgid "uploads.you_can_add_comments_before_uploading"
 msgstr "You can add comments before uploading."
 
+msgid "window_bar.briefly_leave_voice"
+msgstr "Briefly leave voice?"
+
+msgid "window_bar.downloading_update"
+msgstr "Downloading Update"
+
 msgid "window_bar.help"
 msgstr "Help"
 
@@ -5205,6 +5211,15 @@ msgstr "Unread messages from your unmuted channels show up here."
 
 msgid "window_bar.unreads"
 msgstr "Unreads"
+
+msgid "window_bar.update_anyway"
+msgstr "Update anyway!"
+
+msgid "window_bar.update_ready"
+msgstr "Update Ready!"
+
+msgid "window_bar.updating_leaves_voice"
+msgstr "Updating SelixyYap while in a voice channel will cause you to leave briefly. You're probably going to update anyway but, you know, just warning you."
 
 
 msgid "typing.one"

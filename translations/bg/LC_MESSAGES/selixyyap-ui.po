@@ -393,6 +393,9 @@ msgstr "Активни акаунти"
 msgid "account.add_an_account"
 msgstr "Добавяне на акаунт"
 
+msgid "account.log_in"
+msgstr "Влизане"
+
 msgid "account.log_out"
 msgstr "Излизане"
 
@@ -2781,6 +2784,9 @@ msgstr "Планирано е изтриването на акаунта"
 msgid "signin.check_your_phone"
 msgstr "Провери телефона си!"
 
+msgid "signin.choose_an_account"
+msgstr "Избери акаунт"
+
 msgid "signin.email_or_phone"
 msgstr "Имейл или телефонен номер"
 
@@ -2811,11 +2817,17 @@ msgstr "Или влез с ключ за достъп"
 msgid "signin.password"
 msgstr "Парола"
 
+msgid "signin.please_log_in_again"
+msgstr "Моля, влез отново."
+
 msgid "signin.register"
 msgstr "Регистриране"
 
 msgid "signin.restore_account"
 msgstr "Възстановяване на акаунт"
+
+msgid "signin.select_an_account_to_log_in_with"
+msgstr "Избери акаунт, с който да влезеш, или добави нов."
 
 msgid "signin.so_excited_to_see_you_again"
 msgstr "Толкова се радваме да те видим отново!"
@@ -2961,6 +2973,12 @@ msgstr "Разбрах"
 msgid "uploads.you_can_add_comments_before_uploading"
 msgstr "Можеш да добавиш коментари преди качване."
 
+msgid "window_bar.briefly_leave_voice"
+msgstr "Напускане на гласовия канал за кратко?"
+
+msgid "window_bar.downloading_update"
+msgstr "Сваляне на актуализация"
+
 msgid "window_bar.help"
 msgstr "Помощ"
 
@@ -2975,3 +2993,12 @@ msgstr "Отбелязване на всички като прочетени"
 
 msgid "window_bar.unreads"
 msgstr "Непрочетени"
+
+msgid "window_bar.update_anyway"
+msgstr "Актуализиране въпреки това!"
+
+msgid "window_bar.update_ready"
+msgstr "Актуализацията е готова!"
+
+msgid "window_bar.updating_leaves_voice"
+msgstr "Когато актуализираш SelixyYap, докато си в гласов канал, ще трябва за кратко да напуснеш канала. Вероятно така или иначе ще решиш да актуализираш, но все пак искахме да ти кажем."

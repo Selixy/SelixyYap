@@ -11,7 +11,7 @@ use super::{
     card::{Head, card, head},
     empty::empty,
 };
-use crate::window::frame::title::inbox::panel::act;
+use crate::window::frame::title::tools::inbox::panel::act;
 
 fn buttons(session: &Entity<Session>, mention: &Mention, index: usize) -> Vec<IconButton> {
     let (room, item) = (mention.room.clone(), mention.message.item.clone());
@@ -31,7 +31,7 @@ fn buttons(session: &Entity<Session>, mention: &Mention, index: usize) -> Vec<Ic
     ]
 }
 
-pub(in crate::window::frame::title::inbox) fn mentions(
+pub(in crate::window::frame::title::tools::inbox) fn mentions(
     session: &Entity<Session>,
     state: &AppState,
     inbox: &Inbox,

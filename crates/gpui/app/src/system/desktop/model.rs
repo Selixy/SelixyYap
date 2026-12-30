@@ -3,6 +3,7 @@ use selixyyap_core::{keybinds::Status, ring::Ringer};
 use selixyyap_desktop_keybinds::Action;
 use selixyyap_desktop_notify::Notifier;
 use selixyyap_desktop_tray::{Choice, Tray};
+use selixyyap_desktop_update::build_info::BuildInfo;
 use selixyyap_gpui_session::Session;
 use selixyyap_instance::Launch;
 use tokio::sync::mpsc::{UnboundedReceiver, UnboundedSender};
@@ -10,6 +11,7 @@ use tokio::sync::mpsc::{UnboundedReceiver, UnboundedSender};
 use crate::{system::input::Keys, window::Shell};
 
 pub struct Start {
+    pub build: BuildInfo<'static>,
     pub background: bool,
     pub link: Option<String>,
     pub launches: Option<UnboundedReceiver<Launch>>,

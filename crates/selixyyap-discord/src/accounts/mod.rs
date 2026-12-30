@@ -6,5 +6,5 @@ mod tests;
 
 pub use self::{
     migrate::{migrate, token_entry, user_id},
-    roster::{Account, MAX_ACCOUNTS, Roster},
+    roster::{Account, MAX_ACCOUNTS, Roster, accepted},
 };

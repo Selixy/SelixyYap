@@ -393,6 +393,9 @@ msgstr "Aktiva konton"
 msgid "account.add_an_account"
 msgstr "Lägg till ett konto"
 
+msgid "account.log_in"
+msgstr "Logga in"
+
 msgid "account.log_out"
 msgstr "Logga ut"
 
@@ -2790,6 +2793,9 @@ msgstr "Kontot har schemalagts för borttagning"
 msgid "signin.check_your_phone"
 msgstr "Kolla din telefon!"
 
+msgid "signin.choose_an_account"
+msgstr "Välj ett konto"
+
 msgid "signin.email_or_phone"
 msgstr "E-post eller telefonnummer"
 
@@ -2820,11 +2826,17 @@ msgstr "Eller logga in med en inloggningsnyckel"
 msgid "signin.password"
 msgstr "Lösenord"
 
+msgid "signin.please_log_in_again"
+msgstr "Logga in igen."
+
 msgid "signin.register"
 msgstr "Registrera"
 
 msgid "signin.restore_account"
 msgstr "Återställ konto"
+
+msgid "signin.select_an_account_to_log_in_with"
+msgstr "Välj ett konto för att logga in eller lägg till ett nytt."
 
 msgid "signin.so_excited_to_see_you_again"
 msgstr "Vi är så glada att se dig igen!"
@@ -2983,6 +2995,12 @@ msgstr "Flera personer skriver..."
 msgid "uploads.you_can_add_comments_before_uploading"
 msgstr "Du kan lägga till kommentarer före uppladdning."
 
+msgid "window_bar.briefly_leave_voice"
+msgstr "Lämna röstkanalen en liten stund?"
+
+msgid "window_bar.downloading_update"
+msgstr "Hämtar uppdatering"
+
 msgid "window_bar.help"
 msgstr "Hjälp"
 
@@ -2997,3 +3015,12 @@ msgstr "Markera alla som lästa"
 
 msgid "window_bar.unreads"
 msgstr "Olästa meddelanden"
+
+msgid "window_bar.update_anyway"
+msgstr "Uppdatera ändå!"
+
+msgid "window_bar.update_ready"
+msgstr "Uppdatering redo!"
+
+msgid "window_bar.updating_leaves_voice"
+msgstr "Om du uppdaterar SelixyYap när du är i en röstkanal så blir du tvungen att lämna den en kort stund. Du kommer förmodligen att uppdatera ändå, men nu är du förvarnad."

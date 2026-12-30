@@ -92,6 +92,7 @@ impl Section {
                     "sub-default-keybinds",
                     "settings.default_keybinds.default_keybinds",
                 ),
+                ("sub-updates", "settings.updates.updates"),
             ],
             Self::Language | Self::Developer | Self::Plugins => &[],
             Self::ActivityPrivacy => &[

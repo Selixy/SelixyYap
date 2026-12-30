@@ -40,7 +40,9 @@ window's own use of it in `crates/gpui/app/src/system/`:
 - the window's icon, place and memory: `window/`;
 - the rules for sounds, notifications, closing and place: `policy/`;
 - the updates, checked, downloaded, verified and installed by
-  `selixyyap-desktop-update`, which no screen shows yet.
+  `selixyyap-desktop-update`, which the title bar's green icon shows
+  (`crates/gpui/app/src/system/signals/updates/`, [Newer
+  releases](../packaging.md#newer-releases)).
 
 ## The notice
 

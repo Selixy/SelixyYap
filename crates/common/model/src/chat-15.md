@@ -11,6 +11,17 @@ request: an attachment option's `value` is its file's place here, as
 A Discord account saved on this device, as the account switcher shows
 it: its id, name and avatar.
 
+## `AccountLogin`
+
+Whether Discord still accepts a saved account's login, as Discord's
+account list checks it: being checked, accepted, or refused ("Please
+log in again.").
+
+## `SavedAccountsCommand`
+
+Work on the saved accounts while no account is signed in: check every
+login, or sign one account out and forget it.
+
 ## `DiscordCommand`
 
 Commands only the linked Discord account carries out.

@@ -6,6 +6,9 @@ use serde::{Deserialize, Serialize};
 use super::store::Vault;
 
 mod change;
+mod login;
+
+pub use login::accepted;
 
 pub(super) const INDEX: &str = "discord-accounts";
 pub const MAX_ACCOUNTS: usize = 5;

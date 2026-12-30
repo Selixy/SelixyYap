@@ -439,6 +439,7 @@ impl Application {
                 Status::Connecting => "Connecting to Discord...".into(),
                 Status::Reconnecting => "Can't reach Discord. Reconnecting...".into(),
                 Status::Offline(reason) => reason.clone(),
+                Status::SignedOut => String::new(),
             });
             self.state.discord_connecting =
                 matches!(snapshot.status, Status::Connecting | Status::Reconnecting);

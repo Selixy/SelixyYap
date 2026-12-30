@@ -187,6 +187,9 @@ msgstr ""
 msgid "account.local_only"
 msgstr ""
 
+msgid "account.log_in"
+msgstr ""
+
 #. Log out
 msgid "account.log_out"
 msgstr ""
@@ -9703,6 +9706,9 @@ msgstr ""
 msgid "signin.check_your_phone"
 msgstr ""
 
+msgid "signin.choose_an_account"
+msgstr ""
+
 #. Discord mobile app
 msgid "signin.discord_mobile_app"
 msgstr ""
@@ -9769,6 +9775,9 @@ msgstr ""
 msgid "signin.password"
 msgstr ""
 
+msgid "signin.please_log_in_again"
+msgstr ""
+
 #. Refresh
 msgid "signin.refresh"
 msgstr ""
@@ -9783,6 +9792,9 @@ msgstr ""
 
 #. Scan this with the 
 msgid "signin.scan_this_with_the"
+msgstr ""
+
+msgid "signin.select_an_account_to_log_in_with"
 msgstr ""
 
 #. We're so excited to see you again!
@@ -10305,6 +10317,12 @@ msgid "Wednesday"
 msgid "window_bar.check_back_when_people_reply_or_tag_you"
 msgstr ""
 
+msgid "window_bar.briefly_leave_voice"
+msgstr ""
+
+msgid "window_bar.downloading_update"
+msgstr ""
+
 #. Help
 msgid "window_bar.help"
 msgstr ""
@@ -10331,6 +10349,15 @@ msgstr ""
 
 #. Unreads
 msgid "window_bar.unreads"
+msgstr ""
+
+msgid "window_bar.update_anyway"
+msgstr ""
+
+msgid "window_bar.update_ready"
+msgstr ""
+
+msgid "window_bar.updating_leaves_voice"
 msgstr ""
 
 #. You're all caught up!
