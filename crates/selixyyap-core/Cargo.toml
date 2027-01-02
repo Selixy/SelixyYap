@@ -18,9 +18,6 @@ doctest = false
 default = ["discord"]
 # Discord through the account linked on this device; see docs/discord/README.md.
 discord = ["selixyyap-application/discord", "selixyyap-protocol-discord/discord", "selixyyap-playback/discord", "selixyyap-model/discord", "selixyyap-media/discord", "selixyyap-i18n/discord", "selixyyap-theme/discord", "dep:selixyyap-discord", "dep:rand", "dep:base64", "dep:nnnoiseless", "dep:deep_filter", "dep:ndarray", "dep:thorvg-sys"]
-# The other messengers (WhatsApp, Messenger, Instagram, LinkedIn), through the
-# sidecar process; see docs/bridges.md.
-bridges = ["selixyyap-application/bridges", "selixyyap-protocol-bridges/bridges", "dep:rand", "dep:base64"]
 # Sample states other crates' tests start from, such as a Discord server
 # whose member menu they check; and meters that open no microphone, so the
 # window's tests never read the one of whoever runs them.
@@ -115,5 +112,6 @@ windows = { version = "0.62", features = [
 windows-core = "0.62"
 
 [dev-dependencies]
+selixyyap-model = { path = "../common/model", default-features = false, features = ["stand-ins"] }
 # Animated PNGs to read frame timings from, the version the image crate uses.
 png = "0.18"

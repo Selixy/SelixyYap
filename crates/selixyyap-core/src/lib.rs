@@ -1,5 +1,5 @@
 #![recursion_limit = "256"]
-#![cfg_attr(not(any(feature = "discord", feature = "bridges")), allow(dead_code))]
+#![cfg_attr(not(feature = "discord"), allow(dead_code))]
 
 use anyhow::Context;
 #[cfg(feature = "discord")]

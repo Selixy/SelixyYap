@@ -12,7 +12,7 @@ Les commentaires de documentation du code, repris tels quels (en anglais).
 - `links.rs` : [`links.md`](links.md).
 - `media.rs` : [`media.md`](media.md).
 - `mention.rs` : [`mention.md`](mention.md).
-- `network.rs` : [`network.md`](network.md).
+- `network/` : [`network/README.md`](network/README.md).
 - `private.rs` : [`private.md`](private.md).
 - `sound.rs` : [`sound.md`](sound.md).
 - `spoiler.rs` : [`spoiler.md`](spoiler.md).

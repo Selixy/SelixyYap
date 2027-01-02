@@ -1,3 +1,4 @@
+use selixyyap_model::network::stand_ins;
 use std::{
     path::PathBuf,
     sync::{Arc, atomic::AtomicU64},
@@ -13,7 +14,6 @@ use super::{
     wire::{Chat, Message},
 };
 use selixyyap_model::chat::{ChatRoom, Command, Event, sort_dms};
-use selixyyap_model::network::Network;
 
 fn chat(id: &str, last: i64) -> Chat {
     Chat {
@@ -70,7 +70,7 @@ fn a_group_over_the_threshold_is_large_and_a_small_one_is_not() {
 #[test]
 fn a_chat_becomes_a_room_of_its_network() {
     let room = translate::room(&chat("wa:acc:alice", 1_700_000_000));
-    assert_eq!(room.network, Network::WhatsApp);
+    assert_eq!(room.network, stand_ins::WA);
     assert_eq!(room.last_activity, Some(1_700_000_000_000));
     assert_eq!((room.direct, room.unread), (true, 2));
     assert_eq!(translate::room(&chat("ig:a:b", 0)).last_activity, None);
@@ -183,10 +183,10 @@ async fn the_sidecar_with_the_fake_connector_speaks_the_protocol() {
     };
     let dir = tempfile::tempdir().unwrap();
     let (sender, mut inbox) = mpsc::unbounded_channel();
-    let mut sidecar = Sidecar::spawn(&binary, Network::WhatsApp, Arc::new(AtomicU64::new(0)), sender).unwrap();
+    let mut sidecar = Sidecar::spawn(&binary, dir.path(), stand_ins::WA, Arc::new(AtomicU64::new(0)), sender).unwrap();
     let hello = sidecar.request(
         "hello",
-        json!({"version": 1, "data_dir": dir.path(), "key": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=", "networks": ["fk"]}),
+        json!({"key": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=", "networks": ["fk"]}),
     );
     let mut upserts = 0;
     let mut answered = false;
@@ -220,7 +220,7 @@ async fn the_sidecar_with_the_fake_connector_speaks_the_protocol() {
     sidecar.stop();
     loop {
         match inbox.recv().await {
-            Some(Incoming::Closed(_)) | None => break,
+            Some(Incoming::Closed(..)) | None => break,
             Some(Incoming::Line(_)) => {}
         }
     }
@@ -238,7 +238,7 @@ async fn linking_reaches_the_sidecar_and_its_refusal_shows_and_a_crash_restarts_
         key: Some([3; 32]),
     };
     let mut bridges = Bridges::with(config, events);
-    bridges.command(Command::Bridge(BridgeCommand::Link(Network::WhatsApp)));
+    bridges.command(Command::Bridge(BridgeCommand::Link(stand_ins::WA)));
     let refused = loop {
         let wake = bridges.wait().await;
         bridges.handle(wake);
@@ -262,8 +262,8 @@ async fn linking_reaches_the_sidecar_and_its_refusal_shows_and_a_crash_restarts_
 
 async fn a_sidecar_that_stops_is_started_again_after_a_wait() {
     let dir = tempfile::tempdir().unwrap();
-    std::fs::create_dir_all(dir.path().join("bridges")).unwrap();
-    std::fs::write(dir.path().join("bridges/linked.json"), r#"["wa"]"#).unwrap();
+    std::fs::create_dir_all(dir.path().join("plugins/plugin-wa")).unwrap();
+    std::fs::write(dir.path().join("plugins/plugin-wa/linked.json"), r#"["wa"]"#).unwrap();
     let (events, mut seen) = mpsc::unbounded_channel();
     let config = Config {
         root: dir.path().into(),
@@ -272,7 +272,7 @@ async fn a_sidecar_that_stops_is_started_again_after_a_wait() {
     };
     let mut bridges = Bridges::with(config, events);
     let wake = bridges.wait().await;
-    assert!(matches!(wake, Wake::Closed(_)));
+    assert!(matches!(wake, Wake::Closed(..)));
     bridges.handle(wake);
     assert!(bridges.restart_at.is_some());
     let mut disconnected = false;
@@ -280,7 +280,7 @@ async fn a_sidecar_that_stops_is_started_again_after_a_wait() {
         disconnected |= matches!(
             event,
             Event::Bridge(BridgeEvent::Status {
-                network: Network::WhatsApp,
+                network: stand_ins::WA,
                 status: BridgeStatus::Disconnected(_)
             })
         );
@@ -329,12 +329,9 @@ fn mentions_of_this_account_come_from_the_sidecar() {
 
 #[test]
 fn archiving_a_whatsapp_chat_asks_the_sidecar_to_archive_it() {
-    use std::os::unix::fs::PermissionsExt;
     let dir = tempfile::tempdir().unwrap();
     let log = dir.path().join("lines");
-    let script = dir.path().join("sidecar.sh");
-    std::fs::write(&script, format!("#!/bin/sh\ncat > {}\n", log.display())).unwrap();
-    std::fs::set_permissions(&script, std::fs::Permissions::from_mode(0o755)).unwrap();
+    let script = super::test_program::program(dir.path(), &log.display().to_string());
     run(async {
         let (events, mut seen) = mpsc::unbounded_channel();
         let config = Config {

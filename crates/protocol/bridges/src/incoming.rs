@@ -24,7 +24,7 @@ pub(super) fn field(line: &Line, name: &str) -> String {
 }
 
 pub(super) fn network_of(line: &Line) -> Option<Network> {
-    Network::from_sidecar(&field(line, "network"))
+    Network::from_prefix(&field(line, "network"))
 }
 
 impl Bridges {
@@ -44,6 +44,8 @@ impl Bridges {
             Pending::Hello { .. } => {
                 if let Some(error) = failed {
                     tracing::warn!(%error, "the sidecar refused hello");
+                } else if line.protocol != Some(selixyyap_plugins::CONTRACT) {
+                    tracing::warn!(version = ?line.protocol, "the sidecar speaks another contract");
                 }
             }
             Pending::Link { network } => {
@@ -101,14 +103,14 @@ impl Bridges {
                 self.emit(Event::EditResult { room, item, result: failed.map_or(Ok(()), Err) });
             }
             Pending::Unlink { network } => {
-                let _ = std::fs::remove_dir_all(
-                    self.config
-                        .root
-                        .join("bridges")
-                        .join(network.prefix().trim_end_matches(':')),
-                );
                 if let Some(sidecar) = self.sidecars.remove(&network) {
                     sidecar.stop();
+                }
+                let sessions = super::plugin::dir(&self.config.root, network)
+                    .zip(super::plugin::folder(network))
+                    .map(|(data, folder)| data.join(folder));
+                if let Some(Err(error)) = sessions.map(std::fs::remove_dir_all) {
+                    tracing::warn!(%error, "could not delete an unlinked messenger's sessions");
                 }
                 if self.linked.is_empty() && self.config.key.is_none() {
                     super::key::forget();

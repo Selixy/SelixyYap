@@ -1,6 +1,6 @@
 [package]
 name = "selixyyap"
-version = "0.1.4"
+version = "0.1.5"
 edition = "2024"
 rust-version = "1.97"
 publish = false
@@ -45,15 +45,13 @@ semicolon_if_nothing_returned = "warn"
 workspace = true
 
 [features]
-# The release's features: Discord, and the messengers through the sidecar.
-default = ["discord", "bridges"]
+# The release's features.
+default = ["discord"]
 # selixyyap-core/default too, though it adds only discord: --workspace selects
 # selixyyap-core with its default features, and without them here a plain
 # cargo build would have a feature set of its own and compile selixyyap-core,
 # the window and the binary again beside scripts/check's build.
 discord = ["selixyyap-core/discord", "selixyyap-core/default"]
-# WhatsApp, Messenger, Instagram and LinkedIn through the selixyyap-sidecar process.
-bridges = ["selixyyap-core/bridges"]
 
 [dependencies]
 anyhow.workspace = true

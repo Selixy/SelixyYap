@@ -2,7 +2,7 @@ use std::path::{Path, PathBuf};
 
 use serde::Deserialize;
 
-use super::Plugin;
+use super::{Messenger, Plugin};
 use crate::{CONTRACT, Capability};
 
 pub const MANIFEST_SUFFIX: &str = ".plugin.json";
@@ -16,6 +16,7 @@ struct Manifest {
     #[serde(default)]
     description: String,
     capabilities: Vec<Capability>,
+    messenger: Option<Messenger>,
 }
 
 fn safe(id: &str) -> bool {
@@ -41,13 +42,16 @@ pub fn manifest(file_name: &str, text: &[u8], home: &Path) -> Option<Plugin> {
         && safe(&read.id)
         && !binary.is_empty()
         && !read.name.trim().is_empty()
-        && !read.capabilities.is_empty();
+        && !read.capabilities.is_empty()
+        && read.capabilities.contains(&Capability::Messenger)
+            == read.messenger.as_ref().is_some_and(Messenger::fits);
     fits.then(|| Plugin {
         id: read.id.into(),
         name: read.name.into(),
         description: read.description.into(),
         binary: binary.into(),
         capabilities: read.capabilities,
+        messenger: read.messenger,
         home: home.to_owned(),
     })
 }

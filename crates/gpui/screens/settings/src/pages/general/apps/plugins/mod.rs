@@ -1,7 +1,7 @@
 mod actions;
 mod page;
 mod panel;
-mod row;
+mod rows;
 
 pub(crate) use page::*;
 pub(crate) use panel::*;

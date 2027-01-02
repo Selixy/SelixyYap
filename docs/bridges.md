@@ -1,12 +1,11 @@
 # Other messengers (bridges)
 
-WhatsApp, Messenger, Instagram and LinkedIn conversations show in the DM list,
-mixed with Discord's, through one program per messenger, each a plugin:
-`selixyyap-whatsapp`, `selixyyap-messenger`, `selixyyap-instagram` and
-`selixyyap-linkedin`, from the `selixyyap-bridges` repository (Go, which reuses
-Beeper's bridge libraries). Without its plugin, a messenger doesn't run and
-doesn't show; its data is kept by the plugin alone.
-The `bridges` Cargo feature (on by default) builds the client side.
+The conversations of other messengers show in the DM list, mixed with
+Discord's. Each messenger is a [plugin](client/plugins.md) of capability
+`messenger`: a program that carries one network, described by the file beside
+it. SelixyYap's code names none of them, and without such a plugin nothing of
+this page shows or runs. WhatsApp, Messenger, Instagram and LinkedIn are the
+plugins written so far.
 
 ## Process
 
@@ -19,37 +18,31 @@ The `bridges` Cargo feature (on by default) builds the client side.
   stdin closes, or `shutdown` is sent, and it is killed after three seconds if
   it stays. The programs share one reply queue, and their request ids come from
   one counter, so a reply finds its request. It is not polled:
-  three threads sleep in blocking reads on its stdout, stderr and a write queue.
+  two threads sleep in blocking reads on its stdout and a write queue.
   When it dies it starts again after 1, 2, 4... 60 seconds; a run longer than a
   minute starts the waits over. It lowers its own priority (nice 10).
-- Where the binary is: the path kept when the plugin was added, when it is
-  still there; else `SELIXYYAP_SIDECAR` (tests, development), then beside
-  SelixyYap's binary, then the `PATH`. Its name is the program's
-  (`selixyyap-whatsapp`, and so on).
-- Protocol: JSON lines on stdin and stdout, no network port
-  (`docs/protocol.md` in `selixyyap-bridges`).
+- Where the program is: the path kept when the plugin was added
+  (`layout.json`), nowhere else. Settings sends the programs that are on with
+  `BridgeCommand::Plugins`, at each switch, import or addition.
+- Protocol: the plugin contract, capability `messenger`
+  ([writing a plugin](plugins/writing.md#capability-messenger)).
 - A plugin's data is in `<data dir>/plugins/<plugin id>/` (mode 0700), and
   its messenger's sessions in `<data dir>/plugins/<plugin id>/<prefix>/`:
-  `selixy-whatsapp/wa/`, `selixy-messenger/ms/`, and so on. Its `linked.json`
+  the prefix is the one of its description. Its `linked.json`
   names its messenger when it is linked, and `trusted.json` and
   `media_choices.json` keep its conversations; each is 0600. The program encrypts the
   sessions with a key made once and kept in the OS credential store
   (`dev.selixy.SelixyYap`, `bridges-key`), which `hello` hands over; it
   is never an argument. Unlinking deletes the messenger's folder, and the last
-  one deletes the key.
-- The first start after this change moves the old `<data dir>/bridges/`
-  layout into the plugins' folders (`bridges/migrate.rs`), once: the sessions,
-  the linked list and the trusted conversations. The media and avatar caches
-  are not moved: they are copies of what the messengers hold, fetched again
-  when asked, and they now live in the plugins' folders too. Contacts and the
-  pins in `layout.json` still name conversations of these messengers. No message is cached on disk; the files of messages
+  one deletes the key. No message is cached on disk; the files of messages
   that were on screen are (see "Files and people").
 
 ## In the application
 
-- `Network` has `WhatsApp`, `Messenger`, `Instagram` and `LinkedIn`; room ids
-  start with `wa:`, `ms:`, `ig:`, `li:`. `Network::is_bridged` tells them from
-  Discord.
+- `Network` is Discord or a plugin (`crates/common/model/src/network`): each
+  description with a `messenger` field is registered with its prefix, name,
+  logo and what its network can do (`Messenger`). Room ids start with that
+  prefix. `Network::is_bridged` tells them from Discord.
 - `chat.upsert` becomes a `ChatRoom` (`direct` for all, so each lists with the
   DMs); `Event::Bridge(Rooms)` carries the whole list, which
   `Application::show_lists` chains after Discord's.
@@ -79,8 +72,9 @@ The `bridges` Cargo feature (on by default) builds the client side.
   rows that way. The sidecar sends `chat.upsert` again when a name or an avatar
   arrives, so a row's name and picture follow it. A row whose sidecar gave no
   name shows the address after the account.
-- Settings, My Account, the "Other messengers" block under the account's card (linking is an account matter, so it has no page of its own): the risk warning, then the QR code (made in Rust
-  from `login.qr`) or the field `login.ask` wants, then status and Unlink.
+- Settings, Plugins, under the row of a messenger that is on: its state and
+  Link, then the risk warning, the QR code (made in Rust from `login.qr`) or
+  the field `login.ask` wants, then the state and Unlink.
   Next to Unlink, "Reload conversations" forces the messenger to load its
   conversations again without linking again (`Action::BridgeResync`, then
   `BridgeCommand::Resync`, the sidecar's `resync` request). It is on while the
@@ -167,23 +161,13 @@ The `bridges` Cargo feature (on by default) builds the client side.
   `layout.json`, off by default) gives them Discord's logo too. It sits in
   Appearance because it only changes how the list looks, as the profile
   switches there do.
-- The logos are read at run time from `<data dir>/logos/<network>.svg` (or
-  `.png`), with `discord`, `whatsapp`, `messenger`, `instagram` and
-  `linkedin` as names (`Network::logo_name`). A missing or unreadable file
-  shows a plain stand-in drawn by the code: a coloured disc with the
-  network's initial (`logos::stand_in`).
-- They are not in the repository, which may become public: they are their
-  owners' trademarks. `scripts/fetch-logos [FOLDER]` downloads them from
-  Simple Icons (https://simpleicons.org, npm `simple-icons`, pinned to 13.21.0,
-  the last version that has LinkedIn) as monochrome SVGs filled with each
-  brand's official colour. Simple Icons' icons are CC0, but the brands remain
-  their owners' and are used under their brand guidelines; each person runs the
-  script themselves.
+- The logo is the file named by `messenger.logo` in the plugin's description,
+  in the plugin's own folder. Without one, a plain stand-in is drawn: a disc
+  with the network's initial.
 
 ## Discord's own pictures
 
-Discord's icons and illustrations follow the same rule as the logos: none is in
-the repository, `scripts/fetch-logos [FOLDER]` downloads them into
+None of Discord's icons and illustrations is in the repository: `scripts/fetch-logos [FOLDER]` downloads them into
 `<data dir>/logos`, and the window reads them at run time. The addresses are
 those of one build of the web client, named in `scripts/discord_assets.py`
 (the file list is `scripts/discord-assets.tsv`). When Discord stops serving that
@@ -256,12 +240,11 @@ What the messenger archived (`Chat.archived`) leaves the lists for the
 Archives screen (see `client/navigation.md`). It stays archived when a message
 arrives, as WhatsApp's own default does ("keep chats archived"); the Archives
 tile's dot and badge show what is unread or mentions this account there.
-Archiving from SelixyYap (right click, Archive) on a WhatsApp conversation sends
-the sidecar's `chat.archive` (`BridgeCommand::Archive`, the app state `archive`
+Archiving from SelixyYap (right click, Archive) on a conversation of a messenger whose description says `archives` sends
+the plugin's `chat.archive` (`BridgeCommand::Archive`, the app state `archive`
 patch of whatsmeow) and shows at once; what the phone archives or restores
-arrives as `Chat.archived` and moves the conversation the same way. The other
-messengers (Messenger, Instagram, LinkedIn) have no archive the sidecar sets:
-their archive is kept on this device, like Discord's (`Network::syncs_archive`).
+arrives as `Chat.archived` and moves the conversation the same way. The archive of the
+other messengers is kept on this device, like Discord's.
 
 A messenger's conversation with no message the sidecar kept says "History not
 available: only new messages will appear." instead of a welcome: the sidecar

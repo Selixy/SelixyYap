@@ -1,3 +1,4 @@
+use selixyyap_model::network::stand_ins;
 use super::*;
 
 #[test]
@@ -45,7 +46,7 @@ fn forwarding_sends_a_message_to_the_conversations_chosen() {
     app.state.rooms.push(Arc::new(ChatRoom {
         thread_owner: None,
         id: "wa:acc:chat".into(),
-        network: Network::WhatsApp,
+        network: stand_ins::WA,
         ..general
     }));
     assert!(

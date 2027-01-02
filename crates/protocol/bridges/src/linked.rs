@@ -5,11 +5,12 @@ use selixyyap_model::network::Network;
 
 pub fn load(root: &Path) -> BTreeSet<Network> {
     plugin::networks()
+        .into_iter()
         .filter(|network| is_linked(root, *network))
         .collect()
 }
 
-fn is_linked(root: &Path, network: Network) -> bool {
+pub fn is_linked(root: &Path, network: Network) -> bool {
     let Some(file) = plugin::dir(root, network).map(|dir| dir.join("linked.json")) else {
         return false;
     };
@@ -17,7 +18,7 @@ fn is_linked(root: &Path, network: Network) -> bool {
         return false;
     };
     let names: Vec<String> = serde_json::from_str(&text).unwrap_or_default();
-    names.iter().any(|name| Network::from_sidecar(name) == Some(network))
+    names.iter().any(|name| Network::from_prefix(name) == Some(network))
 }
 
 pub fn save(root: &Path, linked: &BTreeSet<Network>) {

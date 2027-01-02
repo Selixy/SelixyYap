@@ -2954,7 +2954,10 @@ msgid "typing.three"
 msgstr "{0}、{1}和{2}正在輸入..."
 
 msgid "typing.several"
-msgstr "多人正在輸入..."
+msgstr "{}正在輸入..."
+
+msgid "typing.several_people"
+msgstr "多人"
 
 msgid "uploads.you_can_add_comments_before_uploading"
 msgstr "您可以在上傳之前加入註解。"

@@ -1,11 +1,10 @@
 use serde::Deserialize;
 use serde_json::Value;
 
-pub const VERSION: u32 = 1;
-
 #[derive(Debug, Deserialize)]
 pub struct Line {
     pub id: Option<u64>,
+    pub protocol: Option<u64>,
     pub result: Option<Value>,
     pub error: Option<String>,
     pub event: Option<String>,

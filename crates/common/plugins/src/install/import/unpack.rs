@@ -32,6 +32,9 @@ fn copy(entry: &mut impl Read, target: &Path, total: u64) -> Result<u64, ImportE
     if let Some(parent) = target.parent() {
         std::fs::create_dir_all(parent)?;
     }
+    if target.exists() {
+        std::fs::remove_file(target)?;
+    }
     let mut out = File::create(target)?;
     let copied = io::copy(&mut entry.take(LARGEST + 1), &mut out)?;
     if copied > LARGEST || total + copied > LARGEST_TOTAL {

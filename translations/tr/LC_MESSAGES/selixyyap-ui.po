@@ -2984,7 +2984,10 @@ msgid "typing.three"
 msgstr "{0}, {1} ve {2} yazıyor..."
 
 msgid "typing.several"
-msgstr "Birden fazla kişi yazıyor..."
+msgstr "{} yazıyor..."
+
+msgid "typing.several_people"
+msgstr "Birden fazla kişi"
 
 msgid "uploads.you_can_add_comments_before_uploading"
 msgstr "Yüklemeden önce yorum ekleyebilirsin."

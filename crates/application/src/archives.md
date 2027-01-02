@@ -2,7 +2,7 @@
 
 Archiving servers, channels and DMs, from every source, and the list the
 Archives screen shows. A messenger that keeps the archive on its account
-(`Network::syncs_archive`, WhatsApp) archives there too and takes in what
+(`Messenger::archives`) archives there too and takes in what
 the phone archives; a Discord server goes in a folder "Archives" of the
 account (`archive_folder.rs`); everything else is archived on this device
 only, in `layout.json`. An archived item leaves its list, unless it's

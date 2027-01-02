@@ -93,14 +93,21 @@ Starts the programs of the linked messengers whose plugins are on.
 
 Whether the messenger's program was started; false when its plugin is off.
 
-## `Bridges::plugin_changed`
+## `Bridges::programs`
 
-A messenger's plugin was switched on or off: its program starts or stops.
+The programs of the messengers that are on, by plugin.
+
+## `Bridges::plugins`
+
+The plugins changed: the programs of the messengers whose program is another
+stop, then start when the account is linked. The conversations of a messenger
+that is off leave the lists.
 
 ## `Bridges::closed`
 
 A messenger's program closed: what it was asked is not answered, and
-it starts again with the others.
+it starts again with the others. One that was stopped on purpose, or already
+replaced, does not.
 
 ## `Bridges::again`
 

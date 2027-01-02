@@ -1109,7 +1109,7 @@ msgid "common.light"
 msgstr "Clair"
 
 msgid "common.link"
-msgstr "Lien"
+msgstr "Lier"
 
 msgid "common.link_a_discord_account_first"
 msgstr "Liez d'abord un compte Discord."
@@ -3156,6 +3156,18 @@ msgstr "pause"
 
 msgid "playback.play"
 msgstr "lire"
+
+msgid "plugins.import.choose_a_plugin"
+msgstr "Choisir un plugin"
+
+msgid "plugins.import.this_file_isn_t_a_zip"
+msgstr "Ce fichier n'est pas un ZIP."
+
+msgid "plugins.import.this_program_is_too_large_for_a_plugin"
+msgstr "Ce programme est trop volumineux pour un plugin."
+
+msgid "plugins.import.this_zip_doesn_t_hold_a_known_plugin_s_p"
+msgstr "Ce ZIP ne contient pas de plugin reconnu."
 
 msgid "polls.1m_left"
 msgstr "< 1 min restante"
@@ -6691,7 +6703,7 @@ msgid "settings.messaging_permissions"
 msgstr "Permissions de messagerie"
 
 msgid "settings.messengers.code"
-msgstr "code"
+msgstr "Code"
 
 msgid "settings.messengers.connected"
 msgstr "Connecté"
@@ -6705,6 +6717,9 @@ msgstr "Cookies"
 msgid "settings.messengers.disconnected"
 msgstr "Déconnecté"
 
+msgid "settings.messengers.doesn_t_allow_apps_like_selixyyap_on_per"
+msgstr "{} n'autorise pas les applications comme SelixyYap sur les comptes personnels. Lier ton compte l'expose à un risque de suspension."
+
 msgid "settings.messengers.i_understand_link"
 msgstr "Je comprends, lier"
 
@@ -6714,8 +6729,8 @@ msgstr "Liaison..."
 msgid "settings.messengers.not_linked"
 msgstr "Non lié"
 
-msgid "settings.messengers.other_messengers"
-msgstr "Autres messageries"
+msgid "settings.messengers.open_the_messenger_on_your_phone_go_to_l"
+msgstr "Ouvre la messagerie sur ton téléphone, va dans les appareils liés et scanne ce code."
 
 msgid "settings.messengers.pin"
 msgstr "Code PIN"
@@ -6725,9 +6740,6 @@ msgstr "Recharger les conversations"
 
 msgid "settings.messengers.reloading"
 msgstr "Rechargement..."
-
-msgid "settings.messengers.this_build_of_selixyyap_has_no_other_mes"
-msgstr "Cette version de SelixyYap n'a pas les autres messageries."
 
 msgid "settings.messengers.use_a_name_and_password_instead"
 msgstr "Utiliser un identifiant et un mot de passe à la place"
@@ -6858,14 +6870,29 @@ msgstr "Disponibles"
 msgid "settings.plugins.enable"
 msgstr "Activer"
 
+msgid "settings.plugins.file_missing"
+msgstr "Fichier introuvable"
+
+msgid "settings.plugins.import_a_zip"
+msgstr "Importer un ZIP…"
+
+msgid "settings.plugins.imported_off"
+msgstr "Importé, désactivé."
+
 msgid "settings.plugins.installed"
 msgstr "Installés"
+
+msgid "settings.plugins.no_plugin_matches"
+msgstr "Aucun plugin ne correspond."
 
 msgid "settings.plugins.not_added"
 msgstr "Non ajouté"
 
 msgid "settings.plugins.on"
 msgstr "Activé"
+
+msgid "settings.plugins.search_plugins"
+msgstr "Rechercher un plugin"
 
 msgid "settings.profile.advanced_mode_give_me_all_the_buttons_an"
 msgstr "Mode avancé : je veux utiliser tous les boutons !"

@@ -12,22 +12,23 @@ workspace = true
 [lib]
 doctest = false
 
-[features]
-bridges = ["selixyyap-model/bridges", "dep:rand", "dep:base64"]
-
 [dependencies]
 selixyyap-i18n = { path = "../../common/i18n" }
 selixyyap-model = { path = "../../common/model", default-features = false }
+selixyyap-plugins = { path = "../../common/plugins" }
 selixyyap-runtime = { path = "../../common/runtime" }
 anyhow.workspace = true
-base64 = { version = "0.22", optional = true }
+base64 = "0.22"
 keyring.workspace = true
-rand = { version = "0.9", optional = true }
+rand = "0.9"
 serde.workspace = true
 serde_json.workspace = true
 tempfile.workspace = true
 tokio.workspace = true
 tracing.workspace = true
+
+[dev-dependencies]
+selixyyap-model = { path = "../../common/model", default-features = false, features = ["stand-ins"] }
 
 [target.'cfg(unix)'.dependencies]
 libc = "0.2"

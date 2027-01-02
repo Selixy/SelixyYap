@@ -1,3 +1,4 @@
+use selixyyap_model::network::stand_ins;
 use serde_json::{Value, json};
 
 use super::{
@@ -6,7 +7,6 @@ use super::{
     social_tests::{fake, line},
 };
 use selixyyap_model::chat::Command;
-use selixyyap_model::network::Network;
 use selixyyap_model::social::{Capability, Direction, SocialEvent};
 
 #[test]
@@ -17,7 +17,7 @@ fn a_connected_messenger_is_asked_for_its_lists_unless_it_cannot() {
             json!({"event": "account.status", "data": {"network": "wa", "status": "connected", "capabilities": capabilities}}),
         )
     };
-    fake.bridges.linked.insert(Network::WhatsApp);
+    fake.bridges.linked.insert(stand_ins::WA);
     fake.bridges.take_in(status(json!(["block"])));
     assert!(
         fake.bridges
@@ -35,12 +35,12 @@ fn a_connected_messenger_is_asked_for_its_lists_unless_it_cannot() {
     assert_eq!(
         fake.social(),
         [SocialEvent::Capabilities {
-            network: Network::WhatsApp,
+            network: stand_ins::WA,
             list: vec![Capability::Block]
         }]
     );
     let mut all = self::fake();
-    all.bridges.linked.insert(Network::WhatsApp);
+    all.bridges.linked.insert(stand_ins::WA);
     all.bridges.take_in(line(
         json!({"event": "account.status", "data": {"network": "wa", "status": "connected"}}),
     ));
@@ -65,7 +65,7 @@ fn a_connected_messenger_is_asked_for_its_lists_unless_it_cannot() {
 #[test]
 fn the_lists_and_the_events_reach_the_application_as_social_events() {
     let mut fake = fake();
-    fake.bridges.linked.insert(Network::Instagram);
+    fake.bridges.linked.insert(stand_ins::IG);
     fake.bridges.take_in(line(
         json!({"event": "account.status", "data": {"network": "ig", "status": "connected"}}),
     ));
@@ -109,7 +109,7 @@ fn the_lists_and_the_events_reach_the_application_as_social_events() {
 fn an_unsupported_answer_disables_the_action_without_failing() {
     let mut fake = fake();
     fake.bridges.command(Command::Bridge(BridgeCommand::Block {
-        network: Network::LinkedIn,
+        network: stand_ins::LI,
         user: "x".into(),
     }));
     let id = fake.pending(|pending| matches!(pending, Pending::Social { .. }));
@@ -119,6 +119,20 @@ fn an_unsupported_answer_disables_the_action_without_failing() {
     for event in fake.social() {
         social.apply(event);
     }
-    assert!(!social.supports(Network::LinkedIn, Capability::Block));
-    assert!(social.supports(Network::LinkedIn, Capability::Requests));
+    assert!(!social.supports(stand_ins::LI, Capability::Block));
+    assert!(social.supports(stand_ins::LI, Capability::Requests));
+}
+
+#[test]
+fn a_messenger_switched_off_takes_its_conversations_away() {
+    let mut fake = fake();
+    fake.bridges
+        .programs
+        .insert("plugin-wa".into(), "/bin/true".into());
+    fake.bridges.take_in(line(
+        json!({"event": "chat.upsert", "data": {"id": "wa:acc:alice", "account": "acc", "name": "Alice", "direct": true}}),
+    ));
+    assert_eq!(fake.bridges.rooms.len(), 1);
+    fake.bridges.plugins(Default::default());
+    assert!(fake.bridges.rooms.is_empty());
 }

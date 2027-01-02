@@ -7810,7 +7810,7 @@ checksum = "2ab42ca02749e120097e328d91d415325bdf43b1c72c4c8badf37375fe40a813"
 
 [[package]]
 name = "selixyyap"
-version = "0.1.4"
+version = "0.1.5"
 dependencies = [
  "anyhow",
  "selixyyap-core",
@@ -8233,6 +8233,7 @@ name = "selixyyap-gpui-kit"
 version = "0.1.0"
 dependencies = [
  "gpui",
+ "qrcode",
  "selixyyap-gpui-constants",
  "selixyyap-look",
  "selixyyap-spell",
@@ -8362,7 +8363,6 @@ name = "selixyyap-gpui-signin"
 version = "0.1.0"
 dependencies = [
  "gpui",
- "qrcode",
  "selixyyap-chat",
  "selixyyap-core",
  "selixyyap-gpui-kit",
@@ -8554,6 +8554,7 @@ dependencies = [
  "rand 0.9.5",
  "selixyyap-i18n",
  "selixyyap-model",
+ "selixyyap-plugins",
  "selixyyap-runtime",
  "serde",
  "serde_json",

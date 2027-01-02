@@ -1,19 +1,19 @@
 use std::rc::Rc;
 
+use crate::rgb_color;
 use gpui::{Bounds, IntoElement, Styled, canvas, fill, point, px, size};
 use qrcode::{Color, QrCode};
-use selixyyap_gpui_kit::{auth_box, rgb_color};
 
-pub(super) const LIGHT: u32 = 0xffffff;
-pub(super) const DARK: u32 = 0x000000;
+pub const QR_LIGHT: u32 = 0xffffff;
+pub const QR_DARK: u32 = 0x000000;
 
-pub(crate) struct Qr {
+pub struct Qr {
     width: usize,
     modules: Vec<Color>,
 }
 
 impl Qr {
-    pub(crate) fn of(address: &str) -> Option<Self> {
+    pub fn of(address: &str) -> Option<Self> {
         let code = QrCode::new(address.as_bytes()).ok()?;
         Some(Self {
             width: code.width(),
@@ -21,8 +21,7 @@ impl Qr {
         })
     }
 
-    pub(super) fn picture(self: Rc<Self>) -> impl IntoElement {
-        let target = auth_box::QR_BOX - 2.0 * auth_box::QR_INSET;
+    pub fn picture(self: Rc<Self>, target: f32) -> impl IntoElement {
         let scale = target / self.width as f32;
         let side = px(target);
         canvas(
@@ -38,7 +37,7 @@ impl Qr {
                     let line = (index / self.width) as f32;
                     let origin = bounds.origin + point(px(column * scale), px(line * scale));
                     let module = Bounds::new(origin, size(px(scale), px(scale)));
-                    window.paint_quad(fill(module, rgb_color(DARK)));
+                    window.paint_quad(fill(module, rgb_color(QR_DARK)));
                 }
             },
         )

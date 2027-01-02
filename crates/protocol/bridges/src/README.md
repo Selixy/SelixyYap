@@ -15,7 +15,7 @@ Les commentaires de documentation du code, repris tels quels (en anglais).
 - `media.rs` : [`media.md`](media.md).
 - `members.rs` : [`members.md`](members.md).
 - `members_tests.rs` : [`members_tests.md`](members_tests.md).
-- `migrate.rs` : [`migrate.md`](migrate.md).
+- `plugin/` : ce que le moteur sait des plugins ([`README.md`](plugin/README.md)).
 - `outgoing.rs` : [`outgoing.md`](outgoing.md).
 - `people.rs` : [`people.md`](people.md).
 - `receipts.rs` : [`receipts.md`](receipts.md).

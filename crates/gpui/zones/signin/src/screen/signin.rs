@@ -6,7 +6,7 @@ use selixyyap_gpui_kit::{TextInput, TextInputEvent};
 use selixyyap_gpui_session::Session;
 
 use super::choose::Opened;
-use crate::link::Qr;
+use selixyyap_gpui_kit::Qr;
 
 pub struct SignIn {
     pub(crate) session: Entity<Session>,

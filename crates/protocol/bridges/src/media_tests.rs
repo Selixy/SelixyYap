@@ -1,3 +1,4 @@
+use selixyyap_model::network::stand_ins;
 use std::collections::HashMap;
 
 use super::{
@@ -6,7 +7,6 @@ use super::{
     wire::{Attachment, Message},
 };
 use selixyyap_model::chat::Fetch;
-use selixyyap_model::network::Network;
 
 const ROOM: &str = "wa:acc:alice";
 
@@ -115,11 +115,11 @@ fn a_sender_shows_their_photo_and_a_one_to_one_conversation_falls_back_to_its_ow
 #[test]
 fn the_cache_path_is_a_hash_inside_the_private_media_folder() {
     let root = std::path::Path::new("/data");
-    let one = super::media::cache_path(root, Network::WhatsApp, "wam:abc");
-    assert_eq!(one, super::media::cache_path(root, Network::WhatsApp, "wam:abc"));
-    assert_ne!(one, super::media::cache_path(root, Network::WhatsApp, "wam:abd"));
+    let one = super::media::cache_path(root, stand_ins::WA, "wam:abc");
+    assert_eq!(one, super::media::cache_path(root, stand_ins::WA, "wam:abc"));
+    assert_ne!(one, super::media::cache_path(root, stand_ins::WA, "wam:abd"));
     assert_eq!(
         one.parent(),
-        Some(std::path::Path::new("/data/plugins/selixy-whatsapp/media"))
+        Some(std::path::Path::new("/data/plugins/plugin-wa/media"))
     );
 }

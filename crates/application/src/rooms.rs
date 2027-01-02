@@ -275,7 +275,7 @@ impl AppState {
             choices.push(MenuChoice::LeaveGroup);
         }
         if !self.preview
-            && room.network.leaves_groups()
+            && room.network.messenger().is_some_and(|known| known.leaves_groups)
             && room.group.is_group
             && !room.group.community
             && !room.request

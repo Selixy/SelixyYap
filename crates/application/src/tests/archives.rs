@@ -1,3 +1,4 @@
+use selixyyap_model::network::stand_ins;
 use super::*;
 use selixyyap_model::bridges::BridgeCommand;
 use selixyyap_model::bridges::BridgeEvent;
@@ -6,7 +7,7 @@ use selixyyap_model::chat::GroupPlace;
 fn dm(archived: bool) -> ChatRoom {
     ChatRoom {
         thread_owner: None,
-        network: Network::WhatsApp,
+        network: stand_ins::WA,
         group: GroupPlace {
             archived,
             ..Default::default()

@@ -1,5 +1,6 @@
 use std::{path::PathBuf, sync::Arc};
 
+use super::Messenger;
 use crate::Capability;
 
 #[derive(Clone, Debug, PartialEq, Eq)]
@@ -9,5 +10,6 @@ pub struct Plugin {
     pub description: Arc<str>,
     pub binary: Arc<str>,
     pub capabilities: Vec<Capability>,
+    pub messenger: Option<Messenger>,
     pub home: PathBuf,
 }

@@ -1,3 +1,4 @@
+use crate::network::stand_ins;
 use super::{Confidence, Known, Proof, suggestions};
 use crate::{
     contacts::{Account, Book},
@@ -23,9 +24,9 @@ fn the_same_name_is_probable_a_close_name_uncertain_and_another_nothing() {
     let (book, _) = card_with(&discord);
     let people = [
         discord,
-        known(Network::Messenger, "ms:a:x", " lorem  ipsum "),
-        known(Network::Instagram, "ig:a:y", "Lorem Dolor"),
-        known(Network::LinkedIn, "li:a:z", "Dolor"),
+        known(stand_ins::MS, "ms:a:x", " lorem  ipsum "),
+        known(stand_ins::IG, "ig:a:y", "Lorem Dolor"),
+        known(stand_ins::LI, "li:a:z", "Dolor"),
     ];
     let found = suggestions(&book, &people);
     let kinds: Vec<_> = found
@@ -44,16 +45,16 @@ fn the_same_name_is_probable_a_close_name_uncertain_and_another_nothing() {
 #[test]
 fn a_phone_number_is_certain_even_as_the_name_of_an_encrypted_messenger_thread() {
     let phone = known(
-        Network::WhatsApp,
+        stand_ins::WA,
         "wa:acc:33678200872@s.whatsapp.net",
         "Sit",
     );
     let (book, _) = card_with(&phone);
     let people = [
         phone,
-        known(Network::Messenger, "ms:a:z", "+33 6 78 20 08 72"),
-        known(Network::Messenger, "ms:a:y", "06 78 20 08 72"),
-        known(Network::Messenger, "ms:a:w", "+33 6 11 22 33 44"),
+        known(stand_ins::MS, "ms:a:z", "+33 6 78 20 08 72"),
+        known(stand_ins::MS, "ms:a:y", "06 78 20 08 72"),
+        known(stand_ins::MS, "ms:a:w", "+33 6 11 22 33 44"),
     ];
     let found = suggestions(&book, &people);
     assert_eq!(found.len(), 2);
@@ -68,12 +69,12 @@ fn a_phone_number_is_certain_even_as_the_name_of_an_encrypted_messenger_thread()
 #[test]
 fn suggestions_come_by_confidence_and_a_refused_one_does_not_return() {
     let first = known(Network::Discord, "1", "Amet Consectetur");
-    let second = known(Network::WhatsApp, "wa:a:33612345678@s.whatsapp.net", "Elit");
+    let second = known(stand_ins::WA, "wa:a:33612345678@s.whatsapp.net", "Elit");
     let mut book = Book::default();
     let card = book.create_from(first.account.clone());
     book.create_from(second.account.clone());
-    let named = known(Network::Messenger, "ms:a:x", "Amet Consectetur");
-    let numbered = known(Network::Messenger, "ms:a:y", "+33612345678");
+    let named = known(stand_ins::MS, "ms:a:x", "Amet Consectetur");
+    let numbered = known(stand_ins::MS, "ms:a:y", "+33612345678");
     let people = [first, second, named.clone(), numbered];
     let found = suggestions(&book, &people);
     assert_eq!(found[0].confidence, Confidence::Certain);

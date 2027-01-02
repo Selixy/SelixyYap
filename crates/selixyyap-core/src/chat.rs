@@ -93,7 +93,6 @@ enum Wake {
     Voice(bool),
     #[cfg(feature = "discord")]
     Discord(crate::discord_text::Wake),
-    #[cfg(feature = "bridges")]
     Bridge(crate::bridges::Wake),
 }
 
@@ -111,7 +110,6 @@ pub async fn run(
         tracing::warn!(%error, "could not switch to the saved Discord account");
     }
     let remembered = root.join(voice::DEVICES);
-    #[cfg(feature = "bridges")]
     let mut bridges = crate::bridges::Bridges::new(root.clone(), events.clone());
     #[cfg(feature = "discord")]
     let (mut discord, mut discord_error) = match crate::discord_text::Chat::start() {
@@ -175,10 +173,7 @@ pub async fn run(
             };
             #[cfg(not(feature = "discord"))]
             let discord_wake = std::future::pending::<Wake>();
-            #[cfg(feature = "bridges")]
             let bridge_wake = async { Wake::Bridge(bridges.wait().await) };
-            #[cfg(not(feature = "bridges"))]
-            let bridge_wake = std::future::pending::<Wake>();
             tokio::select! {
                 command = commands.recv() => Wake::Command(command),
                 changed = voice.states.changed(), if voice.states.has_changed().is_ok() => Wake::Voice(changed.is_ok()),
@@ -195,7 +190,6 @@ pub async fn run(
                     }
                 }
                 Route::Every => {
-                    #[cfg(feature = "bridges")]
                     bridges.command(command.clone());
                     #[cfg(feature = "discord")]
                     if let Some(discord) = discord.as_mut() {
@@ -260,10 +254,7 @@ pub async fn run(
                         ),
                     },
                 },
-                #[cfg(feature = "bridges")]
                 Route::Bridge => bridges.command(command),
-                #[cfg(not(feature = "bridges"))]
-                Route::Bridge => {}
                 #[cfg(not(feature = "discord"))]
                 Route::Discord => {
                     if let Command::Logout = command {
@@ -290,11 +281,9 @@ pub async fn run(
                     discord.handle(wake, &events);
                 }
             }
-            #[cfg(feature = "bridges")]
             Wake::Bridge(wake) => bridges.handle(wake),
         }
     }
-    #[cfg(feature = "bridges")]
     bridges.stop().await;
     voice.stop().await;
 }

@@ -21,11 +21,6 @@ The messenger's program closed its stdout: it exited or crashed.
 The ids of every program's requests come from one counter, so a reply
 names its request whichever program sent it.
 
-## `locate`
-
-Where a messenger's program is: `SELIXYYAP_SIDECAR` when set (tests, a
-development build), then beside SelixyYap's own binary, then the `PATH`.
-
 ## `Sidecar::request`
 
 Sends a request and returns the `id` its reply will carry.

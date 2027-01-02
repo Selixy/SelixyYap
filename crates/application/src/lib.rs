@@ -1830,7 +1830,7 @@ pub enum Action {
     BridgeCancel(Network),
     BridgeUnlink(Network),
     BridgeResync(Network),
-    BridgePluginChanged(String),
+    BridgePlugins(selixyyap_model::bridges::Programs),
     OpenStatusEditor,
     SetCustomStatus {
         emoji: Option<String>,
@@ -3427,7 +3427,7 @@ impl Application {
             Action::BridgeCancel(network) => self.bridge_cancel(network),
             Action::BridgeUnlink(network) => self.bridge_unlink(network),
             Action::BridgeResync(network) => self.bridge_resync(network),
-            Action::BridgePluginChanged(id) => self.bridge_plugin_changed(id),
+            Action::BridgePlugins(programs) => self.bridge_plugins(programs),
             Action::UnlinkDiscord => {
                 if self.state.discord_linked && self.state.account.is_some() {
                     vec![Effect::Backend(Command::Discord(DiscordCommand::Unlink))]

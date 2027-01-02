@@ -2975,7 +2975,10 @@ msgid "typing.three"
 msgstr "{0}, {1} і {2} пишуть..."
 
 msgid "typing.several"
-msgstr "Кілька людей пишуть..."
+msgstr "{} пишуть..."
+
+msgid "typing.several_people"
+msgstr "Кілька людей"
 
 msgid "uploads.you_can_add_comments_before_uploading"
 msgstr "Можна додати команди перед завантаженням."

@@ -1,8 +1,12 @@
+use std::{collections::BTreeMap, path::PathBuf};
+
 use crate::{chat::ChatRoom, network::Network};
+
+pub type Programs = BTreeMap<String, PathBuf>;
 
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub enum BridgeCommand {
-    PluginChanged(String),
+    Plugins(Programs),
     Link(Network),
     Answer { network: Network, answer: String },
     Unlink(Network),
@@ -89,5 +93,3 @@ pub enum BridgeEvent {
 }
 
 pub const OWN_AUTHOR: &str = "You";
-
-pub const AVAILABLE: bool = cfg!(feature = "bridges");

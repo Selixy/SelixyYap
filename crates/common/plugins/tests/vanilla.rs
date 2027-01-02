@@ -14,7 +14,7 @@ fn is_code(path: &Path) -> bool {
     let text = path.to_string_lossy();
     let tested = text.contains("/tests/") || text.ends_with("tests.rs");
     let source = path.extension().is_some_and(|found| found == "rs");
-    source && !tested && !text.contains("/protocol/bridges/")
+    source && !tested
 }
 
 fn named(folder: &Path, found: &mut Vec<String>) {

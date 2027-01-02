@@ -21,7 +21,7 @@ first pinned first.
 
 The servers, channels and DMs archived on this device, by id, which
 `layout.json` keeps; a messenger that keeps the archive on its account
-(`Network::syncs_archive`) has it in its rooms instead. See `archives.rs`.
+(`Messenger::archives`) has it in its rooms instead. See `archives.rs`.
 
 ## `AppState::archive_folder`
 

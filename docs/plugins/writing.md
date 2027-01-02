@@ -27,6 +27,7 @@ file name, without `.exe` on Windows.
 | `name` | Not empty. Shown as written. |
 | `description` | Optional. Shown as written. |
 | `capabilities` | At least one of the capabilities below. |
+| `messenger` | With the capability `messenger`, and only then: see below. |
 
 SelixyYap knows no plugin otherwise: without this file a program is neither
 listed nor started, even if an earlier version had added it. It then shows
@@ -84,6 +85,7 @@ messages.
 | `words` | Proposals over the text being written. | `suggest` |
 | `learn` | Nothing. | `learn`, with each message sent. |
 | `emojis` | Its emoji, drawn as pictures in text. | `emojis` |
+| `messenger` | The conversations of another network, beside Discord's DMs. | See below |
 
 A plugin is never sent the messages of a capability it did not declare.
 
@@ -136,11 +138,74 @@ Inside SelixyYap the extension point is `EmojiSource`
 that are its emoji and what draws each. `ListedEmojis` is the one a plugin's
 list fills; its tests use a stand-in source.
 
+## Capability `messenger`
+
+The conversations of one network. The description file says which:
+
+```json
+"capabilities": ["messenger"],
+"messenger": {
+  "prefix": "ab",
+  "logo": "logo.svg",
+  "archives": true,
+  "leaves_groups": true
+}
+```
+
+| Field | Rule |
+| --- | --- |
+| `prefix` | 1 to 16 letters `a-z`. Every id of the network starts with `<prefix>:`. Two messengers cannot share one. |
+| `logo` | Optional. An SVG or PNG beside the program, as a relative path without `..`. Shown on avatars. |
+| `archives` | Optional. The network keeps the archive itself: `chat.archive` is sent. |
+| `leaves_groups` | Optional. Its groups can be left: `chat.leave` is sent. |
+
+The program stays running while the account is linked, and starts again when it
+stops. The parameters of a request are in `params`, what it returns in
+`result`, and the program may write events at any time, on lines without `id`:
+
+```
+→ {"id":1,"op":"hello","contract":1,"params":{"key":"…","networks":["ab"]}}
+← {"id":1,"ok":true,"protocol":1,"capabilities":["messenger"]}
+→ {"id":2,"op":"login.start","contract":1,"params":{"network":"ab"}}
+← {"id":2,"ok":true}
+← {"event":"login.qr","data":{"network":"ab","code":"text of the QR code"}}
+← {"event":"login.done","data":{"network":"ab","account":"me","name":"Me"}}
+```
+
+`key` is 32 bytes in base64, kept in the system's credential store: encrypt the
+session with it. `networks` holds the prefix when the account is linked, and is
+empty otherwise. Keep the session in `<--data folder>/<prefix>/`: unlinking
+deletes that folder, after `logout`.
+
+| `op` | `params` | `result` |
+| --- | --- | --- |
+| `login.start`, `logout`, `resync` | `network` | |
+| `login.answer` | `network`, `answer` (name and password on two lines) | |
+| `chats.list` | `network` | Conversations |
+| `messages.history` | `chat`, `before`, `limit` | Messages, newest first |
+| `message.send` | `chat`, `text`, `reply_to`, `files` | The message |
+| `message.edit`, `message.delete`, `message.react` | `chat`, `message`, then `text` or `emoji` | |
+| `chat.mark_read`, `chat.typing` | `chat`, then `message` or `on` | |
+| `chat.archive`, `chat.leave` | `chat`, `archived` | |
+| `chat.members`, `person.info` | `chat`, `id` | People |
+| `media.download` | `attachment`, `target` (the file to write) | |
+| `block`, `unblock`, `blocklist.list`, `request.*` | `network` or `chat`, `user` or `id` | People |
+| `shutdown` | | Then exit |
+
+Answer `"ok": false` with an `error` to what the network cannot do. The events
+are `login.qr`, `login.ask` (`kind`: `code`, `captcha`, `cookies`, `password`,
+`pin`, `pair_code`), `login.done`, `login.failed`, `account.status`,
+`chat.upsert`, `chat.remove`, `message.new`, `message.update`,
+`message.delete`, `history.more`, `history.unavailable`, `contact.upsert`,
+`receipt`, `typing`, `blocklist.*` and `request.*`. Their fields are the ones
+read in `crates/protocol/bridges/src/wire.rs`, `social.rs` and `incoming.rs`.
+
 ## What a plugin can see
 
 A plugin is given no token, password or session: only what its capability
 needs: for `words` the text being written, for `learn` the messages sent,
-including those of encrypted conversations.
+including those of encrypted conversations; for `messenger` what is written in
+its own conversations.
 
 This is not a sandbox. A plugin is an ordinary program running with your
 rights, so it can open your files and reach the network. Only add a plugin

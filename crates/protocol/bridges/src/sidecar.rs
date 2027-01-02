@@ -1,7 +1,7 @@
 use std::{
     io::{BufRead, BufReader, Write},
-    path::{Path, PathBuf},
-    process::{Child, ChildStdin, Command, Stdio},
+    path::Path,
+    process::{Child, ChildStdin},
     sync::{Arc, atomic::{AtomicU64, Ordering}, mpsc},
     time::{Duration, Instant},
 };
@@ -10,13 +10,14 @@ use serde_json::{Value, json};
 use tokio::sync::mpsc::UnboundedSender;
 
 use super::wire::Line;
+use selixyyap_plugins::{CONTRACT, command};
 use selixyyap_model::network::Network;
 
 const GRACE: Duration = Duration::from_secs(3);
 
 pub enum Incoming {
     Line(Line),
-    Closed(Network),
+    Closed(Network, Instant),
 }
 
 pub struct Sidecar {
@@ -27,57 +28,38 @@ pub struct Sidecar {
     pub started: Instant,
 }
 
-pub fn locate(program: &str) -> PathBuf {
-    let name = format!("{program}{}", std::env::consts::EXE_SUFFIX);
-    if let Some(path) = std::env::var_os("SELIXYYAP_SIDECAR").filter(|path| !path.is_empty()) {
-        return path.into();
-    }
-    std::env::current_exe()
-        .ok()
-        .and_then(|exe| exe.parent().map(|dir| dir.join(&name)))
-        .filter(|beside| beside.is_file())
-        .unwrap_or_else(|| name.into())
-}
-
 impl Sidecar {
     pub fn spawn(
         binary: &Path,
+        data: &Path,
         network: Network,
         ids: Arc<AtomicU64>,
         inbox: UnboundedSender<Incoming>,
     ) -> std::io::Result<Self> {
-        let mut command = Command::new(binary);
-        if let Some(dir) = binary.parent() {
-            let mut paths = vec![dir.to_path_buf()];
-            paths.extend(std::env::var_os("LD_LIBRARY_PATH").iter().flat_map(std::env::split_paths));
-            if let Ok(joined) = std::env::join_paths(paths) {
-                command.env("LD_LIBRARY_PATH", joined);
-            }
-        }
-        let mut child = command
-            .stdin(Stdio::piped())
-            .stdout(Stdio::piped())
-            .stderr(Stdio::piped())
-            .spawn()?;
+        let mut child = command(binary, data).spawn()?;
         let stdin = child.stdin.take().expect("stdin was piped");
         let stdout = child.stdout.take().expect("stdout was piped");
-        let stderr = child.stderr.take().expect("stderr was piped");
         let (lines, queue) = mpsc::channel();
+        let started = Instant::now();
         std::thread::spawn(move || write_lines(stdin, queue));
-        std::thread::spawn(move || read_lines(stdout, network, inbox));
-        std::thread::spawn(move || log_lines(stderr));
+        std::thread::spawn(move || read_lines(stdout, (network, started), inbox));
         Ok(Self {
             child,
             lines: Some(lines),
             ids,
             network,
-            started: Instant::now(),
+            started,
         })
     }
 
     pub fn request(&mut self, method: &str, params: Value) -> u64 {
         let id = self.ids.fetch_add(1, Ordering::Relaxed) + 1;
-        let line = json!({"id": id, "method": method, "params": params});
+        let line = json!({
+            "id": id,
+            "op": method,
+            "contract": CONTRACT,
+            "params": params,
+        });
         tracing::debug!(target: "selixyyap::sidecar", id, method, "request");
         if let Some(lines) = &self.lines {
             let _ = lines.send(line.to_string());
@@ -120,7 +102,11 @@ fn write_lines(mut stdin: ChildStdin, queue: mpsc::Receiver<String>) {
     }
 }
 
-fn read_lines(stdout: impl std::io::Read, network: Network, inbox: UnboundedSender<Incoming>) {
+fn read_lines(
+    stdout: impl std::io::Read,
+    (network, started): (Network, Instant),
+    inbox: UnboundedSender<Incoming>,
+) {
     for line in BufReader::new(stdout).lines() {
         let Ok(line) = line else { break };
         match serde_json::from_str::<Line>(&line) {
@@ -140,11 +126,5 @@ fn read_lines(stdout: impl std::io::Read, network: Network, inbox: UnboundedSend
             Err(error) => tracing::warn!(%error, "the sidecar said something unreadable"),
         }
     }
-    let _ = inbox.send(Incoming::Closed(network));
-}
-
-fn log_lines(stderr: impl std::io::Read) {
-    for line in BufReader::new(stderr).lines().map_while(Result::ok) {
-        tracing::debug!(target: "selixyyap::sidecar", "{line}");
-    }
+    let _ = inbox.send(Incoming::Closed(network, started));
 }

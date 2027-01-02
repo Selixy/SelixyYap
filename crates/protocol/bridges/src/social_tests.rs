@@ -1,10 +1,9 @@
+use selixyyap_model::network::stand_ins;
 use serde_json::{Value, json};
-use std::os::unix::fs::PermissionsExt;
 use tokio::sync::mpsc::{self, UnboundedReceiver};
 
 use super::{BridgeCommand, BridgeEvent, Bridges, Config, actor::Pending, wire::Line};
 use selixyyap_model::chat::{Command, Event};
-use selixyyap_model::network::Network;
 use selixyyap_model::social::SocialEvent;
 
 pub(super) struct Fake {
@@ -15,10 +14,8 @@ pub(super) struct Fake {
 
 pub(super) fn fake() -> Fake {
     let dir = tempfile::tempdir().unwrap();
-    let script = dir.path().join("sidecar.sh");
     let log = dir.path().join("lines");
-    std::fs::write(&script, format!("#!/bin/sh\ncat > {}\n", log.display())).unwrap();
-    std::fs::set_permissions(&script, std::fs::Permissions::from_mode(0o755)).unwrap();
+    let script = super::test_program::program(dir.path(), &log.display().to_string());
     let (events, seen) = mpsc::unbounded_channel();
     let config = Config {
         root: dir.path().into(),
@@ -60,7 +57,7 @@ pub(super) fn line(value: Value) -> Line {
 #[test]
 fn the_window_blocks_and_answers_requests_through_the_sidecar() {
     let mut fake = fake();
-    let network = Network::Messenger;
+    let network = stand_ins::MS;
     fake.bridges.command(Command::Bridge(BridgeCommand::Block {
         network,
         user: "ms:a:bob".into(),
@@ -94,7 +91,7 @@ fn the_window_blocks_and_answers_requests_through_the_sidecar() {
     let call = |method: &str| {
         lines
             .iter()
-            .find(|line| line["method"] == method)
+            .find(|line| line["op"] == method)
             .unwrap_or(&Value::Null)
             .clone()
     };

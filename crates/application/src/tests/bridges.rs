@@ -1,3 +1,4 @@
+use selixyyap_model::network::stand_ins;
 use super::*;
 use selixyyap_model::bridges::{BridgeCommand, BridgeEvent, BridgeStatus};
 
@@ -29,48 +30,47 @@ fn bridged_rooms_join_the_list_and_can_be_pinned_across_networks() {
 }
 
 #[test]
-#[cfg(feature = "bridges")]
 fn linking_shows_its_warning_then_asks_the_sidecar() {
     let mut app = Application::default();
-    app.dispatch(Action::BridgeWarn(Network::Messenger));
-    assert_eq!(app.state.bridge_warning, Some(Network::Messenger));
-    let effects = app.dispatch(Action::BridgeLink(Network::Messenger));
+    app.dispatch(Action::BridgeWarn(stand_ins::MS));
+    assert_eq!(app.state.bridge_warning, Some(stand_ins::MS));
+    let effects = app.dispatch(Action::BridgeLink(stand_ins::MS));
     assert_eq!(app.state.bridge_warning, None);
-    assert_eq!(app.state.bridges[&Network::Messenger], BridgeStatus::Starting);
+    assert_eq!(app.state.bridges[&stand_ins::MS], BridgeStatus::Starting);
     assert!(matches!(
         effects.first(),
         Some(crate::Effect::Backend(Command::Bridge(
-            BridgeCommand::Link(Network::Messenger)
+            BridgeCommand::Link(stand_ins::MS)
         )))
     ));
     app.apply(Event::Bridge(BridgeEvent::Status {
-        network: Network::Messenger,
+        network: stand_ins::MS,
         status: BridgeStatus::Qr("code".into()),
     }));
-    assert!(app.state.bridges[&Network::Messenger].linking());
+    assert!(app.state.bridges[&stand_ins::MS].linking());
 }
 
 #[test]
 fn reloading_the_conversations_asks_once_and_ends_with_the_answer() {
     let mut app = Application::default();
-    app.dispatch(Action::BridgeResync(Network::WhatsApp));
+    app.dispatch(Action::BridgeResync(stand_ins::WA));
     assert!(app.state.bridge_resync.is_empty(), "not connected: nothing to reload");
     app.apply(Event::Bridge(BridgeEvent::Status {
-        network: Network::WhatsApp,
+        network: stand_ins::WA,
         status: BridgeStatus::Connected,
     }));
-    let effects = app.dispatch(Action::BridgeResync(Network::WhatsApp));
+    let effects = app.dispatch(Action::BridgeResync(stand_ins::WA));
     assert!(matches!(
         effects.first(),
         Some(crate::Effect::Backend(Command::Bridge(
-            BridgeCommand::Resync(Network::WhatsApp)
+            BridgeCommand::Resync(stand_ins::WA)
         )))
     ));
-    assert!(app.state.bridge_resync.contains(&Network::WhatsApp));
+    assert!(app.state.bridge_resync.contains(&stand_ins::WA));
     assert!(
-        app.dispatch(Action::BridgeResync(Network::WhatsApp)).is_empty(),
+        app.dispatch(Action::BridgeResync(stand_ins::WA)).is_empty(),
         "a reload under way isn't asked again"
     );
-    app.apply(Event::Bridge(BridgeEvent::Resynced(Network::WhatsApp)));
+    app.apply(Event::Bridge(BridgeEvent::Resynced(stand_ins::WA)));
     assert!(app.state.bridge_resync.is_empty());
 }

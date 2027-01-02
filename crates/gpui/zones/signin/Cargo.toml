@@ -18,4 +18,3 @@ selixyyap-chat = { path = "../../chat/message" }
 selixyyap-core = { path = "../../../selixyyap-core", default-features = false, features = ["discord"] }
 selixyyap-gpui-kit = { path = "../../kit" }
 selixyyap-gpui-session = { path = "../session" }
-qrcode = { version = "0.14", default-features = false }

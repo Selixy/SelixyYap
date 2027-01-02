@@ -1,54 +1,54 @@
-use super::{linked, migrate, plugin, trusted};
-use selixyyap_model::network::Network;
+use std::path::Path;
 
-fn layout(root: &std::path::Path, text: &str) {
-    std::fs::write(root.join("layout.json"), text).unwrap();
+use super::plugin;
+use selixyyap_model::network::{self, Network};
+
+const DESCRIPTION: &str = r#"{
+    "contract": 1,
+    "id": "plugin-tt",
+    "name": "Tested",
+    "capabilities": ["messenger"],
+    "messenger": {"prefix": "tt", "logo": "logo.svg", "archives": true}
+}"#;
+
+fn install(root: &Path, active: bool) {
+    let folder = root.join("plugins/plugin-tt");
+    std::fs::create_dir_all(&folder).unwrap();
+    std::fs::write(folder.join("tested.plugin.json"), DESCRIPTION).unwrap();
+    std::fs::write(folder.join("logo.svg"), "<svg/>").unwrap();
+    let program = folder.join(format!("tested{}", std::env::consts::EXE_SUFFIX));
+    std::fs::write(&program, "").unwrap();
+    let layout = serde_json::json!({
+        "plugins": {"plugin-tt": {"active": active, "binary": program}},
+    });
+    std::fs::write(root.join("layout.json"), layout.to_string()).unwrap();
 }
 
 #[test]
-fn each_messenger_has_its_plugin_and_program() {
-    assert_eq!(plugin::id(Network::WhatsApp), Some("selixy-whatsapp"));
-    assert_eq!(plugin::program(Network::LinkedIn), Some("selixyyap-linkedin"));
-    assert_eq!(plugin::id(Network::Discord), None);
-    assert_eq!(plugin::network_of("selixy-messenger"), Some(Network::Messenger));
-    assert_eq!(plugin::network_of("selixy-fast-write"), None);
-    assert_eq!(plugin::folder(Network::Instagram), Some("ig"));
-}
-
-#[test]
-fn a_plugin_is_on_only_when_layout_says_so() {
-    let dir = tempfile::tempdir().unwrap();
-    assert!(!plugin::active(dir.path(), Network::WhatsApp));
-    layout(dir.path(), r#"{"plugins":{"selixy-whatsapp":{"active":false}}}"#);
-    assert!(!plugin::active(dir.path(), Network::WhatsApp));
-    layout(dir.path(), r#"{"plugins":{"selixy-whatsapp":{"active":true}}}"#);
-    assert!(plugin::active(dir.path(), Network::WhatsApp));
-    assert!(!plugin::active(dir.path(), Network::Messenger));
-}
-
-#[test]
-fn the_old_data_folder_moves_into_each_plugin_once() {
+fn a_described_plugin_brings_its_messenger() {
     let root = tempfile::tempdir().unwrap();
-    let old = root.path().join("bridges");
-    std::fs::create_dir_all(old.join("wa")).unwrap();
-    std::fs::write(old.join("wa").join("session.db"), b"session").unwrap();
-    std::fs::create_dir_all(old.join("ms")).unwrap();
-    std::fs::write(old.join("linked.json"), r#"["wa","ms"]"#).unwrap();
-    std::fs::write(old.join("trusted.json"), r#"["wa:1:2","ms:3:4"]"#).unwrap();
-
-    migrate::run(root.path());
-    migrate::run(root.path());
-
+    install(root.path(), true);
+    plugin::register(root.path());
+    let network = Network::of("tt:account:chat");
+    let known = network.messenger().unwrap();
     assert_eq!(
-        std::fs::read(root.path().join("plugins/selixy-whatsapp/wa/session.db")).unwrap(),
-        b"session"
+        (network.label(), known.plugin.as_str()),
+        ("Tested", "plugin-tt")
     );
-    assert!(root.path().join("plugins/selixy-messenger/ms").is_dir());
-    assert!(!old.join("wa").exists());
-    assert!(!old.join("linked.json").exists());
-    assert!(!old.join("trusted.json").exists());
-    let expected = [Network::WhatsApp, Network::Messenger].into_iter().collect();
-    assert_eq!(linked::load(root.path()), expected);
-    let trusted = trusted::load(root.path());
-    assert!(trusted.contains("wa:1:2") && trusted.contains("ms:3:4"));
+    assert!(known.archives && !known.leaves_groups && known.logo.is_some());
+    assert_eq!(network::of_plugin("plugin-tt"), Some(network));
+    assert_eq!(plugin::folder(network), Some("tt"));
+    assert_eq!(
+        plugin::dir(root.path(), network),
+        Some(root.path().join("plugins/plugin-tt"))
+    );
+    assert!(plugin::programs(root.path()).contains_key("plugin-tt"));
+    install(root.path(), false);
+    assert!(plugin::programs(root.path()).is_empty());
+}
+
+#[test]
+fn without_a_plugin_no_program_runs() {
+    let root = tempfile::tempdir().unwrap();
+    assert!(plugin::programs(root.path()).is_empty());
 }

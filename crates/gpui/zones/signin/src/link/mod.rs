@@ -1,5 +1,4 @@
-mod code;
 mod panel;
+mod square;
 
-pub(crate) use code::Qr;
 pub(crate) use panel::link_panel;

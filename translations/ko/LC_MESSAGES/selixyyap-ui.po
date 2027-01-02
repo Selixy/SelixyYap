@@ -2957,7 +2957,10 @@ msgid "typing.three"
 msgstr "{0}, {1}, {2} 님이 입력 중..."
 
 msgid "typing.several"
-msgstr "여러 명이 입력 중..."
+msgstr "{}이 입력 중..."
+
+msgid "typing.several_people"
+msgstr "여러 명"
 
 msgid "uploads.you_can_add_comments_before_uploading"
 msgstr "올리기 전에 코멘트를 추가할 수 있어요."

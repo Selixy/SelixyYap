@@ -74,9 +74,9 @@ answer what linking asked for, stop, or forget the account.
 
 Load a connected messenger's conversations again, without linking again.
 
-## `Action::BridgePluginChanged`
+## `Action::BridgePlugins`
 
-A messenger's plugin, by its id, was switched on or off.
+The programs of the messengers that are on, after the plugins changed.
 
 ## `Action::OpenStatusEditor`
 

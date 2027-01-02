@@ -1,4 +1,4 @@
-use std::os::unix::fs::PermissionsExt;
+use selixyyap_model::network::stand_ins;
 
 use serde_json::{Value, json};
 use tokio::sync::mpsc::{self, UnboundedReceiver};
@@ -11,7 +11,6 @@ use super::{
     wire::{Chat, Line},
 };
 use selixyyap_model::chat::{ChatMessage, Command, Delivery, Event, Receipt, SendOptions};
-use selixyyap_model::network::Network;
 
 const DM: &str = "wa:acc:alice";
 const GROUP: &str = "wa:acc:team@g.us";
@@ -24,9 +23,7 @@ struct Harness {
 
 fn harness(room: &str, members: u64) -> Harness {
     let dir = tempfile::tempdir().unwrap();
-    let script = dir.path().join("sidecar.sh");
-    std::fs::write(&script, "#!/bin/sh\ncat > /dev/null\n").unwrap();
-    std::fs::set_permissions(&script, std::fs::Permissions::from_mode(0o755)).unwrap();
+    let script = super::test_program::program(dir.path(), "/dev/null");
     let (events, seen) = mpsc::unbounded_channel();
     let config = Config { root: dir.path().into(), sidecar: Some(script), key: Some([3; 32]) };
     let mut bridges = Bridges::with(config, events);
@@ -44,6 +41,7 @@ fn harness(room: &str, members: u64) -> Harness {
 fn line(id: Option<u64>, result: Option<Value>, error: Option<&str>, event: Option<&str>, data: Option<Value>) -> Wake {
     Wake::Line(Line {
         id,
+        protocol: None,
         result,
         error: error.map(str::to_owned),
         event: event.map(str::to_owned),
@@ -174,7 +172,7 @@ fn a_refused_send_takes_its_clock_away() {
 fn a_download_that_failed_before_the_messenger_connected_is_asked_again_once_it_does() {
     let mut chat = harness(DM, 0);
     let picture = json!({"id": "m1", "chat": DM, "sender": "a", "attachments": [{"id": "wam:x", "kind": "image", "size": 83000}]});
-    chat.bridges.linked.insert(Network::WhatsApp);
+    chat.bridges.linked.insert(stand_ins::WA);
     chat.bridges.open.as_mut().unwrap().view.trusted = true;
     chat.history(json!([picture]));
     chat.bridges.open.as_mut().unwrap().view.media.insert("wam:x".into(), Media::Failed);

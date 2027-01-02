@@ -8,7 +8,7 @@ use selixyyap_chat::{
         Avatar, Badge as Mark, BadgeKind, Name, PlateLook, Status, StatusLine, plate, plate_color,
     },
 };
-use selixyyap_core::application::Action;
+use selixyyap_core::{application::Action, network::Network};
 use selixyyap_gpui_kit::{Badge, Glyph, Icon, ListItem, Spinner, color, metrics, theme};
 
 use super::Hands;
@@ -157,6 +157,7 @@ pub(super) fn direct_row(
     .picture(direct.avatar.as_deref())
     .decoration(direct.decoration.as_deref())
     .status(direct.presence.map(Status::from))
+    .logo(Some(Network::of(&direct.id)))
     .ground(color(theme(cx).sidebar));
     let (session, view) = (hands.session.clone(), hands.view.clone());
     let (room, menu, near) = (direct.id.clone(), direct.id.clone(), direct.id.clone());

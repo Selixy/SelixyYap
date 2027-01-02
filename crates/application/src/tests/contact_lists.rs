@@ -1,3 +1,4 @@
+use selixyyap_model::network::stand_ins;
 use super::{
     contacts::{friend, messenger_room},
     *,
@@ -31,19 +32,19 @@ fn friends_are_discords_and_the_messengers_contacts_without_plain_conversations(
 fn social_asks_reach_the_sidecar_for_a_messenger_only() {
     let mut app = connected();
     let blocked = app.dispatch(Action::Social(Ask::Block {
-        network: Network::WhatsApp,
+        network: stand_ins::WA,
         user: "wa:acc:ipsum".into(),
         blocked: true,
     }));
     assert!(matches!(
         blocked.as_slice(),
         [Effect::Backend(Command::Bridge(BridgeCommand::Block {
-            network: Network::WhatsApp,
+            network: stand_ins::WA,
             ..
         }))]
     ));
     let accepted = app.dispatch(Action::Social(Ask::Answer {
-        network: Network::Messenger,
+        network: stand_ins::MS,
         id: "r1".into(),
         accept: false,
     }));

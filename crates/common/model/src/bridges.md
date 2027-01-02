@@ -6,10 +6,10 @@ What the window and the sidecar's actor say to each other, in every build.
 
 Linking and unlinking a messenger, and its pictures.
 
-## `BridgeCommand::PluginChanged`
+## `BridgeCommand::Plugins`
 
-A messenger's plugin was switched on or off, by its id in `layout.json`:
-its program starts or stops.
+The programs of the messengers that are on, by plugin: the ones that changed
+stop or start.
 
 ## `BridgeCommand::Link`
 

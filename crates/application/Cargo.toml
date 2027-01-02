@@ -15,7 +15,6 @@ doctest = false
 [features]
 default = ["discord"]
 discord = ["dep:selixyyap-discord", "selixyyap-protocol-discord/discord", "dep:rand", "selixyyap-model/discord", "selixyyap-media/discord", "selixyyap-i18n/discord", "selixyyap-theme/discord"]
-bridges = ["selixyyap-model/bridges"]
 test-fixtures = []
 
 [dependencies]
@@ -33,4 +32,5 @@ tracing.workspace = true
 uuid.workspace = true
 
 [dev-dependencies]
+selixyyap-model = { path = "../common/model", default-features = false, features = ["stand-ins"] }
 tempfile.workspace = true

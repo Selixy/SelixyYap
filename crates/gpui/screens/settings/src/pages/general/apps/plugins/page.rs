@@ -3,7 +3,7 @@ use selixyyap_core::i18n::tr;
 use selixyyap_gpui_kit::ButtonKind;
 use selixyyap_plugins::{Plugin, Status, status};
 
-use super::row::plugin_row;
+use super::rows::plugin_row;
 use crate::{
     common::{
         Dropdown, MenuHost, Pick, Ui, button, divided, group, note, page_section_with, problem,

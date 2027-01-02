@@ -1,5 +1,5 @@
 use gpui::{AppContext, Context, Entity};
-use selixyyap_core::application::Action;
+use selixyyap_core::{application::Action, bridges::plugin};
 use selixyyap_plugins::{Capability, Offers};
 
 use super::{Session, SharedWords};
@@ -14,7 +14,9 @@ impl Session {
     }
 
     pub fn reconcile_plugins(&mut self, cx: &mut Context<'_, Self>) {
+        plugin::register(self.root());
         let offers = Offers::read(&self.layout.prefs.plugins);
+        self.dispatch(Action::BridgePlugins(plugin::offered(&offers)), cx);
         self.offers.update(cx, |known, cx| {
             known.clone_from(&offers);
             cx.notify();

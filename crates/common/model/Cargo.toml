@@ -14,7 +14,7 @@ doctest = false
 
 [features]
 default = ["discord"]
-bridges = []
+stand-ins = []
 discord = ["dep:selixyyap-discord", "selixyyap-media/discord"]
 
 [dependencies]

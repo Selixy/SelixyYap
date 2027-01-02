@@ -14,13 +14,6 @@ impl Application {
         if !network.is_bridged() || self.state.preview {
             return vec![];
         }
-        if !selixyyap_model::bridges::AVAILABLE {
-            self.state.bridges.insert(
-                network,
-                BridgeStatus::Failed("This build of SelixyYap has no other messengers.".into()),
-            );
-            return vec![];
-        }
         self.state.bridges.insert(network, BridgeStatus::Starting);
         vec![Effect::Backend(Command::Bridge(BridgeCommand::Link(network)))]
     }
@@ -55,8 +48,8 @@ impl Application {
         vec![Effect::Backend(Command::Bridge(BridgeCommand::Unlink(network)))]
     }
 
-    pub(super) fn bridge_plugin_changed(&mut self, id: String) -> Vec<Effect> {
-        vec![Effect::Backend(Command::Bridge(BridgeCommand::PluginChanged(id)))]
+    pub(super) fn bridge_plugins(&mut self, programs: selixyyap_model::bridges::Programs) -> Vec<Effect> {
+        vec![Effect::Backend(Command::Bridge(BridgeCommand::Plugins(programs)))]
     }
 
     pub(super) fn bridge_resync(&mut self, network: Network) -> Vec<Effect> {

@@ -1,3 +1,4 @@
+use selixyyap_model::network::stand_ins;
 use super::*;
 use selixyyap_model::contacts::{Account, ProfileSource, identity};
 
@@ -20,7 +21,7 @@ pub(super) fn friend(id: &str, name: &str) -> chat::Friend {
 
 pub(super) fn messenger_room(id: &str, name: &str, contact: bool) -> ChatRoom {
     let mut room = preview_room(id, name, true, 2);
-    room.network = Network::WhatsApp;
+    room.network = stand_ins::WA;
     room.group.contact = contact;
     room
 }
@@ -46,7 +47,7 @@ fn a_card_takes_the_discord_profile_unless_another_account_is_chosen_or_its_own_
         rooms: vec![messenger_room("wa:acc:ipsum", "Ipsum", true)],
         servers: vec![],
     }));
-    let whatsapp = Account::new(Network::WhatsApp, "wa:acc:ipsum");
+    let whatsapp = Account::new(stand_ins::WA, "wa:acc:ipsum");
     let discord = Account::new(Network::Discord, "1");
     app.dispatch(Action::Contacts(ContactEdit::CreateFrom(whatsapp.clone())));
     let id = app.state.contacts.contacts.last().unwrap().id.clone();
@@ -102,7 +103,7 @@ fn an_account_added_to_a_contact_leaves_the_card_that_held_it() {
     app.state.friends = vec![friend("1", "Lorem")];
     let (discord, other) = (
         Account::new(Network::Discord, "1"),
-        Account::new(Network::WhatsApp, "wa:acc:ipsum"),
+        Account::new(stand_ins::WA, "wa:acc:ipsum"),
     );
     app.dispatch(Action::Contacts(ContactEdit::CreateFrom(discord.clone())));
     app.dispatch(Action::Contacts(ContactEdit::CreateFrom(other.clone())));

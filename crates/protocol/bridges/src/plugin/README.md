@@ -1,25 +1,7 @@
-# crates/protocol/bridges/src/plugin
+# plugin
 
-## Notes des fichiers
+Ce que le moteur sait des plugins de capacité `messenger`.
 
-Les commentaires de documentation du code, repris tels quels (en anglais).
-
-### `dirs.rs`
-
-The folder a plugin keeps its data in.
-
-### `files.rs`
-
-Writing a plugin's small list files, `0600` in a `0700` folder, with a warning when it fails.
-
-### `ids.rs`
-
-Each messenger's plugin, its program and its folder name.
-
-### `layout.rs`
-
-Whether a plugin is on, and where its program is, as `layout.json` keeps them.
-
-### `mod.rs`
-
-The messengers' plugins: each program's identity, folder and state.
+- `known.rs` : `register` enregistre comme réseau chaque messagerie décrite dans `<données>/plugins/` ; `dir` et `folder`, le dossier de données de l'une.
+- `state.rs` : `programs`, les programmes allumés selon `layout.json`, et `offered`, les mêmes selon des offres déjà lues.
+- `files.rs` : les petits fichiers que le moteur garde dans ce dossier.

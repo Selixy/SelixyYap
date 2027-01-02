@@ -125,7 +125,7 @@ impl Application {
 
     fn leave_group_choice(&self, id: &str) -> Option<MenuChoice> {
         let room = self.state.rooms.iter().find(|room| room.id == id)?;
-        if !room.network.leaves_groups() {
+        if !room.network.messenger().is_some_and(|known| known.leaves_groups) {
             return None;
         }
         if room.group.community {

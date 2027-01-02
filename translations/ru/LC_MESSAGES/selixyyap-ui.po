@@ -2981,7 +2981,10 @@ msgid "typing.three"
 msgstr "{0}, {1} и {2} печатают..."
 
 msgid "typing.several"
-msgstr "Несколько человек печатают..."
+msgstr "{} печатают..."
+
+msgid "typing.several_people"
+msgstr "Несколько человек"
 
 msgid "uploads.you_can_add_comments_before_uploading"
 msgstr "Вы можете добавить комментарий к загружаемому файлу."

@@ -7,10 +7,9 @@ pub fn switch(kept: &mut BTreeMap<String, Kept>, listed: &[Plugin], plugin: &Plu
     if on {
         let rivals = listed.iter().filter(|other| {
             other.id != plugin.id
-                && other
-                    .capabilities
-                    .iter()
-                    .any(|capability| plugin.capabilities.contains(capability))
+                && other.capabilities.iter().any(|capability| {
+                    !capability.shared() && plugin.capabilities.contains(capability)
+                })
         });
         for rival in rivals {
             if let Some(found) = kept.get_mut(&*rival.id) {

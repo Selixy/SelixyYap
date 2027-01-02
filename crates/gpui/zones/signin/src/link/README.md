@@ -5,7 +5,7 @@ La colonne de droite de la page de connexion de Discord : la connexion par code 
 ## Qui fait quoi
 
 - `panel.rs` : `link_panel`, selon l'état de la liaison : le carré et « Se connecter avec un code QR », le texte et « Ou connecte-toi avec une clé d'accès » ; une fois scanné, « Regarde ton téléphone ! », « Connexion en tant que … » et « Ce n'est pas moi, recommencer » ; un échec, avec « Actualiser ».
-- `code/` : le carré du code QR.
+- `square.rs` : le carré du code QR, avec le logo de Discord ; le code est le `Qr` du kit.
 
 ## Comment
 

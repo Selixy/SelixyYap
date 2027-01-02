@@ -11,7 +11,7 @@ use selixyyap_model::chat::{Command, Event};
 use selixyyap_model::network::Network;
 
 pub(super) fn name(network: Network) -> &'static str {
-    network.prefix().trim_end_matches(':')
+    super::plugin::folder(network).unwrap_or_default()
 }
 
 impl Bridges {
@@ -90,11 +90,7 @@ impl Bridges {
             BridgeCommand::Protect(protect) => self.protect_media(protect),
             BridgeCommand::Archive { room, archived } => self.archive(&room, archived),
             BridgeCommand::Leave { room } => self.leave(room),
-            BridgeCommand::PluginChanged(id) => {
-                if let Some(network) = super::plugin::network_of(&id) {
-                    self.plugin_changed(network);
-                }
-            }
+            BridgeCommand::Plugins(programs) => self.plugins(programs),
             BridgeCommand::Members(room) => self.ask_members(room),
             BridgeCommand::Person(room) => self.ask_person(room),
             social => self.social_command(social),
@@ -104,8 +100,12 @@ impl Bridges {
     fn unlink(&mut self, network: Network) {
         self.request(network, "logout", json!({"network": name(network)}), Pending::Unlink { network });
         self.linked.remove(&network);
-        self.capabilities.remove(&network);
         linked::save(&self.config.root, &self.linked);
+        self.withdraw(network);
+    }
+
+    pub(super) fn withdraw(&mut self, network: Network) {
+        self.capabilities.remove(&network);
         self.rooms.retain(|_, room| room.network != network);
         self.rooms_changed = true;
         self.flush_rooms();
@@ -158,7 +158,7 @@ impl Bridges {
     }
 
     fn archive(&mut self, room: &str, archived: bool) {
-        let Some(known) = self.rooms.get_mut(room).filter(|known| known.network.syncs_archive()) else {
+        let Some(known) = self.rooms.get_mut(room).filter(|known| known.network.messenger().is_some_and(|messenger| messenger.archives)) else {
             return;
         };
         if known.group.archived != archived {

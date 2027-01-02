@@ -17,6 +17,7 @@ gpui.workspace = true
 selixyyap-spell = { path = "../../common/spell" }
 selixyyap-theme = { path = "../../common/theme" }
 selixyyap-look = { path = "../../common/look" }
+qrcode = { version = "0.14", default-features = false }
 tracing.workspace = true
 selixyyap-gpui-constants = { path = "../constants" }
 unicode-segmentation = "1"

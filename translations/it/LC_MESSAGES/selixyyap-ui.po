@@ -2981,7 +2981,10 @@ msgid "typing.three"
 msgstr "{0}, {1} e {2} stanno scrivendo..."
 
 msgid "typing.several"
-msgstr "Diverse persone stanno scrivendo..."
+msgstr "{} stanno scrivendo..."
+
+msgid "typing.several_people"
+msgstr "Diverse persone"
 
 msgid "uploads.you_can_add_comments_before_uploading"
 msgstr "Puoi aggiungere commenti prima di caricare."

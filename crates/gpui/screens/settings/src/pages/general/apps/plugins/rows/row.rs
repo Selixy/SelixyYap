@@ -1,8 +1,9 @@
 use gpui::{AnyElement, IntoElement, ParentElement, SharedString, Styled, div, px};
-use selixyyap_core::i18n::tr;
+use selixyyap_core::{i18n::tr, network};
 use selixyyap_gpui_kit::{ButtonKind, Switch, metrics};
 use selixyyap_plugins::{Kept, Plugin, Status, program_of, status};
 
+use super::messenger::account;
 use crate::common::{Ui, button, note, problem, setting_row};
 
 fn status_words(status: Status) -> &'static str {
@@ -51,7 +52,7 @@ fn install_hint(plugin: &Plugin) -> String {
     )
 }
 
-pub(super) fn plugin_row(ui: Ui<'_>, plugin: &Plugin, kept: Option<&Kept>) -> AnyElement {
+pub(in super::super) fn plugin_row(ui: Ui<'_>, plugin: &Plugin, kept: Option<&Kept>) -> AnyElement {
     let status = status(kept);
     let mut under = vec![note(ui, plugin.id.clone()).into_any_element()];
     if !plugin.description.is_empty() {
@@ -70,10 +71,20 @@ pub(super) fn plugin_row(ui: Ui<'_>, plugin: &Plugin, kept: Option<&Kept>) -> An
         .gap(px(metrics::SPACE_SM))
         .child(note(ui, status_words(status)))
         .child(control(ui, plugin, status));
-    setting_row(
+    let row = setting_row(
         ui,
         plugin.name.clone(),
         under,
         Some(trailing.into_any_element()),
-    )
+    );
+    let messenger = network::of_plugin(&plugin.id).filter(|_| status == Status::Active);
+    match messenger {
+        Some(network) => div()
+            .flex()
+            .flex_col()
+            .child(row)
+            .child(account(ui, network))
+            .into_any_element(),
+        None => row,
+    }
 }

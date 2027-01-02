@@ -14,7 +14,7 @@ use super::{
     sidecar::{Incoming, Sidecar},
     timeline::Timeline,
     view::Person,
-    wire::{Line, VERSION},
+    wire::Line,
 };
 use selixyyap_model::chat::{ChatRoom, Event};
 use selixyyap_i18n::i18n::tr;
@@ -53,7 +53,7 @@ pub struct Config {
 
 pub enum Wake {
     Line(Line),
-    Closed(Network),
+    Closed(Network, Instant),
     Restart,
 }
 
@@ -84,6 +84,7 @@ impl Pending {
 pub struct Bridges {
     pub(super) config: Config,
     pub(super) events: UnboundedSender<Event>,
+    pub(super) programs: selixyyap_model::bridges::Programs,
     pub(super) linked: BTreeSet<Network>,
     pub(super) sidecars: BTreeMap<Network, Sidecar>,
     pub(super) sender: UnboundedSender<Incoming>,
@@ -114,11 +115,12 @@ impl Bridges {
     }
 
     pub fn with(config: Config, events: UnboundedSender<Event>) -> Self {
-        super::migrate::run(&config.root);
+        plugin::register(&config.root);
         let linked = linked::load(&config.root);
         let config_root = config.root.clone();
         let (sender, inbox) = mpsc::unbounded_channel();
         let mut bridges = Self {
+            programs: plugin::programs(&config_root),
             config,
             events,
             linked,
@@ -168,7 +170,7 @@ impl Bridges {
         tokio::select! {
             incoming = inbox => match incoming {
                 Some(Incoming::Line(line)) => Wake::Line(line),
-                Some(Incoming::Closed(network)) => Wake::Closed(network),
+                Some(Incoming::Closed(network, started)) => Wake::Closed(network, started),
                 None => Wake::Restart,
             },
             () = restart => Wake::Restart,
@@ -182,9 +184,9 @@ impl Bridges {
                 for _ in 0..BATCH {
                     match self.inbox.as_mut().map(UnboundedReceiver::try_recv) {
                         Some(Ok(Incoming::Line(line))) => self.take_in(line),
-                        Some(Ok(Incoming::Closed(network))) => {
+                        Some(Ok(Incoming::Closed(network, started))) => {
                             self.flush_rooms();
-                            self.closed(network);
+                            self.closed(network, started);
                             return;
                         }
                         _ => break,
@@ -192,7 +194,7 @@ impl Bridges {
                 }
                 self.flush_rooms();
             }
-            Wake::Closed(network) => self.closed(network),
+            Wake::Closed(network, started) => self.closed(network, started),
             Wake::Restart => {
                 self.restart_at = None;
                 self.spawn_all();
@@ -273,13 +275,13 @@ impl Bridges {
 
     fn start(&mut self, network: Network) -> anyhow::Result<bool> {
         let root = self.config.root.clone();
-        let binary = match self.config.sidecar.clone() {
-            Some(binary) => binary,
-            None if plugin::active(&root, network) => match plugin::binary(&root, network) {
-                Some(binary) => binary,
-                None => return Ok(false),
-            },
-            None => return Ok(false),
+        let Some(binary) = self
+            .config
+            .sidecar
+            .clone()
+            .or_else(|| self.program(network))
+        else {
+            return Ok(false);
         };
         let (Some(data), Some(folder)) = (plugin::dir(&root, network), plugin::folder(network))
         else {
@@ -290,12 +292,10 @@ impl Bridges {
             None => key::load()?,
         };
         private_directory(&data)?;
-        let mut sidecar = Sidecar::spawn(&binary, network, self.ids.clone(), self.sender.clone())?;
+        let mut sidecar = Sidecar::spawn(&binary, &data, network, self.ids.clone(), self.sender.clone())?;
         let hello = sidecar.request(
             "hello",
             json!({
-                "version": VERSION,
-                "data_dir": data,
                 "key": STANDARD.encode(key),
                 "networks": [folder],
             }),
@@ -305,18 +305,37 @@ impl Bridges {
         Ok(true)
     }
 
-    pub fn plugin_changed(&mut self, network: Network) {
-        if plugin::active(&self.config.root, network) {
-            if self.linked.contains(&network) {
+    fn program(&self, network: Network) -> Option<PathBuf> {
+        self.programs.get(&network.messenger()?.plugin).cloned()
+    }
+
+    pub(super) fn plugins(&mut self, programs: selixyyap_model::bridges::Programs) {
+        plugin::register(&self.config.root);
+        let before = std::mem::replace(&mut self.programs, programs);
+        for network in plugin::networks() {
+            let program = self.program(network);
+            let known = network.messenger().and_then(|known| before.get(&known.plugin));
+            if program.as_ref() == known {
+                continue;
+            }
+            if let Some(sidecar) = self.sidecars.remove(&network) {
+                sidecar.stop();
+            }
+            if program.is_none() {
+                self.withdraw(network);
+            } else if linked::is_linked(&self.config.root, network) {
+                self.linked.insert(network);
+                self.status(network, BridgeStatus::Connecting);
                 self.spawn(network);
             }
-        } else if let Some(sidecar) = self.sidecars.remove(&network) {
-            sidecar.stop();
-            self.status(network, BridgeStatus::Disconnected(tr("bridges.actor.its_plugin_is_off").to_owned()));
         }
     }
 
-    fn closed(&mut self, network: Network) {
+    fn closed(&mut self, network: Network, started: Instant) {
+        let current = self.sidecars.get(&network).map(|sidecar| sidecar.started);
+        if current.is_some_and(|current| current != started) {
+            return;
+        }
         let ran = self.sidecars.remove(&network).map(|sidecar| sidecar.started.elapsed());
         self.directory_dropped(network);
         let resyncing = self
@@ -327,7 +346,10 @@ impl Bridges {
         if resyncing {
             self.emit(Event::Bridge(BridgeEvent::Resynced(network)));
         }
-        if ran.is_some_and(|ran| ran > STABLE) {
+        let Some(ran) = ran else {
+            return;
+        };
+        if ran > STABLE {
             self.failures = 0;
         }
         if self.linked.contains(&network) {

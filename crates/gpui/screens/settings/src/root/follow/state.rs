@@ -5,6 +5,11 @@ use crate::{pages::Section, root::Settings};
 
 impl Settings {
     pub(in crate::root) fn follow(&mut self, window: &mut Window, cx: &mut Context<'_, Self>) {
+        if self.open && self.section == Section::Plugins {
+            let bridges = &self.session.read(cx).state().bridges;
+            self.plugins.link.follow(bridges.iter());
+            cx.notify();
+        }
         let state = self.session.read(cx).state();
         if state.profile_editor.is_some() && !self.open {
             self.open = true;

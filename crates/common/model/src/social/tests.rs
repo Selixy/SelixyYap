@@ -1,5 +1,5 @@
+use crate::network::stand_ins;
 use super::{Capability, Direction, Entry, Request, Social, SocialEvent};
-use crate::network::Network;
 
 fn entry(id: &str) -> Entry {
     Entry {
@@ -13,18 +13,18 @@ fn entry(id: &str) -> Entry {
 fn blocked_accounts_are_replaced_added_and_removed() {
     let mut social = Social::default();
     social.apply(SocialEvent::Blocked {
-        network: Network::WhatsApp,
+        network: stand_ins::WA,
         entries: vec![entry("a")],
     });
     social.apply(SocialEvent::BlockUpsert {
-        network: Network::WhatsApp,
+        network: stand_ins::WA,
         entry: Entry {
             name: "Lorem".into(),
             ..entry("a")
         },
     });
     social.apply(SocialEvent::BlockUpsert {
-        network: Network::Messenger,
+        network: stand_ins::MS,
         entry: entry("b"),
     });
     let names: Vec<_> = social
@@ -33,7 +33,7 @@ fn blocked_accounts_are_replaced_added_and_removed() {
         .collect();
     assert_eq!(names, ["Lorem", "b"]);
     social.apply(SocialEvent::BlockRemove {
-        network: Network::WhatsApp,
+        network: stand_ins::WA,
         id: "a".into(),
     });
     assert_eq!(social.blocked().count(), 1);
@@ -47,16 +47,16 @@ fn requests_keep_their_direction_and_go_with_their_messenger() {
         direction,
     };
     social.apply(SocialEvent::Requests {
-        network: Network::Instagram,
+        network: stand_ins::IG,
         requests: vec![request("a", Direction::Incoming)],
     });
     social.apply(SocialEvent::RequestUpsert {
-        network: Network::Instagram,
+        network: stand_ins::IG,
         request: request("b", Direction::Outgoing),
     });
     assert_eq!(social.requests().count(), 2);
     social.apply(SocialEvent::RequestRemove {
-        network: Network::Instagram,
+        network: stand_ins::IG,
         id: "a".into(),
     });
     assert_eq!(
@@ -64,7 +64,7 @@ fn requests_keep_their_direction_and_go_with_their_messenger() {
         Some(Direction::Outgoing)
     );
     social.apply(SocialEvent::Cleared {
-        network: Network::Instagram,
+        network: stand_ins::IG,
     });
     assert_eq!(social.requests().count(), 0);
 }
@@ -72,17 +72,17 @@ fn requests_keep_their_direction_and_go_with_their_messenger() {
 #[test]
 fn a_messenger_supports_everything_until_it_says_or_answers_otherwise() {
     let mut social = Social::default();
-    assert!(social.supports(Network::WhatsApp, Capability::Block));
+    assert!(social.supports(stand_ins::WA, Capability::Block));
     social.apply(SocialEvent::Capabilities {
-        network: Network::WhatsApp,
+        network: stand_ins::WA,
         list: vec![Capability::Block],
     });
-    assert!(social.supports(Network::WhatsApp, Capability::Block));
-    assert!(!social.supports(Network::WhatsApp, Capability::Requests));
+    assert!(social.supports(stand_ins::WA, Capability::Block));
+    assert!(!social.supports(stand_ins::WA, Capability::Requests));
     social.apply(SocialEvent::Unsupported {
-        network: Network::Messenger,
+        network: stand_ins::MS,
         capability: Capability::Block,
     });
-    assert!(!social.supports(Network::Messenger, Capability::Block));
-    assert!(social.supports(Network::Messenger, Capability::Requests));
+    assert!(!social.supports(stand_ins::MS, Capability::Block));
+    assert!(social.supports(stand_ins::MS, Capability::Requests));
 }

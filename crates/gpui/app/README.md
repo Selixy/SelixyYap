@@ -22,11 +22,8 @@ La bibliothèque de la fenêtre GPUI, que le binaire racine `selixyyap` lance (`
 
 ## Les messageries
 
-Le cœur démarre les programmes compagnons (`selixyyap-whatsapp`, `selixyyap-messenger`,
-`selixyyap-instagram`, `selixyyap-linkedin`) des messageries activées dans `layout.json` (`plugins`)
-et liées sur le dossier de données. Chacun est pris au chemin gardé dans `layout.json`, sinon à celui
-de `SELIXYYAP_SIDECAR`, sinon à côté du binaire, sinon dans le `PATH`. La feature `bridges` de
-`selixyyap-core` les branche.
+Le cœur démarre le programme de chaque plugin de capacité `messenger` allumé dans `layout.json`
+(`plugins`) dont le compte est relié, au chemin gardé là.
 
 ## Les traductions
 

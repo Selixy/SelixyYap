@@ -2990,7 +2990,10 @@ msgid "typing.three"
 msgstr "{0}, {1} en {2} zijn aan het typen..."
 
 msgid "typing.several"
-msgstr "Meerdere mensen zijn aan het typen..."
+msgstr "{} zijn aan het typen..."
+
+msgid "typing.several_people"
+msgstr "Meerdere mensen"
 
 msgid "uploads.you_can_add_comments_before_uploading"
 msgstr "Je kunt opmerkingen toevoegen vóór het uploaden."

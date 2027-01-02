@@ -131,7 +131,7 @@ impl Application {
         let synced = self
             .bridge_rooms
             .iter()
-            .position(|room| room.id == id && room.network.syncs_archive() && !room.group.community);
+            .position(|room| room.id == id && room.network.messenger().is_some_and(|known| known.archives) && !room.group.community);
         let mut effects = vec![];
         match synced {
             Some(index) => {

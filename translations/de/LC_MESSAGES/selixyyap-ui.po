@@ -5567,4 +5567,7 @@ msgid "typing.three"
 msgstr "{0}, {1} und {2} schreiben..."
 
 msgid "typing.several"
-msgstr "Mehrere Personen schreiben..."
+msgstr "{} schreiben..."
+
+msgid "typing.several_people"
+msgstr "Mehrere Personen"

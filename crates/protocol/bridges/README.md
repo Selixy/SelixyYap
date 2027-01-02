@@ -1,4 +1,4 @@
 # bridges
 
-- Qui : les autres messageries (WhatsApp, Messenger, Instagram, LinkedIn), portées par le processus `selixyyap-sidecar`, lancé une fois une messagerie liée et à qui on parle en lignes JSON sur stdin et stdout. Voir docs/bridges.md.
-- Comment : `selixyyap-core` la réexporte sous `selixyyap_core::bridges`. La feature `bridges` active l'acteur et le sidecar ; sans elle, seuls les types restent.
+- Qui : les autres messageries, chacune portée par un plugin de capacité `messenger`, lancé une fois allumé et son compte relié. Voir docs/bridges.md.
+- Comment : `selixyyap-core` la réexporte sous `selixyyap_core::bridges`. Aucune messagerie n'est nommée dans le code : tout vient de la description du plugin.

@@ -8935,10 +8935,6 @@ msgstr ""
 msgid "settings.messengers.i_understand_link"
 msgstr ""
 
-#. Link WhatsApp, Messenger, Instagram or LinkedIn to read and answer their conversations beside your Discord DMs. The sessions stay on this computer, encrypted with a key from the system's credential store.
-msgid "settings.messengers.link_whatsapp_messenger_instagram_or_lin"
-msgstr ""
-
 #. Linking...
 msgid "settings.messengers.linking"
 msgstr ""
@@ -8951,10 +8947,6 @@ msgstr ""
 msgid "settings.messengers.open_the_messenger_on_your_phone_go_to_l"
 msgstr ""
 
-#. Other messengers
-msgid "settings.messengers.other_messengers"
-msgstr ""
-
 #. PIN
 msgid "settings.messengers.pin"
 msgstr ""
@@ -8965,10 +8957,6 @@ msgstr ""
 
 #. Reloading...
 msgid "settings.messengers.reloading"
-msgstr ""
-
-#. This build of SelixyYap has no other messengers.
-msgid "settings.messengers.this_build_of_selixyyap_has_no_other_mes"
 msgstr ""
 
 #. Use a name and password instead

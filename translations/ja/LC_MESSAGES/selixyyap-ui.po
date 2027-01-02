@@ -2957,7 +2957,10 @@ msgid "typing.three"
 msgstr "{0}、{1}、{2}が入力中..."
 
 msgid "typing.several"
-msgstr "複数人が入力中..."
+msgstr "{}が入力中..."
+
+msgid "typing.several_people"
+msgstr "複数人"
 
 msgid "uploads.you_can_add_comments_before_uploading"
 msgstr "アップロードする前にコメントを追加できます。"

@@ -987,6 +987,15 @@ mod tests {
             .expect("no event came")
     }
 
+    async fn ended(gateway: &mut Gateway) -> anyhow::Error {
+        loop {
+            match next(gateway).await {
+                Ok(told) => assert_eq!(told.event.name(), RESUMING),
+                Err(error) => return error,
+            }
+        }
+    }
+
     #[tokio::test]
     async fn resumes_a_lost_connection_where_it_left_off() {
         let discord = Discord::new().await;
@@ -1033,7 +1042,7 @@ mod tests {
         assert_eq!(peer.command().await["op"], RESUME);
 
         peer.send(json!({"op": INVALID_SESSION, "d": false})).await;
-        let error = next(&mut gateway).await.err().unwrap();
+        let error = ended(&mut gateway).await;
         assert!(error.downcast_ref::<Invalidated>().is_some(), "{error:#}");
         let error = gateway.subscribe("guild", None).await.unwrap_err();
         assert!(error.to_string().contains("stopped"), "{error:#}");
@@ -1067,14 +1076,14 @@ mod tests {
         assert_eq!(peer.command().await["op"], RESUME);
 
         peer.close(4009).await;
-        let error = next(&mut gateway).await.err().unwrap();
+        let error = ended(&mut gateway).await;
         let closed = error.downcast_ref::<Closed>().expect("closed");
         assert_eq!(closed.code, 4009);
         assert!(!closed.is_final());
 
         let (mut gateway, mut peer) = discord.session(SLOW_HEARTBEAT, limiter()).await;
         peer.close(4004).await;
-        let error = next(&mut gateway).await.err().unwrap();
+        let error = ended(&mut gateway).await;
         assert!(error.downcast_ref::<Closed>().is_some_and(Closed::is_final));
     }
 
@@ -1104,7 +1113,7 @@ mod tests {
 
         let (mut gateway, mut peer) = discord.session(SLOW_HEARTBEAT, limiter()).await;
         peer.close(4004).await;
-        let error = next(&mut gateway).await.err().unwrap();
+        let error = ended(&mut gateway).await;
         assert_eq!(
             error.downcast_ref::<Closed>().map(|closed| closed.code),
             Some(4004)
@@ -1121,11 +1130,9 @@ mod tests {
         drop(peer);
         drop(discord);
         assert_eq!(next(&mut gateway).await.unwrap().event.name(), RESUMING);
-        let error = timeout(Duration::from_secs(20), gateway.next())
+        let error = timeout(Duration::from_secs(20), gateway.ended())
             .await
-            .expect("the session still waits")
-            .err()
-            .unwrap();
+            .expect("the session still waits");
         assert!(
             format!("{error:#}").contains("could not resume"),
             "{error:#}"

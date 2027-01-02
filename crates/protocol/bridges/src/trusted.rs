@@ -10,7 +10,7 @@ fn names<'a>(
     root: &'a Path,
     file: &'a str,
 ) -> impl Iterator<Item = (Network, std::path::PathBuf)> + 'a {
-    plugin::networks().filter_map(move |network| {
+    plugin::networks().into_iter().filter_map(move |network| {
         Some((network, plugin::dir(root, network)?.join(file)))
     })
 }

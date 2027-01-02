@@ -1,3 +1,4 @@
+use selixyyap_model::network::stand_ins;
 use super::*;
 use selixyyap_model::bridges::BridgeEvent;
 use selixyyap_model::chat::GroupPlace;
@@ -104,7 +105,7 @@ fn the_community_is_no_channel_and_its_groups_are_no_dms() {
 fn small_alone() -> ChatRoom {
     ChatRoom {
         thread_owner: None,
-        network: Network::WhatsApp,
+        network: stand_ins::WA,
         ..preview_room("wa:acc:alone", "Alone", true, 5)
     }
 }

@@ -6,4 +6,11 @@ pub enum Capability {
     Words,
     Learn,
     Emojis,
+    Messenger,
+}
+
+impl Capability {
+    pub const fn shared(self) -> bool {
+        matches!(self, Self::Messenger)
+    }
 }

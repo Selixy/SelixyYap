@@ -99,8 +99,8 @@ rows a backend sends again unchanged when they didn't change. Its rooms and
 servers are `Arc`s shared with each network's own lists, which keep a room
 or server while it stays the same. `dispatch`
 routes each action to a method in the module for its area, under
-[`application/`](../crates/selixyyap-core/src/application); the `mod` lines at
-the top of `application.rs` list them. For example, `compose` holds the
+[`application/`](../crates/application/src); the `mod` lines at the top of its
+`lib.rs` list them. For example, `compose` holds the
 composer, `aside` shows a Discord thread beside the open channel, and
 `places` builds the menus of Discord servers, categories and channels.
 
@@ -181,7 +181,7 @@ mode, with WebRTC's device ids naming its endpoints.
 Each `ChatRoom` carries its `network` and its `capabilities`, such as
 whether its messages can be forwarded or its channels sit under
 categories, which its backend sets
-([`network.rs`](../crates/selixyyap-core/src/network.rs)). The application and
+([`network/`](../crates/common/model/src/network/README.md)). The application and
 the UI ask a room for these rather than reading its id; code that holds
 only an id reads its network with `Network::of`.
 

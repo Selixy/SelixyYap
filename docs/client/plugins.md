@@ -32,11 +32,17 @@ The translations of the plugins that are on are read from
 `<data folder>/plugins/<id>/lang/<code>/LC_MESSAGES/*.po`.
 
 Only one plugin of a capability is on: switching one on switches the others
-off.
+off. Messengers are the exception: any number may be on together.
 
-The other messengers (WhatsApp, Messenger, Instagram, LinkedIn) have no
-description file and are not listed: the window does not run their programs
-([bridges](../bridges.md)).
+## Messengers
+
+A plugin of capability `messenger` carries the conversations of another
+network ([bridges](../bridges.md)). Once it is on, its account is under its
+row: the state (Not linked, Linking, Connecting, Connected, Disconnected) and
+Link. Link first warns of the risk for the account, then shows what the network
+asks: a code to scan, or a field (code, name and password, cookies, PIN).
+Once linked, Reload conversations and Unlink take its place. Switching the
+plugin off stops its program and keeps the account linked.
 
 ## Completion while typing
 
@@ -77,6 +83,7 @@ if it is still there 200 ms later.
   importing.
 - `crates/common/words`: the plugins' processes and the bubble's state.
 - `crates/gpui/zones/words`: the bubble and its keys.
+- `crates/protocol/bridges`: the messengers' processes.
 - `crates/gpui/zones/session`: the processes the fields share, and learning.
 - `crates/gpui/screens/settings/src/pages/general/apps/plugins`: the page.
 

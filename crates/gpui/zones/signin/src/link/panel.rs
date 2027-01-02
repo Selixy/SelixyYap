@@ -9,7 +9,7 @@ use selixyyap_core::{
 };
 use selixyyap_gpui_kit::{Button, ButtonKind, ButtonSize, auth_box};
 
-use super::code::square;
+use super::square::square;
 use crate::{
     common::{body, link, opens, title},
     screen::SignIn,
@@ -30,7 +30,11 @@ pub(crate) fn link_panel(signin: &SignIn, cx: &mut Context<'_, SignIn>) -> Div {
         Some(DiscordLink::Failed(note)) => column
             .child(square(None))
             .child(title(tr("signin.log_in_with_qr_code")).mt(px(auth_box::QR_TEXT_GAP)))
-            .child(body(SharedString::from(note)).text_center().mt(px(auth_box::SUBTITLE_GAP)))
+            .child(
+                body(SharedString::from(note))
+                    .text_center()
+                    .mt(px(auth_box::SUBTITLE_GAP)),
+            )
             .child(
                 Button::new("signin-refresh", tr("signin.refresh"))
                     .kind(ButtonKind::Primary)
@@ -83,5 +87,9 @@ fn scanned(name: &str, cx: &mut Context<'_, SignIn>) -> Div {
         .gap(px(auth_box::SUBTITLE_GAP))
         .child(title(tr("signin.check_your_phone")))
         .child(body(SharedString::from(as_who)).text_center())
-        .child(link("signin-not-me", tr("signin.not_me_start_over"), restart))
+        .child(link(
+            "signin-not-me",
+            tr("signin.not_me_start_over"),
+            restart,
+        ))
 }
